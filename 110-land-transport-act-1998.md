@@ -9,11 +9,13 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/1998-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 8 December 1998
 
-An Act
+This Act is administered in the Ministry of Transport.
+
+An Act—
 
 - (a) To promote safe road user behaviour and vehicle safety; and
 - (b) To provide for a system of rules governing road user behaviour, the licensing of drivers, and technical aspects of land transport, and to recognise reciprocal obligations of persons involved; and
@@ -28,17 +30,25 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Land Transport Act 1998.
 
-(2) Sections 5(4), 23, 24, 25, 28, 31(1)(c), 95, 96(1), (2), (3), and (5), and 199 come into force on a date to be appointed by the Governor-General by Order in Council; and different dates may be appointed by 1 or more Orders in Council for different provisions.
+(2) Sections [5(4)](#DLM434509), [23](#DLM434552), [24](#DLM434553), [25](#DLM434555), [28](#DLM434559), [31(1)(c)](#DLM434636), [95](#DLM435024), [96(1)](#DLM435033), [(2)](#DLM435033), [(3)](#DLM435033), and [(5)](#DLM435033), and [199](#DLM435603) come into force on a date to be appointed by the Governor-General by Order in Council; and different dates may be appointed by 1 or more Orders in Council for different provisions.
 
-(3) The repeals specified in clauses 1 to 14 of Part 4 of Schedule 2 come into force on a date to be appointed by the Governor-General by Order in Council; and different dates may be appointed by 1 or more Orders in Council for different provisions in that schedule.
+All sections in (2) brought into force on 3 May 1999 by SR 1999/96 clause 2
 
-(4) Section 214(3) comes into force on 1 July 2005.
+(3) The repeals specified in clauses [1 to 14](#DLM435686) of Part 4 of Schedule 2 come into force on a date to be appointed by the Governor-General by Order in Council; and different dates may be appointed by 1 or more Orders in Council for different provisions in that schedule.
+
+Clause 1 brought into force on 27 February 2005 by SR 2004/452 clause 2.
+
+Clauses 3, 5 and 13 brought into force on 3 May 1999 by SR 1999/97 clause 2.
+
+Clause 9 brought into force on 1 March 1999 by SR 1999/28 clause 2.
+
+(4) Section [214(3)](#DLM435654) comes into force on 1 July 2005.
 
 (5) The rest of this Act comes into force on 1 March 1999.
 
 <a id="DLM433618"></a>
 
-## Part 1 Preliminary Provisions
+## Part 1 Preliminary provisions
 
 <a id="DLM433619"></a>
 
@@ -46,107 +56,182 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Accompany”, in relation to the accompanying of an enforcement officer to a place, includes remaining with an enforcement officer at a place whether or not a journey is involved:
+**Accompany**, in relation to the accompanying of an enforcement officer to a place, includes remaining with an enforcement officer at a place whether or not a journey is involved
 
-“Alternative fuel system” means a fuel storage and conducting system that is used to provide liquid petroleum gas, compressed natural gas, or any other pressurised liquid or gaseous fuel (other than petrol or diesel) for the purpose of propulsion of a vehicle:
+**Alternative fuel system** means a fuel storage and conducting system that is used to provide liquid petroleum gas, compressed natural gas, or any other pressurised liquid or gaseous fuel (other than petrol or diesel) for the purpose of propulsion of a vehicle
 
-“Ambulance” means a motor vehicle designed and used principally for the carriage of sick or injured persons:
+**Ambulance** means a motor vehicle designed and used principally for the carriage of sick or injured persons
 
-“Apparently younger than 20” has the same meaning as it has in section 71:
+**Apparently younger than 20** has the same meaning as it has in section [71](#DLM434832)
 
-“Approved analyst” means—
+**Approved analyst** means—
 
 - (a) A person who is designated by the Science Minister, by notice in the *Gazette*, as the analyst in charge of an approved laboratory; or
 - (b) A person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an approved analyst, either generally or in a particular case:
 
-“Approved health authority” means an institution approved by the Minister, with the agreement of the Minister of Health, for the purposes of section 209:
+**Approved health authority** means an institution approved by the Minister, with the agreement of the Minister of Health, for the purposes of section [209](#DLM435639)
 
-“Approved laboratory” means a laboratory approved by the Science Minister, by notice in the *Gazette*, for the purposes of analysing blood specimens taken for the purposes of this Act:
+**Approved laboratory** means a laboratory approved by the Science Minister, by notice in the *Gazette*, for the purposes of analysing blood specimens taken for the purposes of this Act
 
-“Approved vehicle surveillance equipment” means vehicle surveillance equipment of a kind approved by the Minister of Police, by notice in the *Gazette*:
+**approved taxi organisation**
 
-“Assessment Centre” means an establishment for the time being approved as an Assessment Centre for the purposes of this Act by the chief executive of the Ministry of Health:
+**Approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister of Police, by notice in the *Gazette*
 
-“Authority” means the Land Transport Safety Authority of New Zealand continued by section 184:
+**Assessment Centre** means an establishment for the time being approved as an Assessment Centre for the purposes of this Act by the chief executive of the Ministry of Health
 
-“Axle” means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway; and, except as the provisions of this Act or of the rules otherwise provide, the following provisions apply for the purposes of this Act and the regulations and rules:
+**Authority** means Land Transport New Zealand established by section [66](../2003/118-land-transport-management-act-2003.md#DLM227581) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229)
+
+<details><summary>Amendment history</summary>
+
+- Authority: this definition was substituted, as from 1 December 2004, by section [3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) and [(2)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
+
+**Axle** means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway; and, except as the provisions of this Act or of the rules otherwise provide, the following provisions apply for the purposes of this Act and the regulations and rules
 
 - (a) If 2 or more wheels of a motor vehicle are substantially in the same line transversely and some or all of them have separate axles, the axles of all those wheels are to be treated as 1 axle:
-- (b) If the longitudinal centre line of an axle of a motor vehicle is less than 1 metre distant from the longitudinal centre line of another axle, the 2 axles are to be treated as 1 axle (“a dual axle”):
+- (b) If the longitudinal centre line of an axle of a motor vehicle is less than 1 metre distant from the longitudinal centre line of another axle, the 2 axles are to be treated as 1 axle (**a dual axle**):
 - (c) For the purposes of measuring the distance of a dual axle from any other axle, the measurement must be taken from the longitudinal centre line of that 1 of the 2 axles comprising the dual axle which is nearer to the axle from which the distance is to be measured:
 
-“Blood specimen” means a specimen of venous blood taken in accordance with normal medical procedures:
+**Blood specimen** means a specimen of venous blood taken in accordance with normal medical procedures
 
-“Blood specimen collecting kit” means a package having endorsed on it or affixed to it or included in it a label indicating that it is a blood specimen collecting kit and that it has been supplied by or on behalf of a laboratory for the time being approved by the Science Minister, by notice in the *Gazette*, for the purpose of supplying or causing to be supplied blood specimen collecting kits:
+**Blood specimen collecting kit** means a package having endorsed on it or affixed to it or included in it a label indicating that it is a blood specimen collecting kit and that it has been supplied by or on behalf of a laboratory for the time being approved by the Science Minister, by notice in the *Gazette*, for the purpose of supplying or causing to be supplied blood specimen collecting kits
 
-“Blood test” means the taking of a blood specimen for analysis:
+**Blood test** means the taking of a blood specimen for analysis
 
-“Blood test fee” means the blood test fee prescribed by the Minister of Police, by notice in the *Gazette*, under section 67:
+**Blood test fee** means the blood test fee prescribed by the Minister of Police, by notice in the *Gazette*, under section [67](#DLM434825)
 
-“Board” means the board known as Transfund New Zealand established under section 3A of the Transit New Zealand Act 1989:
+**Board**
 
-“Breath screening device” means a device of a kind approved for the purpose of breath screening tests by the Minister of Police, by notice in the *Gazette*:
+<details><summary>Amendment history</summary>
 
-“Breath screening test” means a test carried out by means of a breath screening device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette:*
+- Board: this definition was repealed, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
 
-“Carriage” includes haulage:
+</details>
 
-“Certificate of loading” means a certificate of loading issued under the regulations or the rules:
+**Board** and **Transfund**
 
-“Commissioner” means the Commissioner of Police:
+<details><summary>Amendment history</summary>
 
-“Conclusive evidential breath-testing device” means an evidential breath testing device approved by the Minister of Police, by notice in the *Gazette*, as conclusive without the option of a blood test for the purposes of section 77:
+- Board and Transfund: this definition was inserted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Board and Transfund: this definition was repealed, as from 1 December 2004, by section [3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-“Court” means a District Court:
+</details>
 
-“Dangerous goods” means goods declared by rules made under this Act to be dangerous goods:
+**Breath screening device** means a device of a kind approved for the purpose of breath screening tests by the Minister of Police, by notice in the *Gazette*
 
-“Dangerous goods enforcement officer” means a person appointed by warrant under section 208:
+**Breath screening test** means a test carried out by means of a breath screening device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
 
-“Design”, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and “designed” has a corresponding meaning:
+**Carriage** includes haulage
 
-“Director” means the Director of Land Transport Safety appointed under section 186:
+**certificate of compliance** means a certificate given under section [75A](#DLM434846) by a person authorised by the Science Minister.
 
-“Doctor’s surgery” means a registered medical practitioner’s surgery or any other place where a medical examination or medical care or treatment is carried out or given:
+<details><summary>Amendment history</summary>
 
-“Drink” means alcoholic drink:
+- certificate of compliance: this definition was inserted, as from 29 December 2001, by section [4(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 
-“Driver”, in relation to a vehicle, includes the rider of the motor cycle or moped or bicycle; and “drive” has a corresponding meaning:
+</details>
 
-“Driver licence” means a licence to drive that is issued or has effect under this Act; and includes an endorsement on a driver licence:
+**Certificate of loading** means a certificate of loading issued under the regulations or the rules
 
-“Enforcement authority”, in relation to an infringement offence, means—
+**Commissioner** means the Commissioner of Police
 
-- (a) The New Zealand Police, in the case of an alleged infringement offence detected by a sworn or non-sworn member of the Police:
-- (b) The Authority, in the case of an alleged infringement offence detected by an employee of the Authority:
+**Conclusive evidential breath-testing device**
 
-“Enforcement officer” means—
+<details><summary>Amendment history</summary>
+
+- Conclusive evidential breath-testing device: this definition was repealed, as from 29 December 2001, by section [4(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+
+</details>
+
+**control**
+
+**Court** means a District Court
+
+**cumulative work day**
+
+**cumulative work period**
+
+**Dangerous goods** means goods declared by rules made under this Act to be dangerous goods
+
+**Dangerous goods enforcement officer** means a person appointed by warrant under section [208](#DLM435637)
+
+**Design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
+
+**Director** means the Director of Land Transport appointed under section [186](#DLM435466)
+
+<details><summary>Amendment history</summary>
+
+- Director: this definition was amended, as from 1 December 2004, by section [3(3)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) Land Transport Amendment Act 2004 (2004 No 96) by omitting the word “Safety”. *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
+
+**Doctor's surgery** means a medical practitioner's surgery or any other place where a medical examination or medical care or treatment is carried out or given
+
+<details><summary>Amendment history</summary>
+
+- Doctor's surgery: this definition was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+**Drink** means alcoholic drink
+
+**Driver**, in relation to a vehicle, includes the rider of the motor cycle or moped or bicycle; and **drive** has a corresponding meaning
+
+**Driver licence** means a licence to drive that is issued or has effect under this Act; and includes an endorsement on a driver licence
+
+**enforcement authority**, in relation to an infringement offence, means—
+
+- (a) the New Zealand Police, in any case:
+- (b) the Authority, in the case of an infringement offence for which an infringement notice is issued by an employee of the Authority or on behalf of the Authority:
+- (c) Transit, in the case of an infringement offence—
+  - (i) that relates to the use of a special vehicle lane; and
+  - (ii) for which an infringement notice is issued by an employee of Transit or on behalf of Transit:
+- (d) a local authority, in the case of an infringement offence—
+  - (i) that relates to the use of a special vehicle lane; and
+  - (ii) for which an infringement notice is issued by an employee of the local authority or on behalf of the local authority:
+- (e) a public road controlling authority that is an enforcement authority for the purposes of an Order in Council made under section [46](../2003/118-land-transport-management-act-2003.md#DLM227550) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), in the case of an infringement offence that is a toll offence.
+
+<details><summary>Amendment history</summary>
+
+- Enforcement authority: paragraph (c) of this definition was inserted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Enforcement authority: this definition was substituted, as from 28 June 2006, by section [4(1)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) Land Transport Amendment Act (No 2) 2006 (2006 No 30). *See* sections [2(1)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374382) and [6(1)(a)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374390) of that Act as to the repeal of paras (c) and (d) of this definition on 1 July 2009. Section [6(2)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374390) of that Act provides that the repeal does not affect any proceedings commenced by a local authority or Transit, or any infringement fees collected (or to be collected) by a local authority, before that date.
+
+</details>
+
+**Enforcement officer** means—
 
 - (a) A sworn member of the Police:
 - (b) A non-sworn member of the Police who is authorised for the purpose by the Commissioner:
-- (c) A person who is appointed to that office by warrant under section 208 or who holds that office by virtue of this Act:
+- (c) A person who is appointed to that office by warrant under section [208](#DLM435637) or who holds that office by virtue of this Act:
 
-“Evidence of vehicle inspection”, in relation to a vehicle, means any certificate, label, or document issued under this Act as evidence of the completion of the periodic vehicle inspection requirements in respect of that vehicle:
+**Evidence of vehicle inspection**, in relation to a vehicle, means any certificate, label, or document issued under this Act as evidence of the completion of the periodic vehicle inspection requirements in respect of that vehicle
 
-“Evidential breath test” means a test carried out by means of an evidential breath-testing device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette:*
+**Evidential breath test** means a test carried out by means of an evidential breath-testing device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
 
-“Evidential breath-testing device” means a device of a kind approved for the purpose of evidential breath tests by the Minister of Police, by notice in the *Gazette:*
+**Evidential breath-testing device** means a device of a kind approved for the purpose of evidential breath tests by the Minister of Police, by notice in the *Gazette*
 
-“Financial year”, in relation to the Authority, means the period of 12 months commencing on 1 July and ending with the close of 30 June:
+**Financial year**, in relation to the Authority, means the period of 12 months commencing on 1 July and ending with the close of 30 June
 
-“Fire brigade” includes—
+**Fire brigade** includes—
 
-- (a) A volunteer fire brigade, a defence fire brigade, and an industrial fire brigade (as those terms are defined in section 2 of the Fire Service Act 1975); and
+- (a) A volunteer fire brigade, a defence fire brigade, and an industrial fire brigade (as those terms are defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)); and
 - (b) An airport fire brigade; and
 - (c) The employed firefighters or other members of any fire brigade referred to in this definition:
 
-“Former enactment” means a provision of the Transport Act 1962, or of Part II of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or of the Land Transport Act 1993, repealed by this Act:
+**Former enactment** means a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), or of Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), or of the Land Transport Act 1993, repealed by this Act
 
-“Goods” means all kinds of movable personal property; and includes articles sent by post, and animals:
+**Goods** means all kinds of movable personal property; and includes articles sent by post, and animals
 
-“Goods service”, “goods service licence”, and “goods service vehicle” have the same meanings as they have in section 2 of the Transport Services Licensing Act 1989:
+**Goods service**, **goods service licence**, and **goods service vehicle** have the same meanings as they have in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
-“Gross laden weight”, in relation to a motor vehicle, means—
+**goods service**
+
+**goods service licence**
+
+**goods service vehicle**
+
+**Gross laden weight**, in relation to a motor vehicle, means—
 
 - (a) The greatest of the following weights:
   - (i) A weight specified (subsequent to the latest modification specified, if any) as the gross laden weight of the vehicle by the manufacturer of the vehicle:
@@ -155,156 +240,360 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (b) If evidence is adduced in respect of any but not all of the 3 weights referred to in paragraph (a), the greater of the weights, or (as the case may be) the only weight, in respect of which evidence is adduced:
 - (c) If evidence is not adduced in respect of any of the weights referred to in paragraph (a), the total of the unladen weight of the vehicle and the weight of the maximum load that the vehicle may safely carry:
 
-“Gross weight”, in relation to a vehicle or combination of vehicles, means the weight of the vehicle or of the vehicles comprising the combination, together with the load that the vehicle or (as the case may be) the vehicles are for the time being carrying, including equipment and accessories; and, for the purposes of this Act and of the regulations and the rules, and without limiting the methods by which the gross weight of a vehicle may be determined, the gross weight of a vehicle may be determined by adding the weight on its axles or groups of axles:
+**Gross weight**, in relation to a vehicle or combination of vehicles, means the weight of the vehicle or of the vehicles comprising the combination, together with the load that the vehicle or (as the case may be) the vehicles are for the time being carrying, including equipment and accessories; and, for the purposes of this Act and of the regulations and the rules, and without limiting the methods by which the gross weight of a vehicle may be determined, the gross weight of a vehicle may be determined by adding the weight on its axles or groups of axles
 
-“Heavy motor vehicle” means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) having a gross laden weight exceeding 3500 kg:
+**Heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) having a gross laden weight exceeding 3500 kg
 
-“Hospital” means a licensed hospital as defined in section 2 of the Hospitals Act 1957:
+**Hospital** means a licensed hospital as defined in section 2 of the Hospitals Act 1957
 
-“Image”, in relation to approved vehicle surveillance equipment, includes a photograph, an electronic form of information storage, and the display and transmission of any pictorial or digital information:
+**Image**, in relation to approved vehicle surveillance equipment, includes a photograph, an electronic form of information storage, and the display and transmission of any pictorial or digital information
 
-“Infringement offence” means—
+**Infringement offence** means—
 
 - (a) A moving vehicle offence:
 - (b) An overloading offence:
-- (c) An infringement offence specified in the Second Schedule of the Transport Act 1962:
+- (ba) *\[Not-in-force\]*
+- (c) An infringement offence specified in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md):
+- (ca) a toll offence:
 - (d) Any other offence against this Act or any other enactment that is specified as an infringement offence against this Act (other than an offence that carries a penalty of imprisonment or mandatory disqualification from holding or obtaining a driver licence):
 
-“Invalid carriage”—
+<details><summary>Amendment history</summary>
 
-- (a) Means a vehicle drawn or propelled by mechanical power and specially designed and constructed, and not merely adapted, for the use of persons suffering from a physical defect or disability and, except when being used for the purposes of servicing or repair, used exclusively by such persons; and
-- (b) Includes a vehicle used exclusively by a person suffering from a physical defect or disability which has been declared by the Director to be an invalid carriage:
+- Infringement offence: paragraph (ca) of this definition was inserted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
 
-“Land transport” means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries:
+</details>
 
-“Land transport documents” means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the Transport Act 1962, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Transit New Zealand Act 1989, the Transport Services Licensing Act 1989, or this Act:
+**Invalid carriage**
 
-“Land Transport Register” includes—
+<details><summary>Amendment history</summary>
 
-- (a) Registers kept under this Act or the Transport Services Licensing Act 1989; and
+- Invalid carriage: this definition was repealed, as from 22 June 2005, by section [4(2)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+**Land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
+
+**Land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), or this Act
+
+**Land Transport Register** includes—
+
+- (a) Registers kept under this Act, the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), or the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); and
 - (b) Other information and records relating to vehicle and operator licensing kept by the Authority:
 
-“Licensed” means,—
+<details><summary>Amendment history</summary>
+
+- Land Transport Register: this definition was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “, the Railways Act 2005,” after the words “this Act”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
+
+**large passenger service vehicle**
+
+**Licensed** means,—
 
 - (a) In relation to a driver,—
   - (i) Licensed by or under this Act to drive vehicles of a specified class or classes; or
   - (ii) Licensed for a specified purpose or to carry out a specified activity, including an authority conferred by an endorsement on a driver licence:
-- (b) In relation to a vehicle, licensed under Part I of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+- (b) In relation to a vehicle, licensed under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md):
 
-“Light rental service vehicle” means a rental service vehicle having a gross laden weight of not more than 3500 kg:
+**light rail vehicle** has the same meaning as in section [4(1)](../2005/37-railways-act-2005.md#DLM341575) of the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567)
 
-“Load”—
+<details><summary>Amendment history</summary>
+
+- light rail vehicle: this definition was inserted, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
+
+**Light rental service vehicle** means a rental service vehicle having a gross laden weight of not more than 3500 kg
+
+**Load**—
 
 - (a) Includes part of a load; and
 - (b) Includes covers, ropes, ties, blocks, tackles, barrows, or other equipment or object used in the securing or containing of loads on vehicles or the loading or unloading of vehicles, whether or not any other load is on the vehicle; but
 - (c) Does not include animal wastes discharged from animals being carried on a vehicle at the time:
 
-“Local authority” means any regional council or territorial authority within the meaning of the Local Government Act 1974:
+**local authority** means any regional council or territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-“Logbook” means a logbook that is in a form, or of a type, approved under the Transport Act 1962 or under rules made under this Act:
+<details><summary>Amendment history</summary>
 
-“Mass”, in relation to a vehicle, means the quantity of material contained in or on that vehicle that, when subjected to acceleration due to gravity, will exert downwards on a level surface a force that can be measured as the weight of the vehicle:
+- Local authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
-“Medical officer” means—
+</details>
 
-- (a) A person acting in a hospital and who, in the normal course of the person’s duties, takes blood specimens; or
-- (b) A nurse registered under the Nurses Act 1977; or
-- (c) A medical laboratory technologist registered under the Medical Auxiliaries Act 1966 or regulations made under that Act:
+**Logbook** means a logbook that is in a form, or of a type, approved under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or under rules made under this Act
 
-“Member” means a person appointed under section 184 of this Act as a member of the Authority:
+**Mass**, in relation to a vehicle, means the quantity of material contained in or on that vehicle that, when subjected to acceleration due to gravity, will exert downwards on a level surface a force that can be measured as the weight of the vehicle
 
-“Minister” means, subject to any enactment, the Minister who, under authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+**medical officer** means—
 
-“Minister of Police” means, subject to any enactment, the Minister who, under authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the Police:
+- (a) a person acting in a hospital and who, in the normal course of the person's duties, takes blood specimens; or
+- (b) a nurse; or
+- (c) a medical laboratory technologist
 
-“Ministry” means, subject to any enactment, the Ministry that is, with the approval of the Prime Minister, for the time being responsible for the administration of this Act:
+<details><summary>Amendment history</summary>
 
-“Motor vehicle”—
+- medical officer: this definition was substituted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+**medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Laboratory Science Board continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of medical laboratory science
+
+<details><summary>Amendment history</summary>
+
+- medical laboratory technologist: this definition was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of medicine
+
+<details><summary>Amendment history</summary>
+
+- medical practitioner: this definition was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of medicine
+
+<details><summary>Amendment history</summary>
+
+- medical practitioner: this definition was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+**Member** means a person appointed as a member of the Authority
+
+<details><summary>Amendment history</summary>
+
+- Member: this definition was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “under section 184 of this Act”.
+
+</details>
+
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or the relevant Part or provision of this Act
+
+<details><summary>Amendment history</summary>
+
+- Minister: this definition was substituted, as from 1 December 2004, by section [3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) and [(2)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
+
+**Minister of Police** means, subject to any enactment, the Minister who, under authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the Police
+
+**Ministry** means, subject to any enactment, the Ministry that is, with the approval of the Prime Minister, for the time being responsible for the administration of this Act
+
+**mobility device** means—
+
+- (a) a vehicle that—
+  - (i) is designed and constructed (not merely adapted) for use by persons who require mobility assistance due to a physical or neurological impairment; and
+  - (ii) is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
+- (b) a vehicle that the Director has declared under section [168A(1)](#DLM435415) to be a mobility device
+
+<details><summary>Amendment history</summary>
+
+- mobility device: this definition was inserted, as from 22 June 2005, by section [4(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+**Motor vehicle**—
 
 - (a) Means a vehicle drawn or propelled by mechanical power; and
 - (b) Includes a trailer; but
 - (c) Does not include—
   - (i) A vehicle running on rails; or
-  - (ii) An invalid carriage; or
+  - (ii) *\[Repealed\]*
   - (iii) A trailer (other than a trailer designed solely for the carriage of goods) that is designed and used exclusively as part of the armament of the New Zealand Defence Force; or
   - (iv) A trailer running on 1 wheel and designed exclusively as a speed measuring device or for testing the wear of vehicle tyres; or
   - (v) A vehicle designed for amusement purposes and used exclusively within a place of recreation, amusement, or entertainment to which the public does not have access with motor vehicles; or
-  - (vi) A pedestrian-controlled machine:
+  - (vi) A pedestrian-controlled machine; or
+  - (vii) a vehicle that the Director has declared under section [168A](#DLM435415) is not a motor vehicle; or
+  - (viii) a mobility device
 
-“Moving vehicle offence” means an offence detected by approved vehicle surveillance equipment that is—
+<details><summary>Amendment history</summary>
+
+- Motor vehicle: paragraph (c)(ii) of this definition was repealed, as from 22 June 2005, by section [4(9)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Motor vehicle: paragraph (c)(vi) of this definition was amended, as from 22 June 2005, by section [4(10)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) Land Transport Amendment Act 2005 (2005 No 77) by adding the word “; or”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Motor vehicle: paragraphs (c)(vii) and (viii) of this definition were inserted, as from 22 June 2005, by section [4(10)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+**Moving vehicle offence** means an offence detected by approved vehicle surveillance equipment that is—
 
 - (a) A speeding offence; or
 - (b) An offence in respect of the failure to comply with the directions given by a traffic signal; or
-- (c) Any offence against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or against the Transport Act 1962 or any regulations or bylaws made under that Act, that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this definition:
+- (c) Any offence against regulations made under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), or against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or any regulations or bylaws made under that Act, that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this definition; or
+- (d) a toll offence:
 
-“National land transport strategy” or “strategy” means a national land transport strategy completed by the Minister under section 170 of this Act, as from time to time amended under section 173 of this Act:
+<details><summary>Amendment history</summary>
 
-“Novice driver” has the meaning specified by the rules:
+- Moving vehicle offence: paragraph (c) of this definition was amended, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118) by inserting the expression “; or”. *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Moving vehicle offence: paragraph (d) of this definition was inserted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
 
-“Offence against this Act” includes an offence against or prescribed by the regulations:
+</details>
 
-“Operate”, in relation to a vehicle, means to drive or use the vehicle on a road, or to cause or permit the vehicle to be on a road or to be driven on a road, whether or not the person is present with the vehicle; and “operator” has a corresponding meaning:
+**National land transport strategy** or **strategy** means a national land transport strategy completed by the Minister under section [170](#DLM435424) of this Act, as from time to time amended under section [173](#DLM435428) of this Act
 
-“Outputs” means the goods and services that are produced by the Authority:
+**Novice driver** has the meaning specified by the rules
 
-“Overloading offence” means an offence against any enactment that is specified as an overloading offence by the regulations:
+**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
-“Owner”, in relation to a motor vehicle, means the person lawfully entitled to possession of the vehicle, except where—
+<details><summary>Amendment history</summary>
+
+- nurse: this definition was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+**Offence against this Act** includes an offence against or prescribed by the regulations
+
+**Operate**, in relation to a vehicle, means to drive or use the vehicle on a road, or to cause or permit the vehicle to be on a road or to be driven on a road, whether or not the person is present with the vehicle; and **operator** has a corresponding meaning
+
+**optometrist** means a health practitioner who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of optometry.
+
+<details><summary>Amendment history</summary>
+
+- optometrist: this definition was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+**organised criminal activity**
+
+**Outputs** means the goods and services that are produced by the Authority
+
+**Overloading offence** means an offence against any enactment that is specified as an overloading offence by the regulations
+
+**Owner**, in relation to a motor vehicle, means the person lawfully entitled to possession of the vehicle, except where—
 
 - (a) The motor vehicle is subject to a bailment that is for a period not exceeding 28 days; or
 - (b) The motor vehicle is let on hire pursuant to the terms of a rental-service licence,—
 
-in which case “owner” means the person who, but for the bailment or letting on hire, would be lawfully entitled to possession of the motor vehicle; and “owned” and “ownership” have corresponding meanings:
+in which case **owner** means the person who, but for the bailment or letting on hire, would be lawfully entitled to possession of the motor vehicle; and **owned** and **ownership** have corresponding meanings
 
-“Participant”, in relation to the land transport system, means a person who does anything for which a land transport document is required:
+**Participant**, in relation to the land transport system, means a person who does anything for which a land transport document is required
 
-“Passenger service”, “passenger service licence”, and “passenger service vehicle” have the same meanings as in section 2(1) of the Transport Services Licensing Act 1989:
+**Passenger service**, **passenger service licence**, and **passenger service vehicle** have the same meanings as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
-“Passive breath-testing device” means a passive breath-testing device of a kind approved by the Minister of Police, by notice in the *Gazette*:
+**passenger service**
 
-“Performance agreement” means a performance agreement approved or agreed to or determined or amended under sections 192 to 194:
+**passenger service licence**
 
-“Positive evidential breath test” means an evidential breath test that indicates that the proportion of alcohol in the breath of the person who underwent the test,—
+**passenger service vehicle**
+
+**Passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice in the *Gazette*
+
+**Performance agreement**
+
+<details><summary>Amendment history</summary>
+
+- Performance agreement: this definition was repealed, as from 1 December 2004, by section [3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
+
+**Positive evidential breath test** means an evidential breath test that indicates that the proportion of alcohol in the breath of the person who underwent the test,—
 
 - (a) In any case, exceeds 400 micrograms of alcohol per litre of breath; or
 - (b) In the case of a person who is apparently younger than 20, exceeds 150 micrograms of alcohol per litre of breath;—
 
-and “positive”, in relation to an evidential breath test, has a corresponding meaning:
+and **positive**, in relation to an evidential breath test, has a corresponding meaning
 
-“Premises”, in sections 130 and 131, includes a vehicle, carriage, box, or receptacle; but does not include a dwelling or Maori reservation constituted by or under the Maori Affairs Act 1953 or Part XVII of Te Ture Whenua Maori Act 1993:
+**Premises**, in sections [130](#DLM435134) and [131](#DLM435139), includes a vehicle, rail vehicle, carriage, box, or receptacle; but does not include a dwelling or Maori reservation constituted by or under the Maori Affairs Act 1953 or Part [17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)
 
-“Prescribed” means,—
+<details><summary>Amendment history</summary>
+
+- Premises: this definition was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “rail vehicle,” after the word “vehicle,”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
+
+**Prescribed** means,—
 
 - (a) In relation to a matter under this Act, prescribed by this Act or by regulations, rules, or notice made under this Act:
 - (b) In relation to a matter prescribed under any other enactment, prescribed in accordance with that enactment:
 
-“Private analyst” means a person qualified by academic or technical training in chemical or biochemical analysis; and includes a body corporate or organisation that employs such a person:
+**Private analyst** means a person qualified by academic or technical training in chemical or biochemical analysis; and includes a body corporate or organisation that employs such a person
 
-“Proceedings”, in relation to an infringement offence, means proceedings under the Summary Proceedings Act 1957; and includes the issue of an infringement notice under section 139:
+**Proceedings**, in relation to an infringement offence, means proceedings under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and includes the issue of an infringement notice under section [139](#DLM435155)
 
-“Rail service operator” has the same meaning as it has in section 2(1) of the Transport Services Licensing Act 1989:
+**rail operator** has the same meaning as in section [4(1)](../2005/37-railways-act-2005.md#DLM341575) of the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567)
 
-“Rail service vehicle” has the same meaning as it has in section 2(1) of the Transport Services Licensing Act 1989:
+<details><summary>Amendment history</summary>
 
-“Regional council” means a regional council within the meaning of the Local Government Act 1974:
+- rail operator: this definition was inserted, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
 
-“Regional land transport strategy” means a regional land transport strategy prepared under section 175:
+</details>
 
-“Register of Motor Vehicles” means a register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+**rail participant** has the same meaning as in section [4(1)](../2005/37-railways-act-2005.md#DLM341575) of the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567)
 
-“Registered”, in relation to a vehicle, means registered under the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+<details><summary>Amendment history</summary>
 
-“Registered medical practitioner” means a person registered as a medical practitioner under the Medical Practitioners Act 1995:
+- rail participant: this definition was inserted, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
 
-“Registered optometrist” has the same meaning as it has in section 2(1) of the Optometrists and Dispensing Opticians Act 1976:
+</details>
 
-“The regulations” means regulations made under this Act and the regulations referred to in section 218:
+**Rail service operator**
 
-“Rental service” and “rental service vehicle” have the same meanings as they have in section 2(1) of the Transport Services Licensing Act 1989:
+<details><summary>Amendment history</summary>
 
-“Responsible clinician” has the same meaning as it has in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
+- Rail service operator: this definition was repealed, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
 
-“Road” includes—
+</details>
+
+**Rail service vehicle**
+
+<details><summary>Amendment history</summary>
+
+- Rail service vehicle: this definition was repealed, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
+
+**rail vehicle** has the same meaning as in section [4(1)](../2005/37-railways-act-2005.md#DLM341575) of the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567)
+
+<details><summary>Amendment history</summary>
+
+- rail vehicle: this definition was inserted, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
+
+**regional council** means a regional council within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+
+<details><summary>Amendment history</summary>
+
+- Regional council: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
+
+**Regional land transport strategy** means a regional land transport strategy prepared under section [175](#DLM435433)
+
+**Register of Motor Vehicles** means a register kept under section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+**Registered**, in relation to a vehicle, means registered under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+**Registered medical practitioner**
+
+<details><summary>Amendment history</summary>
+
+- Registered medical practitioner: this definition was repealed, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+**Registered optometrist**
+
+<details><summary>Amendment history</summary>
+
+- Registered optometrist: this definition was repealed, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+**The regulations** means regulations made under this Act and the regulations referred to in section [218](#DLM435661)
+
+**Rental service** and **rental service vehicle** have the same meanings as they have in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+**rental service**
+
+**rental service licence**
+
+**rental service vehicle**
+
+**Responsible clinician** has the same meaning as it has in section [2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
+
+**rest time**
+
+**Road** includes—
 
 - (a) A street; and
 - (b) A motorway; and
@@ -313,44 +602,138 @@ and “positive”, in relation to an evidential breath test, has a correspondin
 - (e) All bridges, culverts, ferries, and fords forming part of a road or street or motorway, or a place referred to in paragraph (d):
 - (f) All sites at which vehicles may be weighed for the purposes of this Act or any other enactment:
 
-“Road controlling authority”, in relation to a road,—
+**Road controlling authority**, in relation to a road,—
 
 - (a) Means the authority, body, or person having control of the road; and
 - (b) Includes a person acting under and within the terms of a delegation or authorisation given by the controlling authority:
 
-“The rules” means the ordinary rules and emergency rules made under this Act and the rules referred to in section 220:
+**The rules** means the ordinary rules and emergency rules made under this Act and the rules referred to in section [220](#DLM435664)
 
-“Science Minister” means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Foundation for Research, Science, and Technology Act 1990:
+**Science Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Foundation for Research, Science, and Technology Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md)
 
-“Secretary” means the chief executive of the Ministry:
+**Secretary** means the chief executive of the Ministry
 
-“Service charter” means a service charter prepared and made available to the public under section 195:
+**service**
 
-“Site”, in section 147, means a site where a dynamic axle weigher is used:
+**Service charter**
 
-“Speed limit” means a speed limit set by or under the Transport Act 1962 or the rules:
+<details><summary>Amendment history</summary>
 
-“Speeding offence” means an offence which consists solely of exceeding a speed limit:
+- Service charter: this definition was repealed, as from 1 December 2004, by section [3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-“Storage provider” means a person who stores vehicles impounded under this Act:
+</details>
 
-“Territorial authority” means a territorial authority within the meaning of the Local Government Act 1974:
+**Site**, in section [147](#DLM435170), means a site where a dynamic axle weigher is used
 
-“Traffic control device” includes any—
+**small passenger service vehicle**
+
+**special vehicle lane** has the meaning given to it in clause 1.6 of the [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187).
+
+<details><summary>Amendment history</summary>
+
+- special vehicle lane: this definition was inserted, as from 28 June 2006, by section [4(2)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) Land Transport Amendment Act (No 2) 2006 (2006 No 30).
+
+</details>
+
+**Speed limit** means a speed limit set by or under this Act, the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), or the rules
+
+<details><summary>Amendment history</summary>
+
+- Speed limit: this definition was amended, as from 19 December 2001, by section [4(3)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words “this Act, the Transport Act 1962, the Local Government Act 1974, the Transit New Zealand Act 1989, or the rules” for the words “the Transport Act 1962 or the rules”.
+
+</details>
+
+**Speeding offence** means an offence which consists solely of exceeding a speed limit
+
+**Storage provider** means a person who stores vehicles impounded under this Act
+
+**taxi**
+
+**taxi service**
+
+**territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+
+<details><summary>Amendment history</summary>
+
+- Territorial authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
+
+**toll** has the same meaning as in section [5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229)
+
+<details><summary>Amendment history</summary>
+
+- toll: this definition was inserted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+
+</details>
+
+**toll offence** means an offence against section [54(1)](../2003/118-land-transport-management-act-2003.md#DLM227560) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+
+<details><summary>Amendment history</summary>
+
+- toll offence: this definition was inserted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+
+</details>
+
+**traction engine** means a vehicle that—
+
+- (a) is propelled by steam power; and
+- (b) is not a rail service vehicle within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); and
+- (c) is not designed for the carriage of goods or persons other than the driver and, if appropriate, other persons involved in its operation
+
+<details><summary>Amendment history</summary>
+
+- traction engine: this definition was inserted, as from 22 June 2005, by section [4(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+**Traffic control device** includes any—
 
 - (a) Sign, signal, or notice; or
 - (b) Traffic calming device; or
 - (c) Marking or road surface treatment—
 
-used on a road for the purpose of traffic control:
+used on a road for the purpose of traffic control
 
-“Transit New Zealand” means the authority known as Transit New Zealand established under the Transit New Zealand Act 1989:
+**Transit New Zealand**
 
-“Transport service”, “transport service licence”, and “transport service vehicle” have the same meanings as they have in section 2(1) of the Transport Services Licensing Act 1989:
+<details><summary>Amendment history</summary>
 
-“Unladen weight”, in relation to a vehicle, means the weight of the vehicle together with the fuel in its fuel system (if any) and the equipment and accessories on it that are necessary for its operation for the purpose for which it was designed:
+- Transit New Zealand: this definition was repealed, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
 
-“Vehicle”—
+</details>
+
+**Transit** and **Transit New Zealand** mean the body corporate called Transit that is continued by section [75](../2003/118-land-transport-management-act-2003.md#DLM228007) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+
+<details><summary>Amendment history</summary>
+
+- Transit and Transit New Zealand: this definition was inserted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+
+</details>
+
+**Transport service**, **transport service licence**, and **transport service vehicle** have the same meanings as they have in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+**transport service**
+
+**transport service driver**
+
+**transport service licence**
+
+**transport service operator**
+
+**transport service vehicle**
+
+**Unladen weight**, in relation to a vehicle, means the weight of the vehicle together with the fuel in its fuel system (if any) and the equipment and accessories on it that are necessary for its operation for the purpose for which it was designed
+
+**unlicensed**, in relation to a driver, includes holding an expired licence
+
+<details><summary>Amendment history</summary>
+
+- unlicensed: this definition was inserted, as from 22 June 2005, by section [4(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+**Vehicle**—
 
 - (a) Means a contrivance equipped with wheels, tracks, or revolving runners on which it moves or is moved; and
 - (b) Includes a hovercraft, a skateboard, in-line skates, and roller skates; but
@@ -358,21 +741,40 @@ used on a road for the purpose of traffic control:
   - (i) A perambulator or pushchair:
   - (ii) A shopping or sporting trundler not propelled by mechanical power:
   - (iii) A wheelbarrow or hand-trolley:
-  - (iv) A child’s toy, including a tricycle and a bicycle, provided, in either case, no road wheel (including a tyre) has a diameter exceeding 355 mm:
+  - (iv) *\[Repealed\]*
   - (v) A pedestrian-controlled lawnmower:
   - (vi) A pedestrian-controlled agricultural machine not propelled by mechanical power:
   - (vii) An article of furniture:
-  - (viii) An invalid wheel-chair not propelled by mechanical power:
+  - (viii) a wheelchair not propelled by mechanical power:
   - (ix) Any other contrivance specified by the rules not to be a vehicle for the purposes of this definition:
+  - (x) any rail vehicle:
 
-“Vehicle recovery service”, “vehicle recovery service licence”, and “vehicle recovery service vehicle” have the same meanings as they have in section 2(1) of the Transport Services Licensing Act 1989:
+<details><summary>Amendment history</summary>
 
-“Weight”,—
+- Vehicle: paragraph (c)(iv) of this definition was repealed, as from 22 June 2005, by section [4(11)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Vehicle: paragraph (viii) of this definition was amended, as from 22 June 2005, by section [4(12)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) Land Transport Amendment Act 2005 (2005 No 77) by substituting “a” for “An invalid”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Vehicle: paragraph (c)(x) of this definition was inserted, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
+
+**Vehicle recovery service**, **vehicle recovery service licence**, and **vehicle recovery service vehicle** have the same meanings as they have in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+**vehicle recovery service**
+
+**vehicle recovery service licence**
+
+**vehicle recovery service vehicle**
+
+**Weight**,—
 
 - (a) In relation to a wheel, an axle, a group of axles, or a vehicle, means the weight, or, as the case may be, the sum of the weights, recorded or displayed on a weighing device of a type approved for the purpose by the Minister of Police, by notice in the *Gazette*, and used in a manner prescribed by the Minister of Police, by notice in the *Gazette*:
 - (b) In relation to the load on a vehicle, means the gross weight of the vehicle less its unladen weight.
 
-(2) A notice given by any Minister in the *Gazette* for any purpose specified in subsection (1), and a corresponding notice given under any former enactment and continued in force by this Act, is a regulation for the purposes of the Acts and Regulations Publication Act 1989 and may be amended from time to time, or revoked, by the responsible Minister in the same manner.
+**work time**
+
+(1A) *\[Not-in-force\]*
+
+(2) A notice given by any Minister in the *Gazette* for any purpose specified in subsection [(1)](#DLM433619) or in section [75A(5)](#DLM434846), and a corresponding notice given under any former enactment and continued in force by this Act, is a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and may be amended from time to time, or revoked, by the responsible Minister in the same manner.
 
 (3) A notice under subsection (1) that is given by the Minister of Police in the *Gazette* for the purposes of approving a kind of device or a test may—
 
@@ -388,7 +790,13 @@ used on a road for the purpose of traffic control:
   - (ii) Is associated with the device or is intended by the manufacturer of the device to be associated with the device; and
   - (iii) Is issued by or on behalf of the manufacturer.
 
-1962, No. 135, ss. 2, 57a
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [57A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 29 December 2001, by section [4(4)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by inserting, after the words “for any purpose specified in subsection (1)”, the words “or in section 75A(5)”.
+
+</details>
 
 <a id="DLM434504"></a>
 
@@ -398,9 +806,9 @@ This Act binds the Crown.
 
 <a id="DLM434505"></a>
 
-## Part 2 Primary Responsibilities of Participants in Land Transport System
+## Part 2 Primary responsibilities of participants in land transport system
 
-### General Responsibilities
+### General responsibilities
 
 <a id="DLM434507"></a>
 
@@ -410,9 +818,9 @@ This Act binds the Crown.
 
 (2) A participant must comply with this Act, the relevant regulations and rules, and the conditions attached to the relevant land transport documents.
 
-(3) A participant must ensure that the activities or functions for which the land transport document has been granted are carried out by the participant, and by all persons for whom the participant is responsible, safely and in accordance with the relevant prescribed safety standards and practices.
+(3) A participant, other than a rail participant, must ensure that the activities or functions for which the land transport document has been granted are carried out by the participant, and by all persons for whom the participant is responsible, safely and in accordance with the relevant prescribed safety standards and practices.
 
-(4) A person who applies for a land transport document that authorises the provision of a service within the land transport system must, if so required by the rules, satisfy the Director that the person is a fit and proper person; and the Director must determine whether a person is a fit and proper person for the purposes of this subsection in accordance with the provisions of section 24 of the Transport Services Licensing Act 1989, which applies with any necessary modifications.
+(4) A person who applies for a land transport document that authorises the provision of a service within the land transport system must, if so required by the rules, satisfy the Director that the person is a fit and proper person; and the Director must determine whether a person is a fit and proper person for the purposes of this subsection in accordance with the provisions of section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), which applies with any necessary modifications.
 
 (5) A participant who holds a land transport document that authorises the provision of a service within the land transport system—
 
@@ -420,7 +828,13 @@ This Act binds the Crown.
 - (b) Must provide training and supervision to all employees of the participant who are engaged in doing anything to which the document relates, so as to maintain compliance with the relevant prescribed safety standards and the conditions attached to the document and to promote safety; and
 - (c) Must provide sufficient resources to ensure compliance with the relevant prescribed safety standards and the conditions attached to the document.
 
-1990, No. 98, s. 12
+[1990 No 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) s [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “, other than a rail participant,” after the words “A participant”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM434509"></a>
 
@@ -429,16 +843,16 @@ This Act binds the Crown.
 (1) A person may not drive a motor vehicle on a road—
 
 - (a) Without an appropriate current driver licence; or
-- (b) In contravention of the conditions of the person’s driver licence; or
-- (c) If the person is disqualified from holding or obtaining a driver licence, or the person’s driver licence is suspended or has been revoked, or the driving is contrary to a limited licence.
+- (b) In contravention of the conditions of the person's driver licence; or
+- (c) If the person is disqualified from holding or obtaining a driver licence, or the person's driver licence is suspended or has been revoked, or the driving is contrary to a limited licence.
 
 (2) A person may not hold or apply for a driver licence while he or she is disqualified under this Act or any other Act from holding or obtaining a driver licence.
 
-(3) While a person’s driver licence is suspended under this Act or any other Act, the person may not hold or obtain a driver licence.
+(3) While a person's driver licence is suspended under this Act or any other Act, the person may not hold or obtain a driver licence.
 
 (4) A person driving a motor vehicle must produce without delay his or her driver licence for inspection whenever required to do so by an enforcement officer.
 
-(5) Nothing in subsection (1) or subsection (4) applies if the person driving—
+(5) Nothing in subsection [(1)](#DLM434509) or subsection [(4)](#DLM434509) applies if the person driving—
 
 - (a) Is driving an ambulance in an emergency, and—
   - (i) The emergency requires the licensed driver to perform other duties and it is impracticable for him or her to drive the ambulance, or the licensed driver is injured or otherwise unable to drive; and
@@ -449,7 +863,7 @@ This Act binds the Crown.
   - (ii) The driving is necessary in the interests of safety or public order; and
   - (iii) An appropriately licensed person is not readily available.
 
-1986, No. 6, s. 37(1), (1a), (2)
+[1986 No 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) s [37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <a id="DLM434510"></a>
 
@@ -463,35 +877,52 @@ This Act binds the Crown.
 
 (4) Evidence of vehicle inspection must be displayed on the vehicle to which it applies.
 
-1986, No. 6, s. 5
+[1986 No 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) s [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <a id="DLM434511"></a>
 
 #### 7 Drivers not to be reckless or dangerous
 
-(1) A person may not operate a motor vehicle recklessly on a road.
+(1) A person may not drive a motor vehicle, or cause a motor vehicle to be driven, recklessly.
 
-(2) A person may not drive a motor vehicle on a road, or cause a motor vehicle to be driven on a road, at a speed or in a manner which, having regard to all the circumstances, is or might be dangerous to the public or to a person.
+(2) A person may not drive a motor vehicle, or cause a motor vehicle to be driven, at a speed or in a manner which, having regard to all the circumstances, is or might be dangerous to the public or to a person.
 
-1962, No. 135, s. 57
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 22 June 2005, by section [6(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352364) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (2) was amended, as from 22 June 2005, by section [6(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352364) Land Transport Amendment Act 2005 (2005 No 77) by omitting the words “on a road” in both places where they occur. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434514"></a>
 
 #### 8 Drivers not to be careless or inconsiderate
 
-A person may not operate a vehicle on a road carelessly or without reasonable consideration for other persons using the road.
+A person may not drive a vehicle, or cause a vehicle to be driven, carelessly or without reasonable consideration for other persons
 
-1962, No. 135, s. 60
+<details><summary>Amendment history</summary>
+
+- Section 8 was substituted, as from 22 June 2005, by section [7](../2005/77-land-transport-amendment-act-2005.md#DLM352365) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434516"></a>
 
 #### 9 Loads transported by vehicles to be secured
 
-A person operating a motor vehicle on a road must ensure that any load carried in or on the vehicle, or in or on a vehicle being towed by the vehicle driven by the operator, is secured and contained in such a manner that it cannot fall or escape from the vehicle.
+A person operating a motor vehicle on a road, and any person loading that vehicle, must ensure that any load carried in or on the vehicle, or in or on a vehicle being towed by the vehicle driven by the operator, is secured and contained in such a manner that it cannot fall or escape from the vehicle.
 
-1962, No. 135, s. 70(1)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Responsibilities of Road Users under Ordinary and Emergency Rules
+<details><summary>Amendment history</summary>
+
+- Section 9 was amended, as from 22 June 2005, by section [8](../2005/77-land-transport-amendment-act-2005.md#DLM352367) Land Transport Amendment Act 2005 (2005 No 77) by inserting the words “, and any person loading that vehicle,” after the words “on a road”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+### Responsibilities of road users under ordinary and emergency rules
 
 <a id="DLM434519"></a>
 
@@ -499,54 +930,73 @@ A person operating a motor vehicle on a road must ensure that any load carried i
 
 A person must comply with the rules.
 
-### Responsibilities Concerning Use of Alcohol or Drugs
+### Responsibilities concerning use of alcohol or drugs
 
 <a id="DLM434521"></a>
 
 #### 11 Drivers not to exceed specified alcohol limits
 
-A person may not drive or attempt to drive a motor vehicle on a road while—
+A person may not drive or attempt to drive a motor vehicle while—
 
-- (a) The proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, exceeds 400 micrograms of alcohol per litre of breath; or
-- (b) The proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or section 73, exceeds 80 milligrams of alcohol per 100 millilitres of blood; or
+- (a) The proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under section [69](#DLM434828), exceeds 400 micrograms of alcohol per litre of breath; or
+- (b) The proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section [72](#DLM434833) or section [73](#DLM434836), exceeds 80 milligrams of alcohol per 100 millilitres of blood; or
 - (c) If the person is younger than 20,—
-  - (i) The proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, exceeds 150 micrograms of alcohol per litre of breath; or
-  - (ii) The proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 7 2 or section 73, exceeds 30 milligrams of alcohol per 100 millilitres of blood.
+  - (i) The proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under section [69](#DLM434828), exceeds 150 micrograms of alcohol per litre of breath; or
+  - (ii) The proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section [72](#DLM434833) or section [73](#DLM434836), exceeds 30 milligrams of alcohol per 100 millilitres of blood.
 
-1962, No. 135, ss. 55(2)(b), (c), 58(1)(a), (c), (f), (g)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [55(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 11 was amended, as from 22 June 2005, by section [9](../2005/77-land-transport-amendment-act-2005.md#DLM352368) Land Transport Amendment Act 2005 (2005 No 77) by omitting the words “on a road”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434523"></a>
 
 #### 12 Persons not to drive while under influence of alcohol or drugs
 
-A person may not drive or attempt to drive a motor vehicle on a road while under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle.
+A person may not drive or attempt to drive a motor vehicle while under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle.
 
-1962, No. 135, s. 58(1)(e); 1988, No. 170, s. 7
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [58(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); 1988 No 170 s 7
 
-### Responsibilities of Drivers and Other Road Users Concerning Enforcement Officers
+<details><summary>Amendment history</summary>
+
+- Section 12 was amended, as from 22 June 2005, by section [10](../2005/77-land-transport-amendment-act-2005.md#DLM352369) Land Transport Amendment Act 2005 (2005 No 77) by omitting the words “on a road”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+### Responsibilities of drivers and other road users concerning enforcement officers
 
 <a id="DLM434526"></a>
 
 #### 13 Drivers and other road users to comply with directions of enforcement officers, etc
 
-(1) A person must comply with sections 68, 69, 70, 72, and 73 (which relate to the administration of breath screening tests, evidential breath tests, and blood tests).
+(1) A person must comply with sections [68](#DLM434827), [69](#DLM434828), [70](#DLM434829), [72](#DLM434833), and [73](#DLM434836) (which relate to the administration of breath screening tests, evidential breath tests, and blood tests).
 
-(2) A person must comply with all lawful requirements, directions, and requests made by an enforcement officer under any of sections 68, 69, 70, 72, and 73.
+(2) A person must comply with all lawful requirements, directions, and requests made by an enforcement officer under any of sections [68](#DLM434827), [69](#DLM434828), [70](#DLM434829), [72](#DLM434833), and [73](#DLM434836).
 
-(3) A person must comply with all lawful requirements and requests made by a registered medical practitioner or medical officer under section 72 or section 73 (which relate to the administration of blood tests).
+(3) A person must comply with all lawful requirements and requests made by a medical practitioner or medical officer under section [72](#DLM434833) or section [73](#DLM434836) (which relate to the administration of blood tests).
 
 (4) A person may not—
 
-- (a) Remove, obscure, or render indistinguishable a notice affixed to a vehicle under section 115, unless current evidence of vehicle inspection has been obtained for the vehicle; or
-- (b) Drive a vehicle to which a notice given under section 115 applies until current evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle.
+- (a) Remove, obscure, or render indistinguishable a notice affixed to a vehicle under section [115](#DLM435107), unless current evidence of vehicle inspection has been obtained for the vehicle or (if the notice was given under section [96(1B)](#DLM435033)) the direction requiring the vehicle not to be driven on a road has been cancelled under section [102(3)(b)](#DLM435070) or section [110(3)(a)(ii)](#DLM435089); or
+- (b) Drive a vehicle to which a notice given under section [115](#DLM435107) applies until current evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle.
 
 (5) Drivers and other persons must comply with all other lawful requirements, directions, notices, and requests given to, and prohibitions imposed on, them under this Act by an enforcement officer or a dangerous goods enforcement officer.
 
-1962, No. 135, s. 68c
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [68C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (4)(a) was amended, as from 2 May 2003, by section [4](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187880) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11) by inserting the words “or (if the notice was given under section 96(1B)) the direction requiring the vehicle not to be driven on a road has been cancelled under section 102(3)(b) or section 110(3)(a)(ii)” after the words “for the vehicle”.
+
+</details>
 
 <a id="DLM434529"></a>
 
-## Part 3 Additional Responsibilities Concerning Road Transport
+## Part 3 Additional responsibilities concerning road transport
 
 <a id="DLM434530"></a>
 
@@ -560,9 +1010,9 @@ A person who is required by or under this Act to give any specified information,
 
 (1) A person (other than an enforcement officer or a dangerous goods enforcement officer) may not by words, conduct, or demeanour pretend to be an enforcement officer or dangerous goods enforcement officer, or put on or assume the dress, name, designation, or description of an enforcement officer or dangerous goods enforcement officer.
 
-(2) This section does not affect section 51 of the Police Act 1958.
+(2) This section does not affect section [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md).
 
-1962, No. 135, s. 192a
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [192A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434532"></a>
 
@@ -570,7 +1020,7 @@ A person who is required by or under this Act to give any specified information,
 
 A person operating a heavy motor vehicle or combination of vehicles may not operate the vehicle or vehicles in breach of the prescribed maximum gross weight limits for motor vehicles or prescribed maximum weight limits for axles or groups of axles of motor vehicles.
 
-1962, No. 135, s. 69b
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [69B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434533"></a>
 
@@ -578,57 +1028,69 @@ A person operating a heavy motor vehicle or combination of vehicles may not oper
 
 A person may not, with intent to cause a false record of the distance travelled by a motor vehicle to be shown or recorded, make or cause to be made any alteration to the distance recorder or to the vehicle.
 
-1962, No. 135, s. 192b
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [192B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434534"></a>
 
 #### 18 Doctors and optometrists to give Director medical reports of persons unfit to drive
 
-(1) This section applies if a registered medical practitioner or registered optometrist, who has attended or been consulted in respect of a driver licence holder, considers that—
+(1) This section applies if a medical practitioner or optometrist, who has attended or been consulted in respect of a driver licence holder, considers that—
 
 - (a) The mental or physical condition of the licence holder is such that, in the interests of public safety, the licence holder—
   - (i) Should not be permitted to drive motor vehicles of a specified class or classes; or
   - (ii) Should only be permitted to drive motor vehicles subject to such limitations as may be warranted by the mental or physical condition of the licence holder; and
 - (b) The licence holder is likely to drive a motor vehicle.
 
-(2) If this section applies, the registered medical practitioner or registered optometrist must as soon as practicable give the Director written notice of the opinion under subsection (1)(a) and the grounds on which it is based.
+(2) If this section applies, the medical practitioner or optometrist must as soon as practicable give the Director written notice of the opinion under subsection [(1)(a)](#DLM434534) and the grounds on which it is based.
 
-(3) A registered medical practitioner or registered optometrist who gives a notice under subsection (2) in good faith is not liable to civil or professional liability because of any disclosure of personal medical information in that notice.
+(3) A medical practitioner or optometrist who gives a notice under subsection [(2)](#DLM434534) in good faith is not liable to civil or professional liability because of any disclosure of personal medical information in that notice.
 
-(4) Nothing in section 32 or section 33 of the Evidence Amendment Act (No. 2) 1980 applies to a notice given under this section.
+(4) Nothing in section [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) or section [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the [Evidence Amendment Act (No 2) 1980](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) applies to a notice given under this section.
 
-1986, No. 6, s. 45a
+[1986 No 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) s [45A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) to (3) were amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” wherever it occurred. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM434536"></a>
 
 #### 19 Licences of certain persons subject to Mental Health (Compulsory Assessment and Treatment) Act 1992 to be suspended
 
-(1) If a person who holds a driver licence becomes subject to a compulsory treatment order that is an inpatient order or becomes a special patient under the Mental Health (Compulsory Assessment and Treatment) Act 1992,—
+(1) If a person who holds a driver licence becomes subject to a compulsory treatment order that is an inpatient order or becomes a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175),—
 
-- (a) The person in charge of the hospital to which the person is referred or at which the person is detained must notify the Director of Land Transport Safety of the making of an inpatient order or that the person is a special patient (as the case may be); and
+- (a) The person in charge of the hospital to which the person is referred or at which the person is detained must notify the Director of Land Transport of the making of an inpatient order or that the person is a special patient (as the case may be); and
 - (b) The licence is suspended while the holder is subject to an inpatient order or is a special patient.
 
-(2) A person who has possession of the driver licence of a person referred to in subsection (1) must, on the request of the person in charge of the hospital at which the holder is an inpatient, deliver the licence to the person in charge of the hospital; and the person in charge must forward the licence to the Director of Area Mental Health Services.
+(2) A person who has possession of the driver licence of a person referred to in subsection [(1)](#DLM434536) must, on the request of the person in charge of the hospital at which the holder is an inpatient, deliver the licence to the person in charge of the hospital; and the person in charge must forward the licence to the Director of Area Mental Health Services.
 
 (3) The Director of Area Mental Health Services must retain a driver licence received under this section until it ceases to be subject to this section, and then,—
 
-- (a) In the case of a licence that applies to commercial vehicles, forward the licence to the Director of Land Transport Safety; or
-- (b) In any other case, return the licence to the holder or to the person in possession referred to in subsection (2).
+- (a) In the case of a licence that applies to commercial vehicles, forward the licence to the Director of Land Transport; or
+- (b) In any other case, return the licence to the holder or to the person in possession referred to in subsection [(2)](#DLM434536).
 
-(4) If a person to whom this section applies ceases to be a person referred to in subsection (1) and his or her responsible clinician considers that person to be unfit to hold a driver licence, the responsible clinician must advise the Director of Area Mental Health Services of that opinion and that Director must give the Director of Land Transport Safety a certificate to that effect and (if it is in his or her possession) return the licence to the Director of Land Transport Safety; and the licence has no effect unless it is returned to the holder under subsection (5).
+(4) If a person to whom this section applies ceases to be a person referred to in subsection [(1)](#DLM434536) and his or her responsible clinician considers that person to be unfit to hold a driver licence, the responsible clinician must advise the Director of Area Mental Health Services of that opinion and that Director must give the Director of Land Transport a certificate to that effect and (if it is in his or her possession) return the licence to the Director of Land Transport; and the licence has no effect unless it is returned to the holder under subsection [(5)](#DLM434536).
 
-(5) A person referred to in subsection (4) may apply to the Director of Land Transport Safety for the return of his or her driver licence and that Director must return the licence if satisfied the holder is fit to drive.
+(5) A person referred to in subsection [(4)](#DLM434536) may apply to the Director of Land Transport for the return of his or her driver licence and that Director must return the licence if satisfied the holder is fit to drive.
 
 (6) If—
 
-- (a) A person to whom subsection (1) applies is, under any of sections 31, 50, and 52 of the Mental Health (Compulsory Assessment and Treatment) Act 1992, permitted to be absent on leave from a hospital under that Act; and
-- (b) A responsible clinician certifies in writing that, in the clinician’s opinion, that person is fit to hold a driver licence,—
+- (a) A person to whom subsection [(1)](#DLM434536) applies is, under any of sections [31](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263058), [50](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263431), and [52](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263435) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175), permitted to be absent on leave from a hospital under that Act; and
+- (b) A responsible clinician certifies in writing that, in the clinician's opinion, that person is fit to hold a driver licence,—
 
-subsection (1)(b) does not apply to that person while that person is absent on leave from the hospital, and, if that person’s driver licence is held by the Director of Area Mental Health Services, the licence must be returned to the holder.
+subsection [(1)(b)](#DLM434536) does not apply to that person while that person is absent on leave from the hospital, and, if that person's driver licence is held by the Director of Area Mental Health Services, the licence must be returned to the holder.
 
-(7) In any case to which subsection (3)(a) applies, once the holder ceases to be subject to this section, the Director of Land Transport Safety must, as soon as practicable after that Director is satisfied the holder is eligible to hold the licence, return the licence to the holder or to the person previously in possession referred to in subsection (2).
+(7) In any case to which subsection [(3)(a)](#DLM434536) applies, once the holder ceases to be subject to this section, the Director of Land Transport must, as soon as practicable after that Director is satisfied the holder is eligible to hold the licence, return the licence to the holder or to the person previously in possession referred to in subsection [(2)](#DLM434536).
 
-1986, No. 6, s. 46
+[1986 No 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) s [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 19 was amended, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96) by omitting the word “Safety” wherever it occurs. *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
 
 <a id="DLM434538"></a>
 
@@ -638,7 +1100,7 @@ subsection (1)(b) does not apply to that person while that person is absent on l
 
 (2) The Director may consent conditionally or unconditionally, and, if any condition is not complied with, the Director may direct that the survey be discontinued.
 
-1962, No. 135, s. 76c
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [76C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434539"></a>
 
@@ -649,11 +1111,11 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - (a) Take such steps as may be reasonably practicable to eliminate or reduce the hazard; and
 - (b) If it is not reasonably practicable for the officer to eliminate the hazard, as soon as practicable report the existence of the hazard to the road controlling authority with a view to eliminating the hazard.
 
-1962, No. 135, s. 76b
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [76B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434540"></a>
 
-#### 22 Driver’s duties where accident occurs
+#### 22 Driver's duties where accident occurs
 
 (1) If an accident arising directly or indirectly from the operation of a vehicle occurs to a person or to a vehicle, the driver or rider of the vehicle must—
 
@@ -662,7 +1124,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 (2) The driver or rider of the vehicle must, if required by an enforcement officer or any other person involved in the accident, give the officer or other person—
 
-- (a) The driver’s or rider’s name and address; and
+- (a) The driver's or rider's name and address; and
 - (b) The name and address of the owner of the vehicle; and
 - (c) If the vehicle concerned is a motor vehicle, the number or letters or other expression on the registration plates assigned to the vehicle.
 
@@ -670,21 +1132,104 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 (4) If the accident involves damage to an unoccupied motor vehicle or to other property belonging to a person other than the driver or rider, the driver or rider must (unless he or she is incapable of doing so by reason of injuries sustained by him or her in the accident), not later than 48 hours after the time of the accident, report to the owner—
 
-- (a) The driver’s or rider’s name and address; and
+- (a) The driver's or rider's name and address; and
 - (b) The number on the registration plates assigned to the motor vehicle; and
 - (c) The location of the accident.
 
 (5) If the accident involves damage to an unoccupied motor vehicle or to other property belonging to a person other than the driver or rider, but the owner cannot readily be contacted or identified, the driver or rider must report the accident to the nearest police station or to an enforcement officer as soon as practicable and in any case within 60 hours after the time of the accident.
 
-(6) If the motor vehicle involved in the accident is a fire engine or an ambulance travelling to an emergency, the driver complies with subsection (1) if he or she stops the vehicle and sets down a member of the crew who is equipped with a first-aid kit and discharges all the other duties imposed on a driver by that subsection.
+(6) If the motor vehicle involved in the accident is a fire engine or an ambulance travelling to an emergency, the driver complies with subsection [(1)](#DLM434540) if he or she stops the vehicle and sets down a member of the crew who is equipped with a first-aid kit and discharges all the other duties imposed on a driver by that subsection.
 
-(7) Subsections (3) to (5) do not apply if the driver or rider has been arrested or detained as a result of the accident.
+(7) Subsections [(3) to (5)](#DLM434540) do not apply if the driver or rider has been arrested or detained as a result of the accident.
 
-1962, No. 135, s. 65
+(8) This section does not apply to a rail vehicle unless that vehicle is a light rail vehicle.
+
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (8) was inserted, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
+
+<a id="DLM434542"></a>
+
+#### 22A Persons not to engage in unauthorised street or drag racing, or other related prohibited activities on roads
+
+(1) A person must not operate a motor vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road unless the operation of the vehicle in that manner is authorised by law.
+
+(2) A person must not, without reasonable excuse, intentionally pour onto, place on, or allow to spill onto a road—
+
+- (a) any petrol, oil, or diesel fuel; or
+- (b) any other substance likely to cause a vehicle to undergo loss of traction.
+
+(3) A person must not, without reasonable excuse, operate a motor vehicle on a road in a manner that causes the vehicle to undergo sustained loss of traction unless the operation of the vehicle in that manner is authorised by law.
+
+(4) In this section and in section [96(9)](#DLM435033), the operation of a motor vehicle in a particular manner is authorised by law if,—
+
+- (a) in the case of a race or an exhibition of speed or acceleration,—
+  - (i) the speed of the vehicle is within the applicable speed limit or speed limits; and
+  - (ii) the vehicle operator does not contravene any enactment other than this section that applies in relation to the operation of the vehicle; or
+- (b) the operation is conducted on a road that is closed for the purpose under section [319(h)](../1974/66-local-government-act-1974.md#DLM420377) or section [342](../1974/66-local-government-act-1974.md#DLM420607) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), and is conducted in accordance with the conditions (if any) imposed under Schedule [10](../1974/66-local-government-act-1974.md#DLM425592) of that Act; or
+- (c) the operation is otherwise authorised by or under an enactment other than this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A was inserted, as from 2 May 2003, by section [5](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187881) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+
+</details>
+
+### Traction engine safety
+
+<details><summary>Amendment history</summary>
+
+- This heading was inserted, as from 16 January 2006, by section [11](../2005/77-land-transport-amendment-act-2005.md#DLM352371) Land Transport Amendment Act 2005 (2005 No 77).
+
+</details>
+
+<a id="DLM434546"></a>
+
+#### 22B Operators of traction engines to hold appropriate current qualification
+
+(1) A person may not use a traction engine in a public place—
+
+- (a) without an appropriate qualification provided for in the regulations or the rules; or
+- (b) if the person is not permitted under this Act to drive a motor vehicle.
+
+(2) A person who uses a traction engine must produce without delay his or her qualification referred to in subsection [(1)(a)](#DLM434546) for inspection whenever required to do so by an enforcement officer.
+
+(3) In this section and sections [22C](#DLM434549) and [36B](#DLM434655), **public place**—
+
+- (a) means a place that is open to, or being used by, the public, whether or not there is a charge for admission; and
+- (b) includes a road and any part of a public place.
+
+<details><summary>Amendment history</summary>
+
+- Sections 22B and 22C were inserted, as from 16 January 2006, by section [11](../2005/77-land-transport-amendment-act-2005.md#DLM352371) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+<a id="DLM434549"></a>
+
+#### 22C Traction engine to be safe and operated in compliance with regulations and rules
+
+(1) A person may not use a traction engine in a public place in a manner that, having regard to all the circumstances, is or might be dangerous to the public or to a person.
+
+(2) If the regulations or the rules require a traction engine to have current evidence of vehicle inspection, or any other certificate, or both, a person may not use the traction engine in a public place without the appropriate current evidence of vehicle inspection, certificate, or both (as the case may require).
+
+(3) A person who uses a traction engine that is required to have current evidence of vehicle inspection, or a certificate, must comply with the regulations and the rules concerning such evidence or certificate, and the use of the traction engine.
+
+(4) Current evidence of vehicle inspection must be displayed on the traction engine to which it applies.
+
+<details><summary>Amendment history</summary>
+
+- Sections 22B and 22C were inserted, as from 16 January 2006, by section [11](../2005/77-land-transport-amendment-act-2005.md#DLM352371) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434551"></a>
 
-## Part 4 Driver Licensing
+## Part 4 Driver licensing
 
 <a id="DLM434552"></a>
 
@@ -692,7 +1237,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 (1) The Director must issue driver licences in accordance with the regulations and the rules.
 
-(2) Except as provided in subsection (3), a driver licence may be issued for a period not exceeding 10 years and, unless the licence is extended under that subsection or for any reason ceases to have effect on an earlier date, the licence expires on the expiry date specified on the licence.
+(2) Except as provided in subsection [(3)](#DLM434552), a driver licence may be issued for a period not exceeding 10 years and, unless the licence is extended under that subsection or for any reason ceases to have effect on an earlier date, the licence expires on the expiry date specified on the licence.
 
 (3) The Director may—
 
@@ -701,7 +1246,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 (4) All driver licences in force immediately before this subsection comes into force continue in force and expire on a date to be determined in accordance with the rules, even though they may have been valid for more than 10 years when issued.
 
-1986, No. 6, s. 4
+[1986 No 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) s [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <a id="DLM434553"></a>
 
@@ -712,7 +1257,15 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - (a) Must be in such form and contain such details as may be specified in the rules; and
 - (b) Is valid for such period, not exceeding 21 days, as may be specified on the temporary licence.
 
-(2) A temporary driver licence issued under this section has the same effect as a driver licence of the same class issued under section 23.
+(2) A temporary driver licence issued under this section has the same effect as a driver licence of the same class issued under section [23](#DLM434552).
+
+(3) Despite subsection [(1)](#DLM434553), in the case of a person whose licence has expired or been revoked, the Director may issue a temporary licence, valid for a period not exceeding 1 year as specified on the temporary licence, as necessary to enable the person to continue to drive while his or her fitness to drive is assessed by the Director or a person authorised by the Director.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was inserted, as from 16 January 2006, by section [12](../2005/77-land-transport-amendment-act-2005.md#DLM352377) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434555"></a>
 
@@ -720,13 +1273,22 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 A person who is younger than 15 may not hold or obtain a driver licence.
 
-1986, No. 6, s. 40(2)
+[1986 No 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) s [40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <a id="DLM434556"></a>
 
 #### 26 Drivers may be tested and examined
 
-The Director may require applicants for a driver licence and holders of driver licences to undergo prescribed tests and examinations in accordance with the regulations and the rules.
+The Director may require an applicant for a driver licence and holders of driver licences to—
+
+- (a) complete courses that are approved by the Director:
+- (b) pass tests and examinations that are approved by the Director.
+
+<details><summary>Amendment history</summary>
+
+- Section 26 was substituted, as from 16 January 2006, by section [13](../2005/77-land-transport-amendment-act-2005.md#DLM352378) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434558"></a>
 
@@ -741,24 +1303,60 @@ The Director may suspend or revoke a driver licence in accordance with the regul
 (1) A driver licence must be in the prescribed form and must have on it—
 
 - (a) A photographic image of the holder; and
-- (b) The holder’s name and signature; and
-- (c) The holder’s date of birth; and
+- (b) The holder's name and signature; and
+- (c) The holder's date of birth; and
 - (d) Unique identifiers to distinguish the licence and the holder from other driver licences and holders; and
 - (e) The classes to which the licence applies; and
 - (f) The endorsements issued to the holder; and
-- (g) The date of issue of the licence; and
+- (g) The original date of issue of the licence; and
 - (h) The date on which the licence expires; and
 - (i) Organ donor information (if applicable); and
 - (j) An indication of any condition the holder must comply with while driving a motor vehicle; and
 - (k) Such other features as may be specified in the rules for the purposes of verifying or protecting the integrity of the licence.
 
-(2) In addition, a driver licence may show the holder’s address if the holder requests that those details be shown.
+(2) In addition, a driver licence may show the holder's address if the holder requests that those details be shown.
 
-(3) A driver licence may not have on it any photographic image, information, or features other than those referred to in subsection (1) or subsection (2).
+(3) A driver licence may not have on it any photographic image, information, or features other than those referred to in subsection [(1)](#DLM434559) or subsection [(2)](#DLM434559).
 
-(4) This section applies to licences issued or renewed on or after the date this section comes into force.
+(4) This section applies to licences issued or renewed on or after the date this section comes into force, subject to subsections [(4A)](#DLM434559), [(4B)](#DLM434559), and [(4C)](#DLM434559).
+
+(4A) Without limiting subsection [(4)](#DLM434559), subsection [(1)(g)](#DLM434559) applies to all new driver licences, including—
+
+- (a) renewal of a current driver licence; and
+- (b) renewal of an expired driver licence, whether the holder—
+  - (i) was previously suspended or disqualified; or
+  - (ii) failed to renew his or her driver licence on expiry; and
+- (c) a replacement driver licence.
+
+(4B) Despite subsections [(1)(g)](#DLM434559) and [(4)](#DLM434559),—
+
+- (a) in the case of a driver licence that has been revoked, the new driver licence must show the date of issue of the new licence; and
+- (b) in the case of a person who applies to convert an overseas licence or permit to a New Zealand full driver licence, the licence must show the date of issue of that person's first New Zealand driver licence; and
+- (c) in the case of a learner licence or restricted licence issued under Part [4](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM281340) of the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561), the original date of issue of the learner licence or restricted licence must be shown on that licence.
+
+(4C) Subsection [(4B)(c)](#DLM434559) does not apply if the learner licence or the restricted licence adds a class to an existing licence.
 
 (5) The Authority must store the photographic image used for each licence until the licence expires.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(g) was amended, as from 16 January 2006, by section [14(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352380) Land Transport Amendment Act 2005 (2005 No 77) by inserting the word “original” before the word “date”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (4) was amended, as from 16 January 2006, by section [14(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352380) Land Transport Amendment Act 2005 (2005 No 77) by adding the words “, subject to subsections (4A), (4B), and (4C)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsections (4A) to (4C) were inserted, as from 16 January 2006, by section [14(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352380) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+<a id="DLM434563"></a>
+
+#### 28A Transitional provisions for photographic driver licences
+
+Despite section [28(1)(g)](#DLM434559) and [(4)](#DLM434559), the date of issue of a driver licence continues to be shown on an existing licence until that licence is renewed or replaced under Part [12](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM281587) of the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561).
+
+<details><summary>Amendment history</summary>
+
+- Section 28A was inserted, as from 16 January 2006, by section [15](../2005/77-land-transport-amendment-act-2005.md#DLM352381) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434565"></a>
 
@@ -774,11 +1372,109 @@ The Director may suspend or revoke a driver licence in accordance with the regul
 - (a) The person who obtained the authority is not qualified to drive, or is disqualified from driving, vehicles of that class; or
 - (b) The relevant part of the licence or the endorsement is for the time being suspended, or has been revoked, under any Act.
 
+<a id="DLM434566"></a>
+
+#### 29A Persons convicted of specified serious offences prohibited from holding passenger endorsement
+
+(1) A person who has been convicted of a specified serious offence on, before, or after the commencement of this section may not hold a passenger endorsement on his or her driver licence.
+
+(2) A passenger endorsement is deemed to be expired and of no effect if held by a person who has been convicted of a specified serious offence on, before, or after the commencement of this section.
+
+(3) Despite subsection [(1)](#DLM434566), a person may hold a passenger endorsement if—
+
+- (a) the person has not, with respect to a conviction for a specified serious offence, been sentenced to imprisonment for a term exceeding 12 months; and
+- (b) the Director is, having regard to the criteria in section [29B(2)(a)](#DLM434576), satisfied that allowing the person to hold a passenger endorsement would not—
+  - (i) be contrary to the public interest; and
+  - (ii) pose an undue risk to public safety or security.
+
+(4) For the purposes of this section,—
+
+**imprisonment** excludes—
+
+- (a) corrective training; or
+- (b) borstal training; or
+- (c) detention centre training
+
+**specified serious offence** means—
+
+- (a) murder; or
+- (b) a sexual crime under Part [7](../1961/43-crimes-act-1961.md#DLM329034) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) punishable by 7 or more years' imprisonment (other than an act that is no longer an offence); and includes a crime under section [144A](../1961/43-crimes-act-1961.md#DLM329264) or section [144C](../1961/43-crimes-act-1961.md#DLM329270) of that Act; or
+- (c) an offence against any of the following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
+  - (i) section [173](../1961/43-crimes-act-1961.md#DLM329322) (attempt to murder):
+  - (ii) section [174](../1961/43-crimes-act-1961.md#DLM329325) (counselling or attempting to procure murder):
+  - (iii) section [175](../1961/43-crimes-act-1961.md#DLM329326) (conspiracy to murder):
+  - (iv) section [176](../1961/43-crimes-act-1961.md#DLM329328) (accessory after the fact to murder):
+  - (v) section [188](../1961/43-crimes-act-1961.md#DLM329371) (wounding with intent):
+  - (vi) section [189(1)](../1961/43-crimes-act-1961.md#DLM329374) (intent to cause bodily harm by injury):
+  - (vii) section [191](../1961/43-crimes-act-1961.md#DLM329378) (aggravated wounding or injury):
+  - (viii) section [198](../1961/43-crimes-act-1961.md#DLM329389) (discharging firearm or doing dangerous act with intent):
+  - (ix) section [199](../1961/43-crimes-act-1961.md#DLM329398) (acid throwing):
+  - (x) section [200(1)](../1961/43-crimes-act-1961.md#DLM329701) (intent to cause grievous bodily harm by poison):
+  - (xi) section [201](../1961/43-crimes-act-1961.md#DLM329704) (infecting with disease):
+  - (xii) section [208](../1961/43-crimes-act-1961.md#DLM329771) (abduction for purposes of marriage or sexual connection):
+  - (xiii) section [209](../1961/43-crimes-act-1961.md#DLM329775) (kidnapping):
+  - (xiv) section [210](../1961/43-crimes-act-1961.md#DLM329781) (abduction of young person under 16):
+  - (xv) section [234](../1961/43-crimes-act-1961.md#DLM330250) (robbery):
+  - (xvi) section [235](../1961/43-crimes-act-1961.md#DLM330254) (aggravated robbery):
+  - (xvii) section [236](../1961/43-crimes-act-1961.md#DLM330259) (assault with intent to rob):
+- (d) an offence committed outside New Zealand that, if committed in New Zealand, would constitute an offence specified in paragraphs (a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Sections 29A and 29B were inserted, as from 16 January 2006, by section [16](../2005/77-land-transport-amendment-act-2005.md#DLM352383) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- The heading was amended, as from 21 March 2006, by section [4(1)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) Land Transport Amendment Act 2006 (2006 No 2) by omitting the words “or applying for”..
+- Subsection (1) was amended, as from 21 March 2006, by section [4(2)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) Land Transport Amendment Act 2006 (2006 No 2) by omitting the words “or apply for”.
+- Subsection (3) was substituted, as from 21 March 2006, by section [4(3)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) Land Transport Amendment Act 2006 (2006 No 2).
+- Subsection (4) was inserted, as from 21 March 2006, by section [4(3)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) Land Transport Amendment Act 2006 (2006 No 2).
+
+</details>
+
+<a id="DLM434576"></a>
+
+#### 29B Passenger endorsement may be reinstated in certain cases
+
+(1) A person who has a conviction for a specified serious offence may apply to the Director to have the passenger endorsement reinstated if—
+
+- (a) the person's passenger endorsement—
+  - (i) is deemed to be expired and of no effect under section [29A(2)](#DLM434566); or
+  - (ii) expired during the period beginning on 22 June 2005 and ending on the close of 15 January 2006; and
+- (b) the person has not, with respect to a conviction for an offence specified in paragraph (a) or paragraph (b) of the definition of specified serious offence in section [29A(4)](#DLM434566), been sentenced to imprisonment for a term exceeding 12 months.
+
+(2) If an application is made under subsection [(1)](#DLM434576), the Director—
+
+- (a) may reinstate the applicant's passenger endorsement if satisfied that allowing the applicant to hold a passenger endorsement would not—
+  - (i) be contrary to the public interest; and
+  - (ii) pose an undue risk to public safety or security; and
+- (b) must, when determining whether reinstating the applicant's passenger endorsement would not be contrary to the public interest and would not pose an undue risk to public safety or security, have regard to—
+  - (i) the sentence imposed for the applicant's last conviction for a specified serious offence; and
+  - (ii) the length of time since the applicant's last conviction for a specified serious offence; and
+  - (iii) the nature and circumstances of each specified serious offence for which the applicant has been convicted; and
+  - (iv) any other convictions that the applicant has; and
+  - (v) the general safety criteria set out in section [30C](#DLM434593); and
+  - (vi) any other matters that the Director considers relevant, including (but not limited to) submissions by any affected party.
+
+(3) If the Director decides to reinstate the person's passenger endorsement under subsection [(2)](#DLM434576) or allow a person to hold a passenger endorsement under section [29A(3)](#DLM434566), section [29A(1)](#DLM434566) does not apply with respect to the person unless the person commits a specified serious offence on or after the date of the Director's decision.
+
+(4) If the Director decides not to reinstate the person's passenger endorsement under subsection [(2)](#DLM434576) or allow a person to hold a passenger endorsement under section [29A(3)](#DLM434566), the person may appeal to the High Court.
+
+(5) For the purposes of this section,—
+
+**imprisonment** has the same meaning as in section [29A(4)](#DLM434566)
+
+**specified serious offence** has the same meaning as in section [29A(4)](#DLM434566).
+
+<details><summary>Amendment history</summary>
+
+- Sections 29A and 29B were inserted, as from 16 January 2006, by section [16](../2005/77-land-transport-amendment-act-2005.md#DLM352383) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Section 29B was substituted, as from 21 March 2006, by section [5(1)](../2006/2-land-transport-amendment-act-2006.md#DLM368295) Land Transport Amendment Act 2006 (2006 No 2).
+
+</details>
+
 <a id="DLM434583"></a>
 
-#### 30 Driver licences are property of Director and are to be returned if suspended, revoked, etc
+#### 30 Driver licences are property of Director and are to be surrendered in certain circumstances
 
-(1) Driver licences are the property of the Director and, except where section 19 applies, must be surrendered or forwarded to the Director in accordance with subsections (2) to (4).
+(1) Driver licences are the property of the Director and, except where section [19](#DLM434536) applies, must be surrendered or forwarded to the Director in accordance with subsections [(2) to (4A)](#DLM434583).
 
 (2) The holder of a driver licence must, immediately after receiving notice of the suspension or revocation, surrender his or her licence to the Director if—
 
@@ -787,39 +1483,318 @@ The Director may suspend or revoke a driver licence in accordance with the regul
 
 (3) If the holder of a driver licence is disqualified by order of a court from holding or obtaining a driver licence, the holder must (whether or not a demand is made on him or her) immediately surrender the licence to the court where the order was made or to a member of the Police or at any office of the Authority.
 
-(4) A person who receives a driver licence under subsection (3) must immediately forward it to the Director.
+(4) A person who receives a driver licence under subsection [(3)](#DLM434583) must immediately forward it to the Director.
+
+(4A) The holder of a driver licence must, if that licence is superseded by another driver licence, surrender that driver licence to—
+
+- (a) the Director; or
+- (b) a person appointed by the Director; or
+- (c) a member of the police.
 
 (5) When either—
 
 - (a) The disqualification or suspension expires or is removed; or
 - (b) A court authorises the issue of a limited licence,—
 
-the Director must, subject to section 83 and as soon as practicable after being satisfied that the holder is eligible to hold such a licence, return the licence to the holder or issue a new licence.
+the Director must, subject to section [83](#DLM434889) and as soon as practicable after being satisfied that the holder is eligible to hold such a licence, return the licence to the holder or issue a new licence.
+
+<details><summary>Amendment history</summary>
+
+- The heading was amended, as from 22 June 2005, by section [17(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “surrendered in certain circumstances” for the words “returned if suspended, revoked, etc”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1) was amended, as from 22 June 2005, by section [17(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “(4A)” for the expression “(4)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (4A) was inserted, as from 22 June 2005, by section [17(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+<a id="DLM434587"></a>
+
+## Part 4A Transport services licensing
+
+<a id="DLM434588"></a>
+
+### Subpart 1 Primary responsibilities of holders of transport service licences
+
+<a id="DLM434589"></a>
+
+#### 30A Requirements for vehicles
+
+*\[Not-in-force\]*
+
+<a id="DLM434590"></a>
+
+#### 30B Provision of identification information in Braille
+
+*\[Not-in-force\]*
+
+<a id="DLM434591"></a>
+
+### Subpart 2 Fit and proper person test
+
+### Assessment criteria
+
+<a id="DLM434593"></a>
+
+#### 30C General safety criteria
+
+*\[Not-in-force\]*
+
+<a id="DLM434594"></a>
+
+#### 30D Additional criteria for small passenger service vehicles and vehicle recovery service
+
+*\[Not-in-force\]*
+
+<a id="DLM434595"></a>
+
+#### 30E Additional criteria for large passenger service vehicles
+
+*\[Not-in-force\]*
+
+<a id="DLM434596"></a>
+
+#### 30F Additional criteria for goods service
+
+*\[Not-in-force\]*
+
+### Information requirements
+
+<a id="DLM434598"></a>
+
+#### 30G Director may require information for fit and proper person assessment
+
+*\[Not-in-force\]*
+
+<a id="DLM434599"></a>
+
+#### 30H Director's duties concerning prejudicial information
+
+*\[Not-in-force\]*
+
+<a id="DLM434600"></a>
+
+#### 30I Non-disclosure by Director of information for safety reasons
+
+*\[Not-in-force\]*
+
+<a id="DLM434601"></a>
+
+### Subpart 3 Licensing of transport services
+
+<a id="DLM434602"></a>
+
+#### 30J Transport service operators may not carry on certain transport services unless licensed to do so
+
+*\[Not-in-force\]*
+
+<a id="DLM434603"></a>
+
+#### 30K Application for transport service licence
+
+*\[Not-in-force\]*
+
+<a id="DLM434604"></a>
+
+#### 30L Grant of licence
+
+*\[Not-in-force\]*
+
+<a id="DLM434605"></a>
+
+#### 30M Conditions of transport service licences
+
+*\[Not-in-force\]*
+
+<a id="DLM434606"></a>
+
+#### 30N Transfer, assignment, or lease of transport service licence prohibited
+
+*\[Not-in-force\]*
+
+<a id="DLM434607"></a>
+
+#### 30O Term of transport service licence
+
+*\[Not-in-force\]*
+
+<a id="DLM434608"></a>
+
+#### 30P Director may grant applications for approved taxi organisations
+
+*\[Not-in-force\]*
+
+<a id="DLM434609"></a>
+
+#### 30Q Circumstances in which Director must grant applications for approved taxi organisations
+
+*\[Not-in-force\]*
+
+<a id="DLM434610"></a>
+
+#### 30R Director may revoke approval
+
+*\[Not-in-force\]*
+
+<a id="DLM434611"></a>
+
+### Subpart 4 Revocation of transport service licences
+
+<a id="DLM434612"></a>
+
+#### 30S When Director may revoke transport service licence
+
+*\[Not-in-force\]*
+
+<a id="DLM434613"></a>
+
+#### 30T Procedure Director must follow before revoking transport service licence
+
+*\[Not-in-force\]*
+
+<a id="DLM434614"></a>
+
+#### 30U Suspension of transport service licence
+
+*\[Not-in-force\]*
+
+<a id="DLM434615"></a>
+
+### Subpart 5 Adverse decisions
+
+<a id="DLM434616"></a>
+
+#### 30V Interpretation
+
+*\[Not-in-force\]*
+
+<a id="DLM434617"></a>
+
+#### 30W Director to notify proposal to make adverse decision
+
+*\[Not-in-force\]*
+
+<a id="DLM434618"></a>
+
+#### 30X Procedure for consideration of information
+
+*\[Not-in-force\]*
+
+<a id="DLM434619"></a>
+
+#### 30Y Director's determination
+
+*\[Not-in-force\]*
+
+<a id="DLM434620"></a>
+
+## Part 4B Work time and logbooks
+
+<a id="DLM434621"></a>
+
+#### 30Z Application of Part
+
+*\[Not-in-force\]*
+
+<a id="DLM434622"></a>
+
+#### 30ZA Director may grant exemptions or approve alternative fatigue management schemes
+
+*\[Not-in-force\]*
+
+<a id="DLM434623"></a>
+
+### Subpart 1 Work time
+
+<a id="DLM434624"></a>
+
+#### 30ZB Application of subpart
+
+*\[Not-in-force\]*
+
+<a id="DLM434625"></a>
+
+#### 30ZC Limits on work time
+
+*\[Not-in-force\]*
+
+<a id="DLM434626"></a>
+
+#### 30ZD Records must be kept
+
+*\[Not-in-force\]*
+
+<a id="DLM434627"></a>
+
+### Subpart 2 Logbooks
+
+<a id="DLM434628"></a>
+
+#### 30ZE Application of subpart
+
+*\[Not-in-force\]*
+
+<a id="DLM434629"></a>
+
+#### 30ZF Drivers must maintain logbooks
+
+*\[Not-in-force\]*
+
+<a id="DLM434630"></a>
+
+#### 30ZG Director may approve or revoke alternative means of recording matters
+
+*\[Not-in-force\]*
+
+<a id="DLM434631"></a>
+
+#### 30ZH Duties regarding logbooks
+
+*\[Not-in-force\]*
+
+<a id="DLM434632"></a>
+
+### Subpart 3 Evidence in proceedings
+
+<a id="DLM434633"></a>
+
+#### 30ZI Evidence in proceedings for offences against subpart 1 or subpart 2
+
+*\[Not-in-force\]*
 
 <a id="DLM434634"></a>
 
-## Part 5 Offences Relating to Driving (Other Than Alcohol Related Offences) and Penalties
+## Part 5 Offences relating to driving (other than alcohol-related offences) and penalties
 
-### Offences Relating to Driver Licensing
+### Offences relating to driver licensing
 
 <a id="DLM434636"></a>
 
-#### 31 Contravention of sections 5(1)(a), 5(1)(b), 5(4), 30(2), or 30(3)
+#### 31 Contravention of sections [5(1)(a)](#DLM434509), [5(1)(b)](#DLM434509), [5(4)](#DLM434509), [30(2)](#DLM434583), [30(3)](#DLM434583), or [30(4A)](#DLM434583)
 
 (1) A person commits an offence if the person—
 
-- (a) Drives a motor vehicle on a road without an appropriate current driver licence; or
+- (a) drives a motor vehicle on a road—
+  - (i) with an expired driver licence; or
+  - (ii) without an appropriate driver licence; or
 - (b) Drives a motor vehicle contrary to the conditions of his or her driver licence; or
 - (c) Is the driver of a motor vehicle and fails to produce his or her driver licence for inspection without delay after being required to do so by an enforcement officer; or
-- (d) Fails to return his or her driver licence to the Director when required to do so by subsection (2) or subsection (3) of section 30.
+- (d) Fails to return his or her driver licence to the Director, a person appointed by the Director, or a member of the police when required to do so by subsection [(2)](#DLM434583) or subsection [(3)](#DLM434583) or subsection [(4A)](#DLM434583) of section 30.
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $1,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434636) is a fine not exceeding $1,000.
 
-1986, No. 6. s. 37(3), (4)
+[1986 No 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) s [37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- The heading was amended, as from 22 June 2005, by section [20(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352547) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “30(3), or 30(4A)” for the words “or 30(3)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1)(a) was substituted, as from 22 June 2005, by section [20(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352547) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1)(d) was amended, as from 22 June 2005, by section [20(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352547) Land Transport Amendment Act 2005 (2005 No 77) by inserting the words “, a person appointed by the Director, or a member of the police” after the word “Director”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1)(d) was amended, as from 22 June 2005, by section [20(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352547) Land Transport Amendment Act 2005 (2005 No 77) by inserting the words “or subsection (4A)” after the words “subsection (3)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434641"></a>
 
-#### 32 Contravention of section 5(1)(c)
+#### 32 Contravention of section [5(1)(c)](#DLM434509)
 
 (1) A person commits an offence if the person drives a motor vehicle on a road—
 
@@ -827,49 +1802,71 @@ the Director must, subject to section 83 and as soon as practicable after being 
 - (b) Contrary to a limited licence; or
 - (c) While his or her driver licence is suspended or revoked.
 
-(2) Nothing in subsection (1) applies to any person—
+(2) Nothing in subsection [(1)](#DLM434641) applies to any person—
 
-- (a) Who has been ordered by a court to attend a traffic improvement school or to undergo any test or examination prescribed for a driver licence or endorsement; and
-- (b) Who, in the course of his or her attendance at that school or while undergoing such a test or examination,—
-  - (i) In the case of a motorcyclist, drives under the supervision of a person who holds a current certificate of approval as a driving instructor or driver licence testing officer issued by the Director under the regulations or the rules:
-  - (ii) In any other case, drives while accompanied by a person who holds a certificate referred to in subparagraph (i).
+- (a) Who has been ordered by a court to attend an approved driving improvement course under section [92(1)](#DLM435016) or a programme approved by the Director under section [99A](#DLM435062) or to undergo any test or examination prescribed for a driver licence or endorsement; and
+- (b) Who, in the course of his or her attendance at that course or programme or while undergoing such a test or examination,—
+  - (i) in the case of a motorcyclist, drives under the supervision of a person who holds a driving instructor or testing officer endorsement under Part [5](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM281359) of the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) that is relevant to a class of licence for a motorcycle:
+  - (ii) in any other case, drives while accompanied by a person who holds a driving instructor or testing officer endorsement under Part [5](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM281359) of the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561).
 
-(3) If a person is convicted of a first or second offence against subsection (1),—
+(3) If a person is convicted of a first or second offence against subsection [(1)](#DLM434641),—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(4) If a person commits a third or subsequent offence against subsection (1) (whether or not of the same kind of offence as the previous offences), the person commits an indictable offence and on conviction—
+(4) If a person commits a third or subsequent offence against subsection [(1)](#DLM434641) (whether or not of the same kind of offence as the previous offences), the person commits an indictable offence and on conviction—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(5) For the purposes of this section, a conviction for an offence against a provision of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or the Transport Act 1962 corresponding to an offence specified in subsection (1) is to be treated as a conviction for an offence specified in that subsection.
+(5) For the purposes of this section, a conviction for an offence against a provision of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) or the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) corresponding to an offence specified in subsection [(1)](#DLM434641) is to be treated as a conviction for an offence specified in that subsection.
 
-(6) The imposition of a mandatory disqualification under this section is subject to section 81.
+(6) The imposition of a mandatory disqualification under this section is subject to section [81](#DLM434887).
 
-1962, No. 135, ss. 30aa(2b), (4), 35(1), (1a)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AA(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(a) was amended, as from 16 January 2006, by section [21(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “an approved driving improvement course under section 92(1) or a programme approved by the Director under section 99A” for the words “a traffic improvement school”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (2)(b) was amended, as from 16 January 2006, by section [21(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “course or programme” for the word “school”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (2)(b)(i) and (ii) were substituted, as from 16 January 2006, by section [21(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434645"></a>
 
-#### 33 Contravention of section 5(2) or (3)
+#### 33 Contravention of section [5(2)](#DLM434509) or [(3)](#DLM434509)
 
 (1) A person commits an offence if the person holds or applies for a driver licence while disqualified from doing so or while his or her driver licence is suspended.
 
-(2) If a person is convicted of an offence against subsection (1),—
+(2) If a person is convicted of an offence against subsection [(1)](#DLM434645),—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to section 81.
+(3) The imposition of a mandatory disqualification under this section is subject to section [81](#DLM434887).
 
-1962, No. 135, ss. 30aa(3)(a), 34, 50
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AA(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Offences Relating to Driving (Other Than Offences Involving Alcohol)
+<a id="DLM434646"></a>
+
+#### 33A Offence to operate as driving instructor without authorisation
+
+(1) A person commits an offence if the person provides, or offers or agrees to provide, driving instruction in a motor vehicle for financial or commercial gain without an appropriate current driver licence authorising the person to operate as a driving instructor.
+
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434646) is a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 33A was inserted, as from 22 June 2005, by section [22](../2005/77-land-transport-amendment-act-2005.md#DLM352550) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+### Offences relating to driving (other than offences involving alcohol)
 
 <a id="DLM434649"></a>
 
-#### 34 Contravention of section 6
+#### 34 Contravention of section [6](#DLM434510)
 
 (1) A person commits an offence if the person—
 
@@ -877,74 +1874,140 @@ the Director must, subject to section 83 and as soon as practicable after being 
 - (b) Operates a vehicle on a road without displaying current evidence of vehicle inspection or a certificate of loading or both (as may be required by the regulations or the rules); or
 - (c) Fails to comply with the provisions of the regulations or the rules concerning evidence of vehicle inspection, certificates of loading, or the operation of a vehicle that is required to have such evidence or certificate or both.
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $2,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434649) is a fine not exceeding $2,000.
 
-1962, No. 135, ss. 79(8), 79b(6); S.R. 1976/227, regs. 80, 85
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [79(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [79B(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); [SR 1976/227](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037), regs [80](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM51647), [85](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM51697)
 
 <a id="DLM434650"></a>
 
-#### 35 Contravention of section 7, or section 22 where no injury or death involved
+#### 35 Contravention of section [7](#DLM434511), or section [22](#DLM434540) where no injury or death involved
 
 (1) A person commits an offence if the person—
 
 - (a) Operates a motor vehicle recklessly on a road; or
-- (b) Drives or causes a motor vehicle to be driven on a road at speed or in a manner which, having regard to all the circumstances, is or might be dangerous to the public or to a person; or
-- (c) Without reasonable excuse, contravenes section 22 by failing to stop and ascertain whether any person has been injured, after an accident where no other person has been injured or killed.
+- (b) Drives or causes a motor vehicle to be driven on a road at a speed or in a manner which, having regard to all the circumstances, is or might be dangerous to the public or to a person; or
+- (c) Without reasonable excuse, contravenes section [22](#DLM434540) by failing to stop and ascertain whether any person has been injured, after an accident where no other person has been injured or killed.
 
-(2) If a person is convicted of an offence against subsection (1),—
+(2) If a person is convicted of an offence against subsection [(1)](#DLM434650),—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to section 81.
+(3) The imposition of a mandatory disqualification under this section is subject to section [81](#DLM434887).
 
-1962, No. 135, ss. 30aa(3)(d), 57, 65(5)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AA(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [65(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434651"></a>
 
-#### 36 Contravention of section 7 or section 22 involving injury or death
+#### 36 Contravention of section [7](#DLM434511) or section [22](#DLM434540) involving injury or death
 
 (1) A person commits an indictable offence if the person—
 
-- (a) Commits an offence against paragraph (a) or paragraph (b) of section 35(1) and by that act or omission causes an injury to or the death of another person; or
-- (b) Without reasonable excuse, contravenes section 22 by failing to stop and ascertain whether any person has been injured, and render assistance, after an accident where a person has been injured or killed.
+- (a) drives or causes to be driven a motor vehicle recklessly and by that act or omission causes an injury to or the death of another person; or
+- (b) drives or causes a motor vehicle to be driven at a speed or in a manner which, having regard to all the circumstances, is or might be dangerous to the public or to a person and by that act or omission causes an injury to or death of another person; or
+- (c) without reasonable excuse, contravenes section [22](#DLM434540) by failing to stop and ascertain whether any person has been injured, and render assistance, after an accident where a person has been injured or killed.
 
-(2) If a person is convicted of an offence against subsection (1),—
+(2) If a person is convicted of an offence against subsection [(1)](#DLM434651),—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 5 years or a fine not exceeding $20,000; and
 - (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to section 81.
+(3) The imposition of a mandatory disqualification under this section is subject to section [81](#DLM434887).
 
-1962, No. 135, ss. 30aa(1), (2a)(b), (d), 55(1), 65(4)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(2A)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [55(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 22 June 2005, by section [23](../2005/77-land-transport-amendment-act-2005.md#DLM352552) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+<a id="DLM434653"></a>
+
+#### 36A Contravention of section [22A](#DLM434542)
+
+(1) A person commits an offence if the person—
+
+- (a) operates a motor vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road in contravention of section [22A(1)](#DLM434542); or
+- (b) without reasonable excuse, intentionally pours onto, places on, or allows to spill onto a road
+  - (i) any petrol, oil, or diesel fuel; or
+  - (ii) any other substance likely to cause a vehicle to undergo loss of traction; or
+- (c) without reasonable excuse, operates a motor vehicle on a road in a manner that causes the vehicle to undergo sustained loss of traction in contravention of section [22A(3)](#DLM434542).
+
+(2) A person commits an indictable offence if the person commits an offence against subsection [(1)(a)](#DLM434653) or [(c)](#DLM434653), and by that act or omission causes an injury to or the death of another person.
+
+(3) A person who commits an offence against subsection [(1)(a)](#DLM434653) or [(c)](#DLM434653) that is an indictable offence is liable to the penalties set out in section [36(2)](#DLM434651), and section [36(2)](#DLM434651) and [(3)](#DLM434651) apply as if the offence were an offence against section [36(1)(a)](#DLM434651) (such as operating a motor vehicle recklessly on a road, and by that act or omission causing an injury to or the death of another person).
+
+(4) A person who commits an offence against subsection [(1)(a)](#DLM434653) or [(c)](#DLM434653) that is not an indictable offence is liable to the penalties set out in section [35(2)](#DLM434650), and section [35(2)](#DLM434650) and [(3)](#DLM434650) apply as if the offence were an offence against section [35(1)(a)](#DLM434650) (operating a motor vehicle recklessly on a road).
+
+(5) A person who commits an offence against subsection [(1)(b)](#DLM434653) is liable to a fine not exceeding $3,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 36A was inserted, as from 2 May 2003, by section [6](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187883) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+
+</details>
+
+<a id="DLM434655"></a>
+
+#### 36B Contravention of section [22B](#DLM434546) or section [22C](#DLM434549)
+
+(1) A person commits an offence if the person—
+
+- (a) uses a traction engine without an appropriate qualification provided for in the regulations or the rules, for the purpose of qualifying the person to safely use the traction engine in a public place; or
+- (b) uses a traction engine in a public place in a manner that, having regard to all the circumstances, is or might be dangerous to the public or to a person; or
+- (c) uses a traction engine in a public place without displaying current evidence of vehicle inspection or any other certificate or both (as may be required by the regulations or the rules); or
+- (d) fails to comply with the regulations or the rules concerning evidence of vehicle inspection or any other certificate required by the regulations or the rules, or concerning the use of a traction engine that is required to have such evidence or certificate or both.
+
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434655) is a fine not exceeding $5,000.
+
+(3) For the purposes of this section, **public place** has the meaning set out in section [22B(3)](#DLM434546).
+
+<details><summary>Amendment history</summary>
+
+- Section 36B was inserted, as from 16 January 2006, by section [24](../2005/77-land-transport-amendment-act-2005.md#DLM352553) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434658"></a>
 
-#### 37 Contravention of section 8
+#### 37 Contravention of section [8](#DLM434514)
 
 (1) A person commits an offence if the person operates a vehicle on a road carelessly or without reasonable consideration for other persons using the road.
 
-(2) If a person is convicted of an offence against subsection (1),—
+(2) If a person is convicted of an offence against subsection [(1)](#DLM434658),—
 
 - (a) The maximum penalty is a fine not exceeding $3,000; and
 - (b) The court may order the person to be disqualified from holding or obtaining a driver licence for such period as the court thinks fit.
 
-1962, No. 135, ss. 30aa(6), 60
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AA(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434659"></a>
 
-#### 38 Contravention of section 8 causing injury or death
+#### 38 Contravention of section [8](#DLM434514) causing injury or death
 
 (1) A person commits an offence if the person operates a vehicle on a road carelessly or without reasonable consideration for other persons using the road, and by that act or omission causes an injury to or the death of another person.
 
-(2) If a person is convicted of an offence against subsection (1),—
+(1A) A person commits an offence if—
+
+- (a) the person drives a motor vehicle, or causes a motor vehicle to be driven, carelessly; and
+- (b) by that act or omission, causes an injury to or the death of another person.
+
+(2) If a person is convicted of an offence against subsection [(1)](#DLM434659) or subsection [(1A)](#DLM434659),—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to section 81.
+(3) The imposition of a mandatory disqualification under this section is subject to section [81](#DLM434887).
 
-1962, No. 135, ss. 30aa(3)(b), 56(1)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AA(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1A) was inserted, as from 22 June 2005, by section [25(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352556) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (2) was amended, as from 22 June 2005, by section [25(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352556) Land Transport Amendment Act 2005 (2005 No 77) by inserting the words “or subsection (1A)” after the expression “subsection (1)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434662"></a>
 
@@ -955,26 +2018,26 @@ the Director must, subject to section 83 and as soon as practicable after being 
 - (a) Driving the motor vehicle at a speed exceeding the applicable speed limit; or
 - (b) Driving the motor vehicle in such a manner as to commit an offence against the regulations or the rules concerning the manner in which a driver may overtake another vehicle or concerning the part of the road on which a driver may drive his or her motor vehicle.
 
-(2) If a person is convicted of an offence against subsection (1),—
+(2) If a person is convicted of an offence against subsection [(1)](#DLM434662),—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 3 years or a fine not exceeding $10,000; and
 - (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to section 81.
+(3) The imposition of a mandatory disqualification under this section is subject to section [81](#DLM434887).
 
-1962, No. 135, ss. 30aa(2), (2a), 56(1a)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [56(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Offences Relating to Rules
+### Offences relating to rules
 
 <a id="DLM434664"></a>
 
 #### 40 Contravention of ordinary rules
 
-(1) A person commits an offence if the person contravenes a provision of an ordinary rule and the contravention of that provision is for the time being prescribed as an offence by regulations made under section 167.
+(1) A person commits an offence if the person contravenes a provision of an ordinary rule and the contravention of that provision is for the time being prescribed as an offence by regulations made under section [167](#DLM435407).
 
-(2) If a person is convicted of an offence referred to in subsection (1), the person is liable to the applicable penalty set out in the regulations.
+(2) If a person is convicted of an offence referred to in subsection [(1)](#DLM434664), the person is liable to the applicable penalty set out in the regulations.
 
-1993, No. 88, s. 30
+1993 No 88 s 30
 
 <a id="DLM434665"></a>
 
@@ -982,27 +2045,33 @@ the Director must, subject to section 83 and as soon as practicable after being 
 
 (1) A person commits an offence if the person, without reasonable excuse, acts in contravention of or fails to comply with an emergency rule.
 
-(2) If a person is convicted of an offence against subsection (1),—
+(2) If a person is convicted of an offence against subsection [(1)](#DLM434665),—
 
 - (a) The maximum fine for an individual is $2,000:
 - (b) The maximum fine for a body corporate is $10,000.
 
-1993, No. 88, s. 30
+1993 No 88 s 30
 
-### Loading Offences
+### Loading offences
 
 <a id="DLM434667"></a>
 
 #### 42 Failure to secure load
 
-(1) A person operating a motor vehicle on a road commits an offence if the person fails to ensure that any load carried in or on the vehicle, or in or on a vehicle being towed by the vehicle driven by the operator, is secured and contained in such a manner that it cannot fall or escape from the vehicle.
+(1) A person operating a motor vehicle on a road, and any person loading that vehicle, commits an offence if the person fails to ensure that any load carried in or on the vehicle, or in or on a vehicle being towed by the vehicle driven by the operator, is secured and contained in such a manner that it cannot fall or escape from the vehicle.
 
-(2) If a person is convicted of an offence against subsection (1),—
+(2) If a person is convicted of an offence against subsection [(1)](#DLM434667),—
 
 - (a) The maximum fine for an individual is $2,000 and the court may disqualify the person from holding or obtaining a driver licence for such period as the court thinks fit:
 - (b) The maximum fine for a body corporate is $10,000.
 
-1962, No. 135, s. 70(1)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 22 June 2005, by section [26](../2005/77-land-transport-amendment-act-2005.md#DLM352557) Land Transport Amendment Act 2005 (2005 No 77) by inserting the words “, and any person loading that vehicle,” after the words “on a road”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434669"></a>
 
@@ -1012,33 +2081,45 @@ the Director must, subject to section 83 and as soon as practicable after being 
 
 (2) Separate offences are committed in respect of every axle, every group of axles, and the total number of axles of a heavy motor vehicle or combination of vehicles, if the weight on that axle or axles exceeds the relevant prescribed maximum gross weight limit or prescribed maximum weight limit.
 
-(3) If a person commits an infringement offence against this section, the person must pay the penalty prescribed by the regulations or (if no such penalty is prescribed) the appropriate penalty specified in or under the Transport Act 1962.
+(3) If a person commits an infringement offence against this section, the person must pay the penalty prescribed by the regulations or (if no such penalty is prescribed) the appropriate penalty specified in or under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).
 
-1962, No. 135, s. 69b
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [69B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Other Offences
+<a id="DLM434670"></a>
+
+#### 43A Courts may impose appropriate fines for infringement offences that are not overloading offences
+
+A court may impose a fine for an infringement offence, other than an overloading offence, that is not more than the maximum fine prescribed for that offence, whether the fine imposed is more than, the same as, or less than the prescribed infringement fee for that offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 43A was inserted, as from 22 June 2005, by section [27](../2005/77-land-transport-amendment-act-2005.md#DLM352558) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+### Other offences
 
 <a id="DLM434673"></a>
 
-#### 44 Contravention of section 14
+#### 44 Contravention of section [14](#DLM434530)
 
 (1) A person commits an offence if the person is required by or under this Act to give any specified information or gives a statutory declaration for any purpose under this Act, and, in response to that requirement, or in that declaration, gives information that the person knows to be false or misleading.
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434673) is a fine not exceeding $10,000.
 
-(3) Nothing in this section affects section 111 of the Crimes Act 1961.
+(3) Nothing in this section affects section [111](../1961/43-crimes-act-1961.md#DLM328799) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
-1962, No. 135, s. 41b(7)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [41B(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434674"></a>
 
-#### 45 Contravention of section 17
+#### 45 Contravention of section [17](#DLM434533)
 
 (1) A person commits an offence if the person, with intent to cause a false record of the distance travelled by a motor vehicle to be shown or recorded, makes or causes to be made any alteration to the distance recorder or to the vehicle.
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $2,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434674) is a fine not exceeding $2,000.
 
-1962, No. 135, s. 192b
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [192B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434675"></a>
 
@@ -1046,55 +2127,65 @@ the Director must, subject to section 83 and as soon as practicable after being 
 
 (1) A person commits an offence if the person, without reasonable excuse,—
 
-- (a) Conducts a traffic survey to which section 20 applies without the prior written consent of the Director; or
-- (b) Fails to comply with any condition or direction given under section 20.
+- (a) Conducts a traffic survey to which section [20](#DLM434538) applies without the prior written consent of the Director; or
+- (b) Fails to comply with any condition or direction given under section [20](#DLM434538).
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $2,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434675) is a fine not exceeding $2,000.
 
-1962, No. 135, ss. 30, 193
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434676"></a>
 
-#### 47 Contravention of section 22(4) or (5)
+#### 47 Contravention of section [22(2)](#DLM434540), [(3)](#DLM434540), [(4)](#DLM434540), or [(5)](#DLM434540)
 
-(1) A person commits an offence if the person, without reasonable excuse, fails to report damage to a motor vehicle or other property, in accordance with subsection (4) or subsection (5) of section 22, when required to do so by the applicable subsection.
+(1) A person commits an offence if the person, without reasonable excuse, fails to provide the particulars specified under section [22(2)](#DLM434540) when required to do so under that section.
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $5,000.
+(2) A person commits an offence if the person, without reasonable excuse, fails to report an accident involving an injury to or the death of a person, in accordance with section [22(3)](#DLM434540), when required to do so by that section.
+
+(3) A person commits an offence if the person, without reasonable excuse, fails to report damage to a motor vehicle or other property, in accordance with section [22(4)](#DLM434540) or [(5)](#DLM434540), when required to do so by the applicable section.
+
+(4) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434676) or subsection [(2)](#DLM434676) or subsection [(3)](#DLM434676) is a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 47 was substituted, as from 22 June 2005, by section [28](../2005/77-land-transport-amendment-act-2005.md#DLM352560) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434678"></a>
 
-#### 48 Contravention of section 92(4)
+#### 48 Contravention of section 92 (4)
 
-(1) A person commits an offence if the person, without reasonable excuse, fails to attend or pay the fee for a driving improvement course or dangerous goods course in accordance with section 92(4), or neither attends nor pays the fee.
+(1) A person commits an offence if the person, without reasonable excuse, fails to attend or pay the fee for a driving improvement course or dangerous goods course in accordance with section [92(4)](#DLM435016), or neither attends nor pays the fee.
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $2,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434678) is a fine not exceeding $2,000.
 
 <a id="DLM434679"></a>
 
-#### 49 Contravention of section 97(5) or (6)
+#### 49 Contravention of section [97(5)](#DLM435046) or [(6)](#DLM434510)
 
 (1) A person commits an offence if—
 
-- (a) The person, without reasonable excuse and acting without authority under this Act, removes or releases from storage a motor vehicle impounded under any of sections 96, 122, and 123; or
-- (b) The person is a storage provider and fails or refuses, without reasonable excuse, to comply immediately with a direction under this Act to release a vehicle impounded under any of sections 96, 122, and 123 to the owner or a person authorised by the owner.
+- (a) The person, without reasonable excuse and acting without authority under this Act, removes or releases from storage a motor vehicle impounded under any of sections [96](#DLM435033), [122](#DLM435117), and [123](#DLM435118); or
+- (b) The person is a storage provider and fails or refuses, without reasonable excuse, to comply immediately with a direction under this Act to release a vehicle impounded under any of sections [96](#DLM435033), [122](#DLM435117), and [123](#DLM435118) to the owner or a person authorised by the owner.
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $5,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434679) is a fine not exceeding $5,000.
 
 <a id="DLM434680"></a>
 
 #### 50 Contravention of section 117(2)
 
-(1) A person commits an offence if the person fails or refuses to release immediately a motor vehicle to another person when required to do so by section 117(2).
+(1) A person commits an offence if the person fails or refuses to release immediately a motor vehicle to another person when required to do so by section [117(2)](#DLM435111).
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $2,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434680) is a fine not exceeding $2,000.
 
 <a id="DLM434681"></a>
 
 #### 51 Contravention of section 198(4)
 
-(1) A person commits an offence if the person, without reasonable excuse, fails or refuses to comply with a requirement made under section 198 in relation to an audit or inspection.
+(1) A person commits an offence if the person, without reasonable excuse, fails or refuses to comply with a requirement made under section [198](#DLM435602) in relation to an audit or inspection.
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $5,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434681) is a fine not exceeding $5,000.
 
 <a id="DLM434682"></a>
 
@@ -1102,14 +2193,24 @@ the Director must, subject to section 83 and as soon as practicable after being 
 
 (1) A person commits an offence if the person—
 
-- (a) Removes, obscures, or renders indistinguishable a notice affixed to a vehicle under section 115, unless new evidence of vehicle inspection has been obtained for the vehicle; or
-- (b) Drives a vehicle to which a notice under section 115 applies (other than when driving in compliance with a condition imposed under subsection (4) or subsection (5) of that section) before new evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle; or
+- (aa) is the driver of a vehicle that is stopped and fails to remain stopped in accordance with section [114(2A)](#DLM435105); or
+- (a) Removes, obscures, or renders indistinguishable a notice affixed to a vehicle under section [115](#DLM435107), unless new evidence of vehicle inspection has been obtained for the vehicle or (if the notice was given under section [96(1B)](#DLM435033)) the direction requiring the vehicle not to be driven on a road has been cancelled under section [102(3)(b)](#DLM435070) or section [110(3)(a)(ii)](#DLM435089) or, if section [115(2A)](#DLM435107) applies, the enforcement officer has been notified in writing that the vehicle complies with the regulations and the rules; or
+- (b) Drives a vehicle to which a notice under section [115](#DLM435107) applies (other than when driving in compliance with a condition imposed under subsection [(4)](#DLM435107) or subsection [(5)](#DLM435107) of that section or under section [96(1D)](#DLM435033)) before new evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle; or
 - (c) Fails or refuses to comply with any lawful requirement, direction, notice, request, or prohibition given to or imposed on him or her under this Act by an enforcement officer or a dangerous goods enforcement officer; or
-- (d) Whether or not he or she is the person to whom the direction was given, knowingly drives a heavy motor vehicle on a road in breach of a direction given by an enforcement officer under section 128.
+- (d) Whether or not he or she is the person to whom the direction was given, knowingly drives a heavy motor vehicle on a road in breach of a direction given by an enforcement officer under section [128](#DLM435128).
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434682) is a fine not exceeding $10,000.
 
-1962, No. 135, ss. 30aa(5), (7), 70a(2)(b)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [70A(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(aa) was inserted, as from 22 June 2005, by section [30(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352563) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1)(a) was amended, as from 2 May 2003, by section [7(a)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187885) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11) by inserting the words “or (if the notice was given under section 96(1B)) the direction requiring the vehicle not to be driven on a road has been cancelled under section 102(3)(b) or section 110(3)(a)(ii)” after the words “for the vehicle”.
+- Subsection (1)(a) was amended, as from 16 January 2006, by section [30(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352563) Land Transport Amendment Act 2005 (2005 No 77) by adding the words “or, if section 115(2A) applies, the enforcement officer has been notified in writing that the vehicle complies with the regulations and the rules”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1)(b) was amended, as from 2 May 2003, by section [7(b)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187885) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11) by inserting the words “or under section 96(1D)” after the words “subsection (5) of that section”.
+
+</details>
 
 <a id="DLM434687"></a>
 
@@ -1117,9 +2218,9 @@ the Director must, subject to section 83 and as soon as practicable after being 
 
 (1) A person commits an offence if the person, without reasonable excuse, obstructs or hinders, or incites any other person to obstruct or hinder, an enforcement officer or dangerous goods enforcement officer in the execution of his or her functions or powers under this Act.
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434687) is a fine not exceeding $10,000.
 
-1962, No. 135, s. 80(2)(a)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [80(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434688"></a>
 
@@ -1127,11 +2228,11 @@ the Director must, subject to section 83 and as soon as practicable after being 
 
 (1) A person commits an offence if the person (other than an enforcement officer or a dangerous goods enforcement officer), without reasonable excuse, by words, conduct, or demeanour pretends to be an enforcement officer or a dangerous goods enforcement officer, or puts on or assumes the dress, name, designation, or description of an enforcement officer or dangerous goods enforcement officer.
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434688) is a fine not exceeding $10,000.
 
-(3) Subsection (1) does not affect section 51 of the Police Act 1958.
+(3) Subsection [(1)](#DLM434688) does not affect section [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md).
 
-1962, No. 135, s. 192a
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [192A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434689"></a>
 
@@ -1144,78 +2245,98 @@ the Director must, subject to section 83 and as soon as practicable after being 
   - (i) Approved vehicle surveillance equipment; or
   - (ii) The operation of approved vehicle surveillance equipment.
 
-(2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $5,000.
+(2) The maximum penalty on conviction for an offence against subsection [(1)](#DLM434689) is a fine not exceeding $5,000.
 
-1962, No. 135, s. 42(2)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434690"></a>
 
-## Part 6 Driving Offences Involving Drink or Drugs, and Penalties and Procedures
+## Part 6 Driving offences involving drink or drugs, and penalties and procedures
 
-### Offences and Penalties
+### Offences and penalties
 
 <a id="DLM434692"></a>
 
 #### 56 Contravention of specified breath or blood-alcohol limit
 
-(1) A person commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, exceeds 400 micrograms of alcohol per litre of breath.
+(1) A person commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under section [69](#DLM434828), exceeds 400 micrograms of alcohol per litre of breath.
 
-(2) A person commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or section 73, exceeds 80 milligrams of alcohol per 100 millilitres of blood.
+(2) A person commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section [72](#DLM434833) or section [73](#DLM434836), exceeds 80 milligrams of alcohol per 100 millilitres of blood.
 
-(3) If a person is convicted of a first or second offence against subsection (1) or subsection (2),—
+(3) If a person is convicted of a first or second offence against subsection [(1)](#DLM434692) or subsection [(2)](#DLM434692),—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(4) If a person commits a third or subsequent offence against subsection (1) or subsection (2) or section 58(1) or section 60(1) (whether or not that offence is of the same kind as the person’s first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
+(4) If a person commits a third or subsequent offence against subsection [(1)](#DLM434692) or subsection [(2)](#DLM434692) or any of sections [58(1)](#DLM434697), [60(1)](#DLM434802), or [61(1)](#DLM434807) or [(2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
-- (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
+- (b) The court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
-(5) For the purposes of this section, a conviction for an offence against a provision of the Transport Act 1962 corresponding to an offence specified in subsection (4) is to be treated as a conviction for an offence specified in that subsection.
+(4A) Subsection [(4)(b)](#DLM434692) does not apply if an order is made under section [65](#DLM434820).
 
-(6) The imposition of a mandatory disqualification under this section is subject to section 81.
+(5) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) corresponding to an offence specified in subsection [(4)](#DLM434692) is to be treated as a conviction for an offence specified in that subsection.
 
-1962, No. 135, ss. 30ab(2), 58(1)(a), (c)
+(6) The imposition of a mandatory disqualification under this section is subject to section [81](#DLM434887).
+
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AB(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was amended, as from 16 January 2006, by section [31(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352565) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “any of sections 58(1), 60(1), or 61(1) or (2)” for the words “section 58(1) or section 60(1)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (4)(b) was amended, as from 16 January 2006, by section [31(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352565) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “more than 1 year” for the words “1 year or more”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (4A) was inserted, as from 16 January 2006, by section [31(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352565) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434696"></a>
 
 #### 57 Contravention of specified breath or blood-alcohol limit by person younger than 20
 
-(1) A person younger than 20 commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, exceeds 150 micrograms of alcohol per litre of breath.
+(1) A person younger than 20 commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under section [69](#DLM434828), exceeds 150 micrograms of alcohol per litre of breath.
 
-(2) A person younger than 20 commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or section 73, exceeds 30 milligrams of alcohol per 100 millilitres of blood.
+(2) A person younger than 20 commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section [72](#DLM434833) or section [73](#DLM434836), exceeds 30 milligrams of alcohol per 100 millilitres of blood.
 
-(3) If a person commits an offence against subsection (1) or subsection (2),—
+(3) If a person commits an offence against subsection [(1)](#DLM434696) or subsection [(2)](#DLM434696),—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,250; and
 - (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 3 months or more.
 
-(4) The imposition of a mandatory disqualification under this section is subject to section 81.
+(4) The imposition of a mandatory disqualification under this section is subject to section [81](#DLM434887).
 
-1962, No. 135, ss. 30ab(2a), 58(1)(f), (g)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AB(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434697"></a>
 
-#### 58 Contravention of section 12
+#### 58 Contravention of section [12](#DLM434523)
 
 (1) A person commits an offence if the person drives or attempts to drive a motor vehicle on a road while under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle.
 
-(2) If a person is convicted of a first or second offence against subsection (1),—
+(2) If a person is convicted of a first or second offence against subsection [(1)](#DLM434697),—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) If a person commits a third or subsequent offence against subsection (1) or any of sections 56(1), 56(2), and 60(1) (whether or not that offence is of the same kind as the person’s first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
+(3) If a person commits a third or subsequent offence against subsection [(1)](#DLM434697) or any of sections [56(1)](#DLM434692), [56(2)](#DLM434692), [60(1)](#DLM434802), and [61(1)](#DLM434807) and [(2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
-- (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
+- (b) The court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
-(4) For the purposes of this section, a conviction for an offence against a provision of the Transport Act 1962 corresponding to an offence specified in subsection (3) is to be treated as a conviction for an offence specified in that subsection.
+(3A) Subsection [(3)(b)](#DLM434697) does not apply if an order is made under section [65](#DLM434820).
 
-(5) The imposition of a mandatory disqualification under this section is subject to section 81.
+(4) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) corresponding to an offence specified in subsection [(3)](#DLM434697) is to be treated as a conviction for an offence specified in that subsection.
 
-1962, No. 135, s. 58(1)(e)
+(5) The imposition of a mandatory disqualification under this section is subject to section [81](#DLM434887).
+
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [58(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 16 January 2006, by section [32(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352566) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “60(1), and 61(1) and (2)” for the words “and 60(1)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (3)(b) was amended, as from 16 January 2006, by section [32(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352566) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “more than 1 year” for the words “1 year or more”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (3A) was inserted, as from 16 January 2006, by section [32(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352566) Land Transport Amendment Act 2005 (2005 No 77).
+
+</details>
 
 <a id="DLM434801"></a>
 
@@ -1223,19 +2344,19 @@ the Director must, subject to section 83 and as soon as practicable after being 
 
 (1) A person commits an offence if the person—
 
-- (a) Fails or refuses to remain at the place where the person underwent a breath screening test under section 68 until after the result of the test is ascertained; or
-- (b) Fails or refuses to accompany without delay an enforcement officer to a place when required to do so under section 69; or
-- (c) Having accompanied an enforcement officer to a place under a requirement under section 69 or section 72,—
+- (a) Fails or refuses to remain at the place where the person underwent a breath screening test under section [68](#DLM434827) until after the result of the test is ascertained; or
+- (b) Fails or refuses to accompany without delay an enforcement officer to a place when required to do so under section [69](#DLM434828); or
+- (c) Having accompanied an enforcement officer to a place under a requirement under section [69](#DLM434828) or section [72](#DLM434833),—
   - (i) Fails or refuses to remain at that place until the person is required either to undergo an evidential breath test or a blood test under this Act; or
   - (ii) Fails or refuses to accompany an enforcement officer to another place under either of those sections; or
-- (d) Having undergone an evidential breath test under a requirement under section 69, fails or refuses to remain at the place where the person underwent the test until after the result of the test is ascertained.
+- (d) Having undergone an evidential breath test under a requirement under section [69](#DLM434828), fails or refuses to remain at the place where the person underwent the test until after the result of the test is ascertained.
 
-(2) If a person is convicted of an offence against subsection (1),—
+(2) If a person is convicted of an offence against subsection [(1)](#DLM434801),—
 
 - (a) The maximum penalty is a fine not exceeding $4,500; and
 - (b) The court may disqualify the person from holding or obtaining a driver licence for such period as the court thinks fit.
 
-1962, No. 135, ss. 30ab(3), 58a(4), 58b(5), 58c(5)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AB(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58C(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434802"></a>
 
@@ -1243,72 +2364,95 @@ the Director must, subject to section 83 and as soon as practicable after being 
 
 (1) A person commits an offence if the person—
 
-- (a) Fails or refuses to permit a blood specimen to be taken after having been required to do so under section 72 by an enforcement officer; or
-- (b) Fails or refuses to permit a blood specimen to be taken without delay after having been requested to do so under section 72 by a registered medical practitioner or medical officer; or
-- (c) Is a person from whom a registered medical practitioner or medical officer may take a blood specimen under section 73 and refuses or fails to permit such a person to take a blood specimen.
+- (a) Fails or refuses to permit a blood specimen to be taken after having been required to do so under section [72](#DLM434833) by an enforcement officer; or
+- (b) Fails or refuses to permit a blood specimen to be taken without delay after having been requested to do so under section [72](#DLM434833) by a medical practitioner or medical officer; or
+- (c) Is a person from whom a medical practitioner or medical officer may take a blood specimen under section [73](#DLM434836) and refuses or fails to permit such a person to take a blood specimen.
 
-(2) If a person is convicted of a first or second offence against subsection (1),—
+(2) If a person is convicted of a first or second offence against subsection [(1)](#DLM434802),—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) If a person commits a third or subsequent offence against subsection (1) or any of sections 56(1), 56(2), and 58(1) (whether or not that offence is of the same kind as the person’s first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
+(3) If a person commits a third or subsequent offence against subsection [(1)](#DLM434802) or any of sections [56(1)](#DLM434692), [56(2)](#DLM434692), [58(1)](#DLM434697), and [61(1)](#DLM434807) and [(2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
-- (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
+- (b) The court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
-(4) For the purposes of this section, a conviction for an offence against a provision of the Transport Act 1962 corresponding to an offence specified in subsection (3) is to be treated as a conviction for an offence specified in that subsection.
+(3A) Subsection [(3)(b)](#DLM434802) does not apply if an order is made under section [65](#DLM434820).
 
-(5) The imposition of a mandatory disqualification under this section is subject to section 81.
+(4) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) corresponding to an offence specified in subsection [(3)](#DLM434802) is to be treated as a conviction for an offence specified in that subsection.
 
-1962, No. 135, ss. 30ab(2), 58e
+(5) The imposition of a mandatory disqualification under this section is subject to section [81](#DLM434887).
+
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(b) and (c) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (3) was amended, as from 16 January 2006, by section [33(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352567) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “58(1), and 61(1) and (2)” for the words “and 58(1)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (3)(b) was amended, as from 16 January 2006, by section [32(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352567) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “more than 1 year” for the words “1 year or more”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (3A) was inserted, as from 16 January 2006, by section [33(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352567) Land Transport Amendment Act 2005 (2005 No 77).
+
+</details>
 
 <a id="DLM434807"></a>
 
 #### 61 Person in charge of motor vehicle causing injury or death
 
-(1) A person commits an indictable offence if the person is in charge of a motor vehicle on a road and causes bodily injury to or the death of a person while—
+(1) A person commits an indictable offence if the person is in charge of a motor vehicle and causes bodily injury to or the death of a person while—
 
-- (a) The proportion of alcohol in the breath of the person in charge, as ascertained by an evidential breath test subsequently undergone by that person under section 69, exceeds 400 micrograms of alcohol per litre of breath; or
-- (b) The proportion of alcohol in the blood of the person in charge, as ascertained from an analysis of a blood specimen subsequently taken from that person under section 72 or section 73, exceeds 80 milligrams of alcohol per 100 millilitres of blood.
+- (a) The proportion of alcohol in the breath of the person in charge, as ascertained by an evidential breath test subsequently undergone by that person under section [69](#DLM434828), exceeds 400 micrograms of alcohol per litre of breath; or
+- (b) The proportion of alcohol in the blood of the person in charge, as ascertained from an analysis of a blood specimen subsequently taken from that person under section [72](#DLM434833) or section [73](#DLM434836), exceeds 80 milligrams of alcohol per 100 millilitres of blood.
 
-(2) A person commits an indictable offence if the person is in charge of a motor vehicle on a road and causes bodily injury to or the death of a person while the person in charge is under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle.
+(2) A person commits an indictable offence if the person is in charge of a motor vehicle and causes bodily injury to or the death of a person while the person in charge is under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle.
 
-(3) If a person is convicted of an offence against subsection (1) or subsection (2),—
+(3) If a person is convicted of an offence against subsection [(1)](#DLM434807) or subsection [(2)](#DLM434807),—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 5 years or a fine not exceeding $20,000; and
-- (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
+- (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more in the case of a first or second offence against this section or section [56(1)](#DLM434692) or [(2)](#DLM434692), or section [58(1)](#DLM434697), or section [60(1)](#DLM434802).
 
-(4) The imposition of a mandatory disqualification under this section is subject to section 81.
+(3A) If a person is convicted of a third or subsequent offence against this section or section [56(1)](#DLM434692) or [(2)](#DLM434692), or section [58(1)](#DLM434697), or section [60(1)](#DLM434802) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
-1962, No. 135, ss. 30ab(1), (1a), 55(2)
+(3B) Subsection [(3A)](#DLM434807) does not apply if an order is made under section [65](#DLM434820).
+
+(4) The imposition of a mandatory disqualification under this section is subject to section [81](#DLM434887).
+
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AB(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (2) were amended, as from 16 January 2006, by section [34(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352568) Land Transport Amendment Act 2005 (2005 No 77) by omitting the words “on a road”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (3)(b) was substituted, as from 16 January 2006, by section [34(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352568) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsections (3A) and (3B) were inserted, as from 16 January 2006, by section [34(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352568) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434811"></a>
 
 #### 62 Causing injury or death in circumstances to which section 61 does not apply
 
-(1) A person commits an indictable offence if the person causes bodily injury to or the death of a person by carelessly driving a motor vehicle while driving the vehicle while under the influence of drink or a drug, or both, but not so as to commit an offence against section 61.
+(1) A person commits an indictable offence if the person causes bodily injury to or the death of a person by carelessly driving a motor vehicle while driving the vehicle while under the influence of drink or a drug, or both, but not so as to commit an offence against section [61](#DLM434807).
 
-(2) If a person commits an offence against subsection (1),—
+(2) If a person commits an offence against subsection [(1)](#DLM434811),—
 
 - (a) The maximum penalty is imprisonment for a term not exceeding 3 years or a fine not exceeding $10,000; and
 - (b) The court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to section 81.
+(3) The imposition of a mandatory disqualification under this section is subject to section [81](#DLM434887).
 
-1962, No. 135, ss. 30aa(2), (2a), 56(1a)(b)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [30AA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [56(1A)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434812"></a>
 
 #### 63 Further penalty in certain cases where person driving vehicle used in transport service
 
-(1) If a person is convicted of an offence against any of sections 56 to 62 that relates to the driving or attempted driving by that person of a vehicle being used in a transport service (other than a rental service), the court must, in addition to any other penalty the court may impose, disqualify that person from driving a vehicle being used in a transport service (other than a rental service) for such period exceeding 1 year but not more than 10 years as the court thinks fit.
+(1) If a person is convicted of an offence against any of sections [56 to 62](#DLM434692) that relates to the driving or attempted driving by that person of a vehicle being used in a transport service (other than a rental service), the court must, in addition to any other penalty the court may impose, disqualify that person from driving a vehicle being used in a transport service (other than a rental service) for such period exceeding 1 year but not more than 10 years as the court thinks fit.
 
 (2) This section does not limit the power of a court under any other provision of this Act to disqualify a person for a period exceeding 10 years.
 
-(3) This section overrides section 94 (which relates to community-based sentences).
+(3) This section overrides section [94](#DLM435018) (which relates to community-based sentences).
 
-1962, No. 135, s. 30ad
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [30AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 ### Defences
 
@@ -1316,82 +2460,105 @@ the Director must, subject to section 83 and as soon as practicable after being 
 
 #### 64 Defences
 
-(1) It is a defence to proceedings for an offence against section 60 (which relates to failing or refusing to supply a blood specimen) if the court is satisfied, on the evidence of a registered medical practitioner, that the taking of a blood specimen from the defendant would have been prejudicial to the defendant’s health.
+(1) It is a defence to proceedings for an offence against section [60](#DLM434802) (which relates to failing or refusing to supply a blood specimen) if the court is satisfied, on the evidence of a medical practitioner, that the taking of a blood specimen from the defendant would have been prejudicial to the defendant's health.
 
-(2) It is no defence to proceedings for an offence that a provision forming part of sections 68 to 75 has not been strictly complied with or has not been complied with at all, provided there has been reasonable compliance with such of those provisions as apply.
+(2) It is no defence to proceedings for an offence that a provision forming part of sections [68 to 75A](#DLM434827), and [77](#DLM434850) has not been strictly complied with or has not been complied with at all, provided there has been reasonable compliance with such of those provisions as apply.
 
-(3) In any proceedings against any person for an offence against section 52(1)(c) arising out of circumstances in which an enforcement officer exercised powers under section 121(2) and in respect of which a breath screening test or an evidential breath test or a blood test was undergone by the person, it is no defence that—
+(3) In any proceedings against any person for an offence against section [52(1)(c)](#DLM434682) arising out of circumstances in which an enforcement officer exercised powers under section [121(2)](#DLM435116) and in respect of which a breath screening test or an evidential breath test or a blood test was undergone by the person, it is no defence that—
 
-- (a) The breath screening test or evidential breath test indicated that the proportion of alcohol in the person’s breath did not exceed—
+- (a) The breath screening test or evidential breath test indicated that the proportion of alcohol in the person's breath did not exceed—
   - (i) 150 micrograms of alcohol per litre of breath, in the case of a person apparently younger than 20; or
   - (ii) 400 micrograms of alcohol per litre of breath, in any other case; or
-- (b) Any evidence given in respect of the results of a blood test indicates that the proportion of alcohol in the person’s blood did not exceed—
+- (b) Any evidence given in respect of the results of a blood test indicates that the proportion of alcohol in the person's blood did not exceed—
   - (i) 30 milligrams of alcohol per 100 millilitres of blood, in the case of a person apparently younger than 20; or
   - (ii) 80 milligrams of alcohol per 100 millilitres of blood, in any other case.
 
-(4) It is no defence to proceedings for an offence against this Act in respect of the proportion of alcohol in a person’s breath—
+(3A) It is no defence to proceedings for an offence against section [60](#DLM434802) (which relates to failing or refusing to supply a blood specimen) that—
 
-- (a) That there was or may have been an error in the result of the breath screening test; or
+- (a) there was or may have been an error in the result of the breath screening test or evidential breath test; or
+- (b) the occurrence or likely occurrence of any such error did not entitle or empower a person to request or require an evidential breath test or a blood test.
+
+(4) It is no defence to proceedings for an offence against this Act in respect of the proportion of alcohol in a person's breath—
+
+- (a) That there was or may have been an error in the result of the breath screening test or evidential breath test; or
 - (b) That the occurrence or likely occurrence of any such error did not entitle or empower a person to request or require an evidential breath test.
 
-(5) It is no defence to proceedings for an offence against this Act in respect of the proportion of alcohol in a person’s blood—
+(5) It is no defence to proceedings for an offence against this Act in respect of the proportion of alcohol in a person's blood—
 
 - (a) That there was or may have been an error in the result of the breath screening test or evidential breath test; or
 - (b) That the occurrence or likely occurrence of any such error did not entitle or empower a person to request or require an evidential breath test or a blood test.
 
-1962, No. 135, ss. 58(6), 58I, 63(3)
+1962 No 135 ss [58(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [63(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Repeat Offences
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (2) was amended, as from 29 December 2001, by section [5(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128657) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the expression “sections 68 to 75” for the expression “68 to 75A and 77”.
+- Subsection (3A) was inserted, as from 22 June 2005, by section [35](../2005/77-land-transport-amendment-act-2005.md#DLM352569) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (4)(a) was amended, as from 29 December 2001, by section [5(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128657) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by inserting, after the words “the breath screening test”, the words “or evidential breath test”.
+
+</details>
+
+### Repeat offences
 
 <a id="DLM434820"></a>
 
 #### 65 Mandatory penalties for repeat offences involving use of alcohol or drugs
 
-(1) This section applies to offences against any of sections 56 to 62.
+(1) This section applies to offences against any of sections [56 to 62](#DLM434692).
 
 (2) If—
 
 - (a) A court convicts a person of an offence to which this section applies; and
 - (b) The person convicted has previously been convicted of such an offence committed within 5 years of the date of the commission of the offence being dealt with by the court,—
 
-the court must (unless prevented by subsection (3)) make an order requiring the person to attend an Assessment Centre and disqualifying the person from holding or obtaining a driver licence until the Director removes that disqualification under section 100.
+the court must (unless prevented by subsection [(3)](#DLM434820)) make an order requiring the person to attend an Assessment Centre and disqualifying the person from holding or obtaining a driver licence until the Director removes that disqualification under section [100](#DLM435064).
 
-(3) The court may not make an order referred to in subsection (2) unless at least 1 of the offences was—
+(3) The court may not make an order referred to in subsection [(2)](#DLM434820) unless at least 1 of the offences was—
 
 - (a) An offence to which this section applies where either—
-  - (i) The proportion of alcohol in the person’s breath, as ascertained by an evidential breath test, exceeded 1,000 micrograms of alcohol per litre of breath; or
-  - (ii) The proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen, exceeded 200 milligrams of alcohol per 100 millilitres of blood; or
-- (b) An offence against section 59 or section 60 (which relate to failing to remain or to accompany or to permit a blood specimen to be taken for the purposes of the administration of breath tests and blood tests).
+  - (i) The proportion of alcohol in the person's breath, as ascertained by an evidential breath test, exceeded 1,000 micrograms of alcohol per litre of breath; or
+  - (ii) The proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen, exceeded 200 milligrams of alcohol per 100 millilitres of blood; or
+- (b) An offence against section [59](#DLM434801) or section [60](#DLM434802) (which relate to failing to remain or to accompany or to permit a blood specimen to be taken for the purposes of the administration of breath tests and blood tests).
 
-(4) A person in respect of whom an order is made under subsection (2) must pay to the court the prescribed Assessment Centre fee (regardless of whether or not the person attends an Assessment Centre), and the fee is recoverable as if it were a fine.
+(4) The court must make an order that requires a person to attend an Assessment Centre and that disqualifies that person from holding or obtaining a driver licence until the Director removes that disqualification under section [100](#DLM435064) if—
 
-(5) For the purposes of this section, a conviction for an offence against a provision of the Transport Act 1962 corresponding to an offence to which this section applies is to be treated as a conviction for an offence specified in subsection (1).
+- (a) the court convicts that person of a third or subsequent offence to which this section applies; and
+- (b) the 2 or more previous offences were committed within 5 years of the date of the commission of the offence being dealt with by the court.
 
-1962, No. 135, s. 30a
+(5) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) corresponding to an offence to which this section applies is to be treated as a conviction for an offence specified in subsection [(1)](#DLM434820).
 
-### Name Suppression
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was substituted, as from 16 January 2006, by section [36](../2005/77-land-transport-amendment-act-2005.md#DLM352570) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+### Name suppression
 
 <a id="DLM434823"></a>
 
 #### 66 Names of drivers convicted of alcohol or drug-related offences may not be suppressed
 
-Unless for special reasons the court thinks fit to order otherwise, the power of prohibiting the publication of the names of accused persons or of reports or accounts of their arrest, trial, conviction, or sentence conferred on a court by section 138 or section 140 of the Criminal Justice Act 1985, or by any other enactment, is not exercisable in the case of a person who is convicted of an offence against any of sections 56 to 62.
+Unless for special reasons the court thinks fit to order otherwise, the power of prohibiting the publication of the names of accused persons or of reports or accounts of their arrest, trial, conviction, or sentence conferred on a court by section [138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) or section [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), or by any other enactment, is not exercisable in the case of a person who is convicted of an offence against any of sections [56 to 62](#DLM434692).
 
-1962, No. 135, s. 61
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Blood Test Fee
+### Blood test fee
 
 <a id="DLM434825"></a>
 
 #### 67 Blood test fee
 
-(1) A person who, having undergone a blood test, is convicted of an offence against any of sections 56(2), 57(2), 58, 61(1)(b), 61(2), and 62 is liable to pay the blood test fee that applied on the day on which the offence was committed; and the blood test fee is deemed to be a fine imposed on the conviction of the person for the offence.
+(1) A person who, having undergone a blood test, is convicted of an offence against any of sections [56(2)](#DLM434692), [57(2)](#DLM434696), [58](#DLM434697), [61(1)(b)](#DLM434807), [61(2)](#DLM434807), and [62](#DLM434811) is liable to pay the blood test fee that applied on the day on which the offence was committed; and the blood test fee is deemed to be a fine imposed on the conviction of the person for the offence.
 
 (2) The Minister of Police may from time to time, by notice in the *Gazette*, prescribe a blood test fee for the purposes of this section.
 
-1962, No. 135, s. 30ab(4)
+1962 No 135 s [30A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Enforcement Procedures for Offences Involving Intoxication
+### Enforcement procedures for offences involving intoxication
 
 <a id="DLM434827"></a>
 
@@ -1405,15 +2572,15 @@ Unless for special reasons the court thinks fit to order otherwise, the power of
   - (i) The driver of the vehicle at the time of the accident; or
   - (ii) If the enforcement officer is unable to ascertain who the driver of the motor vehicle was at the time of the accident, a person whom the officer has good cause to suspect was in the motor vehicle at the time of the accident.
 
-(2) An enforcement officer may not require a person who is in a hospital or doctor’s surgery as a result of an accident involving a motor vehicle to undergo a breath screening test.
+(2) An enforcement officer may not require a person who is in a hospital or doctor's surgery as a result of an accident involving a motor vehicle to undergo a breath screening test.
 
-(3) A person who has undergone a breath screening test under thus section must remain at the place where the person underwent the test until after the result of the test is ascertained, and an enforcement officer may arrest the person without warrant if the person refuses or fails to remain at that place.
+(3) A person who has undergone a breath screening test under this section must remain at the place where the person underwent the test until after the result of the test is ascertained, and an enforcement officer may arrest the person without warrant if the person refuses or fails to remain at that place.
 
-(4) If an enforcement officer is entitled to require a person to undergo a breath screening test, the officer may also require that person to undergo a test using a passive breath-testing device, which test is one where the officer holds a passive breath-testing device near the person’s mouth for the purpose of ascertaining whether or not there is any alcohol in the person’s breath.
+(4) If an enforcement officer is entitled to require a person to undergo a breath screening test, the officer may also require that person to undergo a test using a passive breath-testing device, which test is one where the officer holds a passive breath-testing device near the person's mouth for the purpose of ascertaining whether or not there is any alcohol in the person's breath.
 
 (5) The use or non-use of a passive breath-testing device does not of itself affect the validity of a breath screening test.
 
-1962, No. 135, s. 58a
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [58A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434828"></a>
 
@@ -1421,14 +2588,14 @@ Unless for special reasons the court thinks fit to order otherwise, the power of
 
 (1) An enforcement officer may require a person to accompany an enforcement officer to a place where it is likely that the person can undergo an evidential breath test or a blood test (or both) when required to do so by the officer, if—
 
-- (a) The person has undergone a breath screening test under section 68 and it appears to the officer that the test indicates that the proportion of alcohol in the person’s breath exceeds 400 micrograms of alcohol per litre of breath; or
-- (b) It appears to the officer that the person is younger than 20 and that a breath screening test undergone by the person under section 68 indicates that there is some alcohol in the person’s breath; or
-- (c) The person fails or refuses to undergo a breath screening test without delay after having been required to do so by the officer under section 68; or
-- (d) The person could be required to undergo a breath screening test without delay under section 68 but cannot be tested because either a breath screening device is not readily available or for any reason a breath screening test cannot then be carried out, and there is good cause to suspect that the person has consumed drink.
+- (a) The person has undergone a breath screening test under section [68](#DLM434827) and it appears to the officer that the test indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath; or
+- (b) It appears to the officer that the person is younger than 20 and that a breath screening test undergone by the person under section [68](#DLM434827) indicates that there is some alcohol in the person's breath; or
+- (c) The person fails or refuses to undergo a breath screening test without delay after having been required to do so by the officer under section [68](#DLM434827); or
+- (d) The person could be required to undergo a breath screening test without delay under section [68](#DLM434827) but cannot be tested because either a breath screening device is not readily available or for any reason a breath screening test cannot then be carried out, and there is good cause to suspect that the person has consumed drink.
 
-(2) If it is not practicable for a person to undergo an evidential breath test at a place to which the person has accompanied an enforcement officer under subsection (1), an enforcement officer may require the person to accompany the officer to any other place where it is likely that the person can undergo an evidential breath test or a blood test (or both).
+(2) If it is not practicable for a person to undergo an evidential breath test at a place to which the person has accompanied an enforcement officer under subsection [(1)](#DLM434828), an enforcement officer may require the person to accompany the officer to any other place where it is likely that the person can undergo an evidential breath test or a blood test (or both).
 
-(3) For the avoidance of doubt, it is declared that an enforcement officer may require a person to accompany the officer to a place under subsection (1) if—
+(3) For the avoidance of doubt, it is declared that an enforcement officer may require a person to accompany the officer to a place under subsection [(1)](#DLM434828) if—
 
 - (a) It is likely that the person can undergo an evidential breath test at that place, whether or not it is likely that the person can undergo a blood test at that place; or
 - (b) It is likely that the person can undergo a blood test at that place, whether or not it is likely that the person can undergo an evidential breath test at that place.
@@ -1436,7 +2603,7 @@ Unless for special reasons the court thinks fit to order otherwise, the power of
 (4) If a person—
 
 - (a) Has accompanied an enforcement officer to a place under this section; or
-- (b) Has been arrested under subsection (6) and taken to or detained at a place,—
+- (b) Has been arrested under subsection [(6)](#DLM434828) and taken to or detained at a place,—
 
 an enforcement officer may require the person to undergo without delay at that place an evidential breath test (whether or not the person has already undergone a breath screening test).
 
@@ -1446,153 +2613,189 @@ an enforcement officer may require the person to undergo without delay at that p
 - (b) If the person has accompanied an enforcement officer to a place under this section, remain at that place until the person is required either to undergo an evidential breath test or a blood test under this Act, or to accompany an enforcement officer to another place under this section:
 - (c) If the person has undergone an evidential breath test under this section, remain at the place where the person underwent the test until after the result of the test is ascertained.
 
-(6) An enforcement officer may arrest without warrant a person who contravenes subsection (5).
+(6) An enforcement officer may arrest without warrant a person who contravenes subsection [(5)](#DLM434828).
 
-(7) An enforcement officer may not require a person who is in a hospital or doctor’s surgery as a result of an accident involving a motor vehicle to undergo an evidential breath test.
+(7) An enforcement officer may not require a person who is in a hospital or doctor's surgery as a result of an accident involving a motor vehicle to undergo an evidential breath test.
 
-1962, No. 135, s. 58b
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [58B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434829"></a>
 
 #### 70 Person may be required to undergo further evidential breath test if initial test fails to produce result
 
-(1) If for any reason an evidential breath test carried out under section 69 by an enforcement officer fails to produce a result, the enforcement officer may, at his or her discretion, either require the person to undergo without delay a further evidential breath test or proceed as if section 72(1)(c) applies.
+(1) If for any reason an evidential breath test carried out under section [69](#DLM434828) by an enforcement officer fails to produce a result, the enforcement officer may, at his or her discretion, either require the person to undergo without delay a further evidential breath test or proceed as if section [72(1)(c)](#DLM434833) applies.
 
-(2) A requirement made under subsection (1) is deemed to be a requirement under section 69(4).
+(2) A requirement made under subsection [(1)](#DLM434829) is deemed to be a requirement under section [69(4)](#DLM434828).
+
+<a id="DLM434830"></a>
+
+#### 70A Right to elect blood test
+
+(1) If the result of a person's evidential breath test appears to be positive, the person has the right, within 10 minutes of being advised by an enforcement officer of the matters specified in section [77(3)(a)](#DLM434850) (which sets out the conditions of the admissibility of the test), to elect to have a blood test to assess the proportion of alcohol in his or her blood.
+
+(2) This section is for the avoidance of doubt.
+
+<details><summary>Amendment history</summary>
+
+- Section 70A was inserted, as from 29 December 2001, by section [6](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128658) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+
+</details>
 
 <a id="DLM434832"></a>
 
-#### 71 Meaning of “apparently younger than 20”
+#### 71 Meaning of **apparently younger than 20**
 
-(1) For the purposes of section 69(1)(b), an enforcement officer is entitled to regard a person as being younger than 20 if—
+(1) For the purposes of section [69(1)(b)](#DLM434828), an enforcement officer is entitled to regard a person as being younger than 20 if—
 
 - (a) The person produces a driver licence showing that the person is younger than 20; or
 - (b) The person produces a driver licence showing that the person is 20 or older, but the officer has good cause to suspect that the licence has been issued to some other person or is invalid or that the person who produced the licence is younger than 20; or
 - (c) The person fails to produce a driver licence and is unable to satisfy the officer by some other means that the person is 20 or older.
 
-(2) An enforcement officer is not obliged to take any further steps, other than requiring the production of a driver licence, to ascertain the age of a person for the purposes of section 69.
+(2) An enforcement officer is not obliged to take any further steps, other than requiring the production of a driver licence, to ascertain the age of a person for the purposes of section [69](#DLM434828).
 
-1962, No. 135, s. 58b(1a)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [58B(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434833"></a>
 
 #### 72 Who must give blood specimen at places other than hospital or surgery
 
-(1) A person must permit a registered medical practitioner or medical officer to take a blood specimen from the person when required to do so by an enforcement officer if—
+(1) A person must permit a medical practitioner or medical officer to take a blood specimen from the person when required to do so by an enforcement officer if—
 
-- (a) The person fails or refuses to undergo without delay an evidential breath test after having been required to do so by an enforcement officer under section 69; or
-- (b) The person has undergone an evidential breath test under section 69(4) (other than a test carried out by means of a conclusive evidential breath-testing device that indicates that the proportion of alcohol in the person’s breath exceeds 600 micrograms of alcohol per litre of breath), and—
+- (a) The person fails or refuses to undergo without delay an evidential breath test after having been required to do so by an enforcement officer under section [69](#DLM434828); or
+- (b) The person has undergone an evidential breath test under section [69(4)](#DLM434828), and—
   - (i) It appears to the officer that the test is positive; and
-  - (ii) Within 10 minutes of being advised by an enforcement officer of the matters specified in section 77(3)(a) (which sets out the conditions of the admissibility of the test), the person advises the officer that the person wishes to undergo a blood test; or
-- (c) An evidential breath testing device is not readily available at the place to which the person has accompanied an enforcement officer under section 69 (whether or not at the time the requirement was made it was likely that the person could undergo an evidential breath test at that place) or to which the person has been taken under arrest (as the case may be), or for any reason an evidential breath test cannot then be carried out at that place; or
-- (d) The officer has arrested the person under section 120(1) and has good cause to suspect that the person has committed an offence against any of sections 56 to 62, and either—
-  - (i) A registered medical practitioner has examined the person and believes that the person may be under the influence of drink or a drug, or both; or
-  - (ii) The person has refused to be examined by a registered medical practitioner for the purposes of this paragraph.
+  - (ii) Within 10 minutes of being advised by an enforcement officer of the matters specified in section [77(3)(a)](#DLM434850) (which sets out the conditions of the admissibility of the test), the person advises the officer that the person wishes to undergo a blood test; or
+- (c) An evidential breath testing device is not readily available at the place to which the person has accompanied an enforcement officer under section [69](#DLM434828) (whether or not at the time the requirement was made it was likely that the person could undergo an evidential breath test at that place) or to which the person has been taken under arrest (as the case may be), or for any reason an evidential breath test cannot then be carried out at that place; or
+- (d) The officer has arrested the person under section [120(1)](#DLM435115) and has good cause to suspect that the person has committed an offence against any of sections [56 to 62](#DLM434692), and either—
+  - (i) A medical practitioner has examined the person and believes that the person may be under the influence of drink or a drug, or both; or
+  - (ii) The person has refused to be examined by a medical practitioner for the purposes of this paragraph.
 
-(2) A person who has been required by an enforcement officer under subsection (1) to permit the taking of a blood specimen must, without delay after being requested to do so by a registered medical practitioner or medical officer, permit that practitioner or medical officer to take a blood specimen from that person.
+(2) A person who has been required by an enforcement officer under subsection [(1)](#DLM434833) to permit the taking of a blood specimen must, without delay after being requested to do so by a medical practitioner or medical officer, permit that practitioner or medical officer to take a blood specimen from that person.
 
-(3) If it is not practicable for a blood specimen to be taken from a person by a registered medical practitioner or medical officer at a place where the person has been required under this section to permit the taking of a blood specimen, the person must accompany an enforcement officer to any other place where it is likely that a blood specimen can be taken from the person by a registered medical practitioner or medical officer if the officer requires the person to do so.
+(3) If it is not practicable for a blood specimen to be taken from a person by a medical practitioner or medical officer at a place where the person has been required under this section to permit the taking of a blood specimen, the person must accompany an enforcement officer to any other place where it is likely that a blood specimen can be taken from the person by a medical practitioner or medical officer if the officer requires the person to do so.
 
-(4) If a blood specimen taken under this section is insufficient to be divided into 2 parts in accordance with section 74(1),—
+(4) If a blood specimen taken under this section is insufficient to be divided into 2 parts in accordance with section [74(1)](#DLM434841),—
 
-- (a) The person from whom the specimen was taken must permit a registered medical practitioner or medical officer to take a further blood specimen immediately after being requested to so by the registered medical practitioner or medical officer; and
+- (a) The person from whom the specimen was taken must permit a medical practitioner or medical officer to take a further blood specimen immediately after being requested to so by the medical practitioner or medical officer; and
 - (b) A further blood specimen so taken is to be treated as part of the original blood specimen taken from the person.
 
 (5) An enforcement officer may arrest a person without warrant if the person—
 
 - (a) Fails or refuses to accompany an enforcement officer to a place when required to do so under this section; or
-- (b) Having accompanied an enforcement officer to a place under this section, fails or refuses to remain at that place until requested by a registered medical practitioner or medical officer to permit a blood specimen to be taken under this section.
+- (b) Having accompanied an enforcement officer to a place under this section, fails or refuses to remain at that place until requested by a medical practitioner or medical officer to permit a blood specimen to be taken under this section.
 
-1962, No. 135, s. 58c
+1962 No 135 s [58C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 72 was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” wherever it occurred. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (1)(b) was amended, as from 29 December 2001, by section [7](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128660) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104), by omitting the words “(other than a test carried out by means of a conclusive evidential breath-testing device that indicates that the proportion of alcohol in the person's breath exceeds 600 micrograms of alcohol per litre of breath)”.
+
+</details>
 
 <a id="DLM434836"></a>
 
 #### 73 Who must give blood specimen in hospital or surgery
 
-(1) A person who is under examination, care, or treatment in a hospital or doctor’s surgery must permit a blood specimen to be taken from the person by—
+(1) A person who is under examination, care, or treatment in a hospital or doctor's surgery must permit a blood specimen to be taken from the person by—
 
-- (a) The registered medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
-- (b) Another registered medical practitioner or a medical officer.
+- (a) The medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
+- (b) Another medical practitioner or a medical officer.
 
-(2) If a person under examination, care, or treatment in a hospital or doctor’s surgery is unconscious, a blood specimen may be taken from the person under this section by—
+(2) If a person under examination, care, or treatment in a hospital or doctor's surgery is unconscious, a blood specimen may be taken from the person under this section by—
 
-- (a) The registered medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
-- (b) Another registered medical practitioner or a medical officer.
+- (a) The medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
+- (b) Another medical practitioner or a medical officer.
 
-(3) The registered medical practitioner who is in immediate charge of the examination, care, or treatment of the person in a hospital or doctor’s surgery—
+(3) The medical practitioner who is in immediate charge of the examination, care, or treatment of the person in a hospital or doctor's surgery—
 
-- (a) May cause a blood specimen to be taken by another registered medical practitioner or a medical officer; and
-- (b) Must either take a blood specimen or cause a blood specimen to be taken by another registered medical practitioner or a medical officer, if an enforcement officer requests him or her to do so,—
+- (a) May cause a blood specimen to be taken by another medical practitioner or a medical officer; and
+- (b) Must either take a blood specimen or cause a blood specimen to be taken by another medical practitioner or a medical officer, if an enforcement officer requests him or her to do so,—
 
 whether or not the person has consented to the taking of the specimen and whether or not the person is capable of giving consent.
 
-(4) If the specimen originally taken is insufficient to be divided into 2 parts in accordance with section 74(1), the registered medical practitioner who is in immediate charge of the examination, care, or treatment of the person may take or cause to be taken by another registered medical practitioner or a medical officer a further blood specimen (which further specimen is for the purposes of this Act to be treated as a part of the original blood specimen taken from the person), whether or not the person has consented to the taking of the specimen and whether or not the person is capable of giving consent.
+(4) If the specimen originally taken is insufficient to be divided into 2 parts in accordance with section [74(1)](#DLM434841), the medical practitioner who is in immediate charge of the examination, care, or treatment of the person may take or cause to be taken by another medical practitioner or a medical officer a further blood specimen (which further specimen is for the purposes of this Act to be treated as a part of the original blood specimen taken from the person), whether or not the person has consented to the taking of the specimen and whether or not the person is capable of giving consent.
 
-(5) A blood specimen may be taken under any provision of this section (other than subsection (3)(b)) only if the registered medical practitioner—
+(5) Despite subsection [(3)(b)](#DLM434836), a blood specimen may be taken under any provision of this section only if the medical practitioner—
 
-- (a) Has reasonable grounds to suspect that the person is in the hospital or doctor’s surgery as a result of an accident involving a motor vehicle; and
-- (b) Has examined the person and is satisfied that the taking of the blood specimen would not be prejudicial to the person’s proper care or treatment; and
+- (a) Has reasonable grounds to suspect that the person is in the hospital or doctor's surgery as a result of an accident involving a motor vehicle; and
+- (b) Has examined the person and is satisfied that the taking of the blood specimen would not be prejudicial to the person's proper care or treatment; and
 - (c) Tells the person (unless the person is unconscious) that the blood specimen is being or was taken under this section for evidential purposes.
 
 (6) If a blood specimen is taken under this section from a person who is unconscious, the medical practitioner or medical officer who took the specimen must notify the person in writing as soon as practicable that the specimen was taken under this section for evidential purposes.
 
-(7) No civil or criminal proceedings may be taken against the Health Funding Authority, a hospital and health service, or any other person in respect of the taking of a blood specimen under this section, or in respect of the sending of a blood specimen to an approved analyst, on the ground of lack of consent of a person whose consent to the taking of the blood specimen would have been otherwise required by law if this section had not been enacted.
+(7) No civil or criminal proceedings may be taken against the the Crown, a district health board, or any other person in respect of the taking of a blood specimen under this section, or in respect of the sending of a blood specimen to an approved analyst, on the ground of lack of consent of a person whose consent to the taking of the blood specimen would have been otherwise required by law if this section had not been enacted.
 
-(8) Nothing in subsection (7) applies to any proceeding on the ground of any negligent act or omission in the taking of a blood specimen.
+(8) Nothing in subsection [(7)](#DLM434836) applies to any proceeding on the ground of any negligent act or omission in the taking of a blood specimen.
 
-1962, No. 135, s. 58d
+1962 No 135 s [58D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) to (5) were amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” wherever it occurred. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (5) was amended, as from 22 June 2005, by section [37(a)](../2005/77-land-transport-amendment-act-2005.md#DLM352571) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “Despite subsection (3)(b), a” for the word “A” in the first place that it appears. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (5) was amended, as from 22 June 2005, by section [37(b)](../2005/77-land-transport-amendment-act-2005.md#DLM352571) Land Transport Amendment Act 2005 (2005 No 77) by omitting the words “(other than subsection (3)(b))”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (7) was amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words “the Crown, a district health board” for the words “Health Funding Authority, a hospital and health service”.
+
+</details>
 
 <a id="DLM434841"></a>
 
 #### 74 Procedure for dealing with blood specimens
 
-(1) A blood specimen taken under section 72 or section 73 must be divided into 2 parts, and—
+(1) A blood specimen taken under section [72](#DLM434833) or section [73](#DLM434836) must be divided into 2 parts, and—
 
 - (a) Each part must be placed in a separate bottle and the bottle must then be sealed; and
 - (b) Each part is a blood specimen for the purposes of this Act.
 
 (2) One or more preservative substances and anti-coagulant substances may be added to a blood specimen by placing them in the bottle, whether before or after the specimen is taken and placed in the bottle.
 
-(3) In the case of a blood specimen taken under section 72, an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post by registered post or cause to be posted by registered post, both parts of the blood specimen to an approved analyst for the analysis of 1 of those parts and the custody of the other.
+(3) In the case of a blood specimen taken under section [72](#DLM434833), an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post by registered post or cause to be posted by registered post, both parts of the blood specimen to an approved analyst for the analysis of 1 of those parts and the custody of the other.
 
-(4) In the case of a blood specimen taken under section 73, the registered medical practitioner or medical officer by whom the specimen was taken must,—
+(4) In the case of a blood specimen taken under section [73](#DLM434836), the medical practitioner or medical officer by whom the specimen was taken must,—
 
-- (a) Within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted by registered post, both parts of the blood specimen to an approved analyst for the analysis of 1 of those parts and the custody of the other; and
+- (a) Within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted by post, both parts of the blood specimen to an approved analyst for the analysis of 1 of those parts and the custody of the other; and
 - (b) Give the Commissioner a written notification—
   - (i) Identifying the approved analyst to whom the parts of the blood specimen were (or are being) delivered or posted; and
   - (ii) Naming the person from whom the blood specimen was taken.
 
 (5) If a person from whom a blood specimen was taken wishes to have the specimen analysed by a private analyst,—
 
-- (a) The person (or the person’s solicitor or counsel) may apply to the Commissioner in accordance with subsection (7); and
-- (b) If the application complies with subsection (7),—
-  - (i) The Commissioner, or a person authorised for the purpose by the Commissioner, must forward a copy of the application to the approved analyst to whom the blood specimen taken from the person was delivered or posted under subsection (3) or subsection (4); and
+- (a) The person (or the person's solicitor or counsel) may apply to the Commissioner in accordance with subsection [(7)](#DLM434841); and
+- (b) If the application complies with subsection [(7)](#DLM434841),—
+  - (i) The Commissioner, or a person authorised for the purpose by the Commissioner, must forward a copy of the application to the approved analyst to whom the blood specimen taken from the person was delivered or posted under subsection [(3)](#DLM434841) or subsection [(4)](#DLM434841); and
   - (ii) That analyst must send by registered post, personal delivery, or delivery by courier 1 part of that blood specimen to the private analyst specified in the application.
 
-(6) If an application under subsection (5) does not comply with subsection (7), the Commissioner or authorised person may refuse to forward a copy of the application to the approved analyst.
+(6) If an application under subsection [(5)](#DLM434841) does not comply with subsection [(7)](#DLM434841), the Commissioner or authorised person may refuse to forward a copy of the application to the approved analyst.
 
-(7) An application under subsection (5)(a) must—
+(7) An application under subsection [(5)(a)](#DLM434841) must—
 
 - (a) Be made in writing to the Commissioner not later than 28 days after—
   - (i) The date on which a summons in respect of an offence against this Act (which offence is an offence arising out of the circumstances in respect of which the blood specimen was taken) is served on the defendant; or
-  - (ii) If the defendant is arrested under a warrant under section 19 or section 147 of the Summary Proceedings Act 1957 in respect of any such offence, the date on which the defendant is so arrested; or
-  - (iii) In any case to which subparagraph (i) or subparagraph (ii) does not apply, the date on which the defendant is first charged in court with any such offence; and
+  - (ii) If the defendant is arrested under a warrant under section [19](../1957/87-summary-proceedings-act-1957.md#DLM311300) or section [147](../1957/87-summary-proceedings-act-1957.md#DLM313135) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) in respect of any such offence, the date on which the defendant is so arrested; or
+  - (iii) In any case to which subparagraph [(i)](#DLM434841) or subparagraph [(ii)](#DLM434841) does not apply, the date on which the defendant is first charged in court with any such offence; and
 - (b) State the full name and address and the occupation of the person and the date of the alleged offence; and
 - (c) Identify the private analyst to whom the part of the blood specimen is to be sent and the address of the private analyst.
 
-(8) A blood specimen sent to an approved analyst under subsection (3) or subsection (4) may be destroyed at any time later than 1 year after the date the specimen was so sent.
+(8) A blood specimen sent to an approved analyst under subsection [(3)](#DLM434841) or subsection [(4)](#DLM434841) may be destroyed at any time later than 1 year after the date the specimen was so sent.
 
-1962, No. 135, s. 58f
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [58F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Evidential Provisions
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” in both places it occurred. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+### Evidential provisions
 
 <a id="DLM434844"></a>
 
 #### 75 Certificates in blood-alcohol proceedings
 
-(1) Except as provided in section 79, production of a certificate to which this section applies in proceedings for an offence against this Part is sufficient evidence, in the absence of proof to the contrary, of such of the matters as are stated in the certificate and of the sufficiency of the authority and qualifications of the person by whom the certificate is made and, in the case of a certificate referred to in subsection (5), of the person who carried out the analysis.
+(1) Except as provided in section [79](#DLM434855), production of a certificate to which this section applies in proceedings for an offence against this Part is sufficient evidence, in the absence of proof to the contrary, of such of the matters as are stated in the certificate and of the sufficiency of the authority and qualifications of the person by whom the certificate is made and, in the case of a certificate referred to in subsection [(5)](#DLM434844), of the person who carried out the analysis.
 
-(2) This section applies to a certificate purporting to be signed by a registered medical practitioner or medical officer and certifying that—
+(2) This section applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying that—
 
 - (a) A specimen of venous blood was taken by the practitioner or medical officer in accordance with normal medical procedures from a person named in the certificate; and
 - (b) The specimen was divided by the practitioner or medical officer into 2 parts, or the specimen was insufficient for division and the practitioner or medical officer took a further specimen; and
@@ -1600,20 +2803,20 @@ whether or not the person has consented to the taking of the specimen and whethe
 - (d) Each such separate bottle was received by the practitioner or medical officer in a sealed blood specimen collecting kit; and
 - (e) The practitioner or medical officer handed each such separate bottle to an enforcement officer named in the certificate.
 
-(3) This section also applies to a certificate purporting to be signed by a registered medical practitioner and certifying that—
+(3) This section also applies to a certificate purporting to be signed by a medical practitioner and certifying that—
 
-- (a) The person named in the certificate was in a hospital or doctor’s surgery; and
-- (b) The practitioner, being a registered medical practitioner in immediate charge of the examination, care, or treatment of that person, took a blood specimen or caused a blood specimen to be taken by any other registered medical practitioner or any medical officer from the person under section 73; and
-- (c) At the time the blood specimen was taken from the person, the practitioner had reasonable grounds to suspect that the person was in the hospital or doctor’s surgery as a result of an accident involving a motor vehicle; and
-- (d) Before taking the blood specimen or causing the blood specimen to be taken from the person, the practitioner examined the person and was satisfied that the taking of the blood specimen would not be prejudicial to the person’s proper care or treatment; and
+- (a) The person named in the certificate was in a hospital or doctor's surgery; and
+- (b) The practitioner, being a medical practitioner in immediate charge of the examination, care, or treatment of that person, took a blood specimen or caused a blood specimen to be taken by any other medical practitioner or any medical officer from the person under section [73](#DLM434836); and
+- (c) At the time the blood specimen was taken from the person, the practitioner had reasonable grounds to suspect that the person was in the hospital or doctor's surgery as a result of an accident involving a motor vehicle; and
+- (d) Before taking the blood specimen or causing the blood specimen to be taken from the person, the practitioner examined the person and was satisfied that the taking of the blood specimen would not be prejudicial to the person's proper care or treatment; and
 - (e) The practitioner either—
-  - (i) Told the person that the blood specimen was being or had been taken under section 73 for evidential purposes; or
-  - (ii) If the person was unconscious when the specimen was taken, notified the person in writing as soon as practicable that the blood specimen was taken under section 73 for evidential purposes.
+  - (i) Told the person that the blood specimen was being or had been taken under section [73](#DLM434836) for evidential purposes; or
+  - (ii) If the person was unconscious when the specimen was taken, notified the person in writing as soon as practicable that the blood specimen was taken under section [73](#DLM434836) for evidential purposes.
 
-(4) This section also applies to a certificate purporting to be signed by a registered medical practitioner or medical officer and certifying—
+(4) This section also applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying—
 
-- (a) All the matters referred to in paragraphs (a) to (d) of subsection (2); and
-- (b) That the practitioner or medical officer sent or caused to be sent by registered post, personal delivery, or delivery by courier, on a specified date, both parts of the specimen (or both specimens) to a specified approved analyst in accordance with section 74; and
+- (a) All the matters referred to in paragraphs [(a) to (d)](#DLM434844) of subsection (2); and
+- (b) That the practitioner or medical officer sent or caused to be sent by post, personal delivery, or delivery by courier, on a specified date, both parts of the specimen (or both specimens) to a specified approved analyst in accordance with section [74](#DLM434841); and
 - (c) That the practitioner or medical officer notified the Commissioner in writing of the approved analyst to whom the parts of the specimen (or the specimens) were delivered or posted.
 
 (5) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that—
@@ -1622,11 +2825,47 @@ whether or not the person has consented to the taking of the specimen and whethe
 - (b) On analysis of the blood specimen by an analyst specified in the certificate, a specified proportion of alcohol or of a drug, or both (as the case may be), was found in the specimen; and
 - (c) No such deterioration or congealing was found as would prevent a proper analysis.
 
-(6) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under section 74, a part of a blood specimen was posted to a specified private analyst by registered post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
+(6) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under section [74](#DLM434841), a part of a blood specimen was posted to a specified private analyst by registered post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
 
 (7) For the purposes of this section, it is not necessary for the person making a certificate to specify his or her entitlement to give the certificate if the certificate indicates that the person belongs to the general category of persons who may make such a certificate.
 
-1962, No. 135, s. 58g
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [58G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsections (2) to (4) were amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” wherever it occurred. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+<a id="DLM434846"></a>
+
+#### 75A Certificates of compliance for evidential breath-testing devices
+
+(1) An evidential breath-testing device must be supported by a certificate of compliance given under this section by a person authorised for the purpose by the Science Minister.
+
+(2) At any trial or defended hearing for an offence involving excess breath alcohol recorded by the device (being an offence committed on or after the commencement of this section), the prosecution must produce to the court a certified copy of the certificate of compliance. The certification must be given by a person authorised for the purpose by the Commissioner and must state that the copy is a true copy of the original certificate.
+
+(3) Subject to subsection [(4)](#DLM434846), a certificate of compliance or a certified copy of it that is produced under subsection [(2)](#DLM434846) is for all purposes conclusive evidence of the matters stated in the certificate, and neither the matters stated in the certificate nor the manufacturer's specifications for the device concerned may be challenged, called into question, or put in issue in any proceedings in respect of an offence involving excess breath alcohol recorded by the device.
+
+(4) In the absence of proof to the contrary, a document purporting to be a certificate of compliance or a certified copy of a certificate of compliance—
+
+- (a) must be treated as such a certificate or certified copy; and
+- (b) is conclusive evidence of the sufficiency of the authority of the person who signed the document.
+
+(5) After consultation with the Minister and the Minister of Justice, the Minister of Police must, by notice in the *Gazette*, specify for each kind of evidential breath-testing device the matters that are required to be stated in a certificate of compliance.
+
+(6) Without limiting subsection [(5)](#DLM434846),—
+
+- (a) in the case of any kind of evidential breath-testing device approved after the commencement of this section, the notice under subsection [(5)](#DLM434846) must be given in conjunction with the notice approving that kind of device:
+- (b) a notice under subsection [(5)](#DLM434846) must specify the maximum period of service for the relevant kind of device, and must require a certificate of compliance to specify the date on which that period began or begins:
+- (c) a notice under subsection [(5)](#DLM434846) must specify the maximum period permitted between the date on which a certificate of compliance is issued and the date by which a test result must be obtained, and must require a certificate of compliance to specify the date on which the certificate of compliance was issued:
+- (d) a notice under subsection [(5)](#DLM434846) must require a certificate of compliance to include a statement to the effect that the device is being maintained within the manufacturer's specifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 75A was inserted, as from 29 December 2001, by section [8](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128661) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104). *See* section [16](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128670) of that Act for savings and transitional provisions relating to certificates of compliance.
+
+</details>
 
 <a id="DLM434848"></a>
 
@@ -1634,71 +2873,82 @@ whether or not the person has consented to the taking of the specimen and whethe
 
 (1) In proceedings for an offence against this Act it is to be presumed, in the absence of proof to the contrary, that,—
 
-- (a) If a certificate referred to in section 75 names a person having the same name, address, and occupation as the defendant as the person from whom the specimen of blood was taken, the specimen was taken from the defendant:
-- (b) Every approved analyst who signed a certificate referred to in section 75(5) was duty authorised to sign it:
-- (c) If the bottle in which a blood specimen (or part of a blood specimen) was placed was received by a registered medical practitioner or medical officer in a sealed blood specimen collecting kit, the bottle contained a substance (whether or not a combination or mixture of 2 or more substances) and that substance was a preservative and anti-coagulant.
+- (a) If a certificate referred to in section [75](#DLM434844) names a person having the same name, address, and occupation as the defendant as the person from whom the specimen of blood was taken, the specimen was taken from the defendant:
+- (b) Every approved analyst who signed a certificate referred to in section [75(5)](#DLM434844) was duly authorised to sign it:
+- (c) If the bottle in which a blood specimen (or part of a blood specimen) was placed was received by a medical practitioner or medical officer in a sealed blood specimen collecting kit, the bottle contained a substance (whether or not a combination or mixture of 2 or more substances) and that substance was a preservative and anti-coagulant.
 
-(2) On the request of a person from whom a blood specimen has been taken under section 72 or section 73, or of the person’s solicitor or counsel, copies of any certificates referred to in subsection (1) that relate to that blood specimen must be supplied by the prosecutor to the person making the request.
+(2) On the request of a person from whom a blood specimen has been taken under section [72](#DLM434833) or section [73](#DLM434836), or of the person's solicitor or counsel, copies of any certificates referred to in subsection [(1)](#DLM434848) that relate to that blood specimen must be supplied by the prosecutor to the person making the request.
 
-1962, No. 135, s. 58g
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [58G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(c) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM434850"></a>
 
 #### 77 Presumptions relating to alcohol-testing
 
-(1) For the purposes of proceedings for an offence against this Act arising out of the circumstances in respect of which an evidential breath test was undergone by the defendant, it is to be conclusively presumed that the proportion of alcohol in the defendant’s breath at the time of the alleged offence was the same as the proportion of alcohol in the defendant’s breath indicated by the test.
+(1) For the purposes of proceedings for an offence against this Act arising out of the circumstances in respect of which an evidential breath test was undergone by the defendant, it is to be conclusively presumed that the proportion of alcohol in the defendant's breath at the time of the alleged offence was the same as the proportion of alcohol in the defendant's breath indicated by the test.
 
-(2) For the purposes of proceedings for an offence against this Act arising out of the circumstances in respect of which a blood specimen was taken from the defendant under section 72 or section 73, it is to be conclusively presumed that the proportion of alcohol in the defendant’s blood at the time of the alleged offence was the same as the proportion of alcohol in the blood specimen taken from the defendant.
+(2) For the purposes of proceedings for an offence against this Act arising out of the circumstances in respect of which a blood specimen was taken from the defendant under section [72](#DLM434833) or section [73](#DLM434836), it is to be conclusively presumed that the proportion of alcohol in the defendant's blood at the time of the alleged offence was the same as the proportion of alcohol in the blood specimen taken from the defendant.
 
-(3) Except as provided in subsection (4), the result of a positive evidential breath test is not admissible in evidence in proceedings for an offence against any of sections 56 to 62 if—
+(3) Except as provided in subsection [(4)](#DLM434850), the result of a positive evidential breath test is not admissible in evidence in proceedings for an offence against any of sections [56 to 62](#DLM434692) if—
 
-- (a) The person who underwent the test is not advised by an enforcement officer, immediately after the result of the test is ascertained, that the test was positive and that, if the person does not request a blood test within 10 minutes,—
-  - (i) In the case of a positive test that indicates that the proportion of alcohol in the person’s breath exceeds 400 micrograms of alcohol per litre of breath, the test could of itself be sufficient evidence to lead to that person’s conviction for an offence against this Act; or
-  - (ii) In the case of a positive test that indicates that the proportion of alcohol in the person’s breath exceeds 150 but does not exceed 400 micrograms of alcohol per litre of breath, the test could of itself, unless the person is 20 or older, be sufficient evidence to lead to that person’s conviction for an offence against this Act; or
+- (a) The person who underwent the test is not advised by an enforcement officer, without delay after the result of the test is ascertained, that the test was positive and that, if the person does not request a blood test within 10 minutes,—
+  - (i) In the case of a positive test that indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath, the test could of itself be conclusive evidence to lead to that person's conviction for an offence against this Act; or
+  - (ii) In the case of a positive test that indicates that the proportion of alcohol in the person's breath exceeds 150 but does not exceed 400 micrograms of alcohol per litre of breath, the test could of itself, unless the person is 20 or older, be conclusive evidence to lead to that person's conviction for an offence against this Act; or
 - (b) The person who underwent the test—
-  - (i) Advises an enforcement officer, within 10 minutes of being advised of the matters specified in paragraph (a), that the person wishes to undergo a blood test; and
-  - (ii) Complies with section 72(2).
+  - (i) Advises an enforcement officer, within 10 minutes of being advised of the matters specified in paragraph [(a)](#DLM434850), that the person wishes to undergo a blood test; and
+  - (ii) Complies with section [72(2)](#DLM434833).
 
-(4) Subsection (3)(a) does not apply if the person who underwent the test fails or refuses to remain at the place where the person underwent the test until the person can be advised of the result of the test.
+(4) Subsection [(3)(a)](#DLM434850) does not apply if the person who underwent the test fails or refuses to remain at the place where the person underwent the test until the person can be advised of the result of the test.
 
-(5) The result of a positive evidential breath test is not rendered inadmissible under subsection (3) if—
+(5) *\[Repealed\]*
 
-- (a) The test was carried out by means of a conclusive evidential breath-testing device; and
-- (b) The test indicated that the proportion of alcohol in the breath of the person who underwent the test exceeded 600 micrograms of alcohol per litre of breath.
+(6) If it is proved in proceedings for an offence against section [60](#DLM434802) that the defendant failed or refused to comply with section [13](#DLM434526) without reasonable cause, that failure or refusal may be treated as supporting any evidence given on behalf of the prosecution, or as rebutting any evidence given on behalf of the defendant, concerning the defendant's condition at the time of the alleged offence.
 
-(6) If it is proved in proceedings for an offence against section 60 that the defendant failed or refused to comply with section 13 without reasonable cause, that failure or refusal may be treated as supporting any evidence given on behalf of the prosecution, or as rebutting any evidence given on behalf of the defendant, concerning the defendant’s condition at the time of the alleged offence.
+1962 No 135 s [58(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-1962, No. 135, s. 58(4), (5), (6)
+<details><summary>Amendment history</summary>
+
+- Subsection (3)(a) was amended, as from 29 December 2001, by section [9(1)(a)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128663) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words “without delay” for the word “immediately”.
+- Subsection (3)(a) was further amended, as from 29 December 2001, by section [9(1)(b)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128663) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the word “conclusive” for the word “sufficient” in both places that it appeared.
+- Subsection (5) was repealed, as from 29 December 2001, by section [9(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128663) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+
+</details>
 
 <a id="DLM434854"></a>
 
 #### 78 Presumptions as to age of driver
 
-If a certificate referred to in section 143 is produced in proceedings for an offence against this Part involving a person who is apparently younger than 20, it is to be presumed, in the absence of proof to the contrary, that the date stated in the certificate as being the date of birth of the person to whom the certificate relates is accurate.
+If a certificate referred to in section [143](#DLM435162) is produced in proceedings for an offence against this Part involving a person who is apparently younger than 20, it is to be presumed, in the absence of proof to the contrary, that the date stated in the certificate as being the date of birth of the person to whom the certificate relates is accurate.
 
-1962, No. 135, s. 58g(5)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [58G(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434855"></a>
 
 #### 79 Circumstances in which certificate not admissible in proceedings
 
-(1) No certificate referred to in subsection (2) or subsection (3) or subsection (4) of section 75 (which certificates relate to the taking of a blood specimen by a registered medical practitioner or medical officer) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that the registered medical practitioner or medical officer who gave the certificate ought to appear as a witness at the hearing.
+(1) No certificate referred to in subsection [(2)](#DLM434844) or subsection [(3)](#DLM434844) or subsection [(4)](#DLM434844) of section 75 (which certificates relate to the taking of a blood specimen by a medical practitioner or medical officer) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that the registered medical practitioner or medical officer who gave the certificate ought to appear as a witness at the hearing.
 
-(2) No certificate referred to in section 75(5) (which certificate is given by an approved analyst and relates to the proportion of alcohol, a drug, or both, found to be in a blood specimen) is admissible in evidence in proceedings for an offence against this Act if—
+(2) No certificate referred to in section [75(5)](#DLM434844) (which certificate is given by an approved analyst and relates to the proportion of alcohol, a drug, or both, found to be in a blood specimen) is admissible in evidence in proceedings for an offence against this Act if—
 
-- (a) Application has been made in accordance with section 74 for 1 part of the blood specimen to be sent to a private analyst; and
+- (a) Application has been made in accordance with section [74](#DLM434841) for 1 part of the blood specimen to be sent to a private analyst; and
 - (b) That part of the specimen has not been sent to the private analyst in compliance with the application;—
 
-but this subsection does not apply in respect of a specimen destroyed under the authority of section 74(8) before the date of the application.
+but this subsection does not apply in respect of a specimen destroyed under the authority of section [74(8)](#DLM434841) before the date of the application.
 
-(3) No certificate referred to in subsection (5) or subsection (6) of section 75 (which certificate is given by an approved analyst and relates to the proportion of alcohol, a drug, or both, in a blood specimen, or to the sending of 1 part of a specimen to a private analyst) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that,—
+(3) No certificate referred to in subsection [(5)](#DLM434844) or subsection [(6)](#DLM434844) of section 75 (which certificate is given by an approved analyst and relates to the proportion of alcohol, a drug, or both, in a blood specimen, or to the sending of 1 part of a specimen to a private analyst) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that,—
 
-- (a) In the case of a certificate referred to in that subsection (5), the person who made the analysis or the approved analyst who gave the certificate ought to appear as a witness at the hearing; or
-- (b) In the case of a certificate referred to in that subsection (6), the person who posted or delivered the part of the specimen, or the person who gave the part of the specimen to the courier, or the approved analyst who gave the certificate ought to appear as a witness at the hearing.
+- (a) In the case of a certificate referred to in that subsection [(5)](#DLM434855), the person who made the analysis or the approved analyst who gave the certificate ought to appear as a witness at the hearing; or
+- (b) In the case of a certificate referred to in that subsection [(6)](#DLM434844), the person who posted or delivered the part of the specimen, or the person who gave the part of the specimen to the courier, or the approved analyst who gave the certificate ought to appear as a witness at the hearing.
 
-(4) The court may not make an order under subsection (3) unless the application made by the defendant under that subsection is accompanied by an affidavit, sworn by the private analyst who is specified in the defendant’s application under section 74, to the effect that,—
+(4) The court may not make an order under subsection [(3)](#DLM434855) unless the application made by the defendant under that subsection is accompanied by an affidavit, sworn by the private analyst who is specified in the defendant's application under section [74](#DLM434841), to the effect that,—
 
-- (a) Since the date given to the private analyst as the date on which application was made under section 74 for the sending to the analyst of a blood specimen relating to the defendant, the analyst has not received any such specimen; or
+- (a) Since the date given to the private analyst as the date on which application was made under section [74](#DLM434841) for the sending to the analyst of a blood specimen relating to the defendant, the analyst has not received any such specimen; or
 - (b) The blood specimen received by the private analyst relating to the defendant—
   - (i) Was not suitable for analysis; or
   - (ii) Was suitable for analysis but, for specified reasons, that analysis was not carried out; or
@@ -1706,15 +2956,173 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 - (c) The blood specimen received by the private analyst relating to the defendant has been analysed and found to contain,—
   - (i) In the case of a defendant who was younger than 20 at the time of the commission of the offence, not more than 30 milligrams of alcohol per 100 millilitres of blood; or
   - (ii) In any other case, not more than 80 milligrams of alcohol per 100 millilitres of blood; or
-- (d) The blood specimen received by the private analyst relating to the defendant has been analysed and found to contain 20 milligrams or more of alcohol per 100 millilitres of blood more or less than the proportion of alcohol per 100 millilitres of blood specified in the certificate referred to in section 75(5).
+- (d) The blood specimen received by the private analyst relating to the defendant has been analysed and found to contain 20 milligrams or more of alcohol per 100 millilitres of blood more or less than the proportion of alcohol per 100 millilitres of blood specified in the certificate referred to in section [75(5)](#DLM434844).
 
-(5) Where a blood specimen is destroyed in accordance with section 74(8), that act does not affect the admissibility in proceedings of a certificate given in respect of the specimen by an approved analyst for the purposes of this Act.
+(5) Where a blood specimen is destroyed in accordance with section [74(8)](#DLM434841), that act does not affect the admissibility in proceedings of a certificate given in respect of the specimen by an approved analyst for the purposes of this Act.
 
-1962, No. 135, s. 58h
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [58H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+<a id="DLM434857"></a>
+
+## Part 6A Offences relating to transport services and penalties
+
+<a id="DLM434858"></a>
+
+#### 79A Offence to carry on transport service without licence
+
+*\[Not-in-force\]*
+
+<a id="DLM434859"></a>
+
+#### 79B Provision of incorrect information
+
+*\[Not-in-force\]*
+
+<a id="DLM434860"></a>
+
+#### 79C Failure to present vehicle for inspection
+
+*\[Not-in-force\]*
+
+<a id="DLM434861"></a>
+
+#### 79D Contravention of section [30K](#DLM434603)
+
+*\[Not-in-force\]*
+
+<a id="DLM434862"></a>
+
+#### 79E Liability of persons who use unlicensed transport service
+
+*\[Not-in-force\]*
+
+<a id="DLM434863"></a>
+
+#### 79F Contravention of section [30M](#DLM434605)
+
+*\[Not-in-force\]*
+
+<a id="DLM434864"></a>
+
+#### 79G Contravention of section [87G](#DLM435007)
+
+*\[Not-in-force\]*
+
+<a id="DLM434865"></a>
+
+#### 79H Contravention of section [128A](#DLM435129)
+
+*\[Not-in-force\]*
+
+<a id="DLM434866"></a>
+
+#### 79I Contravention of section [128B](#DLM435130)
+
+*\[Not-in-force\]*
+
+<a id="DLM434867"></a>
+
+#### 79J Liability of employers and principal
+
+*\[Not-in-force\]*
+
+<a id="DLM434868"></a>
+
+#### 79K Liability of directors of bodies corporate
+
+*\[Not-in-force\]*
+
+<a id="DLM434869"></a>
+
+#### 79L Court may require convicted transport service licence holder to sit examination
+
+*\[Not-in-force\]*
+
+<a id="DLM434870"></a>
+
+#### 79M Penalties for failure to pay passenger service fares
+
+*\[Not-in-force\]*
+
+<a id="DLM434871"></a>
+
+## Part 6B Offences relating to work time and logbooks
+
+<a id="DLM434872"></a>
+
+### Subpart 1 Work time
+
+<a id="DLM434873"></a>
+
+#### 79N Failure to keep or produce records or comply with conditions of exemption or approval
+
+*\[Not-in-force\]*
+
+<a id="DLM434874"></a>
+
+#### 79O Failure to comply with prescribed work time restrictions or rest time requirements
+
+*\[Not-in-force\]*
+
+<a id="DLM434875"></a>
+
+#### 79P Defences to work time offences
+
+*\[Not-in-force\]*
+
+<a id="DLM434876"></a>
+
+### Subpart 2 Logbooks
+
+<a id="DLM434877"></a>
+
+#### 79Q Failure to discharge duties regarding logbooks
+
+*\[Not-in-force\]*
+
+<a id="DLM434878"></a>
+
+#### 79R Offences and proceedings concerning logbooks
+
+*\[Not-in-force\]*
+
+<a id="DLM434879"></a>
+
+#### 79S Defences to logbook offences
+
+*\[Not-in-force\]*
+
+<a id="DLM434880"></a>
+
+## Part 6C Offences relating to chain of responsibility
+
+<a id="DLM434881"></a>
+
+#### 79T Offence to cause or require driver to breach speed limits, maximum work time, or rest time requirements
+
+*\[Not-in-force\]*
+
+<a id="DLM434882"></a>
+
+#### 79U Offence to cause or require driver to breach maximum gross weight limits
+
+Every person commits an offence, and is liable on conviction to a fine not exceeding $25,000, who, by act or omission, directly or indirectly causes or requires (whether or not the sole cause) a driver to operate a vehicle or combination of vehicles in breach of the applicable maximum gross weight limits for that vehicle or combination of vehicles if that person knew, or should have known, that the breach would, or would be likely to, occur.
+
+<details><summary>Amendment history</summary>
+
+- Section 79U was inserted, as from 22 June 2005, by section [41](../2005/77-land-transport-amendment-act-2005.md#DLM352904) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434884"></a>
 
-## Part 7 Disqualification, Demerit Points, Licence Suspension, and Vehicle Impoundment
+## Part 7 Disqualification, demerit points, licence suspension, and vehicle impoundment
 
 ### Disqualification
 
@@ -1724,19 +3132,19 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 
 (1) If a person is convicted of an offence against this Act, and the court is satisfied that the offence relates to road safety, the court may order that the person be disqualified from holding or obtaining a driver licence for such period as the court thinks fit.
 
-(2) The power conferred by subsection (1) is in addition to, and does not limit, any other powers of the court.
+(2) The power conferred by subsection [(1)](#DLM434886) is in addition to, and does not limit, any other powers of the court.
 
-1962, No. 135, s. 30(1)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434887"></a>
 
 #### 81 Provisions relating to mandatory disqualification
 
-(1) If any provision of this Act (other than section 63) requires a court to disqualify a person from holding or obtaining a driver licence for a period not less than the specified minimum period, the court must order that the person be disqualified accordingly unless for special reasons relating to the offence it thinks fit to order otherwise.
+(1) If any provision of this Act (other than section [63](#DLM434812)) requires a court to disqualify a person from holding or obtaining a driver licence for a period not less than the specified minimum period, the court must order that the person be disqualified accordingly unless for special reasons relating to the offence it thinks fit to order otherwise.
 
-(2) Nothing in any provision referred to in subsection (1) or in section 68 restricts any other duty or power of the court to disqualify a person from holding or obtaining a driver licence or to impose any other penalty.
+(2) Nothing in any provision referred to in subsection [(1)](#DLM434887) or in section [68](#DLM434827) restricts any other duty or power of the court to disqualify a person from holding or obtaining a driver licence or to impose any other penalty.
 
-(3) This section is subject to section 94 (which relates to community-based sentences).
+(3) This section is subject to section [94](#DLM435018) (which relates to community-based sentences).
 
 <a id="DLM434888"></a>
 
@@ -1746,33 +3154,61 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 
 (2) If a person who holds a particular class of driver licence or a particular endorsement for a driver licence is disqualified from holding or obtaining a licence of that class or that endorsement, the authority conferred by that licence or endorsement is suspended while the disqualification continues in force.
 
-1962, No. 135, s. 33(1)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434889"></a>
 
-#### 83 Holder to undergo prescribed tests if disqualified for more than 1 year
+#### 83 Holder to undergo approved tests or courses if disqualified for more than 1 year
 
 (1) If a person is disqualified from holding or obtaining a driver licence for a period of more than 12 months or for 2 or more cumulative periods totalling more than 12 months,—
 
-- (a) The licence continues to be suspended after the disqualification ends and the suspension has effect until the person applies for and passes the tests and examinations prescribed for a comparable licence; and
+- (a) the licence continues to be of no effect after the disqualification ends until the person applies for the same class of licence and the person qualifies for the licence by any or all (as the case may be) of the following:
+  - (i) completing any courses approved by the Director for that purpose:
+  - (ii) passing the tests and examinations approved by the Director for that purpose; and
 - (b) The Director may issue a new licence or endorse the existing licence.
 
-(2) Subsection (1) applies to a person who has been authorised to obtain a limited licence by an order of a court made under section 105 only if the order was made not less than 12 months after the date the disqualification started or (in the case of a person disqualified for 2 or more cumulative periods) not less than 12 months after the date the first period of disqualification started.
+(1A) If a person to whom subsection [(1)](#DLM434889) applies has passed the appropriate theory test, the Director may—
 
-1962, No. 135, s. 33(2), (5)
+- (a) issue a new licence to that person with the supervisory condition (if any) applicable to a learner licence for that class of vehicle as specified in the rules; or
+- (b) endorse that person's existing licence with the supervisory condition (if any) applicable to a learner licence for that class of vehicle as specified in the rules.
+
+(2) Subsection [(1)](#DLM434889) applies to a person who has been authorised to obtain a limited licence by an order of a court made under section [105](#DLM435080) only if the order was made not less than 12 months after the date the disqualification started or (in the case of a person disqualified for 2 or more cumulative periods) not less than 12 months after the date the first period of disqualification started.
+
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 83 was amended, as from 16 January 2006, by section [43(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352908) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “approved tests or courses” for the words “prescribed tests”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1)(a) was substituted, as from 16 January 2006, by section [43(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352908) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1A) was inserted, as from 16 January 2006, by section [43(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352908) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434893"></a>
 
 #### 84 New licence or endorsement to be issued if disqualified driver qualifies for specified vehicle classes
 
-If a person to whom section 83(1) applies—
+(1) This section applies if—
 
-- (a) Holds a driver licence authorising that person to drive 2 or more classes of motor vehicles; and
-- (b) Undergoes and passes the prescribed tests and examinations for only 1 or more but not all of the classes of motor vehicles that he or she is authorised to drive by virtue of that licence,—
+- (a) section [83(1)](#DLM434889) applies; and
+- (b) the person—
+  - (i) applies for a class of licence that the person held immediately before that person was disqualified; and
+  - (ii) qualifies for that class of licence by any or all of the following:
+    - (A) completing any courses approved by the Director for that purpose:
+    - (B) passing the tests and examinations approved by the Director for that purpose.
 
-the Director must issue a new licence or endorse the existing licence, and then that person is authorised to drive only motor vehicles of a class or classes specified in the new licence or in the endorsement.
+(2) If this section applies, then the Director must—
 
-1962, No. 135, s. 33(3)
+- (a) issue a new licence to that person to authorise that person to drive the relevant class of motor vehicle and all lower classes of motor vehicles for which that person held a licence immediately before he or she was disqualified; or
+- (b) endorse that person's existing licence to authorise that person to drive the relevant class of motor vehicle and all lower classes of motor vehicles for which that person held a licence immediately before he or she was disqualified.
+
+(3) A class of licence to drive a motorcycle does not entitle a person to drive a motor vehicle other than a motor vehicle authorised by that class of licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 84 was substituted, as from 16 January 2006, by section [44](../2005/77-land-transport-amendment-act-2005.md#DLM352909) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM434895"></a>
 
@@ -1780,11 +3216,11 @@ the Director must issue a new licence or endorse the existing licence, and then 
 
 (1) If an order is made by a court under any Act disqualifying a person from holding or obtaining a driver licence, the period of disqualification starts on the day the order is made unless the court otherwise directs or that Act otherwise provides.
 
-(2) The person disqualified does not commit the offence of driving while disqualified contrary to section 32(1)(a) merely because, on the day of the making of the order, he or she drove a motor vehicle on a road on that day before the making of the order.
+(2) The person disqualified does not commit the offence of driving while disqualified contrary to section [32(1)(a)](#DLM434641) merely because, on the day of the making of the order, he or she drove a motor vehicle on a road on that day before the making of the order.
 
 (3) In the case of a person who is at the time of the order already disqualified from holding or obtaining a driver licence, the period of disqualification ordered starts when the order or the last of the orders to which the person is already subject ceases to have effect.
 
-1962, No. 135, s. 36
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434896"></a>
 
@@ -1793,45 +3229,99 @@ the Director must issue a new licence or endorse the existing licence, and then 
 (1) If—
 
 - (a) A person is convicted of an offence that renders the person liable to be disqualified from holding or obtaining a driver licence; and
-- (b) At the time of the commission of the offence, the person was already disqualified or was the holder of a limited licence issued under section 105 (or the corresponding provisions of a former enactment),—
+- (b) At the time of the commission of the offence, the person was already disqualified or was the holder of a limited licence issued under section [105](#DLM435080) (or the corresponding provisions of a former enactment),—
 
-the court must order the person to be disqualified from holding or obtaining a driver licence for a period of 6 months, unless the court for special reasons relating to the offence thinks fit to order otherwise or the court makes an order under section 94.
+the court must order the person to be disqualified from holding or obtaining a driver licence for a period of 6 months, unless the court for special reasons relating to the offence thinks fit to order otherwise or the court makes an order under section [94](#DLM435018).
 
-(2) Nothing in subsection (1) restricts the power of the court to impose any other penalty specified for the offence, and the imposition of a penalty under that subsection does not limit or affect any duty or power of the court to order a longer period of disqualification.
+(2) Nothing in subsection [(1)](#DLM434896) restricts the power of the court to impose any other penalty specified for the offence, and the imposition of a penalty under that subsection does not limit or affect any duty or power of the court to order a longer period of disqualification.
 
-1962, No. 135, s. 31
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM434897"></a>
 
 #### 87 Particulars of court orders relating to disqualification to be sent to Director and offender
 
-(1) If a court makes an order disqualifying a person from holding or obtaining a driver licence or an order under section 99 (removing a disqualification) or an order under section 105 (authorising the issue of a limited licence), the Registrar of the court must notify the Director, and the offender in writing, of the particulars of the order.
+(1) If a court makes an order disqualifying a person from holding or obtaining a driver licence or an order under section [99](#DLM435051) (removing a disqualification) or an order under section [105](#DLM435080) (authorising the issue of a limited licence), the Registrar of the court must notify the Director, and the offender in writing, of the particulars of the order.
 
-(2) A failure to comply with the notification requirements in subsection (1) does not affect the validity of the order concerned.
+(2) A failure to comply with the notification requirements in subsection [(1)](#DLM434897) does not affect the validity of the order concerned.
 
-### Demerit Points System
+### Disqualification of transport service driver and other persons
+
+<a id="DLM434899"></a>
+
+#### 87A Disqualification of transport service driver
+
+*\[Not-in-force\]*
+
+<a id="DLM435000"></a>
+
+#### 87B Disqualification of holder of transport service licence from holding transport service licence
+
+*\[Not-in-force\]*
+
+<a id="DLM435001"></a>
+
+#### 87C Procedure for disqualifying person under section [87A](#DLM434899) or section [87B](#DLM435000)
+
+*\[Not-in-force\]*
+
+### Suspension of transport service driver and other persons
+
+<a id="DLM435003"></a>
+
+#### 87D Immediate suspension of transport service driver and other persons in interests of public safety
+
+*\[Not-in-force\]*
+
+<a id="DLM435004"></a>
+
+#### 87E Procedure for suspending a person under section [87D](#DLM435003)
+
+*\[Not-in-force\]*
+
+<a id="DLM435005"></a>
+
+#### 87F Term of suspension
+
+*\[Not-in-force\]*
+
+### Effect of disqualification or suspension of transport service driver and other persons
+
+<a id="DLM435007"></a>
+
+#### 87G Effect of disqualification or suspension of transport service driver and other persons
+
+*\[Not-in-force\]*
+
+### Demerit points system
 
 <a id="DLM435009"></a>
 
 #### 88 Demerit points to be recorded by Director
 
-(1) If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Director must record in respect of that person such number of points (“demerit points”) as may be prescribed for that offence.
+(1) If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Director must record in respect of that person such number of points (**demerit points**) as may be prescribed for that offence.
 
-(2) The Registrar of the court must send to the Director particulars of convictions to which subsection (1) applies.
+(2) The Registrar of the court must send to the Director particulars of convictions to which subsection [(1)](#DLM435009) applies.
 
 (3) If a person is convicted of 2 or more offences arising out of the same set of circumstances,—
 
 - (a) Demerit points must be recorded in relation to 1 offence only; and
 - (b) If those offences do not carry the same number of points, points must be recorded for the offence or 1 of the offences that carries the greatest number of points.
 
-(4) Demerit points recorded under subsection (1) have effect on and from the date of the commission of the offence for which the points are recorded.
+(4) Demerit points recorded under subsection [(1)](#DLM435009) have effect on and from the date of the commission of the offence for which the points are recorded.
 
-(5) In the case of an infringement offence where an infringement notice has been issued and the infringement fee paid to the enforcement authority at the address for payment specified in the notice before or within 28 days after service of a reminder notice for that offence, the following provisions apply for the purposes of subsection (4):
+(5) For the purposes of subsections [(1)](#DLM435009) and [(4)](#DLM435009), if an infringement fee is paid to the enforcement authority at the address for payment specified in the infringement notice before or within 28 days after service of a reminder notice for that offence or within 5 days after the expiry of that 28-day period, the following provisions apply to an infringement offence:
 
-- (a) The date on which the infringement notice was issued is to be treated as the date on which the offence was committed:
-- (b) A summary conviction for the offence is deemed to have been entered against the offender on the date of the payment of the infringement fee.
+- (a) the date on which the infringement notice was issued is to be treated as the date on which the offence was committed; and
+- (b) a summary conviction for the offence is to be treated as having been entered against the offender on the date of the payment of the infringement fee.
 
-1962, No. 135, ss. 42a(10), 44
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [42A(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (5) was substituted, as from 16 January 2006, by section [46](../2005/77-land-transport-amendment-act-2005.md#DLM352926) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435011"></a>
 
@@ -1842,29 +3332,38 @@ the court must order the person to be disqualified from holding or obtaining a d
 - (a) The number of demerit points recorded against that person; and
 - (b) The consequences of further demerit points being recorded against that person.
 
-(2) No suspension imposed under section 90 in respect of a person’s driver licence, or disqualification imposed under that section in respect of a person, is invalid merely because—
+(2) No suspension imposed under section [90](#DLM435012) in respect of a person's driver licence, or disqualification imposed under that section in respect of a person, is invalid merely because—
 
-- (a) A notice under subsection (1) was not given to that person or was given to that person after the imposition of that suspension or disqualification; or
+- (a) A notice under subsection [(1)](#DLM435011) was not given to that person or was given to that person after the imposition of that suspension or disqualification; or
 - (b) A notice given under that subsection was not received by that person or was received by that person after the imposition of that suspension or disqualification.
 
-(3) If a notice given under subsection (1) is sent by ordinary post addressed to the defendant at the defendant’s last known place of residence or business or postal address, then, unless the contrary is shown, the notice is served when the notice would have been delivered in the ordinary course of post, and in proving service it is sufficient to prove that the notice was properly addressed and posted.
+(3) If a notice given under subsection [(1)](#DLM435011) is sent by ordinary post addressed to the defendant at the defendant's last known place of residence or business or postal address, then, unless the contrary is shown, the notice is served when the notice would have been delivered in the ordinary course of post, and in proving service it is sufficient to prove that the notice was properly addressed and posted.
 
-1962, No. 135, s. 47
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435012"></a>
 
 #### 90 Suspension of licence or disqualification from driving under demerit points system
 
-(1) If, in any 2-year period, a total of 100 or more demerit points is recorded against a person, the Director must, by notice in writing given to that person, either—
+(1) If, in any 2-year period, a total of 100 or more demerit points have effect against a person, the Director must, by notice in writing given to that person, either—
 
-- (a) Suspend that person’s current driver licence for 3 months; or
-- (b) If the person does not hold a current driver licence on the date of the giving of the notice, disqualify the person from holding or obtaining a driver licence for 3 months,—
+- (a) suspend that person's current driver licence for 3 months; or
+- (b) if the person does not hold a current driver licence on the date of the giving of the notice, disqualify the person from holding or obtaining a driver licence for 3 months.
 
-and the suspension or disqualification starts on the date the notice is given to that person.
+(2) If the Director has been unsuccessful in giving notice to a person under subsection [(1)](#DLM435012), an enforcement officer may, by notice in writing given to that person, either—
 
-(2) A person whose driver licence has been suspended under subsection (1) is disqualified from holding or obtaining a driver licence while the suspension is in force.
+- (a) suspend that person's current driver licence for 3 months; or
+- (b) if the person does not hold a current driver licence on the date of the giving of the notice, disqualify the person from holding or obtaining a driver licence for 3 months.
 
-1962, No. 135, s. 48
+(3) A suspension or disqualification under subsection [(1)](#DLM435012) or subsection [(2)](#DLM435012) starts on the date the notice is given to the person.
+
+(4) A person whose driver licence has been suspended under subsection [(1)](#DLM435012) or subsection [(2)](#DLM435012) may not hold or obtain a driver licence while the suspension is in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 90 was substituted, as from 19 December 2005, by section [47](../2005/77-land-transport-amendment-act-2005.md#DLM352927) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/336-land-transport-amendment-act-commencement-order-2005.md#DLM363631) [Land Transport Amendment Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/336-land-transport-amendment-act-commencement-order-2005.md#DLM363626) (SR 2005/336).
+
+</details>
 
 <a id="DLM435014"></a>
 
@@ -1872,15 +3371,15 @@ and the suspension or disqualification starts on the date the notice is given to
 
 (1) When 2 years have elapsed since the commission of an offence in respect of which demerit points were recorded, the entry of the points made in respect of that offence ceases to have effect in relation to the person who committed that offence; but if demerit points were recorded in respect of 2 or more offences committed by that person, the entry ceases to have effect when 2 years have elapsed since the commission of the most recent of those offences.
 
-(2) If a suspension under section 90 is imposed in respect of a person’s driver licence or a disqualification is imposed under that section in respect of a person, the Director must cancel all demerit points for the time being recorded in respect of that person.
+(2) If a suspension under section [90](#DLM435012) is imposed in respect of a person's driver licence or a disqualification is imposed under that section in respect of a person, the Director must cancel all demerit points for the time being recorded in respect of that person.
 
 (3) The Director must cancel all demerit points for the time being recorded against a person if a court disqualifies the person from holding or obtaining a driver licence for a period of 6 months or more.
 
-(4) If a person’s suspension or disqualification is removed on appeal, the Director must reinstate the demerit points cancelled under this section.
+(4) If a person's suspension or disqualification is removed on appeal, the Director must reinstate the demerit points cancelled under this section.
 
-1962, No. 135, s. 46
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Other Penalties
+### Other penalties
 
 <a id="DLM435016"></a>
 
@@ -1890,11 +3389,11 @@ and the suspension or disqualification starts on the date the notice is given to
 
 (2) If a person is convicted of an offence against this Act involving dangerous goods, the court may, whether or not it imposes any other penalty for the offence, order the person to attend an appropriate dangerous goods course approved by the Director.
 
-(3) On the making of an order under subsection (1) or subsection (2), the Registrar of the court must notify the Director of the particulars of the order and the conviction for which it is made.
+(3) On the making of an order under subsection [(1)](#DLM435016) or subsection [(2)](#DLM435016), the Registrar of the court must notify the Director of the particulars of the order and the conviction for which it is made.
 
-(4) A person who has been ordered under subsection (1) or subsection (2) to attend a course must attend the course and must, within 21 days after being required to do so, pay to the person in charge of the course the fee usually charged for that course.
+(4) A person who has been ordered under subsection [(1)](#DLM435016) or subsection [(2)](#DLM435016) to attend a course must attend the course and must, within 21 days after being required to do so, pay to the person in charge of the course the fee usually charged for that course.
 
-1962, No. 135, s. 68
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435017"></a>
 
@@ -1902,14 +3401,14 @@ and the suspension or disqualification starts on the date the notice is given to
 
 (1) If the holder of a driver licence is convicted of an offence concerning the driving of a motor vehicle, the court may, whether or not it imposes any other penalty or makes any other order concerning the offence, order that person to undergo any tests and examinations prescribed for a driver licence or endorsement authorising the person to drive a motor vehicle of the class he or she was driving at the time of the offence.
 
-(2) On the making of an order under subsection (1), the Registrar of the court must notify the Director of the particulars of the order and the conviction for which it is made.
+(2) On the making of an order under subsection [(1)](#DLM435017), the Registrar of the court must notify the Director of the particulars of the order and the conviction for which it is made.
 
 (3) The following provisions apply to the tests and examinations:
 
-- (a) The Director must give the person who is to be tested or examined not less than 14 clear days’ notice of the date, time, and place of each test and examination:
+- (a) The Director must give the person who is to be tested or examined not less than 14 clear days' notice of the date, time, and place of each test and examination:
 - (b) The tests and examinations must be carried out under the supervision of the Director.
 
-(4) The driver licence of a person who fails to pass the prescribed tests and examinations is suspended until the person passes the tests and examinations, and, if a person fails without reasonable excuse to attend on the date and at the time and place specified in a notice given under subsection (3)(a), the person’s licence is to be treated as having been suspended until the person presents himself or herself for the purpose of undergoing the prescribed tests and examinations.
+(4) The driver licence of a person who fails to pass the prescribed tests and examinations is suspended until the person passes the tests and examinations, and, if a person fails without reasonable excuse to attend on the date and at the time and place specified in a notice given under subsection [(3)(a)](#DLM435017), the person's licence is to be treated as having been suspended until the person presents himself or herself for the purpose of undergoing the prescribed tests and examinations.
 
 (5) A person whose driver licence has been suspended under this section is disqualified from holding or obtaining a driver licence until such time as he or she passes the prescribed tests and examinations.
 
@@ -1917,7 +3416,7 @@ and the suspension or disqualification starts on the date the notice is given to
 
 (7) If a person undergoes any tests and examinations under an order made under this section, that person is liable to pay the same fees as the person would be liable to pay if the person were an applicant for a licence.
 
-1962, No. 135, s. 68a
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [68A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435018"></a>
 
@@ -1934,21 +3433,39 @@ and the suspension or disqualification starts on the date the notice is given to
 
   considers that it would be inappropriate to order that the offender be disqualified from holding or obtaining a driver licence; and
 
-- (c) The court considers that it would be appropriate to sentence the offender to a community-based sentence in accordance with Part III of the Criminal Justice Act 1985.
+- (c) The court considers that it would be appropriate to sentence the offender to a community-based sentence in accordance with Part [2](../2002/9-sentencing-act-2002.md#DLM135593) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)
 
-(2) Despite any provision of this Act that requires a court (in the absence of special reasons relating to the offence) to order a person convicted of an offence to be disqualified from holding or obtaining a driver licence, the court may instead make an order referred to in subsection (3) if this section applies.
+(2) Despite any provision of this Act that requires a court (in the absence of special reasons relating to the offence) to order a person convicted of an offence to be disqualified from holding or obtaining a driver licence, the court may instead make an order referred to in subsection [(3)](#DLM435018) if this section applies.
 
 (3) If the court sentencing an offender determines under this section not to make an order of disqualification,—
 
 - (a) The court must impose a community-based sentence on the offender; and
-- (b) The imposition of such a sentence does not limit or affect the power of the court to impose any other sentence for the offence that, in accordance with the provisions of the Criminal Justice Act 1985, it may impose in addition to the community-based sentence; and
+- (b) The imposition of such a sentence does not limit or affect the power of the court to impose any other sentence for the offence that, in accordance with the provisions of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), it may impose in addition to the community-based sentence; and
 - (c) In determining the appropriate sentence to be imposed on the offender in respect of the offence, the court must take into account the gravity of the offence and the fact that the offender would otherwise have been liable to disqualification from holding or obtaining a driver licence.
 
-(4) This section does not apply if the offender is not entitled to apply for or hold a limited licence, or if section 63 or section 65 applies.
+(3A) For the purposes of subsection [(3)(a)](#DLM435018), the court may impose a sentence of supervision as a community-based sentence if—
 
-1962, No. 135, s. 30ac
+- (a) that sentence is appropriate; and
+- (b) a suitable programme is available; and
+- (c) the offender attends a suitable programme.
 
-### Mandatory Suspension of Driver Licence
+(4) This section does not apply if—
+
+- (a) section [63](#DLM434812) or section [65](#DLM434820) applies; or
+- (b) the offender is prohibited from applying for a limited licence under section [103(2)(a)](#DLM435075), [(b)](#DLM435075), or [(d)](#DLM435075).
+
+1962 No 135 s [30AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(c) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9) by substituting “Part 2 of the Sentencing Act 2002” for “Part 3 of the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176)
+- Subsection (3)(b) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9) by substituting “Sentencing Act 2002” for “Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Subsection (3A) was inserted, as from 16 January 2006, by section [48(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352929) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (4) was substituted, as from 16 January 2006, by section [48(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352929) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+### Mandatory suspension of driver licence
 
 <a id="DLM435024"></a>
 
@@ -1956,92 +3473,172 @@ and the suspension or disqualification starts on the date the notice is given to
 
 (1) An enforcement officer must give a person a notice under this section if the enforcement officer believes on reasonable grounds that the person has—
 
-- (a) Undergone an evidential breath test or blood test under this Act and been found—
-  - (i) To have a breath alcohol concentration exceeding 800 micrograms of alcohol per litre of breath; or
-  - (ii) To have a blood alcohol concentration exceeding 160 milligrams of alcohol per 100 millilitres of blood; or
-- (b) Failed or refused to undergo a blood test, after having been required or requested to do so under section 72 or section 73; or
-- (c) Driven a motor vehicle on a road at a speed exceeding the applicable speed limit by more than 50 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment).
+- (a) undergone an evidential breath test or blood test under this Act and been found,—
+  - (i) for an offence, where the person has previously been convicted of an offence against any of sections [56(1)](#DLM434692) or [(2)](#DLM434692), [58(1)](#DLM434697), [60(1)](#DLM434802), or [61(1)](#DLM434807) or [(2)](#DLM434807) within the last 4 years,—
+    - (A) to have a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath; or
+    - (B) to have a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood:
+  - (ii) in any other case,—
+    - (A) to have a breath alcohol concentration exceeding 650 micrograms of alcohol per litre of breath; or
+    - (B) to have a blood alcohol concentration exceeding 130 milligrams of alcohol per 100 millilitres of blood; and
+- (b) Failed or refused to undergo a blood test, after having been required or requested to do so under section [72](#DLM434833) or section [73](#DLM434836); or
+- (c) driven a motor vehicle on a road at a speed exceeding—
+  - (i) the applicable permanent posted speed limit by more than 40 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment); or
+  - (ii) any other speed limit by more than 50 km an hour (which speed was detected by a means other than approved vehicle surveillance equipment).
+
+(1A) If an enforcement officer believes on reasonable grounds that a person has undergone an evidential breath test and has been found to have a breath alcohol concentration exceeding 650 micrograms of alcohol per litre of breath,—
+
+- (a) the enforcement officer must give the person a notice under subsection [(1)(a)](#DLM435024) even though the person has the right under section [70A](#DLM434830) to elect to have a blood test; and
+- (b) a further notice is not required and must not be given under subsection [(1)(a)](#DLM435024) if the person undergoes a blood test and is found to have a blood alcohol concentration exceeding 130 milligrams of alcohol per 100 millilitres of blood.
 
 (2) A notice under this section must—
 
 - (a) Be in a form prescribed by regulations made under this Act or in a form to the same effect; and
 - (b) Tell the person to whom it is given that his or her driver licence is suspended for 28 days; and
 - (c) Require the person to immediately surrender his or her driver licence to the enforcement officer; and
-- (d) Outline the person’s rights of appeal under sections 101 and 109.
+- (d) Outline the person's rights of appeal under sections [101](#DLM435069) and [109](#DLM435088).
 
 (3) A suspension under this section starts immediately after the notice is given to the person to whom it applies.
 
-(4) A person whose driver licence is suspended under this section has the rights of appeal conferred by sections 101 and 109.
+(4) A person whose driver licence is suspended under this section has the rights of appeal conferred by sections [101](#DLM435069) and [109](#DLM435088).
 
 (5) Nothing in this section affects or limits any power of a court to impose a penalty.
 
-(6) Subsection (1)(c) does not apply if the vehicle—
+(6) Subsection [(1)(c)](#DLM435024) does not apply if the vehicle—
 
 - (a) Was an ambulance fitted with a siren or bell, and at the time was being used on urgent ambulance service; or
 - (b) Was conveying a member of the Police in the execution of urgent duty, if compliance with the speed limit would be likely to prevent or hinder the execution of that duty; or
 - (c) Was being used by a fire brigade for attendance at fires or other emergencies, and at the time was being used on urgent fire-brigade service.
 
-(7) The suspension of a driver licence under subsection (1) ceases to have effect if—
+(7) The suspension of a driver licence under subsection [(1)](#DLM435024) ceases to have effect if—
 
-- (a) The Police decide finally that proceedings will not be taken against the person for an offence arising out of circumstances referred to in subsection (1) or if such proceedings have been taken and the person is acquitted; and
+- (a) The Police decide finally that proceedings will not be taken against the person for an offence arising out of circumstances referred to in subsection [(1)](#DLM435024) or if such proceedings have been taken and the person is acquitted; and
 - (b) The suspension has not already been removed.
 
-### Impoundment of Vehicles
+(8) The suspension of a person's driver licence in the circumstances referred to in subsection [(1A)](#DLM435024) ceases to have effect when the result of the blood test (if any) is notified to the person if—
+
+- (a) the blood test shows that he or she had a blood alcohol concentration of, or less than, 130 milligrams of alcohol per 100 millilitres of blood; and
+- (b) the result of the blood test is notified to the person before the close of the 28-day suspension period.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was substituted, as from 16 January 2006, by section [49(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1)(c) was substituted, as from 16 January 2006, by section [49(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1A) was inserted, as from 29 December 2001, by section [10(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128664) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Subsection (1A) was amended, as from 16 January 2006, by section [49(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “650” for the expression “800”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1A)(b) was amended, as from 16 January 2006, by section [49(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “130” for the expression “160”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (8) was inserted, as from 29 December 2001, by section [10(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128664) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Subsection (8)(a) was amended, as from 16 January 2006, by section [49(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352930) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “130” for the expression “160”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+### Impoundment of vehicles
 
 <a id="DLM435033"></a>
 
-#### 96 Vehicle to be seized and impounded for 28 days in certain circumstances
+#### 96 Vehicle seized and impounded for 28 days in certain circumstances
 
 (1) An enforcement officer must seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person drove the vehicle on a road while—
 
 - (a) The person was disqualified from holding or obtaining a driver licence authorising the person to drive that vehicle; or
-- (b) The person’s driver licence is for the time being suspended or was revoked; or
-- (c) In the case of a person who was previously forbidden to drive because the person was an unlicensed driver or his or her driver licence had expired, the person did not hold a driver licence.
+- (b) The person's driver licence is for the time being suspended or was revoked; or
+- (c) In the case of a person who was previously forbidden to drive because the person was an unlicensed driver or his or her driver licence had expired, the person did not hold a driver licence; or
+- (d) the person—
+  - (i) had a—
+    - (A) breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath; or
+    - (B) blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood; or
+    - (C) failed or refused to undergo a blood test, after having been required or requested to do so under section [72](#DLM434833) or section [73](#DLM434836); and
+  - (ii) had been convicted of 2 or more previous offences against any of sections [56(1)](#DLM434692) or [(2)](#DLM434692), [58(1)](#DLM434697), [60(1)](#DLM434802), or [61(1)](#DLM434807) or [(2)](#DLM434807) within the last 4 years.
+
+(1A) An enforcement officer may seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person—
+
+- (a) operated the vehicle in a race, or in an unnecessary exhibition of speed or acceleration, on a road in contravention of section [22A(1)](#DLM434542); or
+- (b) without reasonable excuse, operated the vehicle on a road in a manner that caused the vehicle to undergo sustained loss of traction in contravention of section [22A(3)](#DLM434542).
+
+(1B) An enforcement officer who seizes and impounds (or authorises the impoundment of) a motor vehicle under subsection [(1A)](#DLM435033) must, by means of a notice in the form approved for the purposes of section [115(1)](#DLM435107), direct that the vehicle is not to be driven on a road.
+
+(1C) For the purposes of this Act and any other enactment, a notice given under subsection [(1B)](#DLM435033) has effect as a notice given under section [115(1)](#DLM435107).
+
+(1D) A notice under subsection [(1B)](#DLM435033) may include a condition to the effect that the vehicle may continue to be driven to reach a specified place for repair or may continue to be driven for a given time or under limitations as to speed or route or otherwise, unless the direction referred to in that subsection has been cancelled.
+
+(1E) An enforcement officer who seizes and impounds (or authorises the impoundment of) a motor vehicle because he or she believes on reasonable grounds that a person has undergone an evidential breath test and has been found to have a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath,—
+
+- (a) must give the person a notice under subsection [(2)](#DLM435033) even though the person has the right under section [70A](#DLM434830) to elect to have a blood test; and
+- (b) a further notice is not required and must not be given under subsection [(2)](#DLM435033) if the person undergoes a blood test and is found to have a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood.
 
 (2) An enforcement officer who seizes and impounds (or authorises the impoundment of) a motor vehicle under this section must—
 
 - (a) Complete a notice in the prescribed form, or in a form to the same effect, acknowledging the seizure and impoundment, and setting out (if the particulars are reasonably ascertainable)—
   - (i) The name and address of the driver; and
   - (ii) The year and make of the vehicle, and its registration plate details or vehicle identification number; and
+  - (iia) if subsection [(1A)](#DLM435033) applies, the date and time of the alleged offence; and
   - (iii) The date and time of the seizure; and
   - (iv) The place where the vehicle is to be impounded; and
-  - (v) An outline of the person’s rights of appeal under sections 102 and 110; and
+  - (v) An outline of the person's rights of appeal under sections [102](#DLM435070) and [110](#DLM435089); and
 - (b) Give the driver a copy of the notice, unless the driver has left the scene; and
-- (c) Give the registered owner of the vehicle a copy of the notice, if the registered owner is present at the time of the seizure, or as soon as practicable send a copy to the registered owner by ordinary post to the registered owner’s last known place of residence or business or postal address, or address as recorded on the Register of Motor Vehicles; and
+- (c) Give the registered owner of the vehicle a copy of the notice, if the registered owner is present at the time of the seizure, or as soon as practicable send a copy to the registered owner by ordinary post to the registered owner's last known place of residence or business or postal address, or address as recorded on the Register of Motor Vehicles; and
 - (d) Cause a copy of the notice to be given to the storage provider who stores the motor vehicle; and
 - (e) Retain a copy of the notice for 12 months.
 
-(3) The owner of an impounded vehicle has the rights of appeal provided in sections 102 and 110.
+(3) The owner of an impounded vehicle has the rights of appeal provided in sections [102](#DLM435070) and [110](#DLM435089).
 
-(4) Personal property (other than property attached to or used in connection with the operation of the vehicle) present in a motor vehicle at the time of the seizure and impoundment must be released on request to a person who produces satisfactory evidence to the effect that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved; and goods present in a motor vehicle at the time of the seizure and impoundment must be released subsequently to a person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner’s consent to such release.
+(4) Personal property (other than property attached to or used in connection with the operation of the vehicle) present in a motor vehicle at the time of the seizure and impoundment must be released on request to a person who produces satisfactory evidence to the effect that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved; and goods present in a motor vehicle at the time of the seizure and impoundment must be released subsequently to a person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner's consent to such release.
 
 (5) An enforcement officer does not have to seize or impound a motor vehicle if the officer has good cause to suspect that the vehicle is a stolen vehicle or had been converted, is a write-off, or has suffered severe damage.
 
 (6) A vehicle to which a notice under this section relates must be released to the owner if—
 
-- (a) The Police have decided finally that proceedings will not be taken against the person who drove the vehicle in circumstances referred to in subsection (1) or such proceedings have been taken and the person is acquitted; and
+- (a) The Police have decided finally that proceedings will not be taken against the person who drove the vehicle in circumstances referred to in subsection [(1)](#DLM435033) or operated the vehicle in circumstances referred to in subsection [(1A)](#DLM435033), or such proceedings have been taken and the person is acquitted; and
 - (b) The vehicle has not already been released.
+
+(6A) A vehicle to which a notice under this section relates must be released to the owner when the result of the blood test (if any) is notified to the person who drove the vehicle in circumstances referred to in subsection [(1)(d)](#DLM435033) if—
+
+- (a) the blood test shows that he or she had a blood alcohol concentration of, or less than, 80 milligrams of alcohol per 100 millilitres of blood; and
+- (b) the vehicle has not already been released.
 
 (7) Nothing in this section authorises the seizure or impoundment of a trailer or any other vehicle without motive power that is being towed by or is attached to a motor vehicle.
 
-(8) Nothing in subsection (1) applies to a person driving a vehicle if—
+(8) Nothing in subsection [(1)](#DLM435033) applies to a person driving a vehicle if—
 
-- (a) He or she has been ordered by a court to attend a traffic improvement school; and
-- (b) The driving occurs in the course of his or her attendance at that school, either,—
+- (a) He or she has been ordered by a court to attend an approved course or programme; and
+- (b) The driving occurs in the course of his or her attendance at that course or programme, either,—
   - (i) In the case of a motorcyclist, under the supervision of a person who holds a current certificate of approval as a driving instructor issued by the Director under the regulations or the rules:
-  - (ii) In any other case, while accompanied by a person who holds a certificate referred to in subparagraph (i).
+  - (ii) In any other case, while accompanied by a person who holds a certificate referred to in subparagraph [(i)](#DLM435033).
+
+(9) Nothing in subsection [(1A)](#DLM435033) applies to a person operating a motor vehicle in a manner that is authorised by law within the meaning of section [22A(4)](#DLM434542).
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 96 was amended, as from 2 May 2003, by section [8(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11) by omitting the words “**to be**”.
+- Subsection (1)(c) was amended, as from 16 January 2006, by section [50(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) Land Transport Amendment Act 2005 (2005 No 77) by adding the word “; or”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1)(d) was inserted, as from 16 January 2006, by section [50(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsections (1A) to (1D) were inserted, as from 2 May 2003, by section [8(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Subsection (1E) was inserted, as from 16 January 2006, by section [50(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (2)(a)(iia) was inserted, as from 2 May 2003 by section [8(3)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Subsection (6)(a) was amended, as from 2 May 2003, by section [8(4)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11) by inserting the words “or operated the vehicle in circumstances referred to in subsection (1A),” after the expression “subsection (1)”.
+- Subsection (6A) was inserted, as from 16 January 2006, by section [50(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (8)(a) was amended, as from 16 January 2006, by section [50(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “an approved course or programme” for the words “a traffic improvement school”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (8)(b) was amended, as from 16 January 2006, by section [50(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352931) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “course or programme” for the word “school”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (9) was inserted, as from 2 May 2003, by section [8(5)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187886) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+
+</details>
+
+<a id="DLM435045"></a>
+
+#### 96A Impoundment of vehicle used in transport service
+
+*\[Not-in-force\]*
 
 <a id="DLM435046"></a>
 
 #### 97 Storage of impounded vehicles
 
-(1) A motor vehicle seized and impounded under section 96 must be stored where the enforcement officer directs.
+(1) A motor vehicle seized and impounded under section [96](#DLM435033) must be stored where the enforcement officer directs.
 
-(2) The owner of the impounded vehicle is liable to pay the fees and charges for towage and storage that are prescribed or assessed in the manner specified by regulations made under section 167.
+(2) The owner of the impounded vehicle is liable to pay the fees and charges for towage and storage that are prescribed or assessed in the manner specified by regulations made under section [167](#DLM435407).
 
-(3) The fees and charges referred to in subsection (2) are recoverable from the owner of the vehicle by the vehicle recovery service operator or storage provider.
+(3) The fees and charges referred to in subsection [(2)](#DLM435046) are recoverable from the owner of the vehicle by the vehicle recovery service operator or storage provider.
 
-(4) Nothing in subsection (3) limits or affects any rights against the owner of the vehicle, or in respect of the vehicle, that may be exercised by the vehicle recovery service operator or storage provider.
+(4) Nothing in subsection [(3)](#DLM435046) limits or affects any rights against the owner of the vehicle, or in respect of the vehicle, that may be exercised by the vehicle recovery service operator or storage provider.
 
 (5) A person may not remove or release from storage an impounded motor vehicle, unless allowed to do so under this Act.
 
@@ -2055,10 +3652,10 @@ and the suspension or disqualification starts on the date the notice is given to
 
 (1) On or after the close of the 28-day impoundment period, the registered owner of the vehicle, or a person authorised for the purpose by the registered owner, is entitled to remove the vehicle from storage by—
 
-- (a) Showing the storage provider proof of identity and either proof of ownership of the vehicle or the owner’s copy of the notice of acknowledgement of seizure and impoundment; and
+- (a) Showing the storage provider proof of identity and either proof of ownership of the vehicle or the owner's copy of the notice of acknowledgement of seizure and impoundment; and
 - (b) Paying the fees and charges for towage and storage of the vehicle, or entering into an arrangement to pay those fees and charges.
 
-(2) The storage provider is directed to release the vehicle as soon as practicable after subsection (1) is satisfied.
+(2) The storage provider is directed to release the vehicle as soon as practicable after subsection [(1)](#DLM435047) is satisfied.
 
 (3) An enforcement officer authorised for the purpose by the Commissioner may order the release of an impounded vehicle at any time before the close of the 28-day impoundment period if—
 
@@ -2067,87 +3664,146 @@ and the suspension or disqualification starts on the date the notice is given to
 
 (4) If—
 
-- (a) A further 28 days has elapsed since the close of the 28-day impoundment period; and
+- (a) A further 10 days has elapsed since the close of the 28-day impoundment period; and
 - (b) The owner, or a person authorised for the purpose by the owner, has not claimed the vehicle and has not paid the fees and charges for towage and storage of the vehicle or entered into an arrangement to pay those fees and charges; and
 - (c) No other person has, within that period, established to the satisfaction of the authorised officer that the person is entitled to possession of the vehicle,—
 
-the storage provider may apply to an enforcement officer authorised for the purpose by the Commissioner for approval to dispose of the vehicle and may, with the officer’s approval, dispose of the vehicle on such terms and conditions as the officer thinks fit.
+the storage provider may apply to an enforcement officer authorised for the purpose by the Commissioner for approval to dispose of the vehicle and may, with the officer's approval, dispose of the vehicle on such terms and conditions as the officer thinks fit.
 
-(5) On obtaining approval under subsection (4), the storage provider becomes the owner of the vehicle for all purposes.
+(5) On obtaining approval under subsection [(4)](#DLM435047), the storage provider becomes the owner of the vehicle for all purposes.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4)(a) was amended, as from 16 January 2006, by section [52](../2005/77-land-transport-amendment-act-2005.md#DLM352934) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “10 days” for the expression “28 days”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435049"></a>
 
-## Part 8 Mitigation of Penalties and Rights of Appeal
+## Part 8 Mitigation of penalties and rights of appeal
 
-### Removal of Disqualifications
+### Removal of disqualifications
 
 <a id="DLM435051"></a>
 
-#### 99 Court may remove disqualification
+#### 99 Court may reduce disqualification
 
-(1) A person (“the applicant”) who by order of a court is disqualified from holding or obtaining a driver licence may, on or after the expiration of 6 months commencing on the date on which the order of disqualification became effective, from time to time apply to that court to remove the disqualification.
+(1) A person (the **applicant**) who by order of a court is disqualified from holding or obtaining a driver licence may from time to time apply to a court to reduce the disqualification or disqualifications if the person, on the date that the application is made,—
 
-(2) On an application under subsection (1), the court may, having regard to the character of the applicant and the applicant’s conduct since the order was made, the nature of the offence, and any other circumstances of the case, either—
+- (a) has more than 1 year of an existing disqualification or disqualifications left to serve; and
+- (b) has not been convicted in the previous 2 years of offences against any of the following sections of this Act:
+  - (i) section [35(1)(a)](#DLM434650) or [(b)](#DLM434650):
+  - (ii) section [36(1)](#DLM434651):
+  - (iii) section [36A(1)(a)](#DLM434653) or [(c)](#DLM434653):
+  - (iv) section [36A(2)](#DLM434653):
+  - (v) section [39(1)](#DLM434662):
+  - (vi) section [56(1)](#DLM434692) or [(2)](#DLM434692):
+  - (vii) section [58(1)](#DLM434697):
+  - (viii) section [60(1)](#DLM434802):
+  - (ix) section [61(1)](#DLM434807) or [(2)](#DLM434807):
+  - (x) section [62(1)](#DLM434811); and
+- (c) has not been convicted in the previous 2 years or concurrently of an offence against section [171](../1961/43-crimes-act-1961.md#DLM329319) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (manslaughter) in which the manslaughter was the result of driving a motor vehicle; and
+- (d) has not been convicted of offences against section [32(1)(a)](#DLM434641) or [(b)](#DLM434641) or [(c)](#DLM434641) in the last 6 months.
 
-- (a) Remove the disqualification as from such date as may be specified in the order or refuse the application; or
-- (b) Treat the application as an application for an order under section 105 (for the grant of a limited licence) and make an order accordingly under that section.
+(1A) For the purposes of subsection [(1)(b)](#DLM435051), [(c)](#DLM435051), and [(d)](#DLM435051), the date on which a person has been convicted is the date on which a conviction has been entered against that person.
 
-(3) In having regard under subsection (2) to the conduct of the applicant subsequent to an order disqualifying the applicant from holding or obtaining a driver licence, the court must have regard to—
+(2) On an application under subsection [(1)](#DLM435051), the court may, having regard to the character of the applicant and the applicant's conduct since the order was made, the nature of the offence, and any other circumstances of the case, either—
 
-- (a) Whether or not an appropriate driving improvement course approved by the Director was reasonably available to the applicant; and
-- (b) Whether or not the applicant attended that course; and
-- (c) Any report of a person conducting such a course on the conduct of the applicant, and on the applicant’s awareness of the responsibilities of drivers and suitability to hold or obtain a driver licence; and
-- (d) Any report which relates to the medical condition of the applicant and which is from a registered medical practitioner attached to an Assessment Centre attended by the person other than under an order made under section 65.
+- (a) reduce the disqualification as from such date as may be specified in the order or refuse the application; or
+- (b) Treat the application as an application for an order under section [105](#DLM435080) (for the grant of a limited licence) and make an order accordingly under that section.
+
+(3) In having regard under subsection [(2)](#DLM435051) to the conduct of the applicant subsequent to an order disqualifying the applicant from holding or obtaining a driver licence, the court must have regard to—
+
+- (a) whether or not the opportunity to attend a programme approved under section [99A](#DLM435062) was reasonably available to the applicant; and
+- (b) Whether or not the applicant attended that approved programme; and
+- (c) Any report of a person conducting such an approved programme on the conduct of the applicant, and on the applicant's awareness of the responsibilities of drivers and suitability to hold or obtain a driver licence; and
+- (d) Any report which relates to the medical condition of the applicant and which is from a medical practitioner attached to an Assessment Centre attended by the person other than under an order made under section [65](#DLM434820).
 
 (4) If an application under this section is refused,—
 
 - (a) The court may accept a further application in respect of the same order if satisfied that the application is supported by relevant evidence that was not available when the previous application was heard; but
 - (b) Otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
 
-(5) If the disqualification was ordered by a District Court, every application under this section concerning that disqualification must be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
+(5) If the disqualification was ordered by a District Court, every application under this section concerning that disqualification must be made to a District Court Judge.
 
 (6) If a court makes an order under this section and the person to whom it applies is, before the end of the period for which the original order of disqualification was made, convicted of an offence for which the applicant is liable for disqualification, the court must, whether or not it imposes a penalty for that offence, order that the applicant be disqualified from holding or obtaining a driver licence for the balance of the disqualification period specified in the original order.
 
-(7) No application or order under this section may be made by or apply to a person who is subject to an order made under section 65 disqualifying the person from holding or obtaining a driver licence.
+(7) No application or order under this section may be made by or apply to a person who is subject to an order made under section [65](#DLM434820) disqualifying the person from holding or obtaining a driver licence.
 
-1962, No. 135, s. 39
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 99 was amended, as from 16 January 2006, by section [53(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) Land Transport Amendment Act 2005 (2005 No 77) by substituting the word “reduce” for the word “remove”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1) was substituted, as from 16 January 2006, by section [53(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1A) was inserted, as from 16 January 2006, by section [53(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (2)(a) was amended, as from 16 January 2006, by section [53(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) Land Transport Amendment Act 2005 (2005 No 77) by substituting the word “reduce” for the word “remove”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (3)(a) was substituted, as from 16 January 2006, by section [53(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) Land Transport Amendment Act 2005 (2005 No 77).
+- Subsection (3)(b) was amended, as from 16 January 2006, by section [53(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “approved programme” for the word “course”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (3)(c) was amended, as from 16 January 2006, by section [53(6)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “an approved programme” for the words “a course”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (3)(d) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (5) was amended, as from 16 January 2006, by section [53(7)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) Land Transport Amendment Act 2005 (2005 No 77) by omitting the words “exercising jurisdiction in the court by which the order was made”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+<a id="DLM435062"></a>
+
+#### 99A Director may approve programmes
+
+(1) The Director may approve any programme for the purposes of sections [32](#DLM434641) and [99](#DLM435051).
+
+(2) When approving a programme, the Director may consult with any persons that the Director considers appropriate having regard to the nature of the programme and the persons to whom it is targeted.
+
+<details><summary>Amendment history</summary>
+
+- Section 99A was inserted, as from 16 January 2006, by section [54](../2005/77-land-transport-amendment-act-2005.md#DLM352938) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435064"></a>
 
 #### 100 Director to remove certain disqualifications
 
-(1) If an order has been made under section 65 in respect of a person (“the applicant”), the Director must make an order removing the disqualification of the applicant from holding or obtaining a driver licence, if satisfied that—
+(1) If an order has been made under section [65](#DLM434820) in respect of a person (**the applicant**), the Director must make an order removing the disqualification of the applicant from holding or obtaining a driver licence, if satisfied that—
 
 - (a) The applicant is a fit person to hold a driver licence, having regard to—
-  - (i) A report which is from a registered medical practitioner attached to an Assessment Centre and which is made available to the Director by the applicant or the Assessment Centre; and
+  - (i) A report which is from a medical practitioner attached to an Assessment Centre and which is made available to the Director by the applicant or the Assessment Centre; and
   - (ii) Any other evidence submitted by the applicant or otherwise available to the Director relating to the medical condition of the applicant; and
-- (b) The applicant is not disqualified from holding or obtaining a driver licence other than by virtue of an order made under section 65.
+- (b) *\[Repealed\]*
 
-(2) If the Director makes an order under subsection (1), every order made under section 65 that applies to the applicant concerned must be treated as having expired.
+(2) If the Director makes an order under subsection [(1)](#DLM435064), every order made under section [65](#DLM434820) that applies to the applicant concerned must be treated as having expired.
 
-(3) No order may be made under subsection (1) if the applicant concerned is subject to an order made under section 65 that has been in force less than 2 years.
+(3) No order may be made under subsection [(1)](#DLM435064) if the applicant concerned is subject to an order made under section [65](#DLM434820) that has been in force less than 1 year and 1 day.
 
-1962, No. 135, s. 30c
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [30C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Removal of Licence Suspension and Return of Impounded Vehicles
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a)(i) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (1)(b) was repealed, as from 16 January 2006, by section [55(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352940) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (3) was amended, as from 16 January 2006, by section [55(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352940) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “1 year and 1 day” for the words “2 years”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+### Removal of licence suspension and return of impounded vehicles
 
 <a id="DLM435069"></a>
 
 #### 101 Appeal to Director against mandatory suspension of driver licence
 
-(1) A person whose driver licence has been suspended under section 95 may appeal to the Director against the suspension on the grounds that—
+(1) A person whose driver licence has been suspended under section [95](#DLM435024) may appeal to the Director against the suspension on the grounds that—
 
 - (a) The person was not the driver of the vehicle at the time of the act or omission to which that section applies; or
-- (b) The enforcement officer did not have reasonable grounds of belief as required by section 95 or did not give a notice that complied with subsection (2) of that section.
+- (b) The enforcement officer did not have reasonable grounds of belief as required by section [95](#DLM435024) or did not give a notice that complied with subsection [(2)](#DLM435024) of that section.
 
 (2) An appeal under this section must be set out in a statutory declaration.
 
 (3) The Director must, within 5 working days after an appeal under this section is lodged, either—
 
-- (a) Remove the suspension immediately, if satisfied that a ground referred to in subsection (1) has been established; or
+- (a) Remove the suspension immediately, if satisfied that a ground referred to in subsection [(1)](#DLM435069) has been established; or
 - (b) Dismiss the appeal.
 
-(4) If a suspension is removed under subsection (3)(a), the suspension ceases to have effect when that decision is made and the Director must return the licence to the holder’s last known place of residence or business or postal address, or to the holder at an office of the Authority.
+(4) If a suspension is removed under subsection [(3)(a)](#DLM435069), the suspension ceases to have effect when that decision is made and the Director must return the licence to the holder's last known place of residence or business or postal address, or to the holder at an office of the Authority.
 
 (5) The Director may refuse to consider an appeal under this section if satisfied that the appeal is frivolous or vexatious, or that the appellant has provided insufficient information.
 
@@ -2155,75 +3811,108 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 #### 102 Appeal to Police against impoundment of vehicle
 
-(1) An owner whose motor vehicle has been seized and impounded under section 96 may appeal to the Police against the seizure and impoundment on the grounds that—
+(1) An owner whose motor vehicle has been seized and impounded under section [96](#DLM435033) may appeal to the Police against the seizure and impoundment on the grounds that—
 
 - (a) The impounded vehicle was a stolen or converted vehicle at the time of the seizure and impoundment; or
-- (b) The enforcement officer who seized the vehicle did not have reasonable grounds of belief as required by section 96 or did not comply with the notice requirements in subsection (2) of that section; or
+- (b) The enforcement officer who seized the vehicle did not have reasonable grounds of belief as required by section [96](#DLM435033) or did not comply with the notice requirements in subsection [(2)](#DLM435033) of that section; or
 - (c) The owner did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
 - (d) The owner took all reasonable steps to prevent the driver from driving the vehicle; or
-- (e) The driver drove the vehicle in a serious medical emergency (which for the purpose of this paragraph includes carrying a person who is about to give birth).
+- (e) The driver drove the vehicle in a serious medical emergency (which for the purpose of this paragraph includes carrying a person who is about to give birth); or
+- (f) if section [96(1A)](#DLM435033) applies, the owner did not know and could not reasonably be expected to know that the operator of the vehicle would contravene section [22A(1)](#DLM434542) or [(3)](#DLM434542) (whichever applies); or
+- (g) if section [96(1A)](#DLM435033) applies, the owner took all reasonable steps to prevent the operator of the vehicle from contravening section [22A(1)](#DLM434542) or [(3)](#DLM434542) (whichever applies).
+- (h) *\[Not-in-force\]*
 
 (2) An appeal under this section must be set out in a statutory declaration.
 
-(3) An enforcement officer authorised for the purpose by the Commissioner may hear and determine the appeal, and if satisfied that a ground referred to in subsection (1) has been established, the authorised officer must direct that the vehicle be released immediately to the owner or a person authorised by the owner.
+(3) An enforcement officer authorised for the purpose by the Commissioner may hear and determine the appeal, and, if satisfied that a ground referred to in subsection [(1)](#DLM435070) has been established,-
+
+- (a) the authorised officer must direct that the vehicle be released immediately to the owner or a person authorised by the owner; and
+- (b) if a direction in respect of the vehicle has been given under section [96(1B)](#DLM435033), the authorised officer must cancel the direction unless he or she believes on reasonable grounds that the vehicle does not comply with the provisions of the regulations or the rules.
 
 (4) The authorised officer must consider and determine the appeal as soon as reasonably practicable, and,—
 
-- (a) In the case of an appeal lodged on the ground set out in subsection (1)(a), determine the appeal not later than 2 working days after the day of lodgement:
+- (a) In the case of an appeal lodged on the ground set out in subsection [(1)(a)](#DLM435070), determine the appeal not later than 2 working days after the day of lodgement:
 - (b) In any other case, determine the appeal not later than 5 working days after the day of lodgement.
 
 (5) The authorised officer may refuse to consider an appeal under this section if satisfied that the appeal is frivolous or vexatious, or that the appellant has provided insufficient information.
 
-### Grant of Limited Licence
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(e) was amended, as from 2 May 2003, by section [9(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187887) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11) by adding the word “; or”.
+- Subsection (1)(f) and (g) were inserted, as from 2 May 2003, by section [9(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187887) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Subsection (3) was substituted, as from 2 May 2003, by section [9(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187887) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+
+</details>
+
+### Grant of limited licence
 
 <a id="DLM435075"></a>
 
 #### 103 Persons who may apply to court for limited licence
 
-(1) Unless prevented by subsection (2), the following persons may apply for an order under section 105 authorising the grant of a limited licence:
+(1) Unless prevented by subsection [(2)](#DLM435075), the following persons may apply for an order under section [105](#DLM435080) authorising the grant of a limited licence:
 
 - (a) Persons who are disqualified by an order made under this Act from holding or obtaining a driver licence:
-- (b) Persons who are subject to a licence suspension under section 90 (as a result of demerit points).
+- (b) Persons who are subject to a licence suspension under section [90](#DLM435012) (as a result of demerit points).
 
-(2) The following persons may not apply under this section for an order under section 105 authorising the grant of a limited licence:
+(2) The following persons may not apply under this section for an order under section [105](#DLM435080) authorising the grant of a limited licence:
 
-- (a) A person who is disqualified from holding or obtaining a driver licence by an order made under section 65 (which relates to repeat offences involving alcohol or drugs):
-- (b) A person who is disqualified from driving a vehicle being used in a transport service (other than a rental service) by virtue of section 63, if the limited licence would authorise the person to drive a vehicle being used in a transport service (other than a rental service):
-- (c) A person who is disqualified from holding or obtaining a driver licence by an order made on his or her conviction for an offence against section 32(1) (which relates to driving while disqualified or contrary to a limited licence):
+- (a) A person who is disqualified from holding or obtaining a driver licence by an order made under section [65](#DLM434820) (which relates to repeat offences involving alcohol or drugs):
+- (b) A person who is disqualified from driving a vehicle being used in a transport service (other than a rental service) by virtue of section [63](#DLM434812), if the limited licence would authorise the person to drive a vehicle being used in a transport service (other than a rental service):
+- (c) A person who is disqualified from holding or obtaining a driver licence by an order made on his or her conviction for an offence against section [32(1)](#DLM434641) (which relates to driving while disqualified or contrary to a limited licence):
 - (d) A person who is disqualified by an order made on his or her conviction—
-  - (i) For an offence against any of sections 35, 36, 38, and 39 (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident); or
-  - (ii) For an offence against any of sections 56, 58, 60, 61, and 62 (which relate to offences involving alcohol or drugs); or
-  - (iii) For an offence against section 33(1) (which relates to applying for or obtaining a driver licence while disqualified from doing so)—
+  - (i) For an offence against any of sections [35](#DLM434650), [36](#DLM434651), [38](#DLM434659), and [39](#DLM434662) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident); or
+  - (ii) For an offence against any of sections [56](#DLM434692), [58](#DLM434697), [60](#DLM434802), [61](#DLM434807), and [62](#DLM434811) (which relate to offences involving alcohol or drugs); or
+  - (iii) For an offence against section [33(1)](#DLM434645) (which relates to applying for or obtaining a driver licence while disqualified from doing so); or
+  - (iv) for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) that corresponds to an offence specified in any of subparagraphs [(i) to (iii)](#DLM435075)
 
-  committed within 5 years after the commission of any other offence specified in this paragraph and arising from a different incident (whether or not both offences are of the same kind, regardless of when convictions were entered for those offences).
+  —
 
-1962, No. 135, s. 38(1)-(1b)
+committed within 5 years after the commission of any other offence specified in this paragraph and arising from a different incident (whether or not both offences are of the same kind, regardless of when convictions were entered for those offences).
+
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [38(1) to (1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(d)(iii) was amended, as from 22 June 2005, by section [57](../2005/77-land-transport-amendment-act-2005.md#DLM352942) Land Transport Amendment Act 2005 (2005 No 77) by adding the word “; or”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (2)(d)(iv) was inserted, as from 22 June 2005, by section [57](../2005/77-land-transport-amendment-act-2005.md#DLM352942) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435078"></a>
 
 #### 104 Issue of limited licence to be delayed or prohibited in certain cases
 
-(1) No order may be made under section 105 that authorises a person to obtain a limited licence before the expiration of 28 days from the date the order of disqualification takes effect if the person is disqualified on conviction—
+(1) No order may be made under section [105](#DLM435080) that authorises a person to obtain a limited licence before the expiration of 28 days from the date the order of disqualification takes effect if the person is disqualified on conviction—
 
-- (a) For an offence against this Act or the Transport Act 1962 involving driving hours or logbooks; or
-- (b) For an offence against any of sections 35, 36, 38, and 39 (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident); or
-- (c) For an offence against any of sections 56, 58, 60, 61, and 62 (which relate to offences involving alcohol or drugs); or
-- (d) For an offence against section 33(1) (which relates to applying for or obtaining a driver licence while disqualified from doing so); or
-- (e) For an offence against section 42 (which relates to insecure loads on vehicles).
+- (a) For an offence against this Act or the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) involving driving hours or logbooks; or
+- (b) For an offence against any of sections [35](#DLM434650), [36](#DLM434651), [38](#DLM434659), and [39](#DLM434662) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident); or
+- (c) For an offence against any of sections [56](#DLM434692), [58](#DLM434697), [60](#DLM434802), [61](#DLM434807), and [62](#DLM434811) (which relate to offences involving alcohol or drugs); or
+- (d) For an offence against section [33(1)](#DLM434645) (which relates to applying for or obtaining a driver licence while disqualified from doing so); or
+- (e) For an offence against section [42](#DLM434667) (which relates to insecure loads on vehicles).
 
-(2) An order may be made under section 105 authorising a person to drive a motor vehicle of a particular class only if the person held a driver licence for that class immediately before he or she was disqualified.
+(2) An order may be made under section [105](#DLM435080) authorising a person to drive a motor vehicle of a particular class only if the person held a driver licence for that class immediately before he or she was disqualified.
 
-(3) No order may be made under section 105 authorising a person to drive a motor vehicle for the purposes of conducting driving tests or acting as a driving instructor, or in a passenger service.
+(3) No order may be made under section [105](#DLM435080) authorising a person to drive a motor vehicle—
 
-(4) Unless the parties agree in a particular case that compliance with this subsection is not required, no order may be made under section 105 until every person who has made an affidavit filed in support of the application for the order has appeared before the court for examination on the contents of his or her affidavit.
+- (a) for the purposes of conducting driving tests or acting as a driving instructor; or
+- (b) in a passenger service, unless the accumulation of demerit points is the only reason for the suspension of that person's driver licence.
 
-1962, No. 135, s. 38(2)(a)-(c)
+(4) Unless the parties agree in a particular case that compliance with this subsection is not required, no order may be made under section [105](#DLM435080) until every person who has made an affidavit filed in support of the application for the order has appeared before the court for examination on the contents of his or her affidavit.
+
+[1962, No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), s [38(2)(a)-(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was substituted, as from 22 June 2005, by section [58](../2005/77-land-transport-amendment-act-2005.md#DLM352943) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435080"></a>
 
 #### 105 Court may make order authorising grant of limited licence
 
-(1) A court may at any time make an order under this section authorising the applicant to obtain, immediately or after the expiration of such period as the court may specify, a driver licence (“a limited licence”) authorising the applicant to drive to such extent (being the least extent that it is necessary to alleviate extreme or undue hardship) as the court specifies in the order.
+(1) A court may at any time make an order under this section authorising the applicant to obtain, immediately or after the expiration of such period as the court may specify, a driver licence (**a limited licence**) authorising the applicant to drive to such extent (being the least extent that it is necessary to alleviate extreme or undue hardship) as the court specifies in the order.
 
 (2) The court may make an order under this section if satisfied that—
 
@@ -2255,11 +3944,19 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - (a) The limited licence must be revoked or may not be issued (as the case may be) and the original order of disqualification is revived and has effect for the balance of the term for which it was originally imposed; and
 - (b) Unless the court orders otherwise, the period of disqualification under the revived order of disqualification runs concurrently with the order of disqualification in respect of the second offence.
 
-(8) The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Authority.
+(8) The holder of a limited licence that is revoked under subsection [(7)](#DLM435080) must immediately, and whether demand is made on the holder or not, surrender his or her licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Authority.
 
-1962, No. 135, s. 38(2)–(9)
+(9) Despite section [104(3)(b)](#DLM435078), the court may not make an order under this section unless the applicant satisfies the court that no more than 20 of the demerit points were accumulated while driving in a passenger service.
 
-### Rights of Appeal
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) s [38(2) to (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (9) was inserted, as from 22 June 2005, by section [59](../2005/77-land-transport-amendment-act-2005.md#DLM352944) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+### Rights of appeal
 
 <a id="DLM435083"></a>
 
@@ -2273,28 +3970,29 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 (4) Even though an appeal under this section may have been determined in favour of the appellant, the Director may, subject to the like right of appeal, refuse to deal with in accordance with the provisions of this Act the matter of the grant, issue, revocation, or suspension of the land transport document concerned on any sufficient grounds supported by facts or evidence discovered since the hearing of the appeal.
 
-(5) Subsection (1) does not apply if a right of appeal to a District Court against the decision concerned is conferred by some other section of this Act.
+(5) Subsection [(1)](#DLM435083) does not apply if a right of appeal to a District Court against the decision concerned is conferred by some other section of this Act.
 
 <a id="DLM435084"></a>
 
 #### 107 Appeals against court orders relating to disqualification or grant of limited licence, and deferral of disqualification
 
-(1) A person who has been disqualified by order of a District Court from holding or obtaining a driver licence may appeal to the High Court against a decision of a District Court—
+(1) A person who has been disqualified by order of a District Court from holding or obtaining a driver licence may appeal to the High Court against a decision of a District Court by—
 
-- (a) Refusing to grant the person a limited licence; or
-- (b) Refusing to remove the person’s disqualification; or
-- (c) Refusing to defer the operation of a disqualification order under subsection (2);—
+- (a) refusing to grant the person a limited licence; or
+- (b) refusing to reduce the person's disqualification.
 
-and the provisions of Part IV of the Summary Proceedings Act 1957 apply with the necessary modifications.
+(2) If it thinks fit, a District Court may, on an application by a person who has appealed to the High Court under subsection [(1)](#DLM435084) or section [107](../1957/87-summary-proceedings-act-1957.md#DLM312658) or section [115](../1957/87-summary-proceedings-act-1957.md#DLM312674) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), defer the operation of the disqualification order pending the determination of the appeal.
 
-(2) If a person appeals to the High Court under subsection (1), a District Court may, if it thinks fit, defer the operation of the order pending the determination of the appeal.
+(2A) If the District Court refuses to defer the operation of the disqualification order pending the appeal, the person who applied for the disqualification order to be deferred may appeal to the High Court against that decision of the District Court.
+
+(2B) Part [4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) applies, with the necessary modifications, to an appeal to the High Court under subsection [(1)](#DLM435084) or subsection [(2A)](#DLM435084).
 
 (3) A person who is disqualified by an order of the High Court from holding or obtaining a driver licence may, with the leave of the Court of Appeal, appeal to that court against a decision of the High Court—
 
 - (a) Refusing to grant the person a limited licence; or
-- (b) Refusing to remove the person’s disqualification;—
+- (b) Refusing to remove the person's disqualification;—
 
-and the provisions of subsections (3) to (5) of section 379A of the Crimes Act 1961 apply with the necessary modifications, as if it were an appeal under that section.
+and the provisions of subsections [(3) to (5)](../1961/43-crimes-act-1961.md#DLM331903) of section 379A of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) apply with the necessary modifications, as if it were an appeal under that section.
 
 (4) If an application is made to the Court of Appeal for leave to appeal to that court against a sentence of a District Court or the High Court that is or includes an order of disqualification, the High Court may, if it thinks fit, defer the operation of the order pending the application for leave to appeal and, if leave is granted, pending the determination of the appeal.
 
@@ -2302,49 +4000,65 @@ and the provisions of subsections (3) to (5) of section 379A of the Crimes Act 1
 
 (6) In determining the period for which a person is disqualified from holding or obtaining a licence, any time during which the operation of the disqualification order is deferred under this section must be disregarded.
 
-1962, No. 135, s. 41
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (2) were substituted, as from 22 June 2005, by section [60](../2005/77-land-transport-amendment-act-2005.md#DLM352945) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsections (2A) and (2B) were inserted, as from 22 June 2005, by section [60](../2005/77-land-transport-amendment-act-2005.md#DLM352945) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435087"></a>
 
-#### 108 Appeal against Director’s refusal to remove disqualification
+#### 108 Appeal against Director's refusal to remove disqualification
 
-(1) If an order has been made under section 65 and the person in respect of whom the order was made—
+(1) If an order has been made under section [65](#DLM434820) and the person in respect of whom the order was made—
 
-- (a) Has unsuccessfully applied to the Director for an order under section 100; and
+- (a) Has unsuccessfully applied to the Director for an order under section [100](#DLM435064); and
 - (b) Considers that the Director should have made an order under that section,—
 
 that person may appeal to a District Court against the refusal of the Director to make that order.
 
 (2) In determining the appeal, the court may—
 
-- (a) Direct the Director to make an order under section 100; or
+- (a) Direct the Director to make an order under section [100](#DLM435064); or
 - (b) Dismiss the appeal.
 
 <a id="DLM435088"></a>
 
 #### 109 Appeal against refusal of Director to remove suspension of driver licence
 
-(1) A person who unsuccessfully appeals to the Director under section 101 may, on any grounds set out in subsection (1) of that section, appeal to a District Court against the decision under that section.
+(1) A person who unsuccessfully appeals to the Director under section [101](#DLM435069) may, on any grounds set out in subsection [(1)](#DLM435069) of that section, appeal to a District Court against the decision under that section.
 
-(2) The court must determine the appeal on 1 or more of the grounds set out in subsection (1) or subsection (5) of section 101 and may not consider any other grounds.
+(2) The court must determine the appeal on 1 or more of the grounds set out in subsection [(1)](#DLM435069) or subsection [(5)](#DLM435069) of section 101 and may not consider any other grounds.
 
 (3) The court may—
 
-- (a) Direct that the suspension be removed, in which case that direction has effect as if it had been made under section 101 by the Director; or
+- (a) Direct that the suspension be removed, in which case that direction has effect as if it had been made under section [101](#DLM435069) by the Director; or
 - (b) Dismiss the appeal.
 
 <a id="DLM435089"></a>
 
 #### 110 Appeal against refusal of Police to direct release of impounded vehicle
 
-(1) A person who unsuccessfully appeals to an enforcement officer under section 102 may, on any grounds set out in subsection (1) of that section, appeal to a District Court against the decision under that section.
+(1) A person who unsuccessfully appeals to an enforcement officer under section [102](#DLM435070) may, on any grounds set out in subsection [(1)](#DLM435070) of that section, appeal to a District Court against the decision under that section.
 
-(2) The court must determine the appeal on 1 or more of the grounds set out in subsection (1) or subsection (5) of section 102 and may not consider any other grounds.
+(2) The court must determine the appeal on 1 or more of the applicable grounds set out in subsection [(1)](#DLM435070) or subsection [(5)](#DLM435070) of section 102 and may not consider any other grounds.
 
 (3) The court may—
 
-- (a) Direct that the vehicle be released immediately to the person, in which case that direction has effect as if it had been made under section 102 by the authorised enforcement officer; or
-- (b) Dismiss the appeal.
+- (a) make an order—
+  - (i) directing that the vehicle be released immediately to the person, in which case that direction has effect as if it had been made under section [102](#DLM435070) by the authorised enforcement officer; and
+  - (ii) if an enforcement officer has given a direction in respect of the vehicle under section [96(1B)](#DLM435033), cancelling that direction unless the court is satisfied that the vehicle does not comply with the provisions of the regulations or the rules; or
+- (b) dismiss the appeal.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 2 May 2003, by section [10(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187888) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11) by inserting the word “applicable” before the words “grounds set out”.
+- Subsection (3) was substituted, as from 2 May 2003, by section [10(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187888) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+
+</details>
 
 <a id="DLM435092"></a>
 
@@ -2354,17 +4068,29 @@ that person may appeal to a District Court against the refusal of the Director t
 
 (2) In dealing with an appeal under this Act, a District Court may hear all evidence tendered and representations made by or on behalf of any party to the appeal that the court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in that court.
 
-(3) Every such appeal must be made and determined in accordance with the District Courts Act 1947 and the rules of court made under that Act, but the application of that Act and those rules is subject to the other provisions of this section.
+(3) Every such appeal must be made and determined in accordance with the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the rules of court made under that Act, but the application of that Act and those rules is subject to the other provisions of this section.
 
-(4) Subject to section 107, the decision of the District Court on any appeal under this Act is final.
+(4) Subject to section [107](#DLM435084), the decision of the District Court on any appeal under this Act is final.
 
-### Demerit Points
+<a id="DLM435093"></a>
+
+#### 111A Appeal to High Court on question of law
+
+*\[Not-in-force\]*
+
+<a id="DLM435094"></a>
+
+#### 111B Further appeal to Court of Appeal
+
+*\[Not-in-force\]*
+
+### Demerit points
 
 <a id="DLM435096"></a>
 
 #### 112 Effect of appeal on demerit points
 
-(1) If a person appeals against a conviction for an offence to which section 88 applies (which section relates to offences attracting demerit points),—
+(1) If a person appeals against a conviction for an offence to which section [88](#DLM435009) applies (which section relates to offences attracting demerit points),—
 
 - (a) No demerit points may be recorded in relation to the offence pending the determination of the appeal:
 - (b) A recording of demerit points made in relation to the offence before the filing of the notice of appeal and any disqualification imposed as a result is cancelled:
@@ -2372,13 +4098,13 @@ that person may appeal to a District Court against the refusal of the Director t
 
 (2) The Registrar of the court in which the appellant was convicted must notify the Director of the filing of the notice of appeal and of the result of the determination of the appeal, or of the abandonment or dismissal of the appeal.
 
-(3) If a conviction for an offence to which section 88 applies is quashed on an application for judicial review, demerit points may not be recorded for that offence or (if recorded) the Director must cancel the demerit points recorded and any disqualification imposed for that offence.
+(3) If a conviction for an offence to which section [88](#DLM435009) applies is quashed on an application for judicial review, demerit points may not be recorded for that offence or (if recorded) the Director must cancel the demerit points recorded and any disqualification imposed for that offence.
 
 <a id="DLM435097"></a>
 
-## Part 9 Enforcement of Responsibilities
+## Part 9 Enforcement of responsibilities
 
-### General Enforcement Powers
+### General enforcement powers
 
 <a id="DLM435099"></a>
 
@@ -2386,12 +4112,12 @@ that person may appeal to a District Court against the refusal of the Director t
 
 (1) An enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may enforce the provisions of—
 
-- (a) The Transport Act 1962, the Local Government Act 1974, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Transport Services Licensing Act 1989, the Transit New Zealand Act 1989, the Railway Safety and Corridor Management Act 1992, and this Act:
-- (b) Regulations and rules and bylaws in force under any Acts mentioned in paragraph (a).
+- (a) The [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), and this Act:
+- (b) Regulations and rules and bylaws in force under any Acts mentioned in paragraph [(a)](#DLM435099).
 
-(2) Without limiting any other powers conferred on an enforcement officer, an enforcement officer, in enforcing any provisions referred to in subsection (1), may at any time—
+(2) Without limiting any other powers conferred on an enforcement officer, an enforcement officer, in enforcing any provisions referred to in subsection [(1)](#DLM435099), may at any time—
 
-- (a) Direct a person on a road (whether or not in charge of a vehicle) to give the person’s name and address and date of birth, or such of those particulars as the enforcement officer may specify, and give any other particulars required as to the person’s identity, and (unless the person is for the time being detained or under arrest under any enactment) give such information as is within the person’s knowledge and as may lead to the identification of the driver or person in charge of a vehicle:
+- (a) Direct a person on a road (whether or not in charge of a vehicle) to give the person's name and address and date of birth, or such of those particulars as the enforcement officer may specify, and give any other particulars required as to the person's identity, and (unless the person is for the time being detained or under arrest under any enactment) give such information as is within the person's knowledge and as may lead to the identification of the driver or person in charge of a vehicle:
 - (b) Inspect, test, and examine—
   - (i) The brakes or any other part of a vehicle on a road or any associated equipment; or
   - (ii) A land transport document, or a document resembling a land transport document, displayed or carried on the vehicle:
@@ -2400,15 +4126,30 @@ that person may appeal to a District Court against the refusal of the Director t
   - (ii) Move, or authorise another person to move, the vehicle to a place where it does not constitute a traffic hazard:
 - (d) Direct the driver or person in charge of a vehicle on a road to remove the vehicle from the road or a specified part of a road, if the officer believes on reasonable grounds that it causes an obstruction in the road or to a vehicle entrance to any property or its removal is desirable in the interests of road safety or for the convenience or in the interests of the public:
 - (e) Forbid an unlicensed driver to drive a motor vehicle.
+- (f) *\[Not-in-force\]*
 
 (3) An enforcement officer in uniform or wearing a distinctive cap, hat, or helmet, with a badge of authority affixed to it, who is for the time being engaged in the regulation of traffic on a road, may—
 
 - (a) Direct a person using a vehicle or riding or driving an animal on the road to stop the vehicle or animal, as the case may be, or to cause it to proceed in or keep to a particular line of traffic or direction:
 - (b) Direct a pedestrian not to proceed across the road in contravention of a direction to stop given by the enforcement officer (whether given to pedestrians or to pedestrians and other traffic).
 
-(4) In paragraphs (c) and (d) of subsection (2), “road” includes any land vested in or under the control of the Crown or any local authority.
+(4) In paragraphs [(c)](#DLM435099) and [(d)](#DLM435099) of subsection (2), **road** includes any land vested in or under the control of the Crown or any local authority.
 
-1962, No. 135, s. 68b
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [68B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by inserting the words “the Local Government Act 2002,” after the words “Local Government Act 1974,”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (1)(a) was amended, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118) by inserting the words “the Land Transport Management Act 2003,” after the words “the Railway Safety and Corridor Management Act 1992,”. *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Subsection (1)(a) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by substituting the expression “Railways Act 2005” for the expression “Railway Safety and Corridor Management Act 1992”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
+
+<a id="DLM435104"></a>
+
+#### 113A Power to inspect records
+
+*\[Not-in-force\]*
 
 <a id="DLM435105"></a>
 
@@ -2418,15 +4159,17 @@ that person may appeal to a District Court against the refusal of the Director t
 
 (2) An enforcement officer in a vehicle following another vehicle may, by displaying flashing blue, or blue and red, lights or sounding a siren, require the driver of the other vehicle to stop.
 
+(2A) Subject to subsections [(4)](#DLM435105) and [(5)](#DLM435105), the driver of a vehicle that is stopped by an enforcement officer under this Act must remain stopped for as long as is reasonably necessary for the enforcement officer to complete the exercise of any powers conferred, or duties imposed, on an enforcement officer by this Act.
+
 (3) An enforcement officer may require the driver of a vehicle that is stopped under this Act to—
 
-- (a) Remain stopped for as long as is reasonably necessary for an enforcement officer to obtain the particulars referred to in paragraph (b), or to complete the exercise of any other power conferred on an enforcement officer by this Act; and
+- (a) Remain stopped for as long as is reasonably necessary for an enforcement officer to obtain the particulars referred to in paragraph [(b)](#DLM435105), or to complete the exercise of any other power conferred on an enforcement officer by this Act; and
 - (b) On demand by an enforcement officer,—
   - (i) Give his or her name and address and date of birth, or such of those particulars as the enforcement officer may specify; and
   - (ii) State whether or not he or she is the owner of the vehicle; and
-  - (iii) If the driver is not the owner of the vehicle, give the name and address of the owner or such particulars within the driver’s knowledge as may lead to the identification of the owner.
+  - (iii) If the driver is not the owner of the vehicle, give the name and address of the owner or such particulars within the driver's knowledge as may lead to the identification of the owner.
 
-(4) The driver of a vehicle that is stopped under subsection (2) is not obliged to remain stopped if the vehicle with flashing lights and siren does not itself stop in the near vicinity of the place where the driver has stopped.
+(4) The driver of a vehicle that is stopped under subsection [(2)](#DLM435105) is not obliged to remain stopped if the vehicle with flashing lights and siren does not itself stop in the near vicinity of the place where the driver has stopped.
 
 (5) An enforcement officer may require a driver to remain stopped on a road for as long as is reasonably necessary to enable the officer to establish the identity of the driver, but not for longer than 15 minutes if the requirement to remain stopped is made under this subsection only.
 
@@ -2435,15 +4178,33 @@ that person may appeal to a District Court against the refusal of the Director t
 - (a) Failed to comply with this section or a signal or request or requirement under this section; or
 - (b) Given false or misleading information under this section.
 
-1962, No. 135, s. 66
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2A) was inserted, as from 22 June 2005, by section [64](../2005/77-land-transport-amendment-act-2005.md#DLM352953) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435107"></a>
 
 #### 115 Enforcement officers may give directions prohibiting driving of vehicles
 
-(1) An enforcement officer who believes on reasonable grounds that a vehicle does not comply with the provisions of the regulations or the rules may, by notice in writing in a form approved by the Authority by notice in the *Gazette* and given to the driver or owner or the vehicle and affixed or caused to be affixed to the vehicle, direct that the vehicle is not to be driven on a road.
+(1) An enforcement officer who believes on reasonable grounds that a vehicle does not comply with the regulations or the rules or a particular requirement of the regulations or the rules, may—
 
-(2) A notice given under subsection (1) continues in force until the vehicle has been made to comply with the provisions of the regulations and the rules, and new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on the vehicle.
+- (a) affix or cause to be affixed to the vehicle a notice in the form approved by the Authority by notice in the *Gazette* directing that the vehicle must not be driven on a road; and
+- (b) give the driver or owner of the vehicle a notice in a form approved by the Authority by notice in the *Gazette* directing that the vehicle must not be driven on a road.
+
+(2) A notice given under subsection [(1)](#DLM435107) continues in force until the vehicle—
+
+- (a) has been inspected by a person authorised by the Director; and
+- (b) the person is satisfied that the vehicle has been made to comply with the regulations and the rules or with the particular requirement of the regulations or the rules; and
+- (c) new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle.
+
+(2A) Despite subsection [(2)](#DLM435107), the enforcement officer may specify that the notice in subsection [(1)](#DLM435107) continues in force until—
+
+- (a) the vehicle has been made to comply with the regulations and the rules or with the particular requirement of the regulations or the rules; and
+- (b) the enforcement officer has been notified in writing that the vehicle complies with the regulations and the rules or with the particular requirement of the regulations or the rules.
 
 (3) An enforcement officer who believes on reasonable grounds that a vehicle on a road is not in a safe condition to be driven on the road, may—
 
@@ -2453,23 +4214,30 @@ that person may appeal to a District Court against the refusal of the Director t
   - (ii) The person is satisfied that the vehicle is in a safe condition for driving on the road; and
   - (iii) New evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle.
 
-(4) A notice under subsection (1) may include a condition to the effect that the vehicle may continue to be driven to reach a specified place for repair or may continue to be driven for a given time or under limitations as to speed or route or otherwise.
+(4) A notice under subsection [(1)](#DLM435107) may include a condition to the effect that the vehicle may continue to be driven to reach a specified place for repair or may continue to be driven for a given time or under limitations as to speed or route or otherwise.
 
-(5) A notice under subsection (3) may include a condition to the effect that the vehicle may continue to be driven to reach a specified place for repair.
+(5) A notice under subsection [(3)](#DLM435107) may include a condition to the effect that the vehicle may continue to be driven to reach a specified place for repair.
 
 (6) A notice given by the Authority in the *Gazette* for any purpose specified in this section, and a corresponding notice given under any former enactment and continued in force by this Act, may be amended from time to time, or revoked, by the Authority in the same manner.
 
-1962, No. 135, s. 68b(2a)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [68B(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (2) were substituted, as from 16 January 2006, by section [65](../2005/77-land-transport-amendment-act-2005.md#DLM352954) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (2A) was inserted, as from 16 January 2006, by section [65](../2005/77-land-transport-amendment-act-2005.md#DLM352954) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435110"></a>
 
 #### 116 Enforcement of directions
 
-(1) An enforcement officer may arrest without warrant a person whom the officer has good cause to suspect has failed to comply with a direction given under section 113 or section 115.
+(1) An enforcement officer may arrest without warrant a person whom the officer has good cause to suspect has failed to comply with a direction given under section [113](#DLM435099) or section [115](#DLM435107).
 
-(2) A person charged with an offence of contravening a prohibition imposed under section 115(3) does not commit an offence unless the court is satisfied that the enforcement officer had reasonable grounds for believing that in all the circumstances the prohibition was necessary in the interests of the safety of the driver or person in charge of the vehicle or of any other person or of the public.
+(2) A person charged with an offence of contravening a prohibition imposed under section [115(3)](#DLM435107) does not commit an offence unless the court is satisfied that the enforcement officer had reasonable grounds for believing that in all the circumstances the prohibition was necessary in the interests of the safety of the driver or person in charge of the vehicle or of any other person or of the public.
 
-1962, No. 135, s. 68b(1c)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [68B(1C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435111"></a>
 
@@ -2485,12 +4253,12 @@ may do so, but must do everything reasonably necessary to ensure that the vehicl
 
 (2) A person who—
 
-- (a) Has possession of a vehicle as a result of its being moved under section 113(2)(c); and
+- (a) Has possession of a vehicle as a result of its being moved under section [113(2)(c)](#DLM435099); and
 - (b) When requested at a reasonable time to do so by a person who produces satisfactory evidence to the effect that he or she was lawfully entitled to possession of the vehicle immediately before it was moved,—
 
 must release the vehicle to that person immediately.
 
-1962, No. 135, s. 68b(5)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [68B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435112"></a>
 
@@ -2500,52 +4268,54 @@ must release the vehicle to that person immediately.
 
 (2) If an enforcement officer has reasonable cause to believe that a passenger of a vehicle has committed an offence in or through the use of the vehicle where that use relates to the commission of the offence or the aiding of the commission of the offence or the assisting of that passenger to avoid arrest in connection with or conviction for that offence, the officer may request the owner or hirer of the vehicle to give all information which may lead to the identification and apprehension of the passenger.
 
-(3) A request under subsection (1) or subsection (2) may be made orally or in writing and the owner or hirer (as the case may be) must comply with the request within 14 days.
+(3) A request under subsection [(1)](#DLM435112) or subsection [(2)](#DLM435112) may be made orally or in writing and the owner or hirer (as the case may be) must comply with the request within 14 days.
 
 (4) If a vehicle has been used to flee a Police pursuit, an enforcement officer may request the owner of the vehicle to give all information in his or her possession or obtainable by him or her which may lead to the identification and apprehension of the driver, and the owner must give the officer that information immediately.
 
-(5) Subsection (4) does not apply if the owner has been arrested or detained in relation to the suspected offence.
+(5) Subsection [(4)](#DLM435112) does not apply if the owner has been arrested or detained in relation to the suspected offence.
 
-1962, No. 135, s. 67
+(6) *\[Not-in-force\]*
 
-### Powers of Entry, Arrest, Immobilisation, and Impoundment
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+### Powers of entry, arrest, immobilisation, and impoundment
 
 <a id="DLM435114"></a>
 
 #### 119 Powers of entry
 
-(1) An enforcement officer may exercise the powers conferred by subsection (2) if the enforcement officer—
+(1) An enforcement officer may exercise the powers conferred by subsection [(2)](#DLM435114) if the enforcement officer—
 
 - (a) Has good cause to suspect that a person—
-  - (i) Has contravened a request or requirement or demand made under section 114 (other than subsection (1)); and
-  - (ii) Has also committed or is committing an offence against section 35(1)(a) or section 35(1)(b) (which relate to reckless or dangerous driving offences), or is, or has recently been, driving under the influence of drink or a drug, or both; and
+  - (i) Has contravened a request or requirement or demand made under section [114](#DLM435105) (other than subsection [(1)](#DLM435105)); and
+  - (ii) Has also committed or is committing an offence against section [35(1)(a)](#DLM434650) or section [35(1)(b)](#DLM434650) (which relate to reckless or dangerous driving offences), or is, or has recently been, driving under the influence of drink or a drug, or both; and
 - (b) Is freshly pursuing that person.
 
 (2) The enforcement officer may, without warrant, in the course of the pursuit enter, by force if necessary, any premises which the person has entered, for either or both of the following purposes:
 
-- (a) Determining whether or not a power conferred on an enforcement officer by section 68 or section 69 should be exercised in respect of that person:
+- (a) Determining whether or not a power conferred on an enforcement officer by section [68](#DLM434827) or section [69](#DLM434828) should be exercised in respect of that person:
 - (b) Exercising or completing the exercise of any such power in respect of that person (as if the person were in a motor vehicle on a road).
 
-(3) An enforcement officer may without warrant enter, by force if necessary, a building or place where a vehicle to which section 96 or section 123 applies is being stored or kept, and seize and impound the vehicle, if—
+(3) An enforcement officer may without warrant enter, by force if necessary, a building or place where a vehicle to which section [96](#DLM435033) or section [123](#DLM435118) applies is being stored or kept, and seize and impound the vehicle, if—
 
 - (a) An enforcement officer has been freshly pursuing the vehicle; or
 - (b) It is likely that a person was about to remove, conceal, destroy, or dispose of the vehicle; or
 - (c) An enforcement officer suspects on reasonable grounds that the vehicle was about to be used in the commission of a crime; or
-- (d) Because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do any thing referred to in paragraph (b) or subparagraph (c).
+- (d) Because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do any thing referred to in paragraph [(b)](#DLM435114) or subparagraph [(c)](#DLM435114).
 
-(4) For the purposes of seizing and impounding a vehicle under section 96 or section 123 in any case where subsection (3) does not apply, an enforcement officer may enter a building or place where a vehicle to which that section applies is being stored or kept only with the consent of the occupier or under a warrant issued under subsection (5) of this section.
+(4) For the purposes of seizing and impounding a vehicle under section [96](#DLM435033) or section [123](#DLM435118) in any case where subsection [(3)](#DLM435114) does not apply, an enforcement officer may enter a building or place where a vehicle to which that section applies is being stored or kept only with the consent of the occupier or under a warrant issued under subsection [(5)](#DLM435114) of this section.
 
-(5) An enforcement officer may apply on oath to a District Court Judge for a warrant to enter a place referred to in subsection (4) and, if satisfied that there is reasonable ground for believing that a vehicle to which section 96 or section 123 applies is being stored or kept in the building or place, the Judge may issue a warrant authorising an enforcement officer to enter, by force if necessary, any part of the building or place, and seize and impound the vehicle.
+(5) An enforcement officer may apply on oath to a District Court Judge for a warrant to enter a place referred to in subsection [(4)](#DLM435114) and, if satisfied that there is reasonable ground for believing that a vehicle to which section [96](#DLM435033) or section [123](#DLM435118) applies is being stored or kept in the building or place, the Judge may issue a warrant authorising an enforcement officer to enter, by force if necessary, any part of the building or place, and seize and impound the vehicle.
 
-(6) It is the duty of every enforcement officer exercising a power conferred by subsection (2) or subsection (3) or under subsection (5)—
+(6) It is the duty of every enforcement officer exercising a power conferred by subsection [(2)](#DLM435114) or subsection [(3)](#DLM435114) or under subsection [(5)](#DLM435114)—
 
 - (a) To identify himself or herself as an enforcement officer to the pursued person and to the occupant of the premises entered; and
 - (b) To tell the pursued person and the occupant of the premises entered that the power of entry is being exercised under this section; and
 - (c) If the enforcement officer is not in uniform, to produce to the pursued person and the occupant of the premises entered on initial entry, and, if requested, at any subsequent time, evidence that he or she is an enforcement officer.
 
-(7) An enforcement officer who enters any premises under this section may not exercise on those premises any power of arrest conferred by this Act other than a power of arrest conferred by any of sections 68(3), 69(6), and 120.
+(7) An enforcement officer who enters any premises under this section may not exercise on those premises any power of arrest conferred by this Act other than a power of arrest conferred by any of sections [68(3)](#DLM434827), [69(6)](#DLM434828), and [120](#DLM435115).
 
-1962, No. 135, s. 66a
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [66A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435115"></a>
 
@@ -2553,24 +4323,24 @@ must release the vehicle to that person immediately.
 
 (1) An enforcement officer may arrest a person without warrant if the officer has good cause to suspect that the person—
 
-- (a) Has committed an offence against any of sections 58 to 62; or
-- (b) Has assaulted that or any other enforcement officer while the officer was acting in the course of the officer’s official duties.
+- (a) Has committed an offence against any of sections [58 to 62](#DLM434697); or
+- (b) Has assaulted that or any other enforcement officer while the officer was acting in the course of the officer's official duties.
 
-(2) A person assisting an enforcement officer may arrest without warrant a person referred to in subsection (1)(b).
+(2) A person assisting an enforcement officer may arrest without warrant a person referred to in subsection [(1)(b)](#DLM435115).
 
 (3) A person other than a sworn member of the Police who exercises any power of arrest conferred by this section must, as soon as practicable, deliver the arrested person into the custody of a sworn member of the Police.
 
-(4) The obligation in subsection (3) does not apply until the completion of the exercise of any powers that may be exercised under this Act in respect of the arrested person or any vehicle driven by that person.
+(4) The obligation in subsection [(3)](#DLM435115) does not apply until the completion of the exercise of any powers that may be exercised under this Act in respect of the arrested person or any vehicle driven by that person.
 
 (5) The powers conferred by this section are in addition to any other powers of arrest under this Act.
 
-1962, No. 135, ss. 62, 62a, 62b
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435116"></a>
 
 #### 121 Enforcement officer may immobilise vehicle, etc, if driver incapable of proper control of vehicle
 
-(1) An enforcement officer may exercise all or any of the powers conferred by subsection (2) if he or she believes on reasonable grounds that—
+(1) An enforcement officer may exercise all or any of the powers conferred by subsection [(2)](#DLM435116) if he or she believes on reasonable grounds that—
 
 - (a) Either—
   - (i) A person who is for the time being in charge of a motor vehicle is, because of his or her physical or mental condition (however arising), incapable of having proper control of the vehicle; or
@@ -2584,11 +4354,11 @@ must release the vehicle to that person immediately.
 - (c) Take possession of all ignition or other keys of the vehicle, and for that purpose require that person to deliver up immediately all such keys:
 - (d) Take such steps as may be necessary to render the vehicle immobile or to remove it to a place where it does not constitute a traffic hazard.
 
-(3) The period for which an enforcement officer forbids a person to drive under subsection (2)(a) must, where the result of an evidential breath test undergone by the person indicates that the proportion of alcohol in the person’s breath exceeds 400 micrograms of alcohol per litre of breath, be a period of 12 hours, unless the enforcement officer is satisfied that there is good reason for imposing a shorter prohibition.
+(3) The period for which an enforcement officer forbids a person to drive under subsection [(2)(a)](#DLM435116) must, where the result of an evidential breath test undergone by the person indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath, be a period of 12 hours, unless the enforcement officer is satisfied that there is good reason for imposing a shorter prohibition.
 
 (4) An enforcement officer may arrest without warrant a person who fails to comply with a direction given under this section or does or attempts to do any act that is for the time being forbidden under this section.
 
-1962, No. 135, s. 63
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435117"></a>
 
@@ -2596,9 +4366,9 @@ must release the vehicle to that person immediately.
 
 (1) If an enforcement officer believes on reasonable grounds that it is in the interests of public safety that a motor vehicle should be seized and impounded, and that it is unlikely that those interests could be secured by exercising powers conferred other than by this section, the officer may seize and impound, or authorise the impoundment of, the vehicle for such period (which may not exceed 12 hours) as is required to secure those interests.
 
-(2) If an enforcement officer believes on reasonable grounds that it is in the interests of public safety for a vehicle to remain impounded under this section for a further period and that it is unlikely that those interests could be secured by exercising powers conferred other than by this section, the officer may extend by up to 12 hours the period for which the vehicle was impounded under subsection (1).
+(2) If an enforcement officer believes on reasonable grounds that it is in the interests of public safety for a vehicle to remain impounded under this section for a further period and that it is unlikely that those interests could be secured by exercising powers conferred other than by this section, the officer may extend by up to 12 hours the period for which the vehicle was impounded under subsection [(1)](#DLM435117).
 
-(3) Sections 96(4), 97, and 98 (which set out requirements and rights relating to the seizure and impoundment of vehicles) apply, with any necessary modifications, to the seizure and impoundment of a vehicle under this section as if the vehicle were being seized under section 96.
+(3) Sections [96(4)](#DLM435033), [97](#DLM435046), and [98](#DLM435047) (which set out requirements and rights relating to the seizure and impoundment of vehicles) apply, with any necessary modifications, to the seizure and impoundment of a vehicle under this section as if the vehicle were being seized under section [96](#DLM435033).
 
 <a id="DLM435118"></a>
 
@@ -2607,19 +4377,19 @@ must release the vehicle to that person immediately.
 (1) An enforcement officer may seize and impound a motor vehicle for such period (which may not exceed 7 days) as is necessary to preserve evidence (or to enable a scientific examination of evidence) or to establish the cause of a serious traffic accident, if the officer believes on reasonable grounds that—
 
 - (a) The vehicle has been involved in a serious traffic accident or a hit and run offence; or
-- (b) The driver has failed to stop in contravention of a signal or request made under section 114(1) or (2).
+- (b) The driver has failed to stop in contravention of a signal or request made under section [114(1)](#DLM435105) or [(2)](#DLM433619).
 
-(2) Section 96(4) and section 97 (other than subsections (2) to (4)) (which set out requirements and rights relating to the seizure and impoundment of vehicles) apply, with any necessary modifications, to the seizure and impoundment of a vehicle under this section as if the vehicle were being seized under section 96.
+(2) Section [96(4)](#DLM435033) and section [97](#DLM435046) (other than subsections [(2) to (4)](#DLM435046)) (which set out requirements and rights relating to the seizure and impoundment of vehicles) apply, with any necessary modifications, to the seizure and impoundment of a vehicle under this section as if the vehicle were being seized under section [96](#DLM435033).
 
 (3) A commissioned officer of Police may from time to time, after giving notice in writing to the registered owner of the vehicle, apply to a District Court Judge for an order extending the period for which a vehicle has been impounded under this section; and a District Court Judge may order that the vehicle be impounded for a further period not exceeding 7 days as the Judge thinks fit and may from time to time renew any extension ordered under this subsection.
 
 (4) For the purposes of this section,—
 
-“Hit and run offence” means an offence against this Act or the Crimes Act 1961 involving an event in which a person is struck by a motor vehicle and injured or killed as a result, where the driver fails to comply with his or her duties under section *22:*
+**Hit and run offence** means an offence against this Act or the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) involving an event in which a person is struck by a motor vehicle and injured or killed as a result, where the driver fails to comply with his or her duties under section [22](#DLM434540)
 
-“Serious traffic accident” means an accident involving a vehicle that results in an injury to or the death of a person.
+**Serious traffic accident** means an accident involving a vehicle that results in an injury to or the death of a person.
 
-### Enforcement Powers for Offences Involving Certain Vehicles
+### Enforcement powers for offences involving certain vehicles
 
 <a id="DLM435124"></a>
 
@@ -2632,7 +4402,7 @@ An enforcement officer may, at a reasonable time, exercise all or any of the fol
 - (c) Make a reasonable running test of the vehicle at the expense of the owner:
 - (d) Require the owner or person for the time being in charge of the vehicle to provide reasonable assistance in the conduct of any such inspection or running test.
 
-1962, No. 135, s. 80
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435125"></a>
 
@@ -2642,16 +4412,16 @@ An enforcement officer may, at a reasonable time, exercise all or any of the fol
 
 - (a) Inspect the load on the vehicle:
 - (b) Measure, or require to be measured, the weight of the vehicle or the weight on any of its axles:
-- (c) Direct the driver or person in charge of the vehicle to drive the vehicle to a site and on to a weighing device specified by the enforcement officer for the purpose of enforcing the provisions of this Act or the Road User Charges Act 1977 or any other enactment, even though the driver may not otherwise be permitted to drive the vehicle to that site.
+- (c) Direct the driver or person in charge of the vehicle to drive the vehicle to a site and on to a weighing device specified by the enforcement officer for the purpose of enforcing the provisions of this Act or the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) or any other enactment, even though the driver may not otherwise be permitted to drive the vehicle to that site.
 
-(2) The power conferred by subsection (1)(c) is also exercisable in respect of a vehicle an enforcement officer believes to be a heavy motor vehicle or transport service vehicle (other than a light rental service vehicle).
+(2) The power conferred by subsection [(1)(c)](#DLM435125) is also exercisable in respect of a vehicle an enforcement officer believes to be a heavy motor vehicle or transport service vehicle (other than a light rental service vehicle).
 
-(3) Except where the driver has failed to stop when directed under subsection (4), nothing in subsection (1) authorises an enforcement officer to direct the driver or person in charge, in order to drive the vehicle to a site or weighing device, to travel a distance that would increase the total length of the journey by—
+(3) Except where the driver has failed to stop when directed under subsection [(4)](#DLM435125), nothing in subsection [(1)](#DLM435125) authorises an enforcement officer to direct the driver or person in charge, in order to drive the vehicle to a site or weighing device, to travel a distance that would increase the total length of the journey by—
 
 - (a) More than 5 km; or
 - (b) More than 20 km, if the officer has good cause to suspect that the driver has detoured from the normal route for the purpose of avoiding being required to have the weight of the vehicle or on any axle of the vehicle measured.
 
-(4) The driver of a heavy motor vehicle or goods service vehicle must, whenever directed by a sign displaying the words “ALL TRUCKS STOP” or by an enforcement officer, stop the vehicle and keep it stopped so that an enforcement officer may determine whether or not to take any action under subsection (1) or to complete the exercise of any other power conferred on an enforcement officer by this Act.
+(4) The driver of a heavy motor vehicle or goods service vehicle must, whenever directed by a sign displaying the words “ALL TRUCKS STOP” or by an enforcement officer, stop the vehicle and keep it stopped so that an enforcement officer may determine whether or not to take any action under subsection [(1)](#DLM435125) or to complete the exercise of any other power conferred on an enforcement officer by this Act.
 
 <a id="DLM435126"></a>
 
@@ -2662,16 +4432,16 @@ An enforcement officer may, at a reasonable time, exercise all or any of the fol
 - (a) The weight of a heavy motor vehicle or transport service vehicle on a road is measured by, or at the direction of, an enforcement officer; and
 - (b) The gross weight of the vehicle, or the weight on a wheel, axle, or group of axles of the motor vehicle, exceeds by 10% or more—
   - (i) A prescribed weight restriction applicable to that motor vehicle; or
-  - (ii) A weight or loading restriction specified in the vehicle’s certificate of loading.
+  - (ii) A weight or loading restriction specified in the vehicle's certificate of loading.
 
-(2) The vehicle must remain at the place to which it is directed under subsection (1) until either—
+(2) The vehicle must remain at the place to which it is directed under subsection [(1)](#DLM435126) until either—
 
 - (a) Part of the load is removed or the load rearranged so as to reduce the gross weight and the weight on every wheel, every axle, and every group of axles of the motor vehicle to not more than—
   - (i) The maximum prescribed weight applicable to that motor vehicle; and
-  - (ii) A weight or loading restriction specified in the vehicle’s certificate of loading; or
+  - (ii) A weight or loading restriction specified in the vehicle's certificate of loading; or
 - (b) A permit in writing is issued under this Act to permit the motor vehicle to proceed along a road with its load.
 
-(3) If a motor vehicle stopped under subsection (1) is a passenger service vehicle, and a suitable alternative vehicle is available within a reasonable time, the passengers must be transferred to that alternative vehicle; but, if a suitable alternative vehicle is not available within a reasonable time, the passenger service vehicle must be permitted to proceed at a low speed, under the escort of an enforcement officer, to a safe location that is suitable for handling the passengers and has adequate communications facilities.
+(3) If a motor vehicle stopped under subsection [(1)](#DLM435126) is a passenger service vehicle, and a suitable alternative vehicle is available within a reasonable time, the passengers must be transferred to that alternative vehicle; but, if a suitable alternative vehicle is not available within a reasonable time, the passenger service vehicle must be permitted to proceed at a low speed, under the escort of an enforcement officer, to a safe location that is suitable for handling the passengers and has adequate communications facilities.
 
 (4) If—
 
@@ -2680,9 +4450,9 @@ An enforcement officer may, at a reasonable time, exercise all or any of the fol
 
 the enforcement officer must, by direction given to the driver or person in charge of the motor vehicle, direct that the motor vehicle may not be driven on to the bridge until the load or part of the load is removed so as to reduce the gross weight and the weight on every wheel, every axle, and every group of axles to not more than the maximum prescribed for that bridge, or until a permit in writing has been issued under this Act permitting that motor vehicle to proceed on to that bridge with its load.
 
-(5) Subsection (4) overrides subsection (3).
+(5) Subsection [(4)](#DLM435126) overrides subsection [(3)](#DLM435126).
 
-1962, No. 135, s. 69a(2), (2aa), (2a)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [69A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(2AA)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435127"></a>
 
@@ -2694,11 +4464,11 @@ the enforcement officer must, by direction given to the driver or person in char
 - (b) Any enforcement officer; or
 - (c) Any employer of an enforcement officer who is not a member of the Police,—
 
-is liable for any loss or damage to a vehicle or its load arising directly or indirectly from the stopping of the vehicle or the removal of any part of its load under a direction given under section 125 or section 126.
+is liable for any loss or damage to a vehicle or its load arising directly or indirectly from the stopping of the vehicle or the removal of any part of its load under a direction given under section [125](#DLM435125) or section [126](#DLM435126).
 
 (2) This section does not apply if the enforcement officer concerned acted without good faith or if his or her omission or neglect is a major departure from the standard of care expected of a reasonable person in the circumstances.
 
-1962, No. 135, s. 69a(5)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [69A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435128"></a>
 
@@ -2713,18 +4483,30 @@ is liable for any loss or damage to a vehicle or its load arising directly or in
 
 until the load or part of the load is secured and contained in such a manner that it cannot fall or escape from the vehicle, or is removed from the vehicle.
 
-1962, No. 135, s. 70a
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Dangerous Goods
+<a id="DLM435129"></a>
+
+#### 128A Enforcement officer's powers in respect of non-complying small passenger service vehicles
+
+*\[Not-in-force\]*
+
+<a id="DLM435130"></a>
+
+#### 128B Enforcement officer's powers in respect of non-complying vehicle recovery service vehicles
+
+*\[Not-in-force\]*
+
+### Dangerous goods
 
 <a id="DLM435132"></a>
 
 #### 129 Vehicles may be inspected and directed to remain stopped for contravening dangerous goods rules
 
-(1) An enforcement officer or dangerous goods enforcement officer who has good cause to suspect a breach of rules relating to the carriage of dangerous goods involving a vehicle (other than a rail service vehicle)—
+(1) An enforcement officer or dangerous goods enforcement officer who has good cause to suspect a breach of rules relating to the carriage of dangerous goods involving a vehicle —
 
 - (a) May direct the driver or person in charge of the vehicle to stop the vehicle or that the vehicle remain stopped; and
-- (b) For the purposes of this subsection, has the powers conferred by section 132.
+- (b) For the purposes of this subsection, has the powers conferred by section [132](#DLM435143).
 
 (2) An enforcement officer or dangerous goods enforcement officer may also direct that—
 
@@ -2735,39 +4517,54 @@ until the officer is satisfied that the breach has been rectified.
 
 (3) Nothing in this section limits or affects the privilege against self incrimination.
 
-1962, No. 135, s. 70I
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [70I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by omitting the words “(other than a rail service vehicle)”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM435134"></a>
 
-#### 130 Power to inspect rail service vehicles and railway lines
+#### 130 Power to inspect railway lines
 
 (1) A dangerous goods enforcement officer—
 
-- (a) May at any reasonable time go on, into, under, and over any premises for the purpose of inspection to determine whether or not the requirements of the rules relating to dangerous goods are being complied with in relation to a rail service vehicle or a railway line; and
-- (b) For the purposes of this section, has the powers conferred by section 132.
+- (a) May at any reasonable time go on, into, under, and over any premises for the purpose of inspection to determine whether or not the requirements of the rules relating to dangerous goods are being complied with in relation to a rail vehicle or a railway line; and
+- (b) For the purposes of this section, has the powers conferred by section [132](#DLM435143).
 
-(2) If a dangerous goods enforcement officer has good cause to suspect that, in respect of a rail service vehicle or the driver of a rail service vehicle, there has been a breach of the rules, the enforcement officer may, by direction given to the driver or person in charge of the vehicle, direct that—
+(2) If a dangerous goods enforcement officer has good cause to suspect that, in respect of a rail vehicle or the driver of a rail vehicle, there has been a breach of the rules, the enforcement officer may, by direction given to the driver or person in charge of the vehicle, direct that—
 
 - (a) The vehicle not be moved; or
-- (b) The vehicle be moved to a place of safety approved by the enforcement officer in consultation with the rail service operator and kept stopped at that place—
+- (b) The vehicle be moved to a place of safety approved by the enforcement officer in consultation with the rail operator and kept stopped at that place—
 
 until the enforcement officer is satisfied that the breach has been rectified.
 
-(3) Nothing in subsection (2) authorises a dangerous goods enforcement officer to—
+(3) Nothing in subsection [(2)](#DLM435134) authorises a dangerous goods enforcement officer to—
 
-- (a) Stop a train in motion; or
+- (a) Stop a rail vehicle in motion; or
 - (b) Direct that a vehicle not be moved if it would be unsafe or unnecessarily disruptive for the vehicle to remain in that place.
 
 (4) Every dangerous goods enforcement officer exercising any of the powers conferred under this section must, at the time of exercising that power, and subsequently on request, produce—
 
-- (a) Evidence of that person’s appointment as an enforcement officer; and
-- (b) Evidence of that person’s identity.
+- (a) Evidence of that person's appointment as an enforcement officer; and
+- (b) Evidence of that person's identity.
 
 (5) A dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Director or the Commissioner, take a person or animal onto the premises to assist the officer with an inspection, and a person assisting the officer has the powers conferred on a dangerous goods enforcement officer by this section.
 
 (6) Nothing in this section limits or affects the privilege against self incrimination.
 
-1962, No. 135, s. 70ia
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [70IA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- The heading was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by omitting the words “rail service vehicles and”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+- Subsections (1)(a) and (2) were amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by substituting the words “rail vehicle” for the words “rail service vehicle” wherever they appear. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+- Subsection (2)(b) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by substituting the words “rail operator” for the words “rail service operator”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+- Subsection (3)(a) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by substituting the words “rail vehicle” for the word “train”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM435139"></a>
 
@@ -2776,31 +4573,39 @@ until the enforcement officer is satisfied that the breach has been rectified.
 (1) A dangerous goods enforcement officer—
 
 - (a) May, at any reasonable time, go into, under, and over—
-  - (i) Any premises on or at or in which the operator of a transport service vehicle loads or unloads the vehicle; or
-  - (ii) Any premises on or at or in which goods are loaded onto or unloaded from a transport service vehicle, or are packed with a view to being loaded onto a transport service vehicle, by a person other than the operator of the vehicle, if the dangerous goods enforcement officer has reason to believe that any of those goods may be dangerous goods—
+  - (i) Any premises on or at or in which the operator of a transport service vehicle loads or unloads the vehicle or a rail operator loads or unloads a rail vehicle; or
+  - (ii) Any premises on or at or in which goods are loaded onto or unloaded from a transport service vehicle or a rail vehicle, or are packed with a view to being loaded onto a transport service vehicle or a rail vehicle, by a person other than the operator of the vehicle, if the dangerous goods enforcement officer has reason to believe that any of those goods may be dangerous goods—
 
   for the purpose of inspection to ensure that all persons involved in the transport of dangerous goods comply with the requirements of the rules and otherwise to ensure the safe transportation of dangerous goods; and
 
-- (b) For the purposes of this section, has the powers conferred by section 132.
+- (b) For the purposes of this section, has the powers conferred by section [132](#DLM435143).
 
-(2) A dangerous goods enforcement officer may give such reasonable directions as are necessary in relation to the loading or unloading of a vehicle or the packing or unpacking of any thing to ensure compliance with the rules or otherwise to ensure safety in relation to the transportation of dangerous goods.
+(2) A dangerous goods enforcement officer may give such reasonable directions as are necessary in relation to the loading or unloading of a vehicle or rail vehicle or the packing or unpacking of any thing to ensure compliance with the rules or otherwise to ensure safety in relation to the transportation of dangerous goods.
 
 (3) Every dangerous goods enforcement officer exercising any of the powers conferred under this section must, at the time of exercising that power, and thereafter on request, produce—
 
-- (a) Evidence of that person’s appointment as an enforcement officer; and
-- (b) Evidence of that person’s identity.
+- (a) Evidence of that person's appointment as an enforcement officer; and
+- (b) Evidence of that person's identity.
 
 (4) A dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Director or the Commissioner, take a person or animal onto the premises to assist the officer with an inspection, and a person assisting the officer has the powers conferred on a dangerous goods enforcement officer by this section.
 
 (5) Nothing in this section limits or affects the privilege against self incrimination.
 
-1962, No. 135, s. 70ib
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [70IB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a)(i) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “or a rail operator loads or unloads a rail vehicle” after the words “unloads the vehicle”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+- Subsection (1)(a)(ii) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “or a rail vehicle” after the words “transport service vehicle” in both places where they appear. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+- Subsection (2) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “or rail vehicle” after the word “vehicle”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM435143"></a>
 
 #### 132 Inspection powers concerning dangerous goods
 
-For the purposes of sections 129(1), 130(1), and 131(1), any enforcement officer or dangerous goods enforcement officer, and any person assisting the officer under section 130(5) or section 131(4), may—
+For the purposes of sections [129(1)](#DLM435132), [130(1)](#DLM435134), and [131(1)](#DLM435139), any enforcement officer or dangerous goods enforcement officer, and any person assisting the officer under section [130(5)](#DLM435134) or section [131(4)](#DLM435139), may—
 
 - (a) Take samples of a substance; and
 - (b) Open containers or packages (including secured or sealed containers or packages) to inspect the contents; and
@@ -2809,11 +4614,11 @@ For the purposes of sections 129(1), 130(1), and 131(1), any enforcement officer
 - (e) Require the production of any documents or information relevant to the purpose of the inspection; and
 - (f) Take copies of the documents or information or extracts from those documents or information.
 
-1962, No. 135, ss. 70ia, 70ib
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [70IA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [70IB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435144"></a>
 
-## Part 10 Proceedings Enforcing Responsibilities
+## Part 10 Proceedings enforcing responsibilities
 
 <a id="DLM435145"></a>
 
@@ -2822,57 +4627,63 @@ For the purposes of sections 129(1), 130(1), and 131(1), any enforcement officer
 (1) Proceedings for a moving vehicle offence may be taken against any 1 or more of the following persons:
 
 - (a) The person who allegedly committed the offence:
-- (b) A person who, at the time of the alleged offence, was registered as the owner, or 1 of the owners, of the vehicle involved in the offence in a register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+- (b) A person who, at the time of the alleged offence, was registered as the owner, or 1 of the owners, of the vehicle involved in the offence in a register kept under section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md):
 - (c) A person who, at the time of the alleged offence, was lawfully entitled to possession of the vehicle involved in the offence (whether jointly with any other person or not);—
 
-whether or not (in the case of a person referred to in paragraph (b) or paragraph (c)) the person is an individual or was the driver or person in charge of the vehicle at the time the alleged offence was committed.
+whether or not (in the case of a person referred to in paragraph [(b)](#DLM435145) or paragraph [(c)](#DLM435145)) the person is an individual or was the driver or person in charge of the vehicle at the time the alleged offence was committed.
 
-(2) In proceedings taken against a person under paragraph (b) or paragraph (c) of subsection (1), it is to be conclusively presumed that—
+(2) In proceedings taken against a person under paragraph [(b)](#DLM435145) or paragraph [(c)](#DLM435145) of subsection (1), it is to be conclusively presumed that—
 
 - (a) The defendant was the driver or person in charge of the vehicle at the time of the alleged offence (whether or not the person is an individual); and accordingly
 - (b) The acts or omissions of the driver or person in charge of the vehicle at that time were the acts or omissions of the defendant.
 
-(3) It is a defence to proceedings against a person for a moving vehicle offence if another person has, by virtue of an order under the Summary Proceedings Act 1957, become liable to pay a fine or costs, or both, in respect of the offence.
+(3) It is a defence to proceedings against a person for a moving vehicle offence if another person has, by virtue of an order under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
 
-(4) It is a defence to proceedings against a person under paragraph (b) or paragraph (c) of subsection (1) if,—
+(4) It is a defence to proceedings against a person under paragraph [(b)](#DLM435145) or paragraph [(c)](#DLM435145) of subsection (1) if,—
 
 - (a) At the time the alleged offence was committed,—
   - (i) The person was not lawfully entitled to possession of the vehicle (either jointly with any other person or severally); or
   - (ii) Another person was driving the vehicle; and
 - (b) Immediately after becoming aware of the alleged offence, the person advised the enforcement authority in writing that, at the time the offence was committed, he or she was not lawfully entitled to possession of the vehicle or another person was driving the vehicle (as the case may be); and
 - (c) The person has given the enforcement authority a statutory declaration—
-  - (i) Identifying the driver, by giving the name and address of the driver or such other particulars within the person’s knowledge as may lead to the identification of the driver; or
+  - (i) Identifying the driver, by giving the name and address of the driver or such other particulars within the person's knowledge as may lead to the identification of the driver; or
   - (ii) Establishing that the person could not identify the driver, after taking all reasonable steps to do so.
 
-(5) In proceedings for a moving vehicle offence, a statutory declaration given under subsection (4) is, in the absence of proof to the contrary, sufficient evidence of the matters stated in the declaration; and it is admissible for all purposes of any proceedings under this section.
+(5) In proceedings for a moving vehicle offence, a statutory declaration given under subsection [(4)](#DLM435145) is, in the absence of proof to the contrary, sufficient evidence of the matters stated in the declaration; and it is admissible for all purposes of any proceedings under this section.
 
 <a id="DLM435146"></a>
 
 #### 134 Strict liability for offences involving insecure loads and loads falling from vehicles
 
-(1) In proceedings for an offence against section 42 (which relates to failing to secure a load),—
+(1) In proceedings for an offence against section [42](#DLM434667) (which relates to failing to secure a load),—
 
 - (a) It is not necessary for the prosecution to prove that the defendant knew or should have known that the load was not secured or contained in such a manner that it could not fall or escape from the vehicle:
 - (b) It is not necessary for the prosecution to allege or prove that a load did fall or escape from the vehicle:
-- (c) It is no defence that the defendant’s conduct was not materially different from that of other operators of heavy motor vehicles:
+- (c) It is no defence that the defendant's conduct was not materially different from that of other operators of heavy motor vehicles:
 - (d) It is no defence that the defendant took some steps to ensure that the load was secured or contained unless the court is satisfied that those steps were such that no fault could be attributed to the defendant:
 - (e) It is no defence that the defendant believed that the weight or nature of the load was such that it was not necessary to secure or contain it.
 
-(2) Despite subsection (1), it is a defence to any proceedings for an offence against section 42 if—
+(2) Despite subsection [(1)](#DLM435146), it is a defence to any proceedings for an offence against section [42](#DLM434667) if—
 
 - (a) The load was secured on or contained in the vehicle; and
-- (b) A failure to ensure that the securing or containing of the load was in such a manner that it could not fall or escape from the vehicle occurred without fault on the defendant’s part.
+- (b) A failure to ensure that the securing or containing of the load was in such a manner that it could not fall or escape from the vehicle occurred without fault on the defendant's part.
 
-(3) If the court is satisfied that a load has fallen or escaped from the vehicle or a vehicle being towed by the vehicle, it is to be presumed that the operator of the vehicle has not ensured that the load was secured or contained in such a manner that it could not fall or escape from the vehicle, unless the falling or escaping of the load occurred without fault on the defendant’s part.
+(3) If the court is satisfied that a load has fallen or escaped from the vehicle or a vehicle being towed by the vehicle, it is to be presumed that the operator of the vehicle has not ensured that the load was secured or contained in such a manner that it could not fall or escape from the vehicle, unless the falling or escaping of the load occurred without fault on the defendant's part.
 
-(4) In proceedings for an offence against section 42, the court must, in determining whether or not the operator of a vehicle has been at fault, have regard to any of the following provisions if the court considers the operator was or should have been aware of them:
+(4) In proceedings for an offence against section [42](#DLM434667), the court must, in determining whether or not the operator of a vehicle has been at fault, have regard to any of the following provisions if the court considers the operator was or should have been aware of them:
 
-- (a) Until the close of 30 June 2005, unless the provisions are sooner revoked, the provisions of any code of practice issued by the Authority (or any amendment or addition to any such code):
+- (a) Until the close of 30 June 2009, unless the provisions are sooner revoked, the provisions of any code of practice issued by the Authority (or any amendment or addition to any such code):
 - (b) The provisions of the rules.
 
-1962, No. 135, s. 70
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Commencement of Proceedings
+<details><summary>Amendment history</summary>
+
+- Subsection (4)(a) was amended, as from 22 June 2005, by section [70](../2005/77-land-transport-amendment-act-2005.md#DLM352961) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “2009” for the expression “2005”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+### Commencement of proceedings
 
 <a id="DLM435149"></a>
 
@@ -2880,29 +4691,33 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 (1) Offences against this Act are punishable on summary conviction except where this Act otherwise provides.
 
-(2) A District Court presided over by 2 or more Justices of the Peace or 1 or more Community Magistrates has jurisdiction in respect of any summary offence under Part 5 or Part 6, or under any regulations made under this Act (other than regulations relating to heavy motor vehicles), that is not punishable by imprisonment.
+(1A) *\[Not-in-force\]*
 
-1962, No. 135, s. 194
+(1B) *\[Not-in-force\]*
+
+(2) A District Court presided over by 2 or more Justices of the Peace or 1 or more Community Magistrates has jurisdiction in respect of any summary offence under Part [5](#DLM434634) or Part [6](#DLM434690), or under any regulations made under this Act (other than regulations relating to heavy motor vehicles), that is not punishable by imprisonment.
+
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435150"></a>
 
 #### 136 Time for instituting proceedings
 
-(1) In proceedings for an offence punishable on summary conviction against this Act, the court may dismiss the information if satisfied that the person charged has been prejudiced in the person’s defence by any unreasonable delay in instituting the proceedings or in notifying the person of the time, place, and nature of the offence.
+(1) In proceedings for an offence punishable on summary conviction against this Act, the court may dismiss the information if satisfied that the person charged has been prejudiced in the person's defence by any unreasonable delay in instituting the proceedings or in notifying the person of the time, place, and nature of the offence.
 
 (2) If a delay in instituting the proceedings has been caused by a change in the address of the defendant, the delay is not an unreasonable delay for the purposes of this section.
 
-(3) Section 14 of the Summary Proceedings Act 1957 does not apply to a prosecution for—
+(3) Section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) does not apply to a prosecution for—
 
-- (a) An offence against section 32 involving driving while disqualified or contrary to the conditions of a licence or limited licence; or
-- (b) An offence against this Act or the Transport Act 1962 concerning—
+- (a) An offence against section [32](#DLM434641) involving driving while disqualified or contrary to the conditions of a licence or limited licence; or
+- (b) An offence against this Act or the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) concerning—
   - (i) Driving hours; or
   - (ii) The keeping of logbooks by certain drivers; or
   - (iii) The issue of installation certificates and inspection certificates for alternative fuel systems.
 
-1962, No. 135, s. 195
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [195](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Certain Matters Not Defences
+### Certain matters not defences
 
 <a id="DLM435152"></a>
 
@@ -2912,9 +4727,9 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 (2) It is no defence to a charge of manslaughter that the guilty act or omission proved against the person charged is an offence against this Act.
 
-1962, No. 135, s. 54
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-### Infringement Offences
+### Infringement offences
 
 <a id="DLM435154"></a>
 
@@ -2923,11 +4738,11 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 (1) If a person is alleged to have committed an infringement offence, that person may either—
 
 - (a) Be proceeded against summarily for the alleged offence, unless it is an overloading offence; or
-- (b) Be served with an infringement notice as provided in section 139.
+- (b) Be served with an infringement notice as provided in section [139](#DLM435155).
 
-(2) Despite anything in section 21 of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to lay an information is not necessary where the enforcement authority proceeds with an infringement offence summarily.
+(2) Despite anything in section [21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), leave of a District Court Judge or Registrar to lay an information is not necessary where the enforcement authority proceeds with an infringement offence summarily.
 
-1993, No. 88, s. 31
+1993 No 88 s 31
 
 <a id="DLM435155"></a>
 
@@ -2942,10 +4757,10 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (c) By sending it, or a copy of it, by post addressed to him or her at his or her last known place of residence or business or postal address; or
 - (d) If the person is a holder of a land transport document, by serving it, or a copy of it, by post on that person at his or her last address for service provided for the purposes of that document.
 
-(3) For the purposes of the Summary Proceedings Act 1957,—
+(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742),—
 
-- (a) An infringement notice attached to a vehicle under paragraph (a) of subsection (2) is to be treated as having been served when it is attached to the vehicle:
-- (b) An infringement notice sent to a person by post under paragraph (c) or paragraph (d) of that subsection is to be treated as having been served on the person when it would have been delivered in the ordinary course of post.
+- (a) An infringement notice attached to a vehicle under paragraph [(a)](#DLM435155) of subsection (2) is to be treated as having been served when it is attached to the vehicle:
+- (b) An infringement notice sent to a person by post under paragraph [(c)](#DLM435155) or paragraph [(d)](#DLM435155) of that subsection is to be treated as having been served on the person when it would have been delivered in the ordinary course of post.
 
 (4) Every infringement notice must be in the prescribed form and must inform the person to whom it is issued that:
 
@@ -2954,45 +4769,62 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
   - (i) Raise a matter concerning the circumstances of the offence for consideration by the enforcement authority; or
   - (ii) Deny liability for the offence and request a court hearing; or
   - (iii) Admit liability for the offence, but make written submissions to the court; and
-- (c) If the person does nothing, a reminder notice explaining fully how to defend the charge and containing a statement of the person’s rights will be issued to the person; and
+- (c) If the person does nothing, a reminder notice explaining fully how to defend the charge and containing a statement of the person's rights will be issued to the person; and
 - (d) In the case of a moving vehicle offence, the owner of the vehicle is responsible for moving vehicle offences committed with the vehicle unless 1 of the relevant statutory defences can be established.
 
 (5) Different forms of infringement notices may be prescribed for different kinds of infringement offences.
 
-1993, No. 88, s. 32
+1993 No 88 s 32
 
 <a id="DLM435156"></a>
 
 #### 140 Reminder notices
 
-(1) A reminder notice may be in a form prescribed by regulations made under this Act or by regulations made under the Summary Proceedings Act 1957, but, if the form is prescribed under this Act, the reminder notice must contain—
+(1) A reminder notice must be in the form prescribed by regulations made under this Act, and must contain—
 
 - (a) Such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence; and
 - (b) In the case of a speeding offence, the applicable speed limit and the speed at which it is alleged the driver was travelling at the time of the alleged offence; and
-- (c) In the case of an offence to which demerit points apply, a statement that demo points apply to the alleged offence; and
+- (c) In the case of an offence to which demerit points apply, a statement that demerit points apply to the alleged offence; and
 - (d) In the case of an infringement offence (other than a speeding offence) in respect of which a scale of infringement fees is prescribed having regard to the extent of the alleged offence, the extent of the infringement offence alleged; and
 - (e) The amount of the infringement fee specified in respect of that offence; and
 - (f) The address of the place at which the infringement fee may be paid; and
 - (g) The time within which the infringement fee may be paid; and
-- (h) A summary of the provisions of section 21(10) of the Summary Proceedings Act 1957; and
-- (i) In the case of an alleged infringement offence that is a moving vehicle offence, a summary of the provisions of section 133; and
+- (h) A summary of the provisions of section [21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and
+- (i) In the case of an alleged infringement offence that is a moving vehicle offence, a summary of the provisions of section [133](#DLM435145); and
 - (j) A statement of the right of the person served with the notice to request a hearing; and
 - (k) A statement of the consequences if the person served with the notice does not pay the infringement fee and does not make a request for a hearing; and
-- (1) Such other particulars as are prescribed.
+- (l) Such other particulars as are prescribed.
 
 (2) Different forms of reminder notices may be prescribed for different kinds of infringement offences.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 9 October 2006, by section [35](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372299) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting the words “must be in the form prescribed by regulations made under this Act, and” for the words “may be in a form prescribed by regulations made under this Act or by regulations made under the Summary Proceedings Act 1957, but, if the form is prescribed under this Act, the reminder notice”.
+
+</details>
 
 <a id="DLM435158"></a>
 
 #### 141 Provisions relating to infringement fees
 
-(1) The infringement fee payable in respect of an infringement offence is the appropriate infringement fee prescribed in respect of the relevant offence by or under this Act or the Transport Act 1962.
+(1) The infringement fee payable in respect of an infringement offence is the appropriate infringement fee prescribed in respect of the relevant offence by or under this Act or the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).
 
 (2) If an infringement fee is paid to an enforcement authority other than the Police, the enforcement authority must give the Commissioner such particulars of the infringement and of the payment as the Commissioner requires.
 
-(3) All infringement fees received under this Act by an enforcement authority or recovered under the Summary Proceedings Act 1957 must be paid into the Crown Bank Account, except that the enforcement authority may retain such portion of the fees so received as the Minister of Finance from time to time approves as being the expenses incidental to their collection.
+(3) All infringement fees received under this Act by an enforcement authority or recovered under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) must be paid into the Crown Bank Account, except that the enforcement authority may retain such portion of the fees so received as the Minister of Finance from time to time approves as being the expenses incidental to their collection.
 
-(4) For the purposes of subsection (3), the Minister of Finance may approve the retention of different portions of different infringement fees.
+(3A) However, an enforcement authority that is Transit or a local authority may also retain the portion of the infringement fees received by it under this Act—
+
+- (a) that the Minister of Finance from time to time approves; and
+- (b) that are fees received in respect of an infringement offence in relation to the use of a special vehicle lane.
+
+(4) For the purposes of subsection [(3)](#DLM435158), the Minister of Finance may approve the retention of different portions of different infringement fees.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3A) was inserted, as from 28 June 2006, by section [5](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374389) Land Transport Amendment Act (No 2) 2006 (2006 No 30). *See* sections [2(1)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374382) and [6(1)(b)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374390) of that Act as to the repeal of subsection (3A) on 1 July 2009. Section [6(2)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374390) of that Act provides that the repeal does not affect any proceedings commenced by a local authority or Transit, or any infringement fees collected (or to be collected) by a local authority, before that date.
+
+</details>
 
 ### Evidence
 
@@ -3000,33 +4832,33 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 #### 142 Evidence of driver history relating to infringement fees
 
-(1) In proceedings against a person for an offence in connection with the driving of a motor vehicle, a certificate purporting to be signed by an employee of the Authority or a member of the Police to the effect described in subsection (2) that has annexed to it a printout of the record referred to in that subsection is, in the absence of evidence to the contrary, sufficient evidence of the matters contained in the certificate.
+(1) In proceedings against a person for an offence in connection with the driving of a motor vehicle, a certificate purporting to be signed by an employee of the Authority or a member of the Police to the effect described in subsection [(2)](#DLM435161) that has annexed to it a printout of the record referred to in that subsection is, in the absence of evidence to the contrary, sufficient evidence of the matters contained in the certificate.
 
-(2) The certificate referred to in subsection (1) must be to the effect that the employee or member—
+(2) The certificate referred to in subsection [(1)](#DLM435161) must be to the effect that the employee or member—
 
 - (a) Has checked the information stored in relation to driver history on such computer system as is for the time being maintained by the Police or the Authority or the Department for Courts for the purposes of storing law enforcement information; and
 - (b) Either—
   - (i) Has found a record to the effect that an infringement fee has been paid by that person in respect of an infringement offence; or
   - (ii) Has found a record to the effect that a court has made an order in respect of an infringement offence or a minor offence.
 
-1962, No. 135, s. 42a(11)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [42A(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435162"></a>
 
 #### 143 Evidence of driver licence
 
-(1) This section applies to offences alleged against paragraph (a) or paragraph (b) of section 31(1).
+(1) This section applies to offences alleged against paragraph [(a)](#DLM434636) or paragraph [(b)](#DLM434636) of section 31(1).
 
-(2) In proceedings against a person for an offence to which this section applies, a certificate that meets the requirements of subsection (3) and purports to be signed by a sworn or nonsworn member of the Police or an employee of the Authority is, in the absence of proof to the contrary, sufficient evidence of the matters contained in the certificate.
+(2) In proceedings against a person for an offence to which this section applies, a certificate that meets the requirements of subsection [(3)](#DLM435162) and purports to be signed by a sworn or non-sworn member of the Police or an employee of the Authority is, in the absence of proof to the contrary, sufficient evidence of the matters contained in the certificate.
 
-(3) A certificate referred to in subsection (2) must state that the member or employee has checked the register of driver licences kept by the Authority under section 199 and—
+(3) A certificate referred to in subsection [(2)](#DLM435162) must state that the member or employee has checked the register of driver licences kept by the Authority under section [199](#DLM435603) and—
 
 - (a) Has found no record showing that, on or before the date of the alleged offence, the person had ever held a driver licence; or
 - (b) Has found a record showing that the person has held a licence to drive a vehicle of the class referred to in the proceedings, and that, at the date of the alleged offence, the licence had expired; or
 - (c) Has found a record showing that, at the date of the alleged offence, the person held a licence to drive a vehicle, but not a vehicle of the class referred to in the proceedings; or
 - (d) Has found a record showing that the person held a licence to drive a vehicle, but not a vehicle of the class referred to in the proceedings, and that, at the date of the alleged offence, the licence had expired.
 
-1986, No. 6, s. 39
+[1986 No 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) s [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <a id="DLM435163"></a>
 
@@ -3037,99 +4869,133 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - (a) An affidavit filed in the court by or on behalf of the defendant:
 - (b) Evidence adduced by or on behalf of the defendant that the court thinks fit, whether or not it would, apart from this paragraph, be legally admissible evidence.
 
-(2) Except by special direction of the court, subsection (1)(a) does not apply in any case where it appears to the court that the deponent’s usual place of residence is less than 80 km by road from the place of hearing.
+(2) Except by special direction of the court, subsection [(1)(a)](#DLM435163) does not apply in any case where it appears to the court that the deponent's usual place of residence is less than 80 km by road from the place of hearing.
 
 (3) A copy of the *Gazette* containing an appointment, warrant, order, or other act of authority made under this Act is evidence in all courts that the appointment, warrant, order, or other act has been duly made or performed under the authority of this Act.
 
-1962, No. 135, s. 196; 1986, No. 6, s. 51
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [196](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); [1986 No 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) s [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <a id="DLM435164"></a>
 
 #### 145 Evidence of approved vehicle surveillance equipment
 
-(1) In proceedings for a moving vehicle offence, an image produced by means of an exposure taken by approved vehicle surveillance equipment and showing or recording a motor vehicle on a road, the speed of the vehicle, the location of the vehicle, the colour or form of a traffic control device, and the date and time when the image was taken, or showing or recording any of those things, is, in the absence of proof to the contrary, sufficient evidence of that fact or event.
+(1) In proceedings for a moving vehicle offence, an image produced by means of an exposure taken by approved vehicle surveillance equipment and showing or recording a motor vehicle on a road, the speed of the vehicle, the location of the vehicle, the colour or form of a traffic control device, the fact that a toll has not been paid in respect of the vehicle, and the date and time when the image was taken, or showing or recording any of those things, is, in the absence of proof to the contrary, sufficient evidence of that fact or event.
 
-(2) The production in proceedings for a moving vehicle offence of an image purporting to be an image referred to in subsection (1) is, in the absence of proof to the contrary, sufficient evidence that the image was produced by means of an exposure taken by approved vehicle surveillance equipment.
+(2) The production in proceedings for a moving vehicle offence of an image purporting to be an image referred to in subsection [(1)](#DLM435164) is, in the absence of proof to the contrary, sufficient evidence that the image was produced by means of an exposure taken by approved vehicle surveillance equipment.
 
-1962, No. 135, s. 42
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118) by inserting the words “the fact that a toll has not been paid in respect of the vehicle,” after the words “traffic control device,”. *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+
+</details>
+
+<a id="DLM435166"></a>
+
+#### 145A Evidence and proof
+
+*\[Not-in-force\]*
 
 <a id="DLM435167"></a>
 
-#### 146 Evidence of testing and accuracy of speedmeasuring devices, etc
+#### 146 Evidence of testing and accuracy of speed-measuring devices, etc
 
-(1) In proceedings for an offence against this Act, the production of a certificate (or a document purporting to be a copy of the certificate) purporting to be signed by a sworn or non-sworn member of the Police authorised for the purpose by the Commissioner or by a person authorised for the purpose by the Director, as to the testing and accuracy of any equipment or device to which this section applies that is referred to in the certificate, is, in the absence of evidence to the contrary, sufficient proof that the equipment or device referred to was tested on the date specified in the certificate and was accurate on the date of the alleged offence.
+(1) In proceedings for a speeding offence against any bylaws or enactment, any other offence against this Act, or an offence against the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the production of a certificate (or a document purporting to be a copy of the certificate) purporting to be signed by a sworn or non-sworn member of the Police authorised for the purpose by the Commissioner or by a person authorised for the purpose by the Director, as to the testing and accuracy of any equipment or device to which this section applies that is referred to in the certificate, is, in the absence of proof to the contrary, sufficient proof that the equipment or device referred to was tested on the date specified in the certificate and was accurate on the date of the alleged offence.
 
 (2) Every document purporting to be a copy of a certificate issued under this section is, in the absence of proof to the contrary, to be presumed to be a true copy.
 
 (3) Every certificate issued under this section is, in the absence of proof to the contrary, to be presumed to have been signed by a person duly authorised to sign it; and it is not necessary for any such certificate to show on its face that the person signing it was so authorised.
 
-(4) This section applies to distance-measuring devices, speed measuring devices, approved vehicle surveillance equipment, and tuning forks used to check such devices or equipment.
+(4) This section applies to distance-measuring devices, speed-measuring devices, approved vehicle surveillance equipment, and tuning forks used to check such devices or equipment.
 
 (5) The fact that any equipment or device to which this section applies was tested before or after the date of the alleged offence does not of itself affect the validity of any certificate given under this section in relation to the testing of that equipment or device. However, any testing must not be more than 12 months before the date of the alleged offence.
 
 (6) In any proceedings where a certificate has been produced under this section, the court may, on application made not less than 14 days before the hearing of the charge concerned, and if satisfied that there is good cause to do so, set aside the certificate and require the accuracy of the equipment or device to be established by evidence other than the certificate.
 
-1962, No. 135, s. 197
+1962 No 135 s [197](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 19 December 2001, by section [11](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128665) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words “a speeding offence against any bylaws or enactment, any other offence against this Act, or an offence against the Road User Charges Act 1977” for the words “an offence against this Act”. *See* section [15](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128669) of that Act for savings provisions relating to certificates of accuracy.
+- Subsection (1) was amended, as from 22 June 2005, by section [74](../2005/77-land-transport-amendment-act-2005.md#DLM352967) Land Transport Amendment Act 2005 (2005 No 77) by substituting the word “proof” for the word “evidence”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435170"></a>
 
 #### 147 Evidence of accuracy of weighing devices and sites
 
-(1) In proceedings for an offence against this Act, the production of a certificate (or a document purporting to be a copy of a certificate) purporting to be signed by a sworn or non-sworn member of the Police authorised by the Commissioner in that behalf (either generally or in a particular case) to the effect described in subsection (2) is, in the absence of evidence to the contrary, sufficient evidence that the device or site to which the certificate relates has been tested and was accurate on the date of the alleged offence.
+(1) In proceedings for an offence against this Act or an offence against the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the production of a certificate (or a document purporting to be a copy of a certificate) purporting to be signed by a sworn or non-sworn member of the Police authorised by the Commissioner in that behalf (either generally or in a particular case) to the effect described in subsection [(2)](#DLM435170) is, in the absence of evidence to the contrary, sufficient evidence that the device or site to which the certificate relates has been tested and was accurate on the date of the alleged offence.
 
-(2) A certificate referred to in subsection (1) may be to the effect that,—
+(2) A certificate referred to in subsection [(1)](#DLM435170) may be to the effect that,—
 
 - (a) On a specified date, being a date not more than 12 months earlier than the date of the alleged offence, a weighing device referred to in the certificate was tested and found to be accurate by—
   - (i) An Inspector of Weights and Measures; or
-  - (ii) An accredited person (within the meaning of the Weights and Measures Act 1987); or
-  - (iii) An employee of a laboratory for the time being approved for the purpose by the Science Minister, by notice in the *Gazette;* or
-  - (iv) Any other person who is approved for the purpose by the Minister, by notice in the *Gazette;* or
+  - (ii) An accredited person (within the meaning of the [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241)); or
+  - (iii) An employee of a laboratory for the time being approved for the purpose by the Science Minister, by notice in the *Gazette*; or
+  - (iv) Any other person who is approved for the purpose by the Minister, by notice in the *Gazette*; or
 - (b) On a specified date, being a date not more than 5 years earlier than the date of the alleged offence, a site referred to in the certificate was tested or surveyed, and found to be accurate, by—
   - (i) An employee of the Authority; or
   - (ii) A sworn or non-sworn member of the Police; or
   - (iii) An employee or contractor of a laboratory for the time being approved for the purpose by the Science Minister, by notice in the *Gazette*.
 
-(3) A notice given by the Science Minister or the Minister in the *Gazette* for the purposes of subsection (2) may be in like manner amended or revoked at any time.
+(3) A notice given by the Science Minister or the Minister in the *Gazette* for the purposes of subsection [(2)](#DLM435170) may be in like manner amended or revoked at any time.
 
-(4) A certificate issued under subsection (1) sufficiently identifies the weighing device to which it refers if (in the case of a portable wheel weigher) it contains the serial number of the wheel weigher or if (in the case of a weighbridge or site) it refers to the location of the weighbridge or site.
+(4) A certificate issued under subsection [(1)](#DLM435170) sufficiently identifies the weighing device to which it refers if (in the case of a portable wheel weigher) it contains the serial number of the wheel weigher or if (in the case of a weighbridge or site) it refers to the location of the weighbridge or site.
 
 (5) Every document purporting to be a copy of a certificate issued under this section is, in the absence of evidence to the contrary, to be presumed to be a true copy.
 
 (6) Every certificate issued under this section is, in the absence of evidence to the contrary, to be presumed to have been signed by a person duly authorised to sign it; and it is not necessary for any such certificate to show on its face that the person signing it was so authorised.
 
-(7) In proceedings for an offence against this Act, evidence that—
+(7) In proceedings for an offence against this Act or an offence against the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), evidence that—
 
-- (a) A weighing device bore the stamp of a mark of verification under the Weights and Measures Act 1987 indicating that the weighing device had been so stamped; or
-- (b) At the time of the alleged offence, there was in force in respect of a weighing device a certificate of accuracy issued under the Weights and Measures Act 1987 —
+- (a) A weighing device bore the stamp of a mark of verification under the [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241) indicating that the weighing device had been so stamped; or
+- (b) At the time of the alleged offence, there was in force in respect of a weighing device a certificate of accuracy issued under the [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241)—
 
 is, in the absence of evidence to the contrary, sufficient evidence that the weighing device was accurate on the date of the alleged offence.
 
-1962, No. 135, s. 197
+1962 No 135 s [197](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) and (7) were amended, as from 19 December 2001, by section [12](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128666) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words by inserting after the words “an offence against this Act”, the words “or an offence against the Road User Charges Act 1977”. *See* section [15](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128669) of that Act for savings provisions relating to certificates of accuracy.
+
+</details>
 
 <a id="DLM435172"></a>
 
 #### 148 Presumptions relating to axle weights and dangerous goods
 
-(1) This section applies in proceedings for an offence against section 43(1) (which relates to overloading offences) where the gross weight of the motor vehicle or the weight on an axle or group of axles or the total number of axles of the motor vehicle is measured at some place other than the place where the overloading offence is alleged to have been committed.
+(1) This section applies in proceedings for an offence against section [43(1)](#DLM434669) (which relates to overloading offences) where the gross weight of the motor vehicle or the weight on an axle or group of axles or the total number of axles of the motor vehicle is measured at some place other than the place where the overloading offence is alleged to have been committed.
 
-(2) If subsection (1) applies, it is to be presumed, in the absence of evidence to the contrary, that the gross weight of the motor vehicle or (as the case may be) the weight on that axle or group of axles or the total number of axles, at the time when and the place where the offence is alleged to have been committed, was the same as the gross weight or (as the case may be) the weight on that axle or group of axles or the total number of axles, as ascertained at the time when and the place where that weight was measured.
+(2) If subsection [(1)](#DLM435172) applies, it is to be presumed, in the absence of evidence to the contrary, that the gross weight of the motor vehicle or (as the case may be) the weight on that axle or group of axles or the total number of axles, at the time when and the place where the offence is alleged to have been committed, was the same as the gross weight or (as the case may be) the weight on that axle or group of axles or the total number of axles, as ascertained at the time when and the place where that weight was measured.
 
 (3) In any proceedings for an offence against this Act concerning the carriage of dangerous goods, it is to be presumed, in the absence of evidence to the contrary, that,—
 
-- (a) If any marks, labels, or placards on the vehicle or the load indicated the presence of dangerous goods or other material or food or food containers, then such dangerous goods or other material or food or food containers were present on the vehicle or in the load, and were—
+- (a) If any marks, labels, or placards on the vehicle or rail vehicle or the load indicated the presence of dangerous goods or other material or food or food containers, then such dangerous goods or other material or food or food containers were present on the vehicle or rail vehicle or in the load, and were—
   - (i) Of the nature indicated by the mark, label, or placard; and
   - (ii) Of the quantity (if any) indicated by the mark, label, or placard:
-- (b) If the vehicle or load on the vehicle contained any dangerous goods or other material, or food or food containers, for which documentation was carried by the driver or inside or on the vehicle, then such dangerous goods or other material, or food or food containers, were of the nature indicated and were of the quantity (if any) specified in that documentation.
+- (b) If the vehicle or rail vehicle or load on the vehicle or rail vehicle contained any dangerous goods or other material, or food or food containers, for which documentation was carried by the driver or inside or on the vehicle or rail vehicle, then such dangerous goods or other material, or food or food containers, were of the nature indicated and were of the quantity (if any) specified in that documentation.
 
-1962, No. 135, ss. 69b(4), 70f(4)
+(4) With respect to subsection [(3)](#DLM435172), the definition of **load** in section [2(1)](#DLM433619) must be read as if the references to a vehicle or vehicles in that definition were references to a rail vehicle or rail vehicles, as the case may be.
+
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [69B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [70F(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “or rail vehicle” after the word “vehicle” wherever it appears. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+- Subsection (4) was inserted, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM435175"></a>
 
 #### 149 Admissibility of certain statements by drivers of certain vehicles
 
-(1) A statement made to an enforcement officer, or to an employee of the Authority authorised for the purpose by the Director, to the effect described in subsection (2) may be given in evidence by that officer or employee and is admissible in evidence in proceedings for an offence against this Act as evidence of the matters referred to in the statement.
+(1) A statement made to an enforcement officer, or to an employee of the Authority authorised for the purpose by the Director, to the effect described in subsection [(2)](#DLM435175) may be given in evidence by that officer or employee and is admissible in evidence in proceedings for an offence against this Act as evidence of the matters referred to in the statement.
 
-(2) A statement referred to in subsection (1) must be to the effect that the statement—
+(2) A statement referred to in subsection [(1)](#DLM435175) must be to the effect that the statement—
 
 - (a) Was made by the driver of—
   - (i) A vehicle that is or ought to be used in a transport service (other than a rental service); or
@@ -3137,7 +5003,7 @@ is, in the absence of evidence to the contrary, sufficient evidence that the wei
 - (b) Was made to an enforcement officer or to an employee of the Authority authorised for the purpose by the Director; and
 - (c) Relates to the identity of the employer of that driver or a matter that is or ought to be specified in a logbook.
 
-1962, No. 135, s. 196a
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [196A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435176"></a>
 
@@ -3147,7 +5013,7 @@ is, in the absence of evidence to the contrary, sufficient evidence that the wei
 
 (2) An employee of the Authority who certifies such a copy as a true copy is, in the absence of evidence to the contrary, to be presumed to be authorised to certify it.
 
-1962, No. 135, 196b
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [196B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435177"></a>
 
@@ -3155,47 +5021,61 @@ is, in the absence of evidence to the contrary, sufficient evidence that the wei
 
 Without limiting any other method of proof, the production in proceedings of a copy of—
 
-- (a) An ordinary rule purporting to have been made by the Minister under Part 11; or
-- (b) An emergency rule purporting to have been made by the Director under section 162—
+- (a) An ordinary rule purporting to have been made by the Minister under Part [11](#DLM435178); or
+- (b) An emergency rule purporting to have been made by the Director under section [162](#DLM435197)—
 
 is, in the absence of evidence to the contrary, sufficient evidence of the rule and of the fact that it has been made in accordance with the provisions of this Act.
 
-1993, No. 88, s. 14
+1993 No 88 s 14
 
 <a id="DLM435178"></a>
 
-## Part 11 Land Transport Subordinate Legislation
+## Part 11 Land transport subordinate legislation
 
 <a id="DLM435179"></a>
 
-#### 152 Minister’s general power to make ordinary rules
+#### 152 Power of Minister to make ordinary rules
 
-The Minister may from time to time make rules (“ordinary rules”) for the purposes of or concerning—
+The Minister may make rules (**ordinary rules**) for all or any of the following purposes:
 
-- (a) Safety and licensing, including technical requirements and standards, for any form of transport within the land transport system:
-- (b) A matter related or reasonably incidental to functions of the Authority or Director under this Act:
-- (c) Any other matter contemplated by a provision of this Act.
+- (a) safety and licensing for any form of transport within the land transport system, including (but not limited to) technical requirements and standards:
+- (b) assisting land transport safety and security, including (but not limited to) personal security:
+- (c) assisting economic development:
+- (d) improving access and mobility:
+- (e) protecting and promoting public health:
+- (f) ensuring environmental sustainability:
+- (g) any matter related, or reasonably incidental, to any of the following:
+  - (i) the Minister's objectives under section [169](#DLM435418):
+  - (ii) the Minister's functions under section [169A](#DLM435420):
+  - (iii) the Director's functions and powers referred to in section [197](#DLM435495):
+  - (iv) the Authority's objectives under section [68](../2003/118-land-transport-management-act-2003.md#DLM227586) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
+  - (v) the Authority's functions under section [69](../2003/118-land-transport-management-act-2003.md#DLM227588) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
+- (h) any other matter contemplated by a provision of this Act.
 
-1993, No. 88, s. 4
+<details><summary>Amendment history</summary>
+
+- Section 152 was substituted, as from 1 December 2004, by section [4](../2004/96-land-transport-amendment-act-2004.md#DLM321264) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
 
 <a id="DLM435182"></a>
 
 #### 153 Rules concerning road user behaviour
 
-Without limiting the general power to make rules under section 152, ordinary rules may—
+Without limiting the general power to make rules under section [152](#DLM435179), ordinary rules may—
 
 - (a) Set out standards and requirements concerning road user behaviour, including standards and requirements concerning the conduct of drivers, pedestrians, and other persons using roads:
 - (b) Regulate traffic of all classes (including vehicular, pedestrian, and animal traffic), and prohibit traffic or a class of traffic, either absolutely or conditionally, on a specified road or specified class of road:
 - (c) Set out standards and requirements concerning the use of vehicle safety equipment by drivers, and passengers in or on vehicles:
-- (d) Regulate the movement of animals on roads.
+- (d) Regulate the movement of animals on roads
 
-1993, No. 88, s. 5(c), (f)
+1993 No 88 s 5(c), (f)
 
 <a id="DLM435183"></a>
 
 #### 154 Rules concerning driver licensing
 
-Without limiting the general power to make rules under section 152, ordinary rules may—
+Without limiting the general power to make rules under section [152](#DLM435179), ordinary rules may—
 
 - (a) Put in place a system or provide for the licensing of drivers of motor vehicles, including provisions for the issue, endorsement, alteration, replacement, renewal, surrender, suspension, expiry, and revocation of licences:
 - (b) Specify different requirements for drivers of different age groups or experience, including requirements concerning the issue and expiry of licences:
@@ -3209,13 +5089,13 @@ Without limiting the general power to make rules under section 152, ordinary rul
 - (j) Prescribe the form and content of temporary driver licences for the purposes of this Act:
 - (k) Give effect to any international convention concerning the recognition of driver licences and permits issued outside New Zealand and the recognition of international driving permits.
 
-1986, No. 6, ss. 48, 48a
+[1986 No 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) ss [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [48A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <a id="DLM435184"></a>
 
 #### 155 Rules concerning vehicles
 
-Without limiting the general power to make rules under section 152, ordinary rules may—
+Without limiting the general power to make rules under section [152](#DLM435179), ordinary rules may—
 
 - (a) Set out standards and requirements concerning vehicles, including their construction, mass and dimensions, emissions, environmental requirements, loading requirements, identification, repair, maintenance, modification, inspection, and fuel systems:
 - (b) Set out standards and requirements concerning systems, components, devices, fittings, or equipment to be incorporated in the construction of, fitted to, or carried in or on motor vehicles, or to be used by the driver or any other person:
@@ -3225,30 +5105,37 @@ Without limiting the general power to make rules under section 152, ordinary rul
   - (iii) Specifying the persons who may be directed to recall a vehicle (including the manufacturer, the agent of the manufacturer, the importer of the vehicle, the person or organisation responsible for certifying that a vehicle complies with standards or requirements imposed by the rules, or any other person responsible for the presence of a vehicle on a road):
 - (d) Require and provide for vehicle identification numbers to be assigned to motor vehicles being operated in New Zealand:
 - (e) Provide for the periodical or other examination of motor vehicles and the issue of evidence of vehicle inspection and certificates of loading:
-- (f) Subject to the Transport (Vehicle and Driver Registration and Licensing) Act 1986,—
+- (ea) provide for the periodical or other examination of traction engines and the issue of a certificate of compliance for boilers and other pressure vessels:
+- (f) Subject to the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md),—
   - (i) Specify when vehicles are to be registered, deregistered, or re-registered:
   - (ii) Set out procedures to verify compliance with standards and requirements of the regulations and the rules:
   - (iii) Provide for the recording and making available of information about vehicles (including their systems, components, devices, fittings, and equipment).
 
-1993, No. 88, s. 5(d), (e)
+1993 No 88 s 5(d), (e)
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (ea) was inserted, as from 16 January 2006, by section [75](../2005/77-land-transport-amendment-act-2005.md#DLM352969) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435186"></a>
 
 #### 156 Rules concerning dangerous goods
 
-Without limiting the general power to make rules under section 152, ordinary rules may set out requirements and provisions concerning the packing, loading, consignment, and carriage of dangerous goods within the land transport system.
+Without limiting the general power to make rules under section [152](#DLM435179), ordinary rules may set out requirements and provisions concerning the packing, loading, consignment, and carriage of dangerous goods within the land transport system.
 
 <a id="DLM435187"></a>
 
 #### 157 Rules concerning roads
 
-Without limiting the general power to make rules under section 152, ordinary rules may—
+Without limiting the general power to make rules under section [152](#DLM435179), ordinary rules may—
 
 - (a) Regulate the use of roads, and empower road controlling authorities to control, restrict, and prohibit traffic, and to close roads in specified circumstances or on specified occasions, in accordance with the rules:
 - (b) Set out standards, specifications, or codes of practice for the design, construction, alteration, or maintenance of roads and related property:
 - (c) Provide for the classification of roads according to their suitability for use by different classes of motor vehicles:
 - (d) Set, or provide for the setting of, speed limits (including maximum, minimum, variable, and temporary speed limits) for roads throughout New Zealand or in a particular locality, which speed limits may vary according to vehicle classes, types of roads, locality, and time of year:
-- (e) Empower road controlling authorities to set speed limits referred to in paragraph (d) for roads within their jurisdiction, and—
+- (e) Empower road controlling authorities to set speed limits referred to in paragraph [(d)](#DLM435187) for roads within their jurisdiction, and—
   - (i) Set out criteria, requirements, and procedures to be complied with by road controlling authorities when setting speed limits:
   - (ii) Authorise the Director to change, or modify the application of, a speed limit that does not comply with the prescribed criteria, requirements, or procedures:
 - (f) Provide that a road controlling authority may declare any of its roads or part of any such road to be a construction zone; prescribe the signs to be erected in a construction zone; and provide for the exemption from specified provisions of the rules of specified classes of motor vehicles while used within a construction zone:
@@ -3259,7 +5146,7 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 #### 158 Rules concerning licensing, standard-setting, etc
 
-Without limiting the general power to make rules under section 152, ordinary rules may—
+Without limiting the general power to make rules under section [152](#DLM435179), ordinary rules may—
 
 - (a) Provide for the identification, classification, registration, licensing, inspection, and audit of all or any of the following:
   - (i) Vehicles:
@@ -3270,31 +5157,53 @@ Without limiting the general power to make rules under section 152, ordinary rul
   - (vi) Vehicle inspectors and inspecting organisations:
   - (vii) Vehicle design and construction organisations:
   - (viii) Road controlling authorities:
-  - (ix) Any other person who provides services in the land transport system, and any vehicles, land transport related services, facilities, and equipment operated in support of the land transport system, or classes of such persons, vehicles, land transport related services, facilities, and equipment operated in support of the land transport system:
-- (b) Provide for the setting of standards, specifications, restrictions, registration, and licensing requirements for all or any of those persons or things specified in paragraph (a), including provisions that—
+  - (ix) Any other person who provides services in the land transport system (other than the rail transport system), and any vehicles, land transport related services, facilities, and equipment operated in support of the land transport system (other than the rail transport system), or classes of such persons, vehicles, land transport related services, facilities, and equipment operated in support of the land transport system (other than the rail transport system):
+- (b) Provide for the setting of standards, specifications, restrictions, registration, and licensing requirements for all or any of those persons or things specified in paragraph [(a)](#DLM435188), including provisions that—
   - (i) Specify conditions, privileges, and limitations associated with licences or other forms of approval:
   - (ii) Set standards for training systems and techniques, including recurrent training requirements:
   - (iii) Set medical standards for personnel:
   - (iv) Specify the information to be given by persons applying for licences and other authorities issued under or for the purposes of the rules, and specify the persons by and to whom the information must be given:
   - (v) Set out the requirements of systems and procedures to be used in the exercise of a power given to a person under a rule:
   - (vi) Set out the responsibilities and required behaviour of transport service operators, including—
-    - (A) The permissible driving hours of persons driving transport service vehicles, including the on-duty time, the off-duty periods, and rest periods to be observed by drivers; and
+    - (A) The permissible driving hours of persons driving transport service vehicles, including the work time and rest time to be observed by drivers; and
     - (B) The obligations and restrictions in respect of signs on vehicles; and
     - (C) The fixing and advertising of fares, complaints procedures, and the recording of complaints; and
     - (D) The maintenance of a register of tows and hires; and
     - (E) The obligations of rental service operators; and
     - (F) Requirements concerning logbooks; and
     - (G) Requirements of a safety management system where required for the issue of land transport documents:
+  - (vii) set out categories of safety performance for transport service operators and approved taxi organisations and provide the means for assessing (and re-assessing) and publishing levels of safety performance in relation to those categories:
+  - (viii) empower the Director to approve tests, courses, and course providers for the purpose of issuing certificates of knowledge of law and practice or area knowledge certificates or other certificates:
+  - (ix) specify the circumstances in which the Director can require an applicant for, or the holder of, a certificate of knowledge of law and practice or an area knowledge certificate or other certificates to undergo such tests, including (but not limited to) a second or subsequent test:
+  - (x) specify the drivers involved in transport services that must display or wear a photographic identification card and the details of such a card:
+  - (xi) specify the requirements for approved taxi organisations, including (but not limited to) those required by persons in control of the approved taxi organisation:
+  - (xii) provide for the notification of vehicles used in a transport service:
+  - (xiii) provide for the issue of certificates of responsibility where a person other than the owner operates a vehicle in a transport service under licence:
+  - (xiv) provide for the display of identification on goods service vehicles, vehicle recovery service vehicles, and large passenger service vehicles:
+  - (xv) provide for registers of complaints and prescribing the matters to be entered in such registers and the manner in which they are to be entered and maintained, and the manner in which they are to be made available for inspection:
+  - (xvi) provide for the giving by any person in relation to any transport service carried on by the person of information relating to that service and prescribing the nature of the information and the form, manner, and time in or at which it is to be given:
+  - (xvii) specify requirements for a small passenger service including signs, notices, fares, equipment, identification, driver duties and conduct, availability, complaint management, record keeping, and vehicle condition:
+  - (xviii) specify requirements for a vehicle recovery service including identification, driver duties and conduct, operator duties, complaints management, record keeping, and towing restrictions and authorisations:
+  - (xix) specify requirements for a rental service including a register of vehicles and hirers, details to be included in a rental service agreement, insurance requirements, the ability of rental service licence holders to charge hirers for fees incurred from owner-liability offences, and any requirements that rental service operators must comply with when charging for owner-liability offence fees:
+  - (xx) provide for the approval of qualifications and specify conditions for the safe use of traction engines.
 - (c) Provide for the appointment or approval of persons or organisations who are to carry out inspections, tests, certify things, issue licences or other documents, and provide other services under this Act:
 - (d) Set out the procedure for appeals under this Act to a District Court or apply (with such modifications as may be specified in the rules) a procedure for appeals to a District Court under any other enactment.
 
-1993, No. 88, s. 6
+1993 No 88 s 6
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (a)(ix) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “(other than the rail transport system)” after the words “land transport system” wherever they appear. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+- Paragraph (b)(vi)(A) was amended, as from 22 June 2005, by section [76(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “work time and rest time” for the words “on-duty time, the off-duty periods, and rest periods”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Paragraph (b)(vii) to (xx) was inserted, as from 22 June 2005, by section [76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435192"></a>
 
 #### 159 Rules concerning land transport documents
 
-(1) Without limiting the general power to make rules under section 152, ordinary rules may require that a land transport document be held by or in respect of all or any of the following:
+(1) Without limiting the general power to make rules under section [152](#DLM435179), ordinary rules may require that a land transport document be held by or in respect of all or any of the following:
 
 - (a) Vehicles:
 - (b) Road users:
@@ -3304,20 +5213,26 @@ Without limiting the general power to make rules under section 152, ordinary rul
 - (f) Vehicle inspectors and inspecting organisations:
 - (g) Vehicle design and construction organisations:
 - (h) Road controlling authorities:
-- (i) Any other person who provides services in the land transport system, and any vehicles, land transport related services, facilities, and equipment operated in support of the land transport system, or classes of such persons, vehicles, land transport related services, facilities, and equipment operated in support of the land transport system.
+- (i) Any other person who provides services in the land transport system (other than the rail transport system), and any vehicles, land transport related services, facilities, and equipment operated in support of the land transport system (other than the rail transport system), or classes of such persons, vehicles, land transport related services, facilities, and equipment operated in support of the land transport system (other than the rail transport system).
 
 (2) The rules may set out the requirements, standards, and application procedure for each land transport document, and the maximum period for which each document may be issued or recognised (as the case may be).
 
 (3) The rules may require a person who applies for or holds a land transport document that is required for the provision of a service that involves contact with the public (such as driving instruction or driver testing) to satisfy the Director that the person is a fit and proper person to hold that document, and—
 
-- (a) Specify which of the criteria set out in section 24 of the Transport Services Licensing Act 1989 are to be applied in determining whether a person is a fit and proper person:
+- (a) Specify which of the criteria set out in section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) are to be applied in determining whether a person is a fit and proper person:
 - (b) Set out different fit and proper person assessments for different classes of land transport documents, applicants, or holders.
 
 (4) The rules may provide for the issue, endorsement, alteration, replacement, renewal, surrender, expiry, suspension, and revocation of land transport documents.
 
 (5) Subject to the rules, a land transport document may be issued or a document may be recognised as a land transport document, as the case may be, by the Director for such period and subject to such conditions as the Director considers appropriate in each particular case.
 
-1994, No. 104, s. 34
+[1994 No 104](../1994/104-maritime-transport-act-1994.md#DLM334659) s [34](../1994/104-maritime-transport-act-1994.md#DLM335685)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(i) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “(other than the rail transport system)” after the words “land transport system” wherever they appear. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM435194"></a>
 
@@ -3336,17 +5251,17 @@ Without limiting the general power to make rules under section 152, ordinary rul
 - (c) Impose conditions, restrictions, and prohibitions:
 - (d) Specify the definitions, abbreviations, and units of measurement to apply within the land transport system:
 - (e) Prescribe, or provide for the approval of, forms, documents, and records for the purposes of the rules:
-- (f) Make transitional and savings provisions for the purposes of implementing any rule; and for the purposes of determining the expiry date of licences under section 23(4).
+- (f) Make transitional and savings provisions for the purposes of implementing any rule; and for the purposes of determining the expiry date of licences under section [23(4)](#DLM434552).
 
-(5) An ordinary rule may incorporate or apply, with any necessary modifications, a regulation or order or notice made or given under the Transport Act 1962 or Part II of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+(5) An ordinary rule may incorporate or apply, with any necessary modifications, a regulation or order or notice made or given under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md).
 
-(6) An ordinary rule is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+(6) An ordinary rule is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 (7) If a bylaw of a local authority is inconsistent with or repugnant to any ordinary rules in force in the same locality, the rules override the bylaws.
 
-(8) Despite section 28 of the State Sector Act 1988, the Minister may not delegate his or her power to make ordinary rules under this Act.
+(8) Despite section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the Minister may not delegate his or her power to make ordinary rules under this Act.
 
-1993, No. 88, s. 4
+1993 No 88 s 4
 
 <a id="DLM435195"></a>
 
@@ -3355,36 +5270,36 @@ Without limiting the general power to make rules under section 152, ordinary rul
 (1) Every ordinary rule must—
 
 - (a) Be signed by the Minister; and
-- (b) Contain a statement specifying the objective of the rule and the extent of any consultation under subsection (2); and
-- (c) Set out fully the requirements of the rule, except where certain information is incorporated in the rule by reference under section 165.
+- (b) Contain a statement specifying the objective of the rule and the extent of any consultation under subsection [(2)](#DLM435195); and
+- (c) Set out fully the requirements of the rule, except where certain information is incorporated in the rule by reference under section [165](#DLM435403).
 
 (2) Before making an ordinary rule, the Minister must—
 
 - (a) Publish in the *Gazette*, and in the daily newspapers published in Auckland, Hamilton, Wellington, Christchurch, and Dunedin, respectively, a notice of his or her intention to make the rule; and
-- (b) Give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposal; and
+- (b) Give interested persons a reasonable time, which must be specified in the notice published under paragraph [(a)](#DLM435195), to make submissions on the proposal; and
 - (c) Consult with such persons, representative groups within the land transport system or elsewhere, Government departments, and Crown entities as the Minister in each case considers appropriate.
 
 (3) Every ordinary rule must be notified in the *Gazette* and be made available by the Authority for purchase by members of the public at a reasonable price, and the notification must specify a place where the rule is available for inspection free of charge and for purchase.
 
-(4) Every ordinary rule comes into force 28 days after the date of its notification in the *Gazette*, or on such later day as may be specified in the rule or under section 163(3).
+(4) Every ordinary rule comes into force 28 days after the date of its notification in the *Gazette*, or on such later day as may be specified in the rule or under section [163(3)](#DLM435198).
 
-1993, No. 88, ss. 8, 10
+1993 No 88 ss 8, 10
 
-### Emergency Rules
+### Emergency rules
 
 <a id="DLM435197"></a>
 
 #### 162 Director may make emergency rules
 
-(1) The Director may from time to time, in accordance with section 163, make such emergency rules as may be necessary to alleviate or minimise any risk of the death of or a serious injury to a person, or of damage to property.
+(1) The Director may from time to time, in accordance with section [163](#DLM435198), make such emergency rules as may be necessary to alleviate or minimise any risk of the death of or a serious injury to a person, or of damage to property.
 
 (2) The Director may not make emergency rules unless it is impracticable in the circumstances of the particular case for the Minister to make ordinary rules to effectively alleviate or minimise the risk concerned.
 
-(3) The Minister may revoke any emergency rule made under subsection (1), and the revocation must be notified as if it were an emergency rule.
+(3) The Minister may revoke any emergency rule made under subsection [(1)](#DLM435197), and the revocation must be notified as if it were an emergency rule.
 
-(4) Every emergency rule is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but is not a regulation or an instrument for the purposes of the Acts and Regulations Publication Act 1989.
+(4) Every emergency rule is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but is not a regulation or an instrument for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-1993, No. 88, s. 7
+1993 No 88 s 7
 
 <a id="DLM435198"></a>
 
@@ -3394,38 +5309,50 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 (2) Every emergency rule must be notified in the *Gazette* and be made available by the Director for purchase by members of the public at a reasonable price, and the notification must specify a place where the rule is available for inspection free of charge and for purchase.
 
-(3) Every emergency rule comes into force immediately on being notified in the *Gazette*, or, where notified by service on a person under subsection (4), immediately on service of notification upon that person and in respect of that person only.
+(3) Every emergency rule comes into force immediately on being notified in the *Gazette*, or, where notified by service on a person under subsection [(4)](#DLM435198), immediately on service of notification upon that person and in respect of that person only.
 
-(4) If, for reasons of safety, it is impracticable or inappropriate to notify an emergency rule in accordance with subsection (2),—
+(4) If, for reasons of safety, it is impracticable or inappropriate to notify an emergency rule in accordance with subsection [(2)](#DLM435198),—
 
 - (a) The Director must notify such persons as he or she considers appropriate or necessary in the circumstances and service of such notification may be effected by fax, telephone, or such other manner as the Director considers appropriate or necessary in the circumstances; and
-- (b) Subsection (2) does not apply.
+- (b) Subsection [(2)](#DLM435198) does not apply.
 
 (5) An emergency rule may be in force for a period not exceeding 90 days, and may be renewed once only for a further period not exceeding 90 days.
 
 (6) So far as any emergency rule is inconsistent with or repugnant to any ordinary rule made under this Act, the emergency rule prevails.
 
-1993, No. 88, s. 11
+1993 No 88 s 11
 
-### General Provisions Concerning Making of Rules
+### General provisions concerning making of rules
 
 <a id="DLM435400"></a>
 
 #### 164 Matters to be taken into account in making rules
 
-(1) The ordinary rules made by the Minister and the emergency rules made by the Director may not be inconsistent with New Zealand’s international obligations concerning land transport safety.
+(1) The ordinary rules made by the Minister and the emergency rules made by the Director may not be inconsistent with New Zealand's international obligations concerning land transport safety.
 
 (2) In making a rule, the Minister or the Director (as the case may be) must have regard to, and give such weight as he or she considers appropriate in each case to, the following:
 
 - (a) The level of risk existing to land transport safety in each proposed activity or service:
 - (b) The nature of the particular activity or service for which the rule is being established:
 - (c) The level of risk existing to land transport safety in New Zealand in general:
-- (d) The need to maintain land transport safety:
-- (e) The costs of implementing land transport safety measures:
+- (d) the need to maintain and improve land transport safety and security, including (but not limited to) personal security:
+- (e) whether the proposed rule—
+  - (i) assists economic development:
+  - (ii) improves access and mobility:
+  - (iii) protects and promotes public health:
+  - (iv) ensures environmental sustainability:
+- (ea) the costs of implementing measures for which the rule is being proposed:
 - (f) The international circumstances in respect of land transport safety:
 - (g) Such other matters as the Minister (in the case of ordinary rules) or the Director (in the case of emergency rules) considers appropriate in the circumstances.
 
-1993, No. 88, s. 9
+1993 No 88 s 9
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(d) and (e) was substituted, as from 1 December 2004, by section [5](../2004/96-land-transport-amendment-act-2004.md#DLM321267) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+- Subsection (2)(ea) was inserted, as from 1 December 2004, by section [5](../2004/96-land-transport-amendment-act-2004.md#DLM321267) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
 
 <a id="DLM435403"></a>
 
@@ -3437,21 +5364,21 @@ Without limiting the general power to make rules under section 152, ordinary rul
 - (b) Standards, requirements, or rules of the New Zealand Standards Association, or a body or organisation outside New Zealand that has functions corresponding to the functions of the New Zealand Standards Council:
 - (c) Any other written material or document that, in the opinion of the Minister, is too large or impractical to be printed as part of the rule.
 
-(2) Material incorporated in a rule by reference under subsection (1) forms part of the rule for all purposes, and, if any of that material is amended or replaced by the person or organisation originating the material, the amendment or new version forms part of the rule unless the rules otherwise provide.
+(2) Material incorporated in a rule by reference under subsection [(1)](#DLM435403) forms part of the rule for all purposes, and, if any of that material is amended or replaced by the person or organisation originating the material, the amendment or new version forms part of the rule unless the rules otherwise provide.
 
-(3) A rule may incorporate by reference different versions of any material referred to in subsection (1) and may specify the purposes for or extent to which each version applies.
+(3) A rule may incorporate by reference different versions of any material referred to in subsection [(1)](#DLM435403) and may specify the purposes for or extent to which each version applies.
 
-(4) The Director must make available for inspection free of charge, at the head office of the Authority, copies of all material incorporated in a rule by reference under subsection (1) and copies of all amendments deemed to be part of a rule.
+(4) The Director must make available for inspection free of charge, at the head office of the Authority, copies of all material incorporated in a rule by reference under subsection [(1)](#DLM435403) and copies of all amendments deemed to be part of a rule.
 
-(5) No material incorporated in a rule by reference under subsection (1), or an amendment to such material, has effect until it is made available for inspection in accordance with subsection (4).
+(5) No material incorporated in a rule by reference under subsection [(1)](#DLM435403), or an amendment to such material, has effect until it is made available for inspection in accordance with subsection [(4)](#DLM435403).
 
-1993, No. 88, s. 12
+1993 No 88 s 12
 
 <a id="DLM435404"></a>
 
 #### 166 Director may grant exemptions
 
-(1) The Director may, if he or she considers it appropriate and upon such conditions as he or she considers appropriate, exempt a person, vehicle, or land transport related service from a specified requirement in a rule made under this Part.
+(1) The Director may, if he or she considers it appropriate and upon such conditions as he or she considers appropriate, exempt a person, vehicle, rail vehicle, or land transport related service from a specified requirement in a rule made under this Part.
 
 (2) Before granting an exemption under this section, the Director must be satisfied in the circumstances of each case that the risk to safety will not be significantly increased by the granting of the exemption and that—
 
@@ -3460,11 +5387,17 @@ Without limiting the general power to make rules under section 152, ordinary rul
 - (c) The prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
 - (d) Events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case.
 
-(3) The number and nature of exemptions granted under subsection (1) must be notified in the *Gazette* at intervals not longer than 3 months.
+(3) The number and nature of exemptions granted under subsection [(1)](#DLM435404) must be notified in the *Gazette* at intervals not longer than 3 months.
 
-(4) Nothing in this section applies in a case where a rule specifically provides that no exemptions are to be granted, but in other cases nothing in the rules limits or affects the Director’s powers under this section.
+(4) Nothing in this section applies in a case where a rule specifically provides that no exemptions are to be granted, but in other cases nothing in the rules limits or affects the Director's powers under this section.
 
-1993, No. 88, s. 13
+1993 No 88 s 13
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “rail vehicle,” after the word “vehicle,”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
 
 ### Regulations
 
@@ -3476,59 +5409,71 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 - (a) Specifying those breaches of the rules that constitute offences against this Act:
 - (b) Specifying infringement offences for the purposes of this Act:
-- (c) Setting out defences to offences referred to in paragraph (a) or paragraph (b):
-- (d) Setting the maximum penalty for each offence prescribed under paragraph (a), which,—
+- (c) Setting out defences to offences referred to in paragraph [(a)](#DLM435407) or paragraph [(b)](#DLM435407):
+- (d) Setting the maximum penalty for each offence prescribed under paragraph [(a)](#DLM435407), which,—
   - (i) In the case of an individual, may be a fine not exceeding $10,000; or
   - (ii) In the case of a body corporate, may be a fine not exceeding $50,000:
-- (e) Setting the infringement fee for each offence prescribed under paragraph (b), which,—
+- (e) Setting the infringement fee for each offence prescribed under paragraph [(b)](#DLM435407), which,—
   - (i) In the case of an individual, may not exceed $2,000; or
   - (ii) In the case of a body corporate, may not exceed $10,000; or
-  - (iii) In the case of an infringement offence involving road user charges, may not exceed $15,000:
-- (f) Setting the penalty for each overloading infringement offence against section 43:
+  - (iii) In the case of an infringement offence involving road user charges, may not exceed $15,000; or
+  - (iv) in the case of an overloading offence, may not exceed $10,000:
+- (f) Setting the penalty for each overloading infringement offence against section [43](#DLM434669):
+- (fa) setting the infringement fee for a toll offence:
 - (g) Setting the number of demerit points to be recorded in relation to offences against this Act or any regulations (which offences are in connection with the driving of a motor vehicle), including regulations—
   - (i) Providing for a greater number of demerit points to be recorded in respect of a second or subsequent conviction for an offence:
   - (ii) Setting a graduated scale of demerit points for speeding offences:
 - (h) Creating offences against any regulations made under this Act; and setting the maximum penalty for each offence, which,—
   - (i) In the case of an individual, may not exceed $10,000; or
   - (ii) In the case of a body corporate, may not exceed $50,000:
-- (i) Declaring which offences against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or against the Transport Act 1962 or any regulations or bylaws made under that Act, are moving vehicle offences for the purposes of this Act:
+- (i) Declaring which offences against regulations made under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), or against the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or any regulations or bylaws made under that Act, are moving vehicle offences for the purposes of this Act:
 - (j) Specifying the matters for which fees or charges are to be paid under this Act or any other enactment concerning land transport:
 - (k) Providing for the collection of land transport related fees and charges:
 - (l) Prescribing forms for the purposes of this Act:
-- (m) Specifying the conditions, requirements, and other provisions that must be included in arrangements the Commissioner or an authorised officer may enter into for the purposes of section 97 with vehicle recovery service operators or storage providers, including provisions specifying or providing for—
+- (m) Specifying the conditions, requirements, and other provisions that must be included in arrangements the Commissioner or an authorised officer may enter into for the purposes of section [97](#DLM435046) with vehicle recovery service operators or storage providers, including provisions specifying or providing for—
   - (i) The investigations that may be carried out by the Commissioner or an authorised officer for the purposes of the arrangement:
   - (ii) The qualifications or standards that must be met by employees of the operator or provider who are likely in the course of their duties to have contact with members of the public or access to impounded vehicles:
   - (iii) The vetting of prospective employees of the operator or provider:
   - (iv) Measures to ensure the security of impounded vehicles and personal property carried in or on them:
   - (v) The hours during which the Police and members of the public are to have access to the premises:
   - (vi) The arrangements for the payment of fees and charges in respect of impounded vehicles:
+- (ma) *\[Not-in-force\]*
+- (mb) *\[Not-in-force\]*
 - (n) Providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
-(2) The maximum number of demerit points that may be set by regulations made under subsection (1) in respect of any offence—
+(2) The maximum number of demerit points that may be set by regulations made under subsection [(1)](#DLM435407) in respect of any offence—
 
 - (a) Is 60 demerit points in the case of—
-  - (i) An offence against any of sections 35(1), 36(1), 38(1), and 39(1) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident):
-  - (ii) An offence against any of sections 56(1), 56(2), 58(1), 60(1), 61(1), 61(2), and 62(1) (which relate to offences involving alcohol or drugs):
-  - (iii) An offence against section 33(1) (which relates to applying for or obtaining a driver licence while disqualified from doing so):
-  - (iv) A first or second offence against section 32(1) (which relates to offences involving driving while disqualified or contrary to a limited licence or while a licence is suspended or revoked) where the court does not order that the defendant be disqualified:
+  - (i) An offence against any of sections [35(1)](#DLM434650), [36(1)](#DLM434651), [38(1)](#DLM434659), and [39(1)](#DLM434662) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident):
+  - (ii) An offence against any of sections [56(1)](#DLM434692), [56(2)](#DLM434692), [58(1)](#DLM434697), [60(1)](#DLM434802), [61(1)](#DLM434807), [61(2)](#DLM434807), and [62(1)](#DLM434811) (which relate to offences involving alcohol or drugs):
+  - (iii) An offence against section [33(1)](#DLM434645) (which relates to applying for or obtaining a driver licence while disqualified from doing so):
+  - (iv) A first or second offence against section [32(1)](#DLM434641) (which relates to offences involving driving while disqualified or contrary to a limited licence or while a licence is suspended or revoked) where the court does not order that the defendant be disqualified:
 - (b) Is 50 demerit points in the case of any other offence.
 
-1962, No. 135, ss. 77, 199; 1993, No. 88, s. 33
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [199](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); 1993 No 88 s 33
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(e)(iii) was amended, as from 22 June 2005, by section [78(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) Land Transport Amendment Act 2005 (2005 No 77) by adding the word “; or”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1)(e)(iv) was inserted, as from 22 June 2005, by section [78(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (1)(fa) was inserted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+
+</details>
 
 <a id="DLM435411"></a>
 
 #### 168 Regulations relating to fees and charges for land transport
 
-(1) Without limiting the generality of section 167(1)(j), regulations may be made under that provision prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
+(1) Without limiting the generality of section [167(1)(j)](#DLM435407), regulations may be made under that provision prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
 
-- (a) To provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the Transport Act 1962, the Road User Charges Act 1977, Part I of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Transport Services Licensing Act 1989, the Transit New Zealand Act 1989, this Act, or any other enactment relating to land transport:
-- (b) To meet, or assist in meeting, the costs and expenses incurred by the Authority, the Director, or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under any enactment specified in paragraph (a) or any other enactment relating to land transport.
+- (a) To provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), this Act, or any other enactment relating to land transport:
+- (b) To meet, or assist in meeting, the costs and expenses incurred by the Authority, the Director, or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under any enactment specified in paragraph [(a)](#DLM435411) or any other enactment relating to land transport.
 
 (2) Different rates of fees or charges, or both, may be so prescribed or fixed in respect of different classes of persons, vehicles, products, or any other property or item, or on the basis of different times of use, or on any other differential basis.
 
-(3) Regulations under section 167(1)(j) may authorise persons carrying out statutory functions concerning land transport (such as persons issuing evidence of vehicle inspection) to charge a reasonable fee for the service or work performed.
+(3) Regulations under section [167(1)(j)](#DLM435407) may authorise persons carrying out statutory functions concerning land transport (such as persons issuing evidence of vehicle inspection) to charge a reasonable fee for the service or work performed.
 
-(4) Any regulation under section 167(1)(j) may—
+(4) Any regulation under section [167(1)(j)](#DLM435407) may—
 
 - (a) Specify the persons by whom, and to whom, any fees or charges, or both, are payable:
 - (b) Prescribe, or provide for the fixing of, additional fees or charges, or both, for services or work carried out outside normal working hours, at weekends, or on statutory holidays:
@@ -3538,34 +5483,83 @@ Without limiting the general power to make rules under section 152, ordinary rul
 - (f) Fix, or enable the fixing of, discounts for early payment of any fee or charge, and penalties for late payment:
 - (g) Prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees, charges, or penalties are payable.
 
-(5) Regulations under this section may fix or provide for the fixing of charges referred to in any of sections 39f(4), 39i(2), and 39n(4) of the Transport Services Licensing Act 1989, but nothing in this section requires such charges to be fixed by or under regulations made under this section and, in the absence of such regulations, such charges are payable under those sections of that Act without further authority.
+(5) *\[Repealed\]*
 
-(6) Nothing in this section affects or limits the power under the Road User Charges Act 1977 to set rates of road user charges.
+(6) Nothing in this section affects or limits the power under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) to set rates of road user charges.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was amended, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118) by inserting the words “the Land Transport Management Act 2003,” after the words “the Transit New Zealand Act 1989,”. *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Subsection (1)(a) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the expression “the Railways Act 2005,” after the expression “Transport Services Licensing Act 1989,”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+- Subsection (5) was repealed, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
+
+<a id="DLM435415"></a>
+
+#### 168A Director may declare that vehicle is mobility device or is not motor vehicle
+
+(1) If a vehicle or type of vehicle is powered solely by a motor that has a maximum power output not exceeding 1 500 W, the Director may, by notice in the *Gazette*, declare that the vehicle or type of vehicle is a mobility device.
+
+(2) If a vehicle or type of vehicle is propelled by a motor that has a maximum power output not exceeding 300 W, the Director may, by notice in the *Gazette*, declare that the vehicle or type of vehicle is not a motor vehicle.
+
+(3) If a vehicle or type of vehicle is propelled by a motor that has a maximum power output greater than 300 W but not exceeding 600 W, the Director may, by notice in the *Gazette*, declare that the vehicle or type of vehicle is not a motor vehicle.
+
+(4) If the Director makes a declaration under subsection [(3)](#DLM435415), the Director may—
+
+- (a) impose conditions with respect to—
+  - (i) the operation of the vehicle or type of vehicle; and
+  - (ii) the equipment required on the vehicle or type of vehicle; and
+- (b) specify those conditions in the notice.
+
+(5) A notice given under this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 168A was inserted, as from 22 June 2005, by section [80](../2005/77-land-transport-amendment-act-2005.md#DLM352974) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435417"></a>
 
-## Part 12 The Crown and Land Transport
+## Part 12 The Crown and land transport
 
 <a id="DLM435418"></a>
 
-#### 169 Functions of Minister
+#### 169 Objectives of Minister
 
-(1) The Minister’s principal function under this Act is to promote land transport safety at a reasonable cost.
+The objectives of the Minister under this Act are—
 
-(2) The Minister also has the following functions under this Act:
+- (a) to undertake the Minister's functions in a way that contributes to an integrated, safe, responsive, and sustainable transport system; and
+- (b) to ensure that New Zealand's obligations under international agreements relating to land transport are implemented.
 
-- (a) To make ordinary rules under Part 11:
-- (b) To enter into a performance agreement with the Authority and to monitor the Authority’s performance.
+<details><summary>Amendment history</summary>
 
-(3) The Minister must ensure that New Zealand’s obligations under international conventions concerning road safety are implemented and must administer New Zealand’s participation in them.
+- Section 169 was substituted, as from 1 December 2004, by section [6](../2004/96-land-transport-amendment-act-2004.md#DLM321268) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-(4) For the purposes of this section, a cost is a reasonable cost if the value of the cost to the nation is exceeded by the value of the resulting benefit to the nation.
+</details>
+
+<a id="DLM435420"></a>
+
+#### 169A Functions of Minister
+
+The functions of the Minister under this Act are—
+
+- (a) to promote safety in land transport:
+- (b) to administer New Zealand's participation in any international convention, agreement, or understanding relating to land transport to which the Government of New Zealand is a party:
+- (c) to make ordinary rules under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 169A was inserted, as from 1 December 2004, by section [6](../2004/96-land-transport-amendment-act-2004.md#DLM321268) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
 
 <a id="DLM435422"></a>
 
-## Part 13 Land Transport Strategies
+## Part 13 Land transport strategies
 
-### National Land Transport Strategy
+### National land transport strategy
 
 <a id="DLM435424"></a>
 
@@ -3575,13 +5569,13 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 (2) The national land transport strategy may include statements of—
 
-- (a) The Crown’s goals in relation to land transport in New Zealand; and
-- (b) The policy objectives to be pursued to achieve the Crown’s goals in relation to land transport in New Zealand; and
+- (a) The Crown's goals in relation to land transport in New Zealand; and
+- (b) The policy objectives to be pursued to achieve the Crown's goals in relation to land transport in New Zealand; and
 - (c) The measurable targets to be met to achieve those policy objectives.
 
-(3) The national land transport strategy may not be inconsistent with any national policy statement for the time being in force under the Resource Management Act 1991.
+(3) The national land transport strategy may not be inconsistent with any national policy statement for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-1993, No. 88, s. 29a
+1993 No 88 s 29A
 
 <a id="DLM435425"></a>
 
@@ -3589,8 +5583,8 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 (1) Before completing the national land transport strategy, the Minister must—
 
-- (a) Publish a notice of his or her proposal to complete the strategy in the daily newspapers published in Auckland, Hamilton, Hawke’s Bay, Gisborne, Wellington, Christchurch, and Dunedin, respectively, and publish the notice in the *Gazette;* and
-- (b) Give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposal; and
+- (a) Publish a notice of his or her proposal to complete the strategy in the daily newspapers published in Auckland, Hamilton, Hawke's Bay, Gisborne, Wellington, Christchurch, and Dunedin, respectively, and publish the notice in the *Gazette*; and
+- (b) Give interested persons a reasonable time, which must be specified in the notice published under paragraph [(a)](#DLM435425), to make submissions on the proposal; and
 - (c) Consult such persons, representative groups within the land transport system or elsewhere, Government departments, and Crown entities as the Minister in each case considers appropriate.
 
 (2) The Minister may sign the completed national land transport strategy and, as soon as possible after signing the strategy, must,—
@@ -3599,14 +5593,20 @@ Without limiting the general power to make rules under section 152, ordinary rul
 - (b) Present a copy of the strategy to the House of Representatives; and
 - (c) Give a copy of the strategy to each of the following:
   - (i) The Authority:
-  - (ii) The Board:
+  - (ii) *\[Repealed\]*
   - (iii) Transit New Zealand:
   - (iv) The Commissioner:
   - (v) The Secretary:
   - (vi) Every local authority that is required to prepare a regional land transport strategy:
   - (vii) Every territorial authority.
 
-1993, No. 88, s. 29b
+1993 No 88 s 29B
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(c)(ii) was repealed, as from 1 December 2004, by section [11(1)(a)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
 
 <a id="DLM435427"></a>
 
@@ -3614,38 +5614,39 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 (1) The national land transport strategy must—
 
-- (a) Take effect on the 28 th day after the date of its notification in the *Gazette* or on any later date specified in the strategy; and
-- (b) Subject to section 173, remain current for 10 years or any lesser period specified in the strategy.
+- (a) Take effect on the 28th day after the date of its notification in the *Gazette* or on any later date specified in the strategy; and
+- (b) Subject to section [173](#DLM435428), remain current for 10 years or any lesser period specified in the strategy.
 
 (2) The Minister must ensure that, at all times after the completion of the first national land transport strategy, there is a current national land transport strategy.
 
-1993, No. 88, s. 29c
+1993 No 88 s 29C
 
 <a id="DLM435428"></a>
 
 #### 173 Amendment or revocation of national land transport strategy
 
-The Minister may amend or revoke a national land transport strategy by following, with any necessary modifications, the procedure provided in section 171 for completing a strategy.
+The Minister may amend or revoke a national land transport strategy by following, with any necessary modifications, the procedure provided in section [171](#DLM435425) for completing a strategy.
 
-1993, No. 88, s. 29d
+1993 No 88 s 29D
 
 <a id="DLM435429"></a>
 
 #### 174 Effect of national land transport strategy
 
-(1) The Authority must ensure that its actions in exercising its functions, duties, and powers are not inconsistent with any national land transport strategy that is for the time being in force.
+(1) In exercising or performing their functions, duties, and powers, the Authority and Transit must ensure that they take into account any current national land transport strategy.
 
-(2) The Board must ensure that its actions in exercising its functions, duties, and powers are not inconsistent with any national land transport strategy that is for the time being in force.
+(2) The Commissioner must, except to the extent that his or her statutory functions or duties or common law obligations in any particular case otherwise require, ensure that in exercising or performing his or her functions, duties, and powers he or she takes into account any current national land transport strategy.
 
-(3) Transit New Zealand must ensure that its actions in exercising its functions, duties, and powers are not inconsistent with any national land transport strategy that is for the time being in force.
+(3) The Secretary must ensure that the actions of the Ministry in relation to sections [28](../2003/118-land-transport-management-act-2003.md#DLM227509) and [34](../2003/118-land-transport-management-act-2003.md#DLM227521) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) take into account any current national land transport strategy.
 
-(4) The Commissioner must, except to the extent that his or her statutory functions or duties or common law obligations in any particular case otherwise require, ensure that his or her actions in exercising his or her functions, duties, and powers are not inconsistent with any national land transport strategy that is for the time being in force.
+<details><summary>Amendment history</summary>
 
-(5) The Secretary must ensure that the actions of the Ministry are not inconsistent with any national land transport strategy that is for the time being in force.
+- Section 174 was substituted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Subsection (1) was amended, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96) by omitting the expression “, Transfund,”. *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-1993, No. 88, s. 29e
+</details>
 
-### Regional Land Transport Strategies
+### Regional land transport strategies
 
 <a id="DLM435433"></a>
 
@@ -3653,31 +5654,70 @@ The Minister may amend or revoke a national land transport strategy by following
 
 (1) Every regional council must prepare a land transport strategy for its region.
 
-(2) Every regional land transport strategy prepared under this section must—
+(2) Every regional land transport strategy must—
 
-- (a) Identify the future land transport needs of the region concerned; and
-- (b) Identify the most desirable means of responding to such needs in a safe and cost effective manner, having regard to the effect the transport system is likely to have on the environment; and
-- (c) Identify an appropriate role for each land transport mode in the region, including freight traffic, public passenger transport, cycling, and pedestrian traffic; and
-- (d) State the best means of achieving the objectives referred to in paragraphs (b) and (c); and
-- (e) Include any regional passenger transport plan (within the meaning of section 47 of the Transport Services Licensing Act 1989) that has been prepared by the regional council that has prepared the strategy.
+- (a) contribute to the overall aim of achieving an integrated, safe, responsive, and sustainable land transport system; and
+- (b) take into account how the strategy—
+  - (i) assists economic development; and
+  - (ii) assists safety and personal security; and
+  - (iii) improves access and mobility; and
+  - (iv) protects and promotes public health; and
+  - (v) ensures environmental sustainability; and
+- (c) take into account any national land transport strategy and National Energy Efficiency and Conservation Strategy; and
+- (d) take into account the land transport funding likely to be available within the region during the period covered by the strategy; and
+- (e) avoid, to the extent reasonable in the circumstances, adverse effects on the environment; and
+- (f) take into account the views of affected communities; and
+- (g) take into account the views of land transport network providers; and
+- (h) take into account the need for persons and organisations preparing regional land transport strategies to give early and full consideration to land transport options and alternatives in a way that contributes to the objectives referred to in paragraphs [(e)](#DLM435433) and [(f)](#DLM435433) when preparing a regional land transport strategy; and
+- (i) take into account the need to encourage persons and organisations preparing regional land transport strategies to provide early and full opportunities for persons and organisations listed in section [179(1)](#DLM435448) to contribute to the development of those regional land transport strategies; and
+- (j) identify an appropriate role for each land transport mode in the region, including freight traffic, public passenger transport, cycling, and pedestrian traffic; and
+- (k) include any regional passenger transport plan (within the meaning of section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)) that has been prepared by the regional council that has prepared the strategy; and
+- (l) identify land transport outcomes sought by the region and the strategic options for achieving those outcomes; and
+- (m) identify any strategic options for which co-operation is required with other regions; and
+- (n) identify persons or organisations who should be involved in the further development of strategic options; and
+- (o) include a demand management strategy that has targets and timetables appropriate for the region; and
+- (p) provide for the strategy to be independently audited; and
+- (q) take into account any guidelines issued by the Minister for the purposes of this section.
 
-(3) A regional land transport strategy may not be inconsistent with any regional policy statement or plan that is for the time being in force under the Resource Management Act 1991.
+(3) A regional land transport strategy may not be inconsistent with any regional policy statement or plan that is for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (4) A regional land transport strategy may not be inconsistent with any national land transport strategy that is for the time being in force at the time of preparation of the regional land transport strategy.
 
-1993, No. 88, s. 29f
+(5) For the purposes of this section, that part of the district of the Franklin District Council that is within the region of the Waikato Regional Council is to be treated—
+
+- (a) as not being part of the region of the Waikato Regional Council; but
+- (b) as being part of the region of the Auckland Regional Council.
+
+1993 No 88 s 29F
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was substituted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Subsection (5) was inserted, as from 1 July 2004, by section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+
+</details>
 
 <a id="DLM435436"></a>
 
 #### 176 Currency of regional land transport strategies
 
-(1) A regional land transport strategy prepared under section 175 must at all times be kept current for a period of not less than 3 years in advance but not more than 5 years, and may be renewed from time to time.
+(1) A regional land transport strategy prepared under section [175](#DLM435433)—
 
-(2) The regional council that prepares a regional land transport strategy may amend it at any time during its currency to reflect any significant change in the circumstances that existed when the strategy was prepared or to include a regional passenger transport plan (within the meaning of section 47 of the Transport Services Licensing Act 1989) that has been prepared by it since the preparation of the strategy.
+- (a) must, at all times, be kept current for a period of not less than 3 years in advance but not more than 10 years; and
+- (b) may be renewed from time to time, but must be renewed at least once every 3 years.
 
-(3) The regional council that prepares a regional land transport strategy must, within 2 years after the completion of or any amendment to a national land transport strategy, make any amendment to its regional land transport strategy that is necessary to ensure it is not inconsistent with the national land transport strategy.
+(2) The regional council that prepares a regional land transport strategy may amend it at any time during its currency to reflect any significant change in the circumstances that existed when the strategy was prepared or to include a regional passenger transport plan (within the meaning of section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)) that has been prepared by it since the preparation of the strategy.
 
-1993, No. 88, s. 29g
+(3) In reviewing its regional land transport strategy, a regional council must take into account any current national land transport strategy.
+
+1993 No 88 s 29G
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Subsection (3) was substituted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+
+</details>
 
 <a id="DLM435439"></a>
 
@@ -3686,14 +5726,20 @@ The Minister may amend or revoke a national land transport strategy by following
 (1) Once a regional land transport strategy or any amendment to a regional land transport strategy has been approved by the relevant regional council, that regional council must forthwith forward a copy of the strategy or amendment to each of the following:
 
 - (a) The Authority:
-- (b) The Board:
+- (b) *\[Repealed\]*
 - (c) Transit New Zealand:
 - (d) The Commissioner:
 - (e) The Secretary.
 
 (2) Every regional council that approves a regional land transport strategy or any amendment to a regional land transport strategy must make a copy of the strategy or amendment available during its usual business hours, at such place or places as the regional council appoints, for inspection by the public in the area to which the strategy or amendment applies.
 
-1993, No. 88, s. 29h
+1993 No 88 s 29H
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(b) was repealed, as from 1 December 2004, by section [11(1)(b)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
 
 <a id="DLM435441"></a>
 
@@ -3701,52 +5747,76 @@ The Minister may amend or revoke a national land transport strategy by following
 
 (1) Every regional council must establish a land transport committee under this section for its region.
 
-(2) Each regional land transport committee is to consist of such persons as may from time to time be appointed by the regional council, and, in making such appointments, the council may appoint any persons whom it considers to be suitable, including (but not limited to) representatives of all or any of the following:
+(2) Each regional land transport committee consists of suitable persons appointed by the relevant regional council to represent—
 
-- (a) The Authority:
-- (b) The Board:
-- (c) Transit New Zealand:
-- (d) The Commissioner:
-- (e) The regional council:
-- (f) The territorial authorities in the region (if any):
-- (g) Commercial road users:
-- (h) Private road users:
-- (i) Railway operators:
-- (j) Public transport users:
-- (k) Representatives of cycle users and pedestrians:
-- (l) Passenger service operators.
+- (a) the objectives of economic development, safety and personal security, public health, access and mobility, and environmental sustainability; and
+- (b) cultural interests; and
+- (c) the council; and
+- (d) other territorial authorities in the region; and
+- (e) the Authority.
+- (f) *\[Repealed\]*
 
-(3) The functions of each regional land transport committee are to prepare for approval by the relevant regional council the regional land transport strategy prepared under section 175 and the regional programme prepared under section 42F of the Transit New Zealand Act 1989 for its region.
+(2A) Each regional council must appoint a sufficient number of persons to represent a balance of the objectives specified in subsection [(2)(a)](#DLM435441).
 
-(4) The provisions of the Local Government Act 1974 and the Local Government Official Information and Meetings Act 1987 concerning the meetings of committees of regional councils, so far as they are applicable and with the necessary modifications, apply in respect of meetings of the regional land transport committees.
+(2B) A person appointed with respect to subsection [(2)(a)](#DLM435441) or [(b)](#DLM435441)—
+
+- (a) must be from the wider regional community; and
+- (b) must not be a representative of that council, any other territorial authority in that region, or the Authority.
+
+(3) The functions of each regional land transport committee are to prepare for approval by the relevant regional council the regional land transport strategy prepared under section [175](#DLM435433) for its region.
+
+(4) The provisions of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) concerning the meetings of committees of regional councils, so far as they are applicable and with the necessary modifications, apply in respect of meetings of the regional land transport committees.
 
 (5) This section does not apply to the Chatham Islands Council.
 
-1993, No. 88, s. 29i
+1993 No 88 s 29I
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was substituted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Subsection (2)(e) was substituted, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+- Subsection (2)(f) was repealed, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+- Subsections (2A) and (2B) were inserted, as from 1 July 2005, by section [7](../2004/96-land-transport-amendment-act-2004.md#DLM321271) Land Transport Amendment Act 2004 (2004 No 96).
+- Subsection (3) was amended, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118) by omitting the words “and the regional programme prepared under section 42F of the Transit New Zealand Act 1989”. *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Subsection (4) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “Local Government Act 2002” for the words “Local Government Act 1974”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
 
 <a id="DLM435448"></a>
 
-#### 179 Duty to consult in respect of regional land transport strategy
+#### 179 Consultation requirements for preparation of regional land transport strategies
 
-(1) Before finalising a regional land transport strategy, the relevant regional council must consult each of the following:
+(1) When preparing a regional land transport strategy, a regional council must consult—
 
-- (a) The Authority:
-- (b) The Board:
-- (c) Transit New Zealand:
-- (d) The Commissioner:
-- (e) The territorial authorities in the region (if any):
-- (f) The adjoining regional councils and territorial authorities:
-- (g) Commercial road users:
-- (h) Private road users:
-- (i) Railway operators:
-- (j) Public transport users:
-- (k) The public in the region or district:
-- (l) Representatives of cycle users and pedestrians:
-- (m) Passenger service operators.
+- (a) *\[Repealed\]*
+- (b) Transit; and
+- (c) the Authority; and
+- (d) the Commissioner; and
+- (e) the territorial authorities in the region; and
+- (f) the adjoining regional councils and territorial authorities; and
+- (g) the Historic Places Trust of New Zealand; and
+- (h) land transport users and providers; and
+- (i) the public in the region; and
+- (j) the district health boards in the region; and
+- (k) every affected approved public organisation in the region; and
+- (l) affected communities; and
+- (m) Maori of the region; and
+- (n) the Accident Compensation Corporation.
 
-(2) Every regional council that is preparing a regional land transport strategy may require from any territorial authority within its region such information as the council considers it requires in order to properly perform its functions under this Act in relation to that strategy; and the territorial authority must promptly comply with that requirement.
+(2) In carrying out the consultation required by subsection [(1)](#DLM435448), a regional council must use the special consultative procedure under section [83](../2002/84-local-government-act-2002.md#DLM172328) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-1993, No. 88, s. 29j
+(3) Section [83](../2002/84-local-government-act-2002.md#DLM172328) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) applies for the purposes of this section with the necessary modifications.
+
+(4) A regional council need not consult any organisation or person referred to in subsection [(1)](#DLM435448) about any matter if it has already consulted that organisation or person about the matter in the course of preparing its current long-term council community plan in accordance with the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+
+(5) A regional council that is preparing a regional land transport strategy may require from any territorial authority within its region such information as the council considers it requires in order to properly perform its functions under this Act in relation to that strategy, and the territorial authority must promptly comply with that requirement.
+
+<details><summary>Amendment history</summary>
+
+- Section 179 was substituted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Subsection (1)(a) was repealed, as from 1 December 2004, by section [11(1)(c)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
 
 <a id="DLM435451"></a>
 
@@ -3761,25 +5831,26 @@ The Minister may amend or revoke a national land transport strategy by following
 
 (3) Every regional council has and may exercise all such powers as are necessary or reasonably expedient to enable it to perform its duties under this section, and such powers and duties are in addition to, and not in substitution for, powers and duties conferred on regional councils by any other Act.
 
-(4) Where a regional council invites tenders under subsection (2), any other regional council or territorial authority may submit a tender and, if successful, enter into an agreement under that subsection.
+(4) Where a regional council invites tenders under subsection [(2)](#DLM435451), any other regional council or territorial authority may submit a tender and, if successful, enter into an agreement under that subsection.
 
-1993, No. 88, s. 29k
+1993 No 88 s 29K
 
 <a id="DLM435452"></a>
 
-#### 181 Effect of regional land transport strategy
+#### 181 Effect of regional land transport strategies
 
-(1) The Authority must ensure that its actions in exercising its functions, duties, and powers are not inconsistent with any regional land transport strategy.
+(1) In exercising or performing their functions, duties, and powers, the Authority and Transit must ensure that they take into account any current regional land transport strategies.
 
-(2) The Board must ensure that its actions in exercising its functions, duties, and powers are not inconsistent with any regional land transport strategy.
+(2) The Commissioner must, except to the extent that his or her statutory functions or duties or common law obligations in any particular case otherwise require, ensure that in exercising or performing his or her functions, duties, and powers he or she takes into account any current regional land transport strategies.
 
-(3) Transit New Zealand must ensure that its actions in exercising its functions, duties, and powers are not inconsistent with any regional land transport strategy.
+(3) The Secretary must ensure that the actions of the Ministry in relation to sections [28 to 34](../2003/118-land-transport-management-act-2003.md#DLM227509) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) take into account any current regional land transport strategies.
 
-(4) The Commissioner must, except to the extent that his or her statutory functions or duties or common law obligations in any particular case otherwise require, ensure that his or her actions in exercising his or her functions, duties, and powers are not inconsistent with any regional land transport strategy that is for the time being in force.
+<details><summary>Amendment history</summary>
 
-(5) The Secretary must ensure that the actions of the Ministry are not inconsistent with any regional land transport strategy.
+- Section 181 was substituted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Subsection (1) was amended, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96) by omitting the expression “, Transfund,”. *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-1993, No. 88, s. 29l
+</details>
 
 <a id="DLM435455"></a>
 
@@ -3790,76 +5861,97 @@ The Minister may amend or revoke a national land transport strategy by following
 (2) A copy of every such report must be forwarded to—
 
 - (a) The Authority; and
-- (b) The Board; and
+- (b) *\[Repealed\]*
 - (c) Transit New Zealand; and
 - (d) The Commissioner; and
 - (e) The Secretary—
 
 within 3 months after the close of the financial year to which it relates, and be made available to the public.
 
-(3) The Authority, the Board, Transit New Zealand, the Commissioner, and the Secretary must supply to the regional council such information within its or his or her possession or control as may be requested by the regional council for the purposes of complying with its obligations under this section.
+(3) The Authority, Transit New Zealand, the Commissioner, and the Secretary must supply to the regional council such information within its or his or her possession or control as may be requested by the regional council for the purposes of complying with its obligations under this section.
 
-1993, No. 88, s. 29m
+1993 No 88 s 29M
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(b) was repealed, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+- Subsection (3) was amended, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96) by omitting the words “the Board,”. *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
 
 <a id="DLM435458"></a>
 
 #### 183 Certain territorial authorities to prepare land transport strategy
 
-(1) A territorial authority must prepare a land transport strategy for its district if the functions, duties, and powers of a regional council under the Transit New Zealand Act 1989 have been transferred to it.
+(1) A territorial authority must prepare a land transport strategy for its district if the functions, duties, and powers of a regional council under the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) and the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) have been transferred to it.
 
-(2) The provisions of sections 175 to 182, with the necessary modifications, apply to any such territorial authority as if it were a regional council.
+(2) The provisions of sections [175 to 182](#DLM435433), with the necessary modifications, apply to any such territorial authority as if it were a regional council.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118) by inserting the words “and the Land Transport Management Act 2003” after the words “the Transit New Zealand Act 1989”. *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+
+</details>
 
 <a id="DLM435460"></a>
 
-## Part 14 Land Transport Safety Authority of New Zealand
+## Part 14 Director of Land Transport
+
+<details><summary>Amendment history</summary>
+
+- This heading was substituted for the heading “Land Transport Safety Authority of New Zealand”, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
 
 <a id="DLM435462"></a>
 
 #### 184 Land Transport Safety Authority of New Zealand continued
 
-(1) The Land Transport Safety Authority of New Zealand established by section 15 of the Land Transport Act 1993 is continued.
+<details><summary>Amendment history</summary>
 
-(2) The Authority is to consist of 5 members who are New Zealand citizens or permanent residents of New Zealand.
+- Section 184 was repealed, as from 1 December 2004, by section [11(1)(d)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-(3) The members of the Authority are to be appointed by the Governor-General on the recommendation of the Minister.
+</details>
 
-(4) The Minister may recommend for appointment as members persons who the Minister considers will represent the public interest in land transport matters.
-
-(5) Before making a recommendation in respect of 2 of the members, the Minister must request, from such organisation or organisations as the Minister considers represent those who have a substantial interest in the land transport system in New Zealand, the names of persons such organisation or organisations consider proper candidates for appointment to the Authority.
-
-(6) A failure to comply with subsection (5) in respect of the appointment of a member does not affect the validity of that appointment.
-
-(7) A person may hold office as a member concurrently with any other office, except any office or appointment under the Transport Accident Investigation Commission Act 1990.
-
-(8) Neither the Director nor any other employee of the Authority may be a member of the Authority.
-
-1993, No. 88, s. 15(1)–(8)
+*\[Repealed\]*
 
 <a id="DLM435464"></a>
 
 #### 185 Authority to be Crown entity
 
-(1) The Authority is a body corporate owned by the Crown with perpetual succession, but does not need a common seal.
+<details><summary>Amendment history</summary>
 
-(2) The Authority is a Crown entity for the purposes of the Public Finance Act 1989.
+- Section 185 was repealed, as from 1 December 2004, by section [11(1)(d)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-(3) The provisions of Schedule 1 apply for the purposes of this Part.
+</details>
 
-(4) For the purposes of section 37 of the Summary Proceedings Act 1957, the Authority is a department of State.
-
-1993, No. 88, s. 15(9), (10), (11)
+*\[Repealed\]*
 
 <a id="DLM435466"></a>
 
-#### 186 Director of Land Transport Safety
+#### 186 Director of Land Transport
 
-The Authority must from time to time appoint a chief executive of the Authority, who is to be known as the Director of Land Transport Safety.
+(1) The Authority must from time to time appoint a Director of Land Transport.
 
-1993, No. 88, s. 24
+(2) The Director may, but need not, be the chief executive of the Authority.
+
+(3) The terms and conditions of employment of the Director are determined by the Authority.
+
+(4) Section [117](../2004/115-crown-entities-act-2004.md#DLM330367) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies in determining the terms and conditions of employment of the Director if he or she is also the chief executive of the Authority.
+
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 186 was substituted, as from 1 December 2004, by section [8](../2004/96-land-transport-amendment-act-2004.md#DLM321272) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+- Subsection (4) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (5) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM435470"></a>
 
-#### 187 Acting Director of Land Transport Safety
+#### 187 Acting Director
 
 (1) In the case of absence from duty of the Director (from whatever cause arising) or on the occurrence from any cause of a vacancy in that position (whether by reason of death, resignation, or otherwise) and from time to time while the absence or vacancy continues, all or any of the powers and duties of the Director or pertaining to the position may be exercised and performed by—
 
@@ -3870,173 +5962,159 @@ whether the direction has been given or the appointment has been made before the
 
 (2) No such direction or appointment, and no acts done by an employee or other person acting under any such direction or appointment, may in proceedings be questioned on the ground that the occasion for the direction or appointment had not arisen or had ceased, or on the ground that the employee or other person has not been appointed to a position to which the direction or appointment relates.
 
-1993, No. 88, s. 25
+1993 No 88 s 25
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 187 was substituted, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
 
 <a id="DLM435472"></a>
 
-#### 188 Use of words “Land Transport Safety Authority”
+#### 188 Use of words **Land Transport Safety Authority**
 
-(1) No company or other body may be incorporated or registered under a name that contains the words “Land Transport Safety Authority” or under a name that, in the opinion of the Registrar of Companies, or the appropriate registering authority within the meaning of section 2 of the Flags, Emblems, and Names Protection Act 1981, so resembles such a name as to be likely to deceive.
+<details><summary>Amendment history</summary>
 
-(2) Nothing in subsection (1) applies to the Authority or to a person who is appropriately authorised by the Authority.
+- Section 188 was repealed, as from 1 December 2004, by section [11(1)(e)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-1993, No. 88, s. 23
+</details>
+
+*\[Repealed\]*
 
 ### Role of Land Transport Safety Authority and Director
+
+<details><summary>Amendment history</summary>
+
+- This heading was repealed, as from 1 December 2004, by section [11(1)(f)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
 
 <a id="DLM435476"></a>
 
 #### 189 Principal objective of Authority
 
-(1) The Authority’s principal objective is to undertake activities that promote safety in land transport at a reasonable cost.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of subsection (1), a cost is a reasonable cost if the value of the cost to the nation is exceeded by the value of the resulting benefit to the nation.
+- Section 189 was repealed, as from 1 December 2004, by section [11(1)(f)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-1993, No. 88, s. 16
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM435478"></a>
 
 #### 190 Functions of Authority
 
-(1) In carrying out its principal objective, the Authority has the following functions:
+<details><summary>Amendment history</summary>
 
-- (a) To establish safety standards concerning entry into, and operation in, the land transport system:
-- (b) To monitor adherence to safety standards within the land transport system:
-- (c) To ensure regular reviews of the land transport system to promote the improvement and development of its safety:
-- (d) To investigate and review land transport accidents and incidents in its capacity as the responsible safety authority, subject to any limitations set out in the Transport Accident Investigation Commission Act 1990:
-- (e) To maintain and preserve records and documents concerning activities within the land transport system, and in particular to maintain the Land Transport Register:
-- (f) To provide to the Minister such information and advice as the Minister may from time to time require:
-- (g) To promote safety in the land transport system by providing safety information and advice, and fostering safety information education programmes:
-- (h) To carry out its functions in relation to the safety (administration) programme under the Transit New Zealand Act 1989.
+- Subsection (1)(h) was amended, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118) by substituting the words “Land Transport Management Act 2003” for the words “Transit New Zealand Act 1989”. *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Sections 190 to 195 were repealed, as from 1 December 2004, by section [11(1)(g)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-(2) The Authority must carry out such other land transport functions, and such land transport duties, as the Minister may from time to time prescribe by notice in the *Gazette*.
+</details>
 
-1993, No. 88, s. 17
+*\[Repealed\]*
 
 <a id="DLM435481"></a>
 
 #### 191 Authority to comply with policy directions
 
-(1) In the exercise of its functions and powers under this Act, the Authority must have regard to the policy of the Government in relation to land transport, and must comply with any directions concerning that policy given to it in writing signed by the Minister.
+<details><summary>Amendment history</summary>
 
-(2) As soon as practicable after any such direction is given, the Minister must publish in the *Gazette* and present to the House of Representatives a copy of that direction.
+- Sections 190 to 195 were repealed, as from 1 December 2004, by section [11(1)(g)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-(3) The Minister may not give any direction under subsection (1) which requires the Authority to do, or refrain from doing, a particular act, or bring about a particular result, in respect of a particular person or persons.
+</details>
 
-1993, No. 88, s. 18
+*\[Repealed\]*
 
 <a id="DLM435483"></a>
 
 #### 192 Performance agreement
 
-(1) Not later than 1 month before the start of each financial year, the Authority must give to the Minister a draft performance agreement setting out for that year—
+<details><summary>Amendment history</summary>
 
-- (a) The proposed statement of objectives for that year prepared by the Authority under section 41D(1)(h) of the Public Finance Act 1989; and
-- (b) The methods (including financial and non-financial performance measures) by which the Authority intends to assess the extent to which it in fact meets those objectives during that year; and
-- (c) How the Authority intends to report on the extent to which it met or is meeting those objectives for that year and the dates by which interim reports, if any, will be given to the Minister; and
-- (d) Any new borrowings or financial leases, or similar liabilities the Authority intends to incur during that year; and
-- (e) Financial forecasts for the 2 years following the year to which the performance agreement relates.
+- Sections 190 to 195 were repealed, as from 1 December 2004, by section [11(1)(g)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-(2) Every draft performance agreement must be accompanied by a statement of the Authority’s best estimate of—
+</details>
 
-- (a) Both—
-  - (i) The various impacts the outputs described in the statement of objectives will have for; and
-  - (ii) The consequences of those outputs for,—
-
-  a safe land transport system in New Zealand during the year to which the draft performance agreement relates; and
-
-- (b) The impacts of those outputs on, and consequences of those outputs for, a safe land transport system in New Zealand for later years.
-
-(3) After receiving a draft performance agreement from the Authority under subsection (1) or an amended version of it under subsection (5) (whether for the first time or a later time), the Minister must—
-
-- (a) Approve it; or
-- (b) Refuse to approve it and return it to the Authority with directions that the Authority amend it.
-
-(4) No provision specifying any liabilities the Authority intends to incur may be included in a performance agreement under this section without the concurrence of the Minister of Finance.
-
-(5) If a draft performance agreement is returned to the Authority under subsection (3)(b), the Authority must amend it according to the directions given by the Minister and return it to the Minister.
-
-(6) The draft performance agreement approved for any year by the Minister under subsection (3)(a) constitutes the performance agreement between the Minister and the Authority for that year.
-
-1993, No. 88, s. 21(1)–(6)
+*\[Repealed\]*
 
 <a id="DLM435485"></a>
 
 #### 193 Minister may determine content of agreement or amendment
 
-(1) If the Authority fails to comply with section 192(1), the draft performance agreement must be prepared by the Minister and that agreement constitutes the performance agreement between the Minister and the Authority for that year.
+<details><summary>Amendment history</summary>
 
-(2) If the Authority fails within a reasonable time to comply to the satisfaction of the Minister with section 192(5), the Minister must determine the amendment and approve the agreement so amended.
+- Sections 190 to 195 were repealed, as from 1 December 2004, by section [11(1)(g)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-1993, No. 88, s. 21(7), (8)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM435487"></a>
 
 #### 194 Amendment of agreement
 
-(1) At any time during a financial year, the Minister and the Authority may in writing agree to amend the performance agreement for that year.
+<details><summary>Amendment history</summary>
 
-(2) At any time during a financial year, the Minister may direct the Authority to amend a provision of the performance agreement in respect of that year, and the Authority must amend the performance agreement according to the directions given by the Minister.
+- Sections 190 to 195 were repealed, as from 1 December 2004, by section [11(1)(g)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-1993, No. 88, s. 21(9), (10)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM435489"></a>
 
 #### 195 Service charter
 
-(1) The Authority must prepare and make available to the public a service charter, and the charter must include—
+<details><summary>Amendment history</summary>
 
-- (a) A statement by the Authority of the standards of service which the public can expect to apply to the carrying out of the functions of the Authority and the Director under this Act, and the regulations and the rules; and
-- (b) Details of the procedures to be followed under the service charter by a person who alleges that the standards were not met; and
-- (c) Details of the remedies that are available under the service charter to the person affected, where it is established by that person, to the satisfaction of the Authority, that the standards were not met; and
-- (d) Provision for the appointment by the Authority of an appropriate independent person to assist in the resolution of disputes arising in respect of alleged failures to meet the standards of service specified in the service charter.
+- Sections 190 to 195 were repealed, as from 1 December 2004, by section [11(1)(g)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-(2) The service charter may make provision for a person to be appointed as a deputy to the person appointed under the provision referred to in subsection (1)(d), and for the functions, duties, and powers of the deputy.
+</details>
 
-(3) The Authority, the Director, an employee or agent of the Authority, and an agent of the Director have a public duty to observe the provisions of the service charter.
+*\[Repealed\]*
 
-(4) If the Authority fails to comply with subsection (1), the Minister must prepare the service charter and must make it available to the public.
+### Powers and additional functions of Authority and Director
 
-(5) The Authority (in any case) and the Minister (if the Minister has prepared it) may from time to time, in writing, amend the service charter, and must make such amendments available to the public.
+<details><summary>Amendment history</summary>
 
-(6) The Authority may not amend the service charter under subsection (5) if the service charter is prepared by the Minister under subsection (4).
+- This heading was repealed, as from 1 December 2004, by section [11(1)(h)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-(7) Nothing in the service charter limits or restricts any right to make a complaint or to bring proceedings under any Act or rule of law.
-
-1993, No. 88, s. 22
-
-### Powers and Additional Functions of Authority and Director
+</details>
 
 <a id="DLM435493"></a>
 
 #### 196 Authority to have powers of natural person
 
-(1) Except as provided in this Act, the Authority has—
+<details><summary>Amendment history</summary>
 
-- (a) The rights, powers, and privileges of a natural person; and
-- (b) The power to do any thing it is authorised to do by or under—
-  - (i) This Act; or
-  - (ii) Any other enactment; or
-  - (iii) Any rule of law.
+- Section 196 was repealed, as from 1 December 2004, by section [11(1)(h)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-(2) The Authority may exercise its rights, powers, or privileges only for the purpose of performing its functions.
+</details>
 
-1993, No. 88, s. 19
+*\[Repealed\]*
 
 <a id="DLM435495"></a>
 
 #### 197 Functions and powers of Director
 
-(1) The Director has such functions and powers as may be conferred or imposed on the Director by or under this Act or any other Act, and such functions and powers as may be delegated to the Director by the Authority under section 203.
+(1) The Director has such functions and powers as may be conferred or imposed on the Director by or under this Act or any other Act, and such functions and powers as may be delegated to the Director by the Authority under section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(2) Without limiting subsection (1),—
+(2) Without limiting subsection [(1)](#DLM435495),—
 
 - (a) The Director must take such action as may be appropriate in the public interest to enforce the provisions of this Act and of any other enactment conferring functions or duties on the Director:
 - (b) The Director must exercise control over entry into the land transport system through the issuing of land transport documents under this Act or any other enactment.
+- (c) the Director must monitor adherence, within the land transport system, to any regulatory requirements relating to—
+  - (i) safety and security, including (but not limited to) personal security:
+  - (ii) access and mobility:
+  - (iii) public health:
+  - (iv) environmental sustainability:
+  - (v) any other matter.
 
-(3) Without limiting subsection (1), the Director, and any person approved for the purpose by the Director, may—
+(3) Without limiting subsection [(1)](#DLM435495), the Director, and any person approved for the purpose by the Director, may—
 
-- (a) Issue, endorse, alter, replace, renew, suspend, or revoke any land transport document in accordance with the applicable enactment (if any):
+- (a) Issue, endorse, alter, replace, renew, suspend, or revoke any land transport document in accordance with the applicable enactment:
 - (b) Administer any fit and proper person test established by any enactment for the purposes of any class of land transport document, applicant, or holder.
 
 (4) In performing or exercising any functions or powers in relation to—
@@ -4047,7 +6125,19 @@ whether the direction has been given or the appointment has been made before the
 
 in respect of a particular case, the Director must act independently and is not responsible to the Minister or the Authority for the performance or exercise of such functions or powers.
 
-1993, No. 88, s. 24
+(5) In this section, **land transport document** includes a rail document as defined in section [4(1)](../2005/37-railways-act-2005.md#DLM341575) of the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567).
+
+1993 No 88 s 24
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96) by omitting the words “under section 203”. *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+- Subsection (1) was amended, as from 16 January 2006, by section [81(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352977) Land Transport Amendment Act 2005 (2005 No 77) by adding the words “under section 73 of the Crown Entities Act 2004”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (2)(c) was inserted, as from 1 December 2004, by section [9](../2004/96-land-transport-amendment-act-2004.md#DLM321274) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+- Subsection (3)(a) was amended, as from 16 January 2006, by section [81(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352977) Land Transport Amendment Act 2005 (2005 No 77) by omitting the words “(if any)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (5) was inserted, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM435602"></a>
 
@@ -4065,13 +6155,13 @@ in respect of a particular case, the Director must act independently and is not 
 
 #### 199 Authority to maintain register of driver licences
 
-(1) The Authority must continue and maintain the national register of all driver licences that was established under section 45 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+(1) The Authority must continue and maintain the national register of all driver licences that was established under section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md).
 
 (2) The national register must show for each driver licence the following information:
 
-- (a) The holder’s full name, address, date of birth, place of birth (if known to the Director), and signature:
+- (a) The holder's full name, address, date of birth, place of birth (if known to the Director), and signature:
 - (b) The number of the licence:
-- (c) The date of issue of the licence:
+- (c) the original date of issue of the licence and the date of issue of the current licence:
 - (d) The date of expiry of the licence:
 - (e) The class or classes of vehicles to which the licence applies:
 - (f) Endorsements applying to the licence:
@@ -4080,8 +6170,8 @@ in respect of a particular case, the Director must act independently and is not 
 - (i) Information about any court order under this Act or any former enactment authorising the issue of a limited licence to the holder (if the holder has been disqualified from holding or obtaining a driver licence):
 - (j) Information about any order removing a disqualification imposed on the holder under this Act or any former enactment:
 - (k) Information about any suspension of any licence held by the holder or any disqualification from holding or obtaining a licence imposed on the holder under this Act or any former enactment:
-- (l) Information about any revocation or suspension of a driver licence entitling the holder to drive a transport service vehicle, or a prohibition placed on the holder from driving any such vehicle, under section 17 of the Transport Services Licensing Act 1989:
-- (m) Information about any order of disqualification made against the holder under section 83 of the Criminal Justice Act 1985:
+- (l) Information about any revocation or suspension of a driver licence entitling the holder to drive a transport service vehicle, or a prohibition placed on the holder from driving any such vehicle, under section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md):
+- (m) Information about any order of disqualification made against the holder under section [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) or section [124](../2002/9-sentencing-act-2002.md#DLM136832) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341):
 - (n) Information about any revocation or suspension under this Act or any former enactment of any driver licence held by the holder:
 - (o) Photographic images of the holder taken for the purposes of this Act:
 - (p) Information about demerit points recorded under this Act or any other enactment against the holder for any offence:
@@ -4089,68 +6179,102 @@ in respect of a particular case, the Director must act independently and is not 
 
 (3) The national register must also show information identifying whether a person is specifically forbidden to drive a motor vehicle or is disqualified from holding or obtaining a driver licence.
 
-(4) A person who applies to the Director, pays the prescribed fee (if any), and obtains the consent of the holder of the driver licence concerned, is entitled to information about that driver licence that is referred to in subsection (2)(b).
+(4) A person who applies to the Director, pays the prescribed fee (if any), and obtains the consent of the holder of the driver licence concerned, is entitled to information about that driver licence that is referred to in subsection [(2)(b)](#DLM435603).
 
-(5) A registered medical practitioner is entitled (without payment of a fee) to information about any driver licence holder referred to in subsection (2)(q).
+(5) A medical practitioner is entitled (without payment of a fee) to information about any driver licence holder referred to in subsection [(2)(q)](#DLM435603).
 
 (6) A person who applies to the Director and pays the prescribed fee (if any) is entitled to the following information stored in the national register in respect of a person named in the application:
 
-- (a) Any information specified in paragraph (d) or paragraph (e) of subsection (2):
-- (b) Any information specified in paragraphs (f) to (n) of subsection (2) that is current at the date of the certificate.
+- (a) Any information specified in paragraph [(d)](#DLM435603) or paragraph [(e)](#DLM435603) of subsection (2):
+- (b) Any information specified in paragraphs [(f) to (n)](#DLM435603) of subsection (2) that is current at the date of the application.
 
-(7) An application under any of subsections (3) to (6)—
+(7) An application under any of subsections [(4) to (6)](#DLM435603)—
 
 - (a) May be made in writing or electronically or orally; and
 - (b) Must describe the person named with sufficient particularity to enable the Director to identify the person and the licences concerned.
 
-(8) Information requested under any of subsections (3) to (5) may be given in writing or electronically or orally.
+(8) Information requested under any of subsections [(4) to (6)](#DLM435603) may be given in writing or electronically or orally.
 
-1986, No. 6, s. 45
+1986 No 6 s [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(c) was substituted, as from 16 January 2006, by section [82(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352978) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (2)(m) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9) by inserting the words “or section 124 of the Sentencing Act 2002” after the words “Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Subsection (5) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (6)(b) was amended, as from 16 January 2006, by section [82(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352978) Land Transport Amendment Act 2005 (2005 No 77) by substituting the word “application” for the word “certificate”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (7) was amended, as from 16 January 2006, by section [82(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352978) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “(4)” for the expression “(3)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (8) was amended, as from 16 January 2006, by section [82(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352978) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “(4) to (6)” for the words “(3) to (5)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+<a id="DLM435610"></a>
+
+#### 199A Register of transport service licences
+
+*\[Not-in-force\]*
 
 <a id="DLM435611"></a>
 
 #### 200 Restrictions on access to photographic images of driver licence holders
 
-(1) Except as provided in subsection (2), no person, other than a person acting in the course of the person’s official duties as an employee of the Authority, may access any photographic image stored under section 28(5).
+(1) Except as provided in this section, no person, other than a person acting in the course of the person's official duties as an employee of the Authority, may access any photographic image stored under section [28(5)](#DLM434559).
 
-(2) A member of the Police may, for the purpose of enforcing any enactment referred to in section 113(1), access any photographic image stored under section 28(5) on production to the Director of—
+(2) A member of the Police may, for the purpose of enforcing any enactment referred to in section [113(1)](#DLM435099), access any photographic image stored under section [28(5)](#DLM434559) on production to the Director of—
 
 - (a) Written consent to such access given by the individual to whom the image relates; or
-- (b) An appropriate warrant issued under section 198 of the Summary Proceedings Act 1957.
+- (b) An appropriate warrant issued under section [198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
-(3) A person who has lawful access to a photographic image stored under section 28(5) may use that image only in the course, and for the purposes, of the person’s official duties.
+(2A) A person who is the next of kin of a deceased individual to whom a photographic image stored under section [28(5)](#DLM434559) relates may access the photographic image—
 
-### Use of Outside Agencies in Performance of Functions
+- (a) on production to the Director of—
+  - (i) a death certificate (within the meaning of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)) relating to the death of the individual; or
+  - (ii) the grant of probate of the will of the individual or of letters of administration to the individual's estate; and
+- (b) only if the person who is seeking access to the photographic image satisfies the Director that the person is the individual's next of kin.
+
+(3) A person who has lawful access to a photographic image stored under section [28(5)](#DLM434559) may use that image only in the course, and for the purposes, of the person's official duties.
+
+(4) For the purposes of this section, **next of kin** includes a spouse, a civil union partner, and a de facto partner.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 16 January 2006, by section [84(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352981) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “this section” for the expression “subsection (2)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (2A) was inserted, as from 16 January 2006, by section [84(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352981) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Subsection (4) was inserted, as from 16 January 2006, by section [84(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352981) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
+
+### Use of outside agencies in performance of functions
+
+<details><summary>Amendment history</summary>
+
+- This heading was repealed, as from 1 December 2004, by section [11(1)(i)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
 
 <a id="DLM435618"></a>
 
 #### 201 Authority to consider delegating or contracting out of functions and powers
 
-In the course of performing its functions and powers, the Authority must consider whether it could most efficiently and effectively perform those functions and powers by means of its own operations or by delegating or contracting out those operations to appropriate persons selected after an appropriate competitive process.
+<details><summary>Amendment history</summary>
 
-1993, No. 88, s. 20
+- Section 201 was repealed, as from 1 December 2004, by section [11(1)(i)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM435620"></a>
 
 #### 202 Authority may arrange for services to be provided by outside agencies
 
-(1) The Authority may perform its functions or powers—
+<details><summary>Amendment history</summary>
 
-- (a) By acting through employees of the Authority; or
-- (b) By entering into an arrangement or contract with any other agency or instrument of the Crown or with any corporation sole or body of persons (whether corporate or unincorporate) or individual.
+- Sections 202 and 203 were repealed, as from 1 December 2004, by section [11(1)(j)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-(2) Before deciding to enter into an arrangement or contract under subsection (1)(b), the Authority must take into account—
+</details>
 
-- (a) Whether the function or power might be more efficiently provided by any other agency or instrument of the Crown or by any corporation sole or body of person (whether corporate or unincorporate) or individual; and
-- (b) Whether entering into such an arrangement or contract will limit the ability of the Authority to adequately meet its statutory obligations.
-
-(3) In deciding to enter into an arrangement or contract under subsection (1)(b), the Authority must give due consideration to the advantages and disadvantages of the different options set out in subsection (1)(b).
-
-(4) No arrangement or contract under subsection (1)(b) may provide for any person who is not a member or employee of the Authority to carry out any of the Authority’s functions or powers concerning the enforcement of offences against this Act.
-
-(5) Nothing in this section relieves the Authority of the obligation to perform or ensure the performance of any function or power imposed on the Authority.
-
-1996, No. 88, s. 294
+*\[Repealed\]*
 
 ### Delegations
 
@@ -4158,51 +6282,62 @@ In the course of performing its functions and powers, the Authority must conside
 
 #### 203 Authority may delegate functions or powers to employees
 
-The Authority may from time to time, either generally or particularly, delegate to the Director or any other employee of the Authority any of its functions and powers.
+<details><summary>Amendment history</summary>
 
-1993, No. 88, s. 27
+- Sections 202 and 203 were repealed, as from 1 December 2004, by section [11(1)(j)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM435625"></a>
 
 #### 204 Director may delegate functions or powers to employees of Authority
 
-(1) The Director may from time to time, either generally or particularly, delegate to an employee of the Authority any of the Director’s functions and powers, including functions or powers delegated to the Director under this Act or any other Act.
+(1) The Director may from time to time, either generally or particularly, delegate to an employee of the Authority any of the Director's functions and powers, including functions or powers delegated to the Director under this Act or any other Act.
 
 (2) No delegation under this section may include the power to delegate under this section.
 
-1993, No. 88, s. 28
+1993 No 88 s 28
 
 <a id="DLM435626"></a>
 
-#### 205 Authority and Director may delegate functions or powers to persons outside Authority
+#### 205 Director may delegate functions or powers to persons outside Authority
 
-(1) The Authority may from time to time, either generally or particularly, delegate to any person who is not an employee of the Authority all or any of the Authority’s functions and powers.
+(1) *\[Repealed\]*
 
-(2) The Director may from time to time, either generally or particularly, delegate to a person who is not an employee of the Authority any of the Director’s functions and powers.
+(2) The Director may from time to time, either generally or particularly, delegate to a person who is not an employee of the Authority any of the Director's functions and powers.
 
 (3) A person who exercises a function or power under a delegation made under this section may charge the person in respect of whom the function or power is exercised a reasonable fee in respect of the exercise of that function or power.
 
 (4) The Director may not delegate under this section the power to amend or revoke land transport documents.
 
-1993, No. 88, s. 29
+1993 No 88 s 29
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 205 was amended, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96) by omitting the words “Authority and”. *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+- Subsection (1) was repealed, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) [Land Transport Amendment Act 2004](../2004/96-land-transport-amendment-act-2004.md#DLM321253) (2004 No 96) for the transitional provisions.
+
+</details>
 
 <a id="DLM435629"></a>
 
-#### 206 General provisions concerning delegations
+#### 206 General provisions concerning delegations under sections [204](#DLM435625) and [205](#DLM435626)
 
-(1) A delegation under section 203 or section 204 or section 205 must be in writing.
+(1) A delegation under section [204](#DLM435625) or section [205](#DLM435626) must be in writing.
 
-(2) No delegation may be made under section 205 without the written consent of the Minister.
+(2) No delegation may be made under section [205](#DLM435626) without the written consent of the Minister.
 
-(3) The person to whom authority is delegated may (with the prior written approval of the Minister in the case of a delegation under section 205 and in other cases with the prior written approval of the original power holder) delegate to another person such of those functions or powers as are so approved.
+(3) The person to whom authority is delegated may (with the prior written approval of the Minister in the case of a delegation under section [205](#DLM435626) and in other cases with the prior written approval of the Director) delegate to another person such of those functions or powers as are so approved.
 
-(4) Subject to any general or special directions given or conditions imposed by the original power holder (the Authority or the Director, as the case may be), a person may exercise any functions or powers delegated in the same manner and with the same effect as if they had been conferred or imposed on that person directly by this Act and not by delegation.
+(4) Subject to any general or special directions given or conditions imposed by the Director, a person may exercise any functions or powers delegated in the same manner and with the same effect as if they had been conferred or imposed on that person directly by this Act and not by delegation.
 
 (5) A delegation may be made to a specified person or persons of a specified class or to the holder or holders for the time being of a specified office or specified class of office.
 
 (6) A delegation must be given for a specified period but in any event is revocable at will.
 
-(7) A delegation does not affect or prevent the performance or exercise of any function or power by the original power holder nor does the delegation affect the responsibility of that power holder, as the case may be, for the actions of a person acting under the delegation.
+(7) A delegation does not affect or prevent the performance or exercise of any function or power by the Director, nor does the delegation affect the responsibility of the Director for the actions of a person acting under the delegation.
 
 (8) A person purporting to act under a delegation is, in the absence of proof to the contrary, to be presumed to be acting in accordance with the terms of the delegation.
 
@@ -4210,13 +6345,23 @@ The Authority may from time to time, either generally or particularly, delegate 
 
 (10) A person purporting to act under a delegation must, when reasonably requested to do so, produce evidence of his or her authority to so act.
 
-1993, No. 88, s. 27(2)–(11)
+1993 No 88 s 27(2) to (11)
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 206 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “under sections 204 and 205”.
+- Subsection (1) was amended, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96) by omitting the words “section 203 or”. *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+- Subsection (3) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the word “Director” for the words “original power holder”.
+- Subsection (4) was amended, as from 1 December 2004, by section [10](../2004/96-land-transport-amendment-act-2004.md#DLM321275) Land Transport Amendment Act 2004 (2004 No 96) by substituting the words “the Director” for the words “the original power holder (the Authority or the Director, as the case may be)”. *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
+- Subsection (7) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “Director, nor does the delegation affect the responsibility of the Director” for the words “original power holder nor does the delegation affect the responsibility of that power holder, as the case may be,”.
+
+</details>
 
 <a id="DLM435635"></a>
 
-#### 207 Delegation of Minister’s functions or powers to Authority
+#### 207 Delegation of Minister's functions or powers to Authority
 
-(1) The Minister may from time to time, either generally or particularly, delegate to the Authority all or any of the Minister’s functions and powers under this Act or under any other enactment affecting land transport.
+(1) The Minister may from time to time, either generally or particularly, delegate to the Authority all or any of the Minister's functions and powers under this Act or under any other enactment affecting land transport.
 
 (2) A delegation under this section must be in writing.
 
@@ -4224,7 +6369,7 @@ The Authority may from time to time, either generally or particularly, delegate 
 
 (4) The power of the Minister to delegate under this section—
 
-- (a) Is subject to section 160(8) and to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister’s functions or powers; but
+- (a) Is subject to section [160(8)](#DLM435194) and to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister's functions or powers; but
 - (b) Does not limit a power of delegation conferred on the Minister by any other Act.
 
 (5) Subject to any general or special directions given or conditions imposed by the Minister, the Authority may exercise any functions or powers so delegated to the Authority in the same manner and with the same effect as if they had been conferred on the Authority directly by this section and not by delegation.
@@ -4233,11 +6378,11 @@ The Authority may from time to time, either generally or particularly, delegate 
 
 (7) A delegation under this section does not affect or prevent the performance or exercise of any function or power by the Minister, nor does the delegation affect the responsibility of the appropriate Minister for the actions of a person acting under the delegation.
 
-1993, No. 88, s. 26
+1993 No 88 s 26
 
 <a id="DLM435636"></a>
 
-## Part 15 Miscellaneous Provisions
+## Part 15 Miscellaneous provisions
 
 <a id="DLM435637"></a>
 
@@ -4245,14 +6390,14 @@ The Authority may from time to time, either generally or particularly, delegate 
 
 (1) The Commissioner may, by warrant, appoint a person who is not a sworn member of the Police to be—
 
-- (a) An enforcement officer for the purposes of this Act; or
+- (a) An enforcement officer for the purposes of this Act or Part [2](../2003/118-land-transport-management-act-2003.md#DLM227127) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); or
 - (b) A dangerous goods enforcement officer.
 
 (2) The Commissioner may, by warrant, appoint any sworn member of the Police to be a dangerous goods enforcement officer.
 
 (3) The Director may, by warrant, appoint an employee of the Authority to be—
 
-- (a) An enforcement officer for the purposes of any of sections 115, 124, 138, and 139; or
+- (a) An enforcement officer for the purposes of any of sections [115](#DLM435107), [124](#DLM435124), [138](#DLM435154), and [139](#DLM435155); or
 - (b) A dangerous goods enforcement officer.
 
 (4) Only persons who, in the opinion of the Commissioner or the Director (as the case may be), are qualified by knowledge or experience to undertake enforcement of the functions specified in the warrant of appointment may be appointed under this section.
@@ -4263,34 +6408,50 @@ The Authority may from time to time, either generally or particularly, delegate 
 
 (7) The Commissioner or the Director (as the case may be) may at any time revoke an appointment made by him or her under this section.
 
-1962, No. 135, ss. 6, 70k
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) ss [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [70K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was amended, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118) by inserting the words “or Part 2 of the Land Transport Management Act 2003” after the words “this Act”. *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+
+</details>
 
 <a id="DLM435639"></a>
 
 #### 209 Taking of blood specimens for statistical or research purposes
 
-(1) Despite anything in any Act or rule of law, a registered medical practitioner or medical officer employed by an approved health authority—
+(1) Despite anything in any Act or rule of law, a medical practitioner or medical officer employed by an approved health authority—
 
 - (a) May, with the general or special approval of that health authority, take for statistical or research purposes, whether in the hospital at which the practitioner or officer is employed or otherwise, a blood specimen from a person who the practitioner or officer believes is in the hospital at which the practitioner or officer is employed for examination, care, or treatment as a result of an accident involving a motor vehicle:
 - (b) May, with the consent of a person from whom such a blood specimen may be taken under this subsection, take for such purposes a specimen of breath, saliva, urine, perspiration, or eye vapour from that person.
 
-(2) A blood, breath, saliva, urine, perspiration, or eye vapour specimen taken under this section must be labelled that it was taken for statistical or research purposes, and evidence as to the proportion of alcohol or of a drug found in that specimen is not admissible in any civil or criminal proceedings in any court or in proceedings before a person acting judicially (as denned in section 2 of the Evidence Act 1908).
+(2) A blood, breath, saliva, urine, perspiration, or eye vapour specimen taken under this section must be labelled that it was taken for statistical or research purposes, and evidence as to the proportion of alcohol or of a drug found in that specimen is not admissible in any civil or criminal proceedings in any court or in proceedings before a person acting judicially.
 
-(3) Subsections (5) and (6) of section 73 apply to every blood, breath, saliva, urine, perspiration, or eye vapour specimen taken under this section as if the specimen had been taken under that section.
+(3) Subsections [(5)](#DLM434836) and [(6)](#DLM434836) of section 73 apply to every blood, breath, saliva, urine, perspiration, or eye vapour specimen taken under this section as if the specimen had been taken under that section.
 
-1962, No. 135, s. 58j
+(4) For the purposes of this section, a **person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence.
+
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [58J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (2) was amended, as from 1 August 2007, by section [216](../2006/69-evidence-act-2006.md#DLM394552) Evidence Act 2006 (2006 No 69) by omitting “(as defined in section 2 of the Evidence Act 1908)”. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+- Subsection (4) was inserted, as from 1 August 2007, by section [216](../2006/69-evidence-act-2006.md#DLM394552) Evidence Act 2006 (2006 No 69). *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+
+</details>
 
 <a id="DLM435644"></a>
 
 #### 210 Service of notices
 
-(1) A notice required to be given to a person for the purposes of this Act, or a request in writing under section 118, may be given or made by causing it to be delivered to that person, or to be left at the person’s usual or last known place of residence or business or at the address specified by the person in any application or other document under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or to be posted in a letter addressed to the person at that place of residence or business or address.
+(1) A notice required to be given to a person for the purposes of this Act, or a request in writing under section [118](#DLM435112), may be given or made by causing it to be delivered to that person, or to be left at the person's usual or last known place of residence or business or at the address specified by the person in any application or other document under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), or to be posted in a letter addressed to the person at that place of residence or business or address.
 
 (2) If any such notice or request is sent to a person by post, then, unless the contrary is shown, it is to be treated as having been delivered to him or her when it would have been delivered in the ordinary course of post, and in proving the delivery it is sufficient to prove that the letter was properly addressed and posted.
 
 (3) This section does not apply to an infringement notice or a copy of the notice.
 
-1962, No. 135, s. 192
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [192](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435645"></a>
 
@@ -4298,16 +6459,22 @@ The Authority may from time to time, either generally or particularly, delegate 
 
 (1) A person may apply to the Commissioner for a copy of any traffic accident report and is, on payment of the prescribed fee (if any), entitled to obtain a copy of the report.
 
-(2) The Commissioner may delete or omit from a copy of a report required to be supplied under subsection (1) any information that may be withheld in accordance with the provisions of the Official Information Act 1982 or the Privacy Act 1993 but, if any such deletion or omission occurs,—
+(2) The Commissioner may delete or omit from a copy of a report required to be supplied under subsection [(1)](#DLM435645) any information that may be withheld in accordance with the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) but, if any such deletion or omission occurs,—
 
 - (a) The Commissioner must inform the applicant that information has been deleted or omitted from the copy of the report; and
-- (b) The provisions of the Official Information Act 1982 and the Privacy Act 1993 apply to the deletion or omission as if, following a request under that Act for the information deleted or omitted, the information had been withheld in reliance on that Act.
+- (b) The provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) apply to the deletion or omission as if, following a request under that Act for the information deleted or omitted, the information had been withheld in reliance on that Act.
 
-(3) The fee referred to in subsection (1) is, despite section 24(1) of the Official Information Act 1982 and section 35 of the Privacy Act 1993, payable by every person (including a natural person to whom the report relates) applying for a copy of a traffic accident report.
+(3) The fee referred to in subsection [(1)](#DLM435645) is, despite section [24(1)](../1982/156-official-information-act-1982.md#DLM65637) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and section [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), payable by every person (including a natural person to whom the report relates) applying for a copy of a traffic accident report.
 
-(4) In this section, “traffic accident report” means a written report prepared by an enforcement officer who is a sworn or non-sworn member of the Police that relates to an investigation of a traffic accident.
+(4) In this section, **traffic accident report** means a written report prepared by an enforcement officer who is a sworn or non-sworn member of the Police that relates to an investigation of a traffic accident.
 
-1962, No. 135, s. 199a
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [199A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<a id="DLM435647"></a>
+
+#### 211A Payment of fees
+
+*\[Not-in-force\]*
 
 <a id="DLM435648"></a>
 
@@ -4315,7 +6482,7 @@ The Authority may from time to time, either generally or particularly, delegate 
 
 The Authority must pay each Assessment Centre, from money appropriated for the purpose by Parliament, such sum as may be prescribed for the first attendance of a person ordered under this Act to attend an Assessment Centre, if that person has not previously attended an Assessment Centre following the making of the order.
 
-1962, No. 135, s. 30b(3)
+[1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [30B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM435649"></a>
 
@@ -4325,46 +6492,90 @@ The Authority must pay each Assessment Centre, from money appropriated for the p
 
 (2) The importer is liable for any fees and charges payable in respect of a motor vehicle while it is subject to the control of Customs for the purposes of this section.
 
+<a id="DLM435650"></a>
+
+#### 213A Public right of way at level crossings
+
+(1) At a level crossing, the public right of way at the crossing—
+
+- (a) ceases whenever a rail vehicle on the railway line is approaching and is within a distance of 800 m from the crossing; and
+- (b) at all other times, extends only to the right of crossing the railway line with all convenient speed, but not to stopping or remaining on it.
+
+(2) In this section, **level crossing** has the same meaning as in section [4(1)](../2005/37-railways-act-2005.md#DLM341575) of the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567).
+
+<details><summary>Amendment history</summary>
+
+- Section 213A was inserted, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+
+</details>
+
 <a id="DLM435653"></a>
 
-## Part 16 Repeals, Amendments to Other Enactments, and Transitional and Savings Provisions
+## Part 16 Repeals, amendments to other enactments, and transitional and savings provisions
 
 <a id="DLM435654"></a>
 
 #### 214 Repeals
 
-(1) The enactments specified in Parts 1 to 3 of Schedule 2 are repealed on 1 March 1999.
+(1) The enactments specified in Parts [1 to 3](#DLM435683) of Schedule 2 are repealed on 1 March 1999.
 
-(2) The enactments specified in clauses 1 to 14 of Part 4 of Schedule 2 are repealed on such date or dates as may be appointed by Order in Council under section 1(3).
+(2) The enactments specified in clauses [1 to 14](#DLM435686) of Part 4 of Schedule 2 are repealed on such date or dates as may be appointed by Order in Council under section [1(3)](#DLM433617).
 
-(3) The enactments specified in Part 5 of Schedule 2 are repealed on 1 July 2005.
+OIC
+
+[section 52A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 2 [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 2 [section 70AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 4 [section 74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 6 [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 7 [section 78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 8 [section 199B(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 10 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 11 [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 12 [Land Transport Amendment Act 1997](../1997/4-land-transport-amendment-act-1997.md#DLM407931) by clause 14
+
+(3) The enactments specified in Part [5](#DLM435690) of Schedule 2 are repealed on 1 July 2009.
+
+2009-07-01
+
+[Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) [Transport Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/135-transport-amendment-act-1990.md) [Transport Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/48-transport-amendment-act-1992.md) [Transport Amendment Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) [Transport Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/3-transport-amendment-act-1997.md) [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 22 June 2005, by section [87](../2005/77-land-transport-amendment-act-2005.md#DLM352987) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “2009” for the expression “2005”.
+
+</details>
 
 <a id="DLM435656"></a>
 
 #### 215 Amendments to other enactments
 
-(1) The enactments specified in Schedule 3 are amended in the manner indicated in that schedule.
+(1) The enactments specified in Schedule [3](#DLM435692) are amended in the manner indicated in that schedule.
 
-(2) The Transport Act 1962 is amended by repealing Parts I, II, V, VII, VIII, IX, and X of the Second Schedule, and substituting the Parts set out in Schedule 4.
+(2) The [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) is amended by repealing Parts [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of Schedule 2, and substituting the Parts set out in Schedule [4](#DLM435943).
 
 <a id="DLM435657"></a>
 
 #### 216 Transitional regulations
 
-Without limiting the powers conferred by section 167, the Governor-General may from time to time, by Order in Council, make regulations—
+Without limiting the powers conferred by section [167](#DLM435407), the Governor-General may from time to time, by Order in Council, make regulations—
 
 - (a) Prescribing transitional and savings provisions concerning the coming into force of this Act, which may be in addition to or in place of the transitional and savings provisions of this Part:
-- (b) To facilitate the bringing into force of any rules under this Act; and to remove any inconsistency between regulations or orders made under the Transport Act 1962 or Part II of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+- (b) To facilitate the bringing into force of any rules under this Act; and to remove any inconsistency between regulations or orders made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md):
 - (c) Providing that subject to such conditions as may be specified in the regulations, during a specified transitional period,—
   - (i) Specified provisions of this Act (including definitions) do not apply:
   - (ii) Specified terms have the meanings given to them by the regulations:
   - (iii) Specified provisions repealed or amended or revoked by this Act are to continue to apply.
+- (d) prescribing matters that would otherwise be covered by rules made under section [158](#DLM435188).
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (d) was inserted, as from 22 June 2005, by section [88](../2005/77-land-transport-amendment-act-2005.md#DLM352988) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435659"></a>
 
 #### 217 Expiry of section 216
 
-Section 216 expires on the close of 1 July 2005 and on the close of that date is repealed.
+Section [216](#DLM435657) expires on the close of 1 July 2009 and on the close of that date is repealed.
+
+<details><summary>Amendment history</summary>
+
+- Section 217 was amended, as from 22 June 2005, by section [89](../2005/77-land-transport-amendment-act-2005.md#DLM352989) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “2009” for the expression “2005”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435661"></a>
 
@@ -4372,141 +6583,153 @@ Section 216 expires on the close of 1 July 2005 and on the close of that date is
 
 (1) The following regulations are to be treated as regulations made under this Act:
 
-- (a) The Goods Service Vehicle (Constructional) Regulations 1936 (Reprinted S.R. 1961/94):
-- (b) The Transport (Vehicular Traffic Road Closure)Regulations 1965 (S.R. 1965/63):
-- (c) The Heavy Motor Vehicle Regulations 1974 (S.R. 1974/218):
-- (d) The Traffic Regulations 1976 (S.R. 1976/227):
-- (e) The Passenger Service Vehicle Construction Regulations 1978 (S.R. 1978/15):
-- (f) The Transport (Drivers Licensing) Regulations 1987 (S.R. 1987/205):
-- (g) The Transport (Vehicle Standards) Regulations 1990 (S.R. 1990/247):
-- (h) The Transport (Infringement Notices) Regulations 1990 (S.R. 1990/246):
-- (i) The Transport (Demerit Points) Regulations 1993 (S.R. 1993/6):
-- (j) The Land Transport (Offences) Regulations 1996 (S.R. 1996/339).
+- (a) The [Goods Service Vehicle (Constructional) Regulations 1936](../../../secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md#DLM1987) (Reprinted SR 1961/94):
+- (b) The [Transport (Vehicular Traffic Road Closure) Regulations 1965](../../../secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md#DLM21321) (SR 1965/63):
+- (c) The [Heavy Motor Vehicle Regulations 1974](../../../secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md#DLM43788) (SR 1974/218):
+- (d) The [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037) (SR 1976/227):
+- (e) The Passenger Service Vehicle Construction Regulations 1978 (SR 1978/15):
+- (f) The Transport (Drivers Licensing) Regulations 1987 (SR 1987/205):
+- (g) The Transport (Vehicle Standards) Regulations 1990 (SR 1990/247):
+- (h) The Transport (Infringement Notices) Regulations 1990 (SR 1990/246):
+- (i) The Transport (Demerit Points) Regulations 1993 (SR 1993/6)
+- (j) The Land Transport (Offences) Regulations 1996 (SR 1996/339).
 
-(2) The following notices are to be treated as notices under section 2 or section 115 (as the case may be):
+(2) The following notices are to be treated as notices under section [2](#DLM433619) or section [115](#DLM435107) (as the case may be):
 
-- (a) The Transport (Child Restraints and Seat Belts Approval) Notice 1984 (S.R. 1984/171):
-- (b) The Transport (Breath Tests) Notice (No. 2) 1989 (S.R. 1989/389):
-- (c) The Transport (Blood Test Fee) Notice 1993 (S.R. 1993/341):
-- (d) The Transport (Approved Laboratory and Analyst in Charge) Notice 1993 (S.R. 1993/375):
-- (e) The Transport (Approved Vehicle Surveillance Equipment) Notice 1994 (S.R. 1994/202):
-- (f) The Transport (Ordering a Vehicle off the Road) Notice 1995 (S.R. 1995/156):
-- (g) The Transport (Measurement of Weight) Notice 1997 (S.R. 1997/375).
+- (a) The Transport (Child Restraints and Seat Belts Approval) Notice 1984 (SR 1984/171):
+- (b) The [Transport (Breath Tests) Notice (No 2) 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/389-transport-breath-tests-notice-no-2-1989.md) (SR 1989/389):
+- (c) The Transport (Blood Test Fee) Notice 1993 (SR 1993/341):
+- (d) The Transport (Approved Laboratory and Analyst in Charge) Notice 1993 (SR 1993/375):
+- (e) The [Transport (Approved Vehicle Surveillance Equipment) Notice 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) (SR 1994/202):
+- (f) The Transport (Ordering a Vehicle off the Road) Notice 1995 (SR 1995/156):
+- (g) The [Transport (Measurement of Weight) Notice 1997](../../../secondary-legislation/pco-drafted/1997/375-transport-measurement-of-weight-notice-1997.md#DLM244863) (SR 1997/375).
 
-(3) The enactments specified in subsection (1) or subsection (2), which were made under the Transport Act 1962 or the Transport (Vehicle and Driver Registration and Licensing) Act 1986, may be amended from time to time under the corresponding empowering provision (if any) in this Act or (if there is no corresponding empowering provision in this Act) as if this section contained the relevant empowering provision (as it read immediately before the commencement of section 214).
+(3) The enactments specified in subsection [(1)](#DLM435661) or subsection [(2)](#DLM435661), which were made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), may be amended from time to time under the corresponding empowering provision (if any) in this Act or (if there is no corresponding empowering provision in this Act) as if this section contained the relevant empowering provision (as it read immediately before the commencement of section [214](#DLM435654)).
 
-(4) Every regulation prescribing or providing for the fixing of fees and charges (other than rates of road user charges), which regulation is made under the Transport Act 1962, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Transport Services Licensing Act 1989, or the Transit New Zealand Act 1989, and is in force immediately before the commencement of this section, continues to have effect and may be amended, revoked, or replaced under section 167.
+(4) Every regulation prescribing or providing for the fixing of fees and charges (other than rates of road user charges), which regulation is made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), or the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), and is in force immediately before the commencement of this section, continues to have effect and may be amended, revoked, or replaced under section [167](#DLM435407).
 
 <a id="DLM435662"></a>
 
 #### 219 Expiry of section 218
 
-Section 218 expires with close of 1 July 2005 and on the close of that date is repealed.
+Section [218](#DLM435661) expires with close of 1 July 2009 and on the close of that date is repealed.
+
+<details><summary>Amendment history</summary>
+
+- Section 219 was amended, as from 22 June 2005, by section [90](../2005/77-land-transport-amendment-act-2005.md#DLM352990) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “2009” for the expression “2005”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM435664"></a>
 
 #### 220 Rules having effect under this Act
 
-All rules made under Part II of the Land Transport Act 1993 and in force immediately before the commencement of this section, and all rules made under that Part of that Act that are expressed to come into force on or after the commencement of this section, are to be treated as rules made under this Act.
+All rules made under Part 2 of the Land Transport Act 1993 and in force immediately before the commencement of this section, and all rules made under that Part of that Act that are expressed to come into force on or after the commencement of this section, are to be treated as rules made under this Act.
 
 <a id="DLM435665"></a>
 
 #### 221 Appointments
 
-(1) The person who held office as the Director of Land Transport Safety immediately before this section comes into force is to be treated as if he or she had been appointed under section 186.
+(1) The person who held office as the Director of Land Transport Safety immediately before this section comes into force is to be treated as if he or she had been appointed under section [186](#DLM435466).
 
-(2) The warrants of traffic officers appointed under the Transport Act 1962 are revoked.
+(2) The warrants of traffic officers appointed under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) are revoked.
 
-(3) Every member of the Board of the Authority who holds office as such immediately before the commencement of section 184 is to continue in office as if appointed under that section and, subject to that section, holds office until his or her appointment would have expired under the Land Transport Act 1993 if this Act had not been passed.
+(3) Every member of the Board of the Authority who holds office as such immediately before the commencement of section [184](#DLM435462) is to continue in office as if appointed under that section and, subject to that section, holds office until his or her appointment would have expired under the Land Transport Act 1993 if this Act had not been passed.
 
-(4) Every member of a regional land transport committee who holds office as such immediately before the commencement of section 178 is to continue in office as if appointed under that section and, subject to that section, holds office until his or her appointment would have expired under the Land Transport Act 1993 if this Act had not been passed.
+(4) Every member of a regional land transport committee who holds office as such immediately before the commencement of section [178](#DLM435441) is to continue in office as if appointed under that section and, subject to that section, holds office until his or her appointment would have expired under the Land Transport Act 1993 if this Act had not been passed.
 
-(5) Every person who, immediately before the commencement of this section, held office as a hazardous substances enforcement officer under section 70K of the Transport Act 1962 is deemed to have been appointed as a dangerous goods enforcement officer under section 208.
+(5) Every person who, immediately before the commencement of this section, held office as a hazardous substances enforcement officer under section [70K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) is deemed to have been appointed as a dangerous goods enforcement officer under section [208](#DLM435637).
 
 <a id="DLM435666"></a>
 
 #### 222 Saving of certain land transport documents
 
-(1) All certificates, permits, licences, warrants of fitness, exemptions, notices, and other documents issued under the Transport Act 1962 (other than those documents to which any other provision of this Part applies) and in force immediately before the commencement of this section have effect for the purposes of this Act as if issued under this Act.
+(1) All certificates, permits, licences, warrants of fitness, exemptions, notices, and other documents issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (other than those documents to which any other provision of this Part applies) and in force immediately before the commencement of this section have effect for the purposes of this Act as if issued under this Act.
 
-(2) Exemptions granted under section 13 of the Land Transport Act 1993 have effect as if granted under section 166.
+(2) Exemptions granted under section 13 of the Land Transport Act 1993 have effect as if granted under section [166](#DLM435404).
 
 <a id="DLM435667"></a>
 
 #### 223 Transfer provisions for certain employees of Land Transport Safety Authority
 
-(1) This section applies to any person (“the transferee”) who,—
+(1) This section applies to any person (**the transferee**) who,—
 
 - (a) As an employee of the Authority, is or was engaged principally on duties relating to any 1 or more of the following matters:
-  - (i) The administration of motor vehicle registration and licensing under Part I of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or the administration of driver licensing under Part II of that Act or under this Act:
-  - (ii) The administration or enforcement of road user charges under the Road User Charges Act 1977:
-  - (iii) The administration of fuel excise duty refunds under Part V of the Transit New Zealand Act 1989:
-  - (iv) The collection of revenue under the Road User Charges Act 1977, Part I of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or Part V of the Transit New Zealand Act 1989; and
+  - (i) The administration of motor vehicle registration and licensing under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) or the administration of driver licensing under Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of that Act or under this Act:
+  - (ii) The administration or enforcement of road user charges under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) or Part [2](../2003/118-land-transport-management-act-2003.md#DLM227127) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
+  - (iii) The administration of fuel excise duty refunds under Part [5](../1989/75-transit-new-zealand-act-1989.md#DLM175479) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368):
+  - (iv) The collection of revenue under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), or Part [5](../1989/75-transit-new-zealand-act-1989.md#DLM175479) of the [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368); and
 - (b) Becomes or is offered the opportunity to become an employee or director of—
-  - (i) Any Department or other part of the State services (as defined in section 2 of the State Sector Act 1988); or
+  - (i) Any Department or other part of the State services (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)); or
   - (ii) Any company, partnership, or person—
 
-  to which the responsibility for any of the matters specified in paragraph (a) has been or is delegated, contracted, or otherwise transferred (“the employer”).
+  to which the responsibility for any of the matters specified in paragraph [(a)](#DLM435667) has been or is delegated, contracted, or otherwise transferred (**the employer**).
 
 (2) No transferee is entitled to any payment, benefit, or compensation, whether for redundancy or otherwise, by reason only of the transferee ceasing to be employed by the Authority if—
 
 - (a) The transferee has been or is offered terms and conditions of employment that are similar in overall effect to those of the transferee with the Authority; and
-- (b) The employer has agreed to treat the transferee’s service with the Authority as if it were service with the employer and as if it were continuous; and
+- (b) The employer has agreed to treat the transferee's service with the Authority as if it were service with the employer and as if it were continuous; and
 - (c) The duties of the transferee are similar in overall effect to those of the transferee with the Authority or the transferee is willing to accept alternative duties.
 
-(3) Any transferee who, immediately before the transfer, was a contributor to the Government Superannuation Fund under the Government Superannuation Fund Act 1956 is, for purposes of that Act, deemed to be employed in the Government service so long as that person continues to be employed with, or be a director of, the employer.
+(3) Any transferee who, immediately before the transfer, was a contributor to the Government Superannuation Fund under the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) is, for purposes of that Act, deemed to be employed in the Government service so long as that person continues to be employed with, or be a director of, the employer.
 
-(4) Subject to the Government Superannuation Fund Act 1956, nothing in subsection (3) entitles a transferee to become a contributor to the Government Superannuation Fund after that transferee has ceased to be a contributor.
+(4) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subsection [(3)](#DLM435667) entitles a transferee to become a contributor to the Government Superannuation Fund after that transferee has ceased to be a contributor.
 
-(5) For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with subsection (3), the term “controlling authority”, in relation to a transferee, means the employer.
+(5) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subsection [(3)](#DLM435667), the term **controlling authority**, in relation to a transferee, means the employer.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a)(ii) was amended, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118) by inserting the words “or Part 2 of the Land Transport Management Act 2003”. *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+
+</details>
 
 <a id="DLM435670"></a>
 
 #### 224 Saving of certain notices issued by enforcement officers
 
-A notice issued under subsection (2) or subsection (2A) of section 68B of the Transport Act 1962 and in force immediately before the commencement of this section has effect as if issued under section 115.
+A notice issued under subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or subsection [(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of section 68B of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and in force immediately before the commencement of this section has effect as if issued under section [115](#DLM435107).
 
 <a id="DLM435671"></a>
 
 #### 225 Savings relating to court orders, proceedings, etc
 
-(1) A proceeding, action, or investigation commenced under any provision of the Transport Act 1962 or Transport (Vehicle and Driver Registration and Licensing) Act 1986, that is pending or in progress immediately before the repeal of that provision by this Act, may be continued, completed, or enforced (as the case may require) as if that provision had not been repealed.
+(1) A proceeding, action, or investigation commenced under any provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), that is pending or in progress immediately before the repeal of that provision by this Act, may be continued, completed, or enforced (as the case may require) as if that provision had not been repealed.
 
-(2) A certificate given or evidence produced under any provision of the Transport Act 1962 or Transport (Vehicle and Driver Registration and Licensing) Act 1986 that is repealed by this Act, and given or produced before the commencement of this section for the purposes of any proceeding, action, or investigation to which subsection (1) applies, continues to be as admissible for the purposes of the proceeding, action, or investigation as it would be if this Act had not been passed.
+(2) A certificate given or evidence produced under any provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) that is repealed by this Act, and given or produced before the commencement of this section for the purposes of any proceeding, action, or investigation to which subsection [(1)](#DLM435671) applies, continues to be as admissible for the purposes of the proceeding, action, or investigation as it would be if this Act had not been passed.
 
-(3) A limited licence issued under section 38 of the Transport Act 1962 and in force immediately before the commencement of this section has effect as if issued under section 105.
+(3) A limited licence issued under section [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and in force immediately before the commencement of this section has effect as if issued under section [105](#DLM435080).
 
-(4) A court order made under any provision of the Transport Act 1962 or the Transport (Vehicle and Driver Registration and Licensing) Act 1986 that is repealed by this Act, which order is in force immediately before the repeal of that provision, has effect under the corresponding provision of this Act.
+(4) A court order made under any provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) that is repealed by this Act, which order is in force immediately before the repeal of that provision, has effect under the corresponding provision of this Act.
 
-(5) In any proceeding, action, or investigation to which subsection (1) applies, service of any document that was effected before the commencement of this section and in accordance with the Transport Act 1962 or Transport (Vehicle and Driver Registration and Licensing) Act 1986 (as the case required) is sufficient service for the purposes of the continuation, completion, and enforcement of the proceeding, action, or investigation.
+(5) In any proceeding, action, or investigation to which subsection [(1)](#DLM435671) applies, service of any document that was effected before the commencement of this section and in accordance with the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) (as the case required) is sufficient service for the purposes of the continuation, completion, and enforcement of the proceeding, action, or investigation.
 
 <a id="DLM435672"></a>
 
 #### 226 Saving of notices suspending driver licences
 
-A notice given under section 48 of the Transport Act 1962 suspending a person’s driver licence under the demerit points system and in force immediately before the commencement of this section has effect as if given under section 90 of this Act.
+A notice given under section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) suspending a person's driver licence under the demerit points system and in force immediately before the commencement of this section has effect as if given under section [90](#DLM435012) of this Act.
 
 <a id="DLM435673"></a>
 
 #### 227 Saving of demerit points
 
-The number of demerit points recorded under section 44 of the Transport Act 1962 against any person and in force immediately before the commencement of this section have effect as if recorded under section 88 of this Act.
+The number of demerit points recorded under section [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) against any person and in force immediately before the commencement of this section have effect as if recorded under section [88](#DLM435009) of this Act.
 
 <a id="DLM435674"></a>
 
 #### 228 Saving of certain applications under Transport Act 1962
 
-An application pending under any provision of the Transport Act 1962 that is repealed by this Act, which application is pending immediately before the repeal of that provision, may be determined under the corresponding provision of this Act.
+An application pending under any provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) that is repealed by this Act, which application is pending immediately before the repeal of that provision, may be determined under the corresponding provision of this Act.
 
 <a id="DLM435675"></a>
 
 #### 229 Savings relating to rules and land transport strategies
 
-(1) Any action taken by or on behalf of the Minister before the commencement of this section under section 10(1) of the Land Transport Act 1993, which action was taken in relation to any proposed rule under that Act, is deemed to have been taken by the Minister under, and for the purposes of, section 161(2) of this Act before the making of the rule.
+(1) Any action taken by or on behalf of the Minister before the commencement of this section under section 10(1) of the Land Transport Act 1993, which action was taken in relation to any proposed rule under that Act, is deemed to have been taken by the Minister under, and for the purposes of, section [161(2)](#DLM435195) of this Act before the making of the rule.
 
-(2) Any action taken by or on behalf of the Minister before the commencement of this section under section 29B of the Land Transport Act 1993, which action was taken in relation to any proposed national land transport strategy under that Act, is deemed to have been taken by the Minister under, and for the purposes of, section 171 of this Act before the making of the strategy.
+(2) Any action taken by or on behalf of the Minister before the commencement of this section under section 29B of the Land Transport Act 1993, which action was taken in relation to any proposed national land transport strategy under that Act, is deemed to have been taken by the Minister under, and for the purposes of, section [171](#DLM435425) of this Act before the making of the strategy.
 
-(3) Any national land transport strategy and regional land transport strategy in force under Part IIIA of the Land Transport Act 1993 immediately before the commencement of Part 13 of this Act has effect as if made under that Part.
+(3) Any national land transport strategy and regional land transport strategy in force under Part 3A of the Land Transport Act 1993 immediately before the commencement of Part [13](#DLM435422) of this Act has effect as if made under that Part.
 
 <a id="DLM435676"></a>
 
@@ -4514,34 +6737,34 @@ An application pending under any provision of the Transport Act 1962 that is rep
 
 (1) The notice published in the *Gazette* (1993, at page 2626) under section 17(2) of the Land Transport Act 1993, specifying additional functions of the Authority, has effect as if given under section 190(2) of this Act.
 
-(2) The Authority’s performance agreement under section 21 of the Land Transport Act 1993, as it stood immediately before the commencement of sections 192 to 194 of this Act, has effect as if approved or determined or amended under those provisions.
+(2) The Authority's performance agreement under section 21 of the Land Transport Act 1993, as it stood immediately before the commencement of sections [192 to 194](#DLM435483) of this Act, has effect as if approved or determined or amended under those provisions.
 
-(3) The Authority’s service charter under section 22 of the Land Transport Act 1993, as it stood immediately before the commencement of section 195 of this Act, has effect as if prepared and made available to the public, or amended, under section 195.
+(3) The Authority's service charter under section 22 of the Land Transport Act 1993, as it stood immediately before the commencement of section [195](#DLM435489) of this Act, has effect as if prepared and made available to the public, or amended, under section [195](#DLM435489).
 
 <a id="DLM435677"></a>
 
 #### 231 Savings relating to blood specimens taken under Transport Act 1962
 
-(1) This section applies to blood specimens taken under section 58C or section 58D of the Transport Act 1962 before the commencement of this section.
+(1) This section applies to blood specimens taken under section [58C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or section [58D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) before the commencement of this section.
 
 (2) A blood specimen to which this section applies may be analysed or the analysis of that blood specimen may be completed (as the case requires) under this Act by any approved analyst.
 
-(3) A certificate of the kind referred to in section 75(5) may, after the commencement of this section, be issued in respect of a blood specimen to which this section applies by any approved analyst.
+(3) A certificate of the kind referred to in section [75(5)](#DLM434844) may, after the commencement of this section, be issued in respect of a blood specimen to which this section applies by any approved analyst.
 
 (4) No analysis under this Act of a blood specimen to which this section applies, and no certificate issued under this Act in respect of such a blood specimen, is invalid on the ground—
 
-- (a) That the blood specimen was delivered or posted before the commencement of this section and was addressed to a Ministry analyst (within the meaning of the Transport Act 1962); or
-- (b) That the analysis was done or completed, or the certificate was issued, by an approved analyst who was not the Ministry analyst to whom the blood specimen was delivered or posted, in accordance with subsection (3) or subsection (4) of section 58F of the Transport Act 1962, before the commencement of this Act; or
-- (c) That the person who carried out or completed the analysis or issued the certificate is an approved analyst, regardless of whether or not that person was a Ministry analyst (within the meaning of the Transport Act 1962) at the time the blood specimen was taken.
+- (a) That the blood specimen was delivered or posted before the commencement of this section and was addressed to a Ministry analyst (within the meaning of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)); or
+- (b) That the analysis was done or completed, or the certificate was issued, by an approved analyst who was not the Ministry analyst to whom the blood specimen was delivered or posted, in accordance with subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or subsection [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of section 58F of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), before the commencement of this Act; or
+- (c) That the person who carried out or completed the analysis or issued the certificate is an approved analyst, regardless of whether or not that person was a Ministry analyst (within the meaning of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)) at the time the blood specimen was taken.
 
-(5) If any person makes an application under section 74 for a part of a blood specimen to which this section applies to be sent to a private analyst,—
+(5) If any person makes an application under section [74](#DLM434841) for a part of a blood specimen to which this section applies to be sent to a private analyst,—
 
-- (a) The approved analyst who for the time being has custody of the blood specimen is deemed, for the purposes of section 74(5), to be the approved analyst to whom the blood specimen had been delivered or posted in accordance with subsection (3) or subsection (4) of that section; and
-- (b) The approved analyst having such custody may give a certificate of the kind referred to in section 75(6), and no certificate so given is invalid on the ground that it was given by an approved analyst and not by a Ministry analyst (within the meaning of the Transport Act 1962).
+- (a) The approved analyst who for the time being has custody of the blood specimen is deemed, for the purposes of section [74(5)](#DLM434841), to be the approved analyst to whom the blood specimen had been delivered or posted in accordance with subsection [(3)](#DLM434841) or subsection [(4)](#DLM434841) of that section; and
+- (b) The approved analyst having such custody may give a certificate of the kind referred to in section [75(6)](#DLM434844), and no certificate so given is invalid on the ground that it was given by an approved analyst and not by a Ministry analyst (within the meaning of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)).
 
-(6) Where a certificate of the kind referred to in section 58G(1)(d) of the Transport Act 1962 has been issued for any blood specimen to which this section applies, a certificate under section 75 may, from time to time, after the commencement of this section, be issued in respect of that blood specimen by any approved analyst who has available to him or her the information that is necessary to enable that analyst to fully complete that certificate.
+(6) Where a certificate of the kind referred to in section [58G(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) has been issued for any blood specimen to which this section applies, a certificate under section [75](#DLM434844) may, from time to time, after the commencement of this section, be issued in respect of that blood specimen by any approved analyst who has available to him or her the information that is necessary to enable that analyst to fully complete that certificate.
 
-(7) Section 58G(1) of the Transport Act 1962 applies in respect of any certificate issued under the authority of subsection (6) as if the certificate had been signed, before the commencement of this Act, by a Ministry analyst (within the meaning of the Transport Act 1962).
+(7) Section [58G(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) applies in respect of any certificate issued under the authority of subsection [(6)](#DLM435677) as if the certificate had been signed, before the commencement of this Act, by a Ministry analyst (within the meaning of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)).
 
 <a id="DLM435678"></a>
 
@@ -4549,672 +6772,382 @@ An application pending under any provision of the Transport Act 1962 that is rep
 
 (1) This section applies to a blood specimen if that blood specimen—
 
-- (a) Is taken under section 72 or section 73 and posted by registered post in any package, parcel, or other container that is addressed to a Ministry analyst (within the meaning of the Transport Act 1962); and
+- (a) Is taken under section [72](#DLM434833) or section [73](#DLM434836) and posted by registered post in any package, parcel, or other container that is addressed to a Ministry analyst (within the meaning of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)); and
 - (b) Is received by an approved analyst (or person employed by an approved laboratory and approved for the purpose by an approved analyst).
 
-(2) Sections 74 and 75 apply in all respects to a blood specimen to which this section applies as if—
+(2) Sections [74](#DLM434841) and [75](#DLM434844) apply in all respects to a blood specimen to which this section applies as if—
 
 - (a) That blood specimen had been delivered to an approved analyst (or a person employed by an approved laboratory and approved for the purpose by an approved analyst) in a package properly addressed to the approved analyst; and
-- (b) That approved analyst is deemed to be the approved analyst notified under section 74(4)(b); and
-- (c) Any certificate of the kind referred to in section 75(4) that certifies that the blood specimen was sent or caused to be sent by registered post to a Ministry analyst (within the meaning of the Transport Act 1962) is deemed to certify that the specimen was sent or caused to be sent to a specified approved analyst in accordance with section 74.
-
-**SCHEDULES**
+- (b) That approved analyst is deemed to be the approved analyst notified under section [74(4)(b)](#DLM434841); and
+- (c) Any certificate of the kind referred to in section [75(4)](#DLM434844) that certifies that the blood specimen was sent or caused to be sent by registered post to a Ministry analyst (within the meaning of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)) is deemed to certify that the specimen was sent or caused to be sent to a specified approved analyst in accordance with section [74](#DLM434841).
 
 <a id="DLM435679"></a>
 
-## Schedule 1 Provisions Concerning Land Transport Safety Authority of New Zealand
+## Schedule 1 Provisions concerning Land Transport Safety Authority of New Zealand
 
 Section 185(3)
 
-<a id="LMS1218174"></a>
+<details><summary>Amendment history</summary>
 
-### *Membership*
+- Clause 33 was substituted, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+- Schedule 1 was repealed, as from 1 December 2004, by section [11(2)](../2004/96-land-transport-amendment-act-2004.md#DLM321276) Land Transport Amendment Act 2004 (2004 No 96). *See* section [12](../2004/96-land-transport-amendment-act-2004.md#DLM321277) of that Act for the transitional provisions relating to rules.
 
-- (1.) The Minister must appoint 1 of the members of the Authority as the Chairperson and another member as the Deputy Chairperson, and those appointees are to hold office until removed by the Minister.
-- (2.) If the Chairperson or Deputy Chairperson vacates office as a member or is removed by the Minister as Chairperson or Deputy Chairperson, the Minister may appoint any existing member or any new member as Chairperson or Deputy Chairperson. If the Deputy Chairperson is appointed as Chairperson, he or she must vacate office as Deputy Chairperson.
-- (3.) Every member holds office for a term not exceeding 3 years, and may from time to time be reappointed.
-- (4.) Every member, unless removed from office under clause 6, continues in office until his or her successor comes into office, even though his or her term of office may have expired.
-- (5.) A member may at any time resign from office by written notice to the Minister.
-- (6.) A member may at any time be removed from office by the Minister.
-- (7.) If a member dies or resigns or is removed from office, the vacancy must, as soon as practicable, be filled by the appointment of another member, and, if the term of the vacating member has not expired at the time of the appointment, the member appointed to fill the vacancy holds office by virtue of that appointment for the residue of the term of the vacating member. In making any appointment under this clause, the Minister must maintain on the Authority the balance of representation referred to in section 184.
-- (8.) The powers of the Authority are not affected by a vacancy in its membership.
-
-<a id="LMS1218175"></a>
-
-### *Remuneration and Expenses of Authority Members*
-
-- (9.) There is to be paid to the members of the Authority such remuneration by way of fees, salary, or allowances, and such travelling allowances and expenses as are from time to time agreed between members of the Authority and the Minister.
-
-<a id="LMS1218176"></a>
-
-### *Meetings*
-
-- (10.) Meetings of the Authority are to be held at such times and places as the Authority or the Chairperson or the Deputy Chairperson from time to time appoints.
-- (11.) The Chairperson is to preside at each meeting of the Authority. In the event of the absence of the Chairperson from a meeting of the Authority, the Deputy Chairperson is to preside at that meeting and, if he or she is also absent, the meeting is to be presided over by a member appointed by the members present.
-- (12.) At all meetings of the Authority, the quorum necessary for the transaction of business is a majority of the members then in office.
-- (13.) At a meeting of the Authority, the person presiding at the meeting has a deliberative vote and, if the voting is equal, also has a casting vote.
-- (14.) A resolution in writing signed, or assented to in writing, by every member is as valid and effective as if it had been passed at a meeting of the Authority duly called and constituted. Any such resolution may consist of several documents in like form each signed, or purported to have been signed, by 1 or more members.
-- (15.) The contemporaneous linking together by telephone or other means of communication of a number of members, whether or not 1 or more of the members is out of New Zealand, constitutes a meeting of the Authority if the following conditions are met:
-  - (a) Notice must have been given to every member for the time being entitled to receive notice of a meeting of the Authority:
-  - (b) The number of members taking part in the meeting by telephone or other means of communication may not be less than the quorum provided by clause 12 and each of the members taking part must—
-    - (i) Be linked by telephone or such other means for the purposes of the meeting; and
-    - (ii) At the start of the meeting acknowledge, to all the other members taking part, that member’s presence for the purpose of a meeting of the Authority; and
-    - (iii) Be able throughout the meeting to hear each of the other members taking part; and
-    - (iv) On any vote, individually express his or her vote to the meeting:
-  - (c) A member may not leave a meeting held under this clause by disconnecting the member’s telephone or other means of communication unless the member has previously obtained the express consent of the Chairperson of the meeting:
-  - (d) A member is conclusively presumed to have been present, and to have formed part of the quorum, at all times during the meeting by telephone or other means of communication unless the member has previously obtained the express consent of the Chairperson to leave the meeting.
-- (16.) The Authority may, except where this Act otherwise provides, regulate its procedure in such manner as it thinks fit.
-
-<a id="LMS1218177"></a>
-
-### *Disclosure of Interest*
-
-- (17.) A member who, otherwise than as a member, has, directly or indirectly, a pecuniary interest in—
-  - (a) The Authority’s performance of a function or exercise of a power; or
-  - (b) An arrangement, agreement, or contract, made or entered into, or proposed to be made or entered into, by the Authority,—
-
-  must, as soon as is practicable after the relevant facts have come to the member’s notice, disclose the nature of the interest in accordance with clause 19.
-
-- (18.) For the purposes of clause 17, a member—
-  - (a) Has a pecuniary interest if that pecuniary interest is one to which section 6 of the Local Authorities (Members’ Interests) Act 1968 would apply if he or she were a member of a local authority; but
-  - (b) Does not have a pecuniary interest if the pecuniary interest is not different in kind from the interests of other persons involved in the land transport system.
-- (19.) A member required by clause 17 to disclose the nature of an interest must disclose it—
-  - (a) To the Minister, if—
-    - (i) The person is the Authority’s Chairperson; or
-    - (ii) For the time being the Authority has no Chairperson; and
-  - (b) To the Authority’s Chairperson in any other case.
-- (20.) After becoming required by clause 17 to disclose the nature of an interest, a member—
-  - (a) Must disclose to the members present at a meeting of the Authority at which any deliberation or decision of the Authority concerning the matter takes place or is made that the member has an interest in the matter; and
-  - (b) May not take part in any deliberation or decision of the Authority concerning the matter in which the member has the interest.
-- (21.) A member required by clause 17 to disclose the nature of an interest in a matter must be disregarded in determining whether or not there is a quorum of the Authority present for part of a meeting of the Authority during which a deliberation or decision of the Authority concerning the matter takes place or is made.
-- (22.) The Minister may, by written notice to the Authority, waive or modify any of the provisions of clauses 17 to 21 in respect of a particular member or matter, or class of matters that, in the Minister’s opinion, does not constitute a direct or indirect material interest.
-- (23.) The Minister must present to the House of Representatives a copy of a notice issued under clause 22 within 12 sitting days after the date on which the Minister issues the notice.
-
-<a id="LMS1218178"></a>
-
-### *Committees*
-
-- (24.) The Authority may from time to time constitute, reconstitute, and dissolve committees. Any such committee may include among its membership persons who are not members of the Authority, but every such committee must at all times have a majority of members who are members of the Authority.
-
-<a id="LMS1218179"></a>
-
-### *Execution of Documents*
-
-- (25.) The Authority may from time to time, in writing, authorise any 1 or more members or employees of the Authority to execute any deeds, instruments, contracts, or other documents on behalf of the Authority, and may at any time in the same manner revoke any such authority.
-- (26.) Any authority given under clause 25 to any employee of the Authority may be given to—
-  - (a) The Director; or
-  - (b) A specified employee; or
-  - (c) An employee of a specified class; or
-  - (d) The holder for the time being of a specified office or of an office of a specified class.
-- (27.) Every person purporting to execute a document on behalf of the Authority under any such authority, is, in the absence of proof to the contrary, presumed to be acting in accordance with such an authority.
-
-<a id="LMS1218180"></a>
-
-### *Powers to Borrow, Etc*
-
-- (28.) The Authority may borrow money subject to the approval of the Minister of Finance.
-
-<a id="LMS1218181"></a>
-
-### *Director*
-
-- (29.) The terms and conditions of employment of the Director are to be determined from time to time by the Authority.
-- (30.) The Authority may not, in determining terms and conditions under clause 29, agree to any conditions of employment for a Director of the Authority without—
-  - (a) Consulting the State Services Commissioner; and
-  - (b) Having regard to all recommendations the State Services Commissioner makes to the Authority about them within a reasonable time of being consulted.
-
-<a id="LMS1218182"></a>
-
-### *Appointment of Staff*
-
-- (31.) The Director may appoint such employees, including employees on secondment from other organisations, as he or she thinks necessary for the efficient performance of the Authority’s functions.
-- (32.) Subject to the terms and conditions of employment, the Director may at any time terminate or suspend the employment of any of the Authority’s employees.
-- (33.) Before entering into a collective employment contract under the Employment Contracts Act 1991, the Authority must consult with the State Services Commissioner about the conditions of employment to be included in the collective employment contract.
-- (34.) No member or employee of the Authority is personally liable for any liability of the Authority, or for any act done or omitted by the Authority, or by the Director or any other employee of the Authority in good faith in pursuance or intended pursuance of the functions or powers of the Authority or of the Director.
-- (35.) The Authority must operate a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
-  - (a) Good and safe working conditions; and
-  - (b) The impartial selection of suitably qualified people for appointment; and
-  - (c) Recognition of—
-    - (i) The aims and aspirations of Maori; and
-    - (ii) The employment requirements of Maori; and
-    - (iii) The need for greater involvement of Māori as employees of the Authority; and
-  - (d) Opportunities for the enhancement of the abilities of individual employees; and
-  - (e) Recognition of the aims and aspirations, and the cultural differences, of ethnic and minority groups; and
-  - (f) Recognition of the employment requirements of women; and
-  - (g) Recognition of the employment requirements of people with disabilities.
-- (36.) In each financial year, the Authority must—
-  - (a) Develop and publish an equal employment opportunities programme for the Authority; and
-  - (b) Ensure that the programme is complied with.
-- (37.) For the purposes of clause 36, an equal employment opportunities programme is a programme aimed at identifying and eliminating all aspects of policies, procedures, and other institutional barriers, that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
-
-<a id="LMS1218183"></a>
-
-### *Superannuation or Retiring Allowances*
-
-- (38.) For the purposes of providing superannuation funds or retiring allowances for employees of the Authority, sums by way of subsidy may from time to time be paid into a scheme registered under the Superannuation Schemes Act 1989.
-- (39.) Despite anything in this Act, a person who, immediately before becoming an employee of the Authority, is a contributor to the Government Superannuation Fund under Part II or Part IIA of the Government Superannuation Fund Act 1956 is, for the purposes of that Act, to be treated as being employed in the Government service so long as that person continues to be an employee of the Authority; and that Act applies to that person in all respects as if that person’s service as an employee of the Authority is Government service.
-- (40.) Nothing in clause 39 entitles a person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
-- (41.) For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with clause 39, to an employee of the Authority who is a contributor to the Government Superannuation Fund, the term “controlling authority”, in relation to that employee, means the Authority.
-- (42.) No person is to be treated as being employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 merely because of that person’s appointment or co-option as a member or appointment as an employee of the Authority.
-
-<a id="LMS1218184"></a>
-
-### *Consultants, Agents, Etc*
-
-- (43.) The Authority or the Director may from time to time appoint consultants, agents, specialists, and advisory committees to advise it or him or her in relation to the exercise of its or his or her functions and powers, and to exercise such functions and powers as may be delegated under this Act to such persons or committees.
-- (44.) The Authority or the Director may—
-  - (a) Pay to any such persons or members of committees so appointed such remuneration by way of fees, salary, or allowances, and such travelling allowances and expenses, as the Authority or the Director, as the case may be, thinks fit; and
-  - (b) Contribute towards the remuneration, travelling allowances, and expenses of any such persons or members of committees, whose employers provide services for the Authority or the Director.
+</details>
 
 <a id="DLM435682"></a>
 
-## Schedule 2 Enactments Repealed
+## Schedule 2 Enactments repealed
 
-Section 214
+Section [214](#DLM435654)
 
-<a id="LMS1218185"></a>
+<a id="DLM435683"></a>
 
-## Part 1 Provisions of Transport Act 1962 Repealed on 1 March 1999
+### 1 Provisions of Transport Act 1962 repealed on 1 March 1999
 
-Part I (which relates to transport inquiries).
+Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to transport inquiries).
 
-Section 6 (which relates to the appointment of traffic officers).
+Section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to the appointment of traffic officers).
 
-Sections 30AA to 41 (which relate to offences involving the use of alcohol or drugs).
+Sections [30AA to 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to offences involving the use of alcohol or drugs).
 
-Sections 41B and 42 (which relate to moving vehicle offences).
+Sections [41B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to moving vehicle offences).
 
-Sections 44 to 51 (which relate to the demerit points system).
+Sections [44 to 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to the demerit points system).
 
-Sections 54, 55, 56, and 57 (which relate to driving offences such as reckless driving).
+Sections [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), and [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to driving offences such as reckless driving).
 
-Sections 57A to 58J (which relate to driving offences involving the use of alcohol or drugs, and to the administration of breath tests and blood tests).
+Sections [57A to 58J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to driving offences involving the use of alcohol or drugs, and to the administration of breath tests and blood tests).
 
-Sections 59 to 63 (which relate to driving offences and enforcement powers).
+Sections [59 to 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to driving offences and enforcement powers).
 
-Section 65 (which relates to duties of persons involved in accidents).
+Section [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to duties of persons involved in accidents).
 
-Section 66 (which relates to the requirement of motor vehicle users to stop and give their name, address, etc)
+Section [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to the requirement of motor vehicle users to stop and give their name, address, etc)
 
-Section 66A (which relates to powers of entry for the purposes of offences involving the use of alcohol and drugs).
+Section [66A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to powers of entry for the purposes of offences involving the use of alcohol and drugs).
 
-Sections 68 and 68A (which relate to attendance at traffic improvement schools and compulsory driving tests).
+Sections [68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and [68A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to attendance at traffic improvement schools and compulsory driving tests).
 
-Section 68B (which relates to powers of enforcement officers).
+Section [68B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to powers of enforcement officers).
 
-Section 68C (which relates to compliance with traffic directions).
+Section [68C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to compliance with traffic directions).
 
-Section 68D (which relates to the jurisdiction of traffic officers).
+Section [68D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to the jurisdiction of traffic officers).
 
-Section 69A (which relates to the powers of enforcement officers in relation to heavy vehicles).
+Section [69A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to the powers of enforcement officers in relation to heavy vehicles).
 
-Section 69B (which relates to overloading offences).
+Section [69B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to overloading offences).
 
-Section 69C (which relates to overloading of Crown vehicles).
+Section [69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to overloading of Crown vehicles).
 
-Section 70 (which relates to offences involving insecure loads).
+Section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to offences involving insecure loads).
 
-Section 70A (which relates to insecure loads).
+Section [70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to insecure loads).
 
-Section 70H (2A) and (2B) (which relate to hazardous substance courses).
+Section [70H(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and [(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to hazardous substance courses).
 
-Section 71A (which relates to hovercraft).
+Section [71A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to hovercraft).
 
-Sections 76B and 76C (which relate to the notification of road hazards and the conduct of traffic surveys).
+Sections [76B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and [76C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to the notification of road hazards and the conduct of traffic surveys).
 
-Sections 81 and 82 (which relate to road accidents).
+Sections [81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and [82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to road accidents).
 
-Section 192A (which relates to the impersonation of enforcement officers).
+Section [192A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to the impersonation of enforcement officers).
 
-Section 192B (which relates to the alteration of distance recorders).
+Section [192B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to the alteration of distance recorders).
 
-Section 197 (which relates to evidence of testing and accuracy of weighing devices and sites, and speed-measuring devices).
+Section [197](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to evidence of testing and accuracy of weighing devices and sites, and speed-measuring devices).
 
-Section 199A (which relates to fees for traffic officer accident reports).
+Section [199A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to fees for traffic officer accident reports).
 
-<a id="LMS1218186"></a>
+<a id="DLM435684"></a>
 
-## Part 2 Provisions of Transport (Vehicle and Driver Registration and Licensing) Act 1986 Repealed on 1 March 1999
+### 2 Provisions of Transport (Vehicle and Driver Registration and Licensing) Act 1986 repealed on 1 March 1999
 
-Sections 37, 39, 40(1), 40(3), 40(4), 43, 44(2), 45A, and 46 (which relate to driver licences).
+Sections [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [40(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [40(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [45A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), and [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) (which relate to driver licences).
 
-<a id="LMS1218187"></a>
+<a id="DLM435685"></a>
 
-## Part 3 Land Transport Acts Repealed on 1 March 1999
+### 3 Land Transport Acts repealed on 1 March 1999
 
-1993, No. 88—The Land Transport Act 1993.
+1993, No 88—The Land Transport Act 1993.
 
-1995, No. 43—The Land Transport Amendment Act 1995.
+1995, No 43—The Land Transport Amendment Act 1995.
 
-<a id="LMS1218188"></a>
+<a id="DLM435686"></a>
 
-## Part 4 Land Transport Enactments Repealed on Date or Dates Appointed by Order in Council
+### 4 Land Transport enactments repealed on date or dates appointed by Order in Council
 
-**Provisions of Transport Act 1962**
+<a id="DLM435687"></a>
 
-- (1.) Section 52 (which relates to speed limits).
-- (2.) Sections 52A and 53 (which relate to exemptions from speed limits).
-- (3.) Section 64 (which relates to compulsory stopping).
-- (4.) Section 70AA (which relates to heavy traffic restrictions).
-- (5.) Sections 70E to 70K (which relate to the transportation of hazardous substances).
-- (6.) Section 74A (which relates to the Minister’s functions concerning road safety).
-- (7.) Section 78 (which relates to experimental traffic control signs).
-- (8.) Section 78A (which relates to piloting fees).
-- (9.) Sections 79, 79A, and 79B (which relate to certificates of fitness and certificates of loading).
-- (10.) Section 199B(7) (which relates to the transfer of functions by the chief executive of the Ministry).
-- (11.) The Second Schedule (which relates to infringement offences and fees).
-- (12.) Schedule 2A (which relates to offences enforceable by parking wardens).
+###### Provisions of Transport Act 1962
 
-**Provisions of Transport (Vehicle and Driver Registration and Licensing) Act 1986**
+Amends notes under section 214(2).
 
-- (13.) Sections 40(2), 41, 42, 44(1), 45, 47, 48, and 48A.
+- (1) Section [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to speed limits).
+- (2) Sections [52A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to exemptions from speed limits).
+- (3) Section [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to compulsory stopping).
+- (4) Section [70AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to heavy traffic restrictions).
+- (5) Sections [70E to 70K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to the transportation of hazardous substances).
+- (6) Section [74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to the Minister's functions concerning road safety).
+- (7) Section [78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to experimental traffic control signs).
+- (8) Section [78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to piloting fees).
+- (9) Sections [79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [79A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), and [79B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relate to certificates of fitness and certificates of loading).
+- (10) Section [199B(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to the transfer of functions by the chief executive of the Ministry).
+- (11) Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to infringement offences and fees).
+- (12) Schedule [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to offences enforceable by parking wardens).
 
-**Land Transport Amendment Act 1997**
+<a id="DLM435688"></a>
 
-- (14.) 1997, No. 4—The Land Transport Amendment Act 1997 (which relates to the transfer of staff).
+###### Provisions of Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
-<a id="LMS1218189"></a>
+- (13) Sections [40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), and [48A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md).
 
-## Part 5 Enactments Repealed on 1 July 2005
+<a id="DLM435689"></a>
 
-1962, No. 135—The Transport Act 1962. (R.S. Vol. 16, p. 659.)
+###### Land Transport Amendment Act 1997
 
-1964, No. 126—The Transport Amendment Act 1964. (R.S. Vol. 16, p. 894.)
+- (14) 1997, No 4—The [Land Transport Amendment Act 1997](../1997/4-land-transport-amendment-act-1997.md#DLM407931) (which relates to the transfer of staff).
 
-1965, No. 127—The Transport Amendment Act 1965. (R.S. Vol. 16, p. 895.)
+<a id="DLM435690"></a>
 
-1965, No. 128—The Transport Amendment Act (No. 2) 1965. (R.S. Vol. 16, p. 897.)
+### 5 Enactments repealed on 1 July 2009
 
-1966, No. 107—The Transport Amendment Act 1966. (R.S. Vol. 16, p. 698.)
+<details><summary>Amendment history</summary>
 
-1967, No. 1—The Transport Amendment Act 1967. (R.S. Vol. 16, p. 899.)
+- The heading to Part 5 was amended, as from 22 June 2005, pursuant to section [87](../2005/77-land-transport-amendment-act-2005.md#DLM352987) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “2009” for the expression “2005”.
 
-1967, No. 153—The Transport Amendment Act (No. 2) 1967. (R.S. Vol. 16, p. 900.)
+</details>
 
-1968, No. 148—The Transport Amendment Act 1968. (R.S. Vol. 16, p. 902.)
+1962, No 135—The [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md). (RS Vol 16, p 659.)
 
-1969, No. 137—The Transport Amendment Act (No. 2) 1969. (R.S. Vol. 16, p. 903.)
+1964, No 126—The Transport Amendment Act 1964. (RS Vol 16, p 894.)
 
-1970, No. 136—The Transport Amendment Act 1970. (R.S. Vol. 16, p. 905.)
+1965, No 127—The Transport Amendment Act 1965. (RS Vol 16, p 895.)
 
-1971, No. 57—The Transport Amendment Act 1971. (R.S. Vol. 16, p. 659.)
+1965, No 128—The Transport Amendment Act (No 2) 1965. (RS Vol 16, p 897.)
 
-1971, No. 68—The Transport Amendment Act (No. 2) 1971. (R.S. Vol. 16, p. 910.)
+1966, No 107—The Transport Amendment Act 1966. (RS Vol 16, p 698.)
 
-1972, No. 129—The Transport Amendment Act 1972. (R.S. Vol. 16, p. 911.)
+1967, No 1—The Transport Amendment Act 1967. (RS Vol 16, p 899.)
 
-1973, No. 35—The Transport Amendment Act 1973. (R.S. Vol. 16, p. 916.)
+1967, No 153—The Transport Amendment Act (No 2) 1967. (RS Vol 16, p 900.)
 
-1974, No. 61—The Transport Amendment Act 1974. (R.S. Vol. 16, p. 917.)
+1968, No 148—The Transport Amendment Act 1968. (RS Vol 16, p 902.)
 
-1976, No. 126—The Transport Amendment Act 1976. (R.S. Vol. 16, p. 920.)
+1969, No 137—The Transport Amendment Act (No 2) 1969. (RS Vol 16, p 903.)
 
-1977, No. 3—The Transport Amendment Act 1977. (R.S. Vol. 16, p. 921.)
+1970, No 136—The Transport Amendment Act 1970. (RS Vol 16, p 905.)
 
-1978, No. 46—The Transport Amendment Act (No. 3) 1978. (R.S. Vol. 16, p. 924.)
+1971, No 57—The Transport Amendment Act 1971. (RS Vol 16, p 659.)
 
-1980, No. 96—The Transport Amendment Act 1980. (R.S. Vol. 16, p. 926.)
+1971, No 68—The Transport Amendment Act (No 2) 1971. (RS Vol 16, p 910.)
 
-1982, No. 4—The Transport Amendment Act 1982. (R.S. Vol. 16, p. 930.)
+1972, No 129—The Transport Amendment Act 1972. (RS Vol 16, p 911.)
 
-1982, No. 10—The Transport Amendment Act (No. 2) 1982. (R.S. Vol. 16, p. 931.)
+1973, No 35—The Transport Amendment Act 1973. (RS Vol 16, p 916.)
 
-1983, No. 33—The Transport Amendment Act (No. 2) 1983. (R.S. Vol. 16, p. 933.)
+1974, No 61—The Transport Amendment Act 1974. (RS Vol 16, p 917.)
 
-1983, No. 35—The Transport Amendment Act (No. 3) 1983. (R.S. Vol. 16, p. 942.)
+1976, No 126—The Transport Amendment Act 1976. (RS Vol 16, p 920.)
 
-1985, No. 50—The Transport Amendment Act 1985. (R.S. Vol. 16, p. 946.)
+1977, No 3—The Transport Amendment Act 1977. (RS Vol 16, p 921.)
 
-1985, No. 76—The Transport Amendment Act (No. 2) 1985. (R.S. Vol. 16, p. 947.)
+1978, No 46—The Transport Amendment Act (No 3) 1978. (RS Vol 16, p 924.)
 
-1985, No. 126—The Transport Amendment Act (No. 3) 1985.
+1980, No 96—The Transport Amendment Act 1980. (RS Vol 16, p 926.)
 
-1985, No. 194—The Transport Amendment Act (No. 4) 1985.
+1982, No 4—The Transport Amendment Act 1982. (RS Vol 16, p 930.)
 
-1987, No. 96—The Transport Amendment Act 1987.
+1982, No 10—The Transport Amendment Act (No 2) 1982. (RS Vol 16, p 931.)
 
-1988, No. 139—The Transport Amendment Act 1988.
+1983, No 33—The Transport Amendment Act (No 2) 1983. (RS Vol 16, p 933.)
 
-1988, No. 170—The Transport Amendment Act (No. 2) 1988.
+1983, No 35—The Transport Amendment Act (No 3) 1983. (RS Vol 16, p 942.)
 
-1989, No. 77—The Transport Amendment Act 1989.
+1985, No 50—The Transport Amendment Act 1985. (RS Vol 16, p 946.)
 
-1989, No. 158—The Transport Amendment Act (No. 2) 1989.
+1985, No 76—The Transport Amendment Act (No 2) 1985. (RS Vol 16, p 947.)
 
-1990, No. 135—The Transport Amendment Act 1990.
+1985, No 126—The Transport Amendment Act (No 3) 1985.
 
-1992, No. 48—The Transport Amendment Act 1992.
+1985, No 194—The Transport Amendment Act (No 4) 1985.
 
-1992, No. 67—The Transport Amendment Act (No. 2) 1992.
+1987, No 96—The Transport Amendment Act 1987.
 
-1992, No. 108—The Transport Amendment Act (No. 3) 1992.
+1988, No 139—The Transport Amendment Act 1988.
 
-1995, No. 44—The Transport Amendment Act 1995.
+1988, No 170—The Transport Amendment Act (No 2) 1988.
 
-1997, No. 3—The Transport Amendment Act 1997.
+1989, No 77—The Transport Amendment Act 1989.
 
-1998, No. 76—The District Courts Amendment Act 1998: So much of the Schedule as relates to the Transport Act 1962.
+1989, No 158—The Transport Amendment Act (No 2) 1989.
+
+1990, No 135—The [Transport Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/135-transport-amendment-act-1990.md).
+
+1992, No 48—The [Transport Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/48-transport-amendment-act-1992.md).
+
+1992, No 67—The Transport Amendment Act (No 2) 1992.
+
+1992, No 108—The Transport Amendment Act (No 3) 1992.
+
+1995, No 44—The [Transport Amendment Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md).
+
+1997, No 3—The [Transport Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/3-transport-amendment-act-1997.md).
+
+1998, No 76—The [District Courts Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md): So much of the Schedule as relates to the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).
 
 <a id="DLM435692"></a>
 
-## Schedule 3 Enactments Amended
+## Schedule 3 Enactments amended
 
-Section 215
+Section [215](#DLM435656)
 
-| Enactment | Amendment |
-| --- | --- |
-| 1950, No. 52—The Machinery Act 1950 (R.S. Vol. 18, p. 409) | By omitting from the definition of the term “tractor” in section 2 the words “the Transport Act 1962”, and substituting the words “the Transport (Vehicle and Driver Registration and Licensing) Act 1986”. |
-| 1956, No. 65—The Health Act 1956 (R.S. Vol. 31, p. 467) | By omitting from section 22C(2)(i) the words “Ministry of Transport” and substituting the words “Land Transport Safety Authority of New Zealand”. |
-| 1957, No. 87—The Summary Proceedings Act 1957 (R.S. Vol. 9, p. 583) | By inserting in the definition of the term “infringement notice” in section 2(1), after paragraph (f), the following paragraph:<br>- (“(fa) Section 139 of the Land Transport Act 1998; or”. |
-| By repealing sections 9D and 9E (as inserted by section 3(1) of the Summary Proceedings Amendment Act (No. 2) 1998), and substituting the following sections:<br>#### “9D Power to impose penalties provided for in Land Transport Act 1998<br>(“(1) Where a person who is charged with any summary offence to which section 9c applies is found guilty of that offence by a Court presided over by a District Court Judge or pleads guilty to that offence, a Court presided over by one or more Community Magistrates—<br>- (“(a) May, if that offence is an offence to which section 80 of the Land Transport Act 1998 applies, make, under that section, an order disqualifying the person from holding or obtaining a driver licence for such period as the Court thinks fit, whether or not the Court imposes any other penalty for the offence:<br>- (“(b) Must, if that offence is a first or second offence to which section 32 of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to sections 81 and 94 of that Act, an order under section 32 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:<br>- (“(c) Must, if that offence is an offence to which section 35 or section 38 of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to sections 81 and 94 of that Act, an order under section 35 or section 38 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:<br>- (“(d) Must, if that offence is a first or second offence to which section 56 or section 58 or section 60 of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to sections 81 and 94 of that Act, an order under section 56 or section 58 or section 60 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:<br>- (“(e) Must, if that offence is an offence to which section 57 of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to sections 81 and 94 of that Act, an order under section 57 of that Act disqualifying the person from holding or obtaining a driver licence for 3 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:<br>- (“(f) May, if that offence is an offence to which section 59 of the Land Transport Act 1998 applies, make an order under that section disqualifying the person from holding or obtaining a driver licence for such period as the Court thinks fit, whether or not the Court imposes any other penalty for the offence:<br>- (“(g) Must, if the offence is one to which section 65 of the Land Transport Act 1998 applies, make, subject to subsection (3) of that section, an order under that section requiring the person to attend an Assessment Centre and disqualifying the person from holding or obtaining a driver licence until the Director makes an order under section 100 of that Act removing that disqualification:<br>- (“(h) Must, if the offence is one to which section 63 of the Land Transport Act 1998 applies, make, in addition to any other penalty the Court may impose, and notwithstanding section 94 of that Act, an order under section 63 of that Act disqualifying the person from driving any vehicle being used in a transport service (other than a rental service) for such period exceeding 1 year but not exceeding 10 years as the Court thinks fit.<br>(“(2) Nothing in this section restricts section 9C or any other duty or power of a Court presided over by one or more Community Magistrates—<br>- (“(a) To disqualify any person from holding or obtaining a driver licence; or<br>- (“(b) To impose any other penalty.<br>#### “9E Ancillary powers under Criminal Justice Act 1985 and Land Transport Act 1998<br>A Court presided over by one or more Community Magistrates has, in exercising any power conferred on it by section 9C or section 9D,—<br>- (“(a) Power to make, under section 138 of the Criminal Justice Act 1985 (which relates to the power to clear the Court and to forbid reports of proceedings), orders of any kind described in subsection (2) of that section:<br>- (“(b) Power to make orders under section 140 of the Criminal Justice Act 1985 (which relates to the power to prohibit the publication of names and other particulars):<br>- (“(c) All the powers and processes that a court has under the Criminal Justice Act 1985 or the Land Transport Act 1998 for the purpose of perfecting, or giving full effect to, any sentence imposed or order made under any of the provisions of those Acts referred to in section 9C or section 9D.” |  |
-| By inserting in section 19B(1), after the words “the Transport Act 1962” the words “or section 69 of the Land Transport Act 1998”. |  |
-| By omitting from section 19B(1)(a) the words “that Act” and substituting the words “the Transport Act 1962 or section 77(3)(a) of the Land Transport Act 1998”. |  |
-| By omitting from section 19B(1)(b) the words “that Act” and substituting the words “the Transport Act 1962 or section 2(1) of the Land Transport Act 1998,”. |  |
-| By omitting from section 19B(6) the words “means a traffic officer or a constable” and substituting the words “has the same meaning as it has in section 2(1) of the Land Transport Act 1998”. |  |
-| By omitting from section 20A(3)(c)(ii) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |  |
-| By repealing paragraph (b) of section 20A(10), and substituting the following paragraph:<br>- (“(b) An enforcement officer under the Land Transport Act 1998:”. |  |
-| By repealing subsection (12) of section 20A, and substituting the following subsection:<br>(“(12) For the purposes of this section, the term ‘minor offence’ means,—<br>- (“(a) In the case of a summary offence under the Transport Act 1962 or the Land Transport Act 1998, any summary offence under either of those Acts for which the defendant is not liable on conviction to a sentence of imprisonment or to a fine exceeding $2,000:<br>- (“(b) In any other case, means any summary offence for which the defendant is not liable on conviction to a sentence of imprisonment or to a fine exceeding $500.” |  |
-| By inserting in section 21, after subsection (2), the following subsection:<br>(“(2A) For the purposes of this section, a reminder notice that is in a form prescribed under the Land Transport Act 1998 is to be treated as containing substantially the same particulars as the relevant infringement notice under that Act.” |  |
-| By inserting in section 24(1)(d), after the words “the Transport (Vehicle and Driver Registration and Licensing) Act 1986,”, the words “the Land Transport Act 1998,”. |  |
-| By repealing paragraph (d) of section 25(1), and substituting the following paragraph:<br>- (“(d) In the case of a summons to the defendant or other document required to be served on the defendant in proceedings for an offence against any Act, regulation, or bylaw to which section 68B(1) of the Transport Act 1962 or section 113(1) of the Land Transport Act 1998 applies, an enforcement officer under the Land Transport Act 1998:”. |  |
-| By repealing the item relating to the Transport Act 1962 in Part II of the First Schedule. |  |
-| By inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:<br>|  |  |  |
-> | --- | --- | --- |
-> | “The Land Transport Act 1998 | 32(4) | Driving while disqualified or contrary to limited licence or while licence suspended or revoked. |
-> |  | 36(1) | Reckless or dangerous driving causing injury or death, or failing to stop and render assistance after person injured or killed. |
-> |  | 39(1) | Causing injury or death while carelessly using vehicle. |
-> |  | 56(4) | Contravening specified breath or blood-alcohol limit. |
-> |  | 58(3) | Driving while under influence of drink or drug to such an extent as to be incapable of proper control of vehicle. |
-> |  | 60(3) | Failing or refusing to allow blood specimen to be taken. |
-> |  | 61(1), (2) | Causing injury or death while in charge of vehicle and having breath or blood alcohol level over specified limit, or to such an extent as to be incapable of proper control of vehicle. |
-> |  | 62(1) | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section 61). | |  |
-| 1960, No. 30—The Animals Protection Act 1960 (R.S. Vol. 6, p. 1) | By omitting from section 8(1) the words “a traffic officer under the Transport Act 1962” and substituting the words “an enforcement officer under the Land Transport Act 1998”. |
-| By omitting from section 8(2) the words “a traffic officer” and substituting the words “an enforcement officer under the Land Transport Act 1998”. |  |
-| 1962, No. 135—The Transport Act 1962 (R.S. Vol. 16, p. 659) | By repealing the definitions of the terms “Assessment Centre” and “approved vehicle surveillance equipment” in section 2(1). |
-| By omitting from the definition of the term “Authority” in section 2(1) the words “established by section 15 of the Land Transport Act 1993” and substituting the words “continued by section 184 of the Land Transport Act 1998”. |  |
-| By repealing the definition of the term “axle” in section 2(1), and substituting the following definition:<br>“‘Axle’ has the same meaning as it has in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “controlling authority” in section 2(1), and substituting the following definition:<br>“‘Controlling authority’, in relation to any road, means the road controlling authority for that road within the meaning of section 2(1) of the Land Transport Act 1998:”. |  |
-| By omitting from the definition of the term “Director” in section 2(1) the words “section 24 of the Land Transport Act 1993” and substituting the words “section 186 of the Land Transport Act 1998”. |  |
-| By repealing the definition of the term “driver’s licence” in section 2(1), and substituting the following definition:<br>“‘Driver licence’ means a driver licence issued or having effect under the Land Transport Act 1998:”. |  |
-| By omitting from the definition of the term “enforcement authority” the words “or an overloading infringement” and “or overloading infringement offence”. |  |
-| By repealing the definition of the term “fire brigade” in section 2(1), and substituting the following definition:<br>“‘Fire brigade’ has the same meaning as it has in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “goods” in section 2(1), and substituting the following definition:<br>“‘Goods’ has the same meaning as it has in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definitions of the terms “gross weight” and “gross laden weight” in section 2(1), and substituting the following definition:<br>“‘Gross weight’ and ‘gross laden weight’ have the same meanings as they have in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “image” in section 2(1). |  |
-| By repealing the definition of the term “invalid carriage” in section 2(1), and substituting the following definition:<br>“‘Invalid carriage’ has the same meaning as it has in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “load” in section 2(1), and substituting the following definition:<br>“‘Load’ has the same meaning as it has in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “local authority” in section 2(1), and substituting the following definition:<br>“‘Local authority’ means any regional council or territorial authority within the meaning of the Local Government Act 1974:”. |  |
-| By repealing the definition of the term “Minister” in section 2(1), and substituting the following definition:<br>“‘Minister’ has the same meaning as it has in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “motor vehicle” in section 2(1), and substituting the following definition:<br>“‘Motor vehicle’ has the same meaning as it has in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definitions of the terms “moving vehicle offence” “officer of the Department” and “overloading offence”. |  |
-| By omitting from the definition of the term “officer” in section 2(1) the words “an officer” and substituting the words “an employee”. |  |
-| By repealing the definition of the term “road” in section 2(1), and substituting the following definition:<br>“‘Road’ has the same meaning as it has in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “speeding offence” in section 2(1), and substituting the following definition:<br>“‘Speeding offence’ and ‘speed limit’ have the same meanings as they have in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “traffic officer” in section 2(1), and substituting the following definition:<br>“‘Traffic officer’ means an enforcement officer appointed or otherwise holding office under the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “vehicle” in section 2(1), and substituting the following definition:<br>“‘Vehicle’ has the same meaning as it has in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “weight” in section 2(1), and substituting the following definition:<br>“‘Weight’ has the same meaning as it has in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing section 2(2). |  |
-| By inserting in section 30(3), after the words “for an offence against”, the words “or in respect of”. |  |
-| By repealing paragraph (b) of section 30(3), and substituting the following paragraph:<br>- (“(b) Section 4 of the Railway Safety and Corridor Management Act 1992 (which relates to traffic at level crossings); or”. |  |
-| By omitting from section 30(3) the words “driver’s licence” and substituting the words “driver licence”. |  |
-| By repealing subsection (1) of section 42A, and substituting the following subsection:<br>(“(1) In this Act, the term “infringement offence” means a stationary vehicle offence.” |  |
-| By repealing subsection (7) of section 42A, and substituting the following subsection:<br>(“(7) An infringement notice may be in the same form as an infringement notice under section 139(4) of the Land Transport Act 1998, so long as the associated reminder notice contains the details set out in section 140 of that Act; and those sections 139 and 140 apply with any necessary modifications for the purposes of this subsection.” |  |
-| By repealing subsection (8A) of section 42A, and substituting the following subsection:<br>(“(8A) The infringement fee payable for a stationary vehicle offence is the infringement fee specified in the Second Schedule for the offence that constitutes the stationary vehicle offence.” |  |
-| By omitting from section 42A(11) the words “officer of the Authority” and “officer”, and substituting, respectively, the words “employee of the Authority” and “employee”. |  |
-| By omitting from section 43(1) the words “or section 69C of this Act”. |  |
-| By omitting from section 52(a) the words “Part II of the Land Transport Act 1993” and substituting the words “the Land Transport Act 1998”. |  |
-| By inserting in section 52A, after the word “regulation,” the word “rule,”. |  |
-| By repealing paragraph (a) of section 52A, and substituting the following paragraph:<br>- (“(a) A road controlling authority in accordance with any ordinary rule or emergency rule made under the Land Transport Act 1998; or”. |  |
-| By inserting in section 64(1)(aa), after the word “by”, the words “or on behalf of”. |  |
-| By omitting from section 64(5) the words “section 54 of the New Zealand Railways Corporation Act 1981” and substituting the words “section 4 of the Railway Safety and Corridor Management Act 1992”. |  |
-| By omitting from sections 70B, 70C, 70D, 79A, 80, 196A, and 196B the words “officer of the Authority” wherever they appear, and substituting in each case the words “employee of the Authority”. |  |
-| By omitting from sections 70B and 70C the words “authorised officer of the Authority” wherever they appear, and substituting in each case the words “authorised employee of the Authority”. |  |
-| By omitting from section 70D(5)(b) the words “officer of the Authority” and substituting the words “other person”. |  |
-| By inserting in 70D(5)(b), after the words “constable or officer” the words “or other authorised person”. |  |
-| By omitting from section 70D(8)(a) the words “officer of the Authority” and substituting the words “other person”. |  |
-| By omitting from section 70D(8)(b) the words “officer of the Authority” and substituting the words “other person”. |  |
-| By omitting from section 70D(9) the words “or other officer”, and substituting the words “or other authorised person”. |  |
-| By omitting from section 70H(1)(a) the words “driver’s licence” and substituting the words “driver licence”. |  |
-| By omitting from section 70H(1)(a) the words “under section 48(2)(e) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986”. |  |
-| By repealing section 77(1)(fg). |  |
-| By repealing section 199(1)(a) and (b). |  |
-| 1964, No. 135—The Education Act 1964 (R.S. Vol. 34, p. 355) | By repealing subsection (2) of section 201A, and substituting the following subsection:<br>(“(2) For the purposes of section 201D,—<br>“‘Contract’, in relation to the carriage of passengers or goods or the letting of motor vehicles on hire by any transport service,—<br>- (“(a) Means a contract in writing signed by the parties to it for the carriage of any passenger or goods or letting of a motor vehicle on hire (otherwise than under a hire-purchase agreement) on a specified occasion or on specified occasions or during a specified period; and<br>- (“(b) Includes a contract for the carriage of passengers for hire by means of taxicab, whether or not the contract is in writing; but<br>- (“(c) Does not include a contract which is evidenced by the issue of a ticket:<br>“‘Passenger service’ and ‘rental service’ have the meanings given to them in the Transport Services Licensing Act 1989:<br>“‘Taxicab service’ means a passenger service.” |
-| 1966, No. 51—The Airport Authorities Act 1966 (R.S. Vol. 17, p. 1) | By omitting from section 9(7) the expression “41B” and substituting the expression “41a”. |
-| 1968, No. 35—The Estate and Gift Duties Act 1968 (R.S. Vol. 28, p. 341) | By omitting from the definition of the term “personal chattels” in section 2(1) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |
-| 1974, No. 66—The Local Government Act 1974 (R.S. Vol. 25, p. 1) | By omitting from section 37S (1)(h) the words “the Land Transport Act 1993” and substituting the words “the Land Transport Act 1998”. |
-| By omitting from the definition of the term “vehicle” in section 336(14) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |  |
-| By omitting from section 587(1) the words “Part VII of the Transport Act 1962” and substituting the words “Part II of the Transport Services Licensing Act 1989”. |  |
-| By omitting from section 588(1) the words “Part VII of the Transport Act 1962” and substituting the words “Part II of the Transport Services Licensing Act 1989”. |  |
-| By omitting from section 589 the words “Part VII of the Transport Act 1962” wherever they appear, and substituting in each case the words “Part II of the Transport Services Licensing Act 1989”. |  |
-| By omitting from section 590 the words “pursuant to the Transport Act 1962 of warrants of fitness pursuant to regulations made under section 77(1)(g) of that Act and certificates of fitness and permits pursuant to regulations made pursuant to section 143(1) of that Act”, and substituting the words “under the Land Transport Act 1998 of evidence of vehicle inspection”. |  |
-| By omitting from section 591A(1)(d) the words “section 2 of the Transport Act 1962” and substituting the expression “subsection (5)”. |  |
-| By adding to section 591A the following subsection:<br>(“(5) In this section,—<br>“‘Motorcar’—<br>- (“(a) Means a motor vehicle (other than a motor cycle or moped) designed exclusively or principally for the carriage of persons not exceeding 9 in number inclusive of the driver; and<br>- (“(b) Includes a motor vehicle which is designed principally for the carriage of passengers but which has rear doors and collapsible rear seats:<br>“‘Motor cycle’—<br>- (“(a) Means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a side car; and<br>- (“(b) Includes any vehicle with motor cycle controls that has an engine cylinder capacity exceeding 50 cubic centimetres or has a maximum speed exceeding 50 kilometres per hour; but<br>- (“(c) Does not include a moped.” |  |
-| By inserting in section 709A(1), after the words “regulations made pursuant to section 77(1)(u) of the Transport Act 1962” the words “or by rules made under section 157 of the Land Transport Act 1998”. |  |
-| By inserting in clause 11C of the Tenth Schedule, after paragraph (e), the following paragraph:<br>- (“(ea) The Land Transport Act 1998:”. |  |
-| By omitting from clause 11C(f) of the Tenth Schedule the expression “paragraphs (a) to (e)” and substituting the expression “paragraphs (a) to (ea)”. |  |
-| 1975, No. 127—The Motor Vehicle Dealers Act 1975 (R.S. Vol. 5, p. 749) | By adding to the definition of the term “defect” in section 2(1) the words “or evidence of vehicle inspection under the Land Transport Act 1998”. |
-| By inserting in the definition of the term “secondhand motor vehicle” in section 2(1), after the words “the Transport Act 1962 or” the words “the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or”. |  |
-| By inserting in section 93(2)(a), after the words “the Transport Act 1962” the words “or current evidence of vehicle inspection issued under the Land Transport Act 1998”. |  |
-| By inserting in section 102A(a), after the words “the Transport Act 1962” the words “or current evidence of vehicle inspection under the Land Transport Act 1998”. |  |
-| 1977, No. 66—The Reserves Act 1977 (R.S. Vol. 36, p. 603) | By omitting from section 110(7) the words “the Transport Act 1962” and substituting the words “the Transport (Vehicle and Driver Registration and Licensing) Act 1986”. |
-| 1977, No. 84—The Gaming and Lotteries Act 1977 (R.S. Vol. 33, p. 17) | By omitting from the definition of the term “vehicle” in section 2(1) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |
-| 1977, No. 124—The Road User Charges Act 1977 (R.S. Vol. 21, p. 759) | By omitting from the definition of the term “owner” in section 2(1) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |
-| By repealing the definitions of the terms “trailer” and “unladen weight”, and substituting the following definitions:<br>“‘Trailer’—<br>- (“(a) Means a vehicle without motive power that is capable of being drawn or propelled by a motor vehicle from which it is readily detachable; but<br>- (“(b) Does not include—<br>- (“(i) A sidecar attached to a motor cycle; or<br>- (“(ii) A vehicle normally propelled by mechanical power while it is being temporarily towed without the use of its own power:<br>“‘Unladen weight’, in relation to a vehicle, means the weight of the vehicle together with the fuel in its fuel system (if any) and the equipment and accessories on the vehicle that are necessary for its operation for the purpose for which it was designed:”. |  |
-| By omitting from the definition of the term “vehicle” in section 2(1) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |  |
-| By omitting from the definition of the term “weight” in section 2(1) the words “Land Transport Safety Authority of New Zealand” in both places where they appear, and substituting in each case the words “Minister of Police”. |  |
-| By omitting from the definition of the term “weight” in section 2(1) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |  |
-| By inserting in section 23(6), after the words “or a distance recorder offence” the words “or as an infringement offence under the Land Transport Act 1998”. |  |
-| By inserting in section 23(6), after the words “section 42A of that Act” the words “or the Land Transport Act 1998”. |  |
-| By omitting from section 23A(1)(b) the words “or any regulations made under this Act or the Transport Act 1962” and substituting the words “or the Land Transport Act 1998 or any regulations made under any of those Acts”. |  |
-| By omitting from section 23B(2)(a) the word “officer” and substituting the word “employee”. |  |
-| By omitting from section 23B(2)(a) the words “established by section 15 of the Land Transport Act 1993” and substituting the words “of New Zealand”. |  |
-| By omitting from section 23B(2) the words “that authorised officer or employee” and substituting the words “that authorised employee”. |  |
-| By repealing section 24(1)(b). |  |
-| By inserting in section 24(1)(f), after the words “warrant of fitness” the words “, or evidence of vehicle inspection under the Land Transport Act 1998,”. |  |
-| 1979, No. 41—The Litter Act 1979 | By repealing the definition of the term “Traffic Officer” in section 2(1), and substituting the following definition:<br>“‘Traffic officer’ means an enforcement officer under the Land Transport Act 1998:”. |
-| 1980, No. 66—The National Parks Act 1980 (R.S. Vol. 36, p. 517) | By omitting from the definition of the term “motor vehicle” in section 2 the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |
-| By omitting from the definition of the term “vehicle” in section 2 the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |  |
-| By omitting from section 71(9) the words “the Transport Act 1962” and substituting the words “the Transport (Vehicle and Driver Registration and Licensing) Act 1986”. |  |
-| 1981, No. 12—The Petroleum Demand Restraint Act 1981 | By adding to section 8(1) the expression“; or” and also the following paragraph:<br>- (“(d) The Land Transport Act 1998.” |
-| By repealing section 19, and substituting the following section:<br>#### “19 Powers of enforcement officers<br>An enforcement officer under the Land Transport Act 1998, if for the time being in uniform or in possession of any warrant or other evidence of his or her authority as an enforcement officer, is authorised to enforce the provisions of this Act or any regulations made under this Act on any road as defined in section 2 of that Act.” |  |
-| By adding to the definition of the term “proceedings” in section 22(1) the words “or under section 139 of the Land Transport Act 1998”. |  |
-| By omitting from section 22(2)(b) the words “section 16 of the Transport Act 1962” and substituting the words “section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986”. |  |
-| By inserting in section 22(8), after the words “the Transport Act 1962” the words “and section 139 of the Land Transport Act 1998,”. |  |
-| By repealing subsections (9) and (10) of section 22, and substituting the following subsections:<br>(“(9) Where any petroleum demand restraint regulations specify that an offence against those regulations is an infringement offence, those regulations must specify the infringement fee (which fee must not exceed $100) that is payable in respect of that offence and that infringement fee is,—<br>- (“(a) For the purposes of section 42a of the Transport Act 1962, deemed to be specified in respect of that offence in the Second Schedule of that Act:<br>- (“(b) For the purposes of sections 138 to 141 of the Land Transport Act 1998, deemed to be specified in respect of that offence by regulations made under that Act.<br>(“(10) In this section,—<br>“‘Motor vehicle’ has the meaning given to it in section 2(1) of the Land Transport Act 1998:<br>“‘Use’, in relation to a motor vehicle, includes driving, drawing, or propelling by means of another vehicle, and permitting to be on a road.” |  |
-| 1981, No. 23—The Juries Act 1981 | By repealing the definition of the term “Traffic Officer” in section 2, and substituting the following definition:<br>“‘Traffic Officer’ means an enforcement officer under the Land Transport Act 1998:”. |
-| 1981, No. 35—The Public Works Act 1981 | By omitting from section 239(8) the words “the Transport Act 1962” and substituting the words “the Transport (Vehicle and Driver Registration and Licensing) Act 1986”. |
-| 1981, No. 119—The New Zealand Railways Corporation Act 1981 | By omitting from subsection (4), and also from subsection (5), of section 16 the words “Part VII of the Transport Act 1962” and substituting in each case the words “the Transport Services Licensing Act 1989”. |
-| By omitting from section 119A the words “or the Transport Services Licensing Act 1989”, and substituting the words “the Transport Services Licensing Act 1989, or the Land Transport Act 1998”. |  |
-| 1983, No. 46—The Civil Defence Act 1983 | By omitting from section 18(2) the words “a traffic officer appointed under the Transport Act 1962” and substituting the words “an enforcement officer under the Land Transport Act 1998”. |
-| By omitting from section 18(2) the words “a traffic officer” and substituting the words “an enforcement officer”. |  |
-| 1985, No. 120—The Criminal Justice Act 1985 | By adding to section 83(1)(b) the words “or the Land Transport Act 1998”. |
-| By omitting from section 83(2) the words “driver’s licence (within the meaning of the Transport Act 1962)” and substituting the words “driver licence within the meaning of the Land Transport Act 1998”. |  |
-| By omitting from section 83(5) the expression “sections 33 to 35 and 37 to 41 of the Transport Act 1962” and substituting the words “sections 82, 83, 84, 86, 87, 99, 103 to 105, and 107 of the Land Transport Act 1998”. |  |
-| By omitting from section 83(5) the words “Part IV of”. |  |
-| By omitting from the definition of the term “leasing agreement” in section 84(1) the words “the Transport Act 1962” and substituting the words “the Transport Services Licensing Act 1989”. |  |
-| By repealing the definition of the term “motor vehicle” in section 84(1), and substituting the following definition:<br>“‘Motor vehicle’ means a motor vehicle within the meaning of section 2(1) of the Land Transport Act 1998; but does not include a trailer.” |  |
-| By repealing subsections (2) and (2a) of section 84, and substituting the following subsections:<br>(“(2) Where a person is convicted of an offence punishable by imprisonment for a term of more than 12 months, or by imprisonment for life, or of an offence against any of the provisions of sections 35(1)(a), 35(1)(b), 38(1), 39(1), or 56 to 60 of the Land Transport Act 1998 (which sections relate to driving offences) and the court by or before which the offender is convicted is satisfied that any motor vehicle owned by the offender (whether solely or as joint tenant or tenant in common with any other person or persons) or in which the offender has any interest (whether under a hire purchase agreement, leasing agreement, or otherwise) at the time of conviction—<br>- (“(a) Was used to commit or facilitate the commission of the offence, whether or not the offender was the driver or person in charge; or<br>- (“(b) In the case of an offence against any of the provisions of sections 35(1)(a), 35(1)(b), 36(1)(a), 38(1), 39(1), and 56 to 62 of the Land Transport Act 1998, was being driven by, or in the charge of, the offender at the material time; or<br>- (“(c) Was used by the offender, whether or not the offender was the driver or person in charge, to facilitate the offender’s flight or avoid his or her detection or arrest after the commission of the offence,—<br>the court, in addition to or instead of passing any other sentence or making any other order, may order that the motor vehicle be confiscated.<br>(“(2A) Where, on or after 26 July 1996, a person commits an offence (“‘the first offence’) against any of sections 32(1)(a), 32(1)(b), 35(1)(a), 35(1)(b), 36(1), 56(1), 56(2), 58(1), 60(1), and 61(1) of the Land Transport Act 1998 (which sections relate to driving offences) and, within 4 years after the date of the commission of that offence, commits a further offence (“‘the second offence’) against any of those provisions of the Land Transport Act 1998, whether or not the second offence is of the same kind as the first offence but being an offence that arises from a different incident than the one that gave rise to the first offence, then, the court by or before which the offender is convicted of the second offence, if satisfied that any motor vehicle owned by the offender (whether solely or as joint tenant or tenant in common with any other person or persons) or in which the offender has any interest (whether under a hire purchase agreement, leasing agreement, or otherwise) was being driven by, or in the charge of, the offender at the material time, must order that the motor vehicle be confiscated unless the making of an order will result in extreme hardship to the offender or undue hardship to any other person.<br>(“(2AA) For the purposes of this section, a conviction for an offence against a provision of the Transport Act 1962 corresponding to an offence specified in subsection (2A) is to be treated as a conviction for an offence specified in that subsection.” |  |
-| By inserting in section 87(3)(a), after the words “the motor vehicle” the words “, towing and storing the vehicle (if it was stored under section 97 of the Land Transport Act 1998),”. |  |
-| 1986, No. 6—The Transport (Vehicle and Driver Registration and Licensing) Act 1986 | By omitting from the definition of the term “Authority” in section 2(1) the words “established by section 15 of the Land Transport Act 1993” and substituting the words “continued by section 184 of the Land Transport Act 1998”. |
-| By omitting from the definition of the term “Director” in section 2(1) the words “section 24 of the Land Transport Act 1993” and substituting the words “section 186 of the Land Transport Act 1998”. |  |
-| By inserting in section 2(1), after the definition of the term “officer of the Authority”, the following definition:<br>“‘Prescribed fees’ means the applicable fees and charges prescribed for the purposes of Part I of this Act by regulations made under the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “traffic officer” in section 2(1), and substituting the following definition:<br>“‘Traffic officer’ means an enforcement officer under the Land Transport Act 1998:”. |  |
-| By omitting from section 6A the words “a current vehicle inspection certificate issued under the Transport Act 1962 by an authorised inspection agent” and substituting the words “current evidence of vehicle inspection issued under the Land Transport Act 1998”. |  |
-| By repealing paragraph (ba) of section 7(2), and substituting the following paragraph:<br>- (“(ba) Current evidence of vehicle inspection issued under the Land Transport Act 1998:”. |  |
-| By inserting in section 11(4)(a)(ii), after the words “certificate of fitness” the words “, or evidence of vehicle inspection under the Land Transport Act 1998,”. |  |
-| By inserting in section 19(2)(a)(ii), after the words “certificate of fitness” the words “, or evidence of vehicle inspection under the Land Transport Act 1998,”. |  |
-| By repealing section 19(6). |  |
-| By repealing paragraphs (b), (c), (d), and (i) of section 35A(1). |  |
-| By omitting from section 36 the words “fees and charges” and substituting the words “prescribed fees”. |  |
-| 1987, No. 65—The Conservation Act 1987 (R.S. Vol. 36, p. 1) | By omitting from the definition of the term “vehicle” in section 2(1) the words “Transport Act 1962” and substituting the words “Land Transport Act 1998”. |
-| 1989, No. 14—The Motor Vehicle Securities Act 1989 | By adding to the definition of the term “vehicle identification number” in section 2(1) the words “or rules made under the Land Transport Act 1998”. |
-| 1989, No. 24—The Children, Young Persons, and Their Families Act 1989 | By repealing paragraph (b) of the definition of the term “enforcement officer” in section 2(1), and substituting the following paragraph:<br>- (“(b) An enforcement officer (as defined in section 2(1) of the Land Transport Act 1998):”. |
-| By repealing paragraph (a) of the definition of the term “traffic offence” in section 2(1), and substituting the following paragraph:<br>- (“(a) Any offence against the Transport Act 1962 or the Land Transport Act 1998, or against any regulation or bylaw made under either of those Acts:”. |  |
-| By repealing section 233, and substituting the following section:<br>#### “233 Breath-alcohol and blood-alcohol provisions of Land Transport Act 1998 not affected<br>Nothing in the provisions of sections 214 to 232 limits or affects the powers of an enforcement officer under any of the provisions of sections 68 to 72 of the Land Transport Act 1998.” |  |
-| By omitting from section 293A(1)(b) the words “section 30 or section 30AA or section 30AB of the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |  |
-| By omitting from section 293A(1)(c) the words “section 30A of the Transport Act 1962” and substituting the words “section 65 of the Land Transport Act 1998”. |  |
-| By omitting from section 293A(3) the words “sections 30B to 30D and 33 to 41 of the Transport Act 1962” and substituting the words “Parts 5 to 7 of the Land Transport Act 1998”. |  |
-| By omitting from section 293A(3) the words “Part IV of”. |  |
-| By omitting from section 293A(4) the words “section 30AA(4) or section 30A(1)(a) of the Transport Act 1962” and substituting the words “section 32(1) or section 65(1) of the Land Transport Act 1998”. |  |
-| By omitting from section 293A(5) the words “section 30B(1) of the Transport Act 1962” and substituting the words “section 65(4) of the Land Transport Act 1998”. |  |
-| By repealing section 294, and substituting the following section:<br>#### “294 Demerit points<br>Where—<br>- (“(a) A charge against a young person is proved before a Youth Court; and<br>- (“(b) The offence is such that, if the offender were convicted in a District Court, the Director of Land Transport Safety would be obliged under section 88 of the Land Transport Act 1998 to record demerit points in respect of the offender,—<br>the young person is, unless the information is discharged under section 282 of this Act, deemed, for the purposes of sections 88 to 91 of the Land Transport Act 1998 and of any regulations made under section 167(1)(g) of that Act, to have been convicted of that offence, and the provisions of those sections of that Act and those regulations apply accordingly with all necessary modifications.” |  |
-| By omitting from section 394(4) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |  |
-| 1989, No. 74—The Transport Services Licensing Act 1989 | By omitting from the definition of the term “Authority” in section 2(1), the words “established by section 15 of the Land Transport Act 1993” and substituting the words “continued by section 184 of the Land Transport Act 1998”. |
-| By omitting from the definition of the term “Director” in section 2(1), the words “section 24 of the Land Transport Act 1993” and substituting the words “section 186 of the Land Transport Act 1998”. |  |
-| By repealing the definition of the term “gross laden weight” in section 2(1), and substituting the following definition:<br>“‘Gross laden weight’ has the same meaning as it has in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “motor vehicle” in section 2(1), and substituting the following definition:<br>“‘Motor vehicle’ has the same meaning as it has in section 2(1) of the Land Transport Act 1998:”. |  |
-| By repealing the definition of the term “traffic officer” in section 2(1), and substituting the following definition:<br>“‘Traffic officer’ means an enforcement officer under the Land Transport Act 1998:”. |  |
-| By omitting from section 2(2) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |  |
-| By repealing subsection (2) of section 17, and substituting the following subsection:<br>(“(2) Nothing in this section or in sections 14 to 16 derogates from or affects any power of the Director under the Land Transport Act 1998, or under rules made under that Act, to revoke, suspend, or otherwise deal with any driver licence.” |  |
-| By repealing paragraph (a) of section 18(2), and substituting the following paragraph:<br>- (“(a) Any exemption granted under the Land Transport Act 1998; or”. |  |
-| By omitting from section 19(2)(a) the words “on a form provided by the Director, or in such other manner as may be prescribed by regulations made under the Transport (Vehicle and Driver Registration and Licensing) Act 1986” and substituting the words “in accordance with the Land Transport Act 1998 and rules made under that Act”. |  |
-| By omitting from section 19(2)(a)(i) the words “the Director or as is prescribed in any such regulations” and substituting the words “the Land Transport Act 1998 and rules made under that Act”. |  |
-| By omitting from section 19(2)(d) the words “the Director or prescribed in the regulations” and substituting the words “the Land Transport Act 1998 and rules made under that Act”. |  |
-| By omitting from section 65 the words “under this Act” and substituting the words “for the purposes of this Act”. |  |
-| By repealing section 66(a). |  |
-| By inserting in item 1 of Part II of the First Schedule, after the words “running on” the words “self-laying”. |  |
-| By repealing so much of the Second Schedule as relates to sections 69A(3) and 68B(3) of the Transport Act 1962. |  |
-| By inserting in the appropriate columns in the Second Schedule, after the items relating to the Road User Charges Act 1977, the following items:<br>|  |  |  |  |
-| --- | --- | --- | --- |
-| Land Transport Act 1998 | 52(1)(c) | Contravening section 118 by failing to give information about driver | 15 - |
-|  | 52(1)(b) or (c) | Contravening section 113(2) or (3), or section 115, by failing to comply with directions given by enforcement officer | 25 25 |
-|  | 52(1)(c) | Failing to comply with direction of enforcement officer given under section 125 or section 126 about stopping, inspecting, weighing, or off-loading overweight vehicle | 25 25 | |  |
-| By repealing paragraph (c) of clause 18 of the Annex to Part III of the Third Schedule, and substituting the following paragraph:<br>- (“(c) Operate the vehicle, or permit it to be operated, in circumstances that constitute an offence by the driver against any of sections 56, 57, and 58 of the Land Transport Act 1998:”. |  |
-| By inserting in paragraph (f) of that clause 18, after the words “the Transport Act 1962,” the words “the Land Transport Act 1998,”. |  |
-| By inserting in that paragraph (f) of clause 18, after the word “regulations,” the word “rules,”. |  |
-| 1989, No. 75—The Transit New Zealand Act 1989 | By omitting from the definition of the term “Director of Land Transport Safety” in section 2(1), the words “section 24 of the Land Transport Act 1993” and substituting the words “section 186 of the Land Transport Act 1998”. |
-| By omitting from paragraph (a) of the definition of the term “fees and charges” in section 2(1) the words “levied under”, and substituting the words “prescribed for the purposes of”. |  |
-| By omitting from the definition of the term “Land Transport Safety Authority” in section 2(1) the words “established by section 15 of the Land Transport Act 1993” and substituting the words “continued by section 184 of the Land Transport Act 1998”. |  |
-| By repealing the definition of the terms “national land transport strategy” and “strategy” in section 2(1), and substituting the following definition:<br>“‘National land transport strategy’ or ‘strategy’ means a national land transport strategy completed and signed by the Minister under section 171 of the Land Transport Act 1998, as from time to time amended under section 173 of that Act:”. |  |
-| By omitting from the definition of the term “regional land transport committee” in section 2(1) the words “section 29I of the Land Transport Act 1993” and substituting the words “section 178 of the Land Transport Act 1998”. |  |
-| By omitting from the definition of the term “regional land transport strategy” in section 2(1), the words “section 29F of the Land Transport Act 1993” and substituting the words “section 175 of the Land Transport Act 1998”. |  |
-| By repealing the definition of the term “traffic officer” in section 2(1), and substituting the following definition:<br>“‘Traffic officer’ means an enforcement officer under the Land Transport Act 1998:”. |  |
-| By omitting from section 3C(1)(g) the words “the Land Transport Act 1993” and substituting the words “the Land Transport Act 1998”. |  |
-| By omitting from paragraph (b), and also from paragraph (c), of section 8 the words “payable under”, and substituting in each case the words “payable for the purposes of”. |  |
-| By omitting from section 10(2)(b)(iii) the words “in accordance with”, and substituting the words “for the purposes of”. |  |
-| By omitting from section 42F(10) the words “established under section 29I of the Land Transport Act 1993”. |  |
-| By omitting from section 42M(3)(c) the words “prepared under section 29F of the Land Transport Act 1993”. |  |
-| By inserting in section 61(2B), after the words “the Transport Act 1962,” the words “or under regulations or rules made under the Land Transport Act 1998,”. |  |
-| By omitting from section 79(5)(a) the words “and of any regulations in force under that Act” and substituting the words “and the Land Transport Act 1998, and of any regulations or rules in force under either of those Acts”. |  |
-| 1990, No. 32—The New Zealand Walkways Act 1990 (R.S. Vol. 36, p. 583) | By omitting from the definition of the term “motor vehicle” in section 2 the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |
-| 1990, No. 99—The Transport Accident Investigation Commission Act 1990 | By omitting from the definition of the term “Land Transport Authority” in section 2 the words “established by section 15 of the Land Transport Act 1993” and substituting the words “continued by section 184 of the Land Transport Act 1998”. |
-| 1991, No. 69—The Resource Management Act 1991 (R.S. Vol. 32, p. 131) | By omitting from section 326(1)(b) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |
-| 1991, No. 150—The Building Act 1991 | By omitting from section 3(1)(e) the words “section 2(1) of the Transport Act 1962 and section 2(1) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986” and substituting the words “section 2(1) of the Land Transport Act 1998”. |
-| 1992, No. 13—The Accident Rehabilitation and Compensation Insurance Act 1992 | By omitting from the definition of the term “road” in section 3 the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |
-| 1992, No. 122—The Electricity Act 1992 | By omitting from the definition of the term “vehicle” in section 2(1) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |
-| 1992, No. 124—The Gas Act 1992 | By adding to section 3(2)(a)(iii) the words “or the Land Transport Act 1998”. |
-| 1993, No. 28—The Privacy Act 1993 | By omitting from Part I of the Second Schedule the expression “Sections 18 and 45” where it appears in the second column opposite the entry relating to the Transport (Vehicle and Driver Registration and Licensing) Act 1986, and substituting the expression “Section 18”. |
-| By adding to Part I of the Second Schedule the following entries:<br>“Land Transport Act 1998 Section 199”. |  |
-| By omitting from the first column of the Fifth Schedule, under the heading “Land Transport Safety Authority Records” the words “Drivers’ licences register” and substituting the words “Driver licence register (except photographic images on driver licences)”. |  |
-| By omitting from the second column under that heading the word “drivers’ licences (whether issued by the Land Transport Safety Authority of New Zealand or a local body)” and substituting the words “driver licences”. |  |
-| By omitting from the third column of the Fifth Schedule, opposite the item relating to the motor vehicles register, the words “Section 17(1) of the Land Transport Act 1993” and substituting the words “Section 190(1) of the Land Transport Act 1998”. |  |
-| 1994, No. 164—The Income Tax Act 1994 | By omitting from paragraph (b) of the definition of the term “motor vehicle” in section OB 1 the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |
-| By repealing paragraph (a) of the definition of the term “motorcar” in section OB 1, and substituting the following paragraph:<br>- (“(a) In the definition of qualifying asset’ and in section EG 18, means a motor vehicle (other than a motor cycle or moped) designed exclusively or principally for the carriage of persons not exceeding 9 in number, inclusive of the driver; and includes a motor vehicle which is designed principally for the carriage of passengers but which has rear doors and collapsible rear seats:”. |  |
-| 1996, No. 30—The Hazardous Substances and New Organisms Act 1996 | By omitting from the definition of the term “motor vehicle” in section 2(1) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |
-| By omitting from the definition of the term “road” in section 2(1) the words “the Transport Act 1962” and substituting the words “the Land Transport Act 1998”. |  |
-| 1997, No. 3—The Transport Amendment Act 1997 | By repealing section 3(2). |
-| 1997, No. 60—The Trans-Tasman Mutual Recognition Act 1997 | By omitting from Schedule 3, under the heading *Laws Relating to Road Vehicles*, the words “Land Transport Act 1993” and substituting the words “Land Transport Act 1998”. |
+| Enactment | Amendment |  |  |  |
+| --- | --- | --- | --- | --- |
+| 1950, No 52—The [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) (RS Vol 18, p 409) | By omitting from the definition of the term **tractor** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) the words “the Transport Act 1962”, and substituting the words “the Transport (Vehicle and Driver Registration and Licensing) Act 1986”. |  |  |  |
+| 1956, No 65—The [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) (RS Vol 31, p 467) | By omitting from section [22C(2)(i)](../1956/65-health-act-1956.md#DLM306636) the words “Ministry of Transport”, and substituting the words “Land Transport Safety Authority of New Zealand”. |  |  |  |
+| 1957, No 87—The [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (RS Vol 9, p 583) | By inserting in the definition of the term **infringement notice** in section 2(1), after paragraph (f), the following paragraph:<br>- (fa) Section 139 of the Land Transport Act 1998; or<br>.<br>By repealing sections [9D](../1957/87-summary-proceedings-act-1957.md#DLM311170) and [9E](../1957/87-summary-proceedings-act-1957.md#DLM311173) (as inserted by section [3(1)](77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) of the [Summary Proceedings Amendment Act (No 2) 1998](77-summary-proceedings-amendment-act-no-2-1998.md#DLM427928)), and substituting the following sections:<br>#### 9D Power to impose penalties provided for in Land Transport Act 1998<br>(1) Where a person who is charged with any summary offence to which section 9C applies is found guilty of that offence by a Court presided over by a District Court Judge or pleads guilty to that offence, a Court presided over by one or more Community Magistrates—<br>- (a) May, if that offence is an offence to which section 80 of the Land Transport Act 1998 applies, make, under that section, an order disqualifying the person from holding or obtaining a driver licence for such period as the Court thinks fit, whether or not the Court imposes any other penalty for the offence:<br>- (b) Must, if that offence is a first or second offence to which section 32 of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to sections 81 and 94 of that Act an order under section 32 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:<br>- (c) Must, if that offence is an offence to which section 35 or section 38 of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to sections 81 and 94 of that Act, an order under section 35 or section 38 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:<br>- (d) Must, if that offence is a first or second offence to which section 56 or section 58 or section 60 of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to sections 81 and 94 of that Act, an order under section 56 or section 58 or section 60 of that Act disqualifying the person from holding or obtaining a driver licence for 6 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:<br>- (e) Must, if that offence is an offence to which section 57 of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to sections 81 and 94 of that Act, an order under section 57 of that Act disqualifying the person from holding or obtaining a driver licence for 3 months or more, unless the Court for special reasons relating to the offence thinks fit to order otherwise:<br>- (f) May, if that offence is an offence to which section 59 of the Land Transport Act 1998 applies, make an order under that section disqualifying the person from holding or obtaining a driver licence for such period as the Court thinks fit, whether or not the Court imposes any other penalty for the offence:<br>- (g) Must, if the offence is one to which section 65 of the Land Transport Act 1998 applies, make, subject to subsection (3) of that section, an order under that section requiring the person to attend an Assessment Centre and disqualifying the person from holding or obtaining a driver licence until the Director makes an order under section 100 of that Act removing that disqualification:<br>- (h) Must, if the offence is one to which section 63 of the Land Transport Act 1998 applies, make, in addition to any other penalty the Court may impose, and notwithstanding section 94 of that Act, an order under section 63 of that Act disqualifying the person from driving any vehicle being used in a transport service (other than a rental service) for such period exceeding 1 year but not exceeding 10 years as the Court thinks fit.<br>(2) Nothing in this section restricts section 9C or any other duty or power of a Court presided over by one or more Community Magistrates—<br>- (a) To disqualify any person from holding or obtaining a driver licence; or<br>- (b) To impose any other penalty.<br>#### 9E Ancillary powers under Criminal Justice Act 1985 and Land Transport Act 1998<br>A Court presided over by one or more Community Magistrates has, in exercising any power conferred on it by section 9C or section 9D,—<br>- (a) Power to make, under section 138 of the Criminal Justice Act 1985 (which relates to the power to clear the Court and to forbid reports of proceedings), orders of any kind described in subsection (2) of that section:<br>- (b) Power to make orders under section 140 of the Criminal Justice Act 1985 (which relates to the power to prohibit the publication of names and other particulars):<br>- (c) All the powers and processes that a court has under the Criminal Justice Act 1985 or the Land Transport Act 1998 for the purpose of perfecting, or giving full effect to, any sentence imposed or order made under any of the provisions of those Acts referred to in section 9C or section 9D.<br>By inserting in section [19B(1)](../1957/87-summary-proceedings-act-1957.md#DLM311308), after the words “the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)”, the words “or section 69 of the Land Transport Act 1998”.<br>By omitting from section [19B(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311308) the words “that Act”, and substituting the words “the Transport Act 1962 or section 77(3)(a) of the Land Transport Act 1998”.<br>By omitting from section [19B(1)(b)](../1957/87-summary-proceedings-act-1957.md#DLM311308) the words “that Act”, and substituting the words “the Transport Act 1962 or section 2(1) of the Land Transport Act 1998,”.<br>By omitting from section [19B(6)](../1957/87-summary-proceedings-act-1957.md#DLM311308) the words “means a traffic officer or a constable” and substituting the words “has the same meaning as it has in section 2(1) of the Land Transport Act 1998”.<br>By omitting from section [20A(3)(c)(ii)](../1957/87-summary-proceedings-act-1957.md#DLM311328) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”.<br>By repealing paragraph [(b)](../1957/87-summary-proceedings-act-1957.md#DLM311328) of section 20A(10), and substituting the following paragraph:<br>- (b) An enforcement officer under the Land Transport Act 1998:<br>.<br>By repealing subsection [(12)](../1957/87-summary-proceedings-act-1957.md#DLM311328) of section 20A, and substituting the following subsection:<br>(12) For the purposes of this section, the term **minor offence** means,—<br>- (a) In the case of a summary offence under the Transport Act 1962 or the Land Transport Act 1998, any summary offence under either of those Acts for which the defendant is not liable on conviction to a sentence of imprisonment or to a fine exceeding $2,000:<br>- (b) In any other case, means any summary offence for which the defendant is not liable on conviction to a sentence of imprisonment or to a fine exceeding $500.<br>By inserting in section [21](../1957/87-summary-proceedings-act-1957.md#DLM311346), after subsection [(2)](../1957/87-summary-proceedings-act-1957.md#DLM311346), the following subsection:<br>(2A) For the purposes of this section, a reminder notice that is in a form prescribed under the Land Transport Act 1998 is to be treated as containing substantially the same particulars as the relevant infringement notice under that Act.<br>By inserting in section [24(1)(d)](../1957/87-summary-proceedings-act-1957.md#DLM311378), after the words “the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md),”, the words “the Land Transport Act 1998,”.<br>By repealing paragraph [(d)](../1957/87-summary-proceedings-act-1957.md#DLM311391) of section 25(1), substituting the following paragraph:<br>- (d) In the case of a summons to the defendant or other document required to be served on the defendant in proceedings for an offence against any Act, regulation, or bylaw to which section 68B(1) of the Transport Act 1962 or section 113(1) of the Land Transport Act 1998 applies, an enforcement officer under the Land Transport Act 1998:<br>.<br>By repealing the item relating to the Transport Act 1962 in Part 2 of Schedule 1.<br>By inserting in Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1, in its appropriate alphabetical order, the following item: |  |  |  |
+|  | “The Land Transport Act 1998 | 32(4) | Driving while disqualified or contrary to limited licence or while licence suspended or revoked. |  |
+|  |  | 36(1) | Reckless or dangerous driving causing injury or death, or failing to stop and render assistance after person injured or killed. |  |
+|  |  | 39(1) | Causing injury or death while carelessly using vehicle. |  |
+|  |  | 56(4) | Contravening specified breath or blood-alcohol limit. |  |
+|  |  | 58(3) | Driving while under influence of drink or drug to such an extent as to be incapable of proper control of vehicle. |  |
+|  |  | 60(3) | Failing or refusing to allow blood specimen to be taken. |  |
+|  |  | 61(1),(2) | Causing injury or death while in charge of vehicle and having breath or blood alcohol level over specified limit, or to such an extent as to be incapable of proper control of vehicle. |  |
+|  |  | 62(1) | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section [61](#DLM434807)).” |  |
+| 1960, No 30—The Animals Protection Act 1960 (RS Vol 6, p 1) | By omitting from section 8(1) the words “a traffic officer under the Transport Act 1962”, and substituting the words “an enforcement officer under the Land Transport Act 1998”.<br>By omitting from section 8(2) the words “a traffic officer”, and substituting the words “an enforcement officer under the Land Transport Act 1998”. |  |  |  |
+| 1962, No 135—The [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (RS Vol 16, p 659) | By repealing section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).<br>By inserting in section [30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), after the words “for an offence against”, the words “or in respect of”.<br>By repealing paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of section 30(3), and substituting the following paragraph:<br>- (b) Section 4 of the Railway Safety and Corridor Management Act 1992 (which relates to traffic at level crossings); or<br>.<br>By omitting from section [30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “driver's licence”, and substituting the words “driver licence”.<br>By repealing subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of section 42A, and substituting the following subsection:<br>(1) In this Act, the term **infringement offence** means a stationary vehicle offence.<br>By repealing subsection [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of section 42A, and substituting the following subsection:<br>(7) An infringement notice may be in the same form as an infringement notice under section 139(4) of the Land Transport Act 1998, so long as the associated reminder notice contains the details set out in section 140 of that Act; and those sections 139 and 140 apply with any necessary modifications for the purposes of this subsection.<br>By repealing subsection [(8A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of section 42A, and substituting the following subsection:<br>(8A) The infringement fee payable for a stationary vehicle offence is the infringement fee specified in the Second Schedule for the offence that constitutes the stationary vehicle offence.<br>By omitting from section [42A(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “officer of the Authority” and “officer”, and substituting, respectively, the words “employee of the Authority” and “employee”.<br>By omitting from section [43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “or section 69C of this Act”.<br>By omitting from section [52(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “Part II of the Land Transport Act 1993”, and substituting the words “the Land Transport Act 1998”.<br>By inserting in section [52A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), after the word “regulation,”, the word “rule,”.<br>By repealing paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of section 52A, and substituting the following paragraph:<br>- (a) A road controlling authority in accordance with any ordinary rule or emergency rule made under the Land Transport Act 1998; or<br>.<br>By inserting in section [64(1)(aa)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), after the word “by”, the words “or on behalf of”.<br>By omitting from section [64(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “section 54 of the New Zealand Railways Corporation Act 1981”, and substituting the words “section 4 of the Railway Safety and Corridor Management Act 1992”.<br>By omitting from sections [70C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [70D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [79A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [196A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), and [196B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “officer of the Authority” wherever they appear, and substituting in each case the words “employee of the Authority”.<br>By omitting from sections [70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and [70C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “authorised officer of the Authority” wherever they appear, and substituting in each case the words “authorised employee of the Authority”.<br>By omitting from section [70D(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “officer of the Authority”, and substituting the words “other person”.<br>By inserting in [70D(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), after the words “constable or officer”, the words “or other authorised person”.<br>By omitting from section [70D(8)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “officer of the Authority”, and substituting the words “other person”.<br>By omitting from section [70D(8)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “officer of the Authority”, and substituting the words “other person”.<br>By omitting from section [70D(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “or other officer”, and substituting the words “or other authorised person”.<br>By omitting from section [70H(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “driver's licence”, and substituting the words “driver licence”.<br>By omitting from section [70H(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) the words “under section 48(2)(e) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986”.<br>By repealing section [77(1)(fg)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).<br>By repealing section [199(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md). |  |  |  |
+| 1964, No 135—The [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) (RS Vol 34, p 355) | By repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of section 201A and substituting the following subsection:<br>(2) For the purposes of section 201D,—<br>**Contract**, in relation to the carriage of passengers or goods or the letting of motor vehicles on hire by any transport service,—<br>- (a) Means a contract in writing signed by the parties to it for the carriage of any passenger or goods or letting of a motor vehicle on hire (otherwise than under a hire-purchase agreement) on a specified occasion or on specified occasions or during a specified period; and<br>- (b) Includes a contract for the carriage of passengers for hire by means of taxicab, whether or not the contract is in writing; but<br>- (c) Does not include a contract which is evidenced by the issue of a ticket:<br>**Passenger service** and **rental service** have the meanings given to them in the Transport Services Licensing Act 1989<br>**Taxicab service** means a passenger service. |  |  |  |
+| 1966, No 51—The [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) (RS Vol 17, p 1) | By omitting from section [9(7)](../1966/51-airport-authorities-act-1966.md#DLM380054) the expression “41B”, and substituting the expression “41A”. |  |  |  |
+| 1968, No 35—The [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) (RS Vol 28, p 341) | By omitting from the definition of the term **personal chattels** in section [2(1)](../1968/35-estate-and-gift-duties-act-1968.md#DLM385598) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”. |  |  |  |
+| 1974, No 66—The [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (RS Vol 25, p 1) | By omitting from the definition of the term **vehicle** in section [336(14)](../1974/66-local-government-act-1974.md#DLM420469) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”.<br>By omitting from section [591A(1)(d)](../1974/66-local-government-act-1974.md#DLM422379) the words “section 2 of the Transport Act 1962”, and substituting the expression “subsection (5)”.<br>By adding to section [591A](../1974/66-local-government-act-1974.md#DLM422379) the following subsection:<br>(5) In this section,—<br>**Motorcar**—<br>- (a) Means a motor vehicle (other than a motor cycle or moped) designed exclusively or principally for the carriage of persons not exceeding 9 in number inclusive of the driver; and<br>- (b) Includes a motor vehicle which is designed principally for the carriage of passengers but which has rear doors and collapsible rear seats:<br>**Motor cycle**—<br>- (a) Means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a side car; and<br>- (b) Includes any vehicle with motor cycle controls that has an engine cylinder capacity exceeding 50 cubic centimetres or has a maximum speed exceeding 50 kilometres per hour; but<br>- (c) Does not include a moped.<br>By inserting in clause [11C](../1974/66-local-government-act-1974.md#DLM425718) of Schedule 10, after paragraph [(e)](../1974/66-local-government-act-1974.md#DLM425718), the following paragraph:<br>- (ea) The Land Transport Act 1998:<br>.<br>By omitting from clause [11C(f)](../1974/66-local-government-act-1974.md#DLM425718) of Schedule 10 the expression “paragraphs (a) to (e)”, and substituting the expression “paragraphs (a) to (ea)”. |  |  |  |
+| 1975, No 127—The Motor Vehicle Dealers Act 1975 (RS Vol 5, p 749) | By adding to the definition of the term **defect** in section 2(1) the words “or evidence of vehicle inspection under the Land Transport Act 1998.”<br>By inserting in the definition of the term **secondhand motor vehicle** in section 2(1), after the words “the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or”, the words “the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or”.<br>By inserting in section 93(2)(a), after the words “the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)”, the words “or current evidence of vehicle inspection issued under the Land Transport Act 1998”.<br>By inserting in section 102A(a), after the words “the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)”, the words “or current evidence of vehicle inspection under the Land Transport Act 1998”. |  |  |  |
+| 1977, No 66—The [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) (RS Vol 36, p 603) | By omitting from section [110(7)](../1977/66-reserves-act-1977.md#DLM445038) the words “the Transport Act 1962”, and substituting the words “the Transport (Vehicle and Driver Registration and Licensing) Act 1986”. |  |  |  |
+| 1977, No 84—The Gaming and Lotteries Act 1977 (RS Vol 33, p 17) | By omitting from the definition of the term **vehicle** in section 2(1) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”. |  |  |  |
+| 1977, No 124—The [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) (RS Vol 21, p 759) | By omitting from the definition of the term **owner** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”.<br>By repealing the definitions of the terms **trailer** and **unladen weight**, and substituting the following definitions:<br>**Trailer**—<br>- (a) Means a vehicle without motive power that is capable of being drawn or propelled by a motor vehicle from which it is readily detachable; but<br>- (b) Does not include—<br>- (i) A sidecar attached to a motor cycle; or<br>- (ii) A vehicle normally propelled by mechanical power while it is being temporarily towed without the use of its own power:<br>**Unladen weight**, in relation to a vehicle, means the weight of the vehicle together with the fuel in its fuel system (if any) and the equipment and accessories on the vehicle that are necessary for its operation for the purpose for which it was designed<br>.<br>By omitting from the definition of the term **vehicle** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”.<br>By omitting from the definition of the term **weight** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) the words “Land Transport Safety Authority of New Zealand” in both places where they appear, and substituting in each case the words “Minister of Police”.<br>By omitting from the definition of the term **weight** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”.<br>By inserting in section [23(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), after the words “or a distance recorder offence”, the words “or as an infringement offence under the Land Transport Act 1998”<br>By inserting in section [23(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), after the words “section 42A of that Act”, the words “or the Land Transport Act 1998”.<br>By omitting from section [23A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) the words “or any regulations made under this Act or the Transport Act 1962”, and substituting the words “or the Land Transport Act 1998 or any regulations made under any of those Acts”.<br>By omitting from section [23B(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) the word “officer”, and substituting the word “employee”.<br>By omitting from section [23B(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) the words “established by section 15 of the Land Transport Act 1993”, and substituting the words “of New Zealand”.<br>By omitting from section [23B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) the words “that authorised officer or employee”, and substituting the words “that authorised employee”.<br>By repealing section [24(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md).<br>By inserting in section [24(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), after the words “warrant of fitness”, the words “, or evidence of vehicle inspection under the Land Transport Act 1998,”. |  |  |  |
+| 1979, No 41—The [Litter Act 1979](../1979/41-litter-act-1979.md#DLM33081) | By repealing the definition of the term **Traffic Officer** in section [2(1)](../1979/41-litter-act-1979.md#DLM33087), and substituting the following definition:<br>**Traffic officer** means an enforcement officer under the Land Transport Act 1998<br>. |  |  |  |
+| 1980, No 66—The [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) (RS Vol 36, p 517) | By omitting from the definition of the term **motor vehicle** in section [2](../1980/66-national-parks-act-1980.md#DLM36968) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”.<br>By omitting from the definition of the term **vehicle** in section [2](../1980/66-national-parks-act-1980.md#DLM36968) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”.<br>By omitting from section [71(9)](../1980/66-national-parks-act-1980.md#DLM38513) the words “the Transport Act 1962”, and substituting the words “the Transport (Vehicle and Driver Registration and Licensing) Act 1986”. |  |  |  |
+| 1981, No 12—The [Petroleum Demand Restraint Act 1981](../1981/12-petroleum-demand-restraint-act-1981.md#DLM43598) | By adding to section [8(1)](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44039) the expression “; or” and also the following paragraph:<br>- (d) The Land Transport Act 1998.<br>By repealing section [19](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44060), and substituting the following section:<br>#### 19<br>Powers of enforcement officers—An enforcement officer under the Land Transport Act 1998, if for the time being in uniform or in possession of any warrant or other evidence of his or her authority as an enforcement officer, is authorised to enforce the provisions of this Act or any regulations made under this Act on any road as defined in section 2 of that Act.<br>By adding to the definition of the term **proceedings** in section [22(1)](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44067) the words “or under section 139 of the Land Transport Act 1998”.<br>By omitting from section [22(2)(b)](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44067) the words “section 16 of the Transport Act 1962”, and substituting the words “section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986”.<br>By inserting in section [22(8)](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44067), after the words “the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)”, the words “and section 139 of the Land Transport Act 1998,”.<br>By repealing subsections [(9)](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44067) and [(10)](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44067) of section 22, and substituting the following subsections:<br>(9) Where any petroleum demand restraint regulations specify that an offence against those regulations is an infringement offence, those regulations must specify the infringement fee (which fee must not exceed $100) that is payable in respect of that offence and that infringement fee is,—<br>- (a) For the purposes of section 42A of the Transport Act 1962 deemed to be specified in respect of that offence in the Second Schedule of that Act:<br>- (b) For the purposes of sections 138 to 141 of the Land Transport Act 1998, deemed to be specified in respect of that offence by regulations made under that Act.<br>(10) In this section,—<br>**Motor vehicle** has the meaning given to it in section 2(1) of the Land Transport Act 1998<br>**Use**, in relation to a motor vehicle, includes driving, drawing, or propelling by means of another vehicle, and permitting to be on a road. |  |  |  |
+| 1981, No 23—The [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098) | By repealing the definition of the term **Traffic Officer** in section [2](../1981/23-juries-act-1981.md#DLM44604), and substituting the following definition:<br>**Traffic Officer** means an enforcement officer under the Land Transport Act 1998 |  |  |  |
+| 1981, No 35—The [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) | By omitting from section [239(8)](../1981/35-public-works-act-1981.md#DLM48377) the words “the Transport Act 1962”, and substituting the words “the Transport (Vehicle and Driver Registration and Licensing) Act 1986”. |  |  |  |
+| 1981, No 119—The [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) | By omitting from subsection [(4)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57626), and also from subsection [(5)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57626), of section [16](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57626) the words “Part VII of the Transport Act 1962”, and substituting in each case the words “the Transport Services Licensing Act 1989”.<br>By omitting from section [119A](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58271) the words “or the Transport Services Licensing Act 1989”, and substituting the words “the Transport Services Licensing Act 1989, or the Land Transport Act 1998”. |  |  |  |
+| 1983, No 46—The Civil Defence Act 1983 | By omitting from section 18(2) the words “a traffic officer appointed under the Transport Act 1962”, and substituting the words “an enforcement officer under the Land Transport Act 1998”.<br>By omitting from section 18(2) the words “a traffic officer”, and substituting the words “an enforcement officer”. |  |  |  |
+|  |  |  |  |  |
+| 1986, No 6—The [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | By omitting from the definition of the term **Authority** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) the words “established by section 15 of the Land Transport Act 1993”, and substituting the words “continued by section 184 of the Land Transport Act 1998”.<br>By omitting from the definition of the term **Director** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) the words “section 24 of the Land Transport Act 1993”, and substituting the words “section 186 of the Land Transport Act 1998”.<br>By inserting in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), after the definition of the term **officer of the Authority**, the following definition:<br>**Prescribed fees** means the applicable fees and charges prescribed for the purposes of Part I of this Act by regulations made under the Land Transport Act 1998<br>.<br>By repealing the definition of the term **traffic officer** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), and substituting the following definition:<br>**Traffic officer** means an enforcement officer under the Land Transport Act 1998<br>.<br>By omitting from section [6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) the words “a current vehicle inspection certificate issued under the Transport Act 1962 by an authorised inspection agent”, and substituting the words “current evidence of vehicle inspection issued under the Land Transport Act 1998”.<br>By repealing paragraph [(ba)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of section 7(2), and substituting the following paragraph:<br>- (ba) Current evidence of vehicle inspection issued under the Land Transport Act 1998:<br>.<br>By inserting in section [11(4)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), after the words “certificate of fitness”, the words “, or evidence of vehicle inspection under the Land Transport Act 1998,”.<br>By inserting in section [19(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), after the words “certificate of fitness”, the words “, or evidence of vehicle inspection under the Land Transport Act 1998,”.<br>By repealing section [19(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md).<br>By repealing paragraphs [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), and [(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of section 35A(1).<br>By omitting from section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) the words “fees and charges”, and substituting the words “prescribed fees”. |  |  |  |
+| 1987, No 65—The [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) (RS Vol 36, p 1) | By omitting from the definition of the term **vehicle** in section [2(1)](../1987/65-conservation-act-1987.md#DLM103616) the words “Transport Act 1962”, and substituting the words “Land Transport Act 1998”. |  |  |  |
+| 1989, No 14—The Motor Vehicle Securities Act 1989 | By adding to the definition of the term **vehicle identification number** in section 2(1) the words “or rules made under the Land Transport Act 1998”. |  |  |  |
+| 1989, No 24—The [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) | By repealing paragraph (b) of the definition of the term **enforcement officer** in section [2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094), and substituting the following paragraph:<br>- (b) An enforcement officer (as defined in section 2(1) of the Land Transport Act 1998):<br>.<br>By repealing paragraph (a) of the definition of the term **traffic offence** in section [2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094), and substituting the following paragraph:<br>- (a) Any offence against the Transport Act 1962 or the Land Transport Act 1998, or against any regulation or bylaw made under either of those Acts:<br>.<br>By repealing section [233](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152936), and substituting the following section:<br>#### 233<br>Breath-alcohol and blood-alcohol provisions of Land Transport Act 1998 not affected—Nothing in the provisions of sections 214 to 232 limits or affects the powers of an enforcement officer under any of the provisions of sections 68 to 72 of the Land Transport Act 1998.<br>By omitting from section [293A(1)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153459) the words “section 30 or section 30AA or section 30AB of the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”.<br>By omitting from section [293A(1)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153459) the words “section 30A of the Transport Act 1962”, and substituting the words “section 65 of the Land Transport Act 1998”.<br>By omitting from section [293A(3)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153459) the words “sections 30B to 30D and 33 to 41 of the Transport Act 1962”, and substituting the words “Parts 5 to 7 of the Land Transport Act 1998”.<br>By omitting from section [293A(3)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153459) the words “Part IV of”.<br>By omitting from section [293A(4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153459) the words “section 30AA(4) or section 30A(1)(a) of the Transport Act 1962”, and substituting the words “section 32(1) or section 65(1) of the Land Transport Act 1998”.<br>By omitting from section [293A(5)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153459) the words “section 30B(1) of the Transport Act 1962”, and substituting the words “section 65(4) of the Land Transport Act 1998”.<br>By repealing section [294](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153468), and substituting the following section:<br>#### 294 Demerit points<br>Where—<br>- (a) A charge against a young person is proved before a Youth Court; and<br>- (b) The offence is such that, if the offender were convicted in a District Court, the Director of Land Transport Safety would be obliged under section 88 of the Land Transport Act 1998 to record demerit points in respect of the offender,—<br>the young person is, unless the information is discharged under section 282 of this Act, deemed, for the purposes of sections 88 to 91 of the Land Transport Act 1998 and of any regulations made under section 167(1)(g) of that Act, to have been convicted of that offence, and the provisions of those sections of that Act and those regulations apply accordingly with all necessary modifications.<br>By omitting from section [394(4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154539) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”. |  |  |  |
+| 1989, No 74—The [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) | By omitting from the definition of the term **Authority** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), the words “established by section 15 of the Land Transport Act 1993”, and substituting the words “continued by section 184 of the Land Transport Act 1998”.<br>By omitting from the definition of the term **Director** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), the words “section 24 of the Land Transport Act 1993”, and substituting the words “section 186 of the Land Transport Act 1998”.<br>By repealing the definition of the term **gross laden weight** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), and substituting the following definition:<br>**Gross laden weight** has the same meaning as it has in section 2(1) of the Land Transport Act 1998<br>.<br>By repealing the definition of the term **motor vehicle** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), and substituting the following definition:<br>**Motor vehicle** has the same meaning as it has in section 2(1) of the Land Transport Act 1998<br>.<br>By repealing the definition of the term **traffic officer** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), and substituting the following definition:<br>**Traffic officer** means an enforcement officer under the Land Transport Act 1998<br>.<br>By omitting from section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”.<br>By repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of section 17, and substituting the following subsection:<br>(2) Nothing in this section or in sections 14 to 16 derogates from or affects any power of the Director under the Land Transport Act 1998, or under rules made under that Act, to revoke, suspend, or otherwise deal with any driver licence.<br>By repealing paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of section 18(2), and substituting the following paragraph:<br>- (a) Any exemption granted under the Land Transport Act 1998, or<br>By omitting from section [19(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) the words “on a form provided by the Director, or in such other manner as may be prescribed by regulations made under the Transport (Vehicle and Driver Registration and Licensing) Act 1986”, and substituting the words “in accordance with the Land Transport Act 1998 and rules made under that Act”.<br>By omitting from section [19(2)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) the words “the Director or as is prescribed in any such regulations”, and substituting the words “the Land Transport Act 1998 and rules made under that Act”.<br>By omitting from section [19(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) the words “the Director or prescribed in the regulations”, and substituting the words “the Land Transport Act 1998 and rules made under that Act”.<br>By omitting from section [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) the words “under this Act”, and substituting the words “for the purposes of this Act”.<br>By repealing section [66(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).<br>By inserting in item 1 of Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of Schedule 1, after the words “running on”, the words “self-laying”.<br>By repealing so much of Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) as relates to sections [69A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and [68B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).<br>By inserting in the appropriate columns in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), after the items relating to the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the following items: |  |  |  |
+|  | Land Transport Act 1998 | 52(1)(c) | Contravening section [118](#DLM435112) by failing to give information about driver | 15 - |
+|  |  | 52(1)(b) or (c) | Contravening section [113(2)](#DLM435099) or [(3)](#DLM434504), or section [115](#DLM435107), by failing to comply with directions given by enforcement officer | 25 25 |
+|  |  | 52(1)(c) | Failing to comply with direction of enforcement officer given under section [125](#DLM435125) or section [126](#DLM435126) about stopping, inspecting, weighing, or off-loading overweight vehicle | 25 25 |
+|  | By repealing paragraph (c) of clause [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Annex to Part 3 of Schedule 3, and substituting the following paragraph:<br>- (c) Operate the vehicle, or permit it to be operated, in circumstances that constitute an offence by the driver against any of sections 56, 57, and 58 of the Land Transport Act 1998:<br>.<br>By inserting in paragraph [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of that clause 18, after the words “the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md),”, the words “the Land Transport Act 1998,”.<br>By inserting in that paragraph [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of clause 18, after the word “regulations,”, the word “rules,”. |  |  |  |
+| 1989, No 75—The [Transit New Zealand Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) | By omitting from the definition of the term **Director of Land Transport Safety** in section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374), the words “section 24 of the Land Transport Act 1993”, and substituting the words “section 186 of the Land Transport Act 1998”.<br>By omitting from paragraph (a) of the definition of the term **fees and charges** in section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) the words “levied under” and substituting the words “prescribed for the purposes of”.<br>By omitting from the definition of the term **Land Transport Safety Authority** in section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) the words “established by section 15 of the Land Transport Act 1993”, and substituting the words “continued by section 184 of the Land Transport Act 1998”.<br>By repealing the definition of the terms **national land transport strategy** and **strategy** in section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374), and substituting the following definition:<br>**National land transport strategy** or **strategy** means a national land transport strategy completed and signed by the Minister under section 171 of the Land Transport Act 1998, as from time to time amended under section 173 of that Act<br>.<br>By omitting from the definition of the term **regional land transport committee** in section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) the words “section 29I of the Land Transport Act 1993”, and substituting the words “section 178 of the Land Transport Act 1998”.<br>By omitting from the definition of the term **regional land transport strategy** in section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374), the words “section 29F of the Land Transport Act 1993”, and substituting the words “section 175 of the Land Transport Act 1998”.<br>By repealing the definition of the term **traffic officer** in section [2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374), and substituting the following definition:<br>**Traffic officer** means an enforcement officer under the Land Transport Act 1998<br>.<br>By omitting from section [3C(1)(g)](../1989/75-transit-new-zealand-act-1989.md#DLM174441) the words “the Land Transport Act 1993”, and substituting the words “the Land Transport Act 1998”.<br>By omitting from paragraph [(b)](../1989/75-transit-new-zealand-act-1989.md#DLM174800), and also from paragraph [(c)](../1989/75-transit-new-zealand-act-1989.md#DLM174800), of section 8 the words “payable under”, and substituting in each case the words “payable for the purposes of”.<br>By omitting from section [10(2)(b)(iii)](../1989/75-transit-new-zealand-act-1989.md#DLM174812) the words “in accordance with”, and substituting the words “for the purposes of”.<br>By omitting from section [42F(10)](../1989/75-transit-new-zealand-act-1989.md#DLM174997) the words “established under section 29I of the Land Transport Act 1993.”<br>By omitting from section [42M(3)(c)](../1989/75-transit-new-zealand-act-1989.md#DLM175223) the words “prepared under section 29F of the Land Transport Act 1993”.<br>By inserting in section [61(2B)](../1989/75-transit-new-zealand-act-1989.md#DLM175419), after the words “the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md),”, the words “or under regulations or rules made under the Land Transport Act 1998,”.<br>By omitting from section [79(5)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175453) the words “and of any regulations in force under that Act”, and substituting the words “and the Land Transport Act 1998, and of any regulations or rules in force under either of those Acts”. |  |  |  |
+| 1990, No 32—The [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md) (RS Vol 36, p 583) | By omitting from the definition of the term **motor vehicle** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”. |  |  |  |
+| 1990, No 99—The [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710) | By omitting from the definition of the term **Land Transport Authority** in section [2](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219719) the words “established by section 15 of the Land Transport Act 1993”, and substituting the words “continued by section 184 of the Land Transport Act 1998”. |  |  |  |
+| 1991, No 69—The [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (RS Vol 32, p 131) | By omitting from section [326(1)(b)](../1991/69-resource-management-act-1991.md#DLM238589) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”. |  |  |  |
+| 1991, No 150—The Building Act 1991 | By omitting from section 3(1)(e) the words “section 2(1) of the Transport Act 1962 and section 2(1) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986”, and substituting the words “section 2(1) of the Land Transport Act 1998”. |  |  |  |
+| 1992, No 13—The Accident Rehabilitation and Compensation Insurance Act 1992 | By omitting from the definition of the term **road** in section 3 the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”. |  |  |  |
+| 1992, No 122—The [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) | By omitting from the definition of the term **vehicle** in section 2(1) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”. |  |  |  |
+| 1992, No 124—The [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) | By adding to section [3(2)(a)(iii)](../1992/124-gas-act-1992.md#DLM285739) the words “or the Land Transport Act 1998”. |  |  |  |
+| 1993, No 28—The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) | By omitting from Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2 the expression “Sections 18 and 45” where it appears in the second column opposite the entry relating to the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), and substituting the expression “Section 18”.<br>By adding to Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2 the following entries:<br>Land Transport Act 1998 Section 199.<br>By omitting from the first column of Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), under the heading “Land Transport Safety Authority Records”, the words “Drivers' licences register”, and substituting the words “Driver licence register (except photographic images on driver licences)”.<br>By omitting from the [second](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) column under that heading the word “drivers' licences (whether issued by the Land Transport Safety Authority of New Zealand or a local body)”, and substituting the words “driver licences”.<br>By omitting from the third column of Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), opposite the item relating to the motor vehicles register, the words “Section 17(1) of the Land Transport Act 1993”, and substituting the words “Section 190(1) of the Land Transport Act 1998”. |  |  |  |
+| 1994, No 164—The Income Tax Act 1994 |  |  |  |  |
+| 1996, No 30—The [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) | By omitting from the definition of the term **motor vehicle** in section 2(1) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”.<br>By omitting from the definition of the term **road** in section 2(1) the words “the Transport Act 1962”, and substituting the words “the Land Transport Act 1998”. |  |  |  |
+| 1997, No 3—The [Transport Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/3-transport-amendment-act-1997.md) | By repealing section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/3-transport-amendment-act-1997.md). |  |  |  |
+| 1997, No 60—The [Trans Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) | By omitting from Schedule [3](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411394), under the heading Laws Relating to Road Vehicles, the words “Land Transport Act 1993”, and substituting the words “Land Transport Act 1998”. |  |  |  |
 
-|  |  |  |
-| --- | --- | --- |
-| “The Land Transport Act 1998 | 32(4) | Driving while disqualified or contrary to limited licence or while licence suspended or revoked. |
-|  | 36(1) | Reckless or dangerous driving causing injury or death, or failing to stop and render assistance after person injured or killed. |
-|  | 39(1) | Causing injury or death while carelessly using vehicle. |
-|  | 56(4) | Contravening specified breath or blood-alcohol limit. |
-|  | 58(3) | Driving while under influence of drink or drug to such an extent as to be incapable of proper control of vehicle. |
-|  | 60(3) | Failing or refusing to allow blood specimen to be taken. |
-|  | 61(1), (2) | Causing injury or death while in charge of vehicle and having breath or blood alcohol level over specified limit, or to such an extent as to be incapable of proper control of vehicle. |
-|  | 62(1) | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section 61). |
+<details><summary>Amendment history</summary>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Land Transport Act 1998 | 52(1)(c) | Contravening section 118 by failing to give information about driver | 15 - |
-|  | 52(1)(b) or (c) | Contravening section 113(2) or (3), or section 115, by failing to comply with directions given by enforcement officer | 25 25 |
-|  | 52(1)(c) | Failing to comply with direction of enforcement officer given under section 125 or section 126 about stopping, inspecting, weighing, or off-loading overweight vehicle | 25 25 |
+- The item relating to the Income Tax Act 1994 was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- The item relating to the Criminal Justice Act 1985 was repealed, as from 30 June 2002, by section [187](../2002/9-sentencing-act-2002.md#DLM137268) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- The items relating sections 37S(1)(h), 587(1), 588(1), 589, 590, and 709A(1) of the Local Government Act 1974 were repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- The item relating to the definition of local authority in section 2(1) of the Transport Act 1962 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
 
 <a id="DLM435943"></a>
 
-## Schedule 4 New Parts I, II, V, VII, VIII, IX, and X Substituted in Second Schedule of Transport Act 1962
+## Schedule 4 New Parts [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) substituted in Schedule 2 of [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-Section 215(2)
+Section [215(2)](#DLM435656)
 
-> ## Part I “Parking Offences
+> ### I Parking offences
 >
 > | Offence | Infringement Fee |
 > | --- | --- |
-> | - (1.) Any parking offence involving parking on a road in breach of a local authority bylaw, in excess of a period fixed by a meter or otherwise, where the excess time is— |  |
+> | 1. Any parking offence involving parking on a road in breach of a local authority bylaw, in excess of a period fixed by a meter or otherwise, where the excess time is— |  |
 > | Not more than 30 minutes | $12 or such lesser amount as is fixed by the local authority |
 > | More than 30 minutes but not more than 1 hour | $15 or such lesser amount as is fixed by the local authority |
 > | More than 1 hour but not more than 2 hours | $21 or such lesser amount as is fixed by the local authority |
 > | More than 2 hours but not more than 4 hours | $30 or such lesser amount as is fixed by the local authority |
 > | More than 4 hours but not more than 6 hours | $42 or such lesser amount as is fixed by the local authority |
 > | More than 6 hours | $57 or such lesser amount as is fixed by the local authority |
-> | - (2.)<br>- (a) Parked on or within 6 m of an intersection | $60 |
-> | - (b) Parked on or near a pedestrian crossing | $60 |
-> | - (c) Parked on broken yellow lines | $60 |
-> | - (d) Double parking | $60 |
-> | - (e) Inconsiderate parking | $60 |
-> | - (f) Parked on a clearway | $60 |
-> | - (g) Parked on a bus only lane | $60 |
+> | 2. (a) Parked on or within 6m of an intersection | $60 |
+> | (b) Parked on or near a pedestrian crossing | $60 |
+> | (c) Parked on broken yellow lines | $60 |
+> | (d) Double parking | $60 |
+> | (e) Inconsiderate parking | $60 |
+> | (f) Parked on a clearway | $60 |
+> | (g) Parked on a bus only lane | $60 |
 > | 3. All other parking offences | $40 |
+> | *Towage Fee:* Where expenses are incurred by an enforcement authority in respect of the movement or proposed movement under section 113(2)(c) of the Land Transport Act 1998 or section 68BA(2)(b) of this Act of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of the amount specified above in respect of the offence and the amount of the appropriate towage fee (including any goods and services tax payable in respect of the towage fee). |  |
 >
-> *Towage Fee:* Where expenses are incurred by an enforcement authority in respect of the movement or proposed movement under section 113(2)(c) of the Land Transport Act 1998 or section 68BA(2)(b) of this Act of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of the amount specified above in respect of the offence and the amount of the appropriate towage fee (including any goods and services tax payable in respect of the towage fee).
->
-> ## Part II “Speeding Offences
+> ### II Speeding offences
 >
 > | Offence | Infringement Fee $ |
 > | --- | --- |
 > | Any speeding offence, where the speed exceeds the speed limit by— |  |
-> | Not more than 10 kilometres an hour | 30 |
-> | More than 10 kilometres an hour but not more than 15 kilometres an hour | 80 |
-> | More than 15 kilometres an hour but not more than 20 kilometres an hour | 120 |
-> | More than 20 kilometres an hour but not more than 25 kilometres an hour | 170 |
-> | More than 25 kilometres an hour but not more than 30 kilometres an hour | 230 |
-> | More than 30 kilometres an hour but not more than 35 kilometres an hour | 300 |
-> | More than 35 kilometres an hour but not more than 40 kilometres an hour | 400 |
-> | More than 40 kilometres an hour but not more than 45 kilometres an hour | 510 |
-> | More than 45 kilometres an hour but not more than 50 kilometres an hour | 630 |
+> | Not more than 10 kilometres an hour \_\_\_\_ | 30 |
+> | More than 10 kilometres an hour but not more than 15 kilometres an hour \_\_\_\_ | 80 |
+> | More than 15 kilometres an hour but not more than 20 kilometres an hour \_\_\_\_ | 120 |
+> | More than 20 kilometres an hour but not more than 25 kilometres an hour \_\_\_\_ | 170 |
+> | More than 25 kilometres an hour but not more than 30 kilometres an hour \_\_\_\_ | 230 |
+> | More than 30 kilometres an hour but not more than 35 kilometres an hour \_\_\_\_ | 300 |
+> | More than 35 kilometres an hour but not more than 40 kilometres an hour \_\_\_\_ | 400 |
+> | More than 40 kilometres an hour but not more than 45 kilometres an hour \_\_\_\_ | 510 |
+> | More than 45 kilometres an hour but not more than 50 kilometres an hour \_\_\_\_ | 630 |
 >
-> ## Part V “Offences Against Transport Act 1962 (Other Than Speeding and Overloading Offences)
+> ### V Offences against Transport Act 1962 (other than speeding and overloading offences)
 >
 > | Section | Brief Description of Offence | Infringement Fee $ |
 > | --- | --- | --- |
 > | 64 | Failure in certain cases to stop to ascertain railway line clear | 280 |
 > | 68BA(6) | Failure to release vehicle towed away, in certain circumstances | 280 |
 >
-> ## Part VII “Offences Against Traffic Regulations 1976
+> ### VII Offences against Traffic Regulations 1976
 >
 > | Regulation | Brief Description of Offence | Infringement Fee $ |
 > | --- | --- | --- |
-> | 26 | Offences concerning dangerous substances on roads | 280 |
-> | 27 | Operating unsafe vehicles and loads | 600 |
-> | (Part II generally) | Offences against Part II (which relates to driving rules) not otherwise specified in this Part of this Schedule, and not being a speeding or a parking offence against regulation 21, regulation 23, or regulation 25 | 150 |
-> | 44B | Careless riding of cycle or moped | 150 |
-> | (Part III generally) | Offences against Part III (which relates to rules for cycles and mopeds) not otherwise specified in this Part of this Schedule | 55 |
-> | (Part IV generally) | Offences against Part IV (which relates to animal traffic) | 55 |
-> | 48E | Failure to observe restrictions affecting cycles, mopeds, and motorcycles | 55 |
-> | 50 | Failure to use flag to indicate excess dimensions | 150 |
-> | (Part V generally) | Offences against Part V (which relates to loading and dimensions) not otherwise specified in this Part of this Schedule | 370 |
-> | (Part VII generally) | Offences against Part VII (which relates to equipment) not otherwise specified in this Part of this Schedule | 150 |
-> | (Part XII generally) | Offences against Part XII (which relates to traffic signs) | 150 |
+> | 26 | Offences concerning dangerous substances on roads \_\_\_\_ | 280 |
+> | 27 | Operating unsafe vehicles and loads \_\_\_\_ | 600 |
+> | (Part II generally) | Offences against Part II (which relates to driving rules) not otherwise specified in this Part of this Schedule, and not being a speeding or a parking offence against regulation 21, regulation 23, or regulation 25 \_\_\_\_ | 150 |
+> | 44B | Careless riding of cycle or moped \_\_\_\_ | 150 |
+> | (Part III generally) | Offences against Part III (which relates to rules for cycles and mopeds) not otherwise specified in this Part of this Schedule \_\_\_\_ | 55 |
+> | (Part IV generally) | Offences against Part IV (which relates to animal traffic) \_\_\_\_ | 55 |
+> | 48E | Failure to observe restrictions affecting cycles, mopeds, and motorcycles \_\_\_\_ | 55 |
+> | 50 | Failure to use flag to indicate excess dimensions \_\_\_\_ | 150 |
+> | (Part V generally) | Offences against Part V (which relates to loading and dimensions) not otherwise specified in this Part of this Schedule \_\_\_\_ | 370 |
+> | (Part VII generally) | Offences against Part VII (which relates to equipment) not otherwise specified in this Part of this Schedule \_\_\_\_ | 150 |
+> | (Part XII generally) | Offences against Part XII (which relates to traffic signs) \_\_\_\_ | 150 |
 >
-> ## Part VIII “Offences Against Regulation 18(1) of Heavy Motor Vehicle Regulations 1974
+> ### VIII Offences against regulation 18(1) of Heavy Motor Vehicle Regulations 1974
 >
 > | Regulations to which Offence Relates | Brief Description of Offence | Infringement Fee $ |
 > | --- | --- | --- |
-> | 5(5) | Unlawful use of Class C road | 370 |
-> | 7(5) | Failure to comply with conditions of permit to exceed weight limits | 370 |
-> | 8(1) | Operation of vehicle with excessive tyre pressure | 150 |
-> | 8(3) | Failure to comply with conditions of permit to exceed minimum tyre pressure | 150 |
-> | 10 | Failure to comply with provisions concerning prohibition on certain heavy traffic | 370 |
-> | 11 | Failure to comply with provisions concerning protection of bridges | 470 |
-> | 13 | Use, etc, of devices to alter axle weights | 370 |
-> | 14 | Failure to mark tare weight | 150 |
-> | 16 | Unlawful erection of signs, interference with prescribed signs, etc | 150 |
-> | 16 | Failure to comply with vehicle standards, etc | 370 |
-> | 17 | Failure to comply with requirements of traffic officer, obstruction, etc | 370 |
+> | 5(5) | Unlawful use of Class C road \_\_\_\_ | 370 |
+> | 7(5) | Failure to comply with conditions of permit to exceed weight limit \_\_\_\_ | 370 |
+> | 8(1) | Operation of vehicle with excessive tyre pressure \_\_\_\_ | 150 |
+> | 8(3) | Failure to comply with conditions of permit to exceed minimum tyre pressure \_\_\_\_ | 150 |
+> | 10 | Failure to comply with provisions concerning prohibition on certain heavy traffic \_\_\_\_ | 370 |
+> | 11 | Failure to comply with provisions concerning protection of bridges \_\_\_\_ | 470 |
+> | 13 | Use, etc, of devices to alter axle weights \_\_\_\_ | 370 |
+> | 14 | Failure to mark tare weight \_\_\_\_ | 150 |
+> | 16 | Unlawful erection of signs, interference with prescribed signs, etc \_\_\_\_ | 150 |
+> | 16 | Failure to comply with vehicle standards, etc \_\_\_\_ | 370 |
+> | 17 | Failure to comply with requirements of traffic officer, obstruction, etc \_\_\_\_ | 370 |
 >
-> ## Part IX “Offences Against Land Transport Act 1998
+> ### IX Offences against Land Transport Act 1998
 >
 > | Section | Brief Description of Offence | Infringement Fee $ |
 > | --- | --- | --- |
@@ -5229,20 +7162,22 @@ Section 215(2)
 > | 50(1) | Failing to release vehicle towed away, in certain circumstances | 280 |
 > | 52(1)(a) | Removing, obscuring, or rendering indistinguishable a notice directing that vehicle not be driven on road | 600 |
 > | 52(1)(b) | Driving vehicle contrary to notice under section 115 | 600 |
-> | 52(1)(c) or (d) | Failing to comply with direction or requirement concerning offloading of heavy motor vehicle or securing of load on heavy motor vehicle | 750 |
-> | 52(1)(c) | Failing to comply with direction to stop heavy motor vehicle or to drive heavy motor vehicle to weighing device | 1,000 |
+> | 52(1)(c) or (d) | Failing to comply with direction or requirement concerning off-loading of heavy motor vehicle or securing of load on heavy motor vehicle | 750 |
+> | 52(1)(c) | Failing to comply with direction to stop heavy motor vehicle or to drive heavy motor vehicle to weighing device | 1000 |
 > | 53(1) | Obstruction, etc, in relation to inspection of vehicle required to have evidence of vehicle inspection or certificate of loading | 370 |
 >
-> ## Part X “Other Offences
+> ### X Other offences
 >
 > | Provision | Brief Description of Offence | Infringement Fee $ |
 > | --- | --- | --- |
-> | Section 5, Transport (Vehicle and Driver Registration and Licensing) Act 1986 | Using, etc, unlicensed motor vehicle or motor vehicle that does not have registration plates affixed in the prescribed manner | 200 |
-> | Section 17, Transport (Vehicle and Driver Registration and Licensing) Act 1986 | Unauthorised, deceptive, or obscured registration plates or unauthorised licence, etc | 200 |
-> | Regulations 11(1), (2), and (3) and 18, Goods Service (Constructional) Regulations 1936 | Failure to comply with any provision of the regulations, and related offences | 280 |
-> | Regulation 11(1), Vehicular Traffic Road Closure Regulations 1965 | Use of closed road otherwise than in terms of permit | 280 |
-> | Regulation 76, Passenger Service Vehicle Construction Regulations 1978 | Failure to comply with any provisions of the regulations or any provision or restriction in a certificate of loading, and related offences | 280 |
-> | Any provision of the Transport (Drivers Licensing) Regulations 1987 | Failure to comply with appropriate regulation | 150 |
-> | Any provision of any bylaw involving the use of vehicles, other than a provision—<br>- (a) Setting a speed limit; or<br>- (b) Imposing a parking prohibition or restriction; or<br>- (c) For which any infringement fee is otherwise specified in this schedule<br>Failure to comply with appropriate provision | Failure to comply with appropriate regulation | 750 (or such lesser amount as may be set by bylaws) |
-
-This Act is administered in the Ministry of Transport.
+> | Section 5, Transport (Vehicle and Driver Registration and Licensing) Act 1986 | Using, etc, unlicensed motor vehicle or motor vehicle that does not have registration plates affixed in the prescribed manner \_\_\_\_ | 200 |
+> | Section 17, Transport (Vehicle and Driver Registration and Licensing) Act 1986 | Unauthorised, deceptive, or obscured registration plates or unauthorised licence, etc \_\_\_\_ | 200 |
+> | Regulations 11(1), (2), and (3) and 18, Goods Service (Constructional) Regulations 1936 | Failure to comply with any provision of the regulations, and related offences \_\_\_\_ | 280 |
+> | Regulation 11(1), Vehicular Traffic Road Closure Regulations 1965 | Use of closed road otherwise than in terms of permit \_\_\_\_ | 280 |
+> | Regulation 76, Passenger Service Vehicle Construction Regulations 1978 | Failure to comply with any provisions of the regulations or any provision or restriction in a certificate of loading, and related offences \_\_\_\_ | 280 |
+> | Any provision of the Transport (Drivers Licensing) Regulations 1987 | Failure to comply with appropriate regulation \_\_\_\_ | 150 |
+> | Any provision of any bylaw involving the use of vehicles, other than a provision— | Failure to comply with appropriate regulation \_\_\_\_ | 750 |
+> | (a) Setting a speed limit; or |  | (or such lesser amount as may be set by bylaws) |
+> | (b) Imposing a parking prohibition or restriction; or |  |  |
+> | (c) For which any infringement fee is otherwise specified in this schedule |  |  |
+> | Failure to comply with appropriate provision |  |  |
