@@ -9,38 +9,29 @@ assent: "1992-08-18"
 
 # Housing Amendment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/77-housing-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/77-housing-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/77-housing-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/77/en/1992-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/77-housing-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/77-housing-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/77-housing-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/77/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 August 1992
 
-An Act to amend the Housing Act 1955
+This Act is administered in the Ministry of Housing.
 
-Be it enacted by the Parliament of New Zealand as follows:
+An Act to amend the [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039)
+
+BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM270363"></a>
 
 #### 1 Short Title
 
-This Act may be cited as the Housing Amendment Act 1992, and shall be read together with and deemed part of the Housing Act 1955 (hereinafter referred to as the principal Act).
+This Act may be cited as the Housing Amendment Act 1992, and shall be read together with and deemed part of the [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) (hereinafter referred to as the principal Act).
 
 <a id="DLM270364"></a>
 
 #### 2 Special provisions applying to rent payable under leases and tenancies of State housing land
 
-(“(1) The principal Act is hereby amended by inserting, after section 19 (as substituted by section 144(3) of the Residential Tenancies Act 1986), the following section:
+(1) *\[Blank\]*
 
-> #### “19a
->
-> (“(1) Notwithstanding anything in this Act, the Residential Tenancies Act 1986, any other enactment, or rule of law, for the purposes of determining the rent payable under a lease or tenancy granted by the Corporation in respect of State housing land, whether before or after the commencement of the Housing Amendment Act 1992 and whether or not the land or the lease or tenancy has been vested in Housing New Zealand Limited pursuant to the Housing Restructuring Act 1992,—
->
-> - (“(a) No term or condition shall be taken to be implied in the lease or tenancy, whether before or after the commencement of the Housing Amendment Act 1992, limiting the rent payable or increases in the rent payable to an amount that is less than the amount stated in or determined under the lease or tenancy agreement or otherwise determined by the Tenancy Tribunal, as the case may be, by reason or on account of any decision, direction, or policy of the Crown to require payment of an amount that is less than the amount so stated or determined:
-> - (“(b) No effect shall be given to any representation made by or on behalf of the Corporation, whether before or after the commencement of the Housing Amendment Act 1992, limiting the rent payable or increases in the rent payable to an amount that is less than the amount stated in or determined under the lease or tenancy agreement or otherwise determined by the Tenancy Tribunal, as the case may be, by reason or on account of any decision, direction, or policy of the Crown to require payment of an amount that is less than the amount so stated or determined.
->
-> (“(2) Nothing in subsection (1) of this section shall be taken as imposing any liability on the Crown or the Corporation to pay compensation to any person.”
-
-(2) Where any proceedings have been commenced before the 21st day of July 1992, nothing in section 19a of the principal Act (as inserted by subsection (1) of this section) shall affect the rights of any person—
+(2) Where any proceedings have been commenced before the 21st day of July 1992, nothing in section [19A](../1955/51-housing-act-1955.md#DLM291305) of the principal Act (as inserted by subsection [(1)](#DLM270364) of this section) shall affect the rights of any person—
 
 - (a) Under any judgment, decision, or order of a Court or Tribunal given or made in those proceedings; or
 - (b) Under any judgment, decision, or order given or made on appeal therefrom, whether the appeal is commenced before or after that date.
-
-This Act is administered in the Ministry of Housing.
