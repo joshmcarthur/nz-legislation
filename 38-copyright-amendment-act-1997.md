@@ -9,11 +9,13 @@ assent: "1997-07-28"
 
 # Copyright Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/38-copyright-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/38-copyright-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/38-copyright-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/38/en/1997-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/38-copyright-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/38-copyright-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/38-copyright-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/38/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 28 July 1997
 
-An Act to amend the Copyright Act 1994
+This Act is administered in the Ministry of Commerce
+
+An Act to amend the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,53 +23,16 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title
 
-This Act may be cited as the Copyright Amendment Act 1997, and is part of the Copyright Act 1994 (“the principal Act”).
+This Act may be cited as the Copyright Amendment Act 1997, and is part of the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) (“the principal Act”).
 
 <a id="DLM409981"></a>
 
 #### 2 New sections substituted
 
-The principal Act is amended by repealing sections 137 and 138, and substituting the following sections:
-
-> #### “137 Determination whether item is pirated copy
->
-> (“(1) Where—
->
-> - (“(a) A notice that has been accepted under section 136(3)(a) is in force; and
-> - (“(b) The Chief Executive forms the opinion that any item that has been imported and that is in the control of the Customs may be a pirated copy to which the notice relates,—
->
-> the Chief Executive may conduct such investigation as he or she considers necessary in order to establish whether or not the item appears to be a pirated copy to which the notice relates.
->
-> (“(2) Where the Chief Executive conducts an investigation, he or she may, subject to section 138, require—
->
-> - (“(a) The claimant; or
-> - (“(b) Any other person appearing to the Chief Executive to have an interest in the item—
->
-> to supply such information as the Chief Executive may specify for the purpose of the investigation, within 10 working days of being required to do so.
->
-> (“(3) Whether or not the Chief Executive conducts any investigation, he or she must, within a reasonable period of forming an opinion under subsection (1), make a determination whether or not the item appears to be a pirated copy to which the notice relates.
->
-> (“(4) Nothing in this section applies to an item that has been imported for private and domestic use.
->
-> #### “138 Limitations on requirement to supply information
->
-> (“(1) The Chief Executive must not require any person to supply any information under section 137(2) unless the Chief Executive believes that the information is reasonably necessary for the purposes of an investigation under section 137(1).
->
-> (“(2) Every person who is required to supply information to the Chief Executive under section 137(2) has the same privileges in relation to the giving of the information as witnesses have in any court.
->
-> (“(3) Where any person refuses or fails to supply information required by the Chief Executive under section 137(2), the Chief Executive may, subject to subsection (2), take that refusal or failure into account in forming any opinion under section 137(1) or in making any determination under section 137(3).”
+This section substituted ss [137](../1994/143-copyright-act-1994.md#DLM346646) and [138](../1994/143-copyright-act-1994.md#DLM346648) of the principal Act.
 
 <a id="DLM409982"></a>
 
 #### 3 Notice of determination
 
-Section 139 of the principal Act is amended by repealing subsection (1), and substituting the following subsection:
-
-> (“(1) Where the Chief Executive makes a determination under section 137(3), the Chief Executive must cause written notice of the determination to be served on—
->
-> - (“(a) The claimant; and
-> - (“(b) Any other person appearing to the Chief Executive to have an interest in the item—
->
-> within such period as may reasonably be necessary to effect service.”
-
-This Act is administered in the Ministry of Commerce.
+This section substituted s [139(1)](../1994/143-copyright-act-1994.md#DLM346650) of the principal Act.
