@@ -9,11 +9,9 @@ assent: "2002-12-18"
 
 # Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/76-taratahi-agricultural-training-centre-wairarapa-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/76-taratahi-agricultural-training-centre-wairarapa-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/76-taratahi-agricultural-training-centre-wairarapa-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/76/en/2002-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/76-taratahi-agricultural-training-centre-wairarapa-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/76-taratahi-agricultural-training-centre-wairarapa-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/76-taratahi-agricultural-training-centre-wairarapa-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/76/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 December 2002
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +21,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 2002.
 
-(2) In this Act, the Taratahi Agricultural Training Centre (Wairarapa) Act 1969 is called “the principal Act”.
+(2) In this Act, the [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../1969/138-wairarapa-cadet-training-farm-act-1969.md#DLM394056) is called “the principal Act”.
 
 <a id="DLM169269"></a>
 
@@ -35,12 +33,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Powers of Trust Board
 
-Section 9(2)(a) of the principal Act is amended by omitting the expression “\$25,000”, and substituting the words “\$100,000 plus any goods and services tax payable”.
+Section [9(2)(a)](../1969/138-wairarapa-cadet-training-farm-act-1969.md#DLM394303) of the principal Act is amended by omitting the expression “\$25,000”, and substituting the words “\$100,000 plus any goods and services tax payable”.
 
 **Legislative history**
 
-12 December 2002 Divided from Statutes Amendment Bill (No 2) (Bill 198–2), third reading
-
-18 December 2002 Royal assent
-
-This Act is administered in the Ministry of Agriculture and Forestry.
+12 December 2002 Divided from Statutes Amendment Bill (No 2) (Bill 198-2), third reading
