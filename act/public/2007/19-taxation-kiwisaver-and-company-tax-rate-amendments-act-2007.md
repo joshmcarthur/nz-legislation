@@ -9,7 +9,7 @@ assent: "2007-05-21"
 
 # Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/19/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 21 May 2007
 
