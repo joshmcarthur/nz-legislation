@@ -9,25 +9,19 @@ assent: "2006-09-13"
 
 # Westpac New Zealand Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2006/3-westpac-new-zealand-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2006/3-westpac-new-zealand-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2006/3-westpac-new-zealand-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/private/2006/3/en/2006-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2006/3-westpac-new-zealand-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2006/3-westpac-new-zealand-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2006/3-westpac-new-zealand-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/private/2006/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 13 September 2006
 
-**Commencement:** see section 2
-
-<a id="DLM1381500"></a>
+<a id="DLM123120"></a>
 
 ## Preamble
 
-(1) Westpac Banking Corporation is incorporated in New South Wales, Australia under the Corporations Act 2001 of the Commonwealth of Australia, is registered in New Zealand as an overseas company under the Companies Act 1993, and is a registered bank under the Reserve Bank of New Zealand Act 1989:
-
-(2) Westpac Banking Corporation carries on a banking business in Australia, New Zealand, and other Pacific countries:
-
-(3) Since July 2003, the policy of the Reserve Bank of New Zealand has been that systemically important banks should be incorporated in New Zealand. Accordingly, Westpac Banking Corporation has established Westpac New Zealand to assume and carry on Westpac Banking Corporation’s New Zealand retail banking business:
-
-(4) Legislation is the only means by which Westpac Banking Corporation’s New Zealand retail banking business can be vested in Westpac New Zealand efficiently and economically. Legislation is also the only means by which appropriate amendments to existing legislation can be effected:
-
-(5) The objects of this Act cannot be attained other than by legislation:
+- (1) Westpac Banking Corporation is incorporated in New South Wales, Australia under the Corporations Act 2001 of the Commonwealth of Australia, is registered in New Zealand as an overseas company under the [Companies Act 1993](../../public/1993/105-companies-act-1993.md#DLM319569), and is a registered bank under the [Reserve Bank of New Zealand Act 1989](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
+- (2) Westpac Banking Corporation carries on a banking business in Australia, New Zealand, and other Pacific countries:
+- (3) Since July 2003, the policy of the Reserve Bank of New Zealand has been that systemically important banks should be incorporated in New Zealand. Accordingly, Westpac Banking Corporation has established Westpac New Zealand to assume and carry on Westpac Banking Corporation's New Zealand retail banking business:
+- (4) Legislation is the only means by which Westpac Banking Corporation's New Zealand retail banking business can be vested in Westpac New Zealand efficiently and economically. Legislation is also the only means by which appropriate amendments to existing legislation can be effected:
+- (5) The objects of this Act cannot be attained other than by legislation:
 
 The Parliament of New Zealand therefore enacts as follows:
 
@@ -41,9 +35,9 @@ This Act is the Westpac New Zealand Act 2006.
 
 #### 2 Commencement
 
-(1) This Act comes into force on the day after the date on which it receives the Royal assent, except for sections 23 and 24.
+(1) This Act comes into force on the day after the date on which it receives the Royal assent, except for sections [23](#DLM123501) and [24](#DLM123502).
 
-(2) Sections 23 and 24 come into force on the appointed day.
+(2) Sections [23](#DLM123501) and [24](#DLM123502) come into force on the appointed day.
 
 <a id="DLM123125"></a>
 
@@ -55,8 +49,8 @@ This Act is the Westpac New Zealand Act 2006.
 
 The purposes of this Act are to provide for—
 
-- (a) the vesting of certain assets and liabilities of Westpac Banking Corporation, being principally assets and liabilities of Westpac Banking Corporation’s New Zealand retail banking business, in Westpac New Zealand, a company incorporated in New Zealand, in order to comply with the local incorporation policy of the Reserve Bank of New Zealand; and
-- (b) the efficient conduct of Westpac New Zealand’s business.
+- (a) the vesting of certain assets and liabilities of Westpac Banking Corporation, being principally assets and liabilities of Westpac Banking Corporation's New Zealand retail banking business, in Westpac New Zealand, a company incorporated in New Zealand, in order to comply with the local incorporation policy of the Reserve Bank of New Zealand; and
+- (b) the efficient conduct of Westpac New Zealand's business.
 
 <a id="DLM123127"></a>
 
@@ -64,7 +58,7 @@ The purposes of this Act are to provide for—
 
 (1) In this Act, unless the context otherwise requires,—
 
-**appointed day** means the day on which the proposal approved in accordance with section 6(1) takes effect
+**appointed day** means the day on which the proposal approved in accordance with section [6(1)](#DLM123168) takes effect
 
 **assets** means property of any kind, whether tangible or intangible, real or personal, corporeal or incorporeal, and whether or not subject to rights, and includes—
 
@@ -91,11 +85,11 @@ The purposes of this Act are to provide for—
 - (c) a book, graph, or drawing; and
 - (d) a photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of equipment) of being reproduced
 
-**Inland Revenue Acts** has the meaning given to it by section OB 1 of the Income Tax Act 2004
+**Inland Revenue Acts** has the meaning given to it by section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 **instrument** includes—
 
-- (a) an enactment (other than this Act and the Westpac Banking Corporation Act 1982) or equivalent instrument of a country other than New Zealand; and
+- (a) an enactment (other than this Act and the [Westpac Banking Corporation Act 1982](../1982/1-westpac-banking-corporation-act-1982.md#DLM110684)) or equivalent instrument of a country other than New Zealand; and
 - (b) an instrument of any form or kind that creates, evidences, modifies, or extinguishes rights, interests, or liabilities, or would do so if it, or a copy of it, were lodged, filed, or registered under any enactment; and
 - (c) a judgment, order, or process of a court or tribunal; and
 - (d) an undertaking, communication, notice, instruction, order, direction, mandate, authority, negotiable instrument, order for payment of money, register, and record
@@ -104,21 +98,21 @@ The purposes of this Act are to provide for—
 
 **liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
-**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Reserve Bank of New Zealand Act 1989
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Reserve Bank of New Zealand Act 1989](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
 
 **rights** includes all rights, powers, privileges, interests, leases, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, defences, immunities, claims, and equities of any kind, whether arising from, accruing under, created or evidenced by, or the subject of, an instrument or otherwise, and whether liquidated or unliquidated, actual, contingent, or prospective
 
-**security interest** means a security interest (including a security interest as defined in the Personal Property Securities Act 1999), mortgage, submortgage, charge (whether legal or equitable), debenture, bill of exchange, promissory note, guarantee, an indemnity, a defeasance, hypothecation, lien, pledge, or other security for the payment of money or for the discharge of any other obligation or liability; and in any case whether upon demand or otherwise, whether present or future, and whether actual or contingent; and includes any contract or undertaking to give or execute, whether upon demand or otherwise, any of them
+**security interest** means a security interest (including a security interest as defined in the [Personal Property Securities Act 1999](../../public/1999/126-personal-property-securities-act-1999.md#DLM45599)), mortgage, submortgage, charge (whether legal or equitable), debenture, bill of exchange, promissory note, guarantee, an indemnity, a defeasance, hypothecation, lien, pledge, or other security for the payment of money or for the discharge of any other obligation or liability; and in any case whether upon demand or otherwise, whether present or future, and whether actual or contingent; and includes any contract or undertaking to give or execute, whether upon demand or otherwise, any of them
 
-**transferring employee** means an individual whose contract of employment, to the extent that it provides for the employer’s rights and obligations, is to vest in Westpac New Zealand under the proposal approved in accordance with section 6(1)
+**transferring employee** means an individual whose contract of employment, to the extent that it provides for the employer's rights and obligations, is to vest in Westpac New Zealand under the proposal approved in accordance with section [6(1)](#DLM123168)
 
 **vest** means vest by operation of this Act
 
 **Westpac Banking Corporation** means Westpac Banking Corporation (ABN 33 007 457 141) incorporated in New South Wales, Australia under the Corporations Act 2001 of the Commonwealth of Australia
 
-**Westpac Banking Corporation’s New Zealand retail banking business** means the consumer banking, business banking, and related corporate support operations carried out by the New Zealand branch of Westpac Banking Corporation immediately before the appointed day
+**Westpac Banking Corporation's New Zealand retail banking business** means the consumer banking, business banking, and related corporate support operations carried out by the New Zealand branch of Westpac Banking Corporation immediately before the appointed day
 
-**Westpac New Zealand** means the company, incorporated in New Zealand under the Companies Act 1993, having registration number 1763882, and having the name Westpac New Zealand Limited at the date on which this Act comes into force.
+**Westpac New Zealand** means the company, incorporated in New Zealand under the [Companies Act 1993](../../public/1993/105-companies-act-1993.md#DLM319569), having registration number 1763882, and having the name Westpac New Zealand Limited at the date on which this Act comes into force.
 
 (2) A reference in this Act to any asset, contract, document, instrument, intellectual property, liability, right, or security interest includes an asset, contract, document, instrument, intellectual property, liability, right, or security interest which was made in, arose in, is located in, or is governed by the law of, a country other than New Zealand.
 
@@ -158,17 +152,17 @@ This Act binds the Crown.
 
 (5) A designated asset or designated liability may consist of part only of an asset or liability.
 
-(6) An Order in Council under subsection (1) must identify the proposal and may, but need not, incorporate it in the order.
+(6) An Order in Council under subsection [(1)](#DLM123168) must identify the proposal and may, but need not, incorporate it in the order.
 
 <a id="DLM123169"></a>
 
 #### 7 Governor-General may approve amendment to proposal to vest designated assets and liabilities
 
-(1) The Governor-General may, by Order in Council made on the advice of the Minister that is given in accordance with a recommendation of the Reserve Bank of New Zealand, approve a written agreement that has been made between Westpac Banking Corporation and Westpac New Zealand to amend the proposal approved in accordance with section 6(1).
+(1) The Governor-General may, by Order in Council made on the advice of the Minister that is given in accordance with a recommendation of the Reserve Bank of New Zealand, approve a written agreement that has been made between Westpac Banking Corporation and Westpac New Zealand to amend the proposal approved in accordance with section [6(1)](#DLM123168).
 
-(2) The Governor-General may approve a written agreement under subsection (1) on, before, or after the appointed day.
+(2) The Governor-General may approve a written agreement under subsection [(1)](#DLM123169) on, before, or after the appointed day.
 
-(3) An amendment to the proposal that forms part of an agreement that has been approved by Order in Council in accordance with subsection (1) has effect as if it had been included in the proposal at the time the proposal was approved in accordance with section 6(1).
+(3) An amendment to the proposal that forms part of an agreement that has been approved by Order in Council in accordance with subsection [(1)](#DLM123169) has effect as if it had been included in the proposal at the time the proposal was approved in accordance with section [6(1)](#DLM123168).
 
 (4) Westpac Banking Corporation and Westpac New Zealand may only make an agreement to amend the proposal if the amendment is, in their opinion,—
 
@@ -180,7 +174,7 @@ This Act binds the Crown.
 
 #### 8 Vesting of designated assets and liabilities
 
-(1) The proposal approved in accordance with section 6(1) takes effect on and from the appointed day, except to the extent that the proposal provides otherwise.
+(1) The proposal approved in accordance with section [6(1)](#DLM123168) takes effect on and from the appointed day, except to the extent that the proposal provides otherwise.
 
 (2) The designated assets and liabilities described in the proposal vest in Westpac New Zealand on the appointed day in accordance with and subject to any terms and conditions in the proposal.
 
@@ -193,15 +187,15 @@ This Act binds the Crown.
 
 <a id="DLM123171"></a>
 
-#### 9 Relationship with customers and customers’ rights
+#### 9 Relationship with customers and customers' rights
 
 (1) The relationship between Westpac Banking Corporation and a customer in relation to the designated assets and liabilities immediately before the appointed day becomes the same relationship between Westpac New Zealand and that customer on and from the appointed day, and the same rights and liabilities exist between Westpac New Zealand and that customer in relation to the designated assets and liabilities as existed immediately before the appointed day between Westpac Banking Corporation and that customer.
 
-(2) Subsection (1) applies except to the extent otherwise agreed between a customer, Westpac Banking Corporation, and Westpac New Zealand.
+(2) Subsection [(1)](#DLM123171) applies except to the extent otherwise agreed between a customer, Westpac Banking Corporation, and Westpac New Zealand.
 
-(3) At any time before the 15th anniversary of the appointed day, a person who was a customer of Westpac Banking Corporation immediately before the appointed day may ask Westpac New Zealand whether any of that person’s accounts vested in Westpac New Zealand.
+(3) At any time before the 15th anniversary of the appointed day, a person who was a customer of Westpac Banking Corporation immediately before the appointed day may ask Westpac New Zealand whether any of that person's accounts vested in Westpac New Zealand.
 
-(4) Westpac New Zealand must, as soon as practicable, advise a person who makes an enquiry under subsection (3) whether any of that person’s accounts vested in Westpac New Zealand.
+(4) Westpac New Zealand must, as soon as practicable, advise a person who makes an enquiry under subsection [(3)](#DLM123171) whether any of that person's accounts vested in Westpac New Zealand.
 
 <a id="DLM123172"></a>
 
@@ -229,7 +223,7 @@ This Act binds the Crown.
 
 (2) A contract, instrument, or document that is included (in whole or in part) in the designated assets and liabilities is binding on and enforceable by, against, or in favour of Westpac New Zealand as fully and effectually as if, instead of Westpac Banking Corporation, Westpac New Zealand had been the person by whom it was entered into, with whom it was made, to or by whom it was given or addressed, or to whom it referred.
 
-(3) Subsection (2) has effect—
+(3) Subsection [(2)](#DLM123173) has effect—
 
 - (a) on and from the appointed day; and
 - (b) to the extent that the contract, instrument, or document relates to the designated assets and liabilities, or any other existing or future assets or liabilities, or operations of Westpac New Zealand.
@@ -240,7 +234,7 @@ This Act binds the Crown.
 - (b) the person for the time being holding a corresponding or equivalent office in Westpac New Zealand; or
 - (c) the place of business of Westpac New Zealand.
 
-(5) Subsection (4) applies—
+(5) Subsection [(4)](#DLM123173) applies—
 
 - (a) unless the context of the reference requires otherwise; and
 - (b) on and from the appointed day; and
@@ -259,7 +253,7 @@ This Act binds the Crown.
 - (a) his or her employment contract is to be regarded as not having been broken by any provision of this Act; and
 - (b) the period of his or her service with Westpac Banking Corporation is to be regarded as having been a period of service with Westpac New Zealand.
 
-(3) A transferring employee’s terms and conditions of employment with Westpac New Zealand on and from the appointed day are identical to the terms and conditions of his or her employment with Westpac Banking Corporation immediately before the appointed day, and are capable of variation in the same manner.
+(3) A transferring employee's terms and conditions of employment with Westpac New Zealand on and from the appointed day are identical to the terms and conditions of his or her employment with Westpac Banking Corporation immediately before the appointed day, and are capable of variation in the same manner.
 
 (4) A transferring employee is not entitled to receive any payment or other benefit by reason only of ceasing, by operation of this Act, to be an employee of Westpac Banking Corporation.
 
@@ -283,13 +277,13 @@ This Act binds the Crown.
 
 (1) Any document, matter, or thing which, if this Act had not been enacted and Westpac Banking Corporation and Westpac New Zealand were a single legal entity, would have been admissible in evidence in respect of any matter for or against that entity is, on and after the appointed day, admissible in evidence in respect of the same matter for or against Westpac Banking Corporation or Westpac New Zealand.
 
-(2) In this section, document has the same meaning as in section 2(1) of the Evidence Amendment Act (No 2) 1980.
+(2) In this section, document has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the [Evidence Amendment Act (No 2) 1980](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md).
 
 <a id="DLM123177"></a>
 
 #### 15 Storage of information concerning designated assets and liabilities included in proposal
 
-(1) If the proposal approved in accordance with section 6(1) describes designated assets and liabilities by referring to information in a ledger or in a register, as permitted by section 6(4), all information contained in that ledger or register must be stored by Westpac New Zealand.
+(1) If the proposal approved in accordance with section [6(1)](#DLM123168) describes designated assets and liabilities by referring to information in a ledger or in a register, as permitted by section [6(4)](#DLM123168), all information contained in that ledger or register must be stored by Westpac New Zealand.
 
 (2) The information may be stored in electronic form.
 
@@ -306,100 +300,100 @@ This Act binds the Crown.
 
 (2) The presentation to any court, tribunal, arbitral tribunal, registrar, or other person of an instrument is, in the absence of evidence to the contrary, sufficient evidence that the assets or liabilities to which the instrument relates are vested in Westpac New Zealand.
 
-(3) Subsection (4) applies—
+(3) Subsection [(4)](#DLM123178) applies—
 
-- (a) to any security issued by, and any rights or interests in assets of, any person (a **relevant person)** that are held by Westpac Banking Corporation immediately before the appointed day; and
+- (a) to any security issued by, and any rights or interests in assets of, any person (a **relevant person**) that are held by Westpac Banking Corporation immediately before the appointed day; and
 - (b) despite any other enactment or rule of law or the provisions of any instrument.
 
 (4) If Westpac New Zealand or Westpac Banking Corporation presents a relevant person with a certificate signed by or on behalf of Westpac New Zealand stating that a security or a right or interest to which this subsection applies has vested in Westpac New Zealand, that person must register Westpac New Zealand as the holder of that security or as the person entitled to that right or interest.
 
-(5) Neither Westpac Banking Corporation nor Westpac New Zealand is required to give a copy of a verification statement in respect of a financing change statement to any debtor, as required by section 148 of the Personal Property Securities Act 1999, if—
+(5) Neither Westpac Banking Corporation nor Westpac New Zealand is required to give a copy of a verification statement in respect of a financing change statement to any debtor, as required by section [148](../../public/1999/126-personal-property-securities-act-1999.md#DLM47169) of the [Personal Property Securities Act 1999](../../public/1999/126-personal-property-securities-act-1999.md#DLM45599), if—
 
 - (a) Westpac Banking Corporation or Westpac New Zealand registers that financing change statement under that Act in respect of a security interest held by Westpac Banking Corporation immediately before the appointed day; and
 - (b) the only change recorded in the financing change statement is the change of secured party.
 
-(6) In subsection (2), **instrument** means an instrument, whether or not comprising an instrument of transfer,—
+(6) In subsection [(2)](#DLM123178), **instrument** means an instrument, whether or not comprising an instrument of transfer,—
 
 - (a) executed or purporting to be executed by or on behalf of Westpac New Zealand; and
 - (b) relating to any assets or liabilities held by Westpac Banking Corporation immediately before the appointed day; and
 - (c) containing a recital that those assets or liabilities have vested in Westpac New Zealand.
 
-(7) In subsections (3) and (4), **security** has the same meaning as in section 2D of the Securities Act 1978.
+(7) In subsections [(3)](#DLM123178) and [(4)](#DLM123178), **security** has the same meaning as in section [2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
 
-(8) Unless the context requires otherwise, terms used in subsection (5) and defined in the Personal Property Securities Act 1999 have the same meanings as in that Act.
+(8) Unless the context requires otherwise, terms used in subsection [(5)](#DLM123178) and defined in the [Personal Property Securities Act 1999](../../public/1999/126-personal-property-securities-act-1999.md#DLM45599) have the same meanings as in that Act.
 
 <a id="DLM123181"></a>
 
 #### 17 Purpose of sections 18 and 19
 
-The purpose of sections 18 and 19 is to ensure that the vesting of the designated assets and liabilities in Westpac New Zealand under this Act does not give rise to tax consequences under the Inland Revenue Acts for Westpac Banking Corporation or Westpac New Zealand that would not have arisen if they were the same person.
+The purpose of sections [18](#DLM123182) and [19](#DLM123187) is to ensure that the vesting of the designated assets and liabilities in Westpac New Zealand under this Act does not give rise to tax consequences under the Inland Revenue Acts for Westpac Banking Corporation or Westpac New Zealand that would not have arisen if they were the same person.
 
 <a id="DLM123182"></a>
 
 #### 18 Financial arrangements
 
-(1) For the purposes of the financial arrangements rules in the Income Tax Act 2004, for each financial arrangement to which Westpac Banking Corporation is a party immediately before the appointed day and which vests in Westpac New Zealand,—
+(1) For the purposes of the financial arrangements rules in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), for each financial arrangement to which Westpac Banking Corporation is a party immediately before the appointed day and which vests in Westpac New Zealand,—
 
 - (a) if the financial arrangement is an asset of Westpac Banking Corporation, Westpac New Zealand is to be treated as having paid to Westpac Banking Corporation, as consideration for the financial arrangement, an amount equal to the tax book value of the financial arrangement on the appointed day; and
 - (b) if the financial arrangement is a liability of Westpac Banking Corporation, Westpac Banking Corporation is to be treated as having paid to Westpac New Zealand, as consideration for the financial arrangement, an amount equal to the tax book value of the financial arrangement on the appointed day; and
-- (c) Westpac Banking Corporation must, on the appointed day, calculate a base price adjustment under section EW 31 of the Income Tax Act 2004; and
-- (d) when Westpac New Zealand is required to calculate a base price adjustment under section EW 31 of the Income Tax Act 2004, that base price adjustment must be calculated as if Westpac Banking Corporation and Westpac New Zealand were the same person; and
-- (e) sections EW 38, EW 43, and GD 11 of the Income Tax Act 2004 do not apply.
+- (c) Westpac Banking Corporation must, on the appointed day, calculate a base price adjustment under section [EW 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+- (d) when Westpac New Zealand is required to calculate a base price adjustment under section [EW 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), that base price adjustment must be calculated as if Westpac Banking Corporation and Westpac New Zealand were the same person; and
+- (e) sections [EW 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [EW 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), and [GD 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) do not apply.
 
-(2) In subsection (1),—
+(2) In subsection [(1)](#DLM123182),—
 
-**financial arrangements rules** has the same meaning as in section EW 1(2) of the Income Tax Act 2004
+**financial arrangements rules** has the same meaning as in section [EW 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-**tax book value** means, in respect of the appointed day and a financial arrangement, the value for tax purposes of that financial arrangement on the appointed day determined consistently with the method used in subpart EW of the Income Tax Act 2004 to calculate and allocate income and expenditure under that financial arrangement as if the day immediately preceding the appointed day were the last day of an income year.
+**tax book value** means, in respect of the appointed day and a financial arrangement, the value for tax purposes of that financial arrangement on the appointed day determined consistently with the method used in subpart [EW](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to calculate and allocate income and expenditure under that financial arrangement as if the day immediately preceding the appointed day were the last day of an income year.
 
-(3) For the avoidance of doubt, **tax book value** in subsection (2) includes any interest accrued immediately before the appointed day but, other than where an amount has been written off in accordance with section DB 23 of the Income Tax Act 2004, does not include any adjustment for—
+(3) For the avoidance of doubt, **tax book value** in subsection [(2)](#DLM123182) includes any interest accrued immediately before the appointed day but, other than where an amount has been written off in accordance with section [DB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), does not include any adjustment for—
 
-- (a) a decline in the other party’s creditworthiness between the date on which the financial arrangement was entered into and the appointed day; or
+- (a) a decline in the other party's creditworthiness between the date on which the financial arrangement was entered into and the appointed day; or
 - (b) an increase in the possibility that the other party will not meet an obligation under the financial arrangement between the date on which the financial arrangement was entered into and the appointed day.
 
 <a id="DLM123187"></a>
 
 #### 19 Application of provisions relating to taxes and duties
 
-(1) For the purposes of the Income Tax Act 2004,—
+(1) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md),—
 
-- (a) the amount of any expenditure in connection with any designated assets and liabilities for which Westpac Banking Corporation has been allowed a deduction and that is unexpired immediately before the appointed day (that amount to be calculated by applying section EA 3(4) to (7) of that Act as if the day immediately before the appointed day (the **preceding day**) were the last day of an income year) is—
-  - (i) income of Westpac Banking Corporation under section CH 2 of that Act in the income year in which the preceding day falls; and
-  - (ii) an amount for which Westpac New Zealand is allowed a deduction under section DB 41 of that Act in the income year which includes the appointed day; and
-- (b) for any income year the last day of which is the preceding day, section EA 3(3) of that Act does not apply to an amount of expenditure to which paragraph (a) applies; and
-- (c) for any income year the last day of which falls on or after the appointed day, section EA 3 of that Act applies—
-  - (i) to Westpac New Zealand as if Westpac New Zealand had been allowed a deduction under that Act for the amount of expenditure to which paragraph (a) applies; and
+- (a) the amount of any expenditure in connection with any designated assets and liabilities for which Westpac Banking Corporation has been allowed a deduction and that is unexpired immediately before the appointed day (that amount to be calculated by applying section [EA 3(4) to (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act as if the day immediately before the appointed day (the **preceding day**) were the last day of an income year) is—
+  - (i) income of Westpac Banking Corporation under section [CH 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act in the income year in which the preceding day falls; and
+  - (ii) an amount for which Westpac New Zealand is allowed a deduction under section [DB 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act in the income year which includes the appointed day; and
+- (b) for any income year the last day of which is the preceding day, section [EA 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act does not apply to an amount of expenditure to which paragraph [(a)](#DLM123187) applies; and
+- (c) for any income year the last day of which falls on or after the appointed day, section [EA 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act applies—
+  - (i) to Westpac New Zealand as if Westpac New Zealand had been allowed a deduction under that Act for the amount of expenditure to which paragraph [(a)](#DLM123187) applies; and
   - (ii) to Westpac Banking Corporation as if Westpac Banking Corporation had not been allowed a deduction for that amount.
 
-(2) For the purposes of the Income Tax Act 2004, if Westpac New Zealand incurs an amount of expenditure or loss on or after the appointed day in respect of a designated asset or designated liability, Westpac New Zealand is entitled to a deduction for the amount of that expenditure or loss if Westpac Banking Corporation would have been allowed a deduction for that amount if the designated asset or designated liability had not vested in Westpac New Zealand and Westpac Banking Corporation had incurred the expenditure or loss.
+(2) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), if Westpac New Zealand incurs an amount of expenditure or loss on or after the appointed day in respect of a designated asset or designated liability, Westpac New Zealand is entitled to a deduction for the amount of that expenditure or loss if Westpac Banking Corporation would have been allowed a deduction for that amount if the designated asset or designated liability had not vested in Westpac New Zealand and Westpac Banking Corporation had incurred the expenditure or loss.
 
-(3) For the purposes of the Income Tax Act 2004, if Westpac New Zealand derives an amount on or after the appointed day in respect of a designated asset or designated liability, that amount is income of Westpac New Zealand if it would have been income of Westpac Banking Corporation if the designated asset or designated liability had not vested in Westpac New Zealand and Westpac Banking Corporation had derived the amount.
+(3) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), if Westpac New Zealand derives an amount on or after the appointed day in respect of a designated asset or designated liability, that amount is income of Westpac New Zealand if it would have been income of Westpac Banking Corporation if the designated asset or designated liability had not vested in Westpac New Zealand and Westpac Banking Corporation had derived the amount.
 
-(4) For the purposes of sections CG 3 and DB 23 of the Income Tax Act 2004, on and from the appointed day Westpac Banking Corporation and Westpac New Zealand must be treated as the same person in respect of any obligation that is owed to Westpac Banking Corporation immediately before the appointed day and that vests in Westpac New Zealand.
+(4) For the purposes of sections [CG 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [DB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), on and from the appointed day Westpac Banking Corporation and Westpac New Zealand must be treated as the same person in respect of any obligation that is owed to Westpac Banking Corporation immediately before the appointed day and that vests in Westpac New Zealand.
 
-(5) The amount of tax payable by Westpac New Zealand under the Goods and Services Tax Act 1985 in respect of, or in relation to, any of the designated assets and liabilities must be determined as if Westpac New Zealand and Westpac Banking Corporation were the same person.
+(5) The amount of tax payable by Westpac New Zealand under the [Goods and Services Tax Act 1985](../../public/1985/141-goods-and-services-tax-act-1985.md#DLM81034) in respect of, or in relation to, any of the designated assets and liabilities must be determined as if Westpac New Zealand and Westpac Banking Corporation were the same person.
 
 (6) The vesting of the designated assets and liabilities in Westpac New Zealand—
 
-- (a) is to be treated as not being a supply for the purposes of the Goods and Services Tax Act 1985; and
-- (b) does not give rise to a dutiable gift for the purposes of the Estate and Gift Duties Act 1968; and
-- (c) does not give rise to a dividend for the purposes of the Income Tax Act 2004.
+- (a) is to be treated as not being a supply for the purposes of the [Goods and Services Tax Act 1985](../../public/1985/141-goods-and-services-tax-act-1985.md#DLM81034); and
+- (b) does not give rise to a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../../public/1968/35-estate-and-gift-duties-act-1968.md#DLM385591); and
+- (c) does not give rise to a dividend for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
-(7) For the purposes of subpart EE of the Income Tax Act 2004, for any designated asset which is depreciable property,—
+(7) For the purposes of subpart [EE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), for any designated asset which is depreciable property,—
 
 - (a) Westpac Banking Corporation is entitled to a deduction for an amount of depreciation loss for the period beginning on the first day of the income year in which the appointed day occurs and ending on the day before the appointed day; and
-- (b) Westpac Banking Corporation does not derive any income or have any deductions under sections EE 37 to EE 44 as a result of the vesting of the designated assets and liabilities in Westpac New Zealand; and
+- (b) Westpac Banking Corporation does not derive any income or have any deductions under sections [EE 37 to EE 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) as a result of the vesting of the designated assets and liabilities in Westpac New Zealand; and
 - (c) on and from the appointed day, Westpac New Zealand must calculate its amount of depreciation loss and depreciation recovery income (if any) for the designated asset as if Westpac New Zealand and Westpac Banking Corporation were the same person.
 
-(8) For the purposes of the continuity provisions and of any other provision of the Income Tax Act 2004, the application of which depends on the extent of any person’s shareholding or other ownership interest in any company, the question of whether any change in shareholding or ownership has occurred is to be determined as if the proposal approved in accordance with section 6(1) had not been approved and as if the vesting of the designated assets and liabilities had not occurred.
+(8) For the purposes of the continuity provisions and of any other provision of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the application of which depends on the extent of any person's shareholding or other ownership interest in any company, the question of whether any change in shareholding or ownership has occurred is to be determined as if the proposal approved in accordance with section [6(1)](#DLM123168) had not been approved and as if the vesting of the designated assets and liabilities had not occurred.
 
-(9) For the purposes of the Income Tax Act 2004, whether or not any designated asset or designated liability is revenue account property of Westpac New Zealand is to be determined as if Westpac Banking Corporation and Westpac New Zealand were the same person.
+(9) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), whether or not any designated asset or designated liability is revenue account property of Westpac New Zealand is to be determined as if Westpac Banking Corporation and Westpac New Zealand were the same person.
 
-(10) For the purposes of the Income Tax Act 2004 and the Stamp and Cheque Duties Act 1971, any transaction that has been registered as a registered security by Westpac Banking Corporation, and any class of transactions that has been registered as registered securities by Westpac Banking Corporation, is to be treated as having also been registered as a registered security or registered securities by Westpac New Zealand; and Westpac New Zealand is deemed to be an approved issuer in respect of those registered securities.
+(10) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and the [Stamp and Cheque Duties Act 1971](../../public/1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728), any transaction that has been registered as a registered security by Westpac Banking Corporation, and any class of transactions that has been registered as registered securities by Westpac Banking Corporation, is to be treated as having also been registered as a registered security or registered securities by Westpac New Zealand; and Westpac New Zealand is deemed to be an approved issuer in respect of those registered securities.
 
-(11) Westpac Banking Corporation and Westpac New Zealand are deemed to be the same person for the purposes of the making, giving, or receiving of any elections, notices, certificates, and filings required or provided for under the Inland Revenue Acts, except any returns that are required to be filed after the appointed day by either Westpac Banking Corporation or Westpac New Zealand with the Commissioner of Inland Revenue under the Tax Administration Act 1994 or the Goods and Services Tax Act 1985.
+(11) Westpac Banking Corporation and Westpac New Zealand are deemed to be the same person for the purposes of the making, giving, or receiving of any elections, notices, certificates, and filings required or provided for under the Inland Revenue Acts, except any returns that are required to be filed after the appointed day by either Westpac Banking Corporation or Westpac New Zealand with the Commissioner of Inland Revenue under the [Tax Administration Act 1994](../../public/1994/166-tax-administration-act-1994.md#DLM348342) or the [Goods and Services Tax Act 1985](../../public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
-(12) In this section, the terms **adjusted tax value, company, continuity provisions, depreciable property, depreciation loss, depreciation recovery income, registered security**, and **revenue account property** have the same meanings as in section OB 1 of the Income Tax Act 2004.
+(12) In this section, the terms **adjusted tax value**, **company**, **continuity provisions**, **depreciable property**, **depreciation loss**, **depreciation recovery income**, **registered security**, and **revenue account property** have the same meanings as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
 <a id="DLM123197"></a>
 
@@ -409,11 +403,11 @@ The purpose of sections 18 and 19 is to ensure that the vesting of the designate
 
 (2) Westpac Banking Corporation and Westpac New Zealand may each use or modify any intellectual property if that use or modification would be permitted if Westpac Banking Corporation and Westpac New Zealand were a single legal entity.
 
-(3) Subsection (1) does not apply if the collection, use, disclosure, or sending of the information is only permitted by reason of a consent given after the appointed day.
+(3) Subsection [(1)](#DLM123197) does not apply if the collection, use, disclosure, or sending of the information is only permitted by reason of a consent given after the appointed day.
 
-(4) Subsections (1) and (2) apply despite—
+(4) Subsections [(1)](#DLM123197) and [(2)](#DLM123197) apply despite—
 
-- (a) the Privacy Act 1993:
+- (a) the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
 - (b) any other enactment or rule of law:
 - (c) the provisions of any contract.
 
@@ -426,8 +420,8 @@ Nothing effected or authorised by this Act—
 - (a) places Westpac Banking Corporation, Westpac New Zealand, or any other person—
   - (i) in breach of, or default under, any contract, or in breach of trust, or in breach of confidence, or in the position of having committed a civil wrong; or
   - (ii) in breach of an enactment, rule of law, or contractual provision prohibiting, restricting, or regulating the assignment or transfer of an asset or liability; or
-  - (iii) in breach of the Privacy Act 1993 or any other enactment, rule of law, or contractual provision relating to the collection, use, disclosure, or sending of any information; or
-- (b) releases any surety or other person (other than Westpac Banking Corporation) wholly or in part from all or any of the surety’s or other person’s obligations; or
+  - (iii) in breach of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other enactment, rule of law, or contractual provision relating to the collection, use, disclosure, or sending of any information; or
+- (b) releases any surety or other person (other than Westpac Banking Corporation) wholly or in part from all or any of the surety's or other person's obligations; or
 - (c) gives rise to a right for any person to—
   - (i) terminate, cancel, or modify a contract; or
   - (ii) enforce or accelerate the performance of an obligation; or
@@ -448,33 +442,31 @@ Nothing in this Act exempts Westpac Banking Corporation or Westpac New Zealand f
 
 #### 23 Consequential amendments to regulations
 
-(1) Regulation 3(a) of the Residential Tenancies (Fees) Regulations 1998 is amended by omitting “the Westpac Banking Corporation” and substituting “Westpac New Zealand Limited”.
+(1) Regulation [3(a)](../../../secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md#DLM257592) of the [Residential Tenancies (Fees) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md#DLM257586) is amended by omitting “the Westpac Banking Corporation” and substituting “Westpac New Zealand Limited”.
 
-(2) Schedule 1 of the Crown Minerals (Minerals and Coal) Regulations 1999 is amended by—
+(2) Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) of the [Crown Minerals (Minerals and Coal) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) is amended by—
 
 - (a) omitting “WestpacTrust Banking Corporation” in each place where it appears and substituting in each case “Westpac New Zealand Limited”; and
 - (b) omitting “WestpacTrust Bank” in each place where it appears and substituting in each case “Westpac New Zealand Limited”.
 
-(3) Schedule 2 of the Fisheries (Infringement Offences) Regulations 2001 is amended by omitting “WestpacTrust Bank” in each place where it appears and substituting in each case “Westpac New Zealand Limited”.
+(3) Schedule [2](../../../secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md#DLM88690) of the [Fisheries (Infringement Offences) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md#DLM88641) is amended by omitting “WestpacTrust Bank” in each place where it appears and substituting in each case “Westpac New Zealand Limited”.
 
-(4) Schedule 3 of the Fisheries (Infringement Offences) Regulations 2001 is amended by omitting “Westpac Bank” and substituting “Westpac New Zealand Limited”.
+(4) Schedule [3](../../../secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md#DLM89514) of the [Fisheries (Infringement Offences) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md#DLM88641) is amended by omitting “Westpac Bank” and substituting “Westpac New Zealand Limited”.
 
 <a id="DLM123502"></a>
 
 #### 24 Repeal
 
-Section 23 of the Westpac Banking Corporation Act 1982 is repealed.
+Section [23](../1982/1-westpac-banking-corporation-act-1982.md#DLM111247) of the [Westpac Banking Corporation Act 1982](../1982/1-westpac-banking-corporation-act-1982.md#DLM110684) is repealed.
 
 **Legislative history**
 
-21 March 2006 Introduction (Bill 31–1)
+21 March 2006 Introduction (Bill 31-1)
 
 29 March 2006 First reading and referral to Finance and Expenditure Committee
 
-26 July 2006 Reported from Finance and Expenditure Committee (Bill 31–2)
+26 July 2006 Reported from Finance and Expenditure Committee (Bill 31-2)
 
 23 August 2006 Second reading
 
-6 September 2006 Committee of the whole House, third reading
-
-13 September 2006 Royal assent
+6 September 2006 Committee of the whole House, third reading.
