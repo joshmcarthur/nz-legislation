@@ -10,7 +10,7 @@ gazetted: "1978-03-09"
 
 # Queen's Gallantry Medal 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/42/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/42/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This warrant is administered in the Prime Minister's Office.
 
