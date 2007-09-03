@@ -9,9 +9,11 @@ assent: "1977-11-21"
 
 # Contractual Mistakes Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/54-contractual-mistakes-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/54-contractual-mistakes-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/54/en/1977-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/54-contractual-mistakes-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/54-contractual-mistakes-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/54/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 21 November 1977
+
+This Act is administered in the Ministry of Justice
 
 An Act to reform the law relating to the effect of mistakes on contracts
 
@@ -29,13 +31,20 @@ This Act may be cited as the Contractual Mistakes Act 1977.
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Court” means the Supreme Court or a Magistrate’s Court that has jurisdiction under section 9 of this Act or a Small Claims Tribunal that has jurisdiction under section 10 of this Act:
+**Court** means, in relation to any matter, the court, tribunal, or arbitral tribunal by or before which the matter falls to be determined
 
-“Mistake” means a mistake, whether of law or of fact.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of this Act, and without limiting the meaning of the term “mistake of law”, but subject to section 6(2)(a) of this Act, a mistake in the interpretation of a document is a mistake of law.
+- Court: this definition was substituted, as from 1 March 1989, by section [64](../1988/110-disputes-tribunals-act-1988.md#DLM134126) Disputes Tribunals Act 1988 (1988 No 110).
+- Court: this definition was substituted, as from 19 December 2002, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/78-contractual-mistakes-amendment-act-2002.md) Contractual Mistakes Amendment Act 2002 (2002 No 78).
 
-(3) There is a contract for the purposes of this Act where a contract would have come into existence but for circumstances of the kind described in section 6(1)(a) of this Act.
+</details>
+
+**Mistake** means a mistake, whether of law or of fact.
+
+(2) For the purposes of this Act, and without limiting the meaning of the term **mistake of law**, but subject to section [6(2)(a)](#DLM443652) of this Act, a mistake in the interpretation of a document is a mistake of law.
+
+(3) There is a contract for the purposes of this Act where a contract would have come into existence but for circumstances of the kind described in section [6(1)(a)](#DLM443652) of this Act.
 
 <a id="DLM443646"></a>
 
@@ -47,9 +56,15 @@ This Act shall bind the Crown.
 
 #### 4 Purpose of Act
 
-(1) The purpose of this Act is to mitigate the arbitrary effects of mistakes on contracts by conferring on Courts and arbitrators appropriate powers to grant relief in the circumstances mentioned in section 6 of this Act.
+(1) The purpose of this Act is to mitigate the arbitrary effects of mistakes on contracts by conferring on Courts appropriate powers to grant relief in the circumstances mentioned in section [6](#DLM443652) of this Act.
 
 (2) These powers are in addition to and not in substitution for existing powers to grant relief in respect of matters other than mistakes and are not to be exercised in such a way as to prejudice the general security of contractual relationships.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 19 December 2002, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/78-contractual-mistakes-amendment-act-2002.md) Contractual Mistakes Amendment Act 2002 (2002 No 78) by omitting the words “and arbitrators”.
+
+</details>
 
 <a id="DLM443649"></a>
 
@@ -62,16 +77,23 @@ This Act shall bind the Crown.
 - (a) The doctrine of non est factum:
 - (b) The law relating to the rectification of contracts:
 - (c) The law relating to undue influence, fraud, breach of fiduciary duty, or misrepresentation, whether fraudulent or innocent:
-- (d) The provisions of the Illegal Contracts Act 1970 or of sections 94a and 94b of the Judicature Act 1908:
-- (e) The Frustrated Contracts Act 1944.
+- (d) The provisions of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) or of sections [94A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [94B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md):
+- (e) The [Frustrated Contracts Act 1944](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/20-frustrated-contracts-act-1944.md).
 
-(3) Nothing in this Act shall deprive a Court or an arbitrator of the power to exercise its or his discretion to withhold a decree of specific performance in any case.
+(3) Nothing in this Act shall deprive a Court of the power to exercise its discretion to withhold a decree of specific performance in any case.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 19 December 2002, by section [5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/78-contractual-mistakes-amendment-act-2002.md) Contractual Mistakes Amendment Act 2002 (2002 No 78) by omitting the words “or an arbitrator”.
+- Subsection (3) was amended, as from 19 December 2002, by section [5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/78-contractual-mistakes-amendment-act-2002.md) Contractual Mistakes Amendment Act 2002 (2002 No 78) by omitting the words “or his”.
+
+</details>
 
 <a id="DLM443652"></a>
 
 #### 6 Relief may be granted where mistake by one party is known to opposing party or is common or mutual
 
-(1) A Court may in the course of any proceedings or on application made for the purpose grant relief under section 7 of this Act to any party to a contract—
+(1) A Court may in the course of any proceedings or on application made for the purpose grant relief under section [7](#DLM443653) of this Act to any party to a contract—
 
 - (a) If in entering into that contract—
   - (i) That party was influenced in his decision to enter into the contract by a mistake that was material to him, and the existence of the mistake was known to the other party or one or more of the other parties to the contract (not being a party or parties having substantially the same interest under the contract as the party seeking relief); or
@@ -82,7 +104,7 @@ This Act shall bind the Crown.
   - (ii) In the conferment of a benefit, or in the imposition or inclusion of an obligation, which was, in all the circumstances, a benefit or obligation substantially disproportionate to the consideration therefor; and
 - (c) Where the contract expressly or by implication makes provision for the risk of mistakes, the party seeking relief or the party through or under whom relief is sought, as the case may require, is not obliged by a term of the contract to assume the risk that his belief about the matter in question might be mistaken.
 
-(2) For the purposes of an application for relief under section 7 of this Act in respect of any contract,—
+(2) For the purposes of an application for relief under section [7](#DLM443653) of this Act in respect of any contract,—
 
 - (a) A mistake, in relation to that contract, does not include a mistake in its interpretation:
 - (b) The decision of a party to that contract to enter into it is not made under the influence of a mistake if, before he enters into it and at a time when he can elect not to enter into it, he becomes aware of the mistake but elects to enter into the contract notwithstanding the mistake.
@@ -91,7 +113,7 @@ This Act shall bind the Crown.
 
 #### 7 Nature of relief
 
-(1) Where by virtue of the provisions of section 6 of this Act the Court has power to grant relief to a party to a contract, it may grant relief not only to that party but also to any person claiming through or under that party.
+(1) Where by virtue of the provisions of section [6](#DLM443652) of this Act the Court has power to grant relief to a party to a contract, it may grant relief not only to that party but also to any person claiming through or under that party.
 
 (2) The extent to which the party seeking relief, or the party through or under whom relief is sought, as the case may require, caused the mistake shall be one of the considerations to be taken into account by the Court in deciding whether to grant relief under this section.
 
@@ -118,62 +140,72 @@ This Act shall bind the Crown.
 (1) Nothing in any order made under this Act shall invalidate—
 
 - (a) Any disposition of property by a party to a mistaken contract for valuable consideration; or
-- (b) Any disposition of property made by or through a person who became entitled to the property under a disposition to which paragraph (a) of this subsection applies—
+- (b) Any disposition of property made by or through a person who became entitled to the property under a disposition to which paragraph [(a)](#DLM443654) of this subsection applies—
 
 if the person to whom the disposition was made was not a party to the mistaken contract and had not at the time of the disposition notice that the property was the subject of, or the whole or part of the consideration for, a mistaken contract and otherwise acts in good faith.
 
-(2) Nothing in any order made under this Act shall affect the operation of section 130 of the Property Law Act 1952.
+(2) Nothing in any order made under this Act shall affect the operation of section [130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md).
 
 (3) In this section—
 
-“Disposition” has the meaning assigned to it by section 2 of the Insolvency Act 1967; and
+**Disposition** has the meaning assigned to it by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); and
 
-“Mistaken contract” means a contract entered into in the circumstances described in section 6(1)(a) of this Act.
+**Mistaken contract** means a contract entered into in the circumstances described in section [6(1)(a)](#DLM443652) of this Act.
 
 <a id="DLM443659"></a>
 
-#### 9 Jurisdiction of Magistrates’ Courts
+#### 9 Jurisdiction of District Courts
 
-(1) A Magistrate’s Court shall have jurisdiction to exercise any of the powers conferred by section 6 or section 7 of this Act in any case where—
+<details><summary>Amendment history</summary>
 
-- (a) The occasion for the exercise of the power arises in the course of any civil proceedings (other than an application made for the purpose of obtaining relief under section 7 of this Act) properly before the Court; or
-- (b) The value of the consideration for the promise or act of any party to the contract is not more than $3,000; or
-- (c) The parties agree, in accordance with section 37 of the Magistrates’ Courts Act 1947, that a Magistrate’s Court shall have jurisdiction to hear and determine the application.
+- Subsection (1)(b) was amended, as from 1 April 1980, by section [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment 1979 (1979 No 125) by substituting the expression “$12,000” for the expression “$3,000”. This value was further increased to “$50,000”, as from 13 November 1989, by section 10(1) District Courts Amendment Act 1989 (1989 No 107), and to “$200,000”, as from 1 July 1992, by section [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) District Courts Amendment Act 1991 (1991 No 61).
+- The words “District Court” were substituted for the words “Magistrate's Court”, as from 1 April 1980, pursuant to section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Sections 9 and 10 were repealed, as from 19 December 2002, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/78-contractual-mistakes-amendment-act-2002.md) Contractual Mistakes Amendment Act 2002 (2002 No 78).
 
-(2) For the purposes of section 43 of the Magistrates’ Courts Act 1947, an application made to a Magistrate’s Court for the purpose of obtaining relief under section 7 of this Act shall be deemed to be an action.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM443663"></a>
 
-#### 10 Jurisdiction of Small Claims Tribunals
+#### 10 Jurisdiction of Disputes Tribunals
 
-(1) A Small Claims Tribunal established under the Small Claims Tribunals Act 1976 shall have jurisdiction to exercise any of the powers conferred by section 6 or section 7 of this Act in any case where—
+<details><summary>Amendment history</summary>
 
-- (a) The occasion for the exercise of the power arises in the course of proceedings properly before that Tribunal; and
-- (b) The value of the consideration for the promise or act of any party to the contract is not more than $500.
+- Section 10 was substituted, as from 1 March 1989, by section [65](../1988/110-disputes-tribunals-act-1988.md#DLM134128) Disputes Tribunals Act 1988 (1988 No 110).
+- Section 10 was amended, as from 3 July 1998, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) Disputes Tribunals Amendment Act 1998 (1998 No 84) by substituting the expression “$7,500” for the expression “$3,000”. Subsection (3) was amended by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of that Act by substituting the expression “$12,000” for the expression “$5,000”.
+- Sections 9 and 10 were repealed, as from 19 December 2002, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/78-contractual-mistakes-amendment-act-2002.md) Contractual Mistakes Amendment Act 2002 (2002 No 78).
 
-(2) An order of a Small Claims Tribunal under section 6 or section 7 of this Act shall not—
+</details>
 
-- (a) Require a person to pay money exceeding $500:
-- (b) Declare a person not liable to another for a sum exceeding that figure:
-- (c) Vest any property exceeding $500 in value in any person:
-- (d) Direct the transfer or assignment of any such property—
-
-and an order of a Tribunal which exceeds any such restriction shall be entirely of no effect.
+*\[Repealed\]*
 
 <a id="DLM443667"></a>
 
 #### 11 Amendment to Arbitration Act 1908
 
-The Second Schedule to the Arbitration Act 1908 is hereby amended by inserting, after clause 10 (as added by section 9 of the Arbitration Amendment Act 1938), the following clause:
+<details><summary>Amendment history</summary>
 
-> #### “10a
->
-> The arbitrators or umpire shall have the same power as the Court to exercise any of the powers conferred by section 6 or section 7 of the Contractual Mistakes Act 1977.”
+- Section 11 was repealed, as from 1 July 1997, by section [18](../1996/99-arbitration-act-1996.md#DLM405708) Arbitration Act 1996 (1996 No 99).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM443669"></a>
+
+#### 11A Act does not apply to contracts governed by foreign law
+
+This Act does not apply to any contract, or any part of any contract, that is governed by a law other than New Zealand law.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A was inserted, as from 19 December 2002, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/78-contractual-mistakes-amendment-act-2002.md) Contractual Mistakes Amendment Act 2002 (2002 No 78).
+
+</details>
 
 <a id="DLM443671"></a>
 
 #### 12 Application of Act
 
 This Act shall not apply to contracts entered into before the commencement of this Act.
-
-This Act is administered in the Department of Justice.
