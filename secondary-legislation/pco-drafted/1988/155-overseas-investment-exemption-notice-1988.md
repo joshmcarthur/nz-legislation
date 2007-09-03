@@ -1,0 +1,72 @@
+---
+title: "Overseas Investment Exemption Notice 1988"
+work: "secondary-legislation/pco-drafted/1988/155"
+number: "SR 1988/155"
+gazetted: "1988-07-07"
+---
+
+<a id="DLM125431"></a>
+
+# Overseas Investment Exemption Notice 1988
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/155-overseas-investment-exemption-notice-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/155-overseas-investment-exemption-notice-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/155-overseas-investment-exemption-notice-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/155/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+This notice is administered in the Reserve Bank of New Zealand.
+
+PURSUANT to the Overseas Investment Regulations 1985, the Overseas Investment Commission hereby gives the following notice.
+
+<a id="DLM125435"></a>
+
+#### 1 Title and commencement
+
+(1) This notice may be cited as the Overseas Investment Exemption Notice 1988.
+
+(2) This notice shall come into force on the day after the date of its notification in the *Gazette*.
+
+<a id="DLM125436"></a>
+
+#### 2 Interpretation
+
+(1) In this notice, unless the context otherwise requires,—
+
+**Specified person** means any company which is an overseas person but which would not be an overseas person if Fletcher Challenge Limited were not an overseas person
+
+**The regulations** means the Overseas Investment Regulations 1985.
+
+(2) Terms or expressions used in this notice shall have the same meaning as they have in the regulations.
+
+<a id="DLM125441"></a>
+
+#### 3 Exemption from Part 1 of the regulations
+
+Every person is exempt from the provisions of Part 1 of the regulations in respect of the issue of shares to, or the allotment of shares subscribed for by,—
+
+- (a) A specified person:
+- (b) Fletcher Challenge Limited.
+
+<a id="DLM125442"></a>
+
+#### 4 Exemption from Parts 2 and 3 of the regulations
+
+(1) Fletcher Challenge Limited and every specified person is exempt from the provisions of Part 2 (except regulation 16) and Part 3 of the regulations.
+
+(2) Every person is exempt from the provisions of regulation 16 of the regulations in respect of the provision of any contract or agreement which provides for the transfer of shares in a company to—
+
+- (a) A specified person; or
+- (b) Fletcher Challenge Limited.
+
+<a id="DLM125444"></a>
+
+## Explanatory note
+
+*This note is not part of the notice, but is intended to indicate its general effect.*
+
+This notice, which comes into force on the day after the date of its notification in the *Gazette*, exempts persons who issue or allot shares to any specified person, or to Fletcher Challenge Limited, from Part 1 of the Overseas Investment Regulations 1985. The term **specified person** is defined to mean a company which is an overseas person under the regulations but which would not be an overseas person if Fletcher Challenge Limited were not an overseas person.
+
+The notice exempts Fletcher Challenge Limited and specified persons from the requirements of Part 2 (except regulation 16) of the regulations (which relates to take-overs by overseas persons) and from Part 3 of the regulations (which relates to the acquisition by an overseas person of assets used in carrying on a business).
+
+The notice also exempts persons from compliance with regulation 16 in relation to any contract or agreement which provides for the transfer of shares in a company to a specified person or to Fletcher Challenge Limited.
+
+Issued under the authority of the Regulations Act 1936.
+
+Date of notification in *Gazette*: 7 July 1988.
