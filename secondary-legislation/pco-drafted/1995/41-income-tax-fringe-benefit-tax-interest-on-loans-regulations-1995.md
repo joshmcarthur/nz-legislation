@@ -2,7 +2,6 @@
 title: "Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995"
 work: "secondary-legislation/pco-drafted/1995/41"
 number: "SR 1995/41"
-made: "1995-02-27"
 gazetted: "1995-03-02"
 ---
 
@@ -10,13 +9,7 @@ gazetted: "1995-03-02"
 
 # Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/41/en/2007-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
-
-**Version as at:** 31 August 2007
-
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/41/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 These regulations are administered in the Inland Revenue Department.
 
@@ -95,11 +88,9 @@ Reg [2](#DLM199106)
 | Quarter commencing 1 July 2005, and subsequent quarters | 9.01 |
 | Quarter commencing 1 April 2006, and subsequent quarters | 9.55 |
 | Quarter commencing 1 July 2007, and subsequent quarters | 9.79 |
-| Quarter commencing 1 October 2007, and subsequent quarters | 10.37 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 31 August 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/262-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2007.md) of the Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2007 (SR 2007/262).
 - Schedule 1 was amended, as from 31 August 1995, by regulation 2 Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995, Amendment No 1 (SR 1995/177) by inserting the item “Quarter commencing 1 July 1995”.
 - Schedule 1 was amended, as from 26 February 1996, by regulation 2 Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995, Amendment No 2 (SR 1996/25), by inserting the item that reads: “Quarter commencing 1 January 1996”.
 - Schedule 1 was amended, as from 1 July 1996, by rule 2 Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995, Amendment No 3, by inserting the following: “Quarter commencing 1 July 1996”.
@@ -194,17 +185,3 @@ The one substantive effect of the regulations is to increase from 9.20% to 11.00
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 2 March 1995.
-
-**Notes**
-
-### 1 General
-
-This is an eprint of the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995. It incorporates all the amendments to the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995 as at 31 August 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 30 August 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
-
-### 2 About this eprint
-
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
-
-### 3 List of amendments incorporated in this eprint (most recent first)
-
-[Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/262-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2007.md) (SR 2007/262)
