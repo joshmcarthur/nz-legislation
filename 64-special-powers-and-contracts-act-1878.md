@@ -9,7 +9,7 @@ assent: "1878-11-02"
 
 # Special Powers and Contracts Act 1878
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1878/64-special-powers-and-contracts-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1878/64-special-powers-and-contracts-act-1878.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1878/64-special-powers-and-contracts-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/local/1878/64/en/1878-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1878/64-special-powers-and-contracts-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1878/64-special-powers-and-contracts-act-1878.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1878/64-special-powers-and-contracts-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/local/1878/64/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 2 November 1878
 
@@ -17,192 +17,286 @@ An Act to grant certain Special Powers to the Governor to issue Crown Grants, an
 
 <a id="DLM14807"></a>
 
-## Preamble.
+## Preamble
 
-WHEREAS it is expedient and necessary to give the Governor power to issue the Crown grants, and to do, execute, and perform the several acts and things set forth in the Schedule hereto;
+WHEREAS it is expedient and necessary to give the Governor power to issue the Crown grants, and to do, execute, and perform the several acts and things set forth in the [Schedule](#DLM14818) hereto:
 
-Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
 
 <a id="DLM14810"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-The Short Title of this Act shall be “The Special Powers and Contracts Act, 1878.”
+The Short Title of this Act shall be The Special Powers and Contracts Act 1878.
 
 <a id="DLM14811"></a>
 
-#### 2 Crown grants to issue.
+#### 2 Crown grants to issue
 
-The Governor may issue such Crown grants, and do, execute, and perform the several acts, deeds, matters, and things as are specified in the Schedule hereto.
+<details><summary>Amendment history</summary>
 
-All Crown grants, acts, deeds, matters, and things so issued, done, executed, or performed shall be good, valid, and effectual to all intents and purposes whatsoever.
+- Section 2 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM14813"></a>
 
-#### 3 Legal estate may be antevested.
+#### 3 Legal estate may be antevested
 
-For the purpose of evidencing the title to any land specified in the Schedule, the Governor may, in any Crown grant issued under the authority hereof, antevest the legal estate in the grantee to such date as he thinks fit.
+For the purpose of evidencing the title to any land specified in the [Schedule](#DLM14818), the Governor may, in any Crown grant issued under the authority hereof, antevest the legal estate in the grantee to such date as he thinks fit.
 
 <a id="DLM14814"></a>
 
-#### 4 Validating the power of reservation of roads in “The Poverty Bay Grants Act, 1869.”
+#### 4 Validating the power of reservation of roads in The Poverty Bay Grants Act 1869
 
-It is hereby declared that the reservation in the several Crown grants issued under “The Poverty Bay Grants Act, 1869,” of the right to take roads through the lands thereby granted within ten years from the date of the said grants, shall be and be deemed to have been as from the issue of such grants valid to all intents and purposes, and the provisions of sections nine, ten, and eleven of “The Crown Grants Act, 1866,” shall apply to such grants, except that those provisions, so far as the grants aforesaid are concerned, shall be construed as if “ten years” had been inserted in lieu of “five years” in the tenth section of the said “Crown Grants Act, 1866.”
+<details><summary>Amendment history</summary>
+
+- Sections 4 and 5, and clause 11 of the Schedule were repealed, as from 31 March 1910, by section 431 Native Land Act 1909 (1909 No 15).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM14816"></a>
 
-#### 5 Provision in case of land inalienable for a longer period than twenty-one years, except with consent of Governor.
+#### 5 Provision in case of land inalienable for a longer period than twenty-one years, except with consent of Governor
 
-In respect to any land mentioned in the Schedule hereto which is to be inalienable by sale, lease, gift, or mortgage for a longer period than twenty-one years, except with the consent of the Governor, it is hereby declared that no lease of any such land for the period of twenty-one years or a less period shall be valid unless such lease is sold at public auction after nor less than thirty days’ public notice of such auction has been given in some newspaper having general circulation in the district wherein the lands offered for lease are situate; and also that such lease is sold without any fine, premium, or foregift being paid or received in respect thereof.
+<details><summary>Amendment history</summary>
+
+- Sections 4 and 5, and clause 11 of the Schedule were repealed, as from 31 March 1910, by section 431 Native Land Act 1909 (1909 No 15).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM14818"></a>
 
-## Schedule Purpose of Legislation
+## Schedule Purpose of legislation
 
-<a id="LMS1301293"></a>
+<a id="DLM14819"></a>
 
-### Auckland
+###### Auckland
 
-<a id="LMS1301288"></a>
+<a id="DLM14820"></a>
 
-#### 1 Tawhiao.
+#### 1 Tawhiao
 
-To grant to him in fee-simple 300 acres of land near Newcastle, called Tangirau. Grant to be subject to “The Crown Grants Act, 1866,” and Acts amending the same. The Governor may reserve in the grant a right of road not exceeding 100 links wide.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1301289"></a>
+- Clauses 1, 2, 4 to 6, and 15 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
-#### 2 Richard Bosanko.
+</details>
 
-To grant to him in fee-simple Lot No. 220, Mangapiko, being an educational reserve, upon his conveying to the Education Board of Auckland a portion of his own land, which was taken for Defence purposes. Grant to be subject to “The Crown Grants Act, 1866,” and Acts amending the same. The Governor may reserve in the grant a right of road not exceeding 100 links wide.
+*\[Repealed\]*
 
-<a id="LMS1301291"></a>
+<a id="DLM14822"></a>
+
+#### 2 Richard Bosanko
+
+<details><summary>Amendment history</summary>
+
+- Clauses 1, 2, 4 to 6, and 15 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM14824"></a>
 
 #### 3
 
-To authorize the Governor, upon the surrender of the scrip originally issued, *to* issue Volunteer scrip to the undermentioned persons to the amount set opposite the name of each, viz.:—
+To authorize the Governor, upon the surrender of the scrip originally issued, to issue Volunteer scrip to the undermentioned persons to the amount set opposite the name of each, viz:—
 
-| Name. | Totals. |  |  |
-| --- | --- | --- | --- |
-|  | *£* | s. | d. |
-| Frederick Maundrell Alexander | 45 | 0 | 0 |
-| John Thomas Mellsop | 40 | 0 | 0 |
-| Arthur Wellesley Manning | 36 | 10 | 0 |
-| Samuel Barriball | 41 | 10 | 0 |
-| Edward Constable | 25 | 0 | 0 |
-| Charles Thomas Barriball | 40 | 10 | 0 |
-| John Barriball | 41 | 10 | 0 |
-| Jane Hedge (widow of John Hedge) | 40 | 2 | 0 |
-| H. Udy | 40 | 2 | 0 |
-| Allen Wheeler | 43 | 10 | 0 |
-| Hey wood Crispe | 35 | 0 | 0 |
-| George Cox | 39 | 19 | 6 |
-| James Mellsop | 44 | 19 | 0 |
-| Thomas Leddra Wallis | 34 | 0 | 0 |
-| William Wallace Wallis | 35 | 0 | 0 |
-| John Gordon | 43 | 15 | 0 |
-| Arthur Robert Shackell | 43 | 15 | 0 |
-| Henry Henderson | 35 | 0 | 0 |
-| Archibald Cochrane | 40 | 0 | 0 |
-| Charles Hooper Green | 41 | 0 | 0 |
-| D. J. Scott | 40 | 0 | 0 |
-| William Henderson | 40 | 0 | 0 |
-| James Henderson | 40 | 0 | 0 |
-| Charles Droomgool | 51 | 0 | 0 |
-| Thomas Spur | 10 | 0 | 0 |
-| Robert McCracken | 30 | 0 | 0 |
-| Williams Henry Reynolds | 30 | 0 | 0 |
-| Emile Adolph | 30 | 0 | 0 |
+| Name | Totals |  |
+| --- | --- | --- |
+|  | $ | ¢ |
+| Frederick Maundrell Alexander \_\_\_\_ | 90 | 0 |
+| John Thomas Mellsop \_\_\_\_ | 80 | 0 |
+| Arthur Wellesley Manning \_\_\_\_ | 73 | 0 |
+| Samuel Barriball \_\_\_\_ | 83 | 0 |
+| Edward Constable \_\_\_\_ | 50 | 0 |
+| Charles Thomas Barriball \_\_\_\_ | 81 | 0 |
+| John Barriball \_\_\_\_ | 83 | 0 |
+| Jane Hedge (widow of John Hedge) \_\_\_\_ | 80 | 20 |
+| H Udy \_\_\_\_ | 80 | 20 |
+| Allen Wheeler \_\_\_\_ | 87 | 0 |
+| Heywood Crispe \_\_\_\_ | 70 | 0 |
+| George Cox \_\_\_\_ | 79 | 85 |
+| James Mellsop \_\_\_\_ | 89 | 80 |
+| Thomas Leddra Wallis \_\_\_\_ | 68 | 0 |
+| William Wallace Wallis \_\_\_\_ | 70 | 0 |
+| John Gordon \_\_\_\_ | 87 | 50 |
+| Arthur Robert Shackell \_\_\_\_ | 87 | 50 |
+| Henry Henderson \_\_\_\_ | 70 | 0 |
+| Archibald Cochrane \_\_\_\_ | 80 | 0 |
+| Charles Hooper Green \_\_\_\_ | 82 | 0 |
+| DJ Scott \_\_\_\_ | 80 | 0 |
+| William Henderson \_\_\_\_ | 80 | 0 |
+| James Henderson \_\_\_\_ | 80 | 0 |
+| Charles Droomgool \_\_\_\_ | 102 | 0 |
+| Thomas Spur \_\_\_\_ | 20 | 0 |
+| Robert McCracken \_\_\_\_ | 60 | 0 |
+| Williams Henry Reynolds \_\_\_\_ | 60 | 0 |
+| Emile Adolph \_\_\_\_ | 60 | 0 |
 
 The scrip to be exercised in the purchase of Crown lands in the Provincial District of Auckland, and to be exercised within twelve months from this Act coming into operation.
 
-<a id="LMS1301292"></a>
+<details><summary>Amendment history</summary>
+
+- The decimal currency references in the Schedule were substituted for the previous references, as from 10 July 1967, pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+
+</details>
+
+<a id="DLM14827"></a>
 
 #### 4 Heteraka te Whakamua
 
-To issue a free grant to him in fee-simple of Lot No. 339, Parish of Waioeka, Opotiki Survey District, containing 9 acres. Land to be inalienable by sale or mortgage or by lease for longer than 21 years in possession, except with the consent of the Governor. Grant to be subject to the provisions of “The Crown Grants Act, 1866,” and Acts amending the same.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1301297"></a>
+- Clauses 1, 2, 4 to 6, and 15 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
-### Taranaki
+</details>
 
-<a id="LMS1301294"></a>
+*\[Repealed\]*
+
+<a id="DLM14829"></a>
+
+###### Taranaki
+
+<a id="DLM14830"></a>
 
 #### 5 James Hill
 
-To grant to him in fee-simple land now in his possession, containing by admeasurement 2 roods 7½ poles, more or less, upon payment of the sum of £30, and the conveyance of the land taken from his property for the formation of Victoria Road.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1301295"></a>
+- Clauses 1, 2, 4 to 6, and 15 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM14832"></a>
 
 #### 6 Honi Pihama
 
-To grant to him in fee-simple Section 7, Block XXV., Township of Carlyle, containing 1 rood. Grant to be subject to the provisions of “The Crown Grants Act, 1866,” and Acts amending the same.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1301296"></a>
+- Clauses 1, 2, 4 to 6, and 15 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM14834"></a>
 
 #### 7 Charles Sampson
 
-To grant to him in fee-simple land now in his possession, being part of Allotment numbered 103, Waitara West, containing by admeasurement not exceeding 39 acres 1 rood 36 perches, on the payment of £138 5s., reserving right of road to and light of taking ballast from the land during five years.
+To grant to him in fee-simple land now in his possession, being part of Allotment numbered 103, Waitara West, containing by admeasurement not exceeding 39 acres 1 rood 36 perches, on the payment of $276.50, reserving right of road to and right of taking ballast from the land during five years.
 
-<a id="LMS1301300"></a>
+<details><summary>Amendment history</summary>
 
-### Taranaki-Wellington
+- The expression “$276.50” was substituted, as from 10 July 1967, for the expression “£138 5s” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
-<a id="LMS1301298"></a>
+</details>
+
+<a id="DLM14836"></a>
+
+###### Taranaki-Wellington
+
+<a id="DLM14837"></a>
 
 #### 8
 
-To grant to John Brown, of 24, Grosvenor Street, Edinburgh, Rural Section *No. 168*, Okotuku, Wellington Land District, and Town Section No. 107, Kaka-ramea, Taranaki Land District. The grants to be subject to the provisions of “The Crown Grants Act, 1866,” and Acts amending the same.
+To grant to John Brown, of 24, Grosvenor Street, Edinburgh, Rural Section No 168, Okotuku, Wellington Land District, and Town Section No 107, Kakaramea, Taranaki Land District. The grants to be subject to the provisions of The Crown Grants Act 1866, and Acts amending the same.
 
-<a id="LMS1301299"></a>
+<a id="DLM14838"></a>
 
 #### 9 Tapa te Waero
 
-To issue free grants to him for Allotment No. 76, Okotuku, and Allotments Nos. 396, 397, and 399, Waitotara District, containing together 1,500 acres. The land to be inalienable by sale, gift, or mortgage, and only to be leased for a period not exceeding twenty-one years, with the consent of the Governor. The grant to be subject to the provisions of “The Crown Grants Act, 1866,” and Acts amending the same, and to date from the passing of this Act. The Governor may reserve in the grant a right of road not exceeding 100 links wide.
+To issue free grants to him for Allotment No 76, Okotuku, and Allotments Nos 396, 397, and 399, Waitotara District, containing together 1,500 acres. The land to be inalienable by sale, gift, or mortgage, and only to be leased for a period not exceeding twenty-one years, with the consent of the Governor. The grant to be subject to the provisions of The Crown Grants Act 1866, and Acts amending the same, and to date from the passing of this Act. The Governor may reserve in the grant a right of road not exceeding 100 links wide.
 
-<a id="LMS1301304"></a>
+<a id="DLM14839"></a>
 
-### Wellington
+###### Wellington
 
-<a id="LMS1301301"></a>
+<a id="DLM14840"></a>
 
 #### 10
 
-Betty Nicol (a Native woman). To grant 150 acres, to be selected by her from any rural land open for sale in the District of Wellington. The grant to be issued to a Trustee named by the Governor upon trust for the sole and separate use of the said Betty Nicol for life without power to anticipate, and after her death for all her half-caste children in equal shares. Trustee to have such powers as Governor may think expedient to set forth in the grant. The grant may be registered under “The Land Transfer Act 1870,” notwithstanding any trusts expressed therein. The assurance fund not to be responsible for any breach of such trusts. Grant to be subject to the provisions of “The Crown Grants Act, 1866,” and Acts amending the same. The Governor may reserve in the grant a right of road not exceeding 100 links wide.
+Betty Nicol (a Maori woman). To grant 150 acres, to be selected by her from any rural land open for sale in the District of Wellington. The grant to be issued to a Trustee named by the Governor upon trust for the sole and separate use of the said Betty Nicol for life without power to anticipate, and after her death for all her half-caste children in equal shares. Trustee to have such powers as Governor may think expedient to set forth in the grant. The grant may be registered under The Land Transfer Act 1870, notwithstanding any trusts expressed therein. The assurance fund not to be responsible for any breach of such trusts. Grant to be subject to the provisions of The Crown Grants Act 1866, and Acts amending the same. The Governor may reserve in the grant a right of road not exceeding 100 links wide.
 
-<a id="LMS1301302"></a>
+<details><summary>Amendment history</summary>
+
+- The word “Maori” was substituted, as from 27 November 1947, for the word “Native” pursuant to section [2(2)](../../public/1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59).
+
+</details>
+
+<a id="DLM14842"></a>
 
 #### 11 Hoani Meihana
 
-To grant to him in fee-simple 1,450 acres of land in the Hima-tangi Block. The grant to be subject to the provisions of “The Crown Grants Act, 1866,” and Acts amending the same. The Governor may reserve in the grant a right of road not exceeding 100 links wide. The effect of the grant to be an absolute release at law and in equity on the part of the Native named.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1301303"></a>
+- Sections 4 and 5, and clause 11 of the Schedule were repealed, as from 31 March 1910, by section 431 Native Land Act 1909 (1909 No 15).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM14844"></a>
 
 #### 12 Smith, William Mein, and Revans, Samuel
 
-To authorize the issue of land scrip to them to the value of £525, in fulfilment of an award of the New Zealand Company’s Land Claims Commissioner, at Wellington, dated 26th of June, 1854. Such scrip to be exercised in the purchase of Crown lands within the District of Wellington, within twelve months from the date of this Act coming into operation.
+To authorize the issue of land scrip to them to the value of $1,050, in fulfilment of an award of the New Zealand Company's Land Claims Commissioner, at Wellington, dated 26th of June, 1854. Such scrip to be exercised in the purchase of Crown lands within the District of Wellington, within twelve months from the date of this Act coming into operation.
 
-<a id="LMS1301307"></a>
+<details><summary>Amendment history</summary>
 
-### Canterbury
+- The expression “$1,050” was substituted, as from 10 July 1967, for the expression “£525” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
-<a id="LMS1301305"></a>
+</details>
+
+<a id="DLM14846"></a>
+
+###### Canterbury
+
+<a id="DLM14847"></a>
 
 #### 13
 
-To authorize the Governor to sell and *convey* part of Rural Section No. 247, Lyttelton District, to the Lyttelton Harbour Board, upon payment of the sum of £100.
+To authorize the Governor to sell and convey part of Rural Section No 247, Lyttelton District, to the Lyttelton Harbour Board, upon payment of the sum of $200.
 
-<a id="LMS1301306"></a>
+<details><summary>Amendment history</summary>
+
+- The expression “$200” was substituted, as from 10 July 1967, for the expression “£100” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+
+</details>
+
+<a id="DLM14849"></a>
 
 #### 14 Lyttelton Harbour Board
 
-To sell and convey to it Section 232, Town of Lyttelton, on payment of the sum of £180. Site to be vested in the Harbour Board for the purposes of a graving dock.
+To sell and convey to it Section 232, Town of Lyttelton, on payment of the sum of $360. Site to be vested in the Harbour Board for the purposes of a graving dock.
 
-<a id="LMS1301309"></a>
+<details><summary>Amendment history</summary>
 
-### Otago
+- The expression “$360” was substituted, as from 10 July 1967, for the expression “£180” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
-<a id="LMS1301308"></a>
+</details>
+
+<a id="DLM14851"></a>
+
+###### Otago
+
+<a id="DLM14852"></a>
 
 #### 15
 
-To grant or convey to Corporation of the Borough of the City of Dunedin Sections 7, 8, 9, 10, 11 and 12, Block XXXIX., City of Dunedin, containing 28 poles, more or less.
+<details><summary>Amendment history</summary>
+
+- Clauses 1, 2, 4 to 6, and 15 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+
+</details>
+
+*\[Repealed\]*
