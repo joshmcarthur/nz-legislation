@@ -9,11 +9,9 @@ assent: "2003-07-07"
 
 # Sale of Goods Amendment Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/35-sale-of-goods-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/35-sale-of-goods-amendment-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/35-sale-of-goods-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/35/en/2003-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/35-sale-of-goods-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/35-sale-of-goods-amendment-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/35-sale-of-goods-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/35/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 7 July 2003
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +21,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Sale of Goods Amendment Act 2003.
 
-(2) In this Act, the Sale of Goods Act 1908 is called “the principal Act”.
+(2) In this Act, the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) is called “the principal Act”.
 
 <a id="DLM198944"></a>
 
@@ -35,18 +33,16 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Interpretation
 
-Section 2(1) of the principal Act is amended by repealing the definition of the term **goods**, and substituting the following definition:
+Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the principal Act is amended by repealing the definition of the term **goods**, and substituting the following definition:
 
-> “**goods** includes—
+> **goods** includes—
 >
-> - (“(a) all chattels personal other than money or choses in action; and
-> - (“(b) emblements, growing crops, and things attached to or forming part of the land that are agreed to be severed before sale or under the contract of sale; and
-> - (“(c) to avoid doubt, computer software”.
+> - (a) all chattels personal other than money or choses in action; and
+> - (b) emblements, growing crops, and things attached to or forming part of the land that are agreed to be severed before sale or under the contract of sale; and
+> - (c) to avoid doubt, computer software
+
+.
 
 **Legislative history**
 
-1 July 2003 Divided from Consumer Protection (Definitions of Goods and Services) Bill (Bill 154–2), third reading
-
-7 July 2003 Royal assent
-
-This Act is administered in the Ministry of Economic Development.
+1 July 2003 Divided from Consumer Protection (Definitions of Goods and Services) Bill (Bill 154-2), third reading
