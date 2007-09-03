@@ -9,7 +9,7 @@ assent: "1999-09-08"
 
 # Kiwifruit Industry Restructuring Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/95-kiwifruit-industry-restructuring-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/95-kiwifruit-industry-restructuring-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/95-kiwifruit-industry-restructuring-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/95/en/1999-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/95-kiwifruit-industry-restructuring-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/95-kiwifruit-industry-restructuring-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/95-kiwifruit-industry-restructuring-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/95/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 8 September 1999
 
@@ -26,7 +26,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Kiwifruit Industry Restructuring Act 1999.
 
-(2) Sections 27, 28(2), and 29 come into force on 1 April 2000.
+(2) Sections [27](#DLM38643), [28(2)](#DLM38644), and [29](#DLM38647) come into force on 1 April 2000.
 
 (3) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
 
@@ -36,39 +36,39 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Board” means the New Zealand Kiwifruit Marketing Board established by the Kiwifruit Marketing Regulations 1977:
+**Board** means the New Zealand Kiwifruit Marketing Board established by the Kiwifruit Marketing Regulations 1977
 
-“Company” means the company deemed to be registered under the Companies Act 1993 under the restructuring plan with the name ‘Zespri Group Limited’:
+**Company** means the company deemed to be registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) under the restructuring plan with the name **Zespri Group Limited**
 
-“Kiwifruit” means the fruit of a kiwifruit vine:
+**Kiwifruit** means the fruit of a kiwifruit vine
 
-“Kiwifruit vine” means a plant of the genus *Actinidia*:
+**Kiwifruit vine** means a plant of the genus *Actinidia*
 
-“Liabilities” means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere):
+**Liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
-“Minister” means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-“New Board” means the board to be established by regulations made under this Act:
+**New Board** means the board to be established by regulations made under this Act
 
-“Producer”, in relation to Part 1 (other than section 7), means—
+**Producer**, in relation to Part [1](#DLM38602) (other than section [7](#DLM38607)), means—
 
 - (a) The owners of land in New Zealand on which kiwifruit is produced for export sale; or
 - (b) Such other persons determined by the Board to be producers of such kiwifruit:
 
-“Property” means property of every kind whether tangible or intangible, real or personal, corporeal or incorporeal and, without limiting the generality of the foregoing, includes—
+**Property** means property of every kind whether tangible or intangible, real or personal, corporeal or incorporeal and, without limiting the generality of the foregoing, includes—
 
 - (a) Choses in action and money:
 - (b) Goodwill:
 - (c) Any copyright, patent, registered design, trademark, know-how, service marks, trade secrets, or other intellectual or industrial property and any applications pending for patents, trademarks, copyright, and other intellectual or industrial property:
 - (d) Rights, interests, and claims of every kind in or to property, whether arising from, accruing under, created or evidenced by, or the subject of, an instrument or otherwise and whether liquidated or unliquidated, actual, contingent, or prospective:
 
-“Responsible chief executive”, in relation to any function or matter, means the chief executive for the time being of a responsible Ministry who has, with the authority of the Prime Minister, assumed responsibility for that function or matter:
+**Responsible chief executive**, in relation to any function or matter, means the chief executive for the time being of a responsible Ministry who has, with the authority of the Prime Minister, assumed responsibility for that function or matter
 
-“Restructuring day” means 1 April 2000:
+**Restructuring day** means 1 April 2000
 
-“Rights” means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective:
+**Rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
 
-“Zespri International Limited” means the company incorporated under the Companies Act 1993 with the name ‘Zespri International Limited’.
+**Zespri International Limited** means the company incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) with the name **Zespri International Limited**.
 
 (2) The decision as to who is a producer in respect of any particular kiwifruit orchard (whether an owner of land referred to in paragraph (a) of the definition of producer or any other person referred to in paragraph (b) of the definition) is for the Board to make.
 
@@ -89,7 +89,7 @@ This Act binds the Crown.
 
 ## Part 1 Restructuring of Board
 
-### Restructuring Plan
+### Restructuring plan
 
 <a id="DLM38604"></a>
 
@@ -105,7 +105,7 @@ The restructuring plan must—
 
 - (a) Contain a share allocation plan for the company; and
 - (b) Contain a constitution of the company that complies with the requirements of this Act and any regulations made under this Act; and
-- (c) Be accompanied by the proposed application for registration of a company under the Companies Act 1993; and
+- (c) Be accompanied by the proposed application for registration of a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and
 - (d) Contain such other details as the Minister may from time to time require.
 
 <a id="DLM38606"></a>
@@ -126,28 +126,28 @@ The restructuring plan must—
 
 (1) The Board must ensure that under the restructuring plan—
 
-- (a) The Board is to become a company registered only under the Companies Act 1993:
+- (a) The Board is to become a company registered only under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (b) The shares in the company are to be fully tradeable (not based on any supply criteria) at least among producers.
 
-(2) In this section, “producers” means—
+(2) In this section, **producers** means—
 
 - (a) Producers under the share allocation plan:
 - (b) Persons who become producers after 31 March 2000:
-- (c) Lessees under a lease of at least 1 year’s duration of the land on which kiwifruit is produced:
+- (c) Lessees under a lease of at least 1 year's duration of the land on which kiwifruit is produced:
 - (d) Any other person determined by the board of directors of the company to be a producer for the purpose of tradeability of shares.
 
 <a id="DLM38609"></a>
 
 #### 8 Application for registration of company
 
-The application for registration of a company under the Companies Act 1993 that is part of the restructuring plan must comply with section 12 of that Act, except that—
+The application for registration of a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that is part of the restructuring plan must comply with section [12](../1993/105-companies-act-1993.md#DLM320111) of that Act, except that—
 
 - (a) The Board may be the applicant on behalf of the persons who are to receive initial shares in the company:
 - (b) The Board is not required to name or identify the persons individually in the application:
 - (c) 2 members of the Board may sign the application and any other documents required to accompany it:
-- (d) Section 12(1)(d)(i) does not apply to a person’s shares in the company.
+- (d) Section [12(1)(d)(i)](../1993/105-companies-act-1993.md#DLM320111) does not apply to a person's shares in the company.
 
-### Minister to Approve Restructuring Plan
+### Minister to approve restructuring plan.
 
 <a id="DLM38611"></a>
 
@@ -155,7 +155,7 @@ The application for registration of a company under the Companies Act 1993 that 
 
 (1) The Board must give the restructuring plan to the Minister no later than 1 December 1999.
 
-(2) The Board must also give the Minister a certificate signed by not less than 2 members of the Board certifying that section 6 (share allocation plan) and section 7 (corporate form) have been complied with.
+(2) The Board must also give the Minister a certificate signed by not less than 2 members of the Board certifying that section [6](#DLM38606) (share allocation plan) and section [7](#DLM38607) (corporate form) have been complied with.
 
 <a id="DLM38612"></a>
 
@@ -175,7 +175,7 @@ The application for registration of a company under the Companies Act 1993 that 
 - (b) The Minister must direct the Board to prepare and submit a revised plan; and
 - (c) The Board must submit a revised restructuring plan to the Minister not later than 3 weeks after the date on which that approval was declined or such later date as the Minister in any particular case may allow.
 
-(2) The provisions of section 9(2) apply in respect of a revised restructuring plan required to be submitted to the Minister under this section.
+(2) The provisions of section [9(2)](#DLM38611) apply in respect of a revised restructuring plan required to be submitted to the Minister under this section.
 
 <a id="DLM38614"></a>
 
@@ -188,9 +188,9 @@ The application for registration of a company under the Companies Act 1993 that 
   - (i) Make such amendments to the plan as the Minister considers necessary; and
   - (ii) Approve the plan (as amended) by notice in writing to the Board, which notice must be accompanied by a copy of the plan as approved.
 
-(2) Before making any amendments to a restructuring plan under this section, the Minister must advise the Board of the Minister’s intention to do so, and must give the Board a reasonable opportunity to make submissions on the matter.
+(2) Before making any amendments to a restructuring plan under this section, the Minister must advise the Board of the Minister's intention to do so, and must give the Board a reasonable opportunity to make submissions on the matter.
 
-### Producer Referendum on Restructuring Plan
+### Producer referendum on restructuring plan
 
 <a id="DLM38616"></a>
 
@@ -208,7 +208,7 @@ The application for registration of a company under the Companies Act 1993 that 
 
 The Board must ensure that, at least 2 weeks before the closing date for voting, each eligible producer is sent the following:
 
-- (a) Information that would be likely to assist a prudent but non-expert person to decide whether or not to subscribe for securities, as if the information were an investment statement under the Securities Act 1978; and
+- (a) Information that would be likely to assist a prudent but non-expert person to decide whether or not to subscribe for securities, as if the information were an investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
 - (b) An explanation of the restructuring plan, including the proposed basis of allocation; and
 - (c) An explanation of the proposed constitution of the company, dealing with the matters likely to have material significance to producers in their capacities as shareholders; and
 - (d) Information on how and when to vote; and
@@ -238,7 +238,7 @@ There is sufficient support for the restructuring plan if more than 75% of the v
 
 (2) The Board must publicise the result of the referendum in such a way that few in the industry would not be aware of the result.
 
-### Ministerial Confirmation of Restructuring Plan
+### Ministerial confirmation of restructuring plan
 
 <a id="DLM38622"></a>
 
@@ -248,7 +248,7 @@ There is sufficient support for the restructuring plan if more than 75% of the v
 
 (2) The Board must also provide a certificate that the referendum complied with the requirements of this Act as to process and result, signed by the independent person who acted as scrutineer.
 
-(3) The Minister must confirm the restructuring plan once the Minister receives a certificate under subsection (2) that states that there is sufficient support in the producer referendum for the restructuring plan.
+(3) The Minister must confirm the restructuring plan once the Minister receives a certificate under subsection [(2)](#DLM38622) that states that there is sufficient support in the producer referendum for the restructuring plan.
 
 <a id="DLM38623"></a>
 
@@ -256,18 +256,18 @@ There is sufficient support for the restructuring plan if more than 75% of the v
 
 (1) If there is insufficient support in the producer referendum for the restructuring plan, the Minister must specify—
 
-- (a) A share allocation plan that, in the opinion of the Minister, is consistent with section 6(1):
+- (a) A share allocation plan that, in the opinion of the Minister, is consistent with section [6(1)](#DLM38606):
 - (b) A constitution for the company that, in the opinion of the Minister, is consistent with this Act and the regulations.
 
-(2) Before specifying the documents under subsection (1), the Minister must—
+(2) Before specifying the documents under subsection [(1)](#DLM38623), the Minister must—
 
 - (a) Consult with persons or representatives of persons likely to be affected by the restructuring plan; and
 - (b) Give the Board an opportunity to propose changes to the documents proposed to be specified by the Minister; and
-- (c) Take into account the views expressed under paragraphs (a) and (b) in specifying those documents.
+- (c) Take into account the views expressed under paragraphs [(a)](#DLM38623) and [(b)](#DLM38623) in specifying those documents.
 
 (3) Any documents specified by the Minister are deemed to be part of the restructuring plan for the purpose of the registration of the company.
 
-### Implementation of Restructuring Plan
+### Implementation of restructuring plan
 
 <a id="DLM38625"></a>
 
@@ -275,11 +275,11 @@ There is sufficient support for the restructuring plan if more than 75% of the v
 
 (1) On the restructuring day—
 
-- (a) The Board is deemed to be a company registered under the Companies Act 1993 with the name “Zespri Group Limited”; and
+- (a) The Board is deemed to be a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) with the name **Zespri Group Limited**; and
 - (b) The Registrar of Companies must issue a certificate of registration for the company; and
 - (c) Shares are issued to producers in accordance with the share allocation plan.
 
-(2) The certificate of registration is conclusive evidence that the company was, on the restructuring day, registered as a company under the Companies Act 1993.
+(2) The certificate of registration is conclusive evidence that the company was, on the restructuring day, registered as a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 <a id="DLM38626"></a>
 
@@ -292,7 +292,7 @@ There is sufficient support for the restructuring plan if more than 75% of the v
 - (a) Create a new legal entity; or
 - (b) Prejudice or affect the identity of the body corporate constituted by the company or its continuity as a legal entity.
 
-(3) The Schedule applies to the conversion of the company.
+(3) The [Schedule](#DLM38648) applies to the conversion of the company.
 
 <a id="DLM38627"></a>
 
@@ -302,15 +302,15 @@ There is sufficient support for the restructuring plan if more than 75% of the v
 
 (2) The report must contain audited financial statements and an annual report for the financial year ending with 31 March 2000.
 
-(3) The report must comply with sections 11 and 12 of the Primary Products Marketing Act 1953 as if those sections still applied.
+(3) The report must comply with sections [11](../1953/10-primary-products-marketing-act-1953.md#DLM276370) and [12](../1953/10-primary-products-marketing-act-1953.md#DLM276373) of the [Primary Products Marketing Act 1953](../1953/10-primary-products-marketing-act-1953.md#DLM276319) as if those sections still applied.
 
 (4) The chairperson must, on request, send a copy of the report to a person who was a producer immediately before the restructuring day.
 
 (5) The chairperson must give a copy of the report to the Minister.
 
-(6) In this section, “chairperson” means the person who held office as the chairperson of the Board immediately before the restructuring day.
+(6) In this section, **chairperson** means the person who held office as the chairperson of the Board immediately before the restructuring day.
 
-### Miscellaneous Provisions
+### Miscellaneous provisions
 
 <a id="DLM38630"></a>
 
@@ -318,25 +318,37 @@ There is sufficient support for the restructuring plan if more than 75% of the v
 
 (1) The issue by the company of shares on the restructuring day to a person who was a producer on 31 March 2000—
 
-- (a) Is not a dutiable gift for the purposes of the Estate and Gift Duties Act 1968; and
-- (b) Is not a dividend derived by the person for the purposes of the Income Tax Act 1994; and
-- (c) Is not otherwise gross income of the person for the purposes of the Income Tax Act 1994.
+- (a) Is not a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591); and
+- (b) Is not a dividend derived by the person for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+- (c) Is not otherwise income of the person for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
-(2) For the purposes of the Income Tax Act 1994, if the company issues shares on the restructuring day to a person who was a producer on 31 March 2000, the person is deemed to have—
+(2) For the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), if the company issues shares on the restructuring day to a person who was a producer on 31 March 2000, the person is deemed to have—
 
 - (a) Held those shares at all times prior to the restructuring day; and
-- (b) Subject to section OD 5(5) of the Income Tax Act 1994, held any voting interest or market value interest attributable to those shares at all times prior to the restructuring day.
+- (b) Subject to section [OD 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), held any voting interest or market value interest attributable to those shares at all times prior to the restructuring day.
 
-(3) For the purposes of the definition of the term “available subscribed capital” in section OB 1 of the Income Tax Act 1994, the company—
+(3) For the purposes of the definition of the term **available subscribed capital** in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the company—
 
 - (a) Is deemed to have received on the restructuring day an amount of $2,600,000 in respect of the issue of ordinary shares on the restructuring day to producers; and
 - (b) Is treated as not having received any other amount of consideration in respect of the issue of shares to producers on the restructuring day.
 
-(4) With respect to amounts paid by the Board before 1 April 2000, paragraph (a) of the definition of the term “rebate” in each of section HF 1(9) of the Income Tax Act 1994 and section 199(1) of the Income Tax Act 1976 applies as if the words “of profits of” were replaced by the word “from”.
+(4) With respect to amounts paid by the Board before 1 April 2000, paragraph (a) of the definition of the term **rebate** in each of section [HF 1(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and section 199(1) of the Income Tax Act 1976 applies as if the words “of profits of” were replaced by the word “from”.
 
-(5) Subsection (4) applies with respect to the 1988/89 income year and subsequent years.
+(5) Subsection [(4)](#DLM38630) applies with respect to the 1988/89 tax year and subsequent years.
 
-(6) The company is not a “statutory producer board” for the purposes of the Income Tax Act 1994.
+(6) The company is not a **statutory producer board** for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Subsection (1)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “income of the person for the purposes of the Income Tax Act 2004” for the words “gross income of the person for the purposes of the Income Tax Act 1994”.
+- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Subsection (4) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Subsection (5) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Subsection (6) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+
+</details>
 
 <a id="DLM38638"></a>
 
@@ -354,7 +366,7 @@ No person who is a member of the new Board may, from 1 November 2000, be a direc
 
 <a id="DLM38640"></a>
 
-## Part 2 Regulation of Export of Kiwifruit
+## Part 2 Regulation of export of kiwifruit
 
 <a id="DLM38641"></a>
 
@@ -378,7 +390,7 @@ No person who is a member of the new Board may, from 1 November 2000, be a direc
 
 - (g) Restricting discrimination among suppliers of kiwifruit for export to commercial grounds:
 - (h) Restricting certain diversification of business:
-- (i) Imposing requirements in respect of the corporate form and governance of the company and the tradeability of its shares, including any rules about maximum shareholding:
+- (i) Imposing requirements in respect of the corporate form and governance of the company and the tradeability of its shares, including any rules about maximum share holding:
 
 **Information Disclosure**
 
@@ -398,7 +410,7 @@ No person who is a member of the new Board may, from 1 November 2000, be a direc
 - (o) Setting rules about when and for how long information must be disclosed:
 - (p) Requiring persons other than Zespri Group who are permitted to export kiwifruit by the new Board, and the new Board, to disclose information relating to kiwifruit so exported:
 - (q) Requiring collaborative marketers and the new Board to disclose information relating to kiwifruit exported under any collaborative marketing arrangement:
-- (r) Exempting or providing for exemptions (including providing for the revocation of exemptions) from all or any of the disclosure requirements of any regulations made under paragraphs (j) to (q):
+- (r) Exempting or providing for exemptions (including providing for the revocation of exemptions) from all or any of the disclosure requirements of any regulations made under paragraphs [(j) to (q)](#DLM38641):
 
 **General**
 
@@ -412,35 +424,35 @@ No person who is a member of the new Board may, from 1 November 2000, be a direc
 - (x) Providing for transitional provisions:
 - (y) Providing for such other matters as are contemplated by or are necessary for giving full effect to this Act and for its due administration.
 
-(2) In this section, “Zespri Group” means the company and its subsidiaries.
+(2) In this section, **Zespri Group** means the company and its subsidiaries.
 
-(3) For the avoidance of doubt, regulations made under subsection (1) may apply to transactions within any group of companies of which Zespri Group Limited is a member, or between business activities within a specific Zespri Group Limited group company.
+(3) For the avoidance of doubt, regulations made under subsection [(1)](#DLM38641) may apply to transactions within any group of companies of which Zespri Group Limited is a member, or between business activities within a specific Zespri Group Limited group company.
 
 <a id="DLM38643"></a>
 
 #### 27 Revocations
 
-The following retaliations are revoked:
+The following regulations are revoked:
 
-- (a) The Kiwifruit Marketing Regulations 1977 (S.R. 1977/281):
-- (b) The Kiwifruit Marketing Regulations 1977, Amendment No. 4 (S.R. 1988/227):
-- (c) The Kiwifruit Marketing Regulations 1977, Amendment No. 5 (S.R. 1989/50):
-- (d) The Kiwifruit Marketing Regulations 1977, Amendment No. 6 (S.R. 1991/63):
-- (e) The Kiwifruit Marketing Regulations 1977, Amendment No. 7 (S.R. 1991/147):
-- (f) The Kiwifruit Marketing Regulations 1977, Amendment No. 8 (S.R. 1992/224):
-- (g) The Kiwifruit Marketing Regulations 1977, Amendment No. 9 (S.R. 1992/344):
-- (h) The Kiwifruit Marketing Regulations 1977, Amendment No. 10 (S.R. 1993/22):
-- (i) The Kiwifruit Marketing Amendment Regulations 1998 (S.R. 1998/48).
+- (a) The Kiwifruit Marketing Regulations 1977 (SR 1977/281):
+- (b) The Kiwifruit Marketing Regulations 1977, Amendment No 4 (SR 1988/227):
+- (c) The Kiwifruit Marketing Regulations 1977, Amendment No 5 (SR 1989/50):
+- (d) The Kiwifruit Marketing Regulations 1977, Amendment No 6 (SR 1991/63):
+- (e) The Kiwifruit Marketing Regulations 1977, Amendment No 7 (SR 1991/147):
+- (f) The Kiwifruit Marketing Regulations 1977, Amendment No 8 (SR 1992/224):
+- (g) The Kiwifruit Marketing Regulations 1977, Amendment No 9 (SR 1992/344):
+- (h) The Kiwifruit Marketing Regulations 1977, Amendment No 10 (SR 1993/22):
+- (i) The Kiwifruit Marketing Amendment Regulations 1998 (SR 1998/48).
 
 <a id="DLM38644"></a>
 
-#### 28 Amendments to Official Information Act 1982
+#### 28 Amendments to [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)
 
-(1) The First Schedule of the Official Information Act 1982 is amended by inserting the following item in its appropriate alphabetical order:
+(1) Schedule [1](../1982/156-official-information-act-1982.md#DLM65921) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) is amended by inserting the following item in its appropriate alphabetical order:
 
-> “The New Zealand Kiwifruit Board”.
+> **The New Zealand Kiwifruit Board**.
 
-(2) The First Schedule of the Official Information Act 1982 is amended by omitting the item relating to the New Zealand Kiwifruit Authority.
+(2) Schedule [1](../1982/156-official-information-act-1982.md#DLM65921) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) is amended by omitting the item relating to the New Zealand Kiwifruit Authority.
 
 <a id="DLM38647"></a>
 
@@ -450,21 +462,19 @@ The following retaliations are revoked:
 
 (2) Decisions under that regulation 13G, and decisions under that regulation 14A as to the amount of distributions of trading profit, in respect of kiwifruit acquired by the Board in that year must be submitted by the company to the members of the Board for approval and must not be implemented unless a simple majority of those members approve those decisions.
 
-(3) This section applies as if the members of the Board referred to in subsection (2) had continued to be members of the Board notwithstanding the restructuring of the Board.
-
-**SCHEDULE**
+(3) This section applies as if the members of the Board referred to in subsection [(2)](#DLM38647) had continued to be members of the Board notwithstanding the restructuring of the Board.
 
 <a id="DLM38648"></a>
 
-## Schedule Provisions Relating to Restructuring of Board
+## Schedule Provisions relating to restructuring of Board
 
-Section 21(3)
+Section [21(3)](#DLM38626)
 
 <a id="DLM38649"></a>
 
 #### 1 Consequential provisions on restructuring as company
 
-Without limiting the generality of section 21, the following provisions have effect on and after the restructuring day:
+Without limiting the generality of section [21](#DLM38626), the following provisions have effect on and after the restructuring day:
 
 - (a) A reference (express or implied) to the Board in any instrument is to be read and construed as a reference to the company:
 - (b) All money payable to the Board becomes payable to the company:
@@ -519,5 +529,3 @@ Notwithstanding any other provision of this Act,—
 (1) The provisions of this Act relating to the property or liabilities of the company have effect notwithstanding any enactment, rule of law, or agreement.
 
 (2) The Registrar-General of Land is authorised and directed, on written request being made by or on behalf of the company and on payment of the prescribed fee, to make such entries in his or her registers and do everything necessary to reflect the provisions of this Act in so far as they affect land or any estate or interest in land.
-
-This Act is administered in the Ministry of Agriculture and Forestry.
