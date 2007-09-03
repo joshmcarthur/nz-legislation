@@ -9,11 +9,13 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/1993-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 10 August 1993
 
-An Act to consolidate and amend the Race Relations Act 1971 and the Human Rights Commission Act 1977 and to provide better protection of human rights in New Zealand in general accordance with United Nations Covenants or Conventions on Human Rights
+This Act is administered in the Ministry of Justice
+
+An Act to consolidate and amend the Race Relations Act 1971 and the Human Rights Commission Act 1977 and to provide better protection of human rights in New Zealand in general accordance with United Nations Covenants or Conventions on Human Rights.
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -29,49 +31,84 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
 
-“Commission” means the Human Rights Commission that is continued by section 4 of this Act:
+**act** includes an activity, condition, enactment, policy, practice, or requirement
 
-“Commissioner” means a member of the Commission:
+**Chief Commissioner** means the Commissioner appointed as the Chief Human Rights Commissioner under section [8(1)(a)](#DLM304289)
 
-“Complaints Division” means the Complaints Division referred to in section 12(1) of this Act:
+**Commission** means the Human Rights Commission continued by section [4](#DLM304269) and includes the Office of Human Rights Proceedings
 
-“Complaints Review Tribunal” or “Tribunal” means the Complaints Review Tribunal that is continued by section 93 of this Act:
+<details><summary>Amendment history</summary>
 
-“Dispose”, in sections 53 and 54 of this Act, includes sell, assign, lease, let, sublease, sublet, license, or mortgage, and agree to dispose:
+- Commission: this definition was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting “and includes the Office of Human Rights Proceedings” after “continued by section 4”.
 
-“Employer”, in Part II of this Act, includes—
+</details>
 
-- (a) The employer of an independent contractor; and
-- (b) The person for whom work is done by contract workers pursuant to a contract between that person and the person who supplies those contract workers; and
-- (c) The person for whom work is done by an unpaid worker;—
+**Commissioner** means a member of the Commission
 
-  and “employment”, in Part II of this Act, has a corresponding meaning:
+**Director of Human Rights Proceedings** or **Director** means the Director of Human Rights Proceedings or alternate Director of Human Rights Proceedings appointed under section [20A](#DLM304432)
 
-“Employment contract” has the meaning given to that term by section 2 of the Employment Contracts Act 1991:
+**dispose**, in sections [53](#DLM304632) and [54](#DLM304633), includes sell, assign, lease, let, sublease, sublet, license, or mortgage, and agree to dispose
 
-“Minister” means the Minister of Justice:
+**dispute resolution meeting** means a meeting of the kind referred to in section [77(2)(c)](#DLM304681)
 
-“Proceedings Commissioner” means the Proceedings Commissioner appointed under section 7(1)(d) of this Act:
+**dispute resolution services** includes the provision of answers to questions by members of the public about discrimination and compliance with this Act
 
-“Prohibited ground of discrimination” has the meaning given to it by section 21 of this Act:
+**employer**, in Part [2](#DLM304467), includes—
 
-“Race Relations Conciliator” or “Conciliator” means the Commissioner appointed to be the Race Relations Conciliator under section 7(1)(b) of this Act:
+- (a) the employer of an independent contractor; and
+- (b) the person for whom work is done by contract workers under a contract between that person and the person who supplies those contract workers; and
+- (c) the person for whom work is done by an unpaid worker
 
-“Relative”, in relation to any person, means any other person who—
+**employment agreement** has the meaning given to that term by section [5](../2000/24-employment-relations-act-2000.md#DLM58337) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
 
-- (a) Is related to the person by blood, marriage, affinity, or adoption; or
-- (b) Is wholly or mainly dependent on the person; or
-- (c) Is a member of the person’s household:
+**employment contract** has the meaning given to that term by section 2 of the Employment Contracts Act 1991
 
-“Residential accommodation”, in sections 53 and 54 of this Act, includes accommodation in a dwellinghouse, flat, hotel, motel, boardinghouse, or camping ground:
+**Equal Employment Opportunities Commissioner** means the Commissioner appointed as the Equal Employment Opportunities Commissioner under section [8(1)(c)](#DLM304289)
 
-“Superannuation scheme” means any superannuation scheme, fund, or plan, or any provident fund, set up to confer, on its members or other persons, retirement or other benefits, such as accident, disability, sickness, or death benefits:
+**General manager** means the General manager of the Commission appointed by the Chief Commissioner under section [18](#DLM304420); and includes any acting general manager of the Commission
 
-“Trustees”, in relation to a superannuation scheme, includes the person or persons appointed to administer a superannuation scheme constituted under an Act of Parliament of New Zealand.
+**Human Rights Review Tribunal or Tribunal** means the Tribunal continued by section [93](#DLM304983)
 
-1977, No. 49, ss. 2, 15(13), 25(5); 1983, No. 56, s. 4(4); 1992, No. 16, s. 2(3); 1993, No. 35, s. 3(3)
+**Minister** means the Minister of Justice
+
+**Office of Human Rights Proceedings or Office** means the office referred to in section [20](#DLM304429)
+
+**prohibited ground of discrimination** has the meaning given to it by section [21](#DLM304475)
+
+**Race Relations Commissioner** means the Commissioner appointed as the Race Relations Commissioner under section [8(1)(b)](#DLM304289)
+
+**relative**, in relation to any person, means any other person who—
+
+- (a) is related to the person by blood, marriage, civil union, de facto relationship, affinity, or adoption; or
+- (b) is wholly or mainly dependent on the person; or
+- (c) is a member of the person's household
+
+<details><summary>Amendment history</summary>
+
+- relative: paragraph (a) of this definition was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting “civil union, de facto relationship,” after “marriage,”.
+
+</details>
+
+**residential accommodation**, in sections [53](#DLM304632) and [54](#DLM304633), includes accommodation in a dwellinghouse, flat, hotel, motel, boardinghouse, or camping ground
+
+**superannuation scheme** means any superannuation scheme, fund, or plan, or any provident fund, set up to confer, on its members or other persons, retirement or other benefits, such as accident, disability, sickness, or death benefits
+
+**trustees**, in relation to a superannuation scheme, includes the person or persons appointed to administer a superannuation scheme constituted under an Act of Parliament of New Zealand.
+
+(2) Unless the context otherwise requires, every reference in this Act to a complaint alleging a breach of 1 or more Parts of this Act includes a complaint that appears to allege or concern such a breach (whether or not it refers to the relevant Part in question).
+
+(3) Unless the context otherwise requires, every reference in this Act to a person against whom a complaint is made includes a body of any kind against whom a complaint is made.
+
+1977 No 49 ss 2, 15(13), 25(5); 1983 No 56 s 4(4); 1992 No 16 s 2(3); 1993 No 35 s 3(3)
+
+<details><summary>Amendment history</summary>
+
+- Employment agreement: this definition was inserted, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+- Section 2 was substituted, as from 1 January 2002, by section [3](../2001/96-human-rights-amendment-act-2001.md#DLM121292) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304267"></a>
 
@@ -79,11 +116,11 @@ In this Act, unless the context otherwise requires,—
 
 This Act shall bind the Crown.
 
-1971, No. 150, s. 2; 1977, No. 49, s. 3
+1971 No 150 s 2; 1977 No 49 s 3
 
 <a id="DLM304268"></a>
 
-## Part I Human Rights Commission
+## Part 1 Human Rights Commission
 
 <a id="DLM304269"></a>
 
@@ -91,245 +128,707 @@ This Act shall bind the Crown.
 
 (1) There shall continue to be a Human Rights Commission, which shall be the same body as the Human Rights Commission established under section 4 of the Human Rights Commission Act 1977.
 
-(2) The Commission shall be a body corporate with perpetual succession and a common seal, and shall be capable of acquiring, holding, and disposing of real and personal property, and of suing and being sued.
+(2) The Commission is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(3) Without limiting any other provision of this Act, the Commission shall have the rights, powers, and privileges of a natural person.
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Commission except to the extent that this Act expressly provides otherwise.
 
-1977, No. 49, s. 4
+(4) Despite anything in any other Act, the powers of the Commission under sections [16](../2004/115-crown-entities-act-2004.md#DLM329930) and [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) may be exercised only—
 
-### Functions and Powers of Commission
+- (a) by persons authorised by or under this Act or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) to perform functions of the Commission, for the purposes of performing those functions; or
+- (b) by the Director of Human Rights Proceedings, his or her alternate, or the staff of the Office of Human Rights Proceedings (acting in accordance with directions issued by the Director or his or her alternate), for the purposes of exercising or performing a function, power, or duty of the Director under this Act.
+
+1977 No 49 s 4
+
+<details><summary>Amendment history</summary>
+
+- Subsections (2) and (3) were substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (4) was inserted, as from 1 January 2002, by section [4](../2001/96-human-rights-amendment-act-2001.md#DLM121842) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (4) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting “Despite anything in any other Act, the powers of the Commission under sections 16 and 17 of the Crown Entities Act 2004 may be exercised only” for “The capacities, rights, and powers referred to in subsections (2) and (3) may be exercised only”.
+- Subsection (4)(a) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting “or the Crown Entities Act 2004” after “under this Act”.
+
+</details>
+
+### Functions and powers of Commission
+
+<details><summary>Amendment history</summary>
+
+- The heading “Functions and powers of Commission” was substituted, as from 1 January 2002, by section 5 Human Rights Amendment Act 2001 (2001 No 96) for the heading “Functions and Powers of Commission”.
+
+</details>
 
 <a id="DLM304276"></a>
 
-#### 5 Functions and powers of Commission
+#### 5 Functions of Commission
 
-(1) The functions of the Commission shall be—
+(1) The primary functions of the Commission are—
 
-- (a) To promote, by education and publicity, respect for and observance of human rights:
-- (b) To encourage and co-ordinate programmes and activities in the field of human rights:
-- (c) To make public statements in relation to any matter affecting human rights, including statements promoting an understanding of, and compliance with, this Act:
-- (d) To prepare and publish, as the Commission considers appropriate, guidelines for the avoidance of acts or practices that may be inconsistent with, or contrary to, the provisions of this Act:
-- (e) To receive and invite representations from members of the public on any matter affecting human rights:
-- (f) To consult and co-operate with other persons and bodies concerned with the protection of human rights:
-- (g) To inquire generally into any matter, including any enactment or law, or any practice, or any procedure, whether governmental or non-governmental, if it appears to the Commission that human rights are, or may be, infringed thereby:
-- (h) To report to the Prime Minister from time to time on—
-  - (i) Any matter affecting human rights, including the desirability of legislative, administrative, or other action to give better protection to human rights and to ensure better compliance with standards laid down in international instruments on human rights:
-  - (ii) The desirability of New Zealand becoming bound by any international instrument on human rights:
-  - (iii) The implications of any proposed legislation (including subordinate legislation) or proposed policy of the Government that the Commission considers may affect human rights:
-- (i) To examine, before the 31st day of December 1998, the Acts and regulations that are in force in New Zealand, and any policy or administrative practice of the Government of New Zealand:
-- (j) To determine, before the 31st day of December 1998, whether any of the Acts, regulations, policies, and practices examined under paragraph (i) of this subsection conflict with the provisions of Part II of this Act or infringe the spirit or intention of this Act:
-- (k) To report to the Minister, before the close of the 31st day of December 1998, the results of the examination carried out under paragraph (i) of this subsection and the details of any determination made under paragraph (j) of this subsection:
-- (l) To make public statements in relation to any group of persons in, or who may be coming to, New Zealand, who are or may be subject to hostility, or who have been or may be brought into contempt, on the basis that that group consists of persons against whom discrimination is unlawful by virtue of section 61 of this Act:
-- (m) To do anything incidental or conducive to the performance of any of the functions set out in paragraphs (a) to (l) of this subsection:
-- (n) To exercise and perform such other functions, powers, and duties as are conferred or imposed on the Commission by or under this Act or any other enactment.
+- (a) to advocate and promote respect for, and an understanding and appreciation of, human rights in New Zealand society; and
+- (b) to encourage the maintenance and development of harmonious relations between individuals and among the diverse groups in New Zealand society.
 
-(2) The Commission may from time to time, in the public interest or in the interests of any person or department or organisation, publish reports relating generally to the exercise of its functions under this Act or to any particular case or cases investigated under this Act, whether or not the matters to be dealt with in any such report have been the subject of a report to the Minister or the Prime Minister.
+(2) The Commission has, in order to carry out its primary functions under subsection [(1)](#DLM304276), the following functions:
 
-1977, No. 49, ss. 5(1), (3), (5), 6(1), (2), 28a, 78(1); 1977, No. 49, ss. 78(1), 86
+- (a) to be an advocate for human rights and to promote and protect, by education and publicity, respect for, and observance of, human rights:
+- (b) to encourage and co-ordinate programmes and activities in the field of human rights:
+- (c) to make public statements in relation to any matter affecting human rights, including statements promoting an understanding of, and compliance with, this Act or the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791) (for example, statements promoting understanding of measures to ensure equality, of indirect discrimination, or of institutions and procedures under this Act for dealing with complaints of unlawful discrimination):
+- (d) to promote by research, education, and discussion a better understanding of the human rights dimensions of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and their relationship with domestic and international human rights law:
+- (e) to prepare and publish, as the Commission considers appropriate, guidelines and voluntary codes of practice for the avoidance of acts or practices that may be inconsistent with, or contrary to, this Act:
+- (f) to receive and invite representations from members of the public on any matter affecting human rights:
+- (g) to consult and co-operate with other persons and bodies concerned with the protection of human rights:
+- (h) to inquire generally into any matter, including any enactment or law, or any practice, or any procedure, whether governmental or non-governmental, if it appears to the Commission that the matter involves, or may involve, the infringement of human rights:
+- (i) to appear in or bring proceedings, in accordance with section [6](#DLM304280) or section [92B](#DLM304921) or section [92E](#DLM304929) or section [92H](#DLM304936) or section [97](#DLM304993):
+- (j) to apply to a court or tribunal, under rules of court or regulations specifying the tribunal's procedure, to be appointed as intervener or as counsel assisting the court or tribunal, or to take part in proceedings before the court or tribunal in another way permitted by those rules or regulations, if, in the Commission's opinion, taking part in the proceedings in that way will facilitate the performance of its functions stated in paragraph [(a)](#DLM304276) of this subsection:
+- (k) to report to the Prime Minister on—
+  - (i) any matter affecting human rights, including the desirability of legislative, administrative, or other action to give better protection to human rights and to ensure better compliance with standards laid down in international instruments on human rights:
+  - (ii) the desirability of New Zealand becoming bound by any international instrument on human rights:
+  - (iii) the implications of any proposed legislation (including subordinate legislation) or proposed policy of the Government that the Commission considers may affect human rights:
+- (l) to make public statements in relation to any group of persons in, or who may be coming to, New Zealand who are or may be subject to hostility, or who have been or may be brought into contempt, on the basis that that group consists of persons against whom discrimination is unlawful under this Act:
+- (m) to develop a national plan of action, in consultation with interested parties, for the promotion and protection of human rights in New Zealand:
+- (n) *\[Repealed\]*
+- (o) to exercise or perform any other functions, powers, and duties conferred or imposed on it by or under this Act or any other enactment.
+
+(3) The Commission may, in the public interest or in the interests of a person, department, or organisation, publish reports relating generally to the exercise of its functions under this Act or to a particular inquiry by it under this Act, whether or not the matters to be dealt with in a report of that kind have been the subject of a report to the Minister or the Prime Minister.
+
+1977 No 49 ss 5(1), (3), (5), 6(1), (2), 28A, 78(1); 1977 No 49 ss 78(1), 86
+
+<details><summary>Amendment history</summary>
+
+- Sections 5 to 13 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+- The heading to section 5 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting “and powers”.
+- Subsection (2)(n) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM304280"></a>
 
 #### 6 Powers relating to declaratory judgments
 
-(1) If at any time it appears to the Commission that it may be desirable to obtain a declaratory judgment or order of the High Court in accordance with the Declaratory Judgments Act 1908, the Commission may refer the matter to the Proceedings Commissioner for the purpose of deciding whether proceedings under that Act should be instituted.
+(1) If at any time the Commission considers that it may be desirable to obtain a declaratory judgment or order of the High Court in accordance with the [Declaratory Judgments Act 1908](../1908/220-declaratory-judgments-act-1908.md#DLM176192), the Commission may, despite anything to the contrary in that Act or any other enactment or rule of law, institute proceedings under that Act.
 
-(2) In respect of any matter referred to him or her under subsection (1) of this section, the Proceedings Commissioner shall, notwithstanding anything to the contrary in the Declaratory Judgments Act 1908 or any other enactment or rule of law, have sufficient standing to institute proceedings under that Act, whether or not the matter is otherwise within the functions, powers, or duties of the Proceedings Commissioner under this Act.
+(2) The Commission may exercise the right in subsection [(1)](#DLM304280) only if it considers that the exercise of the right will facilitate the performance of its functions stated in section [5(2)(a)](#DLM304276).
 
-1977, No. 49, s. 5a; 1983, No. 56, s. 3
+(3) Subsection [(1)](#DLM304280) does not limit the ability of the Commission to appear in or bring proceedings under section [92B](#DLM304921) or section [92E](#DLM304929) or section [92H](#DLM304936) or section [97](#DLM304993).
 
-### Membership of Commission
+1977 No 49 s 5A; 1983 No 56 s 3
+
+<details><summary>Amendment history</summary>
+
+- Sections 5 to 13 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Activities in performance of Commission's functions
+
+<details><summary>Amendment history</summary>
+
+- The heading “Activities in performance of Commission's functions” was substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96) for the heading “Membership of Commission”.
+
+</details>
 
 <a id="DLM304284"></a>
 
-#### 7 Membership of Commission
+#### 7 Commission determines general nature of activities
 
-(1) The Commission shall consist of the following Human Rights Commissioners:
+(1) Subject to the role of the Minister in the process of setting and monitoring the strategic direction and targets of the Commission under Part [4](../2004/115-crown-entities-act-2004.md#DLM330504) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the members of the Commission acting together determine the strategic direction and the general nature of activities undertaken in the performance of the Commission's functions.
 
-- (a) A Chief Commissioner:
-- (b) A Commissioner appointed to be the Race Relations Conciliator:
-- (c) The Privacy Commissioner appointed under the Privacy Act 1993:
-- (d) A Commissioner appointed to be the Proceedings Commissioner:
-- (e) Not more than 3 other Human Rights Commissioners.
+(2) The Chief Commissioner is responsible to the Commission for ensuring that activities undertaken in the performance of the Commission's functions are not inconsistent with determinations of the Commission.
 
-(2) The Human Rights Commissioners appointed under paragraph (a) or paragraph (b) or paragraph (d) or paragraph (e) of subsection (1) of this section shall be appointed by the Governor-General on the recommendation of the Minister.
+<details><summary>Amendment history</summary>
 
-1977, No. 49, s. 7(1)(a)(c), (ca), (d), (2); 1983, No. 56, s. 4(1), (2); 1991, No. 132, s. 3(1); 1993, No. 35, s. 2
+- Subsection (3) was inserted, as from 15 December 1994, by section 2 Human Rights Amendment Act (No 2) 1994 (1994 No 151).
+- Sections 5 to 13 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting “Subject to the role of the Minister in the process of setting and monitoring the strategic direction and targets of the Commission under Part 4 of the Crown Entities Act 2004, the members” for “The members”.
+
+</details>
+
+### Membership of Commission
 
 <a id="DLM304289"></a>
 
-#### 8 Alternate Commissioners
+#### 8 Membership of Commission
 
-(1) The Governor-General may, on the recommendation of the Minister, appoint as alternate Commissioners persons who may be designated as the alternate of a Commissioner by either the Minister under subsection (2) of this section or the Chief Commissioner under subsection (3) of this section.
+(1) The Commission consists of the following Human Rights Commissioners:
 
-(2) In any case where—
+- (a) a Commissioner appointed as the Chief Commissioner, whose office is a full-time one:
+- (b) a Commissioner appointed as the Race Relations Commissioner, whose office is also a full-time one:
+- (c) a Commissioner appointed as the Equal Employment Opportunities Commissioner, whose office is also a full-time one:
+- (d) No more than 5 other Commissioners, whose offices are each part-time ones.
 
-- (a) The Minister is satisfied that the Chief Commissioner is incapacitated by illness, absence, or other sufficient cause from performing the duties of his or her office; or
-- (b) The Chief Commissioner considers it is not proper or desirable that he or she should participate in any particular function or activity of the Commission,—
+(2) The Commissioners are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-the Minister may designate a Commissioner or an alternate Commissioner to act as the Chief Commissioner during the Chief Commissioner’s incapacity or in respect of that function or activity, as the case may be.
+(3) The Chief Commissioner holds office as chairperson of the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) for the same term as he or she is Chief Commissioner.
 
-(3) In any case where—
+(4) Clauses [1 to 5](../2004/115-crown-entities-act-2004.md#DLM331133) of Schedule 5 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) do not apply to the Commission.
 
-- (a) The Chief Commissioner is a Commissioner acting as the Chief Commissioner pursuant to a designation under subsection (2) of this section; or
-- (b) The Chief Commissioner is satisfied that any other Commissioner is incapacitated by illness, absence, or other sufficient cause from performing the duties of his or her office; or
-- (c) A Judge who is for the time being holding office as a Commissioner, or the Privacy Commissioner, declines to participate in, or withdraws from participation in, any particular function or activity of the Commission under section 15(2) or section 16 of this Act; or
-- (d) Any other Commissioner considers it is not proper or desirable that he or she should participate in any particular function or activity of the Commission,—
+1977 No 49 s 7(1)(a), (c), (ca), (d), (2); 1983 No 56 s 4(1), (2); 1991 No 132 s 3(1); 1993 No 35 s 2
 
-the Chief Commissioner may designate an alternate Commissioner to act as a Commissioner during the period the Chief Commissioner is acting as Chief Commissioner, or during the period of the Commissioner’s incapacity, or in respect of that function or activity, as the case may be.
+<details><summary>Amendment history</summary>
 
-(4) Any alternate Commissioner designated under subsection (2) or subsection (3) of this section shall, while the alternate Commissioner acts as Chief Commissioner or as a Commissioner, be deemed to be the Chief Commissioner or the Commissioner in whose place the alternate Commissioner acts.
+- Sections 5 to 13 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96). *See* section [2(2)](../2001/96-human-rights-amendment-act-2001.md#DLM121289) of that Act as to section [8(1)(c)](#DLM304289) coming into force on 1 July 2002.
+- Subsections (2) and (3) were substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (4) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(5) No designation of an alternate Commissioner, and no act done by an alternate Commissioner, and no act done by the Commission while any alternate Commissioner is acting, shall in any proceedings be questioned on the ground that the occasion for the alternate Commissioner’s designation had not arisen or had ceased.
-
-1977, No. 49, s. 7b; 1985, No. 23, s. 2
+</details>
 
 <a id="DLM304293"></a>
 
-#### 9 Criteria for appointment
+#### 9 Alternate Commissioners
 
-In recommending persons for appointment as Commissioners or alternate Commissioners, the Minister shall have regard not only to their personal attributes but also to their knowledge of or experience in the different aspects of matters likely to come before the Commission.
+(1) The Governor-General may, on the recommendation of the Minister, appoint as alternate Commissioners persons who may be designated as the alternate of a Commissioner by either the Minister under subsection [(2)](#DLM304293) or the Chief Commissioner under subsection [(3)](#DLM304293).
 
-1977, No. 49, s. 7(3); 1985, No. 23, s. 3(1)
+(2) The Minister may designate a Commissioner or an alternate Commissioner to act as the Chief Commissioner—
 
-### Functions of Commissioners
+- (a) during the period following the resignation of the Chief Commissioner and ending when the Chief Commissioner's successor comes into office; or
+- (b) during the Chief Commissioner's incapacity or in respect of a particular function or activity of the Commission, as the case may be, if—
+  - (i) the Minister is satisfied that the Chief Commissioner is incapacitated by illness, absence, or other sufficient cause from performing the duties of his or her office; or
+  - (ii) the Chief Commissioner considers it is not proper or desirable that he or she should participate in the function or activity.
+
+(3) The Chief Commissioner may designate an alternate Commissioner to act as a Commissioner during the period the Chief Commissioner is acting as Chief Commissioner, or during the period of the Commissioner's incapacity, or in respect of a particular function or activity of the Commission, as the case may be, if—
+
+- (a) the Chief Commissioner is a Commissioner acting as the Chief Commissioner under a designation under subsection [(2)](#DLM304293); or
+- (b) the Chief Commissioner is satisfied that any other Commissioner is incapacitated by illness, absence, or other sufficient cause from performing the duties of his or her office; or
+- (c) a Judge who is for the time being holding office as a Commissioner declines to participate in, or withdraws from participation in, the particular function or activity of the Commission under section [20C(2)](#DLM304437); or
+- (d) any other Commissioner considers it is not proper or desirable that he or she should participate in the function or activity of the Commission.
+
+(4) An alternate Commissioner designated under subsection [(2)](#DLM304293) or subsection [(3)](#DLM304293) must, while the alternate Commissioner acts as Chief Commissioner or as a Commissioner, be taken to be the Chief Commissioner or the Commissioner in whose place the alternate Commissioner acts.
+
+(5) No designation of an alternate Commissioner, and no act done by an alternate Commissioner, and no act done by the Commission while any alternate Commissioner is acting, may in any proceedings be questioned on the ground that the occasion for the alternate Commissioner's designation had not arisen or had ceased.
+
+1977 No 49 s 7B; 1985 No 23 s 2
+
+<details><summary>Amendment history</summary>
+
+- Sections 5 to 13 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304295"></a>
 
-#### 10 Functions of Chief Commissioner
+#### 10 Meetings of Commission
 
-(1) The functions of the Chief Commissioner shall be—
+(1) *\[Repealed\]*
 
-- (a) To chair the Human Rights Commission:
-- (b) To be responsible for matters of administration in relation to the Commission:
-- (c) To allocate spheres of responsibility among the Commissioners:
-- (d) Subject to section 11(b) of this Act, to designate Commissioners to be members of the Complaints Division.
+(2) The Race Relations Commissioner may, at any time, call a special meeting of the Commission.
 
-(2) The Chief Commissioner shall also have such other functions, powers, or duties as are conferred or imposed on him or her by or under this Act or any other enactment.
+(3) Subsection [(2)](#DLM304295) applies in addition to clause [7(2)](../2004/115-crown-entities-act-2004.md#DLM331140) of Schedule 5 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-1977, No. 49, s. 7(1)(a), (5)
+(4) *\[Repealed\]*
+
+(5) *\[Repealed\]*
+
+(6) *\[Repealed\]*
+
+(7) *\[Repealed\]*
+
+(8) *\[Repealed\]*
+
+1977 No 49 s 10
+
+<details><summary>Amendment history</summary>
+
+- Sections 5 to 13 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (1) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (2) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting “Chairperson, the” and the words “, or any 4 Commissioners,”.
+- Subsection (3) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsections (4) to (8) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+### Criteria for appointment
 
 <a id="DLM304402"></a>
 
-#### 11 Functions of Race Relations Conciliator
+#### 11 Criteria for appointment
 
-The functions of the Race Relations Conciliator shall be—
+(1) In recommending persons for appointment as Commissioners or alternate Commissioners, the Minister must have regard to the need for Commissioners and alternate Commissioners appointed to have among them—
 
-- (a) In matters of race relations, to exercise the functions and powers and perform the duties conferred by sections 5 and 6 of this Act unless in a particular case the Chief Commissioner and the Race Relations Conciliator agree that the Commission should exercise those functions or powers or perform those duties itself:
-- (b) To be a member of the Complaints Division in respect of complaints of, or investigations into,—
-  - (i) Discrimination on the grounds of race, colour, or ethnic or national origins:
-  - (ii) Discrimination on any other ground described in section 21(1) of this Act in respect of which the Race Relations Conciliator and the Chief Commissioner have agreed that the Conciliator shall be a member of the Complaints Division:
-- (c) To be responsible for matters of administration in relation to the functions of the Race Relations Conciliator.
+- (a) knowledge of, or experience in,—
+  - (i) different aspects of matters likely to come before the Commission:
+  - (ii) New Zealand law, or the law of another country, or international law, on human rights:
+  - (iii) the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and rights of indigenous peoples:
+  - (iv) current economic, employment, or social issues:
+  - (v) cultural issues and the needs and aspirations (including life experiences) of different communities of interest and population groups in New Zealand society:
+- (b) skills in, or experience in,—
+  - (i) advocacy or public education:
+  - (ii) business, commerce, economics, industry, or financial or personnel management:
+  - (iii) community affairs:
+  - (iv) public administration, or the law relating to public administration:
 
-1971, No. 150, s. 13; 1977, No. 49, s. 86
+(1A) Subsection [(1)](#DLM304402) does not limit section [29](../2004/115-crown-entities-act-2004.md#DLM329955) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-### Complaints Division
+(2) Nothing in this section limits section [12](#DLM304406) section [13](#DLM304408) or section [14](#DLM304410).
+
+1977 No 49 s 7(3); 1985 No 23 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Sections 5 to 13 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (1A) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (2) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting “section 13 or section 14” for “or section 13”.
+
+</details>
 
 <a id="DLM304406"></a>
 
-#### 12 Complaints Division
+#### 12 Further criteria for appointment of Chief Commissioner
 
-(1) The Complaints Division shall, subject to section 11(b) of this Act, consist of the Race Relations Conciliator and not more than 3 other Commissioners designated from time to time by the Chief Commissioner under section 10(1)(d) of this Act.
+In recommending a person for appointment as Chief Commissioner, the Minister must have regard not only to the criteria stated in section [11](#DLM304402) but also to the person's—
 
-(2) The Complaints Division shall have the functions conferred on it by Part III of this Act.
+- (a) ability to provide leadership in relation to the performance of the functions of the Commission (for example, being an advocate for, and promoting, by education and publicity, respect for and observance of human rights):
+- (b) ability to represent the Commission, and to create and maintain effective relationships between it and other persons or bodies:
+- (c) knowledge of New Zealand law, the law of other countries, and international law, on human rights, and of New Zealand's obligations under international instruments on human rights:
+- (d) appreciation of issues or trends in human rights arising in other countries or internationally, and of the relevance of those issues or trends for New Zealand:
+- (e) ability to perform the functions stated in section [15](#DLM304413).
 
-(3) Subject to the provisions of this Act and of any regulations made under this Act, the Complaints Division may regulate its procedure in such manner as it thinks fit.
+<details><summary>Amendment history</summary>
+
+- 5 to 13 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304408"></a>
 
-#### 13 Consideration of complaints and investigations by Commission
+#### 13 Further criteria for appointment of Race Relations Commissioner
 
-(1) At the request of the Complaints Division, the Commission shall consider any complaint or investigation within the jurisdiction of the Complaints Division.
+In recommending a person for appointment as Race Relations Commissioner, the Minister must have regard not only to the criteria stated in section [11](#DLM304402) but also to the person's—
 
-(2) The Commission may decide that any complaint or investigation within the jurisdiction of the Complaints Division shall be considered by the Commission.
+- (a) understanding of current race relations in New Zealand, and of the origins and development of those relations:
+- (b) appreciation of issues or trends in race relations arising in other countries or internationally, and of the relevance of those issues or trends for New Zealand:
+- (c) ability to perform the functions stated in section [16](#DLM304415).
 
-(3) Where any complaint or investigation is considered by the Commission under subsection (1) or subsection (2) of this section, the Commission may give such directions to the Complaints Division as it thinks fit on the complaint or investigation.
+<details><summary>Amendment history</summary>
 
-### Further Provisions on Commissioners and Alternate Commissioners
+- Sections 5 to 13 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304410"></a>
 
-#### 14 Service as Commissioners
+#### 14 Further criteria for appointment of Equal Employment Opportunities Commissioner
 
-No person shall be deemed to be employed in the service of Her Majesty for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason of that person’s appointment as a Commissioner or as an alternate Commissioner.
+In recommending a person for appointment as the Equal Employment Opportunities Commissioner, the Minister must have regard not only to the criteria stated in section [11](#DLM304402) but also to the person's—
 
-1971, No. 150, s. 34; 1977, No. 49, s. 7(4); 1985, No. 23, s. 3(1)
+- (a) understanding of principles relating to equal employment opportunities:
+- (b) appreciation of issues, trends, and developments in the promotion of equal employment opportunities in other countries and internationally, and the relevance of those issues, trends, or developments in New Zealand:
+- (c) ability to perform the functions stated in section [17](#DLM304417).
+
+<details><summary>Amendment history</summary>
+
+- Section 14 was substituted, as from 1 July 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96). *See* section [2(2)](../2001/96-human-rights-amendment-act-2001.md#DLM121289) of that Act.
+
+</details>
+
+### Functions of Commissioners
 
 <a id="DLM304413"></a>
 
-#### 15 Appointment of Judge as Human Rights Commissioner
+#### 15 Functions of Chief Commissioner
 
-(1) The appointment of a Judge as a Commissioner or alternate Commissioner or service by a Judge as a Commissioner or alternate Commissioner does not affect his or her tenure of judicial office or his or her rank, title, status, precedence, salary, annual or other allowances or other rights or privileges as a Judge (including those in relation to superannuation), and, for all purposes, his or her service as a Commissioner or alternate Commissioner shall be taken to be service as a Judge.
+(1) The Chief Commissioner has the following functions:
 
-(2) Any Judge who is for the time being holding office as a Commissioner may at any time decline to participate in, or withdraw from participation in, any particular function or activity of the Commission if the Judge considers it incompatible with his or her judicial office.
+- (a) to chair the Commission, and lead discussions of the Commission (except when the Commission has discussions on matters of race relations):
+- (b) to ensure that activities undertaken in the performance of the Commission's functions are consistent with the strategic direction and other determinations of the Commission under section [7](#DLM304284):
+- (c) to allocate spheres of responsibility among the Commissioners, and to determine the extent to which Commissioners engage in activities undertaken in the performance of the Commission's functions (except for those stated in section [76](#DLM304679)), but in each case only after consultation with the Minister:
+- (d) to act jointly with the Race Relations Commissioner on matters of race relations arising in the course of activities undertaken in the performance of the Commission's functions and to carry out the functions conferred on the Chief Commissioner by section [16(c)](#DLM304415) and [(d)](#DLM304415):
+- (e) to act jointly with the Equal Employment Opportunities Commissioner on matters concerning equal employment opportunities arising in the course of activities undertaken in the performance of the Commission's functions, and to carry out the functions conferred on the Chief Commissioner by section [17(g)](#DLM304417):
+- (f) to supervise and liaise with the General manager on matters of administration in relation to the Commission and on the activities undertaken in the performance of the Commission's functions:
+- (g) any other functions, powers, or duties conferred or imposed on him or her by or under this Act or any other enactment.
 
-1977, No. 49, ss. 7(5a), 7a; 1983, No. 56, ss. 4(3), 5; 1985, No. 23, s. 3(1)
+(2) Subsection [(1)(d)](#DLM304413) and [(e)](#DLM304413) is subject to section [7(2)](#DLM304284).
+
+1977 No 49 s 7(1)(a), (5)
+
+<details><summary>Amendment history</summary>
+
+- Sections 15 and 16 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304415"></a>
 
-#### 16 Privacy Commissioner may withdraw from participation
+#### 16 Functions of Race Relations Commissioner
 
-The Privacy Commissioner may at any time decline to participate in, or withdraw from participation in, any particular function or activity of the Commission if—
+The Race Relations Commissioner has the following functions:
 
-- (a) He or she considers it incompatible with the function of the Privacy Commissioner or with the office of Privacy Commissioner; or
-- (b) In any case where the Privacy Commissioner is a Judge, he or she considers it incompatible with his or her judicial office.
+- (a) to lead discussions of the Commission in relation to matters of race relations:
+- (b) to provide advice and leadership on matters of race relations arising in the course of activities undertaken in the performance of the Commission's functions, both when engaging in those activities and otherwise when consulted:
+- (c) to ensure, acting jointly with the Chief Commissioner, that activities undertaken in the performance of the Commission's functions in matters of race relations are consistent with the strategic direction and other determinations of the Commission under section [7](#DLM304284):
+- (d) to supervise and liaise with the General manager, acting jointly with the Chief Commissioner, on the activities undertaken in the performance of the Commission's functions in matters of race relations:
+- (e) any other functions, powers, or duties conferred or imposed on him or her by or under this Act or any other enactment.
 
-1977, No. 49, s. 7(7); 1991, No. 132, s. 3(3)
+1971 No 150 s 13; 1977 No 49 s 86
+
+<details><summary>Amendment history</summary>
+
+- Sections 15 and 16 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304417"></a>
 
-#### 17 Terms of office of Commissioners appointed under this Act
+#### 17 Functions of Equal Employment Opportunities Commissioner
 
-(1) Every Commissioner and alternate Commissioner appointed under this Act shall hold office for such term as the Governor-General on the recommendation of the Minister shall specify in his or her appointment, being a term not exceeding 5 years, but may from time to time be reappointed.
+The Equal Employment Opportunities Commissioner has the following functions:
 
-(2) Every Commissioner and alternate Commissioner appointed under this Act, unless he or she sooner vacates or is removed from office under section 18 of this Act, shall continue in office until his or her successor comes into office, notwithstanding that the term for which he or she was appointed may have expired.
+- (a) to lead discussions of the Commission about equal employment opportunities (including pay equity):
+- (b) to provide advice and leadership on equal employment opportunities arising in the course of activities undertaken in the performance of the Commission's functions, both when engaging in those activities and otherwise when consulted:
+- (c) to evaluate, through the use of benchmarks developed by the Commissioner, the role that legislation, guidelines, and voluntary codes of practice play in facilitating and promoting best practice in equal employment opportunities:
+- (d) to lead development of guidelines and voluntary codes of practice to facilitate and promote best practice in equal employment opportunities (including codes that identify related rights and obligations in legislation), in accordance with section [5(2)(e)](#DLM304276):
+- (e) to monitor and analyse progress in improving equal employment opportunities in New Zealand, and to report to the Minister on the results of that monitoring and analysis:
+- (f) to liaise with, and complement the work of, any trust or body that has as 1 of its purposes the promotion of equal employment opportunities (including pay equity):
+- (g) to ensure, acting jointly with the Chief Commissioner, that activities undertaken in the performance of the Commission's functions in matters of equal employment opportunities are consistent with the strategic direction and other determinations of the Commission under section [7](#DLM304284):
+- (h) any other functions, powers, or duties conferred or imposed on him or her by or under this Act or any other enactment.
 
-1971, No. 150, s. 12(1), (2); 1977, No. 49, s. 8; 1985, No. 23, s. 3(1)
+<details><summary>Amendment history</summary>
+
+- Section 17 was substituted, as from 1 July 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96). *See* section [2(2)](../2001/96-human-rights-amendment-act-2001.md#DLM121289) of that Act.
+
+</details>
+
+### General manager and staff of Commission
 
 <a id="DLM304420"></a>
 
-#### 18 Vacation of office
+#### 18 General manager and staff of Commission
 
-(1) A Commissioner or an alternate Commissioner appointed under this Act may at any time resign office by delivering a notice in writing to that effect to the Minister.
+(1) The General manager and staff of the Commission undertake activities required to perform the functions of the Commission in accordance with the strategic direction and other determinations of the Commission under section [7](#DLM304284).
 
-(2) A Commissioner or an alternate Commissioner appointed under this Act shall be deemed to have vacated office if he or she dies or is, under the Insolvency Act 1967, adjudged bankrupt.
+(2) The General manager—
 
-(3) A Commissioner or an alternate Commissioner appointed under this Act may at any time be removed from office by the Governor-General for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+- (a) is responsible to the Chief Commissioner and reports to him or her; and
+- (b) is appointed by the Chief Commissioner, in accordance with clause [1](#DLM305770) of Schedule 1; and
+- (c) is the chief executive of the Commission for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(4) Subsections (2) and (3) of this section do not apply (except in the event of the death of the Commissioner or alternate Commissioner) to a Commissioner or an alternate Commissioner who is a Judge; but nothing in this subsection shall limit the application of those sections to a Commissioner or alternate Commissioner who ceases to be a Judge during his or her term of office as a Commissioner or alternate Commissioner.
+(3) Employees of the Commission are responsible to the General manager and report to him or her.
 
-(5) The powers and functions of the Commission shall not be affected by any vacancy in its membership.
+<details><summary>Amendment history</summary>
 
-1971, No. 150, s. 12(3); 1977, No. 49, s. 9; 1983, No. 56, s. 6; 1985, No. 23, s. 3(1)
+- Sections 18 to 20 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (2)(b) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting “; and”.
+- Subsection (2)(c) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+### Commissioners to act independently
 
 <a id="DLM304425"></a>
 
-#### 19 Meetings of Commission
+#### 19 Duty to act independently
 
-(1) Meetings of the Commission shall be held at such times and places as the Commission or the Chairperson may from time to time appoint.
+Except as expressly provided otherwise in this or another Act, the Commission must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
 
-(2) The Chairperson, or any 3 Commissioners, may at any time call a special meeting of the Commission.
+- (a) this Act; and
+- (b) any other Act that expressly provides for the functions, powers, or duties of the Commission (other than the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)).
 
-(3) At any meeting of the Commission the quorum necessary for the transaction of business shall be 3 Commissioners.
+<details><summary>Amendment history</summary>
 
-(4) The Chairperson shall preside at all meetings of the Commission at which he or she is present. In the absence of the Chairperson from any meeting, the Commissioners present shall appoint one of their number to be the Chairperson for the purposes of that meeting.
+- Sections 18 to 20 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+- Section 19 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(5) At any meeting of the Commission the presiding member shall have a deliberative vote and, in the case of an equality of votes, shall also have a casting vote.
+</details>
 
-(6) All questions arising at any meeting of the Commission shall be decided by a majority of the valid votes recorded thereon.
-
-(7) Subject to the provisions of this Act and of any regulations made under this Act, the Commission may regulate its procedure in such manner as it thinks fit and may prescribe or approve forms for the purposes of this Act.
-
-1977, No. 49, s. 10
+### Office of Human Rights Proceedings
 
 <a id="DLM304429"></a>
 
-#### 20 Further provisions relating to Commission and Race Relations Conciliator
+#### 20 Office of Human Rights Proceedings
 
-The provisions of the First Schedule to this Act shall have effect in relation to the Commission and the Race Relations Conciliator.
+(1) The Office of Human Rights Proceedings is part of the Commission and is headed by the Director of Human Rights Proceedings or his or her alternate.
+
+(2) The staff of the Office report to the Director or his or her alternate, and help him or her to exercise or perform the functions, powers, and duties of the Director under this Act.
+
+(3) In exercising or performing the functions, powers, and duties of the Director, the Director or his or her alternate and the staff of the Office must act independently from the Commission and Ministers of the Crown.
+
+(4) However, the Director or his or her alternate is responsible to the Chief Commissioner for the efficient, effective, and economical administration of the activities of the Office.
+
+<details><summary>Amendment history</summary>
+
+- Sections 18 to 20 were substituted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Director of Human Rights Proceedings
+
+<a id="DLM304432"></a>
+
+#### 20A Director of Human Rights Proceedings
+
+(1) The Director of Human Rights Proceedings is appointed by the Governor-General on the recommendation of the Minister.
+
+(2) The Governor-General may, on the recommendation of the Minister, appoint as alternate Director of Human Rights Proceedings a person designated for appointment as alternate Director by the Minister.
+
+(3) The Minister must not designate a person for appointment as alternate Director of Human Rights Proceedings unless—
+
+- (a) the Minister is satisfied that the Director is incapacitated by illness, absence, or other sufficient cause from performing the duties of his or her office; or
+- (b) the Director considers it is not proper or desirable that the Director should perform any particular duty of his or her office.
+
+1977 No 49 s 7B; 1985 No 23 s 2
+
+<details><summary>Amendment history</summary>
+
+- Sections 20A to 20H were inserted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304434"></a>
+
+#### 20B Criteria and requirement for appointment
+
+(1) In recommending a person for appointment as Director of Human Rights Proceedings or as his or her alternate, the Minister must have regard not only to the person's attributes but also to the person's—
+
+- (a) knowledge of, or experience in,—
+  - (i) the different aspects of matters likely to come before the Human Rights Review Tribunal:
+  - (ii) New Zealand law, or the law of another country, or international law, on human rights:
+  - (iii) current economic, employment, or other social issues:
+- (b) skills in, or experience in, the practice of public law (including the conduct of litigation), and financial and personnel management:
+- (c) ability to exercise or perform, and to ensure the Office of Human Rights Proceedings helps the person to exercise or perform, efficiently and effectively, the functions, powers, and duties of the Director under this Act.
+
+(2) Every person appointed as Director of Human Rights Proceedings or as his or her alternate must be a barrister or solicitor of the High Court of not less than 5 years' legal experience.
+
+1977 No 49 s 7(3); 1985 No 23 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Sections 20A to 20H were inserted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Appointment of Judge as Human Rights Commissioner
+
+<a id="DLM304437"></a>
+
+#### 20C Appointment of Judge as Human Rights Commissioner
+
+(1) The appointment of a Judge as a Commissioner or alternate Commissioner or service by a Judge as a Commissioner or alternate Commissioner does not affect his or her tenure of judicial office or his or her rank, title, status, precedence, salary, annual or other allowances, or other rights or privileges as a Judge (including those in relation to superannuation), and, for all purposes, his or her service as a Commissioner or alternate Commissioner must be taken to be service as a Judge.
+
+(2) A Judge who is for the time being holding office as a Commissioner may, at any time, decline to participate in, or withdraw from participation in, any particular function or activity of the Commission if the Judge considers it incompatible with his or her judicial office.
+
+1977 No 49 ss 7(5A), 7A; 1983 No 56 ss 4(3), 5; 1985 No 23 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Sections 20A to 20H were inserted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Provisions relating to office holders
+
+<a id="DLM304440"></a>
+
+#### 20D Office holders to whom sections [20E to 20G](#DLM304447) apply
+
+(1) Sections [20F](#DLM304450) and [20G](#DLM304452) each applies to a person (the **office holder**) who holds 1 of the following offices (the **office**):
+
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) Director of Human Rights Proceedings:
+- (d) alternate Director of Human Rights Proceedings.
+
+(2) *\[Repealed\]*
+
+(3) *\[Repealed\]*
+
+1983 No 56 s 6; 1985 No 23 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Sections 20A to 20H were inserted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting “Sections 20F and 20G” for “Sections 20E to 20G”.
+- Subsection (1)(a) and (b) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsections (2) and (3) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+<a id="DLM304447"></a>
+
+#### 20E Service in office
+
+<details><summary>Amendment history</summary>
+
+- Sections 20A to 20H were inserted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+- Section 20E was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM304450"></a>
+
+#### 20F Term of office
+
+The office holder—
+
+- (a) holds the office for the term (not longer than 5 years) the Governor-General, on the recommendation of the Minister, specifies in the person's appointment; and
+- (b) may, from time to time, be reappointed; and
+- (c) unless he or she sooner vacates or no longer holds or is removed from the office under section [20G](#DLM304452), continues in it until his or her successor comes into it, even though the term for which he or she was appointed has expired.
+
+1971 No 150 s 12(1), (2); 1977 No 49 s 8; 1985 No 23 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Sections 20A to 20H were inserted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304452"></a>
+
+#### 20G Vacation of office
+
+The office holder—
+
+- (a) may resign from the office by delivering to the Minister a notice in writing to that effect and stating when the resignation takes effect:
+- (b) ceases to hold office if he or she dies:
+- (c) ceases to hold office if he or she is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt:
+- (d) may, at any time, be removed from the office by the Governor-General for incapacity affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+
+1971 No 150 s 12(3); 1977 No 49 s 9; 1985 No 23 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Sections 20A to 20H were inserted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Administrative provisions relating to Human Rights Commission and Office of Human Rights Proceedings
+
+<a id="DLM304455"></a>
+
+#### 20H Administrative provisions set out in Schedules [1](#DLM305766) and [2](#DLM305904)
+
+(1) Schedule [1](#DLM305766) applies in respect of the Commission.
+
+(2) Schedule [2](#DLM305904) applies in respect of the Office.
+
+<details><summary>Amendment history</summary>
+
+- Sections 20A to 20H were inserted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304457"></a>
+
+## Part 1A Discrimination by Government, related persons and bodies, or persons or bodies acting with legal authority
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 20I to 20L) was inserted, as from 1 January 2002, by section [6](../2001/96-human-rights-amendment-act-2001.md#DLM121882) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304459"></a>
+
+#### 20I Purpose of this Part
+
+The purpose of this Part is to provide that, in general, an act or omission that is inconsistent with the right to freedom from discrimination affirmed by section [19](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225519) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791) is in breach of this Part if the act or omission is that of a person or body referred to in section [3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 20I to 20L) was inserted, as from 1 January 2002, by section [6](../2001/96-human-rights-amendment-act-2001.md#DLM121882) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304461"></a>
+
+#### 20J Acts or omissions in relation to which this Part applies
+
+(1) This Part applies only in relation to an act or omission of a person or body referred to in section [3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), namely—
+
+- (a) the legislative, executive, or judicial branch of the Government of New Zealand; or
+- (b) a person or body in the performance of any public function, power, or duty conferred or imposed on that person or body by or pursuant to law.
+
+(2) Despite subsection [(1)](#DLM304461), this Part does not apply in relation to an act or omission that is unlawful under any of sections [22](#DLM304483), [23](#DLM304484), 61 to 63, and [66](#DLM304658).
+
+(3) If this Part applies in relation to an act or omission, Part [2](#DLM304467) does not apply to that act or omission.
+
+(4) Nothing in this Part affects the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 20I to 20L) was inserted, as from 1 January 2002, by section [6](../2001/96-human-rights-amendment-act-2001.md#DLM121882) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304463"></a>
+
+#### 20K Purposes for which section [20L](#DLM304465) applies
+
+Section [20L](#DLM304465) applies only for the purposes of—
+
+- (a) any inquiry undertaken by the Commission under section [5(2)(h)](#DLM304276):
+- (b) the assessment, consideration, mediation, or determination of a complaint under Part [3](#DLM304674):
+- (c) any determination made by the Director under Part [3](#DLM304674) concerning the provision of representation in proceedings before the Human Rights Review Tribunal:
+- (d) any determination made in proceedings before the Human Rights Review Tribunal or in any proceedings in any court on an appeal from a decision of that Tribunal:
+- (e) any determination made by any court or tribunal in proceedings brought under this Act by the Commission:
+- (f) any other process or proceedings commenced or conducted under Part [3](#DLM304674):
+- (g) any related matter.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 20I to 20L) was inserted, as from 1 January 2002, by section [6](../2001/96-human-rights-amendment-act-2001.md#DLM121882) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304465"></a>
+
+#### 20L Acts or omissions in breach of this Part
+
+(1) An act or omission in relation to which this Part applies (including an enactment) is in breach of this Part if it is inconsistent with section [19](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225519) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
+
+(2) For the purposes of subsection [(1)](#DLM304465), an act or omission is inconsistent with section [19](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225519) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791) if the act or omission—
+
+- (a) limits the right to freedom from discrimination affirmed by that section; and
+- (b) is not, under section [5](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225501) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), a justified limitation on that right.
+
+(3) To avoid doubt, subsections [(1)](#DLM304465) and [(2)](#DLM304465) apply in relation to an act or omission even if it is authorised or required by an enactment.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 20I to 20L) was inserted, as from 1 January 2002, by section [6](../2001/96-human-rights-amendment-act-2001.md#DLM121882) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304467"></a>
 
-## Part II Unlawful Discrimination
+## Part 2 Unlawful discrimination
+
+### Application of Part to persons and bodies referred to in section 3 of New Zealand Bill of Rights Act 1990
+
+<a id="DLM304469"></a>
+
+#### 21A Application of this Part limited if section [3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791) applies
+
+(1) The only provisions of this Part that apply to an act or omission of a person or body described in subsection [(2)](#DLM304469) are—
+
+- (a) sections [21 to 35](#DLM304475) (which relate to discrimination in employment matters), 61 to 64 (which relate to racial disharmony, and social and racial harassment) and [66](#DLM304658) (which relates to victimisation); and
+- (b) sections [65](#DLM304657) and 67 to 74, but only to the extent that those sections relate to conduct that is unlawful under any of the provisions referred to in paragraph [(a)](#DLM304469).
+
+(2) The persons and bodies referred to in subsection [(1)](#DLM304469) are the ones referred to in section [3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), namely—
+
+- (a) the legislative, executive, and judicial branches of the Government of New Zealand; and
+- (b) every person or body in the performance of any public function, power, or duty conferred or imposed on that person or body by or pursuant to law.
+
+<details><summary>Amendment history</summary>
+
+- Sections 21A and 21B were inserted, as from 1 January 2002, by section [7](../2001/96-human-rights-amendment-act-2001.md#DLM121889) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Acts or omissions authorised or required by law
+
+<a id="DLM304472"></a>
+
+#### 21B Relationship between this Part and other law
+
+(1) To avoid doubt, an act or omission of any person or body is not unlawful under this Part if that act or omission is authorised or required by an enactment or otherwise by law.
+
+(2) Nothing in this Part affects the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
+
+<details><summary>Amendment history</summary>
+
+- Sections 21A and 21B were inserted, as from 1 January 2002, by section [7](../2001/96-human-rights-amendment-act-2001.md#DLM121889) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Prohibited grounds of discrimination
 
 <a id="DLM304475"></a>
 
@@ -338,13 +837,12 @@ The provisions of the First Schedule to this Act shall have effect in relation t
 (1) For the purposes of this Act, the prohibited grounds of discrimination are—
 
 - (a) Sex, which includes pregnancy and childbirth:
-- (b) Marital status, which means the status of being—
-  - (i) Single; or
-  - (ii) Married; or
-  - (iii) Married but separated; or
-  - (iv) A party to a marriage now dissolved; or
-  - (v) Widowed; or
-  - (vi) Living in a relationship in the nature of a marriage:
+- (b) marital status, which means being—
+  - (i) single; or
+  - (ii) married, in a civil union, or in a de facto relationship; or
+  - (iii) the surviving spouse of a marriage or the surviving partner of a civil union or de facto relationship; or
+  - (iv) separated from a spouse or civil union partner; or
+  - (v) a party to a marriage or civil union that is now dissolved, or to a de facto relationship that is now ended:
 - (c) Religious belief:
 - (d) Ethical belief, which means the lack of a religious belief, whether in respect of a particular religion or religions or all religions:
 - (e) Colour:
@@ -359,28 +857,39 @@ The provisions of the First Schedule to this Act shall have effect in relation t
   - (vi) Reliance on a guide dog, wheelchair, or other remedial means:
   - (vii) The presence in the body of organisms capable of causing illness:
 - (i) Age, which means,—
-  - (i) For the purposes of sections 22 to 41 and section 70 of this Act and in relation to any different treatment based on age that occurs in the period beginning with the 1st day of February 1994 and ending with the close of the 31st day of January 1999, any age commencing with the age of 16 years and ending with the date on which persons of the age of the person whose age is in issue qualify for national superannuation under section 3 of the Social Welfare (Transitional Provisions) Act 1990 (irrespective of whether or not the particular person qualifies for national superannuation at that age or any other age):
-  - (ii) For the purposes of sections 22 to 41 and section 70 of this Act and in relation to any different treatment based on age that occurs on or after the 1st day of February 1999, any age commencing with the age of 16 years:
-  - (iii) For the purposes of any other provision of Part II of this Act, any age commencing with the age of 16 years:
+  - (i) For the purposes of sections [22 to 41](#DLM304483) and section [70](#DLM304664) of this Act and in relation to any different treatment based on age that occurs in the period beginning with the 1st day of February 1994 and ending with the close of the 31st day of January 1999, any age commencing with the age of 16 years and ending with the date on which persons of the age of the person whose age is in issue qualify for national superannuation under section [7](../2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) (irrespective of whether or not the particular person qualifies for national superannuation at that age or any other age):
+  - (ii) For the purposes of sections [22 to 41](#DLM304483) and section [70](#DLM304664) of this Act and in relation to any different treatment based on age that occurs on or after the 1st day of February 1999, any age commencing with the age of 16 years:
+  - (iii) For the purposes of any other provision of Part [2](#DLM304467) of this Act, any age commencing with the age of 16 years:
 - (j) Political opinion, which includes the lack of a particular political opinion or any political opinion:
 - (k) Employment status, which means—
   - (i) Being unemployed; or
-  - (ii) Being a recipient of a benefit or compensation under the Social Security Act 1964 or the Accident Rehabilitation and Compensation Insurance Act 1992:
+  - (ii) Being a recipient of a benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or an entitlement under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
 - (l) Family status, which means—
   - (i) Having the responsibility for part-time care or full-time care of children or other dependants; or
   - (ii) Having no responsibility for the care of children or other dependants; or
-  - (iii) Being married to, or being in a relationship in the nature of a marriage with, a particular person; or
+  - (iii) Being married to, or being in a civil union or de facto relationship with, a particular person; or
   - (iv) Being a relative of a particular person:
 - (m) Sexual orientation, which means a heterosexual, homosexual, lesbian, or bisexual orientation.
 
-(2) Each of the grounds specified in subsection (1) of this section is a prohibited ground of discrimination, for the purposes of this Act, if—
+(2) Each of the grounds specified in subsection [(1)](#DLM304475) of this section is a prohibited ground of discrimination, for the purposes of this Act, if—
 
 - (a) It pertains to a person or to a relative or associate of a person; and
 - (b) It either—
   - (i) Currently exists or has in the past existed; or
   - (ii) Is suspected or assumed or believed to exist or to have existed by the person alleged to have discriminated.
 
-### Discrimination in Employment Matters
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(b) was substituted, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
+- Subsection (1)(i) was amended, as from 21 April 2005, by section [9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting “New Zealand Superannuation and Retirement Income Act 2001” for “New Zealand Superannuation Act 2001”.
+- Subsection (1)(i)(i) was amended, as from 12 October 2001, by section [77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) New Zealand Superannuation Act 2001 (2001 No 84) by substituting, the words “under section 7 of the New Zealand Superannuation Act 2001” for “under section 3 of the Social Welfare (Transitional Provisions) Act 1990”.
+- Subsection (1)(k)(ii) was substituted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
+- Subsection (1)(k)(ii) was amended, as from 1 April 2002, by section [337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by substituting “the Injury Prevention, Rehabilitation, and Compensation Act 2001” for “the Accident Insurance Act 1998”. *See* Part [10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part [11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Subsection (1)(l)(iii) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting “civil union or de facto relationship” for “relationship in the nature of a marriage”.
+
+</details>
+
+### Discrimination in employment matters
 
 <a id="DLM304483"></a>
 
@@ -397,106 +906,106 @@ by reason of any of the prohibited grounds of discrimination.
 
 (2) It shall be unlawful for any person concerned with procuring employment for other persons or procuring employees for any employer to treat any person seeking employment differently from other persons in the same or substantially similar circumstances by reason of any of the prohibited grounds of discrimination.
 
-1977, No. 49, s. 15(1), (2); 1992, No. 16, s. 3
+1977 No 49 s 15(1), (2); 1992 No 16 s 3
 
 <a id="DLM304484"></a>
 
 #### 23 Particulars of applicants for employment
 
-It shall be unlawful for any person to use or circulate any form of application for employment or to make any inquiry of or about any applicant for employment which indicates, or could reasonably be understood as indicating, an intention to commit a breach of section 22 of this Act.
+It shall be unlawful for any person to use or circulate any form of application for employment or to make any inquiry of or about any applicant for employment which indicates, or could reasonably be understood as indicating, an intention to commit a breach of section [22](#DLM304483) of this Act.
 
-1977, No. 49, s. 18; 1992, No. 16, s. 7
+1977 No 49 s 18; 1992 No 16 s 7
 
-### Exceptions in Relation to Employment Matters
+### Exceptions in relation to employment matters
 
 <a id="DLM304486"></a>
 
 #### 24 Exception in relation to crews of ships and aircraft
 
-Nothing in section 22 of this Act shall apply to the employment or an application for employment of a person on a ship or aircraft, not being a New Zealand ship or aircraft, if the person employed or seeking employment was engaged or applied for it outside New Zealand.
+Nothing in section [22](#DLM304483) of this Act shall apply to the employment or an application for employment of a person on a ship or aircraft, not being a New Zealand ship or aircraft, if the person employed or seeking employment was engaged or applied for it outside New Zealand.
 
-1977, No. 49, s. 15(8)
+1977 No 49 s 15(8)
 
 <a id="DLM304487"></a>
 
 #### 25 Exception in relation to work involving national security
 
-(1) Nothing in section 22 of this Act shall apply to any restrictions on the employment of any person on work involving the national security of New Zealand—
+(1) Nothing in section [22](#DLM304483) of this Act shall apply to any restrictions on the employment of any person on work involving the national security of New Zealand—
 
 - (a) By reference to his or her—
   - (i) Religious or ethical belief; or
   - (ii) Political opinion; or
-  - (iii) Disability, within the meaning of section 21(1)(h)(iii) or section 21(1)(h)(iv) of this Act; or
-  - (iv) Family status, within the meaning of section 21(1)(l)(iii) or section 21(1)(l)(iv) of this Act; or
+  - (iii) Disability, within the meaning of section [21(1)(h)(iii)](#DLM304475) or section [21(1)(h)(iv)](#DLM304475) of this Act; or
+  - (iv) Family status, within the meaning of section [21(1)(l)(iii)](#DLM304475) or section [21(1)(l)(iv)](#DLM304475) of this Act; or
   - (v) National origin; or
 - (b) By reference to the national origin of any relative of that person.
 
-(2) It shall not be a breach of section 22 of this Act to decline to employ a person under the age of 20 years on work involving the national security of New Zealand where that work requires a secret or top secret security clearance.
+(2) It shall not be a breach of section [22](#DLM304483) of this Act to decline to employ a person under the age of 20 years on work involving the national security of New Zealand where that work requires a secret or top secret security clearance.
 
-1977, No. 49, s. 15(10)
+1977 No 49 s 15(10)
 
 <a id="DLM304488"></a>
 
 #### 26 Exception in relation to work performed outside New Zealand
 
-Nothing in section 22 of this Act shall prevent different treatment based on sex, religious or ethical belief, or age if the duties of the position in respect of which that treatment is accorded—
+Nothing in section [22](#DLM304483) of this Act shall prevent different treatment based on sex, religious or ethical belief, or age if the duties of the position in respect of which that treatment is accorded—
 
 - (a) Are to be performed wholly or mainly outside New Zealand; and
 - (b) Are such that, because of the laws, customs, or practices of the country in which those duties are to be performed, they are ordinarily carried out only by a person who is of a particular sex or religious or ethical belief, or who is in a particular age group.
 
-1977, No. 49, ss. 15(9), 15a(1)(b); 1992, No. 16, s. 4
+1977 No 49 ss 15(9), 15A(1)(b); 1992 No 16 s 4
 
 <a id="DLM304489"></a>
 
 #### 27 Exceptions in relation to authenticity and privacy
 
-(1) Nothing in section 22 of this Act shall prevent different treatment based on sex or age where, for reasons of authenticity, being of a particular sex or age is a genuine occupational qualification for the position or employment.
+(1) Nothing in section [22](#DLM304483) of this Act shall prevent different treatment based on sex or age where, for reasons of authenticity, being of a particular sex or age is a genuine occupational qualification for the position or employment.
 
-(2) Nothing in section 22 of this Act shall prevent different treatment based on sex, religious or ethical belief, disability, age, political opinion, or sexual orientation where the position is one of domestic employment in a private household.
+(2) Nothing in section [22](#DLM304483) of this Act shall prevent different treatment based on sex, religious or ethical belief, disability, age, political opinion, or sexual orientation where the position is one of domestic employment in a private household.
 
-(3) Nothing in section 22 of this Act shall prevent different treatment based on sex where—
+(3) Nothing in section [22](#DLM304483) of this Act shall prevent different treatment based on sex where—
 
 - (a) The position needs to be held by one sex to preserve reasonable standards of privacy; or
 - (b) The nature or location of the employment makes it impracticable for the employee to live elsewhere than in premises provided by the employer, and—
   - (i) The only premises available (being premises in which more than one employee is required to sleep) are not equipped with separate sleeping accommodation for each sex; and
   - (ii) It is not reasonable to expect the employer to equip those premises with separate accommodation, or to provide separate premises, for each sex.
 
-(4) Nothing in section 22 of this Act shall prevent different treatment based on sex, race, ethnic or national origins, or sexual orientation where the position is that of a counsellor on highly personal matters such as sexual matters or the prevention of violence.
+(4) Nothing in section [22](#DLM304483) of this Act shall prevent different treatment based on sex, race, ethnic or national origins, or sexual orientation where the position is that of a counsellor on highly personal matters such as sexual matters or the prevention of violence.
 
-(5) Where, as a term or condition of employment, a position ordinarily obliges or qualifies the holder of that position to live in premises provided by the employer, the employer does not commit a breach of section 22 of this Act by omitting to apply that term or condition in respect of employees of a particular sex or marital status if in all the circumstances it is not reasonably practicable for the employer to do so.
+(5) Where, as a term or condition of employment, a position ordinarily obliges or qualifies the holder of that position to live in premises provided by the employer, the employer does not commit a breach of section [22](#DLM304483) of this Act by omitting to apply that term or condition in respect of employees of a particular sex or marital status if in all the circumstances it is not reasonably practicable for the employer to do so.
 
-1977, No. 49, ss. 15(3), 15a(1)(a); 1992, No. 16, s. 4
+1977 No 49 ss 15(3), 15A(1)(a); 1992 No 16 s 4
 
 <a id="DLM304490"></a>
 
 #### 28 Exceptions for purposes of religion
 
-(1) Nothing in section 22 of this Act shall prevent different treatment based on sex where the position is for the purposes of an organised religion and is limited to one sex so as to comply with the doctrines or rules or established customs of the religion.
+(1) Nothing in section [22](#DLM304483) of this Act shall prevent different treatment based on sex where the position is for the purposes of an organised religion and is limited to one sex so as to comply with the doctrines or rules or established customs of the religion.
 
-(2) Nothing in section 22 of this Act shall prevent different treatment based on religious or ethical belief where—
+(2) Nothing in section [22](#DLM304483) of this Act shall prevent different treatment based on religious or ethical belief where—
 
-- (a) That treatment is accorded under section 65 of the Private Schools Conditional Integration Act 1975; or
-- (b) The sole or principal duties of the position (not being a position to which section 65 of the Private Schools Conditional Integration Act 1975 applies)—
+- (a) That treatment is accorded under section [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md); or
+- (b) The sole or principal duties of the position (not being a position to which section [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) applies)—
   - (i) Are, or are substantially the same as, those of a clergyman, priest, pastor, official, or teacher among adherents of that belief or otherwise involve the propagation of that belief; or
   - (ii) Are those of a teacher in a private school; or
   - (iii) Consist of acting as a social worker on behalf of an organisation whose members comprise solely or principally adherents of that belief.
 
-(3) Where a religious or ethical belief requires its adherents to follow a particular practice, an employer must accommodate the practice so long as any adjustment of the employer’s activities required to accommodate the practice does not unreasonably disrupt the employer’s activities.
+(3) Where a religious or ethical belief requires its adherents to follow a particular practice, an employer must accommodate the practice so long as any adjustment of the employer's activities required to accommodate the practice does not unreasonably disrupt the employer's activities.
 
-1977, No. 49, s. 15(6), (7)
+1977 No 49 s 15(6), (7)
 
 <a id="DLM304491"></a>
 
 #### 29 Further exceptions in relation to disability
 
-(1) Nothing in section 22 of this Act shall prevent different treatment based on disability where—
+(1) Nothing in section [22](#DLM304483) of this Act shall prevent different treatment based on disability where—
 
 - (a) The position is such that the person could perform the duties of the position satisfactorily only with the aid of special services or facilities and it is not reasonable to expect the employer to provide those services or facilities; or
-- (b) The environment in which the duties of the position are to be performed or the nature of those duties, or of some of them, is such that the person could perform those duties only with a risk of harm to that person or to others, including the risk of infecting others with an illness, and it is not reasonable to take that risk
+- (b) The environment in which the duties of the position are to be performed or the nature of those duties, or of some of them, is such that the person could perform those duties only with a risk of harm to that person or to others, including the risk of infecting others with an illness, and it is not reasonable to take that risk.
 
-(2) Nothing in subsection (1)(b) of this section shall apply if the employer could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
+(2) Nothing in subsection [(1)(b)](#DLM304491) of this section shall apply if the employer could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
 
-(3) Nothing in section 22 of this Act shall apply to terms of employment or conditions of work that are set or varied after taking into account—
+(3) Nothing in section [22](#DLM304483) of this Act shall apply to terms of employment or conditions of work that are set or varied after taking into account—
 
 - (a) Any special limitations that the disability of a person imposes on his or her capacity to carry out the work; and
 - (b) Any special services or facilities that are provided to enable or facilitate the carrying out of the work.
@@ -505,51 +1014,91 @@ Nothing in section 22 of this Act shall prevent different treatment based on sex
 
 #### 30 Further exceptions in relation to age
 
-(1) Nothing in section 22(1)(a) or section 22(1)(d) of this Act shall apply in relation to any position or employment where being of a particular age or in a particular age group is a genuine occupational qualification for that position or employment, whether for reasons of safety or for any other reason.
+(1) Nothing in section [22(1)(a)](#DLM304483) or section [22(1)(d)](#DLM304483) of this Act shall apply in relation to any position or employment where being of a particular age or in a particular age group is a genuine occupational qualification for that position or employment, whether for reasons of safety or for any other reason.
 
-(2) Nothing in section 22(1)(b) of this Act shall prevent payment of a person at a lower rate than another person employed in the same or substantially similar circumstances where the lower rate is paid on the basis that the first-mentioned person has not attained a particular age, not exceeding 20 years of age.
+(2) Nothing in section [22(1)(b)](#DLM304483) of this Act shall prevent payment of a person at a lower rate than another person employed in the same or substantially similar circumstances where the lower rate is paid on the basis that the first-mentioned person has not attained a particular age, not exceeding 20 years of age.
 
-(3) Nothing in section 22(1)(a) of this Act shall prevent preferential treatment based on age accorded to persons who are to be paid in accordance with subsection (2) of this section.
+(3) Nothing in section [22(1)(a)](#DLM304483) of this Act shall prevent preferential treatment based on age accorded to persons who are to be paid in accordance with subsection [(2)](#DLM304492) of this section.
 
-1977, No. 49, s. 15a(2)–(4); 1992, No. 16, s. 4
+1977 No 49 s 15A(2)-(4); 1992 No 16 s 4
+
+<a id="DLM304493"></a>
+
+#### 30A Exception in relation to employment-related retirement benefits
+
+(1) Nothing in section [22(1)(b)](#DLM304483) prevents different treatment based on age with respect to, or in any way related to, the payment of a benefit to an employee on retirement if—
+
+- (a) The employee's entitlement to that benefit (**the retirement benefit**), or the calculation of that retirement benefit, is determined in whole or in part (and whether directly or indirectly) by the employee's age; and
+- (b) The retirement benefit is a term of a written employment contract that was in force on or before 1 February 1999; and
+- (c) The employee was, on or before 1 February 1999, a party to that employment contract.
+
+(2) If a retirement benefit was a term of an employee's written employment contract on 1 February 1999, subsection [(1)](#DLM304493) continues to apply in relation to the payment of that retirement benefit even if either or both of the following things occur after that date:
+
+- (a) The employee and the employer enter into a new written employment contract or employment agreement under which the employee remains entitled to that retirement benefit:
+- (b) A different person becomes the employee's employer as a result of a merger, takeover, restructuring, or reorganisation, but the employee remains entitled to that retirement benefit by virtue of any enactment or agreement.
+
+(3) This section does not limit section [149](#DLM305753).
+
+<details><summary>Amendment history</summary>
+
+- Section 30A was inserted, as from 1 October 1999, by section [2](../1999/100-human-rights-amendment-act-1999.md#DLM39233) Human Rights Amendment Act 1999 (1999 No 100).
+- Subsection (2)(a) was amended, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24) by inserting “or employment agreement” after “employment contract”.
+
+</details>
 
 <a id="DLM304497"></a>
 
 #### 31 Exception in relation to employment of a political nature
 
-Nothing in section 22 of this Act shall prevent different treatment based on political opinion where the position is one as—
+Nothing in section [22](#DLM304483) of this Act shall prevent different treatment based on political opinion where the position is one as—
 
 - (a) A political adviser or secretary to a member of Parliament; or
 - (b) A political adviser to a member of a local authority; or
-- (c) A political adviser to a candidate seeking election to the House of Representatives or to a local authority within the meaning of the Local Elections and Polls Act 1976; or
+- (c) A political adviser to a candidate seeking election to the House of Representatives or to a local authority within the meaning of the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300); or
 - (d) A member of the staff of a political party.
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (c) was amended, as from 1 July 2001, by section [151](../2001/35-local-electoral-act-2001.md#DLM95330) Local Electoral Act 2001 (2001 No 35), by substituting “Local Electoral Act 2001” for “Local Elections and Polls Act 1976”. *See* sections [153 to 157](../2001/35-local-electoral-act-2001.md#DLM95332) of that Act as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) [Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144).
+
+</details>
 
 <a id="DLM304499"></a>
 
 #### 32 Exception in relation to family status
 
-Nothing in section 22 of this Act shall prevent restrictions imposed by an employer—
+Nothing in section [22](#DLM304483) of this Act shall prevent restrictions imposed by an employer—
 
-- (a) On the employment of any person who is married to, or living in a relationship in the nature of marriage with, or who is a relative of, another employee if—
+- (a) On the employment of any person who is married to, or in a civil union or in a de facto relationship with, or who is a relative of, another employee if—
   - (i) There would be a reporting relationship between them; or
   - (ii) There is a risk of collusion between them to the detriment of the employer; or
-- (b) On the employment of any person who is married to, or living in a relationship in the nature of marriage with, or who is a relative of, an employee of another employer if there is a risk of collusion between them to the detriment of that person’s employer.
+- (b) On the employment of any person who is married to, or in a civil union or in a de facto relationship with, or who is a relative of, an employee of another employer if there is a risk of collusion between them to the detriment of that person's employer.
+
+<details><summary>Amendment history</summary>
+
+- Paragraphs (a) and (b) were amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting “in a civil union or in a de facto relationship” for “living in a relationship in the nature of marriage”.
+
+</details>
 
 <a id="DLM304601"></a>
 
 #### 33 Armed Forces
 
-Nothing in section 22 of this Act shall prevent preferential treatment based on sex being given within the Armed Forces to any member of those forces who has the duty of serving in an active combat role in those forces.
+<details><summary>Amendment history</summary>
 
-1977, No. 49, s. 16(2)(b)
+- Section 33 was repealed, as from 5 May 2007, by section [5](../2007/16-human-rights-women-in-armed-forces-amendment-act-2007.md#DLM407642) Human Rights (Women in Armed Forces) Amendment Act 2007 (2007 No 16).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM304603"></a>
 
 #### 34 Regular forces and Police
 
-(1) Nothing in section 22(1)(c) or section 22(1)(d) of this Act shall prevent the Chief of Defence Force from instituting, under section 57A of the Defence Act 1990, the discharge or release of a member of the regular forces.
+(1) Nothing in section [22(1)(c)](#DLM304483) or section [22(1)(d)](#DLM304483) of this Act shall prevent the Chief of Defence Force from instituting, under section [57A](../1990/28-defence-act-1990.md#DLM206409) of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972), the discharge or release of a member of the regular forces.
 
-(2) Nothing in section 22(1)(c) or section 22(1)(d) of this Act shall prevent the Commissioner of Police from instituting, under section 5A of the Police Act 1958, the removal of a member of the Police.
+(2) Nothing in section [22(1)(c)](#DLM304483) or section [22(1)(d)](#DLM304483) of this Act shall prevent the Commissioner of Police from instituting, under section [5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), the removal of a member of the Police.
 
 <a id="DLM304604"></a>
 
@@ -557,9 +1106,9 @@ Nothing in section 22 of this Act shall prevent preferential treatment based on 
 
 No employer shall be entitled, by virtue of any of the exceptions in this Part of this Act, to accord to any person in respect of any position different treatment based on a prohibited ground of discrimination even though some of the duties of that position would fall within any of those exceptions if, with some adjustment of the activities of the employer (not being an adjustment involving unreasonable disruption of the activities of the employer), some other employee could carry out those particular duties.
 
-1977, No. 49, s. 15(4)
+1977 No 49 s 15(4)
 
-### Discrimination in Partnerships
+### Discrimination in partnerships
 
 <a id="DLM304606"></a>
 
@@ -579,14 +1128,14 @@ by reason of any of the prohibited grounds of discrimination.
 
 by reason of any of the prohibited grounds of discrimination.
 
-(3) Nothing in subsection (1) or subsection (2) of this section shall prevent the fixing of reasonable terms and conditions in relation to a partner or prospective partner who, by reason of disability or age,—
+(3) Nothing in subsection [(1)](#DLM304606) or subsection [(2)](#DLM304606) of this section shall prevent the fixing of reasonable terms and conditions in relation to a partner or prospective partner who, by reason of disability or age,—
 
 - (a) Has a restricted capacity to participate or to continue to participate in the partnership; or
 - (b) Requires special conditions if he or she is to participate or to continue to participate in the partnership.
 
-1977, No. 49, s. 19; 1992, No. 16, s. 8
+1977 No 49 s 19; 1992 No 16 s 8
 
-### Discrimination by Industrial and Professional Associations, Qualifying Bodies, and Vocational Training Bodies
+### Discrimination by industrial and professional associations, qualifying bodies, and vocational training bodies
 
 <a id="DLM304608"></a>
 
@@ -604,7 +1153,7 @@ by reason of any of the prohibited grounds of discrimination.
 
 (3) This section applies to an organisation of employees, an organisation of employers, or any other organisation that exists for the purposes of members who carry on a particular profession, trade, or calling.
 
-1977, No. 49, s. 20; 1992, No. 16, s. 9
+1977 No 49 s 20; 1992 No 16 s 9
 
 <a id="DLM304609"></a>
 
@@ -618,28 +1167,28 @@ by reason of any of the prohibited grounds of discrimination.
 
 by reason of any of the prohibited grounds of discrimination.
 
-(2) For the purposes of this section “confer” includes renew or extend.
+(2) For the purposes of this section **confer** includes renew or extend.
 
-1977, No. 49, s. 21(1), (3); 1992, No. 16, s. 10(1)
+1977 No 49 s 21(1), (3); 1992 No 16 s 10(1)
 
 <a id="DLM304611"></a>
 
 #### 39 Exceptions in relation to qualifying bodies
 
-(1) Nothing in section 38 of this Act shall apply where the authorisation or qualification is needed for, or facilitates engagement in, a profession or calling for the purposes of an organised religion and is limited to one sex or to persons of that religious belief so as to comply with the doctrines or rules or established customs of that religion.
+(1) Nothing in section [38](#DLM304609) of this Act shall apply where the authorisation or qualification is needed for, or facilitates engagement in, a profession or calling for the purposes of an organised religion and is limited to one sex or to persons of that religious belief so as to comply with the doctrines or rules or established customs of that religion.
 
-(2) Nothing in section 38 of this Act shall prevent different treatment based on disability where—
+(2) Nothing in section [38](#DLM304609) of this Act shall prevent different treatment based on disability where—
 
-- (a) The person seeking or holding the approval, authorisation, or qualification is not, by reason of that person’s disability, able to perform the duties required of a person who holds the approval, authorisation, or qualification; or
+- (a) The person seeking or holding the approval, authorisation, or qualification is not, by reason of that person's disability, able to perform the duties required of a person who holds the approval, authorisation, or qualification; or
 - (b) The environment in which the duties required of a person who holds the approval, authorisation, or qualification are to be performed or the nature of those duties, or of some of them, are such that, if that approval, authorisation, or qualification were granted to or retained by the person with a disability, there would be a risk of harm to that person or others, including the risk of infecting others with an illness, and it is not reasonable to take that risk; or
 - (c) Conditions placed on the granting of the approval, authorisation, or qualification to any person or on the retention of the approval, authorisation, or qualification by any person are reasonably related to the disability of that person.
 
-(3) Nothing in section 38 of this Act shall apply where—
+(3) Nothing in section [38](#DLM304609) of this Act shall apply where—
 
 - (a) The authority or body imposes a reasonable and appropriate minimum age under which the approval, authorisation, or qualification will not be conferred; or
 - (b) The authority or body imposes reasonable and appropriate terms and conditions on the grant or retention of the approval, authorisation, or qualification by reason of the age of the person seeking or holding it.
 
-1977, No. 49, s. 21(2), (2a); 1992, No. 16, s. 10(2)
+1977 No 49 s 21(2), (2A); 1992 No 16 s 10(2)
 
 <a id="DLM304612"></a>
 
@@ -653,27 +1202,27 @@ It shall be unlawful for any organisation or association which has as its functi
 
 by reason of any of the prohibited grounds of discrimination.
 
-1977, No. 49, s. 22(1); 1992, No. 16, s. 11(1)
+1977 No 49 s 22(1); 1992 No 16 s 11(1)
 
 <a id="DLM304613"></a>
 
 #### 41 Exceptions in relation to vocational training bodies
 
-(1) Nothing in section 40 of this Act shall prevent an organisation or association from affording persons preferential access to facilities for training that would help to fit them for employment where it appears to that organisation or association that those persons are in special need of training by reason of the period for which they have not been engaged in regular full-time employment.
+(1) Nothing in section [40](#DLM304612) of this Act shall prevent an organisation or association from affording persons preferential access to facilities for training that would help to fit them for employment where it appears to that organisation or association that those persons are in special need of training by reason of the period for which they have not been engaged in regular full-time employment.
 
-(2) Subject to subsection (3) of this section, nothing in section 40 of this Act shall apply where a person’s disability is such that there would be a risk of harm to that person or to others, including the risk of infecting others with an illness, if that person were to be provided with training, or facilities or opportunities for training, and it is not reasonable to take that risk.
+(2) Subject to subsection [(3)](#DLM304613) of this section, nothing in section [40](#DLM304612) of this Act shall apply where a person's disability is such that there would be a risk of harm to that person or to others, including the risk of infecting others with an illness, if that person were to be provided with training, or facilities or opportunities for training, and it is not reasonable to take that risk.
 
-(3) Nothing in subsection (2) of this section shall apply if the organisation or association providing training, or facilities or opportunities for training, could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
+(3) Nothing in subsection [(2)](#DLM304613) of this section shall apply if the organisation or association providing training, or facilities or opportunities for training, could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
 
-(4) Nothing in section 40 of this Act shall prevent an organisation or association from providing training, or facilities or opportunities for training (including facilities or opportunities by way of financial grants), only for persons above a particular age or in a particular age group.
+(4) Nothing in section [40](#DLM304612) of this Act shall prevent an organisation or association from providing training, or facilities or opportunities for training (including facilities or opportunities by way of financial grants), only for persons above a particular age or in a particular age group.
 
-(5) Nothing in section 40 of this Act shall prevent the making of financial grants by an organisation or association only to persons above a particular age or in a particular age group.
+(5) Nothing in section [40](#DLM304612) of this Act shall prevent the making of financial grants by an organisation or association only to persons above a particular age or in a particular age group.
 
-(6) Nothing in section 40 of this Act shall prevent an organisation or association from charging different fees to persons in different age groups.
+(6) Nothing in section [40](#DLM304612) of this Act shall prevent an organisation or association from charging different fees to persons in different age groups.
 
-1977, No. 49, s. 22(3), (4), (5), (6); 1992, No. 16, s. 11(3)
+1977 No 49 s 22(3), (4), (5), (6); 1992 No 16 s 11(3)
 
-### Discrimination in Access to Places, Vehicles, and Facilities
+### Discrimination in access to places, vehicles, and facilities
 
 <a id="DLM304615"></a>
 
@@ -687,27 +1236,34 @@ by reason of any of the prohibited grounds of discrimination.
 
 by reason of any of the prohibited grounds of discrimination.
 
-(2) In this section the term “vehicle” includes a vessel, an aircraft, or a hovercraft.
+(2) In this section the term **vehicle** includes a vessel, an aircraft, or a hovercraft.
 
-1977, No. 49, s. 23(1), (3)
+1977 No 49 s 23(1), (3)
 
 <a id="DLM304617"></a>
 
 #### 43 Exceptions in relation to access by the public to places, vehicles, and facilities
 
-(1) Section 42 of this Act shall not prevent the maintenance of separate facilities for each sex on the ground of public decency or public safety.
+(1) Section [42](#DLM304615) of this Act shall not prevent the maintenance of separate facilities for each sex on the ground of public decency or public safety.
 
-(2) Nothing in section 42 of this Act requires any person to provide for any person, by reason of the disability of that person, special services or special facilities to enable any such person to gain access to or use any place or vehicle when it would not be reasonable to require the provision of such special services or facilities.
+(2) Nothing in section [42](#DLM304615) of this Act requires any person to provide for any person, by reason of the disability of that person, special services or special facilities to enable any such person to gain access to or use any place or vehicle when it would not be reasonable to require the provision of such special services or facilities.
 
-(3) Nothing in subsection (2) of this section limits the provisions of section 25 of the Disabled Persons Community Welfare Act 1975.
+(3) Nothing in subsection [(2)](#DLM304617) limits section [118](../2004/72-building-act-2004.md#DLM306890) of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
 
-(4) Subject to subsection (5) of this section, nothing in section 42 of this Act shall apply where the disability of a person is such that there would be a risk of harm to that person or to others, including the risk of infecting others with an illness, if that person were to have access to or use of any place or vehicle and it is not reasonable to take that risk.
+(4) Subject to subsection [(5)](#DLM304617) of this section, nothing in section [42](#DLM304615) of this Act shall apply where the disability of a person is such that there would be a risk of harm to that person or to others, including the risk of infecting others with an illness, if that person were to have access to or use of any place or vehicle and it is not reasonable to take that risk.
 
-(5) Subsection (4) of this section shall not apply if the person in charge of the place, vehicle, or facility could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
+(5) Subsection [(4)](#DLM304617) of this section shall not apply if the person in charge of the place, vehicle, or facility could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
 
-1977, No. 49, s. 23(2)
+1977 No 49 s 23(2)
 
-### Discrimination in Provision of Goods and Services
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was substituted, as from 1 January 2002, by section [8](../2001/96-human-rights-amendment-act-2001.md#DLM121895) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (3) was amended, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72) by substituting “section 118 of the Building Act 2004” for “section 47A of the Building Act 1991”. *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (sections 416 to 451) as to the transitional provisions.
+
+</details>
+
+### Discrimination in provision of goods and services
 
 <a id="DLM304621"></a>
 
@@ -720,41 +1276,41 @@ by reason of any of the prohibited grounds of discrimination.
 
 by reason of any of the prohibited grounds of discrimination.
 
-(2) For the purposes of subsection (1) of this section, but without limiting the meaning of the terms “goods”, “facilities”, and “services” in that subsection, the term “facilities” includes facilities by way of banking or insurance or for grants, loans, credit, or finance.
+(2) For the purposes of subsection [(1)](#DLM304621) of this section, but without limiting the meaning of the terms **goods**, **facilities**, and **services** in that subsection, the term **facilities** includes facilities by way of banking or insurance or for grants, loans, credit, or finance.
 
 (3) Where any club, or any branch or affiliate of any club, that grants privileges to members of any other club, branch, or affiliate refuses or fails on demand to provide those privileges to any of those members, or treats any of those members less favourably in connection with the provision of those privileges than would otherwise be the case, by reason of any of the prohibited grounds of discrimination, that club, branch, or affiliate shall be deemed to have committed a breach of this section.
 
-(4) Subject to subsection (3) of this section, nothing in this section shall apply to access to membership of a club or to the provision of services or facilities to members of a club.
+(4) Subject to subsection [(3)](#DLM304621) of this section, nothing in this section shall apply to access to membership of a club or to the provision of services or facilities to members of a club.
 
-1977, No. 49, s. 24(1)–(3)
+1977 No 49 s 24(1)-(3)
 
 <a id="DLM304623"></a>
 
 #### 45 Exception in relation to courses and counselling
 
-Nothing in section 44 of this Act shall prevent the holding of courses, or the provision of counselling, restricted to persons of a particular sex, race, ethnic or national origin, or sexual orientation where highly personal matters, such as sexual matters or the prevention of violence, are involved.
+Nothing in section [44](#DLM304621) of this Act shall prevent the holding of courses, or the provision of counselling, restricted to persons of a particular sex, race, ethnic or national origin, or sexual orientation where highly personal matters, such as sexual matters or the prevention of violence, are involved.
 
 <a id="DLM304624"></a>
 
 #### 46 Exception in relation to public decency or safety
 
-Section 44 of this Act shall not apply to the maintenance or provision of separate facilities or services for each sex on the ground of public decency or public safety.
+Section [44](#DLM304621) of this Act shall not apply to the maintenance or provision of separate facilities or services for each sex on the ground of public decency or public safety.
 
-1977, No. 49, s. 24(4)
+1977 No 49 s 24(4)
 
 <a id="DLM304625"></a>
 
 #### 47 Exception in relation to skill
 
-Where the nature of a skill varies according to whether it is exercised in relation to men or women, a person does not commit a breach of section 44 of this Act by exercising the skill in relation to one sex only, in accordance with that person’s normal practice.
+Where the nature of a skill varies according to whether it is exercised in relation to men or women, a person does not commit a breach of section [44](#DLM304621) of this Act by exercising the skill in relation to one sex only, in accordance with that person's normal practice.
 
-1977, No. 49, s. 24(5)
+1977 No 49 s 24(5)
 
 <a id="DLM304626"></a>
 
 #### 48 Exception in relation to insurance
 
-(1) It shall not be a breach of section 44 of this Act to offer or provide annuities, life insurance policies, accident insurance policies, or other policies of insurance, whether for individual persons or groups of persons, on different terms or conditions for each sex or for persons with a disability or for persons of different ages if the different treatment—
+(1) It shall not be a breach of section [44](#DLM304621) of this Act to offer or provide annuities, life insurance policies, accident insurance policies, or other policies of insurance, whether for individual persons or groups of persons, on different terms or conditions for each sex or for persons with a disability or for persons of different ages if the different treatment—
 
 - (a) Is based on—
   - (i) Actuarial or statistical data, upon which it is reasonable to rely, relating to life-expectancy, accidents, or sickness; or
@@ -766,53 +1322,53 @@ Where the nature of a skill varies according to whether it is exercised in relat
 - (a) Require justification to be provided for reliance on the data or advice or opinion and for the different treatment; and
 - (b) Request the views of the Government Actuary on the justification for the reliance and for the different treatment.
 
-1977, No. 49, s. 24(6)
+1977 No 49 s 24(6)
 
 <a id="DLM304627"></a>
 
 #### 49 Exception in relation to sport
 
-(1) Subject to subsection (2) of this section, nothing in section 44 of this Act shall prevent the exclusion of persons of one sex from participation in any competitive sporting activity in which the strength, stamina, or physique of competitors is relevant.
+(1) Subject to subsection [(2)](#DLM304627) of this section, nothing in section [44](#DLM304621) of this Act shall prevent the exclusion of persons of one sex from participation in any competitive sporting activity in which the strength, stamina, or physique of competitors is relevant.
 
-(2) Subsection (1) of this section does not apply in relation to the exclusion of persons from participation in—
+(2) Subsection [(1)](#DLM304627) of this section does not apply in relation to the exclusion of persons from participation in—
 
 - (a) The coaching of persons engaged in any sporting activity; or
 - (b) The umpiring or refereeing of any sporting activity; or
 - (c) The administration of any sporting activity; or
 - (d) Sporting activities by persons who have not attained the age of 12 years.
 
-(3) It shall not be a breach of section 44 of this Act to exclude any person from any competitive sporting event or activity if that person’s disability is such that there would be a risk of harm to that person or to others, including the risk of infecting others with an illness, if that person were to take part in that competitive sporting event or activity and it is not reasonable to take that risk.
+(3) It shall not be a breach of section [44](#DLM304621) of this Act to exclude any person from any competitive sporting event or activity if that person's disability is such that there would be a risk of harm to that person or to others, including the risk of infecting others with an illness, if that person were to take part in that competitive sporting event or activity and it is not reasonable to take that risk.
 
-(4) It shall not be a breach of section 44 of this Act to conduct competitive sporting events or activities in which only persons with a particular disability or age qualification may take part.
+(4) It shall not be a breach of section [44](#DLM304621) of this Act to conduct competitive sporting events or activities in which only persons with a particular disability or age qualification may take part.
 
 <a id="DLM304628"></a>
 
 #### 50 Exception in relation to travel services
 
-It shall not be a breach of section 44 of this Act to provide group travel services which are expressed to be solely for the benefit of persons in a particular age group.
+It shall not be a breach of section [44](#DLM304621) of this Act to provide group travel services which are expressed to be solely for the benefit of persons in a particular age group.
 
 <a id="DLM304629"></a>
 
 #### 51 Exception in relation to reduced charges
 
-It shall not be a breach of section 44 of this Act to provide goods, services, or facilities at a reduced fee, charge, or rate on the ground of age, disability, or employment status, whether or not there are conditions applicable to the reduced fee, charge, or rate.
+It shall not be a breach of section [44](#DLM304621) of this Act to provide goods, services, or facilities at a reduced fee, charge, or rate on the ground of age, disability, or employment status, whether or not there are conditions applicable to the reduced fee, charge, or rate.
 
 <a id="DLM304630"></a>
 
 #### 52 Exception in relation to disability
 
-It shall not be a breach of section 44 of this Act for a person who supplies facilities or services—
+It shall not be a breach of section [44](#DLM304621) of this Act for a person who supplies facilities or services—
 
 - (a) To refuse to provide those facilities or services to any person if—
-  - (i) That person’s disability requires those facilities or services to be provided in a special manner; and
+  - (i) That person's disability requires those facilities or services to be provided in a special manner; and
   - (ii) The person who supplies the facilities or services cannot reasonably be expected to provide them in that special manner; or
 - (b) To provide those facilities or services to any person on terms that are more onerous than those on which they are made available to other persons, if—
-  - (i) That person’s disability requires those facilities or services to be provided in a special manner; and
+  - (i) That person's disability requires those facilities or services to be provided in a special manner; and
   - (ii) The person who supplies the facilities or services cannot reasonably be expected to provide them without requiring more onerous terms.
 
-Equal Opportunity Act 1984, s. 29(2) (Victoria)
+Equal Opportunity Act 1984, s 29(2) (Victoria)
 
-### Discrimination in Provision of Land, Housing, and Other Accommodation
+### Discrimination in provision of land, housing, and other accommodation
 
 <a id="DLM304632"></a>
 
@@ -830,33 +1386,33 @@ by reason of any of the prohibited grounds of discrimination.
 
 (2) It shall be unlawful for any person, on his or her own behalf or on behalf or purported behalf of any principal, to impose or seek to impose on any other person any term or condition which limits, by reference to any of the prohibited grounds of discrimination, the persons or class of persons who may be the licensees or invitees of the occupier of any land or any residential or business accommodation.
 
-1977, No. 49, s. 25(1), (2)
+1977 No 49 s 25(1), (2)
 
 <a id="DLM304633"></a>
 
 #### 54 Exception in relation to shared residential accommodation
 
-Nothing in section 53 of this Act shall apply to residential accommodation which is to be shared with the person disposing of the accommodation, or on whose behalf it is disposed of.
+Nothing in section [53](#DLM304632) of this Act shall apply to residential accommodation which is to be shared with the person disposing of the accommodation, or on whose behalf it is disposed of.
 
-1977, No. 49, s. 25(4)
+1977 No 49 s 25(4)
 
 <a id="DLM304634"></a>
 
-#### 55 Exception in relation to hostels, institutions, etc.
+#### 55 Exception in relation to hostels, institutions, etc
 
-Nothing in section 53 of this Act shall apply to accommodation in any hostel or in any establishment (such as a hospital, club, school, university, religious institution, or retirement village), or in any part of a hostel or any such establishment, where accommodation is provided only for persons of the same sex, marital status, or religious or ethical belief, or for persons with a particular disability, or for persons in a particular age group.
+Nothing in section [53](#DLM304632) of this Act shall apply to accommodation in any hostel or in any establishment (such as a hospital, club, school, university, religious institution, or retirement village), or in any part of a hostel or any such establishment, where accommodation is provided only for persons of the same sex, marital status, or religious or ethical belief, or for persons with a particular disability, or for persons in a particular age group.
 
-1977, No. 49, s. 25(3)
+1977 No 49 s 25(3)
 
 <a id="DLM304635"></a>
 
 #### 56 Further exception in relation to disability
 
-(1) Subject to subsection (2) of this section, nothing in section 53 of this Act shall apply, in relation to any accommodation, if the disability of the person is such that there would be a risk of harm to that person or others, including the risk of infecting others with an illness, if that person were to live in that accommodation and it is not reasonable to take that risk.
+(1) Subject to subsection [(2)](#DLM304635) of this section, nothing in section [53](#DLM304632) of this Act shall apply, in relation to any accommodation, if the disability of the person is such that there would be a risk of harm to that person or others, including the risk of infecting others with an illness, if that person were to live in that accommodation and it is not reasonable to take that risk.
 
-(2) Subsection (1) of this section shall not apply if the person in charge of the accommodation could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
+(2) Subsection [(1)](#DLM304635) of this section shall not apply if the person in charge of the accommodation could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
 
-### Discrimination in Access to Educational Establishments
+### Discrimination in access to educational establishments
 
 <a id="DLM304637"></a>
 
@@ -871,45 +1427,45 @@ Nothing in section 53 of this Act shall apply to accommodation in any hostel or 
 
 by reason of any of the prohibited grounds of discrimination.
 
-(2) In this section “educational establishment” includes an establishment offering any form of training or instruction and an educational establishment under the control of an organisation or association referred to in section 40 of this Act.
+(2) In this section **educational establishment** includes an establishment offering any form of training or instruction and an educational establishment under the control of an organisation or association referred to in section [40](#DLM304612) of this Act.
 
-1977, No. 49, s. 26(1), (3)
+1977 No 49 s 26(1), (3)
 
 <a id="DLM304639"></a>
 
 #### 58 Exceptions in relation to establishments for particular groups
 
-(1) An educational establishment maintained wholly or principally for students of one sex, race, or religious belief, or for students with a particular disability, or for students in a particular age group, or the authority responsible for the control of any such establishment, does not commit a breach of section 57 of this Act by refusing to admit students of a different sex, race, or religious belief, or students not having that disability or not being in that age group.
+(1) An educational establishment maintained wholly or principally for students of one sex, race, or religious belief, or for students with a particular disability, or for students in a particular age group, or the authority responsible for the control of any such establishment, does not commit a breach of section [57](#DLM304637) of this Act by refusing to admit students of a different sex, race, or religious belief, or students not having that disability or not being in that age group.
 
-(2) Nothing in section 57 of this Act shall prevent an organisation or association from affording persons preferential access to facilities for training that would help to fit them for employment where it appears to that organisation or association that those persons are in special need of training by reason of the period for which they have not been engaged in regular full-time employment.
+(2) Nothing in section [57](#DLM304637) of this Act shall prevent an organisation or association from affording persons preferential access to facilities for training that would help to fit them for employment where it appears to that organisation or association that those persons are in special need of training by reason of the period for which they have not been engaged in regular full-time employment.
 
-(3) Nothing in section 57 of this Act shall prevent an organisation or association from providing training, or facilities or opportunities for training (including facilities or opportunities by way of financial grants), only for persons above a particular age or in a particular age group.
+(3) Nothing in section [57](#DLM304637) of this Act shall prevent an organisation or association from providing training, or facilities or opportunities for training (including facilities or opportunities by way of financial grants), only for persons above a particular age or in a particular age group.
 
-(4) Nothing in section 57 of this Act shall prevent the making of financial grants by an organisation or association only to persons above a particular age or in a particular age group.
+(4) Nothing in section [57](#DLM304637) of this Act shall prevent the making of financial grants by an organisation or association only to persons above a particular age or in a particular age group.
 
-(5) Nothing in section 57 of this Act shall prevent an organisation or association from charging different fees to persons in different age groups.
+(5) Nothing in section [57](#DLM304637) of this Act shall prevent an organisation or association from charging different fees to persons in different age groups.
 
-1977, No. 49, s. 26(2)
+1977 No 49 s 26(2)
 
 <a id="DLM304640"></a>
 
 #### 59 Exception in relation to courses and counselling
 
-Nothing in section 57 of this Act shall prevent the holding or provision, at any educational establishment, of courses or counselling restricted to persons of a particular sex, race, ethnic or national origin, or sexual orientation, where highly personal matters, such as sexual matters or the prevention of violence, are involved.
+Nothing in section [57](#DLM304637) of this Act shall prevent the holding or provision, at any educational establishment, of courses or counselling restricted to persons of a particular sex, race, ethnic or national origin, or sexual orientation, where highly personal matters, such as sexual matters or the prevention of violence, are involved.
 
 <a id="DLM304641"></a>
 
 #### 60 Further exceptions in relation to disability
 
-(1) Nothing in section 57 of this Act makes it unlawful to refuse admission to an educational establishment to a person whose disability is such that that person requires special services or facilities that in the circumstances cannot reasonably be made available (being services or facilities that are required to enable the person to participate in the educational programme of that establishment or to enable the person to derive substantial benefits from that programme).
+(1) Nothing in section [57](#DLM304637) of this Act makes it unlawful to refuse admission to an educational establishment to a person whose disability is such that that person requires special services or facilities that in the circumstances cannot reasonably be made available (being services or facilities that are required to enable the person to participate in the educational programme of that establishment or to enable the person to derive substantial benefits from that programme).
 
-(2) Subject to subsection (3) of this section, nothing in section 57 of this Act shall apply where the person’s disability is such that there would be a risk of harm to that person or to others, including the risk of infecting others with an illness, if that person were to be admitted to an educational establishment and it is not reasonable to take that risk.
+(2) Subject to subsection [(3)](#DLM304641) of this section, nothing in section [57](#DLM304637) of this Act shall apply where the person's disability is such that there would be a risk of harm to that person or to others, including the risk of infecting others with an illness, if that person were to be admitted to an educational establishment and it is not reasonable to take that risk.
 
-(3) Nothing in subsection (2) of this section shall apply if the person in charge of the educational establishment could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
+(3) Nothing in subsection [(2)](#DLM304641) of this section shall apply if the person in charge of the educational establishment could, without unreasonable disruption, take reasonable measures to reduce the risk to a normal level.
 
-Equal Opportunity Act 1984, s. 28(5) (Victoria)
+Equal Opportunity Act 1984, s 28(5) (Victoria)
 
-### Other Forms of Discrimination
+### Other forms of discrimination
 
 <a id="DLM304643"></a>
 
@@ -918,35 +1474,35 @@ Equal Opportunity Act 1984, s. 28(5) (Victoria)
 (1) It shall be unlawful for any person—
 
 - (a) To publish or distribute written matter which is threatening, abusive, or insulting, or to broadcast by means of radio or television words which are threatening, abusive, or insulting; or
-- (b) To use in any public place as defined in section 2(1) of the Summary Offences Act 1981, or within the hearing of persons in any such public place, or at any meeting to which the public are invited or have access, words which are threatening, abusive, or insulting; or
+- (b) To use in any public place as defined in section 2(1) of the [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347), or within the hearing of persons in any such public place, or at any meeting to which the public are invited or have access, words which are threatening, abusive, or insulting; or
 - (c) To use in any place words which are threatening, abusive, or insulting if the person using the words knew or ought to have known that the words were reasonably likely to be published in a newspaper, magazine, or periodical or broadcast by means of radio or television,—
 
 being matter or words likely to excite hostility against or bring into contempt any group of persons in or who may be coming to New Zealand on the ground of the colour, race, or ethnic or national origins of that group of persons.
 
-(2) It shall not be a breach of subsection (1) of this section to publish in a newspaper, magazine, or periodical or broadcast by means of radio or television a report relating to the publication or distribution of matter by any person or the broadcast or use of words by any person, if the report of the matter or words accurately conveys the intention of the person who published or distributed the matter or broadcast or used the words.
+(2) It shall not be a breach of subsection [(1)](#DLM304643) of this section to publish in a newspaper, magazine, or periodical or broadcast by means of radio or television a report relating to the publication or distribution of matter by any person or the broadcast or use of words by any person, if the report of the matter or words accurately conveys the intention of the person who published or distributed the matter or broadcast or used the words.
 
 (3) For the purposes of this section,—
 
-“Newspaper” means a paper containing public news or observations on public news, or consisting wholly or mainly of advertisements, being a newspaper that is published periodically at intervals not exceeding 3 months:
+**Newspaper** means a paper containing public news or observations on public news, or consisting wholly or mainly of advertisements, being a newspaper that is published periodically at intervals not exceeding 3 months
 
-“Publishes” or “distributes” means publishes or distributes to the public at large or to any member or members of the public:
+**Publishes** or **distributes** means publishes or distributes to the public at large or to any member or members of the public
 
-“Written matter” includes any writing, sign, visible representation, or sound recording.
+**Written matter** includes any writing, sign, visible representation, or sound recording.
 
-1971, No. 150, s. 9a; 1977, No. 49, s. 86; 1989, No. 127, s. 2
+1971 No 150 s 9A; 1977 No 49 s 86; 1989 No 127 s 2
 
 <a id="DLM304651"></a>
 
 #### 62 Sexual harassment
 
-(1) It shall be unlawful for any person (in the course of that person’s involvement in any of the areas to which this subsection is applied by subsection (3) of this section) to make a request of any other person for sexual intercourse, sexual contact, or other form of sexual activity which contains an implied or overt promise of preferential treatment or an implied or overt threat of detrimental treatment.
+(1) It shall be unlawful for any person (in the course of that person's involvement in any of the areas to which this subsection is applied by subsection [(3)](#DLM304651) of this section) to make a request of any other person for sexual intercourse, sexual contact, or other form of sexual activity which contains an implied or overt promise of preferential treatment or an implied or overt threat of detrimental treatment.
 
-(2) It shall be unlawful for any person (in the course of that person’s involvement in any of the areas to which this subsection is applied by subsection (3) of this section) by the use of language (whether written or spoken) of a sexual nature, or of visual material of a sexual nature, or by physical behaviour of a sexual nature, to subject any other person to behaviour that—
+(2) It shall be unlawful for any person (in the course of that person's involvement in any of the areas to which this subsection is applied by subsection [(3)](#DLM304651) of this section) by the use of language (whether written or spoken) of a sexual nature, or of visual material of a sexual nature, or by physical behaviour of a sexual nature, to subject any other person to behaviour that—
 
 - (a) Is unwelcome or offensive to that person (whether or not that is conveyed to the first-mentioned person); and
-- (b) Is either repeated, or of such a significant nature, that it has a detrimental effect on that person in respect of any of the areas to which this subsection is applied by subsection (3) of this section.
+- (b) Is either repeated, or of such a significant nature, that it has a detrimental effect on that person in respect of any of the areas to which this subsection is applied by subsection [(3)](#DLM304651) of this section.
 
-(3) The areas to which subsections (1) and (2) of this section apply are—
+(3) The areas to which subsections [(1)](#DLM304651) and [(2)](#DLM304651) of this section apply are—
 
 - (a) The making of an application for employment:
 - (b) Employment, which term includes unpaid work:
@@ -959,7 +1515,7 @@ being matter or words likely to excite hostility against or bring into contempt 
 - (i) Access to land, housing, or other accommodation:
 - (j) Education.
 
-(4) Where a person complains of sexual harassment, no account shall be taken of any evidence of the person’s sexual experience or reputation.
+(4) Where a person complains of sexual harassment, no account shall be taken of any evidence of the person's sexual experience or reputation.
 
 <a id="DLM304652"></a>
 
@@ -969,9 +1525,9 @@ being matter or words likely to excite hostility against or bring into contempt 
 
 - (a) Expresses hostility against, or brings into contempt or ridicule, any other person on the ground of the colour, race, or ethnic or national origins of that person; and
 - (b) Is hurtful or offensive to that other person (whether or not that is conveyed to the first-mentioned person); and
-- (c) Is either repeated, or of such a significant nature, that it has a detrimental effect on that other person in respect of any of the areas to which this subsection is applied by subsection (2) of this section.
+- (c) Is either repeated, or of such a significant nature, that it has a detrimental effect on that other person in respect of any of the areas to which this subsection is applied by subsection [(2)](#DLM304652) of this section.
 
-(2) The areas to which subsection (1) of this section applies are—
+(2) The areas to which subsection [(1)](#DLM304652) of this section applies are—
 
 - (a) The making of an application for employment:
 - (b) Employment, which term includes unpaid work:
@@ -988,10 +1544,15 @@ being matter or words likely to excite hostility against or bring into contempt 
 
 #### 64 Choice of procedures
 
-Where the circumstances giving rise to a complaint of sexual harassment or racial harassment under this Act are such that an employee would also be entitled to bring personal grievance proceedings under the Employment Contracts Act 1991, the employee may take one but not both of the following steps:
+<details><summary>Amendment history</summary>
 
-- (a) The employee may make, in relation to those circumstances, a complaint under this Act; or
-- (b) The employee may invoke, in relation to those circumstances, the procedures applicable under the Employment Contracts Act 1991 in relation to personal grievances under the relevant employment contract.
+- Section 64 was amended, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24) by substituting “Employment Relations Act 2000” for “Employment Contracts Act 1991” in both places where it appears.
+- Paragraph (b) was amended, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24) by substituting “employment agreement” for “employment contract”.
+- Section 64 was repealed, as from 1 December 2004, by section [3](../2004/88-human-rights-amendment-act-2004.md#DLM316651) Human Rights Amendment Act 2004 (2004 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM304657"></a>
 
@@ -999,7 +1560,7 @@ Where the circumstances giving rise to a complaint of sexual harassment or racia
 
 Where any conduct, practice, requirement, or condition that is not apparently in contravention of any provision of this Part of this Act has the effect of treating a person or group of persons differently on one of the prohibited grounds of discrimination in a situation where such treatment would be unlawful under any provision of this Part of this Act other than this section, that conduct, practice, condition, or requirement shall be unlawful under that provision unless the person whose conduct or practice is in issue, or who imposes the condition or requirement, establishes good reason for it.
 
-1977, No. 49, s. 27; 1992, No. 16, s. 12
+1977 No 49 s 27; 1992 No 16 s 12
 
 <a id="DLM304658"></a>
 
@@ -1007,17 +1568,23 @@ Where any conduct, practice, requirement, or condition that is not apparently in
 
 (1) It shall be unlawful for any person to treat or to threaten to treat any other person less favourably than he or she would treat other persons in the same or substantially similar circumstances—
 
-- (a) On the ground that that person, or any relative or associate of that person,—
-  - (i) Intends to make use of his or her rights under this Act; or
-  - (ii) Has made use of his or her rights, or promoted the rights of some other person, under this Act; or
-  - (iii) Has given information or evidence in relation to any complaint, investigation, or proceeding under this Act; or
-  - (iv) Has declined to do an act that would contravene this Act; or
-  - (v) Has otherwise done anything under or by reference to this Act; or
-- (b) On the ground that he or she knows that that person, or any relative or associate of that person, intends to do any of the things mentioned in subparagraphs (i) to (v) of paragraph (a) of this subsection or that he or she suspects that that person, or any relative or associate of that person, has done, or intends to do, any of those things.
+- (a) on the ground that that person, or any relative or associate of that person,—
+  - (i) intends to make use of his or her rights under this Act or to make a disclosure under the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md); or
+  - (ii) has made use of his or her rights, or promoted the rights of some other person, under this Act, or has made a disclosure, or has encouraged disclosure by some other person, under the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md); or
+  - (iii) has given information or evidence in relation to any complaint, investigation, or proceeding under this Act or arising out of a disclosure under the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md); or
+  - (iv) has declined to do an act that would contravene this Act; or
+  - (v) has otherwise done anything under or by reference to this Act; or
+- (b) On the ground that he or she knows that that person, or any relative or associate of that person, intends to do any of the things mentioned in subparagraphs [(i) to (v)](#DLM304658) of paragraph (a) of this subsection or that he or she suspects that that person, or any relative or associate of that person, has done, or intends to do, any of those things.
 
-(2) Subsection (1) of this section shall not apply where a person is treated less favourably because he or she has knowingly made a false allegation or otherwise acted in bad faith.
+(2) Subsection [(1)](#DLM304658) of this section shall not apply where a person is treated less favourably because he or she has knowingly made a false allegation or otherwise acted in bad faith.
 
-1977, No. 49, s. 31
+1977 No 49 s 31
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was substituted, as from 1 January 2001, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) Protected Disclosures Act 2000 (2000 No 7).
+
+</details>
 
 <a id="DLM304660"></a>
 
@@ -1025,21 +1592,21 @@ Where any conduct, practice, requirement, or condition that is not apparently in
 
 (1) It shall be unlawful for any person to publish or display, or to cause or allow to be published or displayed, any advertisement or notice which indicates, or could reasonably be understood as indicating, an intention to commit a breach of any of the provisions of this Part of this Act.
 
-(2) For the purposes of subsection (1) of this section, use of a job description with a gender connotation (such as “postman” or “stewardess”) shall be taken to indicate an intention to discriminate, unless the advertisement contains an indication to the contrary.
+(2) For the purposes of subsection [(1)](#DLM304660) of this section, use of a job description with a gender connotation (such as “postman” or “stewardess”) shall be taken to indicate an intention to discriminate, unless the advertisement contains an indication to the contrary.
 
-1971, No. 150, s. 7; 1977, No. 49, s. 32
+1971 No 150 s 7; 1977 No 49 s 32
 
 <a id="DLM304661"></a>
 
 #### 68 Liability of employer and principals
 
-(1) Subject to subsection (3) of this section, anything done or omitted by a person as the employee of another person shall, for the purposes of this Part of this Act, be treated as done or omitted by that other person as well as by the first-mentioned person, whether or not it was done with that other person’s knowledge or approval.
+(1) Subject to subsection [(3)](#DLM304661) of this section, anything done or omitted by a person as the employee of another person shall, for the purposes of this Part of this Act, be treated as done or omitted by that other person as well as by the first-mentioned person, whether or not it was done with that other person's knowledge or approval.
 
-(2) Anything done or omitted by a person as the agent of another person shall, for the purposes of this Part of this Act, be treated as done or omitted by that other person as well as by the first-mentioned person, unless it is done or omitted without that other person’s express or implied authority, precedent or subsequent.
+(2) Anything done or omitted by a person as the agent of another person shall, for the purposes of this Part of this Act, be treated as done or omitted by that other person as well as by the first-mentioned person, unless it is done or omitted without that other person's express or implied authority, precedent or subsequent.
 
 (3) In proceedings under this Act against any person in respect of an act alleged to have been done by an employee of that person, it shall be a defence for that person to prove that he or she took such steps as were reasonably practicable to prevent the employee from doing that act, or from doing as an employee of that person acts of that description.
 
-1977, No. 49, s. 33
+1977 No 49 s 33
 
 <a id="DLM304662"></a>
 
@@ -1047,48 +1614,48 @@ Where any conduct, practice, requirement, or condition that is not apparently in
 
 (1) Where—
 
-- (a) A request of the kind described in section 62(1) of this Act is made to an employee; or
-- (b) An employee is subjected to behaviour of the kind described in section 62(2) or section 63 of this Act—
+- (a) A request of the kind described in section [62(1)](#DLM304651) of this Act is made to an employee; or
+- (b) An employee is subjected to behaviour of the kind described in section [62(2)](#DLM304651) or section [63](#DLM304652) of this Act—
 
-by a person who is a customer or a client of the employee’s employer, the employee may make a complaint in writing about that request or behaviour to the employee’s employer.
+by a person who is a customer or a client of the employee's employer, the employee may make a complaint in writing about that request or behaviour to the employee's employer.
 
-(2) The employer, on receiving a complaint under subsection (1) of this section,—
+(2) The employer, on receiving a complaint under subsection [(1)](#DLM304662) of this section,—
 
 - (a) Shall inquire into the facts; and
 - (b) If satisfied that such a request was made or that such behaviour took place,—
 
 shall take whatever steps are practicable to prevent any repetition of such a request or of such behaviour.
 
-(3) Where any person, being a person in relation to whom an employee has made a complaint under subsection (1) of this section,—
+(3) Where any person, being a person in relation to whom an employee has made a complaint under subsection [(1)](#DLM304662) of this section,—
 
 - (a) Either—
-  - (i) Makes to that employee after the complaint a request of the kind described in section 62(1) of this Act; or
-  - (ii) Subjects that employee after the complaint to behaviour of the kind described in section 62(2) or section 63 of this Act; and
+  - (i) Makes to that employee after the complaint a request of the kind described in section [62(1)](#DLM304651) of this Act; or
+  - (ii) Subjects that employee after the complaint to behaviour of the kind described in section [62(2)](#DLM304651) or section [63](#DLM304652) of this Act; and
 - (b) The employer of that employee has not taken whatever steps are practicable to prevent the repetition of such a request or such behaviour,—
 
 that employer shall be deemed to have committed a breach of this Act and the provisions of this Act shall apply accordingly.
 
-### Special Provisions Relating to Superannuation Schemes
+### Special provisions relating to superannuation schemes
 
 <a id="DLM304664"></a>
 
 #### 70 Superannuation schemes
 
-(1) Subject to subsection (3) of this section, nothing in section 22 or section 44 of this Act relating to different treatment on the ground of age or disability shall apply to any condition in, or requirement of, a superannuation scheme in existence at the commencement of this Act in relation to a person who was a member of the scheme at the commencement of this Act or who becomes a member of the scheme before the 1st day of January 1995.
+(1) Subject to subsection [(3)](#DLM304664) of this section, nothing in section [22](#DLM304483) or section [44](#DLM304621) of this Act relating to different treatment on the ground of age or disability shall apply to any condition in, or requirement of, a superannuation scheme in existence at the commencement of this Act in relation to a person who was a member of the scheme at the commencement of this Act or who becomes a member of the scheme before the 1st day of January 1996.
 
 (2) It shall continue to be lawful for the provisions of a superannuation scheme to provide—
 
 - (a) Different benefits for members of each sex on the basis of the same contributions; or
 - (b) The same benefits for members of each sex on the basis of different contributions,—
 
-  if the different treatment—
+if the different treatment—
 
 - (c) Is based on actuarial or statistical data, upon which it is reasonable to rely, relating to life-expectancy, accidents, or sickness; and
 - (d) Is reasonable having regard to the applicability of the data, and of any other relevant factors, to the particular circumstances.
 
 (3) It shall continue to be unlawful to require an applicant for membership of a superannuation scheme to have attained a minimum age.
 
-(4) Nothing in section 22 or section 44 of this Act shall prevent the provisions of a superannuation scheme from—
+(4) Nothing in section [22](#DLM304483) or section [44](#DLM304621) of this Act shall prevent the provisions of a superannuation scheme from—
 
 - (a) Providing or requiring different contributions for members; or
 - (b) Providing benefits for members that differ in nature or amount,—
@@ -1100,19 +1667,27 @@ by reason of the disability or age of those members, if the different treatment�
   - (ii) Where no such data is available in respect of persons with a disability, reputable medical or actuarial advice or opinion, upon which it is reasonable to rely, whether or not contained in an underwriting manual; and
 - (d) Is reasonable having regard to the applicability of the data or advice or opinion, and of any other relevant factors, to the particular circumstances.
 
-(5) Nothing in section 22 or section 44 of this Act shall prevent the provisions of a superannuation scheme, or the trustees of the scheme, from—
+(5) Nothing in section [22](#DLM304483) or section [44](#DLM304621) of this Act shall prevent the provisions of a superannuation scheme, or the trustees of the scheme, from—
 
 - (a) Requiring an applicant for membership of the scheme to be under a specified maximum age; or
 - (b) Permitting a member of the scheme to elect to make increased or reduced contributions to the scheme either temporarily or indefinitely; or
 - (c) Specifying an age of eligibility for each type of benefit provided for members of the scheme; or
-- (d) Subject to section 9C of the Superannuation Schemes Act 1989, requiring persons who become members of the scheme on or after the 1st day of January 1995 to leave the scheme on reaching the age at which persons of that age ordinarily qualify for national superannuation under section 3 of the Social Welfare (Transitional Provisions) Act 1990; or
+- (d) Subject to section [9C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), requiring persons who become members of the scheme on or after the 1st day of January 1995 to leave the scheme on reaching the age at which persons of that age ordinarily qualify for national superannuation under section [7](../2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); or
 - (e) Providing benefits on the death or disability of members of the scheme that decrease in value as the age of members increases; or
-- (f) Providing benefits for members of the scheme that differ in nature and amount according to the member’s period of membership (including any period deemed by the trustees of the scheme to be membership) of the scheme and of any scheme replaced by that scheme, and, in the case of a superannuation scheme provided by an employer, of any scheme to which the employer has paid contributions on behalf of the employee.
+- (f) Providing benefits for members of the scheme that differ in nature and amount according to the member's period of membership (including any period deemed by the trustees of the scheme to be membership) of the scheme and of any scheme replaced by that scheme, and, in the case of a superannuation scheme provided by an employer, of any scheme to which the employer has paid contributions on behalf of the employee.
 
 (6) In assessing for the purposes of this section whether it is reasonable to rely on any data or advice or opinion and whether different treatment is reasonable, the Commission or the Complaints Division may—
 
 - (a) Require justification to be provided for reliance on the data or advice or opinion and for the different treatment; and
 - (b) Request the views of the Government Actuary on the justification for the reliance and for the different treatment.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 9 December 1994, by section [6](../1994/138-human-rights-amendment-act-1994.md#DLM345613) Human Rights Amendment Act 1994 (1994 No 138) by substituting “1st day of January 1996” for “1st day of January 1995”.
+- Subsection (5)(d) was amended, as from 12 October 2001, by section [77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) New Zealand Superannuation Act 2001 (2001 No 84) by substituting “under section 7 of the New Zealand Superannuation Act 2001” for “under section 3 of the Social Welfare (Transitional Provisions) Act 1990”.
+- Subsection (5)(d) was amended, as from 21 April 2005, by section [9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting “New Zealand Superannuation and Retirement Income Act 2001” for “New Zealand Superannuation Act 2001”.
+
+</details>
 
 <a id="DLM304668"></a>
 
@@ -1120,17 +1695,25 @@ by reason of the disability or age of those members, if the different treatment�
 
 The Commission shall from time to time, after consultation with the Government Actuary, report to the Minister on whether discrimination on the prohibited grounds has been eliminated from superannuation schemes.
 
-1977, No. 49, s. 89
+1977 No 49 s 89
 
 <a id="DLM304669"></a>
 
 #### 72 Power to vary trust deeds
 
-Notwithstanding any Act or rule of law or the provisions of the instrument or conditions governing any superannuation scheme, the trustees of the scheme may make such amendments to that instrument or those conditions as are necessary or desirable to give effect to the provisions of sections 22, 44, and 70 of this Act.
+(1) Notwithstanding any Act or rule of law or the provisions of the instrument or conditions governing any superannuation scheme, the trustees of the scheme may make such amendments to that instrument or those conditions as are necessary or desirable to give effect to the provisions of sections [22](#DLM304483), [44](#DLM304621), and [70](#DLM304664) of this Act.
 
-1977, No. 49, s. 90
+(2) Every amendment to the provisions of an instrument or conditions governing any superannuation scheme made under subsection [(1)](#DLM304669) of this section on or after the commencement of the [Human Rights Amendment Act 1994](../1994/138-human-rights-amendment-act-1994.md#DLM345299) must be made by deed.
 
-### Other Matters
+1977 No 49 s 90
+
+<details><summary>Amendment history</summary>
+
+- Section 72 was substituted, as from 9 December 1994, by section [7](../1994/138-human-rights-amendment-act-1994.md#DLM345614) Human Rights Amendment Act 1994 (1994 No 138).
+
+</details>
+
+### Other matters
 
 <a id="DLM304672"></a>
 
@@ -1143,10 +1726,10 @@ Notwithstanding any Act or rule of law or the provisions of the instrument or co
 
 (2) Nothing in this Part of this Act—
 
-- (a) Limits the power of the Crown to establish or arrange work or training schemes or employment assistance measures, eligibility for which may, in whole or in part, be determined by a person’s age, employment status, or family status; or
-- (b) Makes it unlawful for any person to recruit or refer any other person who is of a particular age or of a particular employment status or of a particular family status for any work or training scheme or employment assistance measure that is established or arranged by the Crown, the eligibility for which may, in whole or in part, be determined by a person’s age, employment status, or family status.
+- (a) Limits the power of the Crown to establish or arrange work or training schemes or employment assistance measures, eligibility for which may, in whole or in part, be determined by a person's age, employment status, or family status; or
+- (b) Makes it unlawful for any person to recruit or refer any other person who is of a particular age or of a particular employment status or of a particular family status for any work or training scheme or employment assistance measure that is established or arranged by the Crown, the eligibility for which may, in whole or in part, be determined by a person's age, employment status, or family status.
 
-1977, No. 49, s. 29; 1992, No. 16, s. 13(1)
+1977 No 49 s 29; 1992 No 16 s 13(1)
 
 <a id="DLM304673"></a>
 
@@ -1154,368 +1737,1013 @@ Notwithstanding any Act or rule of law or the provisions of the instrument or co
 
 For the avoidance of doubt it is hereby declared that preferential treatment granted by reason of—
 
-- (a) A woman’s pregnancy or childbirth; or
-- (b) A person’s responsibility for part-time care or full-time care of children or other dependants—
+- (a) A woman's pregnancy or childbirth; or
+- (b) A person's responsibility for part-time care or full-time care of children or other dependants—
 
 shall not constitute a breach of this Part of this Act.
 
-1977, No. 49, s. 30
+1977 No 49 s 30
 
 <a id="DLM304674"></a>
 
-## Part III Complaints About Unlawful Discrimination
+## Part 3 Resolution of disputes about compliance with Part [1A](#DLM304457) and Part [2](#DLM304467)
 
-### Functions and Procedure
+<details><summary>Amendment history</summary>
+
+- Part 3 (sections 75 to 92W) was substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304676"></a>
 
-#### 75 Functions of Complaints Division under this Part
+#### 75 Object of this Part
 
-The functions of the Complaints Division under this Part of this Act shall be—
+The object of this Part is to establish procedures that—
 
-- (a) To receive a complaint that there has been a breach of any of the provisions of Part II of this Act:
-- (b) Subject to sections 76 and 81(1) of this Act, to investigate any complaint under paragraph (a) of this section:
-- (c) Subject to section 81(2) of this Act, to act as a conciliator in relation to any complaint under paragraph (a) of this section and to use its best endeavours to reach a settlement of the complaint:
-- (d) To investigate of its own motion any act, omission, practice, requirement, or condition which is or appears to be a breach of any of the provisions of Part II of this Act:
-- (e) To investigate of its own motion any act, omission, practice, requirement, or condition which is not apparently in breach of any of the provisions of Part II of this Act but which has the effect of giving different treatment to any group of persons where that group consists of persons against whom discrimination is unlawful by virtue of Part II of this Act:
-- (f) Subject to section 81(3) of this Act, to act as a conciliator, and to use its best endeavours to reach a settlement, in relation to any investigation under paragraph (d) or paragraph (e) of this section:
-- (g) To refer complaints, or investigations of the Commission’s own motion, to the Proceedings Commissioner for the purpose of deciding whether proceedings should be instituted under section 83(1) of this Act.
+- (a) facilitate the provision of information to members of the public who have questions about discrimination; and
+- (b) recognise that disputes about compliance with Part [1A](#DLM304457) or Part [2](#DLM304467) are more likely to be successfully resolved if those disputes can be resolved promptly by the parties themselves; and
+- (c) recognise that, if disputes about compliance with Part [1A](#DLM304457) or Part [2](#DLM304467) are to be resolved promptly, expert problem-solving support, information, and assistance needs to be available to the parties to those disputes; and
+- (d) recognise that the procedures for dispute resolution under this Part need to be flexible; and
+- (e) recognise that judicial intervention at the lowest level needs to be that of a specialist decision-making body that is not inhibited by strict procedural requirements; and
+- (f) recognise that difficult issues of law may need to be determined by higher courts.
 
-1977, No. 49, s. 34
+<details><summary>Amendment history</summary>
+
+- Paragraph (g) was amended, as from 15 December 1994, by section 3 Human Rights Amendment Act (No 2) 1994 (1994 No 151) by substituting “Complaints Division's” for “Commission's”.
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304679"></a>
 
-#### 76 Decision on investigation of complaints
+#### 76 Functions of Commission under this Part
 
-(1) The Complaints Division may decide, in the circumstances set out in subsection (2) of this section, not to investigate a complaint or, as the case may be, not to investigate a complaint further.
+(1) The primary functions of the Commission under this Part are—
 
-(2) The Complaints Division may exercise the power conferred on it by subsection (1) of this section if—
+- (a) to provide information to members of the public who have questions about discrimination; and
+- (b) to facilitate the resolution of disputes about compliance with Part [1A](#DLM304457) or Part [2](#DLM304467), by the parties concerned, in the most efficient, informal, and cost-effective manner possible.
 
-- (a) The complaint relates to a matter of which the complainant or the person alleged to be aggrieved (if not the complainant) has had knowledge for more than 12 months before the complaint is received by the Complaints Division; or
-- (b) In the Complaints Division’s opinion,—
-  - (i) The subject-matter of the complaint is trivial; or
-  - (ii) The complaint is frivolous or vexatious or is not made in good faith; or
-  - (iii) Having regard to all the circumstances of the case, it is unnecessary to investigate the complaint or, as the case may be, to investigate it further; or
-  - (iv) The complainant or the person alleged to be aggrieved (if not the complainant) does not desire that the investigation be made or, as the case may be, continued; or
-  - (v) There is in all the circumstances an adequate remedy or right of appeal, other than the right to petition Parliament or to make a complaint to the Ombudsman, which it would be reasonable for the complainant or the person alleged to be aggrieved (if not the complainant) to exercise.
+(2) The Commission has, in order to carry out its function under subsection [(1)(b)](#DLM304679), the following functions:
 
-(3) In any case where the Complaints Division decides not to investigate a complaint or not to investigate a complaint further, the Complaints Division shall inform the complainant—
+- (a) to receive and assess a complaint alleging that there has been a breach of Part [1A](#DLM304457) or Part [2](#DLM304467), or both:
+- (b) to gather information in relation to a complaint of that kind (including one referred back to it by the Director under section [90(1)(b)](#DLM304910), or the Tribunal under section [92D](#DLM304927)) for the purposes of paragraphs [(c)](#DLM304679) and [(d)](#DLM304679):
+- (c) to offer services designed to facilitate resolution of the complaint, including information, expert problem-solving support, mediation, and other assistance:
+- (d) to take action or further action under this Part in relation to the complaint, if the complainant or aggrieved person wishes to proceed with it, unless section [80(2)](#DLM304689) or [(3)](#DLM304267) applies:
+- (e) to provide information gathered in relation to a complaint to the parties concerned.
 
-- (a) Of that decision; and
-- (b) Of the reasons for that decision.
+<details><summary>Amendment history</summary>
 
-(4) The Commission shall decide whether the Complaints Division will investigate a complaint or, as the case may be, will investigate a complaint further, in any case where the Complaints Division asks the Commission to make the decision.
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
 
-1977, No. 49, s. 35; 1981, No. 127, s. 3
+</details>
 
 <a id="DLM304681"></a>
 
-#### 77 Decision on investigation or conciliation of complaints about racial disharmony
+#### 77 Dispute resolution services
 
-(1) The Complaints Division may decide, in relation to a complaint received under section 75(a) of this Act of a breach of section 61 of this Act,—
+(1) The Commission must provide dispute resolution services for the purposes of carrying out its functions under section [76](#DLM304679).
 
-- (a) Not to investigate that complaint or, as the case may be, not to investigate that complaint further; or
-- (b) Not to act as a conciliator in relation to that complaint.
+(2) Services provided under this section may include—
 
-(2) The Complaints Division may decide, in relation to an investigation under section 75(d) or section 75(e) of this Act that establishes a breach of section 61 of this Act, not to act as a conciliator in relation to that breach.
+- (a) the provision of general information about discrimination and legal obligations in relation to discrimination:
+- (b) the provision of information about what services are available for persons who have disputes about compliance with Part [1A](#DLM304457) or Part [2](#DLM304467):
+- (c) the provision of a venue for, and a mediator at, any dispute resolution meeting that—
+  - (i) is designed to enable each party to discuss and seek to resolve any complaint, without prejudice to his or her position; and
+  - (ii) is convened at the request, or with the agreement of, the parties or, if section [84(4)](#DLM304698) applies, by the Commission:
+- (d) other services (of a type that can address a variety of circumstances) that assist persons to resolve, promptly and effectively, their disputes about compliance with Part [1A](#DLM304457) or Part [2](#DLM304467).
 
-(3) When the Complaints Division makes a decision under subsection (1) or subsection (2) of this section, it may request the Commission to make a public statement under section 5(1) of this Act in relation to the complaint or investigation.
+<details><summary>Amendment history</summary>
 
-(4) Where the Complaints Division under subsection (1) or subsection (2) of this section decides not to investigate a complaint or not to investigate a complaint further or not to act as a conciliator in relation to a complaint, the Complaints Division shall inform the complainant—
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
 
-- (a) Of that decision; and
-- (b) Of the reasons for that decision; and
-- (c) Of the complainant’s right to bring proceedings before the Complaints Review Tribunal.
-
-(5) Where—
-
-- (a) The Complaints Division decides under subsection (1) or subsection (2) of this section not to investigate a complaint or not to investigate a complaint further or not to act as a conciliator in relation to a complaint; or
-- (b) The Complaints Division does not make a request under subsection (3) of this section in relation to a decision made by the Complaints Division under subsection (1) or subsection (2) of this section,—
-
-the complainant may bring proceedings before the Complaints Review Tribunal against the person who is alleged to have committed a breach of section 61 of this Act; and sections 83 to 92 of this Act shall apply accordingly.
+</details>
 
 <a id="DLM304683"></a>
 
-#### 78 Investigations by Complaints Division
+#### 78 Method of providing services
 
-(1) Before investigating any matter under this Act, the Complaints Division—
+Services provided under section [77](#DLM304681) may be provided in any manner, including—
 
-- (a) Shall inform—
-  - (i) The complainant (if any); and
-  - (ii) Any person alleged to be aggrieved (if not the complainant); and
-  - (iii) The person to whom the investigation relates,—
+- (a) by a telephone, facsimile, internet, or email service (whether as a means of explaining where information can be found or as a means of actually providing the information or of otherwise seeking to resolve the problem); or
+- (b) by publishing pamphlets, brochures, booklets, or codes; or
+- (c) by specialists who—
+  - (i) respond to requests or themselves identify how, where, and when their services can best support the object of this Part; or
+  - (ii) provide their services in the manner, and at the time and place that is, most likely to resolve the problem or dispute in question; or
+  - (iii) provide their services in all of the ways described in this paragraph.
 
-    of the Complaints Division’s intention to make the investigation; and
+<details><summary>Amendment history</summary>
 
-- (b) Shall inform the person to whom the investigation relates of—
-  - (i) The details of the complaint (if any) or, as the case may be, the subject-matter of the investigation; and
-  - (ii) The right of that person to submit to the Complaints Division, within a reasonable time, a written response in relation to the complaint or, as the case may be, the subject-matter of the investigation.
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
 
-(2) Every investigation under this Act shall be conducted in private.
-
-(3) The Complaints Division may hear or obtain information from such persons as it thinks fit.
-
-(4) It shall not be necessary for the Complaints Division to hold any hearing.
-
-(5) Except as provided in subsection (1)(b)(ii) of this section, no person shall be entitled as of right to be heard by the Complaints Division.
+</details>
 
 <a id="DLM304685"></a>
 
-#### 79 Parties to be informed of result of investigation
+#### 79 How complaints received to be treated
 
-Where any investigation is made, the Complaints Division shall conduct the investigation with due expedition and shall inform the parties concerned, as soon as reasonably practicable after the conclusion of the investigation and in such manner as the Complaints Division thinks proper, of the result of the investigation.
+(1) This section applies if the Commission receives, under section [76(2)(a)](#DLM304679), a complaint alleging that there has been a breach of Part [1A](#DLM304457) or Part [2](#DLM304467) or both Parts.
 
-1977, No. 49, s. 36
+(2) If the complaint or part of it concerns an enactment, or an act or omission that is authorised or required by an enactment, the complaint or relevant part of it must be treated only as a complaint that the enactment is in breach of Part [1A](#DLM304457).
+
+(3) Despite every other provision of this section, if the complaint or part of it concerns a judgment or other order of a court, or an act or omission of a court affecting the conduct of any proceedings, the Commission must take no further action in relation to the complaint or relevant part of it.
+
+(4) If the complaint or part of it concerns an act or omission by a person or body referred to in section [3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), and neither subsection [(2)](#DLM304685) nor subsection [(3)](#DLM304685) applies, the complaint or relevant part of it—
+
+- (a) must be treated only as a complaint that there is a breach of Part [1A](#DLM304457), unless the act or omission complained of involves conduct that—
+  - (i) is unlawful under any of sections [22](#DLM304483), [23](#DLM304484), [61 to 63](#DLM304643), and [66](#DLM304658); or
+  - (ii) is unlawful under any of sections [65](#DLM304657) and [67 to 74](#DLM304660), but only to the extent that those sections relate to conduct that is unlawful under any provision referred to in subparagraph [(i)](#DLM304685):
+- (b) must be treated only as a complaint that there has been a breach of the relevant provision or provisions of Part [2](#DLM304467) if the act or omission complained of involves conduct that is unlawful under any of sections [22](#DLM304483), [23](#DLM304484), 61 to 63, and [66](#DLM304658).
+
+(5) If the complaint or relevant part of it concerns a breach of Part [2](#DLM304467), and none of subsections [(2) to (4)](#DLM304685) applies to the complaint or relevant part of it, the complaint or relevant part of it must be treated only as a complaint that there has been a breach of the relevant provision or provisions of Part [2](#DLM304467).
+
+(6) Nothing in this section prevents the Commission from involving any person that it considers appropriate in information gathering and the resolution of disputes.
+
+<details><summary>Amendment history</summary>
+
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304687"></a>
+
+#### 79A Choice of procedures
+
+(1) If the circumstances giving rise to a complaint under Part [2](#DLM304467) are such that an employee would also be entitled to pursue a personal grievance under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), the employee may take 1, but not both, of the following steps:
+
+- (a) the employee may make in relation to those circumstances a complaint under this Act:
+- (b) the employee may, if the grievance is not otherwise resolved, apply to the Employment Relations Authority for the resolution of the grievance under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+(2) To avoid doubt, a complaint referred to in subsection [(1)](#DLM304687) includes, but is not limited to, a complaint about sexual harassment or racial harassment.
+
+(3) For the purposes of subsection [(1)(a)](#DLM304687), an employee makes a complaint when proceedings about that complaint are commenced by the complainant or the Commission.
+
+(4) If an employee makes a complaint under subsection [(1)(a)](#DLM304687), the employee may not exercise or continue to exercise any rights relating to the subject matter of the complaint that the employee may have under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+(5) If an employee applies to the Employment Relations Authority for a resolution of the grievance under subsection [(1)(b)](#DLM304687), the employee may not exercise or continue to exercise any rights relating to the subject matter of the grievance that the employee may have under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 79A was inserted, as from 1 December 2004, by section [4](../2004/88-human-rights-amendment-act-2004.md#DLM316652) Human Rights Amendment Act 2004 (2004 No 88).
+
+</details>
 
 <a id="DLM304689"></a>
 
-#### 80 Compulsory conciliation
+#### 80 Taking action or further action in relation to complaint
 
-(1) The Complaints Division may call a conciliation conference of the parties to a complaint—
+(1) The Commission may only take action or further action under this Part in relation to a complaint if the complainant or person alleged to be aggrieved (if not the complainant) informs the Commission that he or she wishes to proceed with the complaint.
 
-- (a) By posting to each of them a notice requesting their attendance at a time and place specified; or
-- (b) By such other means as is agreed to by the parties concerned.
+(2) The Commission may decline to take action or further action under this Part in relation to a complaint if the complaint relates to a matter of which the complainant or the person alleged to be aggrieved (if not the complainant) has had knowledge for more than 12 months before the complaint is received by the Commission.
 
-(2) The objectives of the conciliation conference shall be—
+(3) The Commission may also decline to take action or further action under this Part in relation to a complaint if, in the Commission's opinion,—
 
-- (a) To identify the matters in issue between the parties; and
-- (b) To use its best endeavours to secure a settlement between the parties on the matters in issue.
+- (a) the subject matter of the complaint is trivial; or
+- (b) the complaint is frivolous or vexatious or is not made in good faith; or
+- (c) having regard to all the circumstances of the case, it is unnecessary to take further action in relation to the complaint; or
+- (d) there is in all the circumstances an adequate remedy or right of appeal, other than the right to petition Parliament or to make a complaint to the Ombudsman, that it would be reasonable for the complainant or the person alleged to be aggrieved (if not the complainant) to exercise.
 
-(3) Where a person fails to comply with a request under subsection (1) of this section to attend a conciliation conference, the Proceedings Commissioner may issue a summons requiring the person to attend a conference at a time and place to be specified in the summons.
+(4) If the Commission decides to take no action or no further action in relation to a complaint, it must inform the complainant or the person alleged to be aggrieved (if not the complainant) and the person against whom the complaint is made—
 
-(4) Subsections (1), (2), (3), and (5) of section 20 of the Summary Proceedings Act 1957 shall apply to a summons under this section as if it were a witness summons issued under that section.
+- (a) of that decision; and
+- (b) of the reasons for that decision; and
+- (c) of his or her right, under section [92B](#DLM304921), to bring proceedings before the Human Rights Review Tribunal.
+
+1977 No 49 s 35; 1981 No 127 s 3
+
+<details><summary>Amendment history</summary>
+
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304691"></a>
 
-#### 81 Settlement
+#### 81 Commission to inform parties of process
 
-(1) Where it appears from a complaint, or any written response made under section 78(1)(b)(ii) of this Act in relation to a complaint, that it may be possible to reach a settlement between any of the parties concerned, the Complaints Division may, without investigating the complaint or, as the case may be, investigating the complaint further, act as a conciliator in relation to the complaint and use its best endeavours to reach a settlement in relation to the complaint.
+(1) Before gathering information about a complaint, the Commission must comply with subsections [(2)](#DLM304691) and [(4)](#DLM304691).
 
-(2) Where the Complaints Division has investigated a complaint and is of the opinion that the complaint has substance, the Complaints Division shall act as a conciliator in relation to the complaint and use its best endeavours to reach a settlement in relation to the complaint.
+(2) The Commission must inform the following persons of the Commission's intention to gather information under section [82](#DLM304693), and provide them with general information about the matters stated in subsection [(3)](#DLM304691):
 
-(3) Where the Complaints Division has of its own motion investigated any act, omission, practice, requirement, or condition and is of the opinion that the matter ought to be proceeded with, the Complaints Division shall act as a conciliator, and use its best endeavours to reach a settlement, in relation to the investigation.
+- (a) the complainant (if any); and
+- (b) any person alleged to be aggrieved (if not the complainant); and
+- (c) the person against whom the complaint is made; and
+- (d) if the complaint alleges a breach of Part [1A](#DLM304457), or alleges a breach of Part [2](#DLM304467) by a person or body referred to in section [3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), the Attorney-General:
+- (e) any other person or body that the Commission considers relevant.
 
-(4) The Commission shall decide whether a complaint has substance or whether a matter ought to be proceeded with in any case where the Complaints Division asks the Commission to make the decision.
+(3) The matters referred to in subsection [(2)](#DLM304691) are—
 
-(5) For the purposes of subsections (1) to (3) of this section, “settlement”—
+- (a) rights and obligations under this Act; and
+- (b) processes that apply to complaints under this Act; and
+- (c) other services that may help the parties to a complaint secure a settlement of the matter.
 
-- (a) Means the agreement of the parties concerned on actions that settle the matter, which actions may include the payment of compensation or the tendering of an apology; and
-- (b) Includes a satisfactory assurance by the person to whom the complaint or investigation relates against the repetition of the conduct that was the subject-matter of the complaint or the investigation or against further conduct of a similar kind.
+(4) The Commission must also inform the person against whom the complaint was made and, if subsection [(2)(d)](#DLM304691) applies, the Attorney-General—
+
+- (a) of the details of the complaint (if any); and
+- (b) of the right of that person and, if subsection [(2)(d)](#DLM304691) applies, of the Attorney-General to submit to the Commission, within a reasonable time, information in response to the complaint.
+
+(5) A requirement under this section to inform a person is satisfied if all reasonable efforts have been made to inform the person.
+
+<details><summary>Amendment history</summary>
+
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304693"></a>
 
-#### 82 Functions of Proceedings Commissioner under this Part
+#### 82 Information gathering and disclosure by Commission
 
-(1) The functions of the Proceedings Commissioner under this Part of this Act include,—
+(1) When the Commission gathers information about a complaint under section [76(2)(b)](#DLM304679) for the purposes of section [76(2)(c)](#DLM304679) or [(d)](#DLM304679)—
 
-- (a) In relation to a complaint, deciding whether an application for an order under section 95 of this Act should be made and, if so, making the application:
-- (b) In relation to a complaint, deciding whether a summons should be issued under section 80 of this Act and, if so, issuing the summons:
-- (c) In relation to a complaint, deciding whether to institute proceedings against a party to a settlement reached on a previous occasion and, if so, instituting the proceedings:
-- (d) In relation to a complaint, or in relation to an investigation of the Complaints Division’s own motion, deciding whether an application for a declaration under section 97 of this Act should be made and, if so, making the application:
-- (e) In relation to a complaint, or in relation to an investigation of the Complaints Division’s own motion, deciding whether to institute proceedings against the person against whom the complaint was made or to whom the investigation related and, if so, instituting the proceedings.
+- (a) that process must be conducted in private:
+- (b) the Commission may hear or obtain information from any persons it thinks fit:
+- (c) except as provided in section [81(4)(b)](#DLM304691), no person is entitled as of right to be heard by the Commission.
 
-(2) A decision by the Proceedings Commissioner under subsection (1)(c) of this section may be made where it appears to the Commissioner that the complaint results from a failure by the party to observe the terms of a settlement reached on a previous occasion.
+(2) The Commission must make all reasonable efforts to give all parties concerned all relevant information gathered (if any) by it in relation to a complaint promptly after the information is gathered.
 
-(3) A decision by the Proceedings Commissioner under subsection (1)(e) of this section may be made where it appears to the Commissioner that a settlement has not been reached and that no action or further action by the Complaints Division is likely to facilitate a settlement.
+<details><summary>Amendment history</summary>
 
-(4) The Proceedings Commissioner shall not institute proceedings against a person referred to in subsection (1)(c) or subsection (1)(e) of this section unless the Commissioner has given that person an opportunity to be heard.
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
 
-### Proceedings
+</details>
 
 <a id="DLM304695"></a>
 
-#### 83 Civil proceedings
+#### 83 Settlement
 
-(1) Civil proceedings before the Complaints Review Tribunal shall lie at the suit of the Proceedings Commissioner against a person referred to in section 82(1)(c) or section 82(1)(e) of this Act for a breach of any of the provisions of Part II of this Act.
+(1) This section applies if at any time it appears to the Commission from a complaint (including one referred back to the Commission by the Director, under section [90(1)(b)](#DLM304910), or the Tribunal, under section [92D](#DLM304927)), or from information gathered in relation to the complaint (including any response made under section [81(4)(b)](#DLM304691)), that it may be possible to reach a settlement.
 
-(2) The Proceedings Commissioner may, under subsection (1) of this section, bring proceedings on behalf of a class of persons, and may seek on behalf of persons who belong to the class any of the remedies described in section 86 of this Act, where the Commissioner considers that the person referred to in section 82(1)(c) or section 82(1)(e) of this Act is carrying on a discriminatory practice which affects that class and which is in breach of Part II of this Act.
+(2) The Commission must use its best endeavours to assist the parties to secure a settlement.
 
-(3) Where proceedings are commenced by the Proceedings Commissioner under subsection (1) of this section, neither the complainant (if any) nor the aggrieved person (if not the complainant) shall be an original party to, or, unless the Tribunal otherwise orders, join or be joined in, any such proceedings.
+(3) In this section, **settlement**—
 
-(4) Notwithstanding subsection (1) of this section, the complainant (if any) or the aggrieved person (if not the complainant) may bring proceedings before the Complaints Review Tribunal if he or she wishes to do so, and—
+- (a) means the agreement of the parties concerned on actions that settle the matter, which may include the payment of compensation or the tendering of an apology; and
+- (b) includes a satisfactory assurance by the person to whom the complaint relates against the repetition of the conduct that was the subject matter of the complaint or against further conduct of a similar kind.
 
-- (a) The Complaints Division is of the opinion that the complaint does not have substance or that the matter ought not to be proceeded with; or
-- (b) In a case where the Proceedings Commissioner would be entitled to bring proceedings, the Proceedings Commissioner—
-  - (i) Agrees to the complainant, in the case of a complaint, or the aggrieved person, in the case of an investigation of the Complaints Division’s own motion, bringing proceedings; or
-  - (ii) Declines to take proceedings.
+<details><summary>Amendment history</summary>
 
-(5) Civil proceedings before the Complaints Review Tribunal shall lie at the suit of the person against whom a complaint was made or to whom an investigation related if—
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
 
-- (a) The Complaints Division is of the opinion that the complaint has substance or that the matter ought to be proceeded with; and
-- (b) Either—
-  - (i) The Proceedings Commissioner does not bring proceedings under subsection (1) of this section; or
-  - (ii) The complainant or, as the case may be, the aggrieved person, does not bring proceedings under subsection (4) of this section.
-
-1977, No. 49, s. 38(1)–(4); 1983, No. 56, s. 12(1), (2); 1993, No. 35, s. 3(4)
+</details>
 
 <a id="DLM304698"></a>
 
-#### 84 Right of Proceedings Commissioner to appear in civil proceedings
+#### 84 Reference of complaint to Director or from Director or Tribunal
 
-(1) The Proceedings Commissioner may appear and be heard, in person or by a barrister or solicitor,—
+(1) The complainant, aggrieved person, or party seeking to enforce a settlement may refer a complaint to the Director so that he or she may decide, under section [90(1)(a)](#DLM304910) or [(c)](#DLM304910), whether to represent that person in proceedings before the Human Rights Tribunal.
 
-- (a) In any proceedings before the Complaints Review Tribunal; and
-- (b) In any proceedings in—
-  - (i) A District Court; or
-  - (ii) The High Court; or
-  - (iii) The Court of Appeal,—
+(2) The Commission must promptly inform all parties concerned of every reference of a complaint back to the Commission, whether the reference back is one by the Director, under section [90(1)(b)](#DLM304910), or one by the Tribunal, under section [92D](#DLM304927).
 
-  in relation to any proceedings that are or have been before the Complaints Review Tribunal,—
+(3) A requirement under this section to inform a person is satisfied if all reasonable efforts have been made to inform the person.
 
-whether or not the Proceedings Commissioner is or was a party to the proceedings before the Complaints Review Tribunal.
+(4) If a complaint is referred back to the Commission by the Director, under section [90(1)(b)](#DLM304910), or by the Tribunal, under section [92D](#DLM304927), the Commission may, without limiting its other powers, require the parties to attend a dispute resolution meeting or other form of mediation designed to facilitate resolution of the complaint.
 
-(2) Where, pursuant to subsection (1) of this section, the Proceedings Commissioner appears in any proceedings of a kind described in that subsection, he or she shall, unless those proceedings are by way of appeal, have the right to adduce evidence and the right to cross-examine witnesses.
+<details><summary>Amendment history</summary>
 
-(3) Where, pursuant to subsection (1) of this section, the Proceedings Commissioner, not being a party to any proceedings before the Tribunal, appears in those proceedings or in any proceedings in any Court in relation to those proceedings, the Tribunal or the Court, as the case may be, may make such order as it thinks fit—
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
 
-- (a) As to the payment by any party to the proceedings before the Tribunal or the Court of the costs incurred by the Proceedings Commissioner in so doing; or
-- (b) As to the payment by the Proceedings Commissioner of any costs incurred by any of the parties to the proceedings before the Tribunal or the Court by reason of the appearance of the Proceedings Commissioner.
-
-(4) Costs ordered to be paid by the Proceedings Commissioner shall be paid by the Commission.
-
-(5) Nothing in this section limits or affects—
-
-- (a) Section 87 of this Act; or
-- (b) Any power of a Court to award costs in any proceedings to which the Proceedings Commissioner is a party.
-
-1977, No. 49, s. 38a; 1983, No. 56, s. 13; 1993, No. 35, s. 3(5)
+</details>
 
 <a id="DLM304900"></a>
 
-#### 85 Proof of exceptions
+#### 85 Confidentiality of information disclosed at dispute resolution meeting
 
-Where, by any provision of Part II of this Act, conduct is excepted from conduct that is unlawful under any provision of Part II of this Act, the onus of proving the exception in any proceedings under this Part of this Act lies upon the defendant.
+(1) Except with the consent of the parties or the relevant party, persons referred to in subsection [(2)](#DLM304900) must keep confidential—
 
-1977, No. 49, s. 39
+- (a) a statement, admission, or document created or made for the purposes of a dispute resolution meeting; and
+- (b) information that is disclosed orally for the purposes of, and in the course of, a dispute resolution meeting.
 
-### Remedies
+(2) Subsection [(1)](#DLM304900) applies to every person who—
+
+- (a) is a mediator for a dispute resolution meeting; or
+- (b) attends a dispute resolution meeting; or
+- (c) is a person employed or engaged by the Commission; or
+- (d) is a person who assists either a mediator at a dispute resolution meeting or a person who attends a dispute resolution meeting.
+
+<details><summary>Amendment history</summary>
+
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304902"></a>
 
-#### 86 Remedies
+#### 86 Evidence as to dispute resolution meeting
 
-(1) In any proceedings before the Complaints Review Tribunal brought by the Proceedings Commissioner or the complainant or, as the case may be, the aggrieved person, the plaintiff may seek such of the remedies described in subsection (2) of this section as he or she thinks fit.
+(1) No mediator at a dispute resolution meeting may give evidence in any proceedings, whether under this Act or any other Act, about—
 
-(2) If in any such proceedings the Tribunal is satisfied on the balance of probabilities that the defendant has committed a breach of any of the provisions of Part II of this Act, it may grant one or more of the following remedies:
+- (a) the meeting; or
+- (b) anything related to the meeting that comes to his or her knowledge for the purposes of, or in the course of, the meeting.
 
-- (a) A declaration that the defendant has committed a breach of this Act:
-- (b) An order restraining the defendant from continuing or repeating the breach, or from engaging in, or causing or permitting others to engage in, conduct of the same kind as that constituting the breach, or conduct of any similar kind specified in the order:
-- (c) Damages in accordance with section 88 of this Act:
-- (d) An order that the defendant perform any acts specified in the order with a view to redressing any loss or damage suffered by the complainant or, as the case may be, the aggrieved person as a result of the breach:
-- (e) A declaration that any contract entered into or performed in contravention of any of the provisions of Part II of this Act is an illegal contract:
-- (f) Relief in accordance with the Illegal Contracts Act 1970 in respect of any such contract to which the defendant and the complainant or, as the case may be, the aggrieved person are parties:
-- (g) Such other relief as the Tribunal thinks fit.
+(2) No evidence is admissible in any court, or before any person acting judicially, of any statement, admission, document, or information that, under section [85(1)](#DLM304900), is required to be kept confidential.
 
-(3) It shall not be a defence to proceedings under this section that the breach was unintentional or without negligence on the part of the defendant, but the Tribunal shall take the conduct of the defendant into account in deciding what, if any, remedy to grant.
+<details><summary>Amendment history</summary>
 
-(4) In any proceedings before the Complaints Review Tribunal brought at the suit of the person against whom a complaint was made or to whom an investigation related, that person may seek a declaration that he or she has not committed a breach of this Act.
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
 
-1977, No. 49, s. 38(5), (6), (8); 1983, No. 56, s. 12(3)
+</details>
 
 <a id="DLM304904"></a>
 
-#### 87 Costs
+#### 87 Certain information not to be made available
 
-(1) In any proceedings under section 83 of this Act, the Tribunal may make such award as to costs as it thinks fit, whether or not it grants any other remedy.
+Any statement, admission, document, or information disclosed or made to the mediator at a dispute resolution meeting for the purposes of the dispute resolution meeting must not be made available under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) by a person to whom section [85(1)](#DLM304900) applies, except with the consent of the parties or the relevant party.
 
-(2) Where the Proceedings Commissioner is a party, any costs awarded against the Commissioner shall be paid by the Commission and the Commission shall not be entitled to be indemnified by the complainant or, as the case may be, the aggrieved person.
+1977 No 49 s 38(7); 1983 No 56 s 12(4)
 
-1977, No. 49, s. 38(7); 1983, No. 56, s. 12(4)
+<details><summary>Amendment history</summary>
+
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304906"></a>
 
-#### 88 Damages
+#### 88 Limits on effect of section [80(1)](#DLM304689) or sections [85 to 87](#DLM304900)
 
-(1) In any proceedings under section 83(1) or section 83(4) of this Act, the Tribunal may award damages against the defendant for a breach of any of the provisions of Part II of this Act in respect of any one or more of the following:
+Nothing in section [80(1)](#DLM304689) or sections [85 to 87](#DLM304900)—
 
-- (a) Pecuniary loss suffered as a result of, and expenses reasonably incurred by the complainant or, as the case may be, the aggrieved person for the purpose of, the transaction or activity out of which the breach arose:
-- (b) Loss of any benefit, whether or not of a monetary kind, which the complainant or, as the case may be, the aggrieved person might reasonably have been expected to obtain but for the breach:
-- (c) Humiliation, loss of dignity, and injury to the feelings of the complainant or, as the case may be, the aggrieved person.
+- (a) prevents the discovery or affects the admissibility of any evidence (being evidence that is otherwise discoverable or admissible and that existed independently of the mediation process) just because the evidence was presented for the purposes of, or in the course of, a dispute resolution meeting; or
+- (b) prevents the gathering of information by the Commission for research or educational purposes so long as the parties and the specific matters in issue between them are not identifiable; or
+- (c) prevents the disclosure by any person employed or engaged by the Commission to any other person employed or engaged by the Commission of matters that need to be disclosed for the purposes of giving effect to this Act; or
+- (d) prevents the disclosure of information by any person, if that person has reasonable grounds to believe that disclosure is necessary to prevent, or minimise the danger of, injury to any person or damage to any property.
 
-(2) Subject to subsection (3) of this section, the Commission shall pay damages recovered by the Proceedings Commissioner under this section to the complainant or, as the case may be, the aggrieved person on whose behalf the proceedings were brought.
+<details><summary>Amendment history</summary>
 
-(3) If the complainant or, as the case may be, the aggrieved person is an unmarried minor, the Proceedings Commissioner may, in his or her discretion, pay the damages to the Public Trustee or to any person or trustee corporation acting as the manager of any property of that person.
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
 
-(4) If the complainant or, as the case may be, the aggrieved person is a mentally disordered person within the meaning of section 2 of the Mental Health (Compulsory Assessment and Treatment) Act 1992 whose property is not being managed under the Protection of Personal and Property Rights Act 1988, the Proceedings Commissioner may, in his or her discretion, pay the damages to the Public Trustee.
-
-(5) If the complainant or, as the case may be, the aggrieved person is a person whose property is being managed under the Protection of Personal and Property Rights Act 1988, the Proceedings Commissioner shall ascertain whether the terms of the property order cover management of money received as damages and,—
-
-- (a) If damages fall within the terms of the property order, the Proceedings Commissioner shall pay the damages to the person or trustee corporation acting as the property manager; or
-- (b) If damages do not fall within the terms of the property order, the Proceedings Commissioner may, in his or her discretion, pay the damages to the Public Trustee.
-
-(6) Where money is paid to the Public Trustee under subsection (3) or subsection (4) or subsection (5) of this section,—
-
-- (a) Section 12 of the Minors’ Contracts Act 1969 shall apply in the case of an unmarried minor; and
-- (b) Subsections (4) and (6) to (9) of section 66 of the Public Trust Office Act 1957 shall, with any necessary modifications, apply in the case of a person referred to in subsection (4) or subsection (5) of this section.
-
-1977, No. 49, s. 40; 1983, No. 56, s. 14(2)
+</details>
 
 <a id="DLM304908"></a>
 
-#### 89 Monetary limits on remedies that Tribunal may grant
+#### 89 Enforcement of terms of settlement agreed by parties
 
-(1) Civil proceedings under section 83 of this Act may be instituted before the Complaints Review Tribunal irrespective of the amount of damages claimed or the value of the property in respect of which any remedy is sought but, subject to sections 90 and 91 of this Act, the Tribunal shall not award any damages or grant any remedy in any such proceedings if the making of that award or the granting of that remedy would, by reason of the monetary limits contained in sections 29 to 34 of the District Courts Act 1947, be beyond the jurisdiction of a District Court.
+A settlement between parties to a complaint may be enforced by proceedings before the Tribunal brought under section [92B(4)](#DLM304921)—
 
-(2) For the purposes of subsection (1) of this section, where civil proceedings under section 83 of this Act are brought by the Proceedings Commissioner on behalf of more than one complainant or, as the case may be, more than one aggrieved person, those proceedings shall, for the purpose of applying any monetary Limit under that subsection, be treated as if each complainant or, as the case may be, each aggrieved person, on whose behalf those proceedings are brought, were the plaintiff in a separate action against the defendant.
+- (a) by the complainant (if any) or the aggrieved person (if not the complainant); or
+- (b) by the person against whom the complaint was made.
 
-1977, No. 49, s. 41; 1983, No. 56, s. 15; 1993, No. 35, s. 3(6)
+<details><summary>Amendment history</summary>
+
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304910"></a>
 
-#### 90 Granting of remedies by High Court on reference from Tribunal
+#### 90 Functions of Director of Human Rights Proceedings under this Part
 
-(1) Where the Tribunal is satisfied on the balance of probabilities that a defendant in proceedings under section 83 of this Act has committed a breach of Part II of this Act but that—
+(1) The Director's functions under this Part include, in relation to a complaint,—
 
-- (a) The granting of the appropriate remedy under section 86 of this Act would be outside the limits imposed by section 89 of this Act; or
-- (b) That the granting of a remedy in those proceedings would be better dealt with by the High Court,—
+- (a) deciding, in accordance with sections [91(1)](#DLM304914) and [92](#DLM304916), whether, and to what extent, to provide representation for a party who requests the Director to provide representation in proceedings before the Tribunal or in related proceedings seeking to enforce a settlement reached on a previous occasion (including a settlement secured at a dispute resolution meeting), and providing representation for the party accordingly:
+- (b) deciding, in accordance with section [91(2)](#DLM304914), whether to refer the complaint back to the Commission:
+- (c) deciding, in accordance with sections [91(3)](#DLM304914) and [92](#DLM304916), whether, and to what extent, to provide representation for a complainant, aggrieved person (if not the complainant), or group of persons who requests, or who request, the Director to provide representation in proceedings before the Tribunal or in related proceedings against the person against whom the complaint was made or the Attorney-General, and providing representation for the complainant, aggrieved person, or group of persons, accordingly.
 
-the Tribunal shall refer the granting of a remedy in those proceedings to the High Court.
+(2) The Director's functions under this Part include, in relation to a request from the Commission to provide representation in proceedings brought under section [92B](#DLM304921), section [92E](#DLM304929), or section [97](#DLM304993) or in proceedings in which the Commission is entitled to appear and be heard under section [92H](#DLM304936), deciding, in accordance with sections [91(3)](#DLM304914) and [92](#DLM304916), whether, and to what extent, to provide representation for the Commission in proceedings before the Tribunal or in related proceedings.
 
-(2) Where the granting of a remedy in any proceedings under section 83 of this Act is referred to the High Court under subsection (1) of this section, that Court shall decide, on the basis of the Tribunal’s finding that the defendant has committed a breach of Part II of this Act, whether one or more of the remedies set out in section 86 of this Act is to be granted.
+(3) In this section and sections [92](#DLM304916) and [92C](#DLM304925), **related proceedings**, in relation to proceedings before the Tribunal, means proceedings of any of the following descriptions:
 
-(3) Every decision of the High Court under subsection (2) of this section shall be remitted to the Tribunal for inclusion in its determination with regard to the proceedings and shall have effect as part of that determination notwithstanding the limits imposed by section 89 of this Act.
+- (a) an appeal to the High Court against a decision of the Tribunal:
+- (b) proceedings in the High Court arising out of—
+  - (i) the statement of a case under section [122](#DLM305441); or
+  - (ii) the removal of proceedings or a matter at issue in them under section [122A](#DLM305443):
+- (c) an appeal to the Court of Appeal against a decision of the High Court made in proceedings described in paragraph [(a)](#DLM304910) or paragraph [(b)](#DLM304910):
+- (d) an appeal to the Supreme Court against—
+  - (i) a decision of the High Court made in proceedings described in paragraph [(a)](#DLM304910) or paragraph [(b)](#DLM304910); or
+  - (ii) a decision of the Court of Appeal made in proceedings described in paragraph [(c)](#DLM304910).
 
-(4) A reference under subsection (1) of this section shall be effected by sending to the Registrar of the High Court nearest to which the proceedings were commenced a report on the proceedings, which report shall set out the Tribunal’s finding with regard to the breach of Part II of this Act, and shall include or be accompanied by a statement of the considerations to which the Tribunal has had regard in making the reference to the Court.
+<details><summary>Amendment history</summary>
 
-(5) The Court may direct the Tribunal to amplify any report made for the purposes of subsection (4) of this section.
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (3) was substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 
-(6) A copy of every report made for the purposes of subsection (4) of this section shall be given or sent forthwith to every party to the proceedings, and any such party shall be entitled to be heard and to tender in the High Court evidence concerning the remedy (if any) to be granted on the basis of the Tribunal’s finding that the defendant has committed a breach of Part II of this Act but no such party shall be entitled, on the reference under subsection (1) of this section, to challenge that finding.
-
-(7) Subject to this Act, the procedure in respect of any reference under subsection (1) of this section shall be in accordance with the rules of Court and, subject to any necessary modifications, shall be the same as that applying in respect of an appeal.
-
-(8) Nothing in this section shall limit the provisions of sections 123 to 125 of this Act or prevent the making of an appeal in accordance with section 123 of this Act in respect of any determination of the Tribunal in which a decision of the High Court is included pursuant to subsection (3) of this section.
-
-1977, No. 49, s. 42(1)–(6), (8), (9)
+</details>
 
 <a id="DLM304914"></a>
 
-#### 91 Abandonment to enable Tribunal to make award of damages
+#### 91 Requirements for Director's decisions under section [90](#DLM304910)
 
-Notwithstanding the provisions of sections 89 and 90 of this Act, where the Tribunal would have jurisdiction in any proceedings under section 83 of this Act to make an award of damages in accordance with section 88 of this Act if the amount of the award were within the limit for the time being fixed by section 29(1) of the District Courts Act 1947 (as applied by section 89 of this Act), the Tribunal may make such an award in any case where the plaintiff abandons the excess; and an award of damages in those proceedings in accordance with section 88 of this Act shall operate to discharge from liability in respect of the amount so abandoned any person against whom the proceedings are brought and the subsequent award made.
+(1) The Director may make a decision under section [90(1)(a)](#DLM304910) if it appears to him or her that a party has failed to observe the terms of a settlement reached on a previous occasion.
 
-1977, No. 49, s. 43
+(2) The Director may make a decision under section [90(1)(b)](#DLM304910) if—
+
+- (a) it appears to the Director that the complaint may yet be able to be resolved by the parties and the Commission (for example, by mediation); or
+- (b) it is unclear to the Director, from information available to him or her, in relation to the complaint, whether a party has failed to observe the terms of a settlement reached on a previous occasion.
+
+(3) The Director may make a decision under section [90(1)(c)](#DLM304910) or [(2)](#DLM304217) if it appears to him or her that a settlement has not been reached and that no action or further action by the Commission is likely to facilitate a settlement.
+
+<details><summary>Amendment history</summary>
+
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304916"></a>
 
-#### 92 Extension of jurisdiction by agreement between parties
+#### 92 Matters Director to have regard to in deciding whether to provide representation in proceedings before Tribunal or in related proceedings
 
-Notwithstanding the provisions of sections 89 and 90 of this Act, where the Tribunal, but for the provisions of section 89 of this Act, would have, in any proceedings under section 83 of this Act, jurisdiction to grant any one or more of the remedies specified in section 86 of this Act and the parties to the proceedings, by memorandum signed by them or their respective solicitors or agents, agree that the Tribunal shall have jurisdiction to grant any one or more of the remedies specified in section 86 of this Act irrespective of the provisions of section 89 of this Act, the Tribunal shall have jurisdiction to grant one or more of those remedies accordingly.
+(1) In deciding under section [90(1)(a)](#DLM304910) or [(c)](#DLM304910) or section [90(2)](#DLM304910) whether, and to what extent, to provide representation for a complainant, aggrieved person, group of persons, party to a settlement of a complaint, or the Commission, the Director—
 
-1977, No. 49, s. 44(1)
+- (a) must have regard to the matters stated in subsection [(2)](#DLM304916):
+- (b) may have regard to any other matter that the Director considers relevant.
+
+(2) The matters referred to in subsection [(1)(a)](#DLM304916) are—
+
+- (a) whether the complaint raises a significant question of law:
+- (b) whether resolution of the complaint would affect a large number of people (for example, because the proceedings would be brought by or affect a large group of persons):
+- (c) the level of harm involved in the matters that are the subject of the complaint:
+- (d) whether the proceedings in question are likely to be successful:
+- (e) whether the remedies available through proceedings of that kind are likely to suit the particular case:
+- (f) whether there is likely to be any conflict of interest in the provision by the Director of representation to any person described in subsection [(1)](#DLM304916):
+- (g) whether the provision of representation is an effective use of resources:
+- (h) whether or not it would be in the public interest to provide representation.
+
+<details><summary>Amendment history</summary>
+
+- Sections 75 to 92 were substituted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304918"></a>
+
+#### 92A Director to notify and report on decisions on representation
+
+(1) Promptly after making a decision under section [90(1)(a)](#DLM304910) or [(c)](#DLM304910), the Director must notify the complainant, aggrieved person, group of persons, or party seeking to enforce a settlement reached on a previous occasion—
+
+- (a) of the terms of the decision; and
+- (b) if the Director has decided not to provide representation for the complainant, aggrieved person, class of persons, or party seeking to enforce a settlement, of the reasons for the decision.
+
+(2) Promptly after making a decision under section [90(2)](#DLM304910), the Director must notify the Commission—
+
+- (a) of the terms of the decision; and
+- (b) of the reasons for the decision.
+
+(3) If the Director decides to provide representation to the Commission in proceedings in which the Commission is entitled to be heard under section [92H](#DLM304936), but subsequently concludes that there is, or may be, a conflict of interest in the provision, or continued provision, of legal representation by the Director to both the complainant and the Commission, the Director must—
+
+- (a) cease to provide representation to the Commission; and
+- (b) promptly advise the Commission of the Director's decision.
+
+(4) The Director must report to the Minister, at least once each year and without referring to identifiable individuals concerned, on the Director's decisions under section [90(1)(a)](#DLM304910) and [(c)](#DLM304910), and, as soon as practicable, the Minister must present a copy of the report to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Proceedings
+
+<a id="DLM304921"></a>
+
+#### 92B Civil proceedings arising from complaints
+
+(1) If a complaint referred to in section [76(2)(a)](#DLM304679) has been made, the complainant, the person aggrieved (if not the complainant), or the Commission may bring civil proceedings before the Human Rights Review Tribunal—
+
+- (a) for a breach of Part [1A](#DLM304457) (other than a breach of Part [1A](#DLM304457) that is an enactment, or an act or omission authorised or required by an enactment or otherwise by law), against the person or persons alleged to be responsible for the breach:
+- (b) for a breach of Part [1A](#DLM304457) that is an enactment, or an act or omission authorised or required by an enactment or otherwise by law, against the Attorney-General, or against a person or body referred to in section [3(b)](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791) alleged to be responsible for the breach:
+- (c) for a breach of Part [2](#DLM304467), against the person or persons alleged to be responsible for the breach.
+
+(2) If a complaint under section [76(2)(a)](#DLM304679) relates to a discriminatory practice alleged to be in breach of Part [1A](#DLM304457) or Part [2](#DLM304467) and to affect a class of persons, proceedings under subsection [(1)](#DLM304921) may be brought by the Commission on behalf of the class of persons affected.
+
+(3) A person against whom a complaint referred to in section [76(2)(a)](#DLM304679) has been made may bring civil proceedings before the Tribunal in relation to the complaint if no proceedings in relation to the complaint have been brought under subsection [(1)](#DLM304921) by, or on behalf of, the complainant or person aggrieved or a class of persons.
+
+(4) If parties to a complaint under section [76(2)(a)](#DLM304679) have reached a settlement of the complaint (whether through mediation or otherwise) but one of them is failing to observe a term of the settlement, another of them may bring proceedings before the Tribunal to enforce the settlement.
+
+(5) The rights given by subsections [(1)](#DLM304921), [(3)](#DLM304921), and [(4)](#DLM304921) are not limited or affected just because the Commission or a mediator at a dispute resolution meeting or the Director is taking any action in relation to the complaint concerned.
+
+(6) Despite subsection [(2)](#DLM304921), the Commission may bring proceedings under subsection [(1)](#DLM304921) only if—
+
+- (a) the complainant or person aggrieved (if not the complainant) has not brought proceedings; and
+- (b) the Commission has obtained the agreement of that person before bringing the proceedings; and
+- (c) it considers that bringing the proceedings will facilitate the performance of its functions stated in section [5(2)(a)](#DLM304276).
+
+(7) Despite subsections [(1) to (6)](#DLM304921), no proceedings may be brought under this section in respect of a complaint or relevant part of a complaint to which section [79(3)](#DLM304685) applies.
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304923"></a>
+
+#### 92BA Lodging of applications
+
+Proceedings before the Tribunal are to be commenced by the lodging of an application in the prescribed form.
+
+<details><summary>Amendment history</summary>
+
+- Section 92BA was inserted, as from 1 December 2004, by section [5](../2004/88-human-rights-amendment-act-2004.md#DLM316654) Human Rights Amendment Act 2004 (2004 No 88).
+
+</details>
+
+<a id="DLM304925"></a>
+
+#### 92C Representation in civil proceedings arising from complaints
+
+(1) A party to proceedings before the Tribunal or related proceedings may appear and be heard—
+
+- (a) in person, or by a barrister or solicitor provided by the person; or
+- (b) by a barrister or solicitor provided by the Director if, and to the extent that, the Director has decided, under section [90(1)(a)](#DLM304910) or [(c)](#DLM304910) or [(2)](#DLM304910), to provide representation for the party in the proceedings.
+
+(2) The Tribunal may, on an application for the purpose by any person, give directions as to the representation, in proceedings before it, of a plaintiff of a kind referred to in section [92N(1) to (3)](#DLM304951) or of any other party to the proceedings who may be able to bring, take part in, or defend the proceedings, only through a representative.
+
+(3) The Office of Human Rights Proceedings must pay all costs of representation provided—
+
+- (a) by the Director for a complainant, aggrieved person, group of persons, or party to a settlement of a complaint; and
+- (b) in accordance with a decision of the Director under section [90(1)(a)](#DLM304910) or [(c)](#DLM304910).
+
+(4) The Office of Human Rights Proceedings must pay any award of costs made against a person in proceedings for which representation is provided for that person by the Director.
+
+(5) Any award of costs made in favour of a person in proceedings for which representation is provided for that person by the Director must be paid to the Office of Human Rights Proceedings.
+
+(6) Nothing in this Act limits or affects the entitlement to legal aid (if any) of a party in respect of proceedings or intended proceedings (whether or not representation for the party in the proceedings may, or is to be, is being, or has been, provided in accordance with a decision of the Director under section [90(1)(a)](#DLM304910) or [(c)](#DLM304910)).
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304927"></a>
+
+#### 92D Tribunal may refer complaint back to Commission, or adjourn proceedings to seek resolution by settlement
+
+(1) When proceedings under section [92B](#DLM304921) are brought, the Tribunal—
+
+- (a) must (whether through a member or officer) first consider whether an attempt has been made to resolve the complaint (whether through mediation or otherwise); and
+- (b) must refer the complaint under section [76(2)(a)](#DLM304679) to which the proceedings relate back to the Commission unless the Tribunal is satisfied that attempts at resolution, or further attempts at resolution, of the complaint by the parties and the Commission—
+  - (i) will not contribute constructively to resolving the complaint; or
+  - (ii) will not, in the circumstances, be in the public interest; or
+  - (iii) will undermine the urgent or interim nature of the proceedings.
+
+(2) The Tribunal may, at any time before, during, or after the hearing of proceedings, refer a complaint under section [76(2)(a)](#DLM304679) back to the Commission if it appears to the Tribunal, from what is known to it about the complaint, that the complaint may yet be able to be resolved by the parties and the Commission (for example, by mediation).
+
+(3) The Tribunal may, instead of exercising the power conferred by subsection [(2)](#DLM304927), adjourn any proceedings relating to a complaint under section [76(2)(a)](#DLM304679) for a specified period if it appears to the Tribunal, from what is known about the complaint, that the complaint may yet be able to be resolved by the parties.
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304929"></a>
+
+#### 92E Civil proceedings arising from inquiry by Commission
+
+(1) If the Commission considers that an inquiry by it under section [5(2)(h)](#DLM304276) has disclosed or may have disclosed a breach of a kind referred to in any of paragraphs [(a) to (c)](#DLM304929), it may bring civil proceedings before the Tribunal,—
+
+- (a) for a breach of Part [1A](#DLM304457) (other than a breach of Part [1A](#DLM304457) that is an enactment, or an act or omission authorised or required by an enactment or otherwise by law), against the person or persons alleged to be responsible for the breach:
+- (b) for a breach of Part [1A](#DLM304457) that is an enactment, or an act or omission authorised or required by an enactment or otherwise by law, against the Attorney-General, or against a person or body referred to in section [3(b)](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791) alleged to be responsible for the breach:
+- (c) for a breach of Part [2](#DLM304467), against the person or persons alleged to be responsible for the breach.
+
+(2) The Commission may exercise the right in subsection [(1)](#DLM304929) only if it considers that the exercise of the right will facilitate the performance of its functions stated in section [5(2)(a)](#DLM304276).
+
+(3) This section does not limit section [6](#DLM304280) or section [92H](#DLM304936) or section [97](#DLM304993).
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304931"></a>
+
+#### 92F Proof of justified limits and exceptions
+
+(1) The onus of proving, in any proceedings under this Part, that an act or omission is, under section [5](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225501) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), a justified limit on the right to freedom from discrimination affirmed by section [19](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225519) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791) lies on the defendant.
+
+(2) The onus of proving, in any proceedings under this Part, that conduct is, under any provision of Part [2](#DLM304467), excepted from conduct that is unlawful under any provision of Part [2](#DLM304467) lies on the defendant.
+
+1977 No 49 s 39
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304933"></a>
+
+#### 92G Right of Attorney-General to appear in civil proceedings
+
+(1) The Attorney-General may appear and be heard, in person or by a barrister or solicitor,—
+
+- (a) in proceedings before the Human Rights Review Tribunal alleging a breach of Part [1A](#DLM304457), or alleging a breach of Part [2](#DLM304467) by a person or body referred to in section [3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791):
+- (b) in proceedings in any of the following courts in relation to proceedings of a kind referred to in paragraph [(a)](#DLM304933) that are or have been before the Human Rights Review Tribunal:
+  - (i) a District Court:
+  - (ii) the High Court:
+  - (iii) the Court of Appeal:
+  - (iv) the Supreme Court.
+
+(2) The right to appear and be heard given by subsection [(1)](#DLM304933) may be exercised whether or not the Attorney-General is or was a party to the proceedings before the Human Rights Review Tribunal.
+
+(3) If, under subsection [(1)](#DLM304933), the Attorney-General appears in any proceedings of a kind described in that subsection, he or she has, unless those proceedings are by way of appeal, the right to adduce evidence and the right to cross-examine witnesses.
+
+1977 No 49 s 38A; 1983 No 56 s 13; 1993 No 35 s 3(5)
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (1)(b)(iv) was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+
+</details>
+
+<a id="DLM304936"></a>
+
+#### 92H Right of Commission to appear in civil proceedings
+
+(1) The Commission may appear and be heard, in person or by a barrister or solicitor,—
+
+- (a) in proceedings before the Human Rights Review Tribunal; and
+- (b) in proceedings in any of the following courts in relation to proceedings that are or have been before the Human Rights Review Tribunal:
+  - (i) a District Court:
+  - (ii) the High Court:
+  - (iii) the Court of Appeal:
+  - (iv) the Supreme Court.
+
+(2) The right to appear and be heard given by subsection [(1)](#DLM304936) may be exercised—
+
+- (a) whether or not the Commission is or was a party to the proceedings before the Human Rights Review Tribunal; but
+- (b) only if the Commission considers that the exercise of the right will facilitate the performance of its functions stated in section [5(2)(a)](#DLM304276).
+
+(3) If, under subsection [(1)](#DLM304936), the Commission appears in any proceedings of a kind described in that subsection, it has, unless those proceedings are by way of appeal, the right to adduce evidence and the right to cross-examine witnesses.
+
+(4) This section is not limited by section [92B](#DLM304921) or section [92E](#DLM304929) or section [97](#DLM304993).
+
+1977 No 49 s 38A; 1983 No 56 s 13; 1993 No 35 s 3(5)
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (1)(b)(iv) was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+
+</details>
+
+### Remedies
+
+<a id="DLM304940"></a>
+
+#### 92I Remedies
+
+(1) This section is subject to sections [92J](#DLM304942) and [92K](#DLM304944) (which relate to the only remedy that may be granted by the Tribunal if it finds that an enactment is in breach of Part [1A](#DLM304457)).
+
+(2) In proceedings before the Human Rights Review Tribunal brought under section [92B(1)](#DLM304921) or [(4)](#DLM304921) or section [92E](#DLM304929), the plaintiff may seek any of the remedies described in subsection [(3)](#DLM304940) that the plaintiff thinks fit.
+
+(3) If, in proceedings referred to in subsection [(2)](#DLM304940), the Tribunal is satisfied on the balance of probabilities that the defendant has committed a breach of Part [1A](#DLM304457) or Part [2](#DLM304467) or the terms of a settlement of a complaint, the Tribunal may grant 1 or more of the following remedies:
+
+- (a) a declaration that the defendant has committed a breach of Part [1A](#DLM304457) or Part [2](#DLM304467) or the terms of a settlement of a complaint:
+- (b) an order restraining the defendant from continuing or repeating the breach, or from engaging in, or causing or permitting others to engage in, conduct of the same kind as that constituting the breach, or conduct of any similar kind specified in the order:
+- (c) damages in accordance with sections [92M to 92O](#DLM304948):
+- (d) an order that the defendant perform any acts specified in the order with a view to redressing any loss or damage suffered by the complainant or, as the case may be, the aggrieved person as a result of the breach:
+- (e) a declaration that any contract entered into or performed in contravention of any provision of Part [1A](#DLM304457) or Part [2](#DLM304467) is an illegal contract:
+- (f) an order that the defendant undertake any specified training or any other programme, or implement any specified policy or programme, in order to assist or enable the defendant to comply with the provisions of this Act:
+- (g) relief in accordance with the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) in respect of any such contract to which the defendant and the complainant or, as the case may be, the aggrieved person are parties:
+- (h) any other relief the Tribunal thinks fit.
+
+(4) It is no defence to proceedings referred to in subsection [(2)](#DLM304940) or subsection [(5)](#DLM304940) that the breach was unintentional or without negligence on the part of the party against whom the complaint was made, but, subject to section [92P](#DLM304962), the Tribunal must take the conduct of the parties into account in deciding what, if any, remedy to grant.
+
+(5) In proceedings before the Human Rights Review Tribunal brought, under section [92B(3)](#DLM304921), by the person against whom a complaint was made, that person may seek a declaration that he or she has not committed a breach of Part [1A](#DLM304457) or Part [2](#DLM304467).
+
+1977 No 49 s 38(5), (6), (8); 1983 No 56 s 12(3)
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304942"></a>
+
+#### 92J Remedy for enactments in breach of Part [1A](#DLM304457)
+
+(1) If, in proceedings before the Human Rights Review Tribunal, the Tribunal finds that an enactment is in breach of Part [1A](#DLM304457), the only remedy that the Tribunal may grant is the declaration referred to in subsection [(2)](#DLM304942).
+
+(2) The declaration that may be granted by the Tribunal, if subsection [(1)](#DLM304942) applies, is a declaration that the enactment that is the subject of the finding is inconsistent with the right to freedom from discrimination affirmed by section [19](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225519) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
+
+(3) The Tribunal may not grant a declaration under subsection [(2)](#DLM304942) unless that decision has the support of all or a majority of the members of the Tribunal.
+
+(4) Nothing in this section affects the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304944"></a>
+
+#### 92K Effect of declaration
+
+(1) A declaration under section [92J](#DLM304942) does not—
+
+- (a) affect the validity, application, or enforcement of the enactment in respect of which it is given; or
+- (b) prevent the continuation of the act, omission, policy, or activity that was the subject of the complaint.
+
+(2) If a declaration is made under section [92J](#DLM304942) and that declaration is not overturned on appeal or the time for lodging an appeal expires, the Minister for the time being responsible for the administration of the enactment must present to the House of Representatives—
+
+- (a) a report bringing the declaration to the attention of the House of Representatives; and
+- (b) a report containing advice on the Government's response to the declaration.
+
+(3) The Minister referred to in subsection [(2)](#DLM304944) must carry out the duties imposed on the Minister by that subsection within 120 days of the date of disposal of all appeals against the granting of the declaration or, if no appeal is lodged, the date when the time for lodging an appeal expires.
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304946"></a>
+
+#### 92L Costs
+
+(1) In any proceedings under section [92B](#DLM304921) or section [92E](#DLM304929) or section [97](#DLM304993), the Tribunal may make any award as to costs that it thinks fit, whether or not it grants any other remedy.
+
+(2) Without limiting the matters that the Tribunal may consider in determining whether to make an award of costs under this section, the Tribunal may take into account whether, and to what extent, any party to the proceedings—
+
+- (a) has participated in good faith in the process of information gathering by the Commission:
+- (b) has facilitated or obstructed that information-gathering process:
+- (c) has acted in a manner that facilitated the resolution of the issues that were the subject of the proceedings.
+
+1977 No 49 s 38(7); 1983 No 56 s 12(4)
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304948"></a>
+
+#### 92M Damages
+
+(1) In any proceedings under section [92B(1)](#DLM304921) or [(4)](#DLM304921) or section [92E](#DLM304929), the Tribunal may award damages against the defendant for a breach of Part [1A](#DLM304457) or Part [2](#DLM304467) or the terms of a settlement of a complaint in respect of any 1 or more of the following:
+
+- (a) pecuniary loss suffered as a result of, and expenses reasonably incurred by the complainant or, as the case may be, the aggrieved person for the purpose of, the transaction or activity out of which the breach arose:
+- (b) loss of any benefit, whether or not of a monetary kind, that the complainant or, as the case may be, the aggrieved person might reasonably have been expected to obtain but for the breach:
+- (c) humiliation, loss of dignity, and injury to the feelings of the complainant or, as the case may be, the aggrieved person.
+
+(2) This section applies subject to sections [92J](#DLM304942), [92N](#DLM304951), and [92O](#DLM304960) of this Act and to subpart [1](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351424) of Part 2 of the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820).
+
+1977 No 49 s 40(1)
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (2) was amended, as from 4 June 2005, by section [65](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351707) Prisoners’ and Victims’ Claims Act 2005 (2005 No 74) by inserting “of this Act and to subpart 1 of Part 2 of the Prisoners' and Victims' Claims Act 2005” after “92O”.
+
+</details>
+
+<a id="DLM304951"></a>
+
+#### 92N Directions as to payment of damages in certain cases
+
+(1) If the plaintiff is a minor who is not married or in a civil union, the Tribunal may, in its discretion, direct the defendant to pay damages awarded under section [92M](#DLM304948) to Public Trust or to a person or trustee corporation acting as the manager of any property of the plaintiff.
+
+(2) If the plaintiff is a mentally disordered person within the meaning of section [2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) whose property is not being managed under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), but who lacks, in the opinion of the Tribunal, the mental capacity to manage his or her own affairs in relation to his or her own property, the Tribunal may, in its discretion, direct the defendant to pay damages awarded under section [92M](#DLM304948) to Public Trust.
+
+(3) If the plaintiff is a person whose property is being managed under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), the Tribunal must ascertain whether the terms of the property order cover management of money received as damages and,—
+
+- (a) if damages fall within the terms of the property order, the Tribunal must direct the defendant to pay damages awarded under section [92M](#DLM304948) to the person or trustee corporation acting as the property manager; or
+- (b) if damages do not fall within the terms of the property order, the Tribunal may, in its discretion, direct the defendant to pay damages awarded under section [92M](#DLM304948) to Public Trust.
+
+(4) If money is paid to Public Trust under any of subsections [(1) to (3)](#DLM304951),—
+
+- (a) section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) applies in the case of a minor who is not married or in a civil union; and
+- (b) sections [108D](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127586), [108F](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127590), and [108G](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127592) of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) apply, with any necessary modifications, in the case of a person referred to in subsection [(2)](#DLM304951) or subsection [(3)(b)](#DLM304951) of this section; and
+- (c) section [108E](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127588) of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) applies, with any necessary modifications, in the case of a person referred to in subsection [(3)(a)](#DLM304951) of this section.
+
+1977 No 49 s 40; 1983 No 56 s 14(2)
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (1) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting “Public Trust” for “the Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsection (1) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting “a minor who is not married or in a civil union” for “an unmarried minor”.
+- Subsection (2) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting “Public Trust” for “the Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsection (3)(b) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting “Public Trust” for “the Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsection (4) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting “Public Trust” for “the Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsection (4)(a) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting “a minor who is not married or in a civil union” for “an unmarried minor”.
+- Subsection (4)(b) was substituted, and subsection (4)(c) was inserted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
+
+<a id="DLM304960"></a>
+
+#### 92O Tribunal may defer or modify remedies for breach of Part [1A](#DLM304457) or Part [2](#DLM304467) or terms of settlement
+
+(1) If, in any proceedings under this Part, the Tribunal determines that an act or omission is in breach of Part [1A](#DLM304457) or Part [2](#DLM304467) or the terms of a settlement of a complaint, it may, on the application of any party to the proceedings, take 1 or more of the actions stated in subsection [(2)](#DLM304960).
+
+(2) The actions are,—
+
+- (a) instead of, or as well as, awarding damages or granting any other remedy,—
+  - (i) to specify a period during which the defendant must remedy the breach; and
+  - (ii) to adjourn the proceedings to a specified date to enable further consideration of the remedies or further remedies (if any) to be granted:
+- (b) to refuse to grant any remedy that has retrospective effect:
+- (c) to refuse to grant any remedy in respect of an act or omission that occurred before the bringing of proceedings or the date of the determination of the Tribunal or any other date specified by the Tribunal:
+- (d) to provide that any remedy granted has effect only prospectively or only from a date specified by the Tribunal:
+- (e) to provide that the retrospective effect of any remedy is limited in a way specified by the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304962"></a>
+
+#### 92P Matters to be taken into account in exercising powers given by section [92O](#DLM304960)
+
+(1) In determining whether to take 1 or more of the actions referred to in section [92O](#DLM304960), the Tribunal must take account of the following matters:
+
+- (a) whether or not the defendant in the proceedings has acted in good faith:
+- (b) whether or not the interests of any person or body not represented in the proceedings would be adversely affected if 1 or more of the actions referred to in section [92O](#DLM304960) is, or is not, taken:
+- (c) whether or not the proceedings involve a significant issue that has not previously been considered by the Tribunal:
+- (d) the social and financial implications of granting any remedy sought by the plaintiff:
+- (e) the significance of the loss or harm suffered by any person as a result of the breach of Part [1A](#DLM304457) or Part [2](#DLM304467) or the terms of a settlement of a complaint:
+- (f) the public interest generally:
+- (g) any other matter that the Tribunal considers relevant.
+
+(2) If the Tribunal finds that an act or omission is in breach of Part [1A](#DLM304457) or that an act or omission by a person or body referred to in section [3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791) is in breach of Part [2](#DLM304467), in determining whether to take 1 or more of the actions referred to in section [92O](#DLM304960), the Tribunal must, in addition to the matters specified in subsection [(1)](#DLM304962), take account of—
+
+- (a) the requirements of fair public administration; and
+- (b) the obligation of the Government to balance competing demands for the expenditure of public money.
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Monetary limits on remedies tribunal may grant
+
+<a id="DLM304965"></a>
+
+#### 92Q Monetary limits on remedies Tribunal may grant
+
+(1) Proceedings under section [92B](#DLM304921) or section [92E](#DLM304929) may be brought before the Human Rights Review Tribunal irrespective of the amount of damages claimed or the value of the property in respect of which any remedy is sought.
+
+(2) However, except as provided in sections [92R to 92V](#DLM304968), the Tribunal must not award any damages or grant any remedy in any proceedings of that kind if the making of that award or the granting of that remedy would, because of the monetary limits contained in sections [29 to 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), be beyond the jurisdiction of a District Court.
+
+(3) For the purposes of subsection [(2)](#DLM304965), if civil proceedings under section [92B](#DLM304921) are brought on behalf of more than 1 complainant or, as the case may be, more than 1 aggrieved person, those proceedings must, for the purpose of applying any monetary limit under subsection [(2)](#DLM304965), be treated as if each complainant or, as the case may be, each aggrieved person on whose behalf those proceedings are brought, were the plaintiff in a separate action against the defendant.
+
+1977 No 49 s 41; 1983 No 56 s 15; 1993 No 5 s 3(6)
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Granting of remedies by high court on reference from tribunal
+
+<a id="DLM304968"></a>
+
+#### 92R Tribunal to refer granting of remedies to High Court
+
+The Human Rights Review Tribunal must refer the granting of a remedy in any proceedings under section [92B](#DLM304921) or section [92E](#DLM304929) to the High Court if the Tribunal is satisfied on the balance of probabilities that a defendant in the proceedings has committed a breach of Part [1A](#DLM304457) or Part [2](#DLM304467) or the terms of a settlement of a complaint, but that—
+
+- (a) the granting of the appropriate remedy under section [92I](#DLM304940) would be outside the limits imposed by section [92Q](#DLM304965); or
+- (b) that the granting of a remedy in those proceedings would be better dealt with by the High Court.
+
+1977 No 49 s 42(1)
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304970"></a>
+
+#### 92S Further provisions on reference to High Court
+
+(1) A reference under section [92R](#DLM304968) is made by sending, to the Registrar of the High Court nearest to where the proceedings were commenced, a report on the proceedings that—
+
+- (a) sets out the Tribunal's finding with regard to the breach of Part [1A](#DLM304457) or Part [2](#DLM304467) or the terms of a settlement of a complaint; and
+- (b) includes, or is accompanied by, a statement of the considerations to which the Tribunal has had regard in making the reference to that Court.
+
+(2) A copy of the report must be given or sent promptly to every party to the proceedings.
+
+(3) Except as provided in this Act, the procedure for a reference under section [92R](#DLM304968) is the same as the procedure prescribed by rules of court in respect of appeals, and those rules apply with all necessary modifications.
+
+1977 No 49 s 42(4)-(6), (8)
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304972"></a>
+
+#### 92T High Court decides remedies on reference from Tribunal
+
+(1) This section applies where the granting of a remedy in any proceedings under section [92B](#DLM304921) or section [92E](#DLM304929) is referred to the High Court under section [92R](#DLM304968).
+
+(2) The High Court may direct the Tribunal to amplify any report made under section [92S(1)](#DLM304970).
+
+(3) Every person who, under section [92S(2)](#DLM304970), is given or sent a copy of a report under section [92S(1)](#DLM304970) is entitled to be heard and to tender in the High Court evidence as to the remedy (if any) to be granted on the basis of the Tribunal's finding that the defendant has committed a breach of Part [1A](#DLM304457) or Part [2](#DLM304467) or the terms of a settlement of a complaint.
+
+(4) However, no person referred to in subsection [(3)](#DLM304972) may, on the reference under section [92R](#DLM304968), challenge the finding of the Tribunal referred to in subsection [(3)](#DLM304972).
+
+(5) The High Court must decide, on the basis of the Tribunal's finding that the defendant has committed a breach of Part [1A](#DLM304457) or Part [2](#DLM304467), whether 1 or more of the remedies set out in section [92I](#DLM304940) or the remedy set out in section [92J](#DLM304942) is to be granted.
+
+1977 No 49 s 42(2), (5), (6)
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304974"></a>
+
+#### 92U High Court's decision on remedies to be included in, and given effect to as part of, Tribunal's determination
+
+(1) Every decision of the High Court under section [92T(5)](#DLM304972)—
+
+- (a) must be remitted to the Tribunal for inclusion in its determination with regard to the proceedings; and
+- (b) has effect as part of that determination despite the limits imposed by section [92Q](#DLM304965).
+
+(2) Nothing in subsection [(1)](#DLM304974)—
+
+- (a) limits sections [123 to 125](#DLM305447); or
+- (b) prevents the making of an appeal in accordance with section [123](#DLM305447) in respect of a determination of the Tribunal in which a decision of the High Court is included in accordance with subsection [(1)(a)](#DLM304974).
+
+1977 No 49 s 42(3), (9)
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Abandonment or agreement to bring claim within tribunal's jurisdiction
+
+<a id="DLM304977"></a>
+
+#### 92V Abandonment to enable Tribunal to make award of damages
+
+(1) This section applies where the Tribunal would have jurisdiction in any proceedings under section [92B](#DLM304921) or section [92E](#DLM304929) to make an award of damages in accordance with section [92M](#DLM304948) if the amount of the award were within the limit for the time being fixed by section [29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (as applied by section [92Q(2)](#DLM304965)).
+
+(2) The Tribunal may make an award within that limit if the plaintiff abandons the excess.
+
+(3) An award of damages in those proceedings in accordance with section [92M](#DLM304948) operates to discharge from liability in respect of the amount abandoned in that way any person against whom the proceedings are brought and the subsequent award is made.
+
+(4) This section overrides sections [92Q to 92U](#DLM304965).
+
+1977 No 49 s 43
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM304979"></a>
+
+#### 92W Extension of jurisdiction by agreement between parties
+
+(1) If, in any proceedings under section [92B](#DLM304921) or section [92E](#DLM304929), only section [92Q](#DLM304965) prevents the Tribunal from granting any 1 or more of the remedies stated in section [92I](#DLM304940), and the parties to the proceedings, by memorandum signed by them or their respective solicitors or agents, agree that the Tribunal is to have jurisdiction to grant any 1 or more of those remedies irrespective of section [92Q](#DLM304965), the Tribunal has jurisdiction to grant 1 or more of those remedies accordingly.
+
+(2) This section overrides sections [92Q to 92U](#DLM304965).
+
+1977 No 49 s 44(1)
+
+<details><summary>Amendment history</summary>
+
+- Sections 92A to 92W were inserted, as from 1 January 2002, by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304981"></a>
 
-## Part IV Complaints Review Tribunal
+## Part 4 Human Rights Review Tribunal
+
+<details><summary>Amendment history</summary>
+
+- The heading “Human Rights Review Tribunal” was substituted, as from 1 January 2002, by section [10](../2001/96-human-rights-amendment-act-2001.md#DLM122148) Human Rights Amendment Act 2001 (2001 No 96) for the heading “Complaints Review Tribunal”.
+
+</details>
 
 <a id="DLM304983"></a>
 
-#### 93 Complaints Review Tribunal
+#### 93 Human Rights Review Tribunal
 
-The Tribunal constituted by section 45 of the Human Rights Commission Act 1977 and known as the Complaints Review Tribunal shall continue in being.
+The Tribunal constituted by section 45 of the Human Rights Commission Act 1977 and, immediately before 1 January 2002 (being the date of the commencement of the [Human Rights Amendment Act 2001](../2001/96-human-rights-amendment-act-2001.md#DLM121284)), known as the Complaints Review Tribunal shall continue in being, and, on and after 1 January 2002, is called the Human Rights Review Tribunal.
 
-1977, No. 49, s. 45; 1993, No. 35, s. 3(1)
+1977 No 49 s 45; 1993 No 35 s 3(1)
 
-### Functions and Powers of Tribunal
+<details><summary>Amendment history</summary>
+
+- The heading to section 93 was amended, as from 1 January 2002, by section [11(a)](../2001/96-human-rights-amendment-act-2001.md#DLM122150) Human Rights Amendment Act 2001 (2001 No 96) by substituting “Human Rights” for “Complaints”.
+- Section 93 was amended, as from 1 January 2002, by section [11(b)](../2001/96-human-rights-amendment-act-2001.md#DLM122150) Human Rights Amendment Act 2001 (2001 No 96) by inserting “, immediately before 1 January 2002 (being the date of the commencement of the Human Rights Amendment Act 2001),” after “and”.
+- Section 93 was amended, as from 1 January 2002, by section [11(c)](../2001/96-human-rights-amendment-act-2001.md#DLM122150) Human Rights Amendment Act 2001 (2001 No 96) by adding “, and, on and after 1 January 2002, is called the Human Rights Review Tribunal”.
+
+</details>
+
+### Functions and powers of Tribunal
 
 <a id="DLM304988"></a>
 
@@ -1523,10 +2751,16 @@ The Tribunal constituted by section 45 of the Human Rights Commission Act 1977 a
 
 The functions of the Tribunal shall be—
 
-- (a) To consider and adjudicate upon proceedings brought pursuant to sections 83, 95, and 97 of this Act:
+- (a) To consider and adjudicate upon proceedings brought pursuant to sections [92B](#DLM304921), [92E](#DLM304929), [95](#DLM304990), and [97](#DLM304993):
 - (b) To exercise and perform such other functions, powers, and duties as are conferred or imposed on it by or under this Act or any other enactment.
 
-1977, No. 49, s. 46; 1993, No. 35, s. 4(2)
+1977 No 49 s 46; 1993 No 35 s 4(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 94(a) was amended, as from 1 January 2002, by section [12](../2001/96-human-rights-amendment-act-2001.md#DLM122151) Human Rights Amendment Act 2001 (2001 No 96) by substituting “sections 92B, 92E, 95, and 97” for “sections 83, 95, and 97 of this Act”.
+
+</details>
 
 <a id="DLM304990"></a>
 
@@ -1534,33 +2768,48 @@ The functions of the Tribunal shall be—
 
 (1) In respect of any matter in which the Tribunal has jurisdiction under this Act to make any final determination, the Chairperson of the Tribunal shall have power to make an interim order if he or she is satisfied that it is necessary in the interests of justice to make the order to preserve the position of the parties pending a final determination of the proceedings.
 
-(2) An application for an interim order may be made by the Proceedings Commissioner or, in a case to which section 83(4) of this Act applies, by the complainant or, as the case may be, the aggrieved person.
+(2) An application for an interim order may be made,—
+
+- (a) in the case of proceedings under section [92B(1)](#DLM304921), [92B(2)](#DLM304921), [92B(3)](#DLM304921), or [92B(4)](#DLM304921), by the person or body bringing the proceedings; and
+- (b) in the case of proceedings under section [92E](#DLM304929), by the Commission.
 
 (3) A copy of the application shall be served on the defendant who shall be entitled to be heard before a decision on the application is made.
 
-1977, No. 49, s. 46a; 1993, No. 35, s. 4(1)
+1977 No 49 s 46A; 1993 No 35 s 4(1)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was substituted, as from 1 January 2002, by section [13](../2001/96-human-rights-amendment-act-2001.md#DLM122152) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM304992"></a>
 
 #### 96 Review of interim orders
 
-Where an interim order has been made, the defendant may, with the leave of the Tribunal and instead of appealing against the order, apply to the High Court to vary or rescind the order unless that order was made with the defendant’s consent.
+Where an interim order has been made, the defendant may, with the leave of the Tribunal and instead of appealing against the order, apply to the High Court to vary or rescind the order unless that order was made with the defendant's consent.
 
-1977, No. 49, s. 46b; 1993, No. 35, s. 4(1)
+1977 No 49 s 46B; 1993 No 35 s 4(1)
 
 <a id="DLM304993"></a>
 
 #### 97 Power in respect of exception for genuine occupational qualification or genuine justification
 
-In respect of any matter in which the Tribunal has jurisdiction under this Act to make any final determination, the Tribunal may at any time, on the application of—
+(1) The Tribunal may exercise the power referred to in subsection [(2)](#DLM304993), but only—
 
-- (a) The Proceedings Commissioner; or
-- (b) The person against whom the complaint has been made; or
-- (c) The person to whom the investigation relates; or
-- (d) The Proceedings Commissioner and the person against whom the complaint has been made; or
-- (e) The Proceedings Commissioner and the person to whom the investigation relates,—
+- (a) in respect of a matter in which it has jurisdiction under this Act to make a final determination; and
+- (b) on an application by the Commission, a person or persons against whom a complaint under section [76(2)(a)](#DLM304679) has been made, or a person who is the subject of an inquiry under section [5(2)(h)](#DLM304276).
 
-declare that any act, omission, practice, requirement, or condition that would otherwise be unlawful under any provision of Part II of this Act is not unlawful because it constitutes a genuine occupational qualification, in respect of sections 22 to 41, or a genuine justification, in respect of sections 42 to 60 of this Act.
+(2) The power is to declare that an act, omission, practice, requirement, or condition that would otherwise be unlawful under Part [2](#DLM304467) is not unlawful because it constitutes either or both—
+
+- (a) a genuine occupational qualification, in respect of sections [22 to 41](#DLM304483):
+- (b) a genuine justification, in respect of sections [42](#DLM304615) to [60](#DLM304641).
+
+<details><summary>Amendment history</summary>
+
+- Section 97 was substituted, as from 1 January 2002, by section [14](../2001/96-human-rights-amendment-act-2001.md#DLM122153) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 ### Constitution of Tribunal
 
@@ -1571,11 +2820,11 @@ declare that any act, omission, practice, requirement, or condition that would o
 The Tribunal shall consist of—
 
 - (a) A Chairperson; and
-- (b) Two other persons appointed by the Chairperson for the purposes of each hearing from a panel maintained by the Minister under section 101 of this Act.
+- (b) Two other persons appointed by the Chairperson for the purposes of each hearing from a panel maintained by the Minister under section [101](#DLM305402) of this Act.
 
-1977, No. 49, s. 47; 1993, No. 35, s. 5(1)
+1977 No 49 s 47; 1993 No 35 s 5(1)
 
-<a id="LMS40673"></a>
+<a id="DLM304997"></a>
 
 #### 99 Chairpersons of Tribunal
 
@@ -1583,52 +2832,90 @@ The Tribunal shall consist of—
 
 (2) Where the Governor-General on the recommendation of the Minister considers it necessary, the Governor-General may appoint 2 persons to the office of Chairperson of the Tribunal.
 
-(3) Where there are 2 Chairpersons of the Tribunal, each Chairperson shall exercise principally those parts of the Tribunal’s jurisdiction that are specified from time to time in his or her warrant of appointment but nothing shall prevent each Chairperson from exercising any other part of the Tribunal’s jurisdiction.
+(3) Where there are 2 Chairpersons of the Tribunal, each Chairperson shall exercise principally those parts of the Tribunal's jurisdiction that are specified from time to time in his or her warrant of appointment but nothing shall prevent each Chairperson from exercising any other part of the Tribunal's jurisdiction.
 
-(4) Where a second Chairperson of the Tribunal is appointed, a new warrant of appointment may be issued to the existing Chairperson specifying the parts of the Tribunal’s jurisdiction that the existing Chairperson is principally to exercise.
+(4) Where a second Chairperson of the Tribunal is appointed, a new warrant of appointment may be issued to the existing Chairperson specifying the parts of the Tribunal's jurisdiction that the existing Chairperson is principally to exercise.
 
 (5) In this Part of this Act, a reference to “the Chairperson” or “the Chairperson of the Tribunal” shall be read as a reference to either Chairperson where there are 2 Chairpersons of the Tribunal.
 
-1977, No. 49, s. 47a; 1993, No. 35, s. 5(1)
+1977 No 49 s 47A; 1993 No 35 s 5(1)
+
+<a id="DLM304998"></a>
+
+#### 99A Criteria and requirement for appointment of Chairpersons
+
+(1) In recommending a person for appointment as a Chairperson of the Tribunal, the Minister must have regard not only to the matters stated in section [101(2)](#DLM305402) but also to the person's—
+
+- (a) experience in dispute resolution:
+- (b) experience as a Chairperson and in other leadership roles:
+- (c) ability to perform the functions of a Chairperson of the Tribunal.
+
+(2) Every person appointed as a Chairperson of the Tribunal must be a barrister or solicitor of the High Court of not less than 5 years' practice.
+
+<details><summary>Amendment history</summary>
+
+- Section 99A was inserted, as from 1 January 2002, by section [15](../2001/96-human-rights-amendment-act-2001.md#DLM122155) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM305400"></a>
 
 #### 100 Appointment and term of office
 
-(1) Every person appointed as a Chairperson of the Tribunal shall be a barrister or solicitor of the High Court of not less than 7 years’ practice, whether or not the barrister or solicitor holds or has held judicial office.
+(1) *\[Repealed\]*
 
-(2) Except as otherwise provided in section 103 of this Act, every person appointed as a Chairperson of the Tribunal shall hold office for such term, not exceeding 5 years, as the Governor-General on the recommendation of the Minister shall specify in the instrument appointing that Chairperson.
+(2) Except as otherwise provided in section [103](#DLM305405) of this Act, every person appointed as a Chairperson of the Tribunal shall hold office for such term, not exceeding 5 years, as the Governor-General on the recommendation of the Minister shall specify in the instrument appointing that Chairperson.
 
 (3) Any person appointed as a Chairperson may hold that office concurrently with any other office held by him or her and may from time to time be reappointed.
 
-(4) Where the term for which a Chairperson has been appointed expires, that Chairperson, unless sooner vacating or removed from office under section 103 of this Act, shall continue to hold office, by virtue of the appointment for the term that has expired, until—
+(4) Where the term for which a Chairperson has been appointed expires, that Chairperson, unless sooner vacating or removed from office under section [103](#DLM305405) of this Act, shall continue to hold office, by virtue of the appointment for the term that has expired, until—
 
 - (a) That Chairperson is reappointed; or
 - (b) A successor to that Chairperson is appointed; or
 - (c) That Chairperson is informed in writing by the Minister that that Chairperson is not to be reappointed and that a successor to that Chairperson is not to be appointed.
 
-1977, No. 49, s. 47b; 1993, No. 35, s. 5(1)
+1977 No 49 s 47B; 1993 No 35 s 5(1)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was repealed, as from 1 January 2002, by section [16](../2001/96-human-rights-amendment-act-2001.md#DLM122157) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM305402"></a>
 
 #### 101 Panel
 
-(1) The Minister shall maintain a panel of not more than 20 persons who may be appointed pursuant to section 98 of this Act.
+(1) The Minister shall maintain a panel of not more than 20 persons who may be appointed pursuant to section [98](#DLM304996) of this Act.
 
-(2) In considering the suitability of any person for inclusion on the panel, the Minister shall have regard not only to his or her personal attributes but also to his or her knowledge of and experience in the different aspects of matters likely to come before the Tribunal.
+(2) In considering the suitability of persons for inclusion on the Panel, the Minister must have regard to the need for persons included on the Panel to have between them knowledge of, or experience in,—
+
+- (a) different aspects of matters likely to come before the Tribunal:
+- (b) New Zealand law, or the law of another country, or international law, on human rights:
+- (c) public administration, or the law relating to public administration:
+- (d) current economic, employment, or social issues:
+- (e) cultural issues and the needs and aspirations (including life experiences) of different communities of interest and population groups in New Zealand society.
+
+(2A) At least 3 members of the panel must be barristers or solicitors of the High Court of not less than 5 years' practice.
 
 (3) The name of a person shall be removed from the panel if—
 
-- (a) The person dies or is, under the Insolvency Act 1967, adjudged bankrupt; or
+- (a) The person dies or is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt; or
 - (b) The Minister directs that the name of the person be removed from the panel for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Minister; or
-- (c) A period of 5 years has elapsed since the date on which the Minister last approved the entry of the person’s name; or
+- (c) A period of 5 years has elapsed since the date on which the Minister last approved the entry of the person's name; or
 - (d) The person requests by writing addressed to the Minister that his or her name be removed.
 
-(4) Where subsection (3)(c) or subsection (3)(d) of this section applies, the name of the person shall not be removed from the panel until any hearings in respect of which that person was appointed to the Tribunal have concluded.
+(4) Where subsection [(3)(c)](#DLM305402) or subsection [(3)(d)](#DLM305402) of this section applies, the name of the person shall not be removed from the panel until any hearings in respect of which that person was appointed to the Tribunal have concluded.
 
-1977, No. 49, s. 47c; 1993, No. 35, s. 5(1)
+1977 No 49 s 47C; 1993 No 35 s 5(1)
 
-<a id="LMS40675"></a>
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was substituted and subsection (2A) was inserted, as from 1 January 2002, by section [17](../2001/96-human-rights-amendment-act-2001.md#DLM122158) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305404"></a>
 
 #### 102 Deputy Chairperson
 
@@ -1640,7 +2927,7 @@ The Tribunal shall consist of—
 
 (4) No appointment of a Deputy Chairperson, and no act done by a Deputy Chairperson as such, and no act done by the Tribunal while he or she is acting as such, shall in any proceedings be questioned on the ground that the occasion for the appointment had not arisen or had ceased.
 
-1977, No. 49, s. 48; 1993, No. 35, s. 5(1)
+1977 No 49 s 48; 1993 No 35 s 5(1)
 
 <a id="DLM305405"></a>
 
@@ -1648,11 +2935,11 @@ The Tribunal shall consist of—
 
 (1) A Chairperson and any Deputy Chairperson of the Tribunal may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
 
-(2) A Chairperson and any Deputy Chairperson of the Tribunal shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 1967, adjudged bankrupt.
+(2) A Chairperson and any Deputy Chairperson of the Tribunal shall be deemed to have vacated his or her office if he or she dies or is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt.
 
 (3) A Chairperson and any Deputy Chairperson of the Tribunal may at any time be removed from office by the Governor-General for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
-1977, No. 49, s. 49; 1993, No. 35, s. 5(1)
+1977 No 49 s 49; 1993 No 35 s 5(1)
 
 ### Procedure of Tribunal
 
@@ -1670,35 +2957,57 @@ The Tribunal shall consist of—
 
 (5) Subject to the provisions of this Act and of any regulations made under this Act, the Tribunal may regulate its procedure in such manner as the Tribunal thinks fit and may prescribe or approve forms for the purposes of this Act.
 
-1977, No. 49, s. 50; 1993, No. 35, s. 5(2)
+1977 No 49 s 50; 1993 No 35 s 5(2)
 
 <a id="DLM305408"></a>
 
 #### 105 Substantial merits
 
-The Tribunal shall act according to equity, good conscience, and the substantial merits of the case, without regard to technicalities.
+(1) The Tribunal must act according to the substantial merits of the case, without regard to technicalities.
 
-1977, No. 49, s. 51
+(2) In exercising its powers and functions, the Tribunal must act—
+
+- (a) in accordance with the principles of natural justice; and
+- (b) in a manner that is fair and reasonable; and
+- (c) according to equity and good conscience.
+
+<details><summary>Amendment history</summary>
+
+- Section 105 was substituted, as from 1 January 2002, by section [18](../2001/96-human-rights-amendment-act-2001.md#DLM122159) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM305410"></a>
 
 #### 106 Evidence in proceedings before Tribunal
 
-(1) The Tribunal may receive as evidence any statement, document, information, or matter that may in its opinion assist it to deal effectively with the matters before it, whether or not it would be admissible in a Court of law.
+(1) The Tribunal may—
+
+- (a) call for evidence and information from the parties or any other person:
+- (b) request or require the parties or any other person to attend the proceedings to give evidence:
+- (c) fully examine any witness:
+- (d) receive as evidence any statement, document, information, or matter that may, in its opinion, assist to deal effectively with the matter before it, whether or not it would be admissible in a court of law.
 
 (2) The Tribunal may take evidence on oath, and for that purpose any member or officer of the Tribunal may administer an oath.
 
 (3) The Tribunal may permit a person appearing as a witness before it to give evidence by tendering a written statement and, if the Tribunal thinks fit, verifying it by oath.
 
-(4) Subject to subsections (1) to (3) of this section, the Evidence Act 1908 shall apply to the Tribunal in the same manner as if the Tribunal were a Court within the meaning of that Act.
+(4) Subject to subsections [(1) to (3)](#DLM305410) of this section, the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) shall apply to the Tribunal in the same manner as if the Tribunal were a Court within the meaning of that Act.
 
-1977, No. 49, s. 52
+1977 No 49 s 52
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 1 January 2002, by section [19](../2001/96-human-rights-amendment-act-2001.md#DLM122161) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (4) was amended, as from 1 August 2007, by section [216](../2006/69-evidence-act-2006.md#DLM394552) Evidence Act 2006 (2006 No 69) by substituting “Evidence Act 2006” for “Evidence Act 1908”. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+
+</details>
 
 <a id="DLM305413"></a>
 
 #### 107 Sittings to be held in public except in special circumstances
 
-(1) Except as provided by subsections (2) and (3) of this section, every hearing of the Tribunal shall be held in public.
+(1) Except as provided by subsections [(2)](#DLM305413) and [(3)](#DLM305413) of this section, every hearing of the Tribunal shall be held in public.
 
 (2) The Tribunal may deliberate in private as to its decision in any matter or as to any question arising in the course of any proceedings before it.
 
@@ -1708,9 +3017,9 @@ The Tribunal shall act according to equity, good conscience, and the substantial
 - (b) Make an order prohibiting the publication of any report or account of the evidence or other proceedings in any proceedings before it (whether heard in public or in private) either as to the whole or any portion thereof:
 - (c) Make an order prohibiting the publication of the whole or part of any books or documents produced at any hearing of the Tribunal.
 
-(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who acts in contravention of any order made by the Tribunal under subsection (3)(b) or subsection (3)(c) of this section.
+(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who acts in contravention of any order made by the Tribunal under subsection [(3)(b)](#DLM305413) or subsection [(3)(c)](#DLM305413) of this section.
 
-1977, No. 49, s. 54
+1977 No 49 s 54
 
 <a id="DLM305414"></a>
 
@@ -1718,15 +3027,50 @@ The Tribunal shall act according to equity, good conscience, and the substantial
 
 (1) Any person who is a party to the proceedings before the Tribunal, and any person who satisfies the Tribunal that he or she has an interest in the proceedings greater than the public generally, may appear and may call evidence on any matter that should be taken into account in determining the proceedings.
 
-(2) Where any person who is not a party to the proceedings before the Tribunal wishes to appear, that person shall give notice to the Tribunal and to every party not less than 10 days before the commencement of the hearing.
+(2) If any person who is not a party to the proceedings before the Tribunal wishes to appear, the person must give notice to the Tribunal and to every party before appearing.
 
 (3) A person who has a right to appear or is allowed to appear before the Tribunal may appear in person or be represented by his or her counsel or agent.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was substituted, as from 1 January 2002, by section [20](../2001/96-human-rights-amendment-act-2001.md#DLM122162) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305416"></a>
+
+#### 108A Tribunal to give notice of proceedings
+
+The Tribunal must notify the Attorney-General promptly of the bringing of proceedings before the Tribunal alleging a breach of Part [1A](#DLM304457), or alleging a breach of Part [2](#DLM304467) by a person or body referred to in section [3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), if the Attorney-General is not a party to the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Sections 108A and 108B were inserted, as from 1 January 2002, by section [21](../2001/96-human-rights-amendment-act-2001.md#DLM122163) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305418"></a>
+
+#### 108B Submissions in relation to remedies
+
+(1) Before the Tribunal grants any remedy under Part [3](#DLM304674), it must give the parties to the proceedings and, if the remedy under consideration is a declaration under section [92J](#DLM304942), the Attorney-General, an opportunity to make submissions on—
+
+- (a) the implications of granting that remedy; and
+- (b) the appropriateness of that remedy.
+
+(2) Subsection [(1)](#DLM305418) does not limit any provision in Part [3](#DLM304674) or section [108](#DLM305414).
+
+<details><summary>Amendment history</summary>
+
+- Sections 108A and 108B were inserted, as from 1 January 2002, by section [21](../2001/96-human-rights-amendment-act-2001.md#DLM122163) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM305420"></a>
 
 #### 109 Witness summons
 
-(1) The Tribunal may of its own motion, or on the application of any party to the proceedings, issue a witness summons to any person requiring that person to attend before the Tribunal to give evidence at the hearing of the proceedings.
+(1) The Tribunal may, if it considers it necessary, of its own motion, or on the application of any party to the proceedings, issue a witness summons to any person requiring that person to attend before the Tribunal to give evidence at the hearing of the proceedings.
 
 (2) The witness summons shall state—
 
@@ -1738,6 +3082,12 @@ The Tribunal shall act according to equity, good conscience, and the substantial
 
 (3) The power to issue a witness summons may be exercised by the Tribunal or a Chairperson, or by any officer of the Tribunal purporting to act by the direction or with the authority of the Tribunal or a Chairperson.
 
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 January 2002, by section [22](../2001/96-human-rights-amendment-act-2001.md#DLM122166) Human Rights Amendment Act 2001 (2001 No 96) by inserting “, if it considers it necessary,” after “The Tribunal may”.
+
+</details>
+
 <a id="DLM305422"></a>
 
 #### 110 Service of summons
@@ -1745,24 +3095,24 @@ The Tribunal shall act according to equity, good conscience, and the substantial
 (1) A witness summons may be served—
 
 - (a) By delivering it personally to the person summoned; or
-- (b) By posting it by registered letter addressed to the person summoned at that person’s usual place of residence.
+- (b) By posting it by registered letter addressed to the person summoned at that person's usual place of residence.
 
 (2) The summons shall,—
 
-- (a) Where it is served under subsection (1)(a) of this section, be served at least 24 hours before the attendance of the witness is required; or
-- (b) Where it is served under subsection (1)(b) of this section, be served at least 10 days before the date on which the attendance of the witness is required.
+- (a) Where it is served under subsection [(1)(a)](#DLM305422) of this section, be served at least 24 hours before the attendance of the witness is required; or
+- (b) Where it is served under subsection [(1)(b)](#DLM305422) of this section, be served at least 10 days before the date on which the attendance of the witness is required.
 
-(3) If the summons is posted by registered letter, it shall be deemed for the purposes of subsection (2)(b) of this section to have been served at the time when the letter would be delivered in the ordinary course of post.
+(3) If the summons is posted by registered letter, it shall be deemed for the purposes of subsection [(2)(b)](#DLM305422) of this section to have been served at the time when the letter would be delivered in the ordinary course of post.
 
 <a id="DLM305423"></a>
 
-#### 111 Witnesses’ allowances
+#### 111 Witnesses' allowances
 
-(1) Every witness attending before the Tribunal to give evidence pursuant to a summons shall be entitled to be paid witnesses’ fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the Summary Proceedings Act 1957, and those regulations shall apply accordingly.
+(1) Every witness attending before the Tribunal to give evidence pursuant to a summons shall be entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations shall apply accordingly.
 
-(2) On each occasion on which the Tribunal issues a summons under section 109(1) of this Act, the Tribunal, or the person exercising the power of the Tribunal under subsection (3) of that section, shall fix an amount which, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, shall be paid or tendered to the witness.
+(2) On each occasion on which the Tribunal issues a summons under section [109(1)](#DLM305420) of this Act, the Tribunal, or the person exercising the power of the Tribunal under subsection [(3)](#DLM305420) of that section, shall fix an amount which, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, shall be paid or tendered to the witness.
 
-(3) The amount fixed under subsection (2) of this section shall be the estimated amount of the allowances and travelling expenses to which, in the opinion of the Tribunal or person, the witness will be entitled according to the prescribed scales if the witness attends at the time and place specified in the summons.
+(3) The amount fixed under subsection [(2)](#DLM305423) of this section shall be the estimated amount of the allowances and travelling expenses to which, in the opinion of the Tribunal or person, the witness will be entitled according to the prescribed scales if the witness attends at the time and place specified in the summons.
 
 (4) Where a party to the proceedings has requested the issue of the witness summons, the fees, allowances, and travelling expenses payable to the witness shall be paid by that party.
 
@@ -1787,9 +3137,9 @@ Witnesses and counsel appearing before the Tribunal shall have the same privileg
 - (b) Refuses to be sworn or to give evidence, or, having been sworn, refuses to answer any question that the person is lawfully required by the Tribunal or any member of it to answer concerning the proceedings; or
 - (c) Fails to produce any such paper, document, record, or thing.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable on summary conviction to a fine not exceeding $1,500.
+(2) Every person who commits an offence against subsection [(1)](#DLM305425) of this section is liable on summary conviction to a fine not exceeding $1,500.
 
-(3) No person summoned to attend before a Tribunal shall be convicted of an offence against subsection (1) of this section unless there was tendered or paid to that person travelling expenses in accordance with section 111 of this Act.
+(3) No person summoned to attend before a Tribunal shall be convicted of an offence against subsection [(1)](#DLM305425) of this section unless there was tendered or paid to that person travelling expenses in accordance with section [111](#DLM305423) of this Act.
 
 <a id="DLM305426"></a>
 
@@ -1803,23 +3153,45 @@ Witnesses and counsel appearing before the Tribunal shall have the same privileg
 
 any officer of the Tribunal, with or without the assistance of any member of the Police or other person, may, in accordance with any order given by a member of the Tribunal, take the person into custody and detain him or her for a period expiring not later than 1 hour following the rising of the Tribunal, and the Chairperson may, if he or she thinks fit, by warrant under his or her hand, commit the person to prison for any period not exceeding 10 days or impose a fine not exceeding $1,500.
 
-(2) A warrant under subsection (1) of this section may be filed in any District Court and shall then be enforceable as an order made by that Court.
+(2) A warrant under subsection [(1)](#DLM305426) of this section may be filed in any District Court and shall then be enforceable as an order made by that Court.
 
-<a id="LMS40680"></a>
+<a id="DLM305427"></a>
 
-#### 115 Tribunal may dismiss trivial, etc., proceedings
+#### 115 Tribunal may dismiss trivial, etc, proceedings
 
-The Tribunal may at any time dismiss any proceedings brought under section 83 of this Act if it is satisfied that they are trivial, frivolous, or vexatious or are not brought in good faith.
+The Tribunal may at any time dismiss any proceedings brought under section [92B](#DLM304921) or section [92E](#DLM304929) of this Act if it is satisfied that they are trivial, frivolous, or vexatious or are not brought in good faith.
 
-1977, No. 49, s. 55
+1977 No 49 s 55
+
+<details><summary>Amendment history</summary>
+
+- Section 115 was amended, as from 1 January 2002, by section [23](../2001/96-human-rights-amendment-act-2001.md#DLM122167) Human Rights Amendment Act 2001 (2001 No 96) by substituting “section 92B or section 92E” for “section 83”.
+
+</details>
 
 <a id="DLM305429"></a>
 
 #### 116 Reasons to be given
 
-Every decision of the Tribunal to grant one or more of the remedies described in section 86 of this Act or to dismiss any proceedings brought under that section shall be in writing and shall show the Tribunal’s reasons for the decision.
+(1) This section applies to the following decisions of the Tribunal:
 
-1977, No. 49, s. 56
+- (a) a decision to grant 1 or more of the remedies described in section [92I](#DLM304940) or the remedy described in section [92J](#DLM304942) or an order under section [95](#DLM304990):
+- (b) a decision to make a declaration under section [97](#DLM304993):
+- (c) a decision to dismiss proceedings brought under section [92B](#DLM304921) or section [92E](#DLM304929) or section [95](#DLM304990) or section [97](#DLM304993).
+
+(2) Every decision to which this section applies must be in writing and must show the Tribunal's reasons for the decision, including—
+
+- (a) relevant findings of fact; and
+- (b) explanations and findings on relevant issues of law; and
+- (c) conclusions on matters or issues it considers require determination in order to dispose of the matter.
+
+(3) The Tribunal must notify the parties, the Attorney-General, and the Human Rights Commission of every decision of the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 116 was substituted, as from 1 January 2002, by section [24](../2001/96-human-rights-amendment-act-2001.md#DLM122168) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM305431"></a>
 
@@ -1827,7 +3199,7 @@ Every decision of the Tribunal to grant one or more of the remedies described in
 
 The Tribunal shall have a seal, which shall be judicially noticed in all Courts and for all purposes.
 
-1977, No. 49, s. 57
+1977 No 49 s 57
 
 <a id="DLM305432"></a>
 
@@ -1835,37 +3207,61 @@ The Tribunal shall have a seal, which shall be judicially noticed in all Courts 
 
 No member of the Tribunal shall be personally liable for any act done or omitted to be done by the Tribunal or any member thereof in good faith in pursuance or intended pursuance of the functions, duties, powers, or authorities of the Tribunal.
 
-1977, No. 49, s. 58
+1977 No 49 s 58
 
 <a id="DLM305433"></a>
 
-#### 119 Remuneration and travelling allowances
+#### 119 Fees of members of Tribunal
 
-(1) The Tribunal is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+(1) A member of the Tribunal is entitled—
 
-(2) There shall be paid to the members of the Tribunal, out of money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+- (a) to receive remuneration not within paragraph [(b)](#DLM305433) for services as a member at a rate and of a kind determined by the Minister in accordance with the fees framework; and
+- (b) in accordance with the fees framework, to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a member.
 
-1977, No. 49, s. 59
+(2) For the purposes of subsection [(1)](#DLM305433), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 119 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM305436"></a>
 
 #### 120 Services for Tribunal
 
-(1) The Department of Justice shall furnish such secretarial, recording, and clerical services as may be necessary to enable the Tribunal to discharge its functions.
+(1) The Department for Courts shall furnish such secretarial, recording, and clerical services as may be necessary to enable the Tribunal to discharge its functions.
 
-(2) The cost of any services provided by the Department of Justice pursuant to this section shall be paid from public money appropriated by Parliament for the purpose.
+(2) The cost of any services provided by the Department for Courts pursuant to this section shall be paid from public money appropriated by Parliament for the purpose.
 
-1977, No. 49, s. 60
+1977 No 49 s 60
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (2) were amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting “Department for Courts” for “Department of Justice”.
+
+</details>
 
 <a id="DLM305438"></a>
 
 #### 121 Enforcement
 
-(1) An order for the award of costs made by the Tribunal under section 84(3) or section 87 of this Act and an order for the award of damages made by the Tribunal under section 88 of this Act may, upon registration of a certified copy in a District Court, be enforced in all respects as if it were an order of that Court.
+(1) The following orders made by the Tribunal may, on registration of a certified copy in the District Court, be enforced in all respects as if they were an order of that Court:
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who contravenes or refuses to comply with any other order of the Tribunal made under section 86 of this Act.
+- (a) an order for the award of costs under section [92L](#DLM304946); and
+- (b) an order for the award of damages under section [92M](#DLM304948); and
+- (c) an interim order under section [95](#DLM304990).
 
-1977, No. 49, s. 61
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who contravenes or refuses to comply with any other order of the Tribunal made under section [92I](#DLM304940) or an interim order of the Tribunal made under section [95](#DLM304990).
+
+1977 No 49 s 61
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 1 January 2002, by section [25(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122170) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (2) was amended, as from 1 January 2002, by section [25(2)](../2001/96-human-rights-amendment-act-2001.md#DLM122170) Human Rights Amendment Act 2001 (2001 No 96) by substituting “section 92I or an interim order of the Tribunal made under section 95” for “section 86 of this Act”.
+
+</details>
 
 <a id="DLM305441"></a>
 
@@ -1873,7 +3269,12 @@ No member of the Tribunal shall be personally liable for any act done or omitted
 
 (1) The Tribunal may, at any time, before or during the hearing or before delivering its decision, on the application of any party to the proceedings or of its own motion, state a case for the opinion of the High Court on any question of law arising in any proceedings before the Tribunal.
 
-(2) The Tribunal shall give notice to the parties to the proceedings of the Tribunal’s intention to state a case under this section, specifying the registry of the High Court in which the case is to be filed.
+(1A) If, in any proceedings before the Tribunal, the validity of any regulation is questioned, the Tribunal must, unless it considers that there is no arguable case in support of the contention that the regulation is invalid, either—
+
+- (a) state a case for the opinion of the High Court on the relevant question or questions of law; or
+- (b) if the leave of the High Court is obtained, order, under section [122A(1)](#DLM305443), that the proceedings before it or the relevant matter or matters at issue be removed to the High Court for determination.
+
+(2) The Tribunal shall give notice to the parties to the proceedings of the Tribunal's intention to state a case under this section, specifying the registry of the High Court in which the case is to be filed.
 
 (3) Except where the Tribunal intends to state the case of its own motion, the question shall be in the form of a special case drawn up by the parties to the proceedings, and, if the parties do not agree, to be settled by the Tribunal.
 
@@ -1881,34 +3282,104 @@ No member of the Tribunal shall be personally liable for any act done or omitted
 
 (5) The High Court shall hear and determine any question submitted to it under this section, and shall remit the case with its opinion to the Tribunal.
 
-1977, No. 49, s. 62
+1977 No 49 s 62
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1A) was inserted, as from 1 January 2002, by section [26](../2001/96-human-rights-amendment-act-2001.md#DLM122171) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305443"></a>
+
+#### 122A Removal to High Court of proceedings or issue
+
+(1) The Tribunal may, with the leave of the High Court, order that proceedings before it under this Act, or a matter at issue in them, be removed to the High Court for determination.
+
+(2) The Tribunal may make an order under this section, with the leave of the High Court, before or during the hearing, and either on the application of a party to the proceedings or on its own initiative, but only if—
+
+- (a) an important question of law is likely to arise in the proceedings or matter other than incidentally; or
+- (b) the validity of any regulation is questioned in proceedings before the Tribunal (whether on the ground that it authorises or requires unjustifiable discrimination in circumstances where the statutory provision purportedly empowering the making of the regulation does not authorise the making of a regulation authorising or requiring unjustified discrimination, or otherwise); or
+- (c) the nature and the urgency of the proceedings or matter mean that it is in the public interest that they or it be removed immediately to the High Court; or
+- (d) the High Court already has before it other proceedings, or other matters, that are between the same parties and involve issues that are the same as, or similar or related to, those raised by the proceedings or matter; or
+- (e) the Tribunal is of the opinion that, in all the circumstances, the High Court should determine the proceedings or matter.
+
+(3) Despite subsection [(2)](#DLM305443), if the validity of any regulation is questioned in proceedings before the Tribunal and the leave of the High Court is obtained for the making of an order under this section, the Tribunal must make an order under this section.
+
+(4) If the Tribunal declines to remove proceedings, or a matter at issue in them, to the High Court (whether as a result of the refusal of the High Court to grant leave or otherwise), the party applying for the removal may seek the special leave of the High Court for an order of the High Court that the proceedings or matter be removed to the High Court and, in determining whether to grant an order of that kind, the High Court must apply the criteria stated in subsection [(2)(a) to (d)](#DLM305443).
+
+(5) An order for removal to the High Court under this section may be made subject to any conditions the Tribunal or the High Court, as the case may be, thinks fit.
+
+(6) Nothing in this section limits section [122](#DLM305441).
+
+<details><summary>Amendment history</summary>
+
+- Sections 122A and 122B were inserted, as from 1 January 2002, by section [27](../2001/96-human-rights-amendment-act-2001.md#DLM122172) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305445"></a>
+
+#### 122B Proceedings or issue removed to High Court
+
+(1) If the Tribunal, acting under section [122A](#DLM305443), orders the removal of proceedings, or a matter at issue in them, to the High Court, unless section [122A(2)(b)](#DLM305443) applies the High Court may, if it considers that the proceedings or matter ought instead to be determined by the Tribunal, order that the Tribunal determine the matter.
+
+(2) If the Tribunal, under section [122A](#DLM305443), orders that proceedings, or a matter at issue in them, be removed to the High Court, and the High Court makes no order under subsection [(1)](#DLM305445),—
+
+- (a) the High Court must determine the proceedings or matter and may exercise any power that the Tribunal could have exercised in, or in relation to, the proceedings or matter; and
+- (b) a party to the proceedings may, under section [124](#DLM305451), appeal to the Court of Appeal against the determination of the High Court on a question of law arising in the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Sections 122A and 122B were inserted, as from 1 January 2002, by section [27](../2001/96-human-rights-amendment-act-2001.md#DLM122172) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM305447"></a>
 
 #### 123 Appeals to High Court
 
-(1) Where any party is dissatisfied with any interim order made by the Chairperson under section 95 of this Act, that party may appeal to the High Court against the whole or part of that order.
+(1) Where any party is dissatisfied with any interim order made by the Chairperson under section [95](#DLM304990) of this Act, that party may appeal to the High Court against the whole or part of that order.
 
-(2) Where any party to any proceedings under section 83 of this Act is dissatisfied with any decision of the Tribunal dismissing those proceedings or granting one or more of the remedies described in section 86 of this Act or constituting a final determination of the Tribunal in those proceedings, that party may appeal to the High Court against the whole or any part of that decision.
+(2) A party to a proceeding under section [92B](#DLM304921) or section [92E](#DLM304929) may appeal to the High Court against all or any part of a decision of the Tribunal—
 
-(3) Where any party is dissatisfied with any decision of the Tribunal making a declaration under section 97 of this Act, that party may appeal to the High Court against the whole or any part of that decision.
+- (a) dismissing the proceeding; or
+- (b) granting one or more of the remedies described in section [92I](#DLM304940); or
+- (c) granting the remedy described in section [92J](#DLM304942); or
+- (d) refusing to grant the remedy described in section [92J](#DLM304942); or
+- (e) constituting a final determination of the Tribunal in the proceeding.
+
+(2A) For the purposes of subsection [(2)(d)](#DLM305447), the Tribunal does not in a proceeding refuse to grant the remedy described in section [92J](#DLM304942) unless—
+
+- (a) a party to the proceeding expressly applies to the Tribunal for the remedy in relation to a particular enactment; and
+- (b) the Tribunal does not grant the remedy in relation to that enactment.
+
+(3) Where any party is dissatisfied with any decision of the Tribunal making a declaration under section [97](#DLM304993) of this Act, that party may appeal to the High Court against the whole or any part of that decision.
 
 (4) Every appeal under this section shall be made by giving notice of appeal within 30 days after the date of the giving by the Tribunal in writing of the decision to which the appeal relates.
 
-(5) In determining any appeal under this section the High Court shall have the powers conferred on the Tribunal by sections 105 and 106 of this Act, and those sections shall apply accordingly with such modifications as are necessary.
+(5) In determining any appeal under this section the High Court shall have the powers conferred on the Tribunal by sections [105](#DLM305408) and [106](#DLM305410) of this Act, and those sections shall apply accordingly with such modifications as are necessary.
 
 (6) In its determination of any appeal, the Court may—
 
 - (a) Confirm, modify, or reverse the order or decision appealed against, or any part of that order or decision:
 - (b) Exercise any of the powers that could have been exercised by the Tribunal in the proceedings to which the appeal relates.
 
-(7) Notwithstanding anything in subsection (6) of this section, the Court may in any case, instead of determining any appeal, refer to the Tribunal, in accordance with the rules of Court, for further consideration by the Tribunal, the whole or any part of the matter to which the appeal relates.
+(7) Notwithstanding anything in subsection [(6)](#DLM305447) of this section, the Court may in any case, instead of determining any appeal, refer to the Tribunal, in accordance with the rules of Court, for further consideration by the Tribunal, the whole or any part of the matter to which the appeal relates.
 
 (8) Subject to the provisions of this Act, the procedure in respect of any such appeal shall be in accordance with the rules of Court.
 
 (9) Notice of appeal shall not operate as a stay of proceedings in respect of the decision to which the appeal relates unless the Tribunal or the High Court so orders.
 
-1977, No. 49, s. 63
+1977 No 49 s 63
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was substituted, as from 1 January 2002, by section [28](../2001/96-human-rights-amendment-act-2001.md#DLM122175) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (2) was substituted, as from 1 January 2004, by section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Subsection (2A) was inserted, as from 1 January 2004, by section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+
+</details>
 
 <a id="DLM305451"></a>
 
@@ -1924,19 +3395,25 @@ Provided that, if the High Court refuses to grant leave to appeal to the Court o
 
 (4) On any appeal to the Court of Appeal under this section, the Court of Appeal shall have the same power to adjudicate on the proceedings as the High Court had.
 
-(5) The decision of the Court of Appeal on any appeal under this section shall be final; and the same judgment shall be entered in the High Court, and the same execution and other consequences and proceedings shall follow thereon, as if the decision of the Court of Appeal had been given in the High Court.
+(5) The same judgment must be entered in the High Court, and the same execution and other consequences and proceedings must follow on it, as if the decision of the Court of Appeal on an appeal under this section had been given in the High Court.
 
 (6) The decision of the Court of Appeal on any application to that Court for leave to appeal shall be final.
 
-1977, No. 49, s. 64
+1977 No 49 s 64
+
+<details><summary>Amendment history</summary>
+
+- Subsection (5) was substituted, as from 1 January 2004, by section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+
+</details>
 
 <a id="DLM305453"></a>
 
 #### 125 Costs of appeal
 
-The High Court shall have power to make such order as to the whole or any part of the costs of an appeal under section 123 of this Act as may seem just but every order for costs shall follow the outcome of the appeal unless the Court otherwise orders.
+The High Court shall have power to make such order as to the whole or any part of the costs of an appeal under section [123](#DLM305447) of this Act as may seem just but every order for costs shall follow the outcome of the appeal unless the Court otherwise orders.
 
-1977, No. 49, s. 65
+1977 No 49 s 65
 
 <a id="DLM305454"></a>
 
@@ -1944,10 +3421,10 @@ The High Court shall have power to make such order as to the whole or any part o
 
 (1) For the purpose of the exercise by the High Court of its jurisdiction and powers—
 
-- (a) Under section 90 of this Act; or
-- (b) Under sections 123 to 125 of this Act in respect of any appeal under section 123(2) or section 123(3) of this Act in which a question of fact is involved,—
+- (a) Under section [92T](#DLM304972); or
+- (b) Under section [123](#DLM305447) in respect of any appeal under section [123(2)](#DLM305447) or section [123(3)](#DLM305447) of this Act in which a question of fact is involved,—
 
-there shall be 2 additional members of the Court who shall be persons appointed by a Judge of the Court for the purposes of the hearing or appeal from the panel maintained by the Minister under section 101 of this Act.
+there shall be 2 additional members of the Court who shall be persons appointed by a Judge of the Court for the purposes of the hearing or appeal from the panel maintained by the Minister under section [101](#DLM305402) of this Act.
 
 (2) Before entering upon the exercise of the duties of their office, the additional members shall take an oath before a Judge of the High Court that they will faithfully and impartially perform the duties of their office.
 
@@ -1955,44 +3432,102 @@ there shall be 2 additional members of the Court who shall be persons appointed 
 
 (4) The decision of a majority (including the Judge, or, where more than one Judge sits, including a majority of the Judges) of the members present at a sitting of the Court shall be the decision of the Court. If the members present are equally divided in opinion, the decision of the Judge, or of a majority of the Judges, shall be the decision of the Court.
 
-(5) If any question before the Court cannot be decided in accordance with subsection (4) of this section, the question shall be referred to the Court of Appeal for decision in accordance with the practice and procedure of that Court, which for the purpose shall have all the powers of the Court under this Act. The decision of the Court of Appeal in any proceedings under this subsection shall be final and shall take effect and be entered as if it were a decision of the Court under this Act.
+(5) If any question before the Court cannot be decided in accordance with subsection [(4)](#DLM305454) of this section, the question shall be referred to the Court of Appeal for decision in accordance with the practice and procedure of that Court, which for the purpose shall have all the powers of the Court under this Act. The decision of the Court of Appeal in any proceedings under this subsection shall be final and shall take effect and be entered as if it were a decision of the Court under this Act.
 
-(6) There shall be paid to the additional members, out of money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the Court were a statutory Board within the meaning of that Act.
+(6) An additional member is entitled—
 
-1977, No. 49, s. 66; 1991, No. 60, s. 3(4)
+- (a) to receive remuneration not within paragraph [(b)](#DLM305454) for services as a member at a rate and of a kind determined by the Minister in accordance with the fees framework; and
+- (b) in accordance with the fees framework, to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a member.
+
+(7) For the purposes of subsection [(6)](#DLM305454), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+
+1977 No 49 s 66; [1991 No 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) s [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was amended, as from 1 January 2002, by section [29(a)](../2001/96-human-rights-amendment-act-2001.md#DLM122176) Human Rights Amendment Act 2001 (2001 No 96) by substituting “section 92T” for “section 90 of this Act”.
+- Subsection (1)(b) was amended, as from 1 January 2002, by section [29(b)](../2001/96-human-rights-amendment-act-2001.md#DLM122176) Human Rights Amendment Act 2001 (2001 No 96) by substituting “section 123” for “sections 123 to 125 of this Act”.
+- Subsection (6) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (7) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM305460"></a>
 
-## Part V Powers in Relation to Investigations
+## Part 5 Powers in relation to inquiries
+
+<details><summary>Amendment history</summary>
+
+- The heading to Part 5 was amended, as from 1 January 2002, by section [30](../2001/96-human-rights-amendment-act-2001.md#DLM122178) Human Rights Amendment Act 2001 (2001 No 96) by substituting “**inquiries**” for “**investigations**”.
+
+</details>
+
+<a id="DLM305462"></a>
+
+#### 126A Evidence order
+
+(1) Any District Court Judge who is satisfied, on an application made by the Commission in accordance with subsection [(3)](#DLM305462), that any person can provide information, documents, or things, or give evidence, that will or may be relevant to a specified inquiry, may make an order—
+
+- (a) requiring that person to produce to the Commission any information, or documents, or things specified in the order; or
+- (b) requiring that person to give evidence to the Commission about matters that, in the opinion of the District Court Judge, are relevant to the inquiry.
+
+(2) If an order is made under subsection [(1)(a)](#DLM305462), the District Court Judge may, as a condition of the order, require the Commission to reimburse the person who is the subject of the order for the actual and reasonable expenses incurred by that person in complying with the order or in producing any specified class of information, documents, or things.
+
+(3) An application by the Commission for an order under subsection [(1)](#DLM305462) must be in writing and must—
+
+- (a) set out the reasons why the order is sought; and
+- (b) if an order is sought under subsection [(1)(a)](#DLM305462), set out the information, documents, or things in respect of which the order is sought; and
+- (c) explain why the information, documents, things, or evidence in question will or may be relevant to the inquiry.
+
+(4) In this section, **specified inquiry** means an inquiry by the Commission under section [5(2)(h)](#DLM304276) into the contravention or possible contravention by any person of New Zealand law relating to human rights.
+
+<details><summary>Amendment history</summary>
+
+- Section 126A was inserted, as from 1 January 2002, by section [31](../2001/96-human-rights-amendment-act-2001.md#DLM122179) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM305465"></a>
 
 #### 127 Evidence
 
-(1) A Commissioner who is a member of the Complaints Division may from to time, by notice in writing, require any person who in his or her opinion is able to give any information relevant to an investigation being conducted by the Commissioner to furnish such information, and to produce any such documents or things in the possession or under the control of that person, as in the opinion of the Commissioner are relevant to the subject-matter of the investigation.
+(1) The Commission may, by notice in writing, require any person who is the subject of an order under section [126A(1)(a)](#DLM305462) to provide any information, and to produce any documents or things in the possession of or under the control of that person, that are specified in the order.
 
-(2) A Commissioner who is a member of the Complaints Division may summon before him or her and examine on oath any person who in the Commissioner’s opinion is able to give any information relating to the matter under investigation, and may for that purpose administer an oath to any person so summoned.
+(2) The Commission may summon before it, and examine on oath, any person who is subject to an order under section [126A(1)(b)](#DLM305462), in accordance with the terms of the order, and a Commissioner may for that purpose administer an oath to the person summoned.
 
-(3) Every such examination by a Commissioner shall be deemed to be a judicial proceeding within the meaning of section 108 of the Crimes Act 1961 (which relates to perjury).
+(3) Every such examination by a Commission shall be deemed to be a judicial proceeding within the meaning of section [108](../1961/43-crimes-act-1961.md#DLM328793) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (which relates to perjury).
 
-1977, No. 49, s. 73(1)(2)
+1977 No 49 s 73(1) (2)
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (2) were substituted, as from 1 January 2002, by section [32](../2001/96-human-rights-amendment-act-2001.md#DLM122182) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsection (3) was amended, as from 1 January 2002, by section [32](../2001/96-human-rights-amendment-act-2001.md#DLM122182) Human Rights Amendment Act 2001 (2001 No 96) by substituting “Commission” for “Commissioner”.
+
+</details>
 
 <a id="DLM305468"></a>
 
-#### 128 Protection and privileges of witnesses, etc.
+#### 128 Protection and privileges of witnesses, etc
 
-(1) Every person shall have the same privileges in relation to the giving of information to, the answering of questions put by, and the production of documents and things to, a Commissioner as witnesses have in any Court.
+(1) Every person shall have the same privileges in relation to the giving of information to, the answering of questions put by, and the production of documents and things to, a Commission as witnesses have in any Court.
 
-(2) No person shall be required to supply any information to or to answer any question put by a Commissioner in relation to any matter, or to produce to a Commissioner any document or paper or thing relating to any matter, in any case where compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on that person by the provisions of any Act or regulations, other than the Official Information Act 1982.
+(2) No person shall be required to supply any information to or to answer any question put by a Commission in relation to any matter, or to produce to a Commission any document or paper or thing relating to any matter, in any case where compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on that person by the provisions of any Act or regulations, other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
-(3) No person shall be liable to prosecution for an offence against any enactment, other than section 143 of this Act, by reason of that person’s compliance with any requirement of a Commissioner under section 127 of this Act.
+(3) No person shall be liable to prosecution for an offence against any enactment, other than section [143](#DLM305706) of this Act, by reason of that person's compliance with any requirement of a Commission under section [127](#DLM305465) of this Act.
 
-(4) Where the attendance of any person is required by a Commissioner under section 127 of this Act, the person shall be entitled to the same fees, allowances, and expenses as if the person were a witness in a Court and, for the purpose,—
+(4) Where the attendance of any person is required by a Commission under section [127](#DLM305465) of this Act, the person shall be entitled to the same fees, allowances, and expenses as if the person were a witness in a Court and, for the purpose,—
 
-- (a) The provisions of any regulations in that behalf under the Summary Proceedings Act 1957 shall apply accordingly; and
-- (b) The Commissioner shall have the powers of a Court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
+- (a) The provisions of any regulations in that behalf under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) shall apply accordingly; and
+- (b) The Commission shall have the powers of a Court under any such regulations to fix or disallow, in whole or in part, or to increase, any amounts payable under the regulations.
 
-1977, No. 49, s. 73(3), (4), (6), (7)
+1977 No 49 s 73(3), (4), (6), (7)
+
+<details><summary>Amendment history</summary>
+
+- Section 128 was amended, as from 1 January 2002, by section [33](../2001/96-human-rights-amendment-act-2001.md#DLM122183) Human Rights Amendment Act 2001 (2001 No 96) by substituting “Commission” for “Commissioner” in each place where it appears.
+
+</details>
 
 <a id="DLM305470"></a>
 
@@ -2000,42 +3535,58 @@ there shall be 2 additional members of the Court who shall be persons appointed 
 
 (1) Where—
 
-- (a) The Prime Minister certifies that the giving of any information or the answering of any question or the production of any document or thing might prejudice the security, defence, or international relations of New Zealand (including New Zealand’s relations with the Government of any other country or with any international organisation); or
+- (a) The Prime Minister certifies that the giving of any information or the answering of any question or the production of any document or thing might prejudice the security, defence, or international relations of New Zealand (including New Zealand's relations with the Government of any other country or with any international organisation); or
 - (b) The Attorney-General certifies that the giving of any information or the answering of any question or the production of any document or thing—
   - (i) Might prejudice the prevention, investigation, or detection of offences; or
   - (ii) Might involve the disclosure of proceedings of Cabinet, or any committee of Cabinet, relating to matters of a secret or confidential nature, and such disclosure would be injurious to the public interest,—
 
-the Commissioner shall not require the information to be given, or, as the case may be, the document or thing to be produced.
+the Commission shall not require the information to be given, or, as the case may be, the document or thing to be produced.
 
-(2) Subject to the provisions of subsection (1) of this section, the rule of law which authorises or requires the withholding of any document, or the refusal to answer any question, on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest shall not apply in respect of any investigation by a Commissioner.
+(2) Subject to the provisions of subsection [(1)](#DLM305470) of this section, the rule of law which authorises or requires the withholding of any document, or the refusal to answer any question, on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest shall not apply in respect of any investigation by a Commission.
 
-1977, No. 49, s. 74
+1977 No 49 s 74
+
+<details><summary>Amendment history</summary>
+
+- Section 129 was amended, as from 1 January 2002, by section [34](../2001/96-human-rights-amendment-act-2001.md#DLM122184) Human Rights Amendment Act 2001 (2001 No 96) by substituting “Commission” for “Commissioner” in both places where it appears.
+
+</details>
 
 <a id="DLM305472"></a>
 
 #### 130 Proceedings privileged
 
-(1) This section applies to every Commissioner and every person engaged or employed in connection with the work of the Commission.
+(1) Sections [120 to 126](../2004/115-crown-entities-act-2004.md#DLM330372) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply except to the extent provided in subsections [(2)](#DLM305472) and [(2A)](#DLM305472) (which set out special rules relating to proceedings under section [131](#DLM305478) (which relates to inciting racial disharmony)).
 
-(2) Subject to subsection (3) of this section,—
+(2) No proceedings under section [131](#DLM305478) lie against any Commissioner or person engaged or employed in connection with the work of the Commission and the Director of Human Rights Proceedings (relevant person) for anything he or she may do or report or say in the course of the exercise or intended exercise of his or her duties under this Act, unless it is shown that he or she acted in bad faith.
 
-- (a) No proceedings, civil or criminal, shall lie against any person to whom this section applies for anything he or she may do or report or say in the course of the exercise or intended exercise of his or her duties under this Act, unless it is shown that he or she acted in bad faith:
-- (b) No person to whom this section applies shall be required to give evidence in any Court, or in any proceedings of a judicial nature, in respect of anything coming to his or her knowledge in the exercise of his or her functions.
+(2A) Sections [122 to 126](../2004/115-crown-entities-act-2004.md#DLM330374) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) then apply as if the conduct for which a relevant person may be indemnified or insured under those sections included conduct that is covered by the immunity in subsection [(2)](#DLM305472).
 
-(3) Nothing in subsection (2) of this section applies in respect of proceedings for—
+(2B) No relevant person can be required to give evidence in any court, or in any proceedings of a judicial nature, in respect of anything coming to his or her knowledge in the exercise of his or her functions.
 
-- (a) An offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961; or
-- (b) The offence of attempting or conspiring to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961.
+(3) Nothing in subsection [(2)](#DLM305472) of this section applies in respect of proceedings for—
 
-(4) Anything said or any information supplied or any document or thing produced by any person in the course of any inquiry or investigation by, or proceedings before, the Commission or a Commissioner under this Act shall be privileged in the same manner as if the inquiry or investigation or proceedings were proceedings in a Court.
+- (a) An offence against section [78](../1961/43-crimes-act-1961.md#DLM328526) or section [78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or section [105](../1961/43-crimes-act-1961.md#DLM328753) or section [105A](../1961/43-crimes-act-1961.md#DLM328755) or section [105B](../1961/43-crimes-act-1961.md#DLM328758) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
+- (b) The offence of attempting or conspiring to commit an offence against section [78](../1961/43-crimes-act-1961.md#DLM328526) or section [78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or section [105](../1961/43-crimes-act-1961.md#DLM328753) or section [105A](../1961/43-crimes-act-1961.md#DLM328755) or section [105B](../1961/43-crimes-act-1961.md#DLM328758) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
-(5) For the purposes of clause 3 of Part II of the First Schedule to the Defamation Act 1992, any report made by the Commission or a Commissioner under this Act shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
+(4) Anything said or any information supplied or any document or thing produced by any person in the course of any inquiry by, or proceedings before, the Commission or a Commissioner under this Act shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a Court.
 
-1971, No. 150, s. 20; 1977, No. 49, s. 76; 1982, No. 156, s. 50; 1991, No. 126, s. 29; 1993, No. 35, s. 6
+(5) For the purposes of clause [3](../1992/105-defamation-act-1992.md#DLM281290) of Part 2 of Schedule 1 to the [Defamation Act 1992](../1992/105-defamation-act-1992.md#DLM280686), any report made by the Commission or a Commissioner under this Act shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
+
+1971 No 150 s 20; 1977 No 49 s 76; [1982 No 156](../1982/156-official-information-act-1982.md#DLM64784) s [50](../1982/156-official-information-act-1982.md#DLM65915); 1991 No 126 s 29; 1993 No 35 s 6
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 January 2002, by section [35(a)](../2001/96-human-rights-amendment-act-2001.md#DLM122185) Human Rights Amendment Act 2001 (2001 No 96) by adding “and the Director of Human Rights Proceedings”.
+- Subsections (1) and (2) were substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsections (2A) and (2B) were inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (4) was amended, as from 1 January 2002, by section [35(b)](../2001/96-human-rights-amendment-act-2001.md#DLM122185) Human Rights Amendment Act 2001 (2001 No 96) by omitting “or investigation” in both places where they appear.
+
+</details>
 
 <a id="DLM305477"></a>
 
-## Part VI Inciting Racial Disharmony
+## Part 6 Inciting racial disharmony
 
 <a id="DLM305478"></a>
 
@@ -2044,25 +3595,25 @@ the Commissioner shall not require the information to be given, or, as the case 
 (1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $7,000 who, with intent to excite hostility or ill-will against, or bring into contempt or ridicule, any group of persons in New Zealand on the ground of the colour, race, or ethnic or national origins of that group of persons,—
 
 - (a) Publishes or distributes written matter which is threatening, abusive, or insulting, or broadcasts by means of radio or television words which are threatening, abusive, or insulting; or
-- (b) Uses in any public place (as defined in section 2(1) of the Summary Offences Act 1981), or within the hearing of persons in any such public place, or at any meeting to which the public are invited or have access, words which are threatening, abusive, or insulting,—
+- (b) Uses in any public place (as defined in section 2(1) of the [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347)), or within the hearing of persons in any such public place, or at any meeting to which the public are invited or have access, words which are threatening, abusive, or insulting,—
 
 being matter or words likely to excite hostility or ill-will against, or bring into contempt or ridicule, any such group of persons in New Zealand on the ground of the colour, race, or ethnic or national origins of that group of persons.
 
-(2) For the purposes of this section, “publishes” or “distributes” and “written matter” have the meaning given to them in section 61 of this Act.
+(2) For the purposes of this section, **publishes** or **distributes** and **written matter** have the meaning given to them in section [61](#DLM304643) of this Act.
 
-1971, No. 150, s. 25; 1977, No. 49, s. 86
+1971 No 150 s 25; 1977 No 49 s 86
 
 <a id="DLM305482"></a>
 
-#### 132 No prosecution without Attorney-General’s consent
+#### 132 No prosecution without Attorney-General's consent
 
-No prosecution for an offence against section 131 of this Act shall be instituted without the consent of the Attorney-General.
+No prosecution for an offence against section [131](#DLM305478) of this Act shall be instituted without the consent of the Attorney-General.
 
-1971, No. 150, s. 26
+1971 No 150 s 26
 
 <a id="DLM305483"></a>
 
-## Part VII Miscellaneous Provisions
+## Part 7 Miscellaneous provisions
 
 <a id="DLM305484"></a>
 
@@ -2073,18 +3624,18 @@ No prosecution for an offence against section 131 of this Act shall be institute
 - (a) That in the carrying on of the occupation or activity; or
 - (b) That in the use of the premises or vehicle,—
 
-there has been a breach of any of the provisions of Part II of this Act, the person or authority, in addition to any other powers which that person or authority has, but subject to subsection (2) of this section, may refuse to renew or may revoke or cancel any such licence or registration, as the case may require, or may impose any other penalty authorised by the enactment, whether by way of censure, fine, or otherwise.
+there has been a breach of any of the provisions of Part [2](#DLM304467) of this Act, the person or authority, in addition to any other powers which that person or authority has, but subject to subsection [(2)](#DLM305484) of this section, may refuse to renew or may revoke or cancel any such licence or registration, as the case may require, or may impose any other penalty authorised by the enactment, whether by way of censure, fine, or otherwise.
 
 (2) Any procedural requirements of the enactment, including any whereby a complaint is a prerequisite to the exercise by the person or authority of its powers under the enactment, shall be observed.
 
-(3) In any case in which any of the powers conferred by subsection (1) of this section are exercised,—
+(3) In any case in which any of the powers conferred by subsection [(1)](#DLM305484) of this section are exercised,—
 
-- (a) The person or authority shall in giving its decision state that the decision is being made pursuant to subsection (1) of this section; and
-- (b) Any person who would have been entitled to appeal against that decision if it had been made on other grounds shall be entitled to appeal against the decision made pursuant to subsection (1) of this section.
+- (a) The person or authority shall in giving its decision state that the decision is being made pursuant to subsection [(1)](#DLM305484) of this section; and
+- (b) Any person who would have been entitled to appeal against that decision if it had been made on other grounds shall be entitled to appeal against the decision made pursuant to subsection [(1)](#DLM305484) of this section.
 
-(4) In this section the term “enactment” means any provision of any Act, regulations, or bylaws.
+(4) In this section the term **enactment** means any provision of any Act, regulations, or bylaws.
 
-1971, No. 150, s. 23
+1971 No 150 s 23
 
 <a id="DLM305486"></a>
 
@@ -2096,21 +3647,21 @@ there has been a breach of any of the provisions of Part II of this Act, the per
 - (b) Refuses any other person the use of any facilities in that place or vehicle which are available to members of the public; or
 - (c) Requires any other person to leave or to cease to use that place or vehicle or those facilities,—
 
-when that refusal or requirement is in breach of any of the provisions of Part II of this Act.
+when that refusal or requirement is in breach of any of the provisions of Part [2](#DLM304467) of this Act.
 
 (2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $3,000.
 
-(3) In this section the term “vehicle” includes a vessel, an aircraft, or a hovercraft.
+(3) In this section the term **vehicle** includes a vessel, an aircraft, or a hovercraft.
 
-1971, No. 150, s. 24; 1977, No. 49, s. 86
+1971 No 150 s 24; 1977 No 49 s 86
 
 <a id="DLM305488"></a>
 
-#### 135 No prosecution without Attorney-General’s consent
+#### 135 No prosecution without Attorney-General's consent
 
-No prosecution for an offence against section 134 of this Act shall be instituted without the consent of the Attorney-General.
+No prosecution for an offence against section [134](#DLM305486) of this Act shall be instituted without the consent of the Attorney-General.
 
-1971, No. 150, s. 26
+1971 No 150 s 26
 
 <a id="DLM305489"></a>
 
@@ -2118,69 +3669,120 @@ No prosecution for an offence against section 134 of this Act shall be institute
 
 A condition, whether oral or contained in a deed, will, or other instrument, which restrains or has the effect of restraining marriage shall be void if the person or class of person whom the person subject to the condition may or may not marry is identified or defined, expressly or by implication, by reference to the colour, race, or ethnic or national origins of the person or class of person.
 
-1971, No. 150, s. 27(1)
+1971 No 150 s 27(1)
 
 <a id="DLM305490"></a>
 
-#### 137 Commissioners and staff deemed to be officials
+#### 137 Advisors to be officials
 
-Every Commissioner and every person engaged or employed in connection with the work of the Commission shall, for the purposes of sections 105, 105A, and 105B of the Crimes Act 1961, be deemed to be officials.
+(1) Every person engaged by the Commission in connection with its work is an official for the purposes of sections [105](../1961/43-crimes-act-1961.md#DLM328753) and [105A](../1961/43-crimes-act-1961.md#DLM328755) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
-1977, No. 49, s. 77; 1987, No. 8, s. 25(1)
+(2) This section does not limit section [135](../2004/115-crown-entities-act-2004.md#DLM330503) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Section 137 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM305492"></a>
 
 #### 138 No adverse statement
 
-Neither the Commission nor the Complaints Division shall, in any report or statement made pursuant to this Act, make any comment that is adverse to any person unless that person has been given an opportunity to be.
+The Commission must not, in any report or statement made pursuant to this Act, make any comment that is adverse to any person unless that person has been given an opportunity to be heard.
 
-1977, No. 49, s. 78(2); 1991 No. 126, s. 32
+1977 No 49 s 78(2); 1991 No 126 s 32
+
+<details><summary>Amendment history</summary>
+
+- Section 138 was amended, as from 1 January 2002, by section [36](../2001/96-human-rights-amendment-act-2001.md#DLM122187) Human Rights Amendment Act 2001 (2001 No 96) by substituting “The Commission must not” for “Neither the Commission nor the Complaints Division shall”.
+
+</details>
 
 <a id="DLM305494"></a>
 
-#### 139 Delegation of functions or powers by Commission
+#### 139 Restriction on delegation
 
-(1) The Commission may from time to time by writing under the hand of the Chief Commissioner delegate to any Commissioner any of the functions or powers of the Commission under this Act except the functions set out in section 5(1) of this Act and this power of delegation. Until any such delegation is revoked, it shall continue in force according to its tenor.
+(1) The Commission may not delegate the powers or functions in section [7](#DLM304284) or section [76](#DLM304679).
 
-(2) Every delegation under this section shall be revocable at will and no such delegation shall prevent the exercise of any function by the Commission.
+(2) In other respects, section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies.
 
-1977, No. 49, s. 79
+<details><summary>Amendment history</summary>
+
+- Sections 139 and 140 were substituted, as from 1 January 2002, by section [37](../2001/96-human-rights-amendment-act-2001.md#DLM122188) Human Rights Amendment Act 2001 (2001 No 96).
+- Section 139 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM305497"></a>
 
-#### 140 Delegation of powers by Commissioner
+#### 140 Delegation of powers by certain Commissioners
 
-(1) With the prior approval of the Minister, any Commissioner may from time to time, by writing under his or her hand, delegate to any officer or employee of the Commission any of the Commissioner’s powers under this Act, except this power of delegation and the power to make any report under this Act.
+(1) The Chief Human Rights Commissioner or the Race Relations Commissioner may, in writing signed by him or her, delegate to an officer or employee of the Commission any of the Commissioner's functions or powers under this Act, except this power of delegation and the power to make a report under this Act.
 
-(2) Any delegation under this section may be made to a specified person or to the holder for the time being of a specified office or to the holders of offices of a specified class.
+(2) A delegation under this section—
 
-(3) Every delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by a Commissioner.
+- (a) may be made to a specified person or to the holder for the time being of a specified office or to the holders of offices of a specified class; and
+- (b) may be made subject to any restrictions or conditions the Commissioner thinks fit; and
+- (c) may be made either generally or in relation to any particular case or class of cases; and
+- (d) is revocable at will and, until revoked, continues in force according to its tenor.
 
-(4) Any such delegation may be made subject to such restrictions and conditions as the Commissioner thinks fit, and may be made either generally or in relation to any particular case or class of cases.
+(3) If a function or power is delegated under this section, the performance or exercise of the function or power must not be inconsistent with determinations of the Commission under section [7](#DLM304284).
 
-(5) Until any such delegation is revoked, it shall continue in force according to its tenor. In the event of the Commissioner by whom it was made ceasing to hold office, it shall continue to have effect as if made by his or her successor.
+(4) If a function or power is delegated under this section and the Commissioner by whom it was made ceases to hold office, the delegation continues to have effect as if it were made by his or her successor.
 
-(6) Any person purporting to exercise any power of a Commissioner by virtue of a delegation under this section shall, when required to do so, produce evidence of his or her authority to exercise the power.
+(5) A person purporting to exercise a function or power of a Commissioner by virtue of a delegation under this section must, when required to do so, produce evidence of the person's authority to exercise the power.
 
-1977, No. 49, s. 80
+(6) Sections [62 to 72](../2004/115-crown-entities-act-2004.md#DLM329995) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply to a delegate under this section as if the delegate were a member and as if the disclosure must be made to the Commission and with other necessary modifications.
+
+(7) Sections [74 to 76](../2004/115-crown-entities-act-2004.md#DLM330309) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) do not apply to a delegation under this section.
+
+1977 No 49 s 80
+
+<details><summary>Amendment history</summary>
+
+- Sections 139 and 140 were substituted, as from 1 January 2002, by section [37](../2001/96-human-rights-amendment-act-2001.md#DLM122188) Human Rights Amendment Act 2001 (2001 No 96).
+- Subsections (6) and (7) were inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM305700"></a>
 
 #### 141 Annual report
 
-(1) Without limiting the right of the Commission to report at any other time, the Commission shall, within 3 months after the expiration of each financial year, furnish to the Minister a report on the exercise of its functions under this Act during that year.
+<details><summary>Amendment history</summary>
 
-(2) The Minister shall lay a copy of the report before the House of Representatives in accordance with section 44A of the Public Finance Act 1989.
+- Section 141 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-1971, No. 150, s. 28; 1977, No. 49, s. 81
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM305702"></a>
+
+#### 141A Certain acts not to be questioned
+
+(1) No action of the Chief Commissioner or the Race Relations Commissioner that is required by this Act to be undertaken jointly with the other may be questioned in any proceedings on the ground that it was not undertaken jointly.
+
+(2) No action of the Chief Commissioner or the Equal Employment Opportunities Commissioner that is required by this Act to be undertaken jointly with the other may be questioned in any proceedings on the ground that it was not undertaken jointly.
+
+<details><summary>Amendment history</summary>
+
+- Section 141A was inserted, as from 1 July 2002, by section [38](../2001/96-human-rights-amendment-act-2001.md#DLM122191) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM305704"></a>
 
 #### 142 Money to be appropriated by Parliament for purposes of this Act
 
-All fees, salaries, allowances, and other expenditure payable or incurred under or in the administration of this Act shall be payable out of money to be appropriated by Parliament for the purpose.
+<details><summary>Amendment history</summary>
 
-1971, No. 150, s. 32; 1977, No. 49, s. 82
+- Section 142 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM305706"></a>
 
@@ -2192,63 +3794,325 @@ Every person commits an offence against this Act and is liable on summary convic
 - (b) Without lawful justification or excuse, refuses or wilfully fails to comply with any lawful requirement of the Commission or a Commissioner or any other person under this Act:
 - (c) Makes any false statement knowing it to be false or intentionally misleads or attempts to mislead the Commission or a Commissioner or any other person in the exercise of its or his or her powers under this Act.
 
-1971, No. 150, s. 29; 1977, No. 49, s. 84
+1971 No 150 s 29; 1977 No 49 s 84
 
 <a id="DLM305707"></a>
 
 #### 144 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Prescribing the procedure to be followed under this Act in respect of complaints to and proceedings before the Commission or the Complaints Division or in respect of proceedings before the Tribunal:
+- (a) Prescribing the procedure to be followed under this Act in respect of complaints to and proceedings before the Commission or in respect of proceedings before the Tribunal:
 - (b) Prescribing forms for the purposes of this Act, and requiring the use of such forms:
 - (c) Providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-1977, No. 49, s. 85(1)
+(2) For the avoidance of doubt, it is hereby declared that the power conferred by subsection [(1)](#DLM305707) of this section to make regulations in respect of proceedings before the Tribunal includes power to make regulations in respect of proceedings in connection with the exercise or performance of any function, power, or duty conferred or imposed on the Tribunal by or under any other enactment.
+
+1977 No 49 s 85
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was amended, as from 1 January 2002, by section [39](../2001/96-human-rights-amendment-act-2001.md#DLM122193) Human Rights Amendment Act 2001 (2001 No 96) by omitting “or the Complaints Division”.
+- Subsection (2) was inserted, as from 21 October 1994, by section [82](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334188) Health and Disability Commissioner Act 1994 (1994 No 88). *See* the [Human Rights Review Tribunal Regulations 2002](../../../secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md#DLM110811) (SR 2002/19) which, as from 21 March 2002, prescribe procedures to be followed in proceedings before the Human Rights Review Tribunal (the renamed Complaints Review Tribunal).
+
+</details>
 
 <a id="DLM305710"></a>
 
 #### 145 Related amendments to other enactments
 
-The enactments specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+<details><summary>Amendment history</summary>
 
-1977, No. 49, s. 86(1)
+- Sections 145 to 147 were repealed, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM305712"></a>
 
 #### 146 Repeals
 
-The enactments specified in the Third Schedule to this Act are hereby repealed.
+<details><summary>Amendment history</summary>
+
+- Sections 145 to 147 were repealed, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM305714"></a>
 
 #### 147 Revocation
 
-The Human Rights Commission Act Commencement Order 1978 is hereby revoked.
+<details><summary>Amendment history</summary>
 
-### Transitional Provisions
+- Sections 145 to 147 were repealed, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+*\[Repealed\]*
+
+### Transitional provisions
 
 <a id="DLM305717"></a>
 
-#### 148 Transitional provisions
+#### 148 Former office of Commissioner abolished
 
-(1) Notwithstanding section 146 of this Act,—
+(1) The office of Commissioner under section [7(1)](#DLM304284) of the principal Act (as it read immediately before the commencement of this section) is abolished.
 
-- (a) All investigations which have been commenced by the Race Relations Conciliator under the Race Relations Act 1971 or by the Human Rights Commission under the Human Rights Commission Act 1977 and which are not concluded at the commencement of this Act shall be continued under Parts III and V of this Act:
-- (b) All proceedings which have been commenced under Part III of the Human Rights Commission Act 1977 and which are pending at the commencement of this Act shall be heard and determined,—
-  - (i) If the hearing of those proceedings has not commenced, under this Act; and
-  - (ii) If the hearing of those proceedings has commenced, as if this Act had not been passed:
-- (c) All criminal proceedings which have been commenced under section 24, section 25, or section 29 of the Race Relations Act 1971 or under section 54(4), section 61(2), or section 84 of the Human Rights Commission Act 1977 and which are pending at the commencement of this Act shall be heard and determined as if those provisions had not been repealed.
+(2) No person is entitled to compensation for loss of office as a Commissioner under subsection [(1)](#DLM305717).
 
-(2) Notwithstanding any other provision of this Act,—
+<details><summary>Amendment history</summary>
 
-- (a) Every person who, immediately before the 1st day of February 1994, holds office as a Human Rights Commissioner (other than a person whose appointment would, even if this Act had not been passed, have ended with the close of the 31st day of January 1994) shall continue in office as a Human Rights Commissioner on the same terms of appointment as if this Act had not been passed:
-- (b) Every person who, immediately before the 1st day of February 1994, is employed by the Human Rights Commission (other than a person whose employment by that Commission would, if this Act had not been passed, have ceased with the close of the 31st day of January 1994) shall continue to be employed by the Human Rights Commission on the same terms of appointment as if this Act had not been passed:
-- (c) The person who, immediately before the 1st day of February 1994, holds the office of Chairperson of the Complaints Review Tribunal (unless his or her appointment would, even if this Act had not been passed, have ended with the close of the 31st day of January 1994) shall—
-  - (i) Continue to hold that office for the purpose of continuing the hearing of any proceedings which have been commenced under the Human Rights Commission Act 1977 and which are to be continued as if this Act had not been passed; and
-  - (ii) Be the Chairperson, or one of the Chairpersons, of the Complaints Review Tribunal:
-- (d) The 2 persons who, immediately before the 1st day of February 1994, are members of the Complaints Review Tribunal appointed by the Chairperson of that Tribunal shall continue as members of that Tribunal for the purpose of continuing the hearing of any proceedings which have been commenced under the Human Rights Commission Act 1977 and which are to be continued as if this Act had not been passed:
-- (e) Every person who, immediately before the 1st day of February 1994, is a member of the panel maintained by the Minister under section 47C(1) of the Human Rights Commission Act 1977 shall continue as a member of the panel maintained by the Minister under section 101 of this Act.
+- Section 148 and the heading “Transitional provisions” were substituted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305719"></a>
+
+#### 148A Certain former Commissioners to be transitional members of Commission
+
+(1) The person who, immediately before the commencement of this section, held office as Chief Commissioner under section [7(1)(a)](#DLM304284) (as it read immediately before the commencement of this section) is taken to have been appointed to the office of Chief Commissioner under section [8(1)(a)](#DLM304289) (as substituted by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the [Human Rights Amendment Act 2001](../2001/96-human-rights-amendment-act-2001.md#DLM121284)).
+
+(2) The person who, immediately before the commencement of this section, held office as the Race Relations Conciliator is taken to have been appointed to the office of Race Relations Commissioner under section [8(1)(b)](#DLM304289) (as substituted by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the [Human Rights Amendment Act 2001](../2001/96-human-rights-amendment-act-2001.md#DLM121284)).
+
+(3) Every person who, immediately before the commencement of this section, held office as Commissioner under section [7(1)(e)](#DLM304284) (as it read immediately before the commencement of this section) is taken to have been appointed to the office of Commissioner under section [8(1)(d)](#DLM304289) (as substituted by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the [Human Rights Amendment Act 2001](../2001/96-human-rights-amendment-act-2001.md#DLM121284)).
+
+(4) The Privacy Commissioner appointed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and the Commissioner appointed to be Proceedings Commissioner under section [7(1)(d)](#DLM304284) (as it read before the commencement of the [Human Rights Amendment Act 2001](../2001/96-human-rights-amendment-act-2001.md#DLM121284)) cease to be Human Rights Commissioners on the commencement of this section.
+
+(5) Every person who is taken to have been appointed to the office of Commissioner under this section is appointed on the same terms and conditions and for the remainder of the term for which the person was appointed under section [7(1)](#DLM304284) (as it read immediately before the commencement of this section).
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Race Relations Conciliator
+
+<a id="DLM305722"></a>
+
+#### 148B Assets and liabilities vest in Commission
+
+On the commencement of this section, the assets and liabilities of the Race Relations Conciliator vest in the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305724"></a>
+
+#### 148C References to Race Relations Conciliator
+
+(1) From the commencement of this section, unless the context otherwise requires, every reference to the Race Relations Conciliator in any instrument, document, or notice is to be read as a reference to the Race Relations Commissioner.
+
+(2) Despite subsection [(1)](#DLM305724), every reference to the Race Relations Conciliator in any contract or other instrument, document, or notice that creates, or is evidence of, an asset or liability, must be read as a reference to the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305726"></a>
+
+#### 148D Proceedings
+
+Any proceedings to which the Race Relations Conciliator was a party or that he or she was considering bringing, before the commencement of this section, may be brought, continued, completed, and enforced by or against the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305728"></a>
+
+#### 148E Commission to arrange final audited accounts
+
+The Commission must perform the duties that the Race Relations Conciliator would have had to perform under section [41](../1989/44-public-finance-act-1989.md#DLM162420) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) if the [Human Rights Amendment Act 2001](../2001/96-human-rights-amendment-act-2001.md#DLM121284) had not been enacted, for the period beginning on 1 July 2001 and ending with the close of 31 December 2001.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305730"></a>
+
+#### 148F All employees transferred to Commission
+
+(1) Every person employed by the Race Relations Conciliator immediately before the commencement of this section is, on and from that date, an employee of the Commission on the same terms and conditions that applied to the employee immediately before that date.
+
+(2) For the purposes of every enactment, law, contract, and agreement relating to the employment of the employee,—
+
+- (a) the contract of employment of that employee is taken to be unbroken; and
+- (b) the employee's period of service with the Race Relations Conciliator and every other period of service of that employee that is recognised by the Race Relations Conciliator as continuous service is taken to have been a period of service with the Commission.
+
+(3) A person to whom subsection [(1)](#DLM305730) applies is not entitled to any compensation just because the person has ceased to be an employee of the Race Relations Conciliator.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Proceedings Commissioner
+
+<a id="DLM305733"></a>
+
+#### 148G Proceedings Commissioner
+
+(1) The person who, immediately before the commencement of this section, held office as the Proceedings Commissioner under section [7(1)(d)](#DLM304284) (as it read immediately before the commencement of this section) is taken to have been appointed to the office of Director of Human Rights Proceedings under section [20A](#DLM304432) (as substituted by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the [Human Rights Amendment Act 2001](../2001/96-human-rights-amendment-act-2001.md#DLM121284)).
+
+(2) The Director of Human Rights Proceedings is appointed on the same terms and conditions and for the remainder of the term for which he or she was appointed Proceedings Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305735"></a>
+
+#### 148H References to Proceedings Commissioner
+
+From the commencement of this section, unless the context otherwise requires, every reference to the Proceedings Commissioner in any instrument, document, or notice is to be read as a reference to the Director.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305737"></a>
+
+#### 148I Proceedings to which Proceedings Commissioner party
+
+(1) Proceedings to which the Proceedings Commissioner was a party or that he or she was considering bringing, before the commencement of this section—
+
+- (a) must be brought, continued, completed, and enforced by the Director; and
+- (b) may be brought, continued, completed, and enforced against the Director.
+
+(2) Sections [86 to 92](#DLM304902), [95](#DLM304990), and [97](#DLM304993) (as they read immediately before the commencement of this section) apply (with any necessary modifications) to any proceedings to which the Proceedings Commissioner was a party before the commencement of this section as if—
+
+- (a) the Director were the Proceedings Commissioner; and
+- (b) the Office of Human Rights Proceedings were the Commission; and
+- (c) the Human Rights Review Tribunal were the Complaints Review Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305739"></a>
+
+#### 148J Complaints referred to Proceedings Commissioner for decision as to proceedings
+
+(1) Subsection [(2)](#DLM305739) applies—
+
+- (a) if a complaint is referred to the Proceedings Commissioner under section [75(g)](#DLM304676) (as it read immediately before the commencement of this section), but no proceedings have been instituted by the Proceedings Commissioner; or
+- (b) if the Proceedings Commissioner was required to decide whether to institute proceedings against a party to a settlement under section [82(1)(c)](#DLM304693) (as it read immediately before the commencement of this section), but no proceedings were instituted by the Proceedings Commissioner before the commencement of this section.
+
+(2) If this subsection applies,—
+
+- (a) if the Commissioner has not made a decision on whether to institute proceedings, the Director must decide, under section [90(1)(c)](#DLM304910), whether to provide representation in relation to the complaint:
+- (b) if the Commissioner has made a decision to institute proceedings, the Director must provide representation for the complainant or aggrieved party (as the case may be) in the proceedings:
+- (c) if the Commissioner has made a decision not to institute proceedings, that decision is deemed to have been made by the Director.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305741"></a>
+
+#### 148K Transfer of employees from Commission to Office
+
+(1) The Commission and the Office of Human Rights Proceedings may, after consulting the employee concerned, agree to the transfer of an employee from the Commission to the Office of Human Rights Proceedings on the same terms and conditions that applied to the employee immediately before the date of transfer.
+
+(2) For the purposes of every enactment, law, contract, and agreement relating to the employment of the employee,—
+
+- (a) the contract of employment of that employee is taken to have been unbroken; and
+- (b) the employee's period of service with the Commission, and every other period of service of that employee that is recognised by the Commission as continuous service, is taken to have been a period of service with the Office of Human Rights Proceedings.
+
+(3) An employee of the Commission who is transferred to the Office of Human Rights Proceedings under subsection [(1)](#DLM305741) is not entitled to any compensation just because—
+
+- (a) the position held by the employee with the Commission has ceased to exist; or
+- (b) the person has ceased (as a result of the transfer) to be an employee of the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+### Complaints Division
+
+<a id="DLM305744"></a>
+
+#### 148L Complaints Division abolished
+
+The Complaints Division of the Commission is abolished.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305746"></a>
+
+#### 148M Outstanding complaints to be dealt with by Commission under new procedure
+
+(1) A complaint lodged with the Complaints Division before the commencement of this Act must be dealt with by the Commission under Part [3](#DLM304674) (as substituted by section [9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) of the [Human Rights Amendment Act 2001](../2001/96-human-rights-amendment-act-2001.md#DLM121284)) as if the complaint were made to the Commission under section [76(2)(a)](#DLM304679).
+
+(2) For the purposes of subsection [(1)](#DLM305746),—
+
+- (a) if the Complaints Division has called a conciliation conference under section [80(1)](#DLM304689) (as it read immediately before the commencement of this section) but the conference has not taken place, the Commission must instead offer to convene a dispute resolution meeting; and
+- (b) if section [79(2)](#DLM304685) applies to the complaint, the Commission must inform the Attorney-General of the details of the complaint as soon as practicable.
+
+(3) Despite subsection [(1)](#DLM305746), if, in relation to a complaint, the Complaints Division has decided not to investigate the complaint further under section [76(1)](#DLM304679) or section [77(1)(a)](#DLM304681) (as they read immediately before the commencement of this section), the Commission must take no action or further action in relation to the complaint.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305748"></a>
+
+#### 148N Breaches of Part [1A](#DLM304457)
+
+No act or omission that occurred before 1 January 2002 is capable of being in breach of Part [1A](#DLM304457) unless—
+
+- (a) the act or omission continues on or after 1 January 2002; or
+- (b) in the case of an enactment, the enactment is in force on or after 1 January 2002.
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305750"></a>
+
+#### 148O Complaints about breaches of Part [1A](#DLM304457)
+
+(1) Despite section [76](#DLM304679), the Commission is not under a duty to receive or assess any complaint alleging a breach of Part [1A](#DLM304457) that is made to the Commission before 1 April 2002.
+
+(2) The Commission is not under a duty to receive or assess any complaint alleging that an act or omission that occurred before 1 January 2002 and that ceased to continue or to be in force before 1 January 2002 is in breach of Part [1A](#DLM304457).
+
+<details><summary>Amendment history</summary>
+
+- Sections 148A to 148O were inserted, as from 1 January 2002, by section [40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 ### Savings
 
@@ -2262,13 +4126,13 @@ The Human Rights Commission Act Commencement Order 1978 is hereby revoked.
 - (b) Was in force on the 1st day of April 1992; and
 - (c) Specifies an age at which an employee is required to retire.
 
-(2) Where the parties to an employment contract to which this section applies agree in writing, at any time on or after the 1st day of April 1992, to confirm or vary the age specified in the employment contract, the age, as so confirmed or varied, shall have effect notwithstanding section 22 of this Act.
+(2) Where the parties to an employment contract to which this section applies agree in writing, at any time on or after the 1st day of April 1992, to confirm or vary the age specified in the employment contract, the age, as so confirmed or varied, shall have effect notwithstanding section [22](#DLM304483) of this Act.
 
-(3) Where the parties to an employment contract to which this section applies have not agreed in writing to confirm or vary the age specified in the employment contract, section 22 of this Act shall apply in relation to that employment contract.
+(3) Where the parties to an employment contract to which this section applies have not agreed in writing to confirm or vary the age specified in the employment contract, section [22](#DLM304483) of this Act shall apply in relation to that employment contract.
 
-(4) Where, as at the 1st day of April 1992, the age at which an employer is required to retire, under a term of that employee’s employment contract, was specified only in a document that sets out the employer’s policy on the retirement ages of the employer’s employees or any of them, this section shall not apply in relation to that employee’s employment contract.
+(4) Where, as at the 1st day of April 1992, the age at which an employer is required to retire, under a term of that employee's employment contract, was specified only in a document that sets out the employer's policy on the retirement ages of the employer's employees or any of them, this section shall not apply in relation to that employee's employment contract.
 
-1977, No. 49, s. 15c; 1992, No. 16, s. 4
+1977 No 49 s 15C; 1992 No 16 s 4
 
 <a id="DLM305754"></a>
 
@@ -2276,246 +4140,458 @@ The Human Rights Commission Act Commencement Order 1978 is hereby revoked.
 
 (1) Nothing in this Act shall apply—
 
-- (a) To any provision in an existing or future will, deed, or other instrument where that provision confers charitable benefits, or enables charitable benefits to be conferred, on persons against whom discrimination is unlawful by virtue of Part II of this Act; or
-- (b) To any act done in order to comply with any provision described in paragraph (a) of this subsection.
+- (a) To any provision in an existing or future will, deed, or other instrument where that provision confers charitable benefits, or enables charitable benefits to be conferred, on persons against whom discrimination is unlawful by virtue of Part [2](#DLM304467) of this Act; or
+- (b) To any act done in order to comply with any provision described in paragraph [(a)](#DLM305754) of this subsection.
 
-(2) For the purposes of this section, “charitable benefits” means benefits for purposes that are charitable in accordance with the law of New Zealand.
+(2) For the purposes of this section, **charitable benefits** means benefits for purposes that are charitable in accordance with the law of New Zealand.
 
-1971, No. 150, s. 36(1); 1977, No. 49, s. 91(1); 1983, No. 56, s. 18(1)
+1971 No 150 s 36(1); 1977 No 49 s 91(1); 1983 No 56 s 18(1)
 
 <a id="DLM305756"></a>
 
 #### 151 Other enactments and actions not affected
 
-(1) Except as expressly provided in this Act, nothing in this Act shall limit or affect the provisions of any other Act or regulation which is in force in New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) Except as expressly provided in this Act, nothing in this Act relating to grounds of prohibited discrimination other than those described in paragraphs (a) to (g) of section 21(1) of this Act shall affect anything done by or on behalf of the Government of New Zealand.
+- Section 151 was repealed, as from 1 January 2002, by section [41](../2001/96-human-rights-amendment-act-2001.md#DLM122515) Human Rights Amendment Act 2001 (2001 No 96).
 
-1971, No. 150, s. 35; 1977, No. 49, s. 92; 1992, No. 16; s. 20
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM305758"></a>
 
-#### 152 Expiry of section 151
+#### 152 Expiry of section [151](#DLM305756)
 
-Section 151 of this Act shall expire with the close of the 31st day of December 1999, and on the close of that day shall be deemed to be repealed.
+<details><summary>Amendment history</summary>
+
+- Section 152 was amended, as from 1 October 1999, by section [3](../1999/100-human-rights-amendment-act-1999.md#DLM39236) Human Rights Amendment Act 1999 (1999 No 100) by substituting “31 December 2001” for “the 31st day of December 1999”. *See* sections [4 to 6](../1999/100-human-rights-amendment-act-1999.md#DLM39237) of that Act as to ministerial reports on changes to enactments, contents of ministerial reports, and the requirement for the Minister to consult with the Commission.
+- Section 152 was repealed, as from 1 January 2002, by section [41](../2001/96-human-rights-amendment-act-2001.md#DLM122515) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM305761"></a>
 
 #### 153 Savings
 
-(1) Nothing in this Act shall affect the right to bring any proceedings, whether civil or criminal, which might have been brought if this Act had not been passed, but, in assessing any damages to be awarded to or on behalf of any person under this Act or otherwise, a Court shall take account of any damages already awarded to or on behalf of that person in respect of the same cause of action.
+(1) Nothing in this Act affects the right to bring any proceedings, whether civil or criminal, that may be brought other than under this Act, but, in assessing any damages to be awarded to or on behalf of any person under this Act or otherwise, a Court must take account of any damages already awarded to or on behalf of that person in respect of the same cause of action.
 
-(2) Subject to the Illegal Contracts Act 1970, no proceedings, civil or criminal, shall lie against any person, except as provided by this Act, in respect of any act or omission which is unlawful by virtue only of any of the provisions of Part II of this Act.
+(2) Subject to the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md), no proceedings, Civil or criminal, shall lie against any person, except as provided by this Act, in respect of any act or omission which is unlawful by virtue only of any of the provisions of Part [2](#DLM304467) of this Act.
 
 (3) Nothing in this Act shall affect any enactment or rule of law, or any policy or administrative practice of the Government of New Zealand, that—
 
-- (a) Relates to immigration; or
+- (a) *\[Repealed\]*
 - (b) Distinguishes between New Zealand citizens and other persons, or between British subjects or Commonwealth citizens and aliens.
 
-(4) For the purpose of subsection (3) of this section, the term “enactment” means any provision of any Act, regulation, rules, bylaws, Order in Council, or Proclamation; and includes any provision of any notice, consent, approval, or direction which is given by any person pursuant to a power conferred by any Act, regulations, rules, bylaws, Order in Council, or Proclamation.
+(4) *\[Repealed\]*
 
-1971, No. 150, s. 37; 1977, No. 49, ss. 86, 93
+1971 No 150 s 37; 1977 No 49 s 86, 93
 
-**SCHEDULES**
+<details><summary>Amendment history</summary>
 
-<a id="LMS1207539"></a>
+- Subsection (1) was amended, as from 1 January 2002, by section [42(1)(a)](../2001/96-human-rights-amendment-act-2001.md#DLM122516) Human Rights Amendment Act 2001 (2001 No 96) by substituting “affects” for “shall affect”.
+- Subsection (1) was amended, as from 1 January 2002, by section [42(1)(b)](../2001/96-human-rights-amendment-act-2001.md#DLM122516) Human Rights Amendment Act 2001 (2001 No 96) by substituting “that may be brought other than under this Act” for “which might have been brought if this Act had not been passed”.
+- Subsection (1) was amended, as from 1 January 2002, by section [42(1)(c)](../2001/96-human-rights-amendment-act-2001.md#DLM122516) Human Rights Amendment Act 2001 (2001 No 96) by substituting “must” for “shall”.
+- Subsections (3)(a) and (4) were repealed, as from 1 January 2002, by section [42(2)](../2001/96-human-rights-amendment-act-2001.md#DLM122516) Human Rights Amendment Act 2001 (2001 No 96).
 
-## FIRST SCHEDULE Provisions Applying in Respect of Commission and Conciliator
+</details>
 
-Section 20
+<a id="DLM305766"></a>
 
-<a id="LMS1207525"></a>
+## Schedule 1 Administrative provisions applying in respect of commission
 
-#### 1 Staff
+s [20H(1)](#DLM304455)
 
-(1) Subject to the provisions of this clause, the Commission and the Conciliator may each appoint such employees (including acting or temporary or casual employees) as may be necessary for the efficient carrying out of the functions, powers, and duties of the Commission or the Conciliator under this Act.
+<details><summary>Amendment history</summary>
 
-(2) The number of persons that may be appointed under this clause by the Commission or the Conciliator, whether generally or in respect of any specified duties or class of duties, shall from time to time be determined by the Minister.
+- Clause 1(4) was substituted, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+- Clause 14(2) was substituted, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88940) Public Audit Act 2001 (2001 No 10).
+- Schedule 1 was substituted, as from 1 January 2002, by section [43](../2001/96-human-rights-amendment-act-2001.md#DLM122517) Human Rights Amendment Act 2001 (2001 No 96).
 
-(3) Subject to subclause (4) of this clause, employees appointed under this clause shall be employed on such terms and conditions of employment as the Commission or the Conciliator from time to time determines.
+</details>
 
-(4) The Commission or the Conciliator shall,—
+<a id="DLM305770"></a>
 
-- (a) Before entering into a collective employment contract in relation to all or any of the employees of the Commission or the Conciliator appointed under this clause, consult with the State Services Commission with respect to the terms and conditions of employment to be included in the collective employment contract; and
-- (b) From time to time consult with the State Services Commissioner in relation to the terms and conditions of employment applying to those employees appointed under this clause who are not covered by a collective employment contract.
+#### 1 General manager: appointment, term of office, and conditions
 
-<a id="LMS1207526"></a>
+(1) The General manager—
 
-#### 2 Employment principles
+- (a) is appointed by the Chief Human Rights Commissioner, after consultation with the Commission, under section [18](#DLM304420), and his or her office is a full-time one; and
+- (b) holds the office for the term (not longer than 5 years) and under the conditions specified in his or her appointment; and
+- (c) may, from time to time, be reappointed; and
+- (d) unless he or she sooner vacates or no longer holds or is removed from the office, continues in it until his or her successor comes into it, even though the term for which he or she was appointed has expired.
 
-The Commission and the Conciliator shall each operate a personnel policy that complies with the principle of being a good employer, which policy shall contain provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions meeting the requirements of section 56(2)(a) to (d)(ii) and (e) to (h) of the State Sector Act 1988.
+(2) Subclause [(1)](#DLM305770) is subject to section [117](../2004/115-crown-entities-act-2004.md#DLM330367) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-<a id="LMS1207527"></a>
+(3) In the case of absence from duty of the General manager (for any reason) or on the occurrence of a vacancy in that position (for any reason) and while the absence or vacancy continues, all or any of the powers and duties of the General manager may be exercised and performed by any other employee of the Commission for the time being directed by the Chief Commissioner (after consultation by the Chief Commissioner with the Commission) to exercise and perform them, whether the direction has been given before the absence or vacancy occurs or while it continues.
 
-#### 3 Employment of experts
+(4) No direction given under subclause [(3)](#DLM305770) and no acts done by any employee of the Commission acting under that direction may in any proceedings be questioned on the ground that—
 
-(1) The Commission or the Conciliator may, as and when the need arises, appoint any person who, in the opinion of the Commission or the Conciliator, possesses expert knowledge or is otherwise able to assist in connection with the exercise of the functions of the Commission or the Conciliator to make such inquiries or to conduct such research or to make such reports or to render such other services as may be necessary for the efficient performance by the Commission or the Conciliator of the functions of the Commission or the Conciliator.
+- (a) the occasion for the direction had not arisen or had ceased; or
+- (b) that the employee has not been appointed to the position of General manager.
 
-(2) The Commission or the Conciliator shall pay persons appointed under this clause, for services rendered by them, fees or commission or both at such rates as the Commission or the Conciliator thinks fit, and may separately reimburse them for expenses reasonably incurred in rendering services for the Commission or the Conciliator.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1207528"></a>
+- Subclause (2) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-#### 4 Salaries and allowances
+</details>
 
-(1) There shall be paid to the Commissioners and alternate Commissioners such remuneration by way of fees, salary, wages, or allowances as may from time to time be fixed, either generally or in respect of any particular Commissioner or Commissioners or alternate Commissioner or alternate Commissioners, by the Higher Salaries Commission.
+<a id="DLM305772"></a>
 
-(2) Subject to the Higher Salaries Commission Act 1977, any determination made under subclause (1) of this clause may be made so as to come into force on a date to be specified for that purpose in the determination, being the date of the making of the determination, or any other date, whether before or after the date of the making of the determination.
+#### 2 Staff
 
-(3) Every determination made under subclause (1) of this clause in respect of which no date is specified as provided in subclause (2) of this clause shall come into force on the date of the making of the determination.
+<details><summary>Amendment history</summary>
 
-(4) There shall also be paid to the Commissioners and alternate Commissioners, in respect of time spent in travelling in the exercise of their functions, travelling allowances and travelling expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the Commissioners and alternate Commissioners were members of a statutory Board and the travelling were in the service of the statutory Board.
+- Clauses 2 to 5 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-<a id="LMS1207529"></a>
+</details>
 
-#### 5 Superannuation or retiring allowances
+*\[Repealed\]*
 
-(1) For the purpose of providing superannuation or retiring allowances for the Commissioners and for any of the employees of the Commission or the Conciliator, the Commission or the Conciliator may, out of the funds of the Commission or Conciliator, make payments to or subsidise any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
+<a id="DLM305774"></a>
 
-(2) Notwithstanding anything in this Act, any person who, immediately before being appointed as a Commissioner or, as the case may be, becoming an employee of the Commission or the Conciliator, is a contributor to the Government Superannuation Fund under Part II or Part IIA of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the Government Superannuation Fund Act 1956, employed in the Government service so long as that person continues to hold office as a Commissioner or, as the case may be, to be an employee of the Commission or the Conciliator, and that Act shall apply to that person in all respects as if that person’s service as a Commissioner or, as the case may be, as such an employee, were Government service.
+#### 3 Employment principles
 
-(3) For the purpose of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2) of this clause, to a person who holds office as a Commissioner or, as the case may be, is in the service of the Commission or the Conciliator as an employee and (in any such case) is a contributor to the Government Superannuation Fund, the term “controlling authority”, in relation to any such person, means the Commission or the Conciliator.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1207530"></a>
+- Clauses 2 to 5 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-#### 6 Application of certain Acts to Commissioners and staff
+</details>
 
-No person shall be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of that person’s appointment as a Commissioner or a person appointed under clause 1 or clause 3 of this Schedule.
+*\[Repealed\]*
 
-<a id="LMS1207531"></a>
+<a id="DLM305776"></a>
 
-#### 7 Services for Commission or Conciliator
+#### 4 Appointment of experts
 
-The Crown, acting through any Department, may from time to time, at the request of the Commission or the Conciliator, execute any work or enter into any arrangements for the execution or provision by the Department for the Commission or the Conciliator of any work or service, or for the supply to the Commission or Conciliator of any goods, stores, or equipment, on and subject to such terms and conditions as may be agreed.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1207532"></a>
+- Clauses 2 to 5 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-#### 8 Funds of Commission or Conciliator
+</details>
 
-(1) There shall continue to be separate funds for the Commission and the Conciliator.
+*\[Repealed\]*
 
-(2) Each fund shall consist of—
+<a id="DLM305778"></a>
 
-- (a) Any money appropriated by Parliament for the purposes of the Commission or the Conciliator and paid to the Commission or the Conciliator for those purposes:
-- (b) All other money lawfully received by the Commission or the Conciliator for the purposes of the Commission or Conciliator:
-- (c) All accumulations of income derived from any such money.
+#### 5 Salaries and allowances
 
-<a id="LMS1207533"></a>
+<details><summary>Amendment history</summary>
 
-#### 9 Bank accounts
+- Subclauses (1) and (2) were amended, as from 1 April 2003, by section [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting “Remuneration Authority” for “Higher Salaries Commission”.
+- Clauses 2 to 5 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(1) Separate bank accounts shall be maintained for the Commission and the Conciliator.
+</details>
 
-(2) The Commission and the Conciliator shall operate at any bank or banks such accounts as are necessary for the exercise of their respective functions, powers, and duties.
+*\[Repealed\]*
 
-(3) All money received by the Commission or the Conciliator or by any employee of the Commission or the Conciliator shall, as soon as practicable after it has been received, be paid into such bank accounts of the Commission or the Conciliator as the Commission or the Conciliator from time to time determines.
+<a id="DLM305781"></a>
 
-(4) The withdrawal or payment of money from any such account shall be authorised in such manner as the Commission or the Conciliator thinks fit.
+#### 6 Superannuation or retiring allowances
 
-<a id="LMS1207534"></a>
+(1) For the purpose of providing superannuation or retiring allowances for the Commissioners, the Commission may, out of the funds of the Commission, make payments to or subsidise any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
 
-#### 10 Investment of money
+(2) Despite anything in this Act, any person who, immediately before being appointed as a Commissioner or the General manager or, as the case may be, becoming an employee of the Commission, is a contributor to the Government Superannuation Fund under Part [2](../1956/47-superannuation-act-1956.md#DLM446395) or Part [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) is deemed to be, for the purposes of the [Government Superannuation Fund Act 1956 Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to hold office as a Commissioner or the General manager or, as the case may be, to be an employee of the Commission, and that Act applies to that person in all respects as if that person's service as a Commissioner or the General manager or, as the case may be, as an employee of that kind were Government service.
 
-Any money which belongs to the Commission or the Conciliator and which is not immediately required for expenditure by the Commission or the Conciliator may be invested pursuant to section 25 of the Public Finance Act 1989.
+(3) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause [(2)](#DLM305781), to a person who holds office as a Commissioner or the General manager or, as the case may be, is in the service of the Commission as an employee and (in any such case) is a contributor to the Government Superannuation Fund, **controlling authority**, in relation to the person, means the Commission.
 
-<a id="LMS1207535"></a>
+<details><summary>Amendment history</summary>
 
-#### 11 Commission or Conciliator not to borrow without consent of Minister of Finance
+- Subclause (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting “and for the General manager and for any of the employees of the Commission”.
 
-Notwithstanding anything in section 4(2) of this Act, the Commission or the Conciliator shall not borrow or contract to borrow any money, or renew any loan made to the Commission or the Conciliator, without the prior written consent of the Minister of Finance.
+</details>
 
-<a id="LMS1207536"></a>
+<a id="DLM305784"></a>
 
-#### 12 Seal
+#### 7 Certain Acts do not apply to staff of Commission
 
-The seal of the Commission shall be judicially noticed in all Courts and for all purposes.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1207537"></a>
+- Clauses 7 to 16 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-#### 13 Exemption from income tax
+</details>
 
-The income of the Commission and the Conciliator shall be exempt from income tax.
+*\[Repealed\]*
 
-<a id="LMS1207538"></a>
+<a id="DLM305786"></a>
 
-#### 14 Crown entities
+#### 8 Services for Commission
 
-(1) The Commission and the Conciliator shall each be a Crown entity for the purposes of the Public Finance Act 1989.
+<details><summary>Amendment history</summary>
 
-(2) The annual financial statements of the Commission and of the Conciliator shall be audited by the Audit Office, which, for that purpose, shall have and may exercise all such powers as it has under the Public Finance Act 1977 in respect of public money and stores.
+- Clauses 7 to 16 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-<a id="LMS1207552"></a>
+</details>
 
-## SECOND SCHEDULE Enactments Amended
+*\[Repealed\]*
 
-Section 145
+<a id="DLM305788"></a>
 
-| Act Amended | Amendment |
-| --- | --- |
-| 1958, No. 109—The Police Act 1958 (R.S. Vol. 26, p. 669) | By inserting, after section 5, the following section:<br>#### “5A Members may be removed for incompatible behaviour<br>(“(1) The Commissioner may institute the removal of a member of the Police from that member’s employment if, following an inquiry under section 12 of this Act into alleged misconduct (in the case of a sworn member of the Police), or following an investigation into alleged serious misconduct (in the case of a non-sworn member of the Police), the Commissioner has reasonable grounds for believing—<br>- (“(a) That the member has behaved in a manner which is incompatible with the maintenance of good order and discipline within the Police or which tends to bring the Police into disrepute; and<br>- (“(b) That the removal of the member is necessary to maintain good order and discipline within the Police or to avoid bringing the Police into disrepute.<br>(“(2) Subsection (1) of this section applies to behaviour of any kind including, but not limited to, sexual behaviour or a heterosexual, homosexual, lesbian, or bisexual kind.” |
-| By omitting from section 88(3) the words “Human Rights Commission Act 1977”, and substituting the words “Human Rights Act 1993”. |  |
-| By repealing section 95 (as substituted by section 14 of the Police Amendment Act 1989 and amended by section 14 of the Police Amendment Act 1991), and substituting the following section:<br>#### “95 Choice of procedures<br>(“(1) Where the circumstances giving rise to a personal grievance by a member are also such that that member would be entitled to make a complaint under the Human Rights Act 1993, or would be entitled to invoke any provision in this Act (other than a provision applicable in relation to personal grievances), the member may take one, but not both, of the following steps:<br>- (“(a) The member may invoke, in relation to those circumstances, the procedures applicable in relation to personal grievances under this Act:<br>- (“(b) The member may make, in relation to those circumstances, a complaint under the Human Rights Act 1993, or may invoke any provision in this Act (other than a provision applicable in relation to personal grievances).<br>(“(2) For the purposes of subsection (1)(b) of this section, a member makes a complaint when the Complaints Division referred to in section 12(1) of the Human Rights Act 1993 accepts the complaint for investigation or conciliation.” |  |
-| 1972, No. 118—The Equal Pay Act 1972 (R.S. Vol. 18, p. 85) | By omitting from section 2A(2) (as enacted by section 3(1) of the Equal Pay Amendment Act 1991) the words “Human Rights Commission Act 1977”, and substituting the words “Human Rights Act 1993”. |
-| 1975, No. 9—The Ombudsmen Act 1975 (R.S. Vol. 21, p. 657) | By inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:<br>“The Human Rights Commission.” |
-| 1982, No. 156—The Official Information Act 1982 (R.S. Vol. 21, p. 579) | By omitting from the First Schedule (as substituted by section 23(1) of the Official Information Amendment Act 1987) the item relating to the Human Rights Commission. |
-| 1983, No. 130—The Films Act 1983 | By inserting in Part II of the Schedule, in its appropriate alphabetical order, the following item:<br>“The Human Rights Commission.” |
-| 1986, No. 120—The Residential Tenancies Act 1986 | By repealing subsection (5) of section 12, and substituting the following subsection:<br>(“(5) Nothing in this section shall limit or affect the application to the letting of residential premises of any of the provisions of the Human Rights Act 1993 relating to unlawful discrimination against persons on any of the prohibited grounds of discrimination in the Human Rights Act 1993.” |
-| 1988, No. 162—The State-Owned Enterprises Amendment Act (No. 4) 1988 | By repealing section 6, and substituting the following section:<br>#### “6 Choice of procedure<br>Where the circumstances giving rise to a personal grievance by a person employed by Radio New Zealand Limited or Television New Zealand Limited are also such that that person would be entitled to make a complaint under the Human Rights Act 1993, or to exercise a right of review or appeal, that person may take one, but not more than one, of the following steps:<br>- (“(a) The person may invoke, in relation to those circumstances, the procedures applicable in relation to personal grievances under the relevant employment contract:<br>- (“(b) The person may make, in relation to those circumstances, a complaint under the Human Rights Act 1993:<br>- (“(c) The person may exercise the right of review or appeal.” |
-| 1988, No. 163—The New Zealand Symphony Orchestra Act 1988 | By repealing section 10, and substituting the following section:<br>#### “10 Choice of procedure<br>Where the circumstances giving rise to a personal grievance by a person employed by the company are also such that that person would be entitled to make a complaint under the Human Rights Act 1993, or to exercise a right of review or appeal, that person may take one, but not more than one, of the following steps:<br>- (“(a) The person may invoke, in relation to those circumstances, the procedures applicable in relation to personal grievances under the relevant employment contract:<br>- (“(b) The person may make, in relation to those circumstances, a complaint under the Human Rights Act 1998:<br>- (“(c) The person may exercise the right of review or appeal.” |
-| 1989, No. 25—The Broadcasting Act 1989 | By repealing clause 7 of the First Schedule, and substituting the following clause:<br>#### “7 Choice of procedure<br>Where the circumstances giving rise to a personal grievance by a person employed by the Authority or the Commission are also such that that person would be entitled to make a complaint under the Human Rights Act 1993, or to exercise a right of review or appeal, that person may take one, but not more than one, of the following steps:<br>- (“(a) The person may invoke, in relation to those circumstances, the procedures applicable in relation to personal grievances under the relevant employment contract:<br>- (“(b) The person may make, in relation to those circumstances, a complaint under the Human Rights Act 1993:<br>- (“(c) The person may exercise the right or review or appeal.” |
-| 1989, No. 63—The Sale of Liquor Act 1989 | By repealing subsection (2) of section 15, and substituting the following subsection:<br>(“(2) Subsection (1) of this section applies subject to the Human Rights Act 1993.” |
-| By repealing subsection (2) of section 38, and substituting the following subsection:<br>(“(2) Subsection (1) of this section applies subject to the Human Rights Act 1993.” |  |
-| By repealing subsection (2) of section 61, and substituting the following subsection:<br>(“(2) Subsection (1) of this section applies subject to the Human Rights Act 1993.” |  |
-| By repealing subsection (2) of section 81, and substituting the following subsection:<br>(“(2) Subsection (1) of this section applies subject to the Human Rights Act 1993.” |  |
-| 1990, No. 28—The Defence Act 1990 | By inserting, after section 33, the following section:<br>#### “33A Age requirements<br>Nothing in section 22 of the Human Rights Act 1993 shall apply to age requirements relating to recruitment, terms of service, or retirement in respect of service in the Armed Forces, excluding the category of General Service Hands.” |
-| By inserting, after section 57, the following heading and section:<br>### “Discharge or Release from Services for Incompatible Behaviour<br>#### “57A Members may be discharged or released for incompatible behaviour<br>(“(1) The Chief of Defence Force may institute the discharge or release of a member of the Services if the Chief of Defence Force has reasonable grounds for believing—<br>- (“(a) That the member has behaved in a manner which is incompatible with the maintenance of good order and discipline within a Service or which tends to bring a Service into disrepute; and<br>- (“(b) That the discharge or release of the member is necessary—<br>- (“(i) To maintain good order and discipline; or<br>- (“(ii) To avoid prejudice to the reputation of that Service.<br>(“(2) Subsection (1) of this section applies to behaviour of any kind including, but not limited to, sexual behaviour of a heterosexual, homosexual, lesbian, or bisexual kind.” |  |
-| 1990, No. 109—The New Zealand Bill of Rights Act 1990 | By repealing section 19, and substituting the following section:<br>#### “19 Freedom from discrimination<br>(“(1) Everyone has the right to freedom from discrimination on the grounds of discrimination in the Human Rights Act 1993.<br>(“(2) Measures taken in good faith for the purpose of assisting or advancing persons or groups of persons disadvantaged because of discrimination that is unlawful by virtue of Part II of the Human Rights Act 1993 do not constitute discrimination.” |
-| 1991, No. 22—The Employment Contracts Act 1991 | By omitting from section 26(e) the words “Human Rights Commission Act 1977 or the Race Relations Act 1971”, and substituting the words “Human Rights Act 1993”. |
-| By omitting from section 28(3) the words “Human Rights Commission Act 1977”, and substituting the words “Human Rights Act 1993”. |  |
-| By repealing section 39, and substituting the following section:<br>#### “39 Choice of procedures<br>(“(1) Where the circumstances giving rise to a personal grievance by an employee are also such that that employee would be entitled to make a complaint under the Human Rights Act 1993, the employee may take one, but not both, of the following steps:<br>- (“(a) The employee may invoke, in relation to those circumstances, the procedures applicable in relation to personal grievances under the relevant employment contract:<br>- (“(b) The employee may make, in relation to those circumstances, a complaint under the Human Rights Act 1993.<br>(“(2) For the purposes of subsection (1)(b) of this section, an employee makes a complaint when the Complaints Division referred to in section 12(1) of the Human Rights Act 1993 accepts the complaint for investigation or conciliation.” |  |
-| 1993, No. 28—The Privacy Act 1993 | By repealing section 89, and substituting the following section:<br>#### “89 Certain provisions of Human Rights Act 1993 to apply<br>Sections 89 to 92 and Part IV of the Human Rights Act 1993 shall apply, with such modifications as are necessary, in respect of proceedings under section 82 or section 83 of this Act as if they were proceedings under section 83 of that Act.” |
+#### 9 Funds of Commission
 
-<a id="LMS1207553"></a>
+<details><summary>Amendment history</summary>
 
-## THIRD SCHEDULE Enactments Repealed
+- Clauses 7 to 16 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-Section 146
+</details>
 
-1971, No. 150—The Race Relations Act 1971. (R.S. Vol. 14, p. 479.)
+*\[Repealed\]*
 
-1977, No. 49—The Human Rights Commission Act 1977. (R.S. Vol. 18, p. 227.)
+<a id="DLM305790"></a>
 
-1981, No. 127—The Human Rights Commission Amendment Act 1981. (R.S. Vol. 18, p. 284.)
+#### 10 Bank accounts
 
-1982, No. 77—The Human Rights Commission Amendment Act 1982. (R.S. Vol. 18, p. 284.)
+<details><summary>Amendment history</summary>
 
-1983, No. 56—The Human Rights Commission Amendment Act 1983. (R.S. Vol. 18, p. 285.)
+- Clauses 7 to 16 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-1985, No. 23—The Human Rights Commission Amendment Act 1985. (R.S. Vol. 18, p. 287.)
+</details>
 
-1986, No. 33—The Homosexual Law Reform Act 1986: Section 8.
+*\[Repealed\]*
 
-1987, No. 8—The Official Information Amendment Act 1987: So much of the Third Schedule as relates to the Human Rights Commission Act 1977. (R.S. Vol. 21, p. 648.)
+<a id="DLM305792"></a>
 
-1989, No. 44—The Public Finance Act 1989: So much of the First Schedule as relates to the Human Rights Commission Act 1977.
+#### 11 Investment of money
 
-1989, No. 63—The Sale of Liquor Act 1989: So much of the First Schedule as relates to the Human Rights Commission Act 1977.
+<details><summary>Amendment history</summary>
 
-1989, No. 127—The Race Relations Amendment Act 1989.
+- Clauses 7 to 16 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-1990, No. 41—The Commerce Amendment Act 1990: Section 45.
+</details>
 
-1990, No. 126—The National Provident Fund Restructuring Act 1990: So much of the Sixth Schedule as relates to the Race Relations Act 1971, and so much of that Schedule as relates to the Human Rights Commission Act 1977.
+*\[Repealed\]*
 
-1991, No. 22—The Employment Contracts Act 1991: Sections 161 and 162.
+<a id="DLM305794"></a>
 
-1991, No. 29—The Police Amendment Act 1991: Section 14.
+#### 12 Borrowing
 
-1991, No. 60—The Judicature Amendment Act 1991: So much of the Schedule as relates to the Human Rights Commission Act 1977.
+<details><summary>Amendment history</summary>
 
-1991, No. 132—The Human Rights Commission Amendment Act 1991.
+- Clauses 7 to 16 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-1992, No. 16—The Human Rights Commission Amendment Act 1992.
+</details>
 
-1993, No. 35—The Human Rights Commission Amendment Act 1993.
+*\[Repealed\]*
 
-This Act is administered in the Department of Justice.
+<a id="DLM305796"></a>
+
+#### 13 Seal
+
+<details><summary>Amendment history</summary>
+
+- Clauses 7 to 16 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM305798"></a>
+
+#### 14 Tax status
+
+<details><summary>Amendment history</summary>
+
+- Clauses 7 to 16 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM305900"></a>
+
+#### 15 Crown entity
+
+<details><summary>Amendment history</summary>
+
+- Clauses 7 to 16 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM305902"></a>
+
+#### 16 Auditor
+
+<details><summary>Amendment history</summary>
+
+- Clauses 7 to 16 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM305904"></a>
+
+## Schedule 2 Administrative provisions applying in respect of office of human rights proceedings
+
+Section [20H(2)](#DLM304455)
+
+<details><summary>Amendment history</summary>
+
+- An item relating to the Employment Contracts Act 1991 in the previous schedule was repealed, as from 2 October 2000, by section [241](../2000/24-employment-relations-act-2000.md#DLM61488) Employment Relations Act 2000 (2000 No 24).
+- An item relating to the Films Act 1983 was omitted, as from 1 October 1994, by section [150(2)](94-films-videos-and-publications-classification-act-1993.md#DLM314425) Films, Videos, and Publications Classification Act 1993 (1993 No 94).
+- An item relating to the Residential Tenancies Act 1986 was omitted, as from 1 May 1996, by section [5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/7-road-user-charges-amendment-act-1997.md) Residential Tenancies Amendment Act 1997 (1997 No 7).
+- Schedule 2 was substituted, as from 1 January 2002, by section [43](../2001/96-human-rights-amendment-act-2001.md#DLM122517) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="DLM305909"></a>
+
+#### 1 Interpretation
+
+In this schedule, unless the context otherwise requires,—
+
+**Director** means the Director of Human Rights Proceedings, or alternate Director of Human Rights Proceedings, appointed under section [20A](#DLM304432)
+
+**functions** include powers or duties
+
+**Office** means the Office of Human Rights Proceedings referred to in section [20](#DLM304429).
+
+<a id="DLM305916"></a>
+
+#### 2 Staff
+
+(1) The Director may, in accordance with this clause, appoint any employees (including acting or temporary or casual employees) that he or she considers necessary for the efficient carrying out of the functions of the Director.
+
+(2) Employees appointed under this clause are employed on any terms and conditions of employment the Director determines.
+
+(3) Subclause [(2)](#DLM305916) is subject to section [116](../2004/115-crown-entities-act-2004.md#DLM330366) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), except that the reference in section [116(1)](../2004/115-crown-entities-act-2004.md#DLM330366) to agreement by a Crown entity must be read as a reference to agreement by the Director.
+
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Subclause (3) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subclause (4) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+<a id="DLM305919"></a>
+
+#### 3 Employment principles
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM305921"></a>
+
+#### 4 Appointment of experts
+
+(1) The Director may, as and when the need arises, appoint any person (other than a Commissioner) who, in the Director's opinion, possesses expert knowledge or is otherwise able to assist in connection with the exercise or performance of the functions of the Director to make such inquiries or to conduct such research or to make such reports or to render such other services as may be necessary for the efficient exercise or performance by the Office of the functions of the Director.
+
+(2) The Office must pay persons appointed under this clause, for services rendered by them, fees or commission or both at such rates as the Director thinks fit, and may separately reimburse them for expenses reasonably incurred in rendering services for the Office.
+
+<a id="DLM305922"></a>
+
+#### 5 Application of [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) to Director
+
+Sections [47](../2004/115-crown-entities-act-2004.md#DLM329975) and [48](../2004/115-crown-entities-act-2004.md#DLM329976) and [120 to 126](../2004/115-crown-entities-act-2004.md#DLM330372) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply to the Director, with all necessary modifications, as if he or she were a member of the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Subclauses (1) and (2) were amended, as from 1 April 2003, by section [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting “Remuneration Authority” for “Higher Salaries Commission”.
+- Clause 5 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+<a id="DLM305925"></a>
+
+#### 6 Superannuation or retiring allowances
+
+(1) For the purpose of providing superannuation or retiring allowances for the Director, the Office may, out of the funds of the Office, make payments to or subsidise any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+
+(2) Despite anything in this Act, any person who, immediately before being appointed as the Director or, as the case may be, becoming an employee of the Office, is a contributor to the Government Superannuation Fund under Part [2](../1956/47-superannuation-act-1956.md#DLM446395) or Part [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) is deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to hold office as the Director or, as the case may be, to be an employee of the Office, and that Act applies to that person in all respects as if that person's service as the Director or, as the case may be, as an employee of that kind were Government service.
+
+(3) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause [(2)](#DLM305925), to a person who holds office as the Director or, as the case may be, is in the service of the Office as an employee and (in any such case) is a contributor to the Government Superannuation Fund, **controlling authority**, in relation to the person, means the Office.
+
+<details><summary>Amendment history</summary>
+
+- Subclause (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting “and for any of the employees of the office”.
+
+</details>
+
+<a id="DLM305928"></a>
+
+#### 7 Certain Acts do not apply to staff of Office
+
+<details><summary>Amendment history</summary>
+
+- Clauses 7 to 11 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM305930"></a>
+
+#### 8 Services for Office
+
+<details><summary>Amendment history</summary>
+
+- Clauses 7 to 11 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM305932"></a>
+
+#### 9 Funds of Office
+
+<details><summary>Amendment history</summary>
+
+- Clauses 7 to 11 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM305934"></a>
+
+#### 10 Bank accounts
+
+<details><summary>Amendment history</summary>
+
+- Clauses 7 to 11 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM305936"></a>
+
+#### 11 Investment of money
+
+<details><summary>Amendment history</summary>
+
+- Clauses 7 to 11 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM305938"></a>
+
+#### 12 Address for service
+
+The address for service of the Director and of the Office is the address of the main premises of the Office.
+
+<a id="DLM305939"></a>
+
+## Schedule 3 Enactments repealed
+
+Section [146](#DLM305712)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 was repealed, as from 1 January 2002, by section [43](../2001/96-human-rights-amendment-act-2001.md#DLM122517) Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
