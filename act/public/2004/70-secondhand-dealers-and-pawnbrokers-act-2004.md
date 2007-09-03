@@ -9,11 +9,9 @@ assent: "2004-07-06"
 
 # Secondhand Dealers and Pawnbrokers Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2004-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 6 July 2004
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -31,9 +29,9 @@ This Act is the Secondhand Dealers and Pawnbrokers Act 2004.
 
 #### 2 Commencement
 
-(1) This Act (except section 84 (Regulations)) comes into force on 1 April 2005.
+(1) This Act (except section [84](#DLM305670) (Regulations)) comes into force on 1 April 2005.
 
-(2) Section 84 comes into force on the day after the date on which this Act receives the Royal assent.
+(2) Section [84](#DLM305670) comes into force on the day after the date on which this Act receives the Royal assent.
 
 <a id="DLM305118"></a>
 
@@ -51,17 +49,17 @@ The purpose of this Act is—
 
 In this Act, unless the context otherwise requires,—
 
-**article** means an article of a type listed in Schedule 1 (as from time to time amended by regulations made under this Act)
+**article** means an article of a type listed in Schedule [1](#DLM305678) (as from time to time amended by regulations made under this Act)
 
-**authorised identification** means a form of identification specified in Schedule 2 (as from time to time amended by regulations made under this Act)
+**authorised identification** means a form of identification specified in Schedule [2](#DLM305679) (as from time to time amended by regulations made under this Act)
 
 **buyback contract** means a contract under which a seller sells goods to a buyer on condition that the seller can repurchase the goods at some future date, but at a price greater than the buyer paid for them
 
-**certificate** means a certificate of approval issued under section 28
+**certificate** means a certificate of approval issued under section [28](#DLM305194)
 
 **certified copy** means a copy, certified by the Licensing Authority, of a licence
 
-**contact address** means, in relation to a person, the person’s postal address and also, if the person’s residential address is different from the postal address, the person’s residential address
+**contact address** means, in relation to a person, the person's postal address and also, if the person's residential address is different from the postal address, the person's residential address
 
 **dispose of**, in relation to goods, includes—
 
@@ -70,30 +68,30 @@ In this Act, unless the context otherwise requires,—
 
 **itinerant secondhand dealer** means a secondhand dealer who does not have premises from which he or she regularly engages in secondhand dealing
 
-**licence** means a secondhand dealer and pawnbroker licence issued under section 9 or section 10
+**licence** means a secondhand dealer and pawnbroker licence issued under section [9](#DLM305173) or section [10](#DLM305174)
 
 **licensed secondhand dealer and pawnbroker** means the holder of a current licence; and—
 
-- (a) **licensed secondhand dealer** means a secondhand dealer who holds a current licence; and
-- (b) **licensed pawnbroker** means a pawnbroker who holds a current licence
+- (a) licensed secondhand dealer means a secondhand dealer who holds a current licence; and
+- (b) licensed pawnbroker means a pawnbroker who holds a current licence
 
-**Licensing Authority** means the Licensing Authority of secondhand dealers and pawnbrokers appointed under section 70; and includes a Deputy Licensing Authority
+**Licensing Authority** means the Licensing Authority of secondhand dealers and pawnbrokers appointed under section [70](#DLM305653); and includes a Deputy Licensing Authority
 
 **pawnbroker** means a person—
 
 - (a) who, in expectation of profit, gain, or reward, lends money on the security of goods of which the person takes possession, but not ownership; and
 - (b) who is not a secondhand dealer or the employee of a secondhand dealer and pawnbroker
 
-**person concerned in the management of the company means**, in relation to a company,—
+**person concerned in the management of the company** means, in relation to a company,—
 
-- (a) a director of the company, as that term is defined in section 126 of the Companies Act 1993; and
+- (a) a director of the company, as that term is defined in section [126](../1993/105-companies-act-1993.md#DLM320630) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and
 - (b) the chief executive of the company, or any person occupying the equivalent position
 
 **prescribed** means prescribed by regulations made under this Act
 
 **promoter** means a person who carries on a business of letting or otherwise providing space to stallholders for the purpose of running a market or fair at which any of the stalls are or may be used for the purpose of secondhand dealing
 
-**public auction** means an auction that complies with the Auctioneers Act 1928, the Auctioneers Regulations 1958, and any relevant regulations made under this Act
+**public auction** means an auction that complies with the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md), the [Auctioneers Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/25-auctioneers-regulations-1958.md), and any relevant regulations made under this Act
 
 **responsible Minister** means the Minister of the Crown who is responsible for the department that is authorised by the Prime Minister to provide administrative support to the Licensing Authority
 
@@ -107,18 +105,18 @@ In this Act, unless the context otherwise requires,—
 **secondhand dealer** means a person—
 
 - (a) who buys (for the purpose of trade), sells, exchanges, or otherwise deals in secondhand articles or scrap metal; and
-- (b) who is not a pawnbroker or the employee of a second-hand dealer and pawnbroker
+- (b) who is not a pawnbroker or the employee of a secondhand dealer and pawnbroker
 
-**secondhand dealer and pawnbroker** means any 1 or more of the following:
+**secondhand dealer and pawnbroker** means any 1 or more of the following
 
 - (a) a secondhand dealer:
 - (b) a pawnbroker:
 - (c) a person who, not being an employee of a secondhand dealer or a pawnbroker, acts as both a secondhand dealer and as a pawnbroker
 
-**specified offence** means an offence under any of the following:
+**specified offence** means an offence under any of the following
 
-- (a) sections 217 to 265 of the Crimes Act 1961 (which relate to crimes against rights of property):
-- (b) the Fair Trading Act 1986
+- (a) sections [217 to 265](../1961/43-crimes-act-1961.md#DLM329886) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (which relate to crimes against rights of property):
+- (b) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)
 
 **transaction** means the passing of possession of goods from a seller to a secondhand dealer, or from a seller or pledger to a pawnbroker
 
@@ -147,14 +145,14 @@ This Act binds the Crown.
 (3) For the purposes of this Act, a person is presumed (in the absence of evidence to the contrary) to be engaged in business as a secondhand dealer if, in any 12-month period, the person—
 
 - (a) buys secondhand articles or scrap metal, for the purpose of trade, on 6 or more different days; or
-- (b) sells, exchanges, or otherwise deals in secondhand articles or scrap metal (being articles or scrap metal acquired for the purpose of trade)—
+- (b) sells, exchanges, or otherwise deals in secondhand articles or scrap metal (being articles or scrap metal acquired for the purpose of trade)
   - (i) on 6 or more different days; or
   - (ii) so as to receive revenue of $2,000 or more from the sale, exchange, or dealing.
 
 (4) For the purposes of this Act, the following are not engaged in business as secondhand dealers when selling secondhand articles or scrap metal:
 
-- (a) an auctioneer who is licensed under the Auctioneers Act 1928 and is selling the secondhand articles or scrap metal at auction under that Act:
-- (b) a charitable or non-profit organisation that sells second-hand articles or scrap metal, but only if—
+- (a) an auctioneer who is licensed under the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) and is selling the secondhand articles or scrap metal at auction under that Act:
+- (b) a charitable or non-profit organisation that sells secondhand articles or scrap metal, but only if—
   - (i) no article, and none of the scrap metal, sold is acquired by the organisation by purchase or for valuable consideration; and
   - (ii) any proceeds of sale are used solely for the purposes of the organisation:
 - (c) an internet auction provider:
@@ -195,7 +193,7 @@ This Act binds the Crown.
 
 (3) An application by an individual must be accompanied by 2 photographs of the applicant, authenticated in the prescribed manner, and must include the following information:
 
-- (a) the applicant’s full name, residential address, and date of birth:
+- (a) the applicant's full name, residential address, and date of birth:
 - (b) the name under which the applicant engages in business:
 - (c) the street address of the principal place of business used by the applicant for business purposes (unless the applicant is or proposes to be an itinerant secondhand dealer) and the street address of every other place of business used by the applicant:
 - (d) the postal address (if any) used by the applicant for business purposes:
@@ -204,7 +202,7 @@ This Act binds the Crown.
 
 (4) An application by a company must include the following information:
 
-- (a) the applicant’s name:
+- (a) the applicant's name:
 - (b) the registered address of the company:
 - (c) the street address of the principal place of business used by the applicant for business purposes (unless the applicant is or proposes to be an itinerant secondhand dealer) and the street address of every other place of business used by the applicant:
 - (d) the full name and date of birth of every person involved in the management of the company:
@@ -218,10 +216,10 @@ This Act binds the Crown.
 
 (1) The Licensing Authority must issue a licence to an applicant who is an individual if—
 
-- (a) the applicant holds, or is eligible to hold, a certificate (see section 28(1)); and
-- (b) the application complies with the requirements of section 8(2).
+- (a) the applicant holds, or is eligible to hold, a certificate (see section [28(1)](#DLM305194)); and
+- (b) the application complies with the requirements of section [8(2)](#DLM305172).
 
-(2) If an applicant does not hold a certificate, sections 24 to 27 apply as if the applicant were an applicant for a certificate.
+(2) If an applicant does not hold a certificate, sections [24 to 27](#DLM305190) apply as if the applicant were an applicant for a certificate.
 
 (3) A licence issued to an individual must contain a photograph of the licence holder.
 
@@ -231,20 +229,20 @@ This Act binds the Crown.
 
 (1) The Licensing Authority must issue a licence to an applicant that is a company if—
 
-- (a) the company is not disqualified under subsection (3) from holding a licence; and
+- (a) the company is not disqualified under subsection [(3)](#DLM305174) from holding a licence; and
 - (b) either—
-  - (i) every person concerned in the management of the company is eligible to hold a certificate in his or her own right (see section 28(1)); or
+  - (i) every person concerned in the management of the company is eligible to hold a certificate in his or her own right (see section [28(1)](#DLM305194)); or
   - (ii) only one person is concerned in the management of the company and that person holds a certificate; and
-- (c) the application complies with the requirements of section 8(2).
+- (c) the application complies with the requirements of section [8(2)](#DLM305172).
 
-(2) If more than one person is concerned in the management of an applicant that is a company, every person involved in the management must be checked under sections 24 to 27 to ascertain whether the person is currently eligible to hold a certificate, whether or not the person holds a certificate.
+(2) If more than one person is concerned in the management of an applicant that is a company, every person involved in the management must be checked under sections [24 to 27](#DLM305190) to ascertain whether the person is currently eligible to hold a certificate, whether or not the person holds a certificate.
 
 (3) A company is disqualified from holding a licence if it—
 
 - (a) has been convicted within the past 5 years of a specified offence; or
 - (b) has had a licence cancelled within the past 5 years.
 
-(4) For the purpose of checking whether or not a company is disqualified from holding a licence, the Licensing Authority may seek information about the company’s criminal convictions.
+(4) For the purpose of checking whether or not a company is disqualified from holding a licence, the Licensing Authority may seek information about the company's criminal convictions.
 
 <a id="DLM305175"></a>
 
@@ -256,7 +254,7 @@ If the Licensing Authority declines an application, he or she must immediately n
 
 #### 12 Certified copies of licence
 
-(1) When the Licensing Authority issues a licence, he or she must also issue as many certified copies of the licence as may be necessary to enable the licence holder to comply with section 36(2).
+(1) When the Licensing Authority issues a licence, he or she must also issue as many certified copies of the licence as may be necessary to enable the licence holder to comply with section [36(2)](#DLM305607).
 
 (2) A certified copy need not be in the same form as a licence.
 
@@ -266,11 +264,11 @@ If the Licensing Authority declines an application, he or she must immediately n
 
 (1) A person who holds a licence is authorised to carry on business as a secondhand dealer or to act as a pawnbroker, or to do both.
 
-(2) The obligations relating to all licence holders are set out in section 17 and subpart 1 of Part 3.
+(2) The obligations relating to all licence holders are set out in section [17](#DLM305181) and subpart [1](#DLM305605) of Part 3.
 
-(3) The additional obligations relating specifically to licensed secondhand dealers are set out in subpart 2 of Part 3.
+(3) The additional obligations relating specifically to licensed secondhand dealers are set out in subpart [2](#DLM305614) of Part 3.
 
-(4) The additional obligations relating specifically to licensed pawnbrokers are set out in subpart 3 of Part 3.
+(4) The additional obligations relating specifically to licensed pawnbrokers are set out in subpart [3](#DLM305626) of Part 3.
 
 1963 No 10 s 6
 
@@ -280,7 +278,7 @@ If the Licensing Authority declines an application, he or she must immediately n
 
 (1) An individual who holds a licence is regarded as holding a certificate for the purposes of this Act.
 
-(2) Without limiting the general application of subsection (1), it applies, for example, to section 19, section 20, and section 32.
+(2) Without limiting the general application of subsection [(1)](#DLM305178), it applies, for example, to section [19](#DLM305184), section [20](#DLM305185), and section [32](#DLM305199).
 
 <a id="DLM305179"></a>
 
@@ -293,11 +291,11 @@ If the Licensing Authority declines an application, he or she must immediately n
 
 (2) A licence may be renewed.
 
-(3) Despite subsection (1), if an application for renewal of a licence is made before the expiry of the licence, the licence continues in force until the application for renewal is determined.
+(3) Despite subsection [(1)](#DLM305179), if an application for renewal of a licence is made before the expiry of the licence, the licence continues in force until the application for renewal is determined.
 
-(4) Sections 8 to 12 apply to an application for renewal of a licence as if the application were an application for a licence.
+(4) Sections [8 to 12](#DLM305172) apply to an application for renewal of a licence as if the application were an application for a licence.
 
-(5) A renewed licence is to be treated for all purposes as a new licence issued under section 9 or section 10, as applicable.
+(5) A renewed licence is to be treated for all purposes as a new licence issued under section [9](#DLM305173) or section [10](#DLM305174), as applicable.
 
 (6) A licence holder may, at any time, return his or her licence to the Licensing Authority, in which case the licence expires on the date on which the licence (and all certified copies) are received by the Licensing Authority.
 
@@ -312,17 +310,17 @@ If the Licensing Authority declines an application, he or she must immediately n
 - (a) in the case of a licence held by an individual, if the licence holder ceases to be eligible to hold a certificate; or
 - (b) in the case of a licence held by a company,—
   - (i) if any person concerned in the management of the company is not eligible, or ceases to be eligible, to hold a certificate; or
-  - (ii) if the company is disqualified (under section 10(3)) from holding a licence; or
+  - (ii) if the company is disqualified (under section [10(3)](#DLM305174)) from holding a licence; or
 - (c) in either case, if the Licensing Authority is satisfied that the licence was issued by fraud or mistake.
 
-(2) The Licensing Authority must cancel a licence held by a company if the company is convicted of an offence (other than an offence punishable by no more than a fine not exceeding $2,000) under this Act, unless the Licensing Authority is satisfied that there are special reasons why the company’s licence should not be cancelled.
+(2) The Licensing Authority must cancel a licence held by a company if the company is convicted of an offence (other than an offence punishable by no more than a fine not exceeding $2,000) under this Act, unless the Licensing Authority is satisfied that there are special reasons why the company's licence should not be cancelled.
 
-(3) The Licensing Authority may not cancel a company’s licence under subsection (1)(b)(i) if—
+(3) The Licensing Authority may not cancel a company's licence under subsection [(1)(b)(i)](#DLM305180) if—
 
 - (a) the person concerned in the management of a company has joined the company since it obtained its licence; and
 - (b) within 2 weeks of the person joining, the company has applied to the Licensing Authority to check that the person is eligible to be issued with a certificate; and
 - (c) either—
-  - (i) the Licensing Authority has not yet determined whether or not the person is eligible to hold a certificate; or
+  - (i) the Licensing Authority, has not yet determined whether or not the person is eligible to hold a certificate; or
   - (ii) the Licensing Authority has advised the company, in writing, that the person is not eligible to hold a certificate, but less than 2 weeks has elapsed since the advice was sent.
 
 (4) A cancellation must be in writing, with reasons, and state the date on which the cancellation takes effect.
@@ -335,13 +333,13 @@ If the Licensing Authority declines an application, he or she must immediately n
 
 #### 17 Updating licence information
 
-(1) If any of the details that were included on the licence application change (for example, new places of business are added or a person concerned in the management of the company leaves), the licence holder must immediately advise the Licensing Authority of the change.
+(1) If any of the details that were included on the licence application change (for example. new places of business are added or a person concerned in the management of the company leaves), the licence holder must immediately advise the Licensing Authority of the change.
 
-(2) On receiving advice under subsection (1), the Licensing Authority must, if those details are reflected on the licence that has been issued, issue an amended licence (and certified copies, if applicable). An amended licence is not a new or renewed licence.
+(2) On receiving advice under subsection [(1)](#DLM305181), the Licensing Authority must, if those details are reflected on the licence that has been issued, issue an amended licence (and certified copies, if applicable). An amended licence is not a new or renewed licence.
 
 (3) If an amended licence is issued, the licence holder must immediately return the old licence and any old certified copies of the licence to the Licensing Authority.
 
-(4) A licensed secondhand dealer and pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection (1) or subsection (3).
+(4) A licensed secondhand dealer and pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection [(1)](#DLM305181) or subsection [(3)](#DLM305181).
 
 1908 No 141 s 8; 1963 No 10 s 7
 
@@ -349,13 +347,13 @@ If the Licensing Authority declines an application, he or she must immediately n
 
 #### 18 Licences not transferable, except to temporary licence holder
 
-(1) A licence is not transferable, except in the situation described in subsection (2).
+(1) A licence is not transferable, except in the situation described in subsection [(2)](#DLM305182).
 
 (2) The Licensing Authority may transfer a licence to a temporary licence holder for a period of not more than 6 months if the temporary licence holder is—
 
 - (a) the personal representative of a deceased licence holder; or
 - (b) the assignee in bankruptcy of a licence holder; or
-- (c) the manager, as defined in section 2 of the Protection of Personal and Property Rights Act 1988, of a licence holder.
+- (c) the manager, as defined in section [2](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126533) of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), of a licence holder.
 
 (3) A temporary licence holder has all the rights and responsibilities of a licence holder.
 
@@ -372,11 +370,11 @@ If the Licensing Authority declines an application, he or she must immediately n
 - (a) with the authority of a licensed secondhand dealer, enters into a transaction on behalf of the secondhand dealer; or
 - (b) with the authority of a licensed pawnbroker, issues a pledge ticket on behalf of the pawnbroker.
 
-(2) However, if both the person referred to in subsection (1) and the licence holder believe on reasonable grounds that the person is not disqualified from holding a certificate, then the person need not hold a certificate during the 2 months after he or she is first authorised by the licence holder to enter into transactions or to issue pledge tickets.
+(2) However, if both the person referred to in subsection [(1)](#DLM305184) and the licence holder believe on reasonable grounds that the person is not disqualified from holding a certificate, then the person need not hold a certificate during the 2 months after he or she is first authorised by the licence holder to enter into transactions or to issue pledge tickets.
 
 (3) Every person must hold a certificate if he or she manages, supervises, or controls any person who—
 
-- (a) enters into a transaction on behalf of a licensed second-hand dealer; or
+- (a) enters into a transaction on behalf of a licensed secondhand dealer; or
 - (b) issues a pledge ticket on behalf of a licensed pawnbroker.
 
 1963 No 10 s 8
@@ -385,15 +383,15 @@ If the Licensing Authority declines an application, he or she must immediately n
 
 #### 20 Offences relating to failure to hold certificate
 
-(1) A person who does not hold a certificate, or who is not regarded (under section 14) as holding a certificate, commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she, knowing that he or she does not hold, or is not regarded as holding, a certificate,—
+(1) A person who does not hold a certificate, or who is not regarded (under section [14](#DLM305178)) as holding a certificate, commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she, knowing that he or she does not hold, or is not regarded as holding, a certificate,—
 
-- (a) enters into a transaction on behalf of a licensed second-hand dealer, whether or not the person is in fact authorised by the secondhand dealer to do so; or
+- (a) enters into a transaction on behalf of a licensed secondhand dealer, whether or not the person is in fact authorised by the secondhand dealer to do so; or
 - (b) issues a pledge ticket on behalf of a licensed pawnbroker, whether or not the person is in fact authorised by the pawnbroker to do so; or
 - (c) manages, supervises, or controls any person who enters into a transaction on behalf of a licensed secondhand dealer or issues a pledge ticket on behalf of a licensed pawnbroker.
 
-(2) It is a defence to a charge under subsection (1)(a) or (b) if the person charged proves that he or she was not, at the relevant time, required to hold a certificate, by virtue of section 19(2).
+(2) It is a defence to a charge under subsection [(1)(a)](#DLM305185) or [(b)](#DLM305185) if the person charged proves that he or she was not, at the relevant time, required to hold a certificate, by virtue of section [19(2)](#DLM305184).
 
-(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if, other than in the circumstances described in section 19(2),—
+(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if, other than in the circumstances described in section [19(2)](#DLM305184),—
 
 - (a) he or she authorises a person to engage in transactions or issue pledge tickets on his or her behalf; and
 - (b) the person does not have a certificate; and
@@ -414,8 +412,8 @@ If the Licensing Authority declines an application, he or she must immediately n
 
 (2) The form approved by the Licensing Authority must, without limitation, require the following information to be supplied:
 
-- (a) the applicant’s full name and date of birth:
-- (b) the applicant’s contact address and prescribed contact details:
+- (a) the applicant's full name and date of birth:
+- (b) the applicant's contact address and prescribed contact details:
 - (c) any other prescribed information.
 
 (3) On receipt of an application, the Licensing Authority may make whatever inquiries he or she considers necessary in order to determine whether or not the applicant is disqualified from holding a certificate.
@@ -439,11 +437,11 @@ A person is disqualified from holding a certificate if he or she—
 
 #### 23 Waiver of disqualification
 
-(1) The Licensing Authority may waive disqualification under section 22 if—
+(1) The Licensing Authority may waive disqualification under section [22](#DLM305188) if—
 
 - (a) the disqualified person applies in writing to the Licensing Authority for a waiver; and
 - (b) any prescribed fee is paid; and
-- (c) the disqualification is on 1 or more of the grounds set out in section 22(b) to (h); and
+- (c) the disqualification is on 1 or more of the grounds set out in section [22(b) to (h)](#DLM305188); and
 - (d) the Licensing Authority is satisfied, on the basis of the written material before him or her, that there are special reasons why the person should not be disqualified from holding a certificate.
 
 (2) A person who wishes to seek a waiver of disqualification may do so only in connection with an application for a certificate or licence, or an application for renewal of a certificate or licence, or in connection with the cancellation or suspension of a certificate or the cancellation of a licence.
@@ -465,9 +463,9 @@ A person is disqualified from holding a certificate if he or she—
 (2) On receipt of an application for a certificate, the Licensing Authority must send a copy of the application to—
 
 - (a) the Commissioner of Police; and
-- (b) the person providing the report under subsection (1) (unless the person is the Commissioner of Police).
+- (b) the person providing the report under subsection [(1)](#DLM305190) (unless the person is the Commissioner of Police).
 
-(3) When the Licensing Authority receives the report provided under subsection (1), he or she must send a copy of the report to—
+(3) When the Licensing Authority receives the report provided under subsection [(1)](#DLM305190), he or she must send a copy of the report to—
 
 - (a) the applicant; and
 - (b) the Commissioner of Police, if he or she did not provide that report.
@@ -476,12 +474,12 @@ A person is disqualified from holding a certificate if he or she—
 
 #### 25 Police objection
 
-(1) The Commissioner of Police may, regardless of the content of the report prepared under section 24(1), object to an applicant being granted a certificate on the grounds that the applicant is not a fit and proper person to hold a certificate.
+(1) The Commissioner of Police may, regardless of the content of the report prepared under section [24(1)](#DLM305190), object to an applicant being granted a certificate on the grounds that the applicant is not a fit and proper person to hold a certificate.
 
-(2) Any objection under subsection (1) (a **police objection**) must set out the reasons for it and be made—
+(2) Any objection under subsection [(1)](#DLM305191) (a **police objection**) must set out the reasons for it and be made—
 
-- (a) within 3 weeks of receiving a copy of the application, if the report under section 24(1) is provided by the Commissioner of Police; or
-- (b) within 3 weeks of receiving a copy of the report under section 24(1), if that report is not provided by the Commissioner of Police.
+- (a) within 3 weeks of receiving a copy of the application, if the report under section [24(1)](#DLM305190) is provided by the Commissioner of Police; or
+- (b) within 3 weeks of receiving a copy of the report under section [24(1)](#DLM305190), if that report is not provided by the Commissioner of Police.
 
 (3) The Commissioner of Police must send a copy of the police objection, if any, to the applicant at the same time that it is sent to the Licensing Authority.
 
@@ -498,8 +496,8 @@ A person is disqualified from holding a certificate if he or she—
 
 (2) If an applicant requests a hearing in person,—
 
-- (a) if the applicant is also disqualified from holding a certificate, the Licensing Authority may not hold a hearing on the police objection until after he or she has made a decision under section 23 on whether to waive the disqualification; and
-- (b) if the applicant is not disqualified from holding a certificate, the Licensing Authority must arrange a time and place for the hearing under section 27 and give the Commissioner of Police and the applicant at least 14 days’ written notice of it.
+- (a) if the applicant is also disqualified from holding a certificate, the Licensing Authority may not hold a hearing on the police objection until after he or she has made a decision under section [23](#DLM305189) on whether to waive the disqualification; and
+- (b) if the applicant is not disqualified from holding a certificate, the Licensing Authority must arrange a time and place for the hearing under section [27](#DLM305193) and give the Commissioner of Police and the applicant at least 14 days' written notice of it.
 
 (3) If an applicant sends written submissions to the Licensing Authority, or if the Licensing Authority has not heard from the applicant within 3 weeks of the date on which the notice of objection was sent, the Licensing Authority must, on the basis of the written material before him or her, determine whether to uphold or dismiss the police objection.
 
@@ -507,9 +505,9 @@ A person is disqualified from holding a certificate if he or she—
 
 #### 27 Hearing into police objection
 
-(1) For the purpose of conducting a hearing into a police objection, sections 4 to 12 of the Commissions of Inquiry Act 1908 apply with any necessary modifications as if the Licensing Authority were a Commission appointed under that Act and as if the hearing were an inquiry held under that Act.
+(1) For the purpose of conducting a hearing into a police objection, sections [4 to 12](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145) of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) apply with any necessary modifications as if the Licensing Authority were a Commission appointed under that Act and as if the hearing were an inquiry held under that Act.
 
-(2) Without limiting subsection (1), at a hearing before the Licensing Authority,—
+(2) Without limiting subsection [(1)](#DLM305193), at a hearing before the Licensing Authority,—
 
 - (a) the Commissioner of Police may be represented by any member of the police or by counsel; and
 - (b) the applicant may appear in person or be represented by counsel, or both.
@@ -522,13 +520,13 @@ A person is disqualified from holding a certificate if he or she—
 
 (1) A person is eligible to hold a certificate if—
 
-- (a) the person is not disqualified under section 22 from holding a certificate or, if disqualified, the disqualification has been waived under section 23; and
-- (b) either no police objection has been raised under section 25 in relation to the person, or, if an objection has been raised, the Licensing Authority has dismissed the objection under section 26(3) or section 27(3).
+- (a) the person is not disqualified under section [22](#DLM305188) from holding a certificate or, if disqualified, the disqualification has been waived under section [23](#DLM305189); and
+- (b) either no police objection has been raised under section [25](#DLM305191) in relation to the person, or, if an objection has been raised, the Licensing Authority has dismissed the objection under section [26(3)](#DLM305192) or section [27(3)](#DLM305193).
 
 (2) The Licensing Authority must issue a certificate to an applicant if—
 
 - (a) the applicant is eligible to be issued with a certificate; and
-- (b) the application complies with the requirements in section 21(1).
+- (b) the application complies with the requirements in section [21(1)](#DLM305187).
 
 (3) If the Licensing Authority refuses an application, he or she must notify the applicant in writing, and give reasons for the refusal.
 
@@ -544,7 +542,7 @@ A person is disqualified from holding a certificate if he or she—
 - (b) a licence holder; or
 - (c) a person who is concerned in the management of a company that is a licence holder.
 
-(2) The Licensing Authority must send a copy of any complaint received to the person concerned, and sections 26 and 27 apply as if the complaint were a police objection made under section 25.
+(2) The Licensing Authority must send a copy of any complaint received to the person concerned, and sections [26](#DLM305192) and [27](#DLM305193) apply as if the complaint were a police objection made under section [25](#DLM305191).
 
 (3) If the Licensing Authority upholds the complaint, he or she must,—
 
@@ -552,7 +550,7 @@ A person is disqualified from holding a certificate if he or she—
 - (b) in the case of a licence holder, cancel the licence:
 - (c) in the case of a person concerned in the management of a company that is a licence holder,—
   - (i) advise the company that a police complaint against the person has been upheld and that the person is no longer eligible to hold a certificate; and
-  - (ii) 2 weeks after that advice is sent, cancel the company’s licence unless, within that time, the company advises the Licensing Authority that the person is no longer a person concerned in the management of the company.
+  - (ii) 2 weeks after that advice is sent, cancel the company's licence unless, within that time, the company advises the Licensing Authority that the person is no longer a person concerned in the management of the company.
 
 1908 No 141 s 14; 1963 No 10 s 17
 
@@ -564,11 +562,11 @@ A person is disqualified from holding a certificate if he or she—
 
 (2) A certificate may be renewed.
 
-(3) Despite subsection (1), if an application for renewal of a certificate is made before the expiry of the certificate, the certificate continues in force until the application for renewal is determined.
+(3) Despite subsection [(1)](#DLM305196), if an application for renewal of a certificate is made before the expiry of the certificate, the certificate continues in force until the application for renewal is determined.
 
-(4) Sections 21 to 28 apply to an application for renewal of a certificate as if the application were an application for a certificate.
+(4) Sections [21 to 28](#DLM305187) apply to an application for renewal of a certificate as if the application were an application for a certificate.
 
-(5) A renewed certificate is to be treated for all purposes as a new certificate issued under section 28.
+(5) A renewed certificate is to be treated for all purposes as a new certificate issued under section [28](#DLM305194).
 
 (6) A certificate holder may, at any time, return his or her certificate to the Licensing Authority, in which case the certificate expires on the date it is received by the Licensing Authority.
 
@@ -576,12 +574,12 @@ A person is disqualified from holding a certificate if he or she—
 
 #### 31 Cancellation and suspension of certificates
 
-(1) The Licensing Authority may cancel or suspend a person’s certificate if—
+(1) The Licensing Authority may cancel or suspend a person's certificate if—
 
-- (a) the Licensing Authority upholds a police complaint made under section 29; or
+- (a) the Licensing Authority upholds a police complaint made under section [29](#DLM305195); or
 - (b) the Licensing Authority is satisfied that the person is disqualified from holding a certificate and—
-  - (i) the person has not sought a waiver of disqualification under section 23; or
-  - (ii) the Licensing Authority has refused an application by the person for a waiver of disqualification under section 23; or
+  - (i) the person has not sought a waiver of disqualification under section [23](#DLM305189); or
+  - (ii) the Licensing Authority has refused an application by the person for a waiver of disqualification under section [23](#DLM305189); or
 - (c) the Licensing Authority is satisfied that the certificate was obtained by fraud or mistake.
 
 (2) A cancellation or suspension must be in writing, with reasons, and must state the date on which the cancellation or suspension takes effect.
@@ -598,23 +596,23 @@ A person is disqualified from holding a certificate if he or she—
 
 #### 32 Obligation to show certificate
 
-(1) At any time when a certificate holder is engaged in second-hand dealing or pawnbroking, he or she must, on request by a member of the police, show his or her certificate to that member.
+(1) At any time when a certificate holder is engaged in secondhand dealing or pawnbroking, he or she must, on request by a member of the police, show his or her certificate to that member.
 
-(2) A certificate holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with a request under subsection (1).
+(2) A certificate holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with a request under subsection [(1)](#DLM305199).
 
-(3) Section 83 applies to a charge under subsection (2).
+(3) Section [83](#DLM305668) applies to a charge under subsection [(2)](#DLM305199).
 
 <a id="DLM305600"></a>
 
 #### 33 Updating certificate information
 
-(1) If any of the details that were included on the certificate application change (for example, the certificate holder’s contact address), the certificate holder must advise the Licensing Authority of the change.
+(1) If any of the details that were included on the certificate application change (for example, the certificate holder's contact address), the certificate holder must advise the Licensing Authority of the change.
 
-(2) On receiving advice under subsection (1), the Licensing Authority must, if those details are reflected on the certificate that has been issued, issue an amended certificate. An amended certificate is not a new or renewed certificate.
+(2) On receiving advice under subsection [(1)](#DLM305600), the Licensing Authority must, if those details are reflected on the certificate that has been issued, issue an amended certificate. An amended certificate is not a new or renewed certificate.
 
 (3) If an amended certificate is issued, the certificate holder must immediately return the old certificate to the Licensing Authority.
 
-(4) A certificate holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection (1) or subsection (3).
+(4) A certificate holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection [(1)](#DLM305600) or subsection [(3)](#DLM305600).
 
 1908 No 141 s 8; 1963 No 10 s 7
 
@@ -624,9 +622,9 @@ A person is disqualified from holding a certificate if he or she—
 
 #### 34 Appeals against decision of Licensing Authority
 
-(1) An applicant for a licence or a certificate may appeal to a District Court against a decision by the Licensing Authority relating to the applicant’s application.
+(1) An applicant for a licence or a certificate may appeal to a District Court against a decision by the Licensing Authority relating to the applicant's application.
 
-(2) The holder of a licence or certificate may appeal to a District Court against a decision by the Licensing Authority relating to the renewal, cancellation, or suspension of the holder’s licence or certificate.
+(2) The holder of a licence or certificate may appeal to a District Court against a decision by the Licensing Authority relating to the renewal, cancellation, or suspension of the holder's licence or certificate.
 
 (3) To avoid doubt, there is no appeal under this section against a decision of the Licensing Authority relating to waiver of disqualification.
 
@@ -638,9 +636,9 @@ A person is disqualified from holding a certificate if he or she—
 
 (1) In determining an appeal, a District Court may confirm or reverse the decision of the Licensing Authority.
 
-(2) The District Court’s decision in the determination of an appeal is final.
+(2) The District Court's decision in the determination of an appeal is final.
 
-(3) To avoid doubt, nothing in this section or section 34 affects the right of any person to apply, in accordance with law, for judicial review of a decision of the Licensing Authority.
+(3) To avoid doubt, nothing in this section or section [34](#DLM305602) affects the right of any person to apply, in accordance with law, for judicial review of a decision of the Licensing Authority.
 
 <a id="DLM305604"></a>
 
@@ -660,9 +658,9 @@ A person is disqualified from holding a certificate if he or she—
 
 (2) Every licence holder must ensure that a certified copy of his or her licence is prominently displayed so as to be readily visible to the public at every place of business used by the licence holder for secondhand dealing or pawnbroking purposes.
 
-(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection (1) or subsection (2).
+(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails without reasonable excuse to comply with subsection [(1)](#DLM305607) or subsection [(2)](#DLM305607).
 
-(4) Section 83 applies to a charge under subsection (3).
+(4) Section [83](#DLM305668) applies to a charge under subsection [(3)](#DLM305607).
 
 1908 No 141 s 11; 1963 No 10 s 16
 
@@ -670,7 +668,7 @@ A person is disqualified from holding a certificate if he or she—
 
 #### 37 Employee records
 
-(1) Every licence holder must keep an employee record of every person who is employed by the licence holder in the second-hand dealing or pawnbroking business.
+(1) Every licence holder must keep an employee record of every person who is employed by the licence holder in the secondhand dealing or pawnbroking business.
 
 (2) The employee record must show—
 
@@ -680,8 +678,8 @@ A person is disqualified from holding a certificate if he or she—
 
 (3) The employee record must be kept—
 
-- (a) at the licence holder’s principal place of business; or
-- (b) if the licence holder is an itinerant secondhand dealer, in the possession of that dealer; or
+- (a) at the licence holder's principal place of business; or
+- (b) if the licence holder is an itinerant secondhand dealer, in the. possession of that, dealer; or
 - (c) if regulations provide that employee records may also be kept elsewhere, in accordance with the regulations.
 
 (4) An employer must keep the records on the employee record that relate to each employee for at least 12 months from the date on which the relevant employee ceases employment with the employer.
@@ -706,9 +704,9 @@ A person is disqualified from holding a certificate if he or she—
 - (a) give a receipt for the document; and
 - (b) return it within 2 hours.
 
-(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection (1).
+(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection [(1)](#DLM305609).
 
-(4) Section 83 applies to a charge under subsection (3).
+(4) Section [83](#DLM305668) applies to a charge under subsection [(3)](#DLM305609).
 
 1908 No 141 ss 11, 28, 29; 1963 No 10 s 16
 
@@ -726,13 +724,13 @@ A person is disqualified from holding a certificate if he or she—
 (2) If a member of the police gives a licence holder a notice that specified goods are, or are alleged to be, stolen goods, the licence holder must—
 
 - (a) immediately notify a member of the police if any of the specified goods are offered to the licence holder for sale or pawn; and
-- (b) check whether he or she already has possession of any of the specified goods and, if so, must comply with subsection (1)(a) and (b).
+- (b) check whether he or she already has possession of any of the specified goods and, if so, must comply with subsection [(1)(a)](#DLM305611) and [(b)](#DLM305611).
 
-(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails, with respect to goods that the licence holder knows, suspects, or ought reasonably to know or suspect are stolen goods, to comply with subsection (1)(a) or (b) or subsection (2)(a) or (b).
+(3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails, with respect to goods that the licence holder knows, suspects, or ought reasonably to know or suspect are stolen goods, to comply with subsection [(1)(a)](#DLM305611) or [(b)](#DLM305611) or subsection [(2)(a)](#DLM305611) or [(b)](#DLM305611).
 
-(4) A licence holder may dispose of goods that he or she has reported to the police under this section after holding them for at least 14 days unless, before the expiry of the 14 days, the police issue a hold notice under section 40 with respect to the goods.
+(4) A licence holder may dispose of goods that he or she has reported to the police under this section after holding them for at least 14 days unless, before the expiry of the 14 days, the police issue a hold notice under section [40](#DLM305612) with respect to the goods.
 
-(5) Subsection (4) does not override section 60.
+(5) Subsection [(4)](#DLM305611) does not override section [60](#DLM305638).
 
 1908 No 141 ss 34, 36
 
@@ -746,7 +744,7 @@ A person is disqualified from holding a certificate if he or she—
 
 (3) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she disposes of goods that are identified in a hold notice within 28 days of the issue of the notice without the authority of a member of the police.
 
-(4) Subsection (2) does not override section 60.
+(4) Subsection [(2)](#DLM305612) does not override section [60](#DLM305638).
 
 <a id="DLM305613"></a>
 
@@ -754,9 +752,9 @@ A person is disqualified from holding a certificate if he or she—
 
 (1) A licence holder must, when required to do so by a member of the police, show, or make available to, that member all or any of the goods held by the licence holder for the purpose of secondhand dealing or pawnbroking.
 
-(2) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse, on request by a member of the police, to show or make available to the member any goods as required by subsection (1).
+(2) A licence holder commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse, on request by a member of the police, to show or make available to the member any goods as required by subsection [(1)](#DLM305613).
 
-(3) Section 83 applies to a charge under subsection (2).
+(3) Section [83](#DLM305668) applies to a charge under subsection [(2)](#DLM305613).
 
 <a id="DLM305614"></a>
 
@@ -773,10 +771,10 @@ A person is disqualified from holding a certificate if he or she—
 (2) The dealers record must show the following information with respect to every article acquired by a licensed secondhand dealer in the course of business as a secondhand dealer:
 
 - (a) the identity of the person from whom the article is acquired, which must include—
-  - (i) the person’s full name, contact address, and contact telephone number (if any):
-  - (ii) the manner in which the person’s identity was verified or, if the identity was not verified, the reason for that (as set out in section 43(3)):
-  - (iii) the person’s date of birth (unless the person’s identity was not verified):
-  - (iv) the person’s signature (unless the person’s identity was not verified):
+  - (i) the person's full name, contact address, and contact telephone number (if any):
+  - (ii) the manner in which the person's identity was verified or, if the identity was not verified, the reason for that (as set out in section [43(3)](#DLM305617)):
+  - (iii) the person's date of birth (unless the person's identity was not verified):
+  - (iv) the person's signature (unless the person's identity was not verified):
 - (b) a description of the article and its serial number or other unique identifier (if any):
 - (c) the purchase price paid by the secondhand dealer:
 - (d) the number assigned by the licensed secondhand dealer to the article:
@@ -789,7 +787,7 @@ A person is disqualified from holding a certificate if he or she—
 
 (3) The dealers record must show the following information with respect to all scrap metal acquired by a licensed secondhand dealer in the course of business as a secondhand dealer:
 
-- (a) the identity of the person from whom the scrap metal is acquired, which must include the matters set out in subsection (2)(a):
+- (a) the identity of the person from whom the scrap metal is acquired, which must include the matters set out in subsection [(2)(a)](#DLM305616):
 - (b) a description of the nature and quantity of the scrap metal:
 - (c) the name and signature of the person who conducted the transaction on behalf of the licensed secondhand dealer:
 - (d) the date of the transaction:
@@ -811,12 +809,12 @@ A person is disqualified from holding a certificate if he or she—
 
 #### 43 Verifying identity
 
-(1) A licensed secondhand dealer must verify the identity of the person from whom an article is acquired, except in the circumstances set out in subsection (3).
+(1) A licensed secondhand dealer must verify the identity of the person from whom an article is acquired, except in the circumstances set out in subsection [(3)](#DLM305617).
 
-(2) A person’s identity may be verified for the purposes of subsection (1)—
+(2) A person's identity may be verified for the purposes of subsection [(1)](#DLM305617)—
 
-- (a) by sighting the person’s authorised identification; or
-- (b) by personal knowledge, in which case if any details about the person that are recorded in the secondhand dealer’s dealers record are incorrect, the secondhand dealer is regarded as having made a false entry, without reasonable excuse, in his or her dealers record; or
+- (a) by sighting the person's authorised identification; or
+- (b) by personal knowledge, in which case if any details about the person that are recorded in the secondhand dealer's dealers record are incorrect, the secondhand dealer is regarded as having made a false entry, without reasonable excuse, in his or her dealers record; or
 - (c) by any other prescribed method.
 
 (3) A secondhand dealer need not obtain evidence of the identity of a person from whom goods are acquired in the following situations:
@@ -833,7 +831,7 @@ A person is disqualified from holding a certificate if he or she—
 
 (1) Every dealers record must be kept—
 
-- (a) at the secondhand dealer’s principal place of business; or
+- (a) at the secondhand dealer's principal place of business; or
 - (b) in the case of an itinerant secondhand dealer, in the possession of that dealer; or
 - (c) if regulations provide that dealers records may also be kept elsewhere, in accordance with the regulations.
 
@@ -841,7 +839,7 @@ A person is disqualified from holding a certificate if he or she—
 
 (3) Every dealers record must be kept available for inspection (at any reasonable hour) on request by a member of the police.
 
-(4) A licensed secondhand dealer commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to store his or her dealers record as required by this section.
+(4) A licensed secondhand dealer commits an offence;. and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to store his or her dealers record as required by this section.
 
 1963 No 10 ss 12, 12A
 
@@ -859,9 +857,9 @@ A person is disqualified from holding a certificate if he or she—
 - (a) give a receipt for the document; and
 - (b) return the document to the dealer within 2 hours.
 
-(3) A licensed secondhand dealer commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection (1).
+(3) A licensed secondhand dealer commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection [(1)](#DLM305619).
 
-(4) Section 83 applies to a charge under subsection (3).
+(4) Section [83](#DLM305668) applies to a charge under subsection [(3)](#DLM305619).
 
 ### Secondhand dealing
 
@@ -879,14 +877,14 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 
 (2) Every article acquired by a licensed secondhand dealer in the course of his or her secondhand dealing business must be stored, for the first 14 days after the transaction, in a place at which it can be reasonably conveniently inspected by a member of the police if the member asks to inspect it.
 
-(3) Despite subsection (1), articles need not be retained for 14 days if—
+(3) Despite subsection [(1)](#DLM305622), articles need not be retained for 14 days if—
 
 - (a) the article was acquired by the licensed secondhand dealer from a licensed secondhand dealer and pawnbroker; or
 - (b) the article is returned to the person from whom the licensed secondhand dealer acquired it; or
-- (c) the article is being sold by the licensed secondhand dealer as agent for the owner, and the licensed second-hand dealer notes on his or her dealers record—
-  - (i) the purchaser’s full name, date of birth, contact address, and contact telephone number (if any); and
-  - (ii) the manner in which the licensed secondhand dealer verified the purchaser’s identity, which must be by one of the methods set out in section 43(2); and
-  - (iii) the purchaser’s signature.
+- (c) the article is being sold by the licensed secondhand dealer as agent for the owner, and the licensed secondhand dealer notes on his or her dealers record—
+  - (i) the purchaser's full name, date of birth, contact address, and contact telephone number (if any); and
+  - (ii) the manner in which the licensed secondhand dealer verified the purchaser's identity, which must be by one of the methods set out in section [43(2)](#DLM305617); and
+  - (iii) the purchaser's signature.
 
 1963 No 10 ss 14, 15
 
@@ -896,7 +894,7 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 
 (1) A label in the prescribed form bearing the number assigned by a secondhand dealer to an article must be affixed to the article at all times until it is sold or otherwise disposed of.
 
-(2) Subsection (1) does not apply to the extent that this Act or regulations prescribe otherwise.
+(2) Subsection [(1)](#DLM305623) does not apply to the extent that this Act or regulations prescribe otherwise.
 
 <a id="DLM305624"></a>
 
@@ -911,10 +909,10 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 
 (3) All remaining articles in the group must be treated as a single article for the purposes of this Act, and—
 
-- (a) the individual articles in the group need not be labelled under section 48; and
-- (b) the disposal of the group and the individual articles in it need not be recorded in the dealers record under section 42(2)(g).
+- (a) the individual articles in the group need not be labelled under section [48](#DLM305623); and
+- (b) the disposal of the group and the individual articles in it need not be recorded in the dealers record under section [42(2)(g)](#DLM305616).
 
-(4) The fact that an article is offered for sale at a price of more than $40 (or other prescribed amount) is conclusive proof that the item has or had an apparent resale value of more than that amount.
+(4) The fact that an article is. offered for sale at a price of more than $40 (or other prescribed amount) is conclusive proof that the item has or had an apparent resale value of more than that amount.
 
 <a id="DLM305625"></a>
 
@@ -924,8 +922,8 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 
 (2) A licensed secondhand dealer commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails, without reasonable excuse,—
 
-- (a) to comply with section 47(1) and (2) (which relate to retaining articles), other than in the circumstances set out in section 47(3); or
-- (b) to comply with section 48 (which relates to labelling articles).
+- (a) to comply with section [47(1)](#DLM305622) and [(2)](#DLM305622) (which relate to retaining articles), other than in the circumstances set out in section [47(3)](#DLM305622); or
+- (b) to comply with section [48](#DLM305623) (which relates to labelling articles).
 
 <a id="DLM305626"></a>
 
@@ -942,8 +940,8 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 (2) The pawnbrokers record must show the following information with respect to all goods pledged to the pawnbroker in the course of business as a pawnbroker:
 
 - (a) the identity of the pledger, which must include—
-  - (i) the pledger’s name, contact address, and contact telephone number (if any); and
-  - (ii) the form of authorised identification used to verify the pledger’s identity, date of birth, and fact that the pledger is aged 18 years or over; and
+  - (i) the pledger's name, contact address, and contact telephone number (if any); and
+  - (ii) the form of authorised identification used to verify the pledger's identity, date of birth, and fact that the pledger is aged 18 years or over; and
   - (iii) the signature of the pledger:
 - (b) a description of the pawned goods, including their serial numbers or other unique identifier (if any):
 - (c) the number assigned by the pawnbroker to each item:
@@ -975,10 +973,10 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 
 (1) A licensed pawnbroker must verify the identity of every pledger from whom he or she accepts a pledge.
 
-(2) A pledger’s identity may be verified for the purpose of subsection (1)—
+(2) A pledger's identity may be verified for the purpose of subsection [(1)](#DLM305629)—
 
-- (a) by sighting the person’s authorised identification; or
-- (b) by personal knowledge, in which case if any details about the person that are recorded in the pawnbroker’s pawnbrokers record are incorrect, the pawnbroker is regarded as having made a false entry without reasonable excuse in his or her pawnbrokers record; or
+- (a) by sighting the person's authorised identification; or
+- (b) by personal knowledge, in which case if any details about the person that are recorded in the pawnbroker's pawnbrokers record are incorrect, the pawnbroker is regarded as having made a false entry without reasonable excuse in his or her pawnbrokers record; or
 - (c) by any other prescribed method.
 
 <a id="DLM305630"></a>
@@ -987,7 +985,7 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 
 (1) Every pawnbrokers record must be kept—
 
-- (a) at the pawnbroker’s principal place of business; or
+- (a) at the pawnbroker's principal place of business; or
 - (b) if regulations provide that pawnbrokers records may also be kept elsewhere, in accordance with the regulations.
 
 (2) The information in the pawnbrokers record relating to any goods must be kept for not less than 3 years from the date of the transaction relating to those goods.
@@ -1002,7 +1000,7 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 
 #### 54 Police access to pawnbrokers record
 
-(1) A licensed pawnbroker must, when required to do so by a member of the police,—
+(1) A licensed pawnbroker must, when required to do so by a member of the police,-
 
 - (a) show the member his or her pawnbrokers record and any information contained in it; and
 - (b) make a copy of all or specified parts of it and give the copy to the member or, if that is impracticable, give the member the pawnbrokers record or specified parts of it.
@@ -1012,9 +1010,9 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 - (a) give a receipt for the document; and
 - (b) return the document to the pawnbroker within 2 hours.
 
-(3) A licensed pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection (1).
+(3) A licensed pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, if he or she fails without reasonable excuse to comply with subsection [(1)](#DLM305631).
 
-(4) Section 83 applies to a charge under subsection (3).
+(4) Section [83](#DLM305668) applies to a charge under subsection [(3)](#DLM305631).
 
 1908 No 141 ss 28, 29
 
@@ -1024,13 +1022,13 @@ No licensed secondhand dealer may enter into a buyback contract as a buyer while
 
 #### 55 Pawnbrokers not to enter into buyback contracts
 
-No licensed pawnbroker may enter into a buyback contract as a buyer while apparently acting in the business of a pawnbroker.
+No licensed pawnbroker may enter into a buyback contract as a buyer while apparently acting in the business of. a pawnbroker.
 
 <a id="DLM305634"></a>
 
 #### 56 Pawnbrokers to enter into contracts only at pawnbroking premises
 
-A pawnbroker may enter into a pawnbroking contract only at pawnbroking business premises identified in the pawnbroker’s licence.
+A pawnbroker may enter into a pawnbroking contract only at pawnbroking business premises identified in the pawnbroker's licence.
 
 <a id="DLM305635"></a>
 
@@ -1066,7 +1064,7 @@ A pawnbroker may enter into a pawnbroking contract only at pawnbroking business 
 
 - (a) the name of the pledger; and
 - (b) the address at which the pawned goods may be redeemed; and
-- (c) the matters set out in section 51(2)(b) to (h); and
+- (c) the matters set out in section [51(2)(b) to (h)](#DLM305628); and
 - (d) a summary of the rights of pledgers and the obligations of pawnbrokers under the pledge, as provided in this Act.
 
 (3) The pledger must produce the pledge ticket to the licensed pawnbroker if he or she wishes to redeem the pawned goods.
@@ -1091,7 +1089,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 
 (1) A label in the prescribed form bearing the number assigned by a pawnbroker to pawned goods must be affixed to the goods at all times until the goods are redeemed or disposed of.
 
-(2) Subsection (1) does not apply to the extent that regulations prescribe otherwise.
+(2) Subsection [(1)](#DLM305639) does not apply to the extent that regulations prescribe otherwise.
 
 1908 No 141 s 18
 
@@ -1103,7 +1101,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 
 (2) A pledger may, at any reasonable time, inspect any of his or her goods that are held by a licensed pawnbroker.
 
-(3) An inspection under subsection (2) may consist of—
+(3) An inspection under subsection [(2)](#DLM305640) may consist of—
 
 - (a) the pledger viewing, but not handling, the goods; or
 - (b) a demonstration by the pawnbroker of the operation of the goods.
@@ -1118,7 +1116,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 
 - (a) a public auction conducted by a person who is not—
   - (i) the pawnbroker; or
-  - (ii) the pawnbroker’s spouse or de facto partner (including same sex), parent, child, or sibling; or
+  - (ii) the pawnbroker's spouse, civil union partner, de facto partner, parent, child, or sibling; or
   - (iii) an employee of the pawnbroker; or
   - (iv) in the case of a pawnbroker that is a company, a person concerned in the management of the company; or
 - (b) an internet auction conducted on a publicly accessible internet auction website that complies with any prescribed requirements.
@@ -1131,13 +1129,19 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 
 1908 No 141 ss 24, 25
 
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(a)(ii) was substituted, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
+
+</details>
+
 <a id="DLM305643"></a>
 
 #### 64 What happens if sale price is greater than redemption price
 
-(1) In this section, **excess** means the amount (if any) by which the price that a pawnbroker sells pawned goods for exceeds the redemption price of those goods.
+(1) In this section, excess means the amount (if any) by which the price that a pawnbroker sells pawned goods for exceeds the redemption price of those goods.
 
-(2) A pledger is entitled to 90% of any excess received by the pawnbroker on the sale of the pledger’s goods, provided that the excess is claimed within 6 months of the date of the sale.
+(2) A pledger is entitled to 90% of any excess received by the pawnbroker on the sale of the pledger's goods, provided that the excess is claimed within 6 months of the date of the sale.
 
 (3) The pawnbroker may retain the remaining 10% of the excess.
 
@@ -1158,7 +1162,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 
 (2) Every pawnbroking contract is subject to this Act and every other enactment.
 
-(3) A pawnbroker may not purchase goods that are the subject of a pawnbroking contract with that pawnbroker, except as provided in section 66.
+(3) A pawnbroker may not purchase goods that are the subject of a pawnbroking contract with that pawnbroker, except as provided in section [66](#DLM305645).
 
 1908 No 141 s 33
 
@@ -1175,7 +1179,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 (2) When goods are purchased under this section,—
 
 - (a) the pawnbroking contract is treated, so far as it relates to those goods, as having been cancelled immediately before the sale; and
-- (b) sections 60, 63, 64, and 67(1)(c), (f), and (g) do not apply in respect of the goods.
+- (b) sections [60](#DLM305638), [63](#DLM305641), [64](#DLM305643), and [67(1)(c)](#DLM305646), [(f)](#DLM305646), and [(g)](#DLM305646) do not apply in respect of the goods.
 
 <a id="DLM305646"></a>
 
@@ -1186,14 +1190,14 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 - (a) enters into a buyback contract as a buyer while apparently acting in the course of business as a pawnbroker:
 - (b) enters into a pawnbroking contract at any place other than pawnbroking business premises identified in his or her licence:
 - (c) sells or otherwise disposes of any pawned goods on or before the redemption date of the goods:
-- (d) fails to issue a pledge ticket, or issues a pledge ticket that does not comply with section 59:
+- (d) fails to issue a pledge ticket, or issues a pledge ticket that does not comply with section [59](#DLM305637):
 - (e) fails to allow a pledger to redeem or inspect goods pawned by the pledger:
 - (f) sells pawned goods without first offering them for sale at public auction or internet auction:
-- (g) fails, when a pledger claims an excess (as defined in section 64(1)) within 6 months of the disposal of pledged goods, to return to the pledger at least 90% of the excess:
+- (g) fails, when a pledger claims an excess (as defined in section [64(1)](#DLM305643)) within 6 months of the disposal of pledged goods, to return to the pledger at least 90% of the excess:
 - (h) accepts a pledge from a pledger aged under 18 years:
-- (i) fails to comply with any of the conditions set out in section 66(1) when purchasing goods that are subject to a pawnbroking contract.
+- (i) fails to comply with any of the conditions set out in section [66(1)](#DLM305645) when purchasing goods that are subject to a pawnbroking contract.
 
-(2) A licensed pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails, without reasonable excuse, to comply with any other obligation under any of sections 55 to 65.
+(2) A licensed pawnbroker commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, if he or she fails, without reasonable excuse, to comply with any other obligation under any of sections [55 to 65](#DLM305633).
 
 1908 No 141 s 24
 
@@ -1214,23 +1218,23 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 - (a) the date or dates on, or the period during, which the market or fair operates; and
 - (b) the location of the market or fair; and
 - (c) in relation to every stallholder who proposes to sell secondhand articles or scrap metal at the market or fair,—
-  - (i) the stallholder’s full name, date of birth, contact address, and contact telephone number (if any); and
+  - (i) the stallholder' s full name, date of birth, contact address, and contact telephone number (if any); and
   - (ii) if the stallholder holds a licence or a certificate, the number of that licence or certificate; and
-  - (iii) if the stallholder does not hold a licence or a certificate, a record of how the promoter verified the identity of the stallholder, which must be one of the methods set out in subsection (3); and
+  - (iii) if the stallholder does not hold a licence or a certificate, a record of how the promoter verified the identity of the stallholder, which must be one of the methods set out in subsection [(3)](#DLM305649); and
   - (iv) the signature of the stallholder; and
   - (v) any other prescribed information.
 
 (3) A promoter may verify the identity of a stallholder by—
 
-- (a) sighting the person’s authorised identification; or
-- (b) personal knowledge, in which case if any details about the person that are recorded in the promoter’s promoters record are incorrect, the promoter is regarded as having made a false entry, without reasonable excuse, in his or her promoters record; or
+- (a) sighting the person's authorised identification; or
+- (b) personal knowledge, in which case if any details about the person that are recorded in the promoter's promoters record are incorrect, the promoter is regarded as having made a false entry, without reasonable excuse, in his or her promoters record; or
 - (c) any other prescribed method.
 
 (4) The information in a promoters record about a particular market or fair and the stallholders at it must be kept by the promoter for at least 12 months from the date of the market or fair.
 
 (5) A promoter must, when required to do so by a member of the police,—
 
-- (a) make, and give to the member of the police, a copy of all or any specified part of the promoter’s promoters record; or
+- (a) make, and give to the member of the police, a copy of all or any specified part of the promoter's promoters record; or
 - (b) if that is impracticable, give the promoters record or specified part of it to the member of the police, in which case the member must—
   - (i) give a receipt for the document; and
   - (ii) return the document within 2 hours.
@@ -1241,7 +1245,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 - (b) makes a false entry in his or her promoters record; or
 - (c) fails to give his or her promoters record, or a specified part of it, to a member of the police when required to do so.
 
-(7) Section 83 applies to a charge under subsection (6)(c).
+(7) Section [83](#DLM305668) applies to a charge under subsection [(6)(c)](#DLM305649).
 
 <a id="DLM305650"></a>
 
@@ -1251,7 +1255,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 
 (2) The internet auction providers record must show the following information:
 
-- (a) the full name, date of birth, contact telephone number, and email address of every person offering secondhand articles or scrap metal for sale on the internet auction provider’s website; and
+- (a) the full name, date of birth, contact telephone number, and email address of every person offering secondhand articles or scrap metal for sale on the internet auction provider's website; and
 - (b) any other prescribed information.
 
 (3) The information in an internet auction providers record about a particular sale or attempted sale must be kept by the internet auction provider for at least 12 months from the date bids closed for that sale or attempted sale.
@@ -1267,9 +1271,9 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 
 - (a) fails to comply with the requirements of this section relating to his or her internet auction providers record; or
 - (b) makes a false entry in his or her internet auction providers record; or
-- (c) fails to provide access by a member of the police to his or her internet auction providers record in accordance with subsection (4) when required to do so.
+- (c) fails to provide access by a member of the police to his or her internet auction providers record in accordance with subsection [(4)](#DLM305650) when required to do so.
 
-(6) Section 83 applies to a charge under subsection (5)(c).
+(6) Section [83](#DLM305668) applies to a charge under subsection [(5)(c)](#DLM305650).
 
 <a id="DLM305651"></a>
 
@@ -1302,9 +1306,9 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 - (a) the Licensing Authority is unable, because of absence (whether by reason of leave, ill-health, or any other reason), to exercise his or her functions of office; or
 - (b) the amount of work to be done by the Licensing Authority is more than can reasonably be done by 1 person at that time.
 
-(2) A Deputy Licensing Authority’s term of office expires on the date specified in the appointment notice in the *Gazette* or, if no such date is specified, on the date specified by the Minister of Justice in a subsequent notice in the *Gazette*.
+(2) A Deputy Licensing Authority's term of office expires on the date specified in the appointment notice in the *Gazette* or, if no such date is specified, on the date specified by the Minister of Justice in a subsequent notice in the Gazette.
 
-(3) A Deputy Licensing Authority has and may exercise the powers (including the powers listed in section 76(1)), duties, and functions of the Licensing Authority, subject to the control of the Licensing Authority.
+(3) A Deputy Licensing Authority has and may exercise the powers (including the powers listed in section [76(1)](#DLM305659)), duties, and functions of the Licensing Authority, subject to the control of the Licensing Authority.
 
 (4) The fact that a Deputy Licensing Authority exercises the powers, duties, and functions of the Licensing Authority is conclusive evidence of his or her authority to do so.
 
@@ -1316,7 +1320,7 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 
 (1) The Licensing Authority and any Deputy Licensing Authority must be paid fees and expenses in accordance with the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies, as if the Licensing Authority were the chairperson of a statutory body and any Deputy Licensing Authority were a member of that body.
 
-(2) For the purposes of the State Sector Act 1988 and the Government Superannuation Fund Act 1956, a Licensing Authority or Deputy Licensing Authority is not, by reason merely of that appointment, employed in the service of the Crown.
+(2) For the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), a Licensing Authority or Deputy Licensing Authority is not, by reason merely of that appointment, employed in the service of the Crown.
 
 <a id="DLM305656"></a>
 
@@ -1330,8 +1334,8 @@ Neither the Licensing Authority nor any Deputy Licensing Authority is personally
 
 The functions of the Licensing Authority are—
 
-- (a) to carry out the functions of the Licensing Authority under Part 2 relating to licences and certificates; and
-- (b) to establish and maintain the public registers described in section 78; and
+- (a) to carry out the functions of the Licensing Authority under Part [2](#DLM305167) relating to licences and certificates; and
+- (b) to establish and maintain the public registers described in section [78](#DLM305662); and
 - (c) to perform all other functions required by this Act.
 
 <a id="DLM305658"></a>
@@ -1349,7 +1353,7 @@ The responsible Minister must ensure that the department that is authorised by t
 - (a) the power to conduct hearings into police objections and police complaints:
 - (b) the power to waive a disqualification from holding a certificate:
 - (c) the power to cancel a licence, and the power to cancel or suspend a certificate:
-- (d) the power, under section 18, to transfer a licence to a temporary licence holder:
+- (d) the power, under section [18](#DLM305182), to transfer a licence to a temporary licence holder:
 - (e) the power of delegation under this section.
 
 (2) Subject to any general or special directions given or conditions attached to a delegation, the person to whom the function, duty, or power is delegated must perform and may exercise those functions, duties, and powers in the same manner and with the same effect as if they had been conferred on that person directly by this section and not by delegation.
@@ -1370,7 +1374,7 @@ The responsible Minister must ensure that the department that is authorised by t
 
 (2) The Minister of Justice must present a copy of the report to the House of Representatives within 20 sitting days after the date on which the Minister receives it.
 
-(3) If the date of commencement of this Act is within 3 months before the end of a financial year, the first report of the Licensing Authority must be for the first full financial year of operation and include information relating to the previous year’s operation.
+(3) If the date of commencement of this Act is within 3 months before the end of a financial year, the first report of the Licensing Authority must be for the first full financial year of operation and include information relating to the previous year's operation.
 
 ### Registers
 
@@ -1383,7 +1387,7 @@ The responsible Minister must ensure that the department that is authorised by t
 - (a) a licence holders register:
 - (b) a certificate holders register.
 
-(2) The Licensing Authority must determine the form of the registers, and may amend the form from time to time as he or she considers necessary, providing that the content of the registers is as set out in sections 79 and 80.
+(2) The Licensing Authority must determine the form of the registers, and may amend the form from time to time as he or she considers necessary, providing that the content of the registers is as set out in sections [79](#DLM305663) and [80](#DLM305664).
 
 1908 No 141 s 5
 
@@ -1394,13 +1398,13 @@ The responsible Minister must ensure that the department that is authorised by t
 The licence holders register must contain the following information in relation to each licensed secondhand dealer and pawnbroker:
 
 - (a) the full name of the licence holder:
-- (b) the licence holder’s principal place of business:
+- (b) the licence holder's principal place of business:
 - (c) the number of the licence:
 - (d) the date of issue of the licence:
 - (e) in the case of a licence holder who is an individual, whether the person is in partnership and, if so, the name of every partner:
 - (f) in the case of a licence holder that is a company, the name of every person concerned in the management of the company:
 - (g) the street address of every place of business used by the licence holder:
-- (h) the licence holder’s email address, but only if the licence holder supplies that information and agrees to the Licensing Authority including it in the register.
+- (h) the licence holder's email address, but only if the licence holder supplies that information and agrees to the Licensing Authority including it in the register.
 
 <a id="DLM305664"></a>
 
@@ -1454,11 +1458,11 @@ If a member of the police seeks any of the following information from the Licens
 
 The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) amending Schedule 1 by removing items that are articles for the purpose of this Act:
-- (b) amending Schedule 2 by—
+- (a) amending Schedule [1](#DLM305678) by removing items that are articles for the purpose of this Act:
+- (b) amending Schedule [2](#DLM305679) by—
   - (i) adding or removing forms of identification that are authorised forms for the purposes of this Act; or
   - (ii) replacing the list of authorised identification in order to consolidate, reorganise, or correct it:
-- (c) authorising ways of verifying identity, or providing for exemptions from the requirement to verify identity, that are additional to those provided for in sections 43, 52, and 68(3):
+- (c) authorising ways of verifying identity, or providing for exemptions from the requirement to verify identity, that are additional to those provided for in sections [43](#DLM305617), [52](#DLM305629), and [68(3)](#DLM305649):
 - (d) prescribing the procedure for, and making other provisions relating to, the conduct of public auctions for the purposes of this Act:
 - (e) prescribing a class or classes of secondhand dealers who are not engaged in business as secondhand dealers for the purposes of this Act:
 - (f) prescribing fees for the purposes of this Act:
@@ -1472,14 +1476,16 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (k) prescribing the form of labels to be affixed to articles and pawned goods; and the regulations may provide—
   - (i) for different labels for different kinds of articles or goods; and
   - (ii) for the manner in which any prescribed label must or may be affixed:
-- (l) adjusting the amount referred to in section 49(2)(a):
+- (l) adjusting the amount referred to in section [49(2)(a)](#DLM305624):
 - (m) prescribing the circumstances in which labels need not be affixed to articles, scrap metal, or pawned goods of a specified type or types, or prescribing articles, scrap metal, and pawned goods to which labels need never be affixed:
 - (n) prescribing the form of pledge ticket:
 - (o) prescribing the requirements that must be satisfied by an internet auction website if—
-  - (i) under section 43(3)(b), the requirement to verify the identity of sellers is not to apply when goods are purchased through that internet auction web-site; and
-  - (ii) pawnbrokers are to be permitted under section 63(2)(b) to dispose of goods through that internet auction website:
+  - (a) under section [43(3)(b)](#DLM305617), the requirement to verify the identity of sellers is not to apply when goods are purchased through that internet auction website; and
+  - (b) pawnbrokers are to be permitted under section [63(2)(b)](#DLM305641) to dispose of goods through that internet auction website:
 - (p) prescribing the matters to be included in the annual report of the Licensing Authority:
-- (q) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+- (q) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it
+
+full effect.
 
 ### Transitional provisions
 
@@ -1487,11 +1493,11 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 85 Existing licence deemed to be transitional licence
 
-(1) On the date on which this section comes into force, every person who, immediately before that date, held a licence issued under the Secondhand Dealers Act 1963, the Pawnbrokers Act 1908, or the Auctioneers Act 1928 is deemed to hold a licence issued under this Act, and such a licence is referred to in this section as a **transitional licence**.
+(1) On the date on which this section comes into force, every person who, immediately before that date, held a licence issued under the Secondhand Dealers Act 1963, the Pawnbrokers Act 1908, or the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) is deemed to hold a licence issued under this Act, and such a licence is referred to in this section as a **transitional licence**.
 
 (2) A transitional licence expires on the earlier of the following:
 
-- (a) the date on which the licence holder is granted a licence under Part 2; or
+- (a) the date on which the licence holder is granted a licence under Part [2](#DLM305167); or
 - (b) the date that is 1 year later than the date on which this section comes into force.
 
 (3) Despite anything in this Act, none of the following are obliged to hold a certificate:
@@ -1500,9 +1506,9 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (b) a person who engages in transactions on behalf of a secondhand dealer who holds a transitional licence:
 - (c) a person who issues a pledge ticket on behalf of a pawnbroker who holds a transitional licence.
 
-(4) Section 15(1) to (5) (which relates to the expiry and renewal of licences) does not apply to a transitional licence.
+(4) Section [15(1) to (5)](#DLM305179) (which relates to the expiry and renewal of licences) does not apply to a transitional licence.
 
-(5) If a person who holds a transitional licence applies under section 8 for a licence, the person must be treated as a person who does not hold a licence issued under Part 2.
+(5) If a person who holds a transitional licence applies under section [8](#DLM305172) for a licence, the person must be treated as a person who does not hold a licence issued under Part [2](#DLM305167).
 
 <a id="DLM305673"></a>
 
@@ -1513,7 +1519,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (a) be forwarded to the Licensing Authority; and
 - (b) be treated as if it were an application under this Act for a secondhand dealer and pawnbroker licence.
 
-(2) If the information contained in an application referred to in subsection (1) is insufficient for the purposes of this Act, the Licensing Authority—
+(2) If the information contained in an application referred to in subsection [(1)](#DLM305673) is insufficient for the purposes of this Act, the Licensing Authority—
 
 - (a) may require the applicant to provide additional information, and decline to process the application until that information is supplied; but
 - (b) may not require the applicant to pay any additional fee in respect of the application.
@@ -1539,13 +1545,13 @@ The following regulations are repealed:
 
 #### 89 Consequential amendments
 
-The enactments specified in Schedule 3 are amended as set out in that schedule.
+The enactments specified in Schedule [3](#DLM305680) are amended as set out in that schedule.
 
 <a id="DLM305678"></a>
 
 ## Schedule 1 Articles for purposes of this Act
 
-s 4
+s [4](#DLM305119)
 
 The following are articles for the purposes of this Act:
 
@@ -1579,14 +1585,14 @@ The following are articles for the purposes of this Act:
 
 ## Schedule 2 Forms of authorised identification
 
-s 4
+s [4](#DLM305119)
 
 The forms of identification that are authorised identification for the purposes of this Act are—
 
 - (a) a current passport:
 - (b) a current New Zealand driver licence or a current overseas driver licence that contains a photograph:
 - (c) any current document containing a photograph that is issued for purposes of identification by the New Zealand Government:
-- (d) any document referred to in paragraph (a), paragraph (b), or paragraph (c) that has expired, but only if it expired less than 2 years before the date on which it is being used as identification:
+- (d) any document referred to in paragraph [(a)](#DLM305679), paragraph [(b)](#DLM305679), or paragraph [(c)](#DLM305679) that has expired, but only if it expired less than 2 years before the date on which it is being used as identification:
 - (e) an 18+ card issued by the Hospitality Association of New Zealand:
 - (f) a current document issued by a New Zealand secondary or composite school to a student that—
   - (i) is issued for the purpose of identifying the student; and
@@ -1596,64 +1602,60 @@ The forms of identification that are authorised identification for the purposes 
 
 ## Schedule 3 Enactments repealed or amended
 
-s 89
+s [89](#DLM305677)
 
-<a id="DLM1847428"></a>
+<a id="DLM305681"></a>
 
-### Part 1 Acts amended
+### 1 Acts amended
 
-<a id="LMS1244207"></a>
+<a id="DLM305682"></a>
 
-#### Antiquities Act 1975 (1975 No 41)
+###### [Antiquities Act 1975](../1975/41-antiquities-act-1975.md#DLM432115) (1975 No 41)
 
-Repeal the definition of **secondhand dealer** in section 2 and substitute:
+Repeal the definition of **secondhand dealer** in section [2](../1975/41-antiquities-act-1975.md#DLM432125) and substitute:
 
-> “**secondhand dealer** means a secondhand dealer who is licensed under the Secondhand Dealers and Pawnbrokers Act 2004”
+> **secondhand dealer** means a secondhand dealer who is licensed under the Secondhand Dealers and Pawnbrokers Act 2004
 
-Omit from section 15(5)(b) the expression “Secondhand Dealers Act 1963” and substitute the expression “Secondhand Dealers and Pawnbrokers Act 2004”.
+Omit from section [15(5)(b)](../1975/41-antiquities-act-1975.md#DLM432483) the expression “Secondhand Dealers Act 1963” and substitute the expression “Secondhand Dealers and Pawnbrokers Act 2004”.
 
-<a id="LMS1244208"></a>
+<a id="DLM305685"></a>
 
-#### Auctioneers Act 1928 (1928 No 29)
+###### [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) (1928 No 29)
 
-Repeal section 4(b).
+Repeal section [4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md).
 
-<a id="LMS1244209"></a>
+<a id="DLM305686"></a>
 
-#### Motor Vehicle Sales Act 2003 (2003 No 12)
+###### [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) (2003 No 12)
 
-Omit from section 9(1)(f) the words “the holder of a secondhand dealer’s licence granted under the Secondhand Dealers Act 1963” and substitute the words “a licensed secondhand dealer under the Secondhand Dealers and Pawnbrokers Act 2004”.
+Omit from section [9(1)(f)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188542) the words “the holder of a secondhand dealer's licence granted under the Secondhand Dealers Act 1963” and substitute the words “a licensed secondhand dealer under the Secondhand Dealers and Pawnbrokers Act 2004”.
 
-<a id="LMS1244210"></a>
+<a id="DLM305687"></a>
 
-#### Privacy Act 1993 (1993 No 28)
+###### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
 
-Add to Part I of the Second Schedule:
+Add to Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2:
 
-> “Secondhand Dealers and Pawnbrokers Act 2004 Section 78”.
+> Secondhand Dealers and Pawnbrokers Act 2004 Section 78.
 
-<a id="DLM1847434"></a>
+<a id="DLM305688"></a>
 
-### Part 2 Regulations amended
+### 2 Regulations amended
 
-<a id="LMS1244211"></a>
+<a id="DLM305689"></a>
 
-#### District Courts Rules 1992 (SR 1992/109)
+###### [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (SR 1992/109)
 
-Omit rule 452(1)(a)(xxi).
+Omit rule [452(l)(a)(xxi)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
 
-Omit from rule 452(1)(a)(xxv) the expression “Secondhand Dealers Act 1963” and substitute the expression “Secondhand Dealers and Pawnbrokers Act 2004”
+Omit from rule [452(l)(a)(xxv)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) the expression “Secondhand Dealers Act 1963” and substitute the expression “Secondhand Dealers and Pawnbrokers Act 2004”.
 
 **Legislative history**
 
-5 June 2003 Introduction (Bill 52–1)
+5 June 2003 Introduction (Bill 52-1)
 
 24 June 2003 First reading and referral to Law and Order Committee
 
-20 April 2004 Reported from Law and Order Committee (Bill 52–2)
+20 April 2004 Reported from Law and Order Committee (Bill 52-2)
 
 29 June 2004 Second reading, committee of the whole House, third reading
-
-6 July 2004 Royal assent
-
-This Act is administered in the Ministry of Justice.
