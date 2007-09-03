@@ -9,11 +9,9 @@ assent: "2003-10-21"
 
 # Mental Health (Compulsory Assessment and Treatment) Amendment Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/85/en/2003-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/85/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 21 October 2003
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +21,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2003.
 
-(2) In this Act, the Mental Health (Compulsory Assessment and Treatment) Act 1992 is called “the principal Act”.
+(2) In this Act, the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) is called “the principal Act”.
 
 <a id="DLM217691"></a>
 
@@ -35,12 +33,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Use of force
 
-Section 122B(3) of the principal Act is amended by inserting, after the words “to whom”, the words “section 58 or”.
+Section [122B(3)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264222) of the principal Act is amended by inserting, after the words “to whom”, the words “section 58 or”.
 
 **Legislative history**
 
 16 October 2003 Divided from Statutes Amendment Bill (No 3), third reading
-
-21 October 2003 Royal assent
-
-This Act is administered in the Ministry of Health.
