@@ -1,0 +1,738 @@
+---
+title: "Fisheries (Interim and Annual Deemed Values) Notice 2003"
+work: "secondary-legislation/pco-drafted/2003/269"
+number: "SR 2003/269"
+gazetted: "2003-09-25"
+---
+
+<a id="DLM214397"></a>
+
+# Fisheries (Interim and Annual Deemed Values) Notice 2003
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/269/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+This notice is administered in the Ministry of Fisheries.
+
+Pursuant to section [75](../../../act/public/1996/88-fisheries-act-1996.md#DLM396539) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), the Minister of Fisheries, after consultation in accordance with section [75A](../../../act/public/1996/88-fisheries-act-1996.md#DLM396542) of that Act, gives the following notice.
+
+<a id="DLM215001"></a>
+
+#### 1 Title
+
+This notice is the Fisheries (Interim and Annual Deemed Values) Notice 2003.
+
+<a id="DLM215002"></a>
+
+#### 2 Commencement
+
+This notice comes into force on 30 September 2003.
+
+<a id="DLM215003"></a>
+
+#### 3 Application
+
+This notice applies to fish taken on or after—
+
+- (a) 1 October 2003 for fish in respect of which the fishing year begins on 1 October 2003:
+- (b) 1 February 2004 for fish in respect of which the fishing year begins on 1 February 2004:
+- (c) 1 April 2004 for fish in respect of which the fishing year begins on 1 April 2004.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 was substituted, as from 9 January 2004, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/1-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-3.md) Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 3) 2003 (SR 2004/1).
+
+</details>
+
+<a id="DLM215005"></a>
+
+#### 4 Interpretation
+
+(1) In this notice,—
+
+**ACE** means annual catch entitlement
+
+**Act** means the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)
+
+**reported catch** has the same meaning as in the [Fisheries (Deemed Value and Notification of Balances) Regulations 2001](../2001/259-fisheries-deemed-value-and-notification-of-balances-regulations-2001.md#DLM80952).
+
+(2) The references in the first columns of Schedules [1](#DLM215032) and [2](#DLM215048) of this notice are references to the fishstock codes described in Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) of Schedule 3 of the [Fisheries (Reporting) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md).
+
+(3) References to amounts per kilogram include references to amounts per oyster, in the case of Foveaux Strait dredge oysters.
+
+<a id="DLM215012"></a>
+
+#### 5 Interim deemed values
+
+The interim deemed values to be demanded by the chief executive under section [76(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396546) of the Act for the stocks specified in the first column of Schedule [1](#DLM215032) are the amounts per kilogram specified for those stocks in the second column of that schedule, except as otherwise provided in clause [7](#DLM215021) in relation to the Chatham Islands.
+
+<a id="DLM215013"></a>
+
+#### 6 Annual deemed values
+
+Subject to clause [7](#DLM215021), the annual deemed values to be demanded by the chief executive under section [76(2A)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396546) and [(2B)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396546) of the Act for the stocks specified in the first column of Schedule [1](#DLM215032) are,—
+
+- (a) the amounts per kilogram specified in the third column of Schedule [1](#DLM215032) in the case of the following stocks:
+  - (i) all stocks of anchovy, blue shark, cardinal fish, frostfish, garfish, ghost shark, green-lipped mussel, knobbed whelk, leatherjacket, lookdown dory, mako shark, moonfish, paddle crab, pale ghost shark, parore, pilchard, porae, porbeagle shark, Ray's bream, ribaldo, rough skate, ruby fish, sea perch, smooth skate, spiny dogfish, sprat, trumpeter, white warehou, and yellow-eyed mullet:
+  - (ii) the individual stocks ELE 3, ELE 5, JDO 7, SCH 2, SPO 2, STA 1, STA 2, SWA 3, SWA 4, and TRE 2:
+- (b) in the case of all other stocks,—
+  - (i) for so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 20%, the amounts per kilogram specified for those stocks in the third column of Schedule [1](#DLM215032) (the **basic annual deemed value**):
+  - (ii) for so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% but not more than 40%, 120% of the basic annual deemed value:
+  - (iii) for so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 60%, 140% of the basic annual deemed value:
+  - (iv) for so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% but not more than 80%, 160% of the basic annual deemed value:
+  - (v) for so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 80% but not more than 100%, 180% of the basic annual deemed value:
+  - (vi) for so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 100%, 200% of the basic annual deemed value.
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (a) was amended, as from 30 September 2003, by clause [3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/270-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2003.md) Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2003 (SR 2003/270) by inserting the words “rough skate,” after the word “ribaldo,”.
+- Paragraph (a) was amended, as from 30 September 2003, by clause [3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/270-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2003.md) Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2003 (SR 2003/270) by substituting the words “smooth skate” for the word “skate”.
+- Paragraph (a) was amended, as from 30 September 2003, by clause [3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/270-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2003.md) Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2003 (SR 2003/270) by inserting the expression “JDO 7,” before the expression “SCH 2”.
+- Paragraph (a) was substituted by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/340-fisheries-interim-and-annual-deemed-values-amendment-notice-2004.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice 2004 (SR 2004/340) with application to fish, aquatic life, or seaweed taken as from 1 October 2004.
+- Paragraph (a) was substituted, as from 30 September 2005, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice 2005 (SR 2005/279).
+- Paragraph (a)(i) was amended, as from 30 September 2006, by clause [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/304-fisheries-interim-and-annual-deemed-values-amendment-notice-no-3-2006.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 3) 2006 (SR 2006/304) by inserting the words “knobbed whelk” after the words “green-lipped mussel”.
+
+</details>
+
+<a id="DLM215021"></a>
+
+#### 7 Different deemed values for Chatham Islands
+
+(1) Despite clauses [5](#DLM215012) and [6](#DLM215013), the interim deemed values and basic annual deemed values specified for the stocks listed in the first column of Schedule [2](#DLM215048) apply in respect of fish, aquatic life, and seaweed landed in the Chatham Islands and received by a licensed fish receiver located on the Chatham Islands.
+
+(2) Except in the case of sea perch and trumpeter, clause [6(b)](#DLM215013) applies to stocks landed in and received by a licensed fish receiver located in the Chatham Islands as if references in that clause to Schedule [1](#DLM215032) were references to Schedule [2](#DLM215048).
+
+<a id="DLM215022"></a>
+
+#### 7A Values exclusive of GST
+
+(1) Subclause [(2)](#DLM215022) applies to—
+
+- (a) the fishing year commencing on 1 October 2005; and
+- (ab) the fishing year commencing on 1 February 2006; and
+- (ac) the fishing year commencing on 1 April 2006; and
+- (b) all subsequent fishing years commencing on 1 October or 1 February or 1 April.
+
+(2) The interim and annual deemed values specified in Schedule [1](#DLM215032), and the Chatham Islands deemed values specified in Schedule [2](#DLM215048) are, in relation to the fishing years referred to in subclause [(1)](#DLM215022), exclusive of goods and services tax.
+
+(3) *\[Revoked\]*
+
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Clause 7A was inserted, as from 30 September 2005, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice 2005 (SR 2005/279).
+- Subclause (1)(ab) was inserted, as from 1 February 2006, by clause [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/8-fisheries-interim-and-annual-deemed-values-amendment-notice-2006.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice 2006 (SR 2006/8).
+- Subclause (1)(ac) was inserted, as from 1 April 2006, by clause [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/76-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2006.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2006 (SR 2006/76).
+- Subclause (1)(b) was amended, as from 1 February 2006, by clause [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/8-fisheries-interim-and-annual-deemed-values-amendment-notice-2006.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice 2006 (SR 2006/8) by adding the words “or 1 February”..
+- Subclause (1)(b) was amended, as from 1 April 2006, by clause [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/76-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2006.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2006 (SR 2006/76) by adding the words “or 1 April”.
+- Subclause (3) was amended, as from 1 February 2006, by clause [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/8-fisheries-interim-and-annual-deemed-values-amendment-notice-2006.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice 2006 (SR 2006/8).
+- Subclauses (3) and (4) were revoked, as from 1 April 2006, by clause [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/8-fisheries-interim-and-annual-deemed-values-amendment-notice-2006.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice 2006 (SR 2006/76).
+
+</details>
+
+<a id="DLM215030"></a>
+
+#### 8 Revocation
+
+(1) The Fisheries (Interim and Annual Deemed Values) Notice 2002 (SR 2002/313) is revoked.
+
+(2) Despite subclause [(1)](#DLM215030), that notice continues to apply to fish taken—
+
+- (a) on or after 1 October 2002 and before 1 October 2003 for fish in respect of which the fishing year began on 1 October 2002:
+- (b) on or after 1 February 2003 and before 1 February 2004 for fish in respect of which the fishing year began on 1 February 2003:
+- (c) on or after 1 April 2003 and before 1 April 2004 for fish in respect of which the fishing year began on 1 April 2003.
+
+<details><summary>Amendment history</summary>
+
+- Subclause (2) was substituted, as from 9 January 2004, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/1-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-3.md) Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 3) 2003 (SR 2004/1).
+
+</details>
+
+<a id="DLM215032"></a>
+
+## Schedule 1 Interim and annual deemed values
+
+cls [5](#DLM215012), [6](#DLM215013)
+
+| **Fishstock** | **Interim deemed value ($/kg)** | **Annual deemed value ($/kg)** |
+| --- | --- | --- |
+| ANC 1 | 0.03 | 0.06 |
+| ANC 10 | 0.03 | 0.06 |
+| ANC 2 | 0.03 | 0.06 |
+| ANC 3 | 0.03 | 0.06 |
+| ANC 4 | 0.03 | 0.06 |
+| ANC 7 | 0.03 | 0.06 |
+| ANC 8 | 0.03 | 0.06 |
+| ANG 11 | 5.00 | 10.00 |
+| ANG 12 | 5.00 | 10.00 |
+| ANG 13 | 5.00 | 10.00 |
+| ANG 14 | 5.00 | 10.00 |
+| ANG 15 | 5.00 | 10.00 |
+| ANG 16 | 5.00 | 10.00 |
+| BAR 1 | 0.10 | 0.19 |
+| BAR 10 | 0.10 | 0.19 |
+| BAR 4 | 0.10 | 0.19 |
+| BAR 5 | 0.10 | 0.19 |
+| BAR 7 | 0.10 | 0.19 |
+| BCO 1 | 0.67 | 1.34 |
+| BCO 10 | 0.67 | 1.34 |
+| BCO 2 | 0.90 | 1.79 |
+| BCO 3 | 0.96 | 1.92 |
+| BCO 4 | 0.67 | 1.34 |
+| BCO 5 | 0.75 | 1.50 |
+| BCO 7 | 0.67 | 1.34 |
+| BCO 8 | 0.96 | 1.91 |
+| BIG 1 | 7.57 | 15.14 |
+| BNS 1 | 1.19 | 2.37 |
+| BNS 10 | 0.87 | 1.73 |
+| BNS 2 | 1.09 | 2.18 |
+| BNS 3 | 1.19 | 2.38 |
+| BNS 7 | 0.82 | 1.64 |
+| BNS 8 | 1.03 | 2.06 |
+| BUT 1 | 1.15 | 2.29 |
+| BUT 10 | 1.15 | 2.29 |
+| BUT 2 | 1.15 | 2.29 |
+| BUT 3 | 1.15 | 2.29 |
+| BUT 4 | 1.15 | 2.29 |
+| BUT 5 | 1.15 | 2.29 |
+| BUT 6 | 1.15 | 2.29 |
+| BUT 7 | 1.15 | 2.29 |
+| BWS1 | 0.08 | 0.15 |
+| BYX 1 | 1.44 | 1.51 |
+| BYX 10 | 0.77 | 1.53 |
+| BYX 2 | 0.83 | 1.66 |
+| BYX 3 | 0.75 | 1.50 |
+| BYX 7 | 0.88 | 1.76 |
+| BYX 8 | 0.63 | 1.25 |
+| CDL 1 | 0.15 | 0.30 |
+| CDL 10 | 0.15 | 0.30 |
+| CDL 2 | 0.15 | 0.30 |
+| CDL 3 | 0.15 | 0.30 |
+| CDL 4 | 0.26 | 0.52 |
+| CDL 5 | 0.26 | 0.52 |
+| CDL 6 | 0.15 | 0.30 |
+| CDL 7 | 0.15 | 0.30 |
+| CDL 8 | 0.15 | 0.30 |
+| CDL 9 | 0.15 | 0.30 |
+| COC 1A | 1.00 | 2.00 |
+| COC 1B | 1.90 | 3.80 |
+| COC 1C | 1.90 | 3.80 |
+| COC 2 | 1.90 | 3.80 |
+| COC 3B | 1.90 | 3.80 |
+| COC 4 | 1.90 | 3.80 |
+| COC 5 | 1.90 | 3.80 |
+| COC 7A | 0.50 | 1.00 |
+| COC 7B | 0.50 | 1.00 |
+| COC 7C | 1.90 | 3.80 |
+| COC 8 | 1.90 | 3.80 |
+| COC 9 | 1.90 | 3.80 |
+| CRA 1 | 26.00 | 52.00 |
+| CRA 10 | 40.00 | 80.00 |
+| CRA 2 | 31.00 | 62.00 |
+| CRA 3 | 40.00 | 80.00 |
+| CRA 4 | 40.00 | 80.00 |
+| CRA 5 | 44.74 | 89.47 |
+| CRA 6 | 40.00 | 80.00 |
+| CRA 7 | 40.00 | 80.00 |
+| CRA 8 | 52.69 | 105.37 |
+| CRA 9 | 45.31 | 90.61 |
+| ELE 1 | 0.24 | 0.48 |
+| ELE 10 | 0.24 | 0.48 |
+| ELE 2 | 0.84 | 1.67 |
+| ELE 3 | 1.21 | 1.41 |
+| ELE 5 | 0.79 | 0.99 |
+| ELE 7 | 0.58 | 1.16 |
+| EMA 1 | 0.13 | 0.26 |
+| EMA 10 | 0.13 | 0.26 |
+| EMA 2 | 0.13 | 0.26 |
+| EMA 3 | 0.13 | 0.26 |
+| EMA 7 | 0.13 | 0.26 |
+| FLA 1 | 0.75 | 1.50 |
+| FLA 10 | 0.75 | 1.50 |
+| FLA 2 | 0.68 | 1.36 |
+| FLA 3 | 0.75 | 1.50 |
+| FLA 7 | 1.03 | 2.06 |
+| FRO 1 | 0.02 | 0.04 |
+| FRO 10 | 0.08 | 0.15 |
+| FRO 2 | 0.13 | 0.26 |
+| FRO 3 | 0.17 | 0.34 |
+| FRO 4 | 0.12 | 0.24 |
+| FRO 5 | 0.08 | 0.15 |
+| FRO 6 | 0.08 | 0.15 |
+| FRO 7 | 0.08 | 0.15 |
+| FRO 8 | 0.08 | 0.15 |
+| FRO 9 | 0.08 | 0.15 |
+| GAR 1 | 0.90 | 1.80 |
+| GAR 10 | 0.90 | 1.80 |
+| GAR 2 | 0.90 | 1.80 |
+| GAR 3 | 0.90 | 1.80 |
+| GAR 4 | 0.90 | 1.80 |
+| GAR 7 | 0.90 | 1.80 |
+| GAR 8 | 0.90 | 1.80 |
+| GLM1 | 0.06 | 0.12 |
+| GLM2 | 0.06 | 0.12 |
+| GLM3 | 0.06 | 0.12 |
+| GLM7A | 0.06 | 0.12 |
+| GLM7B | 0.06 | 0.12 |
+| GLM8 | 0.06 | 0.12 |
+| GLM9 | 1.31 | 2.61 |
+| GLM10 | 0.06 | 0.12 |
+| GMU 1 | 0.61 | 1.21 |
+| GMU 10 | 0.61 | 1.21 |
+| GMU 2 | 0.61 | 1.21 |
+| GMU 3 | 0.61 | 1.21 |
+| GMU 7 | 0.61 | 1.21 |
+| GSH 1 | 0.22 | 0.43 |
+| GSH 10 | 0.05 | 0.09 |
+| GSH 2 | 0.19 | 0.37 |
+| GSH 3 | 0.03 | 0.05 |
+| GSH 4 | 0.17 | 0.34 |
+| GSH 5 | 0.17 | 0.34 |
+| GSH 6 | 0.04 | 0.08 |
+| GSH 7 | 0.17 | 0.34 |
+| GSH 8 | 0.20 | 0.39 |
+| GSH 9 | 0.20 | 0.39 |
+| GSP 1 | 0.03 | 0.05 |
+| GSP5 | 0.03 | 0.05 |
+| GSP7 | 0.17 | 0.34 |
+| GUR 1 | 0.62 | 1.24 |
+| GUR 10 | 0.62 | 1.24 |
+| GUR 2 | 0.62 | 1.24 |
+| GUR 3 | 0.43 | 0.85 |
+| GUR 7 | 0.43 | 0.85 |
+| GUR 8 | 0.57 | 1.13 |
+| HAK 1 | 0.59 | 1.17 |
+| HAK 10 | 0.59 | 1.17 |
+| HAK 4 | 0.63 | 1.25 |
+| HAK 7 | 0.69 | 1.38 |
+| HOK 1 | 0.30 | 0.59 |
+| HOK 10 | 0.58 | 1.16 |
+| HPB 1 | 1.48 | 2.95 |
+| HPB 10 | 1.48 | 2.95 |
+| HPB 2 | 1.26 | 2.52 |
+| HPB 3 | 0.90 | 1.50 |
+| HPB 4 | 0.90 | 1.80 |
+| HPB 5 | 0.90 | 1.80 |
+| HPB 7 | 1.42 | 2.83 |
+| HPB 8 | 1.09 | 2.18 |
+| JDO 1 | 1.96 | 3.92 |
+| JDO 10 | 1.50 | 3.00 |
+| JDO 2 | 1.33 | 2.65 |
+| JDO 3 | 0.47 | 0.94 |
+| JDO 7 | 1.59 | 3.17 |
+| JMA 1 | 0.08 | 0.15 |
+| JMA 10 | 0.08 | 0.15 |
+| JMA 3 | 0.08 | 0.09 |
+| JMA 7 | 0.08 | 0.15 |
+| KAHl | 0.33 | 0.66 |
+| KAH2 | 0.31 | 0.61 |
+| KAH3 | 0.31 | 0.61 |
+| KAH4 | 0.31 | 0.61 |
+| KAH8 | 0.31 | 0.61 |
+| KAH10 | 0.31 | 0.61 |
+| KIN 1 | 4.45 | 8.90 |
+| KIN 10 | 4.45 | 8.90 |
+| KIN 2 | 2.46 | 4.92 |
+| KIN 3 | 4.45 | 8.90 |
+| KIN 4 | 4.45 | 8.90 |
+| KIN 7 | 4.45 | 8.90 |
+| KIN 8 | 4.45 | 8.90 |
+| KWH 1 | 0.30 | 0.60 |
+| KWH 2 | 0.30 | 0.60 |
+| KWH 3 | 0.30 | 0.60 |
+| KWH 4 | 0.30 | 0.60 |
+| KWH 5 | 0.30 | 0.60 |
+| KWH 6 | 0.30 | 0.60 |
+| KWH 7A | 0.30 | 0.60 |
+| KWH 7B | 0.30 | 0.60 |
+| KWH 8 | 0.30 | 0.60 |
+| KWH 9 | 0.30 | 0.60 |
+| LDO1 | 0.21 | 0.42 |
+| LDO3 | 0.21 | 0.42 |
+| LDO10 | 0.21 | 0.42 |
+| LEA 1 | 0.12 | 0.23 |
+| LEA 10 | 0.12 | 0.23 |
+| LEA 2 | 0.12 | 0.23 |
+| LEA 3 | 0.12 | 0.23 |
+| LEA 4 | 0.12 | 0.23 |
+| LFE20 | 4.00 | 8.00 |
+| LFE21 | 4.00 | 8.00 |
+| LFE22 | 4.00 | 8.00 |
+| LFE23 | 4.00 | 8.00 |
+| LIN 1 | 0.85 | 1.69 |
+| LIN 10 | 0.85 | 1.69 |
+| LIN 2 | 0.75 | 1.49 |
+| LIN 3 | 0.88 | 1.75 |
+| LIN 4 | 0.64 | 1.27 |
+| LIN 5 | 0.91 | 1.81 |
+| LIN 6 | 0.84 | 1.67 |
+| LIN 7 | 1.11 | 2.21 |
+| MAK1 | 0.08 | 0.15 |
+| MOK 1 | 0.44 | 0.88 |
+| MOK 10 | 0.38 | 0.75 |
+| MOK 3 | 0.15 | 0.29 |
+| MOK 4 | 0.15 | 0.29 |
+| MOK 5 | 0.15 | 0.29 |
+| MOO1 | 0.25 | 0.50 |
+| OEO 1 | 0.39 | 0.78 |
+| OEO 10 | 0.39 | 0.78 |
+| OEO 3A | 0.38 | 0.76 |
+| OEO 4 | 0.39 | 0.78 |
+| OEO 6 | 0.39 | 0.78 |
+| ORH 1 | 1.49 | 2.97 |
+| ORH 10 | 1.00 | 2.00 |
+| ORH 2A | 2.00 | 4.00 |
+| ORH 2B | 1.93 | 3.86 |
+| ORH 3A | 1.60 | 3.20 |
+| ORH 3B | 2.00 | 4.00 |
+| ORH 7A | 1.60 | 3.20 |
+| ORH 7B | 1.60 | 3.20 |
+| OYS 1 | 4.00 | 8.00 |
+| OYS 2A | 4.00 | 8.00 |
+| OYS 3 | 4.00 | 8.00 |
+| OYS 4 | 4.00 | 8.00 |
+| OYS 5A | 4.00 | 8.00 |
+| OYS 7 | 4.00 | 8.00 |
+| OYS 7A | 4.00 | 8.00 |
+| OYS 7B | 4.00 | 8.00 |
+| OYS 7C | 4.00 | 8.00 |
+| OYS 8A | 4.00 | 8.00 |
+| OYS 9 | 4.00 | 8.00 |
+| OYU 5 | 0.30 per oyster | 0.60 per oyster |
+| PAD 1 | 1.05 | 2.10 |
+| PAD 10 | 0.45 | 0.90 |
+| PAD 2 | 0.45 | 0.90 |
+| PAD 3 | 0.45 | 0.90 |
+| PAD 4 | 0.45 | 0.90 |
+| PAD 5 | 0.45 | 0.90 |
+| PAD 6 | 0.45 | 0.90 |
+| PAD 7 | 0.45 | 0.90 |
+| PAD 8 | 0.45 | 0.90 |
+| PAD 9 | 0.45 | 0.90 |
+| PAR1 | 0.16 | 0.31 |
+| PAR2 | 0.16 | 0.31 |
+| PAR9 | 0.17 | 0.34 |
+| PAR10 | 0.16 | 0.31 |
+| PAU 1 | 30.00 | 60.00 |
+| PAU 10 | 30.00 | 60.00 |
+| PAU 2 | 30.00 | 60.00 |
+| PAU 3 | 30.00 | 60.00 |
+| PAU 4 | 30.00 | 60.00 |
+| PAU 5A | 30.00 | 60.00 |
+| PAU 5B | 30.00 | 60.00 |
+| PAU 5D | 30.00 | 60.00 |
+| PAU 6 | 30.00 | 60.00 |
+| PAU 6A | 30.00 | 60.00 |
+| PAU 7 | 30.00 | 60.00 |
+| PIL 1 | 0.30 | 0.60 |
+| PIL 10 | 0.30 | 0.60 |
+| PIL 2 | 0.30 | 0.60 |
+| PIL 3 | 0.30 | 0.60 |
+| PIL 4 | 0.30 | 0.60 |
+| PIL 7 | 0.30 | 0.60 |
+| PIL 8 | 0.30 | 0.60 |
+| PHC 1 | 15.00 | 30.00 |
+| POR 1 | 0.68 | 1.35 |
+| POR 2 | 0.35 | 0.69 |
+| POR 3 | 0.68 | 1.35 |
+| POR 10 | 0.68 | 1.35 |
+| POS 1 | 0.08 | 0.15 |
+| PPI 1A | 1.10 | 2.20 |
+| PPI 1B | 1.10 | 2.20 |
+| PPI 1C | 1.10 | 2.20 |
+| PPI 2 | 1.10 | 2.20 |
+| PPI 3 | 1.10 | 2.20 |
+| PPI 4 | 1.10 | 2.20 |
+| PPI 5 | 1.10 | 2.20 |
+| PPI 7 | 1.10 | 2.20 |
+| PPI 8 | 1.10 | 2.20 |
+| PPI 9 | 1.10 | 2.20 |
+| PZL 1 | 10.00 | 20.00 |
+| PZL 2 | 10.00 | 20.00 |
+| PZL 3 | 10.00 | 20.00 |
+| PZL 4 | 10.00 | 20.00 |
+| PZL 5 | 10.00 | 20.00 |
+| PZL 7 | 10.00 | 20.00 |
+| PZL 8 | 10.00 | 20.00 |
+| PZL 9 | 10.00 | 20.00 |
+| QSC 3 | 1.70 | 3.40 |
+| RBM1 | 0.09 | 0.18 |
+| RBY 1 | 0.03 | 0.06 |
+| RBY 10 | 0.11 | 0.21 |
+| RBY 2 | 0.11 | 0.21 |
+| RBY 3 | 0.02 | 0.03 |
+| RBY 4 | 0.21 | 0.42 |
+| RBY 5 | 0.11 | 0.21 |
+| RBY 6 | 0.11 | 0.21 |
+| RBY 7 | 0.21 | 0.42 |
+| RBY 8 | 0.21 | 0.42 |
+| RBY 9 | 0.11 | 0.21 |
+| RCO 1 | 0.14 | 0.28 |
+| RCO 10 | 0.14 | 0.28 |
+| RCO 2 | 0.14 | 0.28 |
+| RCO 3 | 0.16 | 0.32 |
+| RCO 7 | 0.25 | 0.49 |
+| RIB 1 | 0.15 | 0.30 |
+| RIB 10 | 0.15 | 0.30 |
+| RIB 2 | 0.15 | 0.30 |
+| RIB 3 | 0.15 | 0.30 |
+| RIB 4 | 0.15 | 0.30 |
+| RIB 5 | 0.03 | 0.06 |
+| RIB 6 | 0.40 | 0.80 |
+| RIB 7 | 0.40 | 0.80 |
+| RIB 8 | 0.15 | 0.30 |
+| RIB 9 | 0.15 | 0.30 |
+| RSK 1 | 0.22 | 0.23 |
+| RSK 10 | 0.22 | 0.44 |
+| RSK 3 | 0.22 | 0.30 |
+| RSK 7 | 0.22 | 0.44 |
+| RSK 8 | 0.22 | 0.44 |
+| RSN1 | 2.05 | 4.09 |
+| RSN2 | 2.05 | 4.09 |
+| RSN10 | 2.05 | 4.09 |
+| SBW1 | 0.15 | 0.30 |
+| SBW6A | 0.15 | 0.30 |
+| SBW6B | 0.15 | 0.30 |
+| SBW6I | 0.15 | 0.30 |
+| SBW6R | 0.15 | 0.30 |
+| SCA 1 | 14.00 | 28.00 |
+| SCA 1A | 3.50 | 7.00 |
+| SCA 2A | 3.50 | 7.00 |
+| SCA 3 | 3.50 | 7.00 |
+| SCA 5 | 3.50 | 7.00 |
+| SCA 7 | 14.00 | 28.00 |
+| SCA 7A | 3.50 | 7.00 |
+| SCA 7B | 3.50 | 7.00 |
+| SCA 7C | 3.50 | 7.00 |
+| SCA 8A | 3.50 | 7.00 |
+| SCA 9A | 3.50 | 7.00 |
+| SCACS | 18.50 | 37.00 |
+| SCH 1 | 0.81 | 1.61 |
+| SCH 10 | 0.41 | 0.81 |
+| SCH 2 | 0.76 | 1.51 |
+| SCH 3 | 0.53 | 1.05 |
+| SCH 4 | 0.53 | 1.05 |
+| SCH 5 | 0.53 | 1.05 |
+| SCH 7 | 0.87 | 1.73 |
+| SCH 8 | 0.88 | 1.75 |
+| SCI1 | 25.65 | 51.30 |
+| SCI2 | 25.65 | 51.30 |
+| SCI3 | 25.65 | 51.30 |
+| SCI4A | 25.65 | 51.30 |
+| SCI5 | 25.65 | 51.30 |
+| SCI6A | 25.65 | 51.30 |
+| SCI6B | 25.65 | 51.30 |
+| SCI7 | 25.65 | 51.30 |
+| SCI8 | 25.65 | 51.30 |
+| SCI9 | 25.65 | 51.30 |
+| SCI10 | 25.65 | 51.30 |
+| SFE20 | 4.00 | 8.00 |
+| SFE21 | 4.00 | 8.00 |
+| SFE22 | 4.00 | 8.00 |
+| SFE23 | 4.00 | 8.00 |
+| SKI 1 | 1.32 | 2.64 |
+| SKI 10 | 1.24 | 2.48 |
+| SKI 2 | 0.75 | 1.50 |
+| SKI 3 | 0.65 | 1.29 |
+| SKI 7 | 0.65 | 1.29 |
+| SNA 1 | 6.50 | 13.00 |
+| SNA 10 | 6.50 | 13.00 |
+| SNA 2 | 1.50 | 3.00 |
+| SNA 3 | 0.84 | 1.68 |
+| SNA 7 | 1.01 | 2.01 |
+| SNA 8 | 1.30 | 4.25 |
+| SPD1 | 0.03 | 0.05 |
+| SPD3 | 0.03 | 0.05 |
+| SPD4 | 0.03 | 0.05 |
+| SPD5 | 0.03 | 0.05 |
+| SPD7 | 0.03 | 0.05 |
+| SPD8 | 0.03 | 0.05 |
+| SPD10 | 0.03 | 0.05 |
+| SPE 1 | 0.23 | 0.45 |
+| SPE 10 | 0.12 | 0.24 |
+| SPE 2 | 0.04 | 0.07 |
+| SPE 3 | 0.03 | 0.06 |
+| SPE 4 | 0.04 | 0.08 |
+| SPE 5 | 0.12 | 0.24 |
+| SPE 6 | 0.12 | 0.24 |
+| SPE 7 | 0.04 | 0.08 |
+| SPE 8 | 0.12 | 0.24 |
+| SPE 9 | 0.12 | 0.24 |
+| SPO 1 | 0.85 | 1.70 |
+| SPO 10 | 0.85 | 1.70 |
+| SPO 2 | 1.13 | 2.25 |
+| SPO 3 | 0.85 | 1.70 |
+| SPO 7 | 1.40 | 2.80 |
+| SPO 8 | 0.85 | 1.70 |
+| SPR 1 | 0.03 | 0.06 |
+| SPR 10 | 0.03 | 0.06 |
+| SPR 3 | 0.03 | 0.06 |
+| SPR 4 | 0.03 | 0.06 |
+| SPR 7 | 0.03 | 0.06 |
+| SQU 10T | 0.44 | 0.88 |
+| SQU 1J | 0.44 | 0.88 |
+| SQU 1T | 0.44 | 0.88 |
+| SQU 6T | 0.44 | 0.88 |
+| SSK 1 | 0.22 | 0.44 |
+| SSK 10 | 0.22 | 0.44 |
+| SSK 3 | 0.22 | 0.44 |
+| SSK 7 | 0.22 | 0.44 |
+| SSK 8 | 0.22 | 0.44 |
+| STA 1 | 0.28 | 0.56 |
+| STA 10 | 0.28 | 0.56 |
+| STA 2 | 0.34 | 0.68 |
+| STA 3 | 0.45 | 0.90 |
+| STA 4 | 0.51 | 1.01 |
+| STA 5 | 0.51 | 1.01 |
+| STA 7 | 0.73 | 1.45 |
+| STA 8 | 1.21 | 1.22 |
+| STN1 | 23.46 | 46.92 |
+| SUR 1A | 0.85 | 1.70 |
+| SUR 1B | 0.85 | 1.70 |
+| SUR 10 | 0.85 | 1.70 |
+| SUR 2A | 0.85 | 1.70 |
+| SUR 2B | 0.85 | 1.70 |
+| SUR 3 | 0.97 | 1.94 |
+| SUR 4 | 0.97 | 1.94 |
+| SUR 5 | 0.97 | 1.94 |
+| SUR 7A | 0.97 | 1.94 |
+| SUR 7B | 0.97 | 1.94 |
+| SUR 8 | 0.85 | 1.70 |
+| SUR 9 | 0.85 | 1.70 |
+| SWA 1 | 0.44 | 0.87 |
+| SWA 10 | 0.44 | 0.87 |
+| SWA 3 | 0.49 | 0.97 |
+| SWA 4 | 0.49 | 0.98 |
+| SWO1 | 2.13 | 4.25 |
+| TAR 1 | 1.05 | 2.09 |
+| TAR 10 | 1.05 | 2.09 |
+| TAR 2 | 0.79 | 1.58 |
+| TAR 3 | 0.55 | 1.09 |
+| TAR 4 | 0.83 | 0.84 |
+| TAR 5 | 0.42 | 0.83 |
+| TAR 7 | 0.42 | 0.83 |
+| TAR 8 | 0.72 | 1.43 |
+| TOR1 | 13.88 | 27.75 |
+| TRE 1 | 0.62 | 1.24 |
+| TRE 10 | 0.39 | 0.77 |
+| TRE 2 | 0.46 | 0.92 |
+| TRE 3 | 0.29 | 0.57 |
+| TRE 7 | 0.39 | 0.77 |
+| TRU 1 | 0.25 | 0.50 |
+| TRU 10 | 0.25 | 0.50 |
+| TRU 2 | 0.25 | 0.50 |
+| TRU 3 | 0.91 | 1.81 |
+| TRU 4 | 0.25 | 0.50 |
+| TRU 5 | 0.45 | 0.90 |
+| TRU 6 | 0.25 | 0.50 |
+| TRU 7 | 0.25 | 0.50 |
+| TRU 8 | 0.25 | 0.50 |
+| TRU 9 | 0.25 | 0.50 |
+| TUA 1A | 1.25 | 2.50 |
+| TUA 1B | 1.25 | 2.50 |
+| TUA 2 | 1.25 | 2.50 |
+| TUA 3 | 1.25 | 2.50 |
+| TUA 4 | 1.25 | 2.50 |
+| TUA 5 | 1.25 | 2.50 |
+| TUA 7 | 1.25 | 2.50 |
+| TUA 8 | 1.25 | 2.50 |
+| TUA 9 | 1.25 | 2.50 |
+| WAR 1 | 0.38 | 0.75 |
+| WAR 10 | 0.38 | 0.75 |
+| WAR 2 | 0.55 | 1.09 |
+| WAR 3 | 0.13 | 0.25 |
+| WAR 7 | 0.45 | 0.90 |
+| WAR 8 | 0.55 | 1.09 |
+| WWA 1 | 0.27 | 0.54 |
+| WWA 10 | 0.27 | 0.54 |
+| WWA 2 | 0.27 | 0.54 |
+| WWA 3 | 0.52 | 1.03 |
+| WWA 4 | 0.52 | 1.03 |
+| WWA 5 | 0.27 | 0.54 |
+| WWA 6 | 0.27 | 0.54 |
+| WWA 7 | 0.52 | 1.03 |
+| WWA 8 | 0.27 | 0.54 |
+| WWA 9 | 0.27 | 0.54 |
+| YEM 1 | 0.17 | 0.33 |
+| YEM 10 | 0.17 | 0.33 |
+| YEM 2 | 0.17 | 0.33 |
+| YEM 3 | 0.17 | 0.33 |
+| YEM 4 | 0.17 | 0.33 |
+| YEM 5 | 0.17 | 0.33 |
+| YEM 6 | 0.17 | 0.33 |
+| YEM 7 | 0.17 | 0.33 |
+| YEM 8 | 0.17 | 0.33 |
+| YEM 9 | 0.17 | 0.33 |
+| YFN1 | 3.37 | 6.74 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 was amended, as from 30 September 2003, by clause [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/270-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2003.md) Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2003 (SR 2003/270) by omitting various items.
+- Schedule 1 was amended, as from 30 September 2003, by clause [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/270-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2003.md) Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2003 (SR 2003/270) by inserting the items relating to “RSK 1”, “RSK 10”, “RSK 3”, “RSK 7”, and “RSK 8”.
+- Schedule 1 was amended, as from 30 September 2003, by clause [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/270-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2003.md) Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2003 (SR 2003/270) by inserting the items relating to “SSK 1”, “SSK 10”, “SSK 3”, “SSK 7”, and “SSK 8”.
+- Schedule 1 was amended, as from 30 September 2003, by clause [4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/270-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2003.md) Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2003 (SR 2003/270) by inserting the items relating to “SUR 1A”, and “SUR 1B”.
+- Schedule 1 was amended, as from 30 September 2003, by clause [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/270-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2003.md) Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2003 (SR 2003/270) by inserting the items relating to “SUR 2A”, and “SUR 2B”.
+- Schedule 1 was amended, as from 28 November 2003, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/336-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2003 (SR 2003/336) by substituting the expressions “BYX 1” and “BYX 10” for the expressions “BXY 1” and “BXY 10”.
+- Schedule 1 was amended by clause [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/340-fisheries-interim-and-annual-deemed-values-amendment-notice-2004.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice 2004 (SR 2004/340) by substituting the items “KIN2” and “SPO7” with application to fish, aquatic life, or seaweed taken as from 1 October 2004.
+- Schedule 1 was amended by clause [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/340-fisheries-interim-and-annual-deemed-values-amendment-notice-2004.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice 2004 (SR 2004/340) by inserting the items “BIG1”, “BWS1”, “GLM1”, “GLM2”, “GLM3”, “GLM7A”, “GLM7B”, “GLM8”, “GLM9”, “GLM10”, “KAH1”, “KAH2”, “KAH3”, “KAH4”, “KAH8”, “KAH10”, “LDO1”, “LDO3”, “LDO10”, “LFE20”, “LFE21”, “LFE22”, “LFE23”, “MAK1”, “MOO1”, “PAR1”, “PAR2”, “PAR9”, “PAR10”, “POR1”, “POR2”, “POR3”, “POR10”, “POS1”, “PPI1A”, “RBM1”, “RSN1”, “RSN2”, “RSN10”, “SCI1”, “SCI2”, “SCI3”, “SCI4A”, “SCI5”, “SCI6A”, “SCI6B”, “SCI7”, “SCI8”, “SCI9”, “SCI10”, “SFE20”, “SFE21”, “SFE22”, “SFE23”, “SPD1”, “SPD3”, “SPD4”, “SPD5”, “SPD7”, “SPD8”, “SPD10”, “STN1”, “SWO1”, “TOR1” and “YFN1” with application to fish, aquatic life, or seaweed taken as from 1 October 2004.
+- Schedule 1 was amended, as from 30 September 2005, by clause [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice 2005 (SR 2005/279) by substituting the items relating to: “BYX 1”, “ELE 3”, “ELE 5”, “HPB 3”, “JMA 3”, “RSK 1”, “RSK 3”, “SNA 8”, “STA 8”, and “TAR 4”.
+- Schedule 1 was amended, as from 30 September 2005, by clause [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice 2005 (SR 2005/279) by inserting the items relating to: “COC 1B”, “COC 1C”, “COC 2”, “COC 3B”, “COC 4”, “COC 5”, “COC 7C”, “COC 8”, “COC 9”, “OYS 1”, “OYS 2A”, “OYS 3”, “OYS 4”, “OYS 5A”, “OYS 7A”, “OYS 7B”, “OYS 7C”, “OYS 8A”, “OYS 9”; “PPI 1B”, “PPI 1C”, “PPI 2”, “PPI 3”, “PPI 4”, “PPI 5”, “PPI 7”, “PPI 8”, “PPI 9”, “TUA 1A”, “TUA 1B”, “TUA 2”, “TUA 3”, “TUA 4”, “TUA 5”, “TUA 7”, “TUA 8”, and “TUA 9” in their appropriate alphabetical order.
+- Schedule 1 was amended, as from 1 April 2006, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/76-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2006.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2006 (SR 2006/76) by inserting the items relating to: “SCA 1A”, “SCA 2A”, “SCA 3”, “SCA 5”, “SCA 7A”, “SCA 7B”, “SCA 7C”, “SCA 8A”, and “SCA 9A” in their appropriate alphabetical order.
+- Schedule 1 was amended, as from 30 September 2006, by clause [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/304-fisheries-interim-and-annual-deemed-values-amendment-notice-no-3-2006.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 3) 2006 (SR 2006/304) by substituting the items relating to: “CDL 4”, “CDL 5”, “FRO 2”, “FRO 3”, “FRO 4”, “GSH 1”, “GSH 2”, “GSH 8”, and “GSH 9”.
+- Schedule 1 was amended, as from 30 September 2006, by clause [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/304-fisheries-interim-and-annual-deemed-values-amendment-notice-no-3-2006.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 3) 2006 (SR 2006/304) by inserting the items relating to: “KWH 1”, “KWH 2”, “KWH 3”, “KWH 4”, “KWH 5”, “KWH 6”, “KWH 7A”, “KWH 7B”, “KWH 8”, “KWH 9”, “PZL 1”, “PZL 2”, “PZL 3”, “PZL 4”, “PZL 5”, “PZL 7”, “PZL 8”, and “PZL 9”.
+- Schedule 1 was amended, as from 30 September 2006, by clause [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/304-fisheries-interim-and-annual-deemed-values-amendment-notice-no-3-2006.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 3) 2006 (SR 2006/304) by substituting the items relating to: “RBY 4”, “RBY 7”, “RBY 8”, “RIB 6”, “RIB 7”, “SPE 1”, “WWA 3”, “WWA 4”, and “WWA 7”.
+
+</details>
+
+<a id="DLM215048"></a>
+
+## Schedule 2 Chatham Islands deemed values for certain fish
+
+cl [7](#DLM215021)
+
+| **Fishstock** | **Interim deemed value ($/kg)** | **Annual deemed value ($/kg)** |
+| --- | --- | --- |
+| BC04 | 0.48 | 0.95 |
+| BNS 3 | 0.53 | 1.05 |
+| BYX 3 | 0.38 | 0.75 |
+| BUT 4 | 0.66 | 1.31 |
+| FLA 3 | 0.38 | 0.75 |
+| GSH 4 | 0.08 | 0.15 |
+| GUR 3 | 0.30 | 0.60 |
+| HPB 4 | 0.66 | 1.31 |
+| LFE 17 | 2.00 | 4.00 |
+| LIN 4 | 0.56 | 1.12 |
+| SCA 4 | 14.00 | 28.00 |
+| SCH 4 | 0.40 | 0.80 |
+| SFE 17 | 2.00 | 4.00 |
+| SPE 4 | 0.04 | 0.08 |
+| STA 4 | 0.36 | 0.72 |
+| SUR 4 | 0.80 | 1.60 |
+| TAR 4 | 0.53 | 0.83 |
+| TRU 4 | 0.24 | 0.48 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 was amended, as from 30 September 2005, by clause [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) Fisheries (Interim and Annual Deemed Values) Amendment Notice 2005 (SR 2005/279) by substituting the items relating to: “SPE 4” and “TAR 4”.
+
+</details>
+
+Dated at Wellington this 23rd day of September 2003.
+
+Pete Hodgson,
+
+Minister of Fisheries.
+
+<a id="DLM215052"></a>
+
+## Explanatory note
+
+*This note is not part of the notice, but is intended to indicate its general effect.*
+
+This notice, which takes effect on 1 October 2003, sets interim and annual deemed values for stocks caught on or after that date within the quota management system. Different rates are set for the Chatham Islands for certain stocks.
+
+For most stocks, a basic annual deemed value is set for so much of a commercial fisher's reported catch as does not exceed the fisher's ACE by more than 20%, but the deemed value increases as higher steps of excess catch are reached.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 25 September 2003.
