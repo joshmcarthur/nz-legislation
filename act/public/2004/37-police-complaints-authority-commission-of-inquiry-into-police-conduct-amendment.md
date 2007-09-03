@@ -9,11 +9,9 @@ assent: "2004-05-19"
 
 # Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/37/en/2004-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/37/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 19 May 2004
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +21,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004.
 
-(2) In this Act, the Police Complaints Authority Act 1988 is called “the principal Act”.
+(2) In this Act, the [Police Complaints Authority Act 1988](../1988/2-police-complaints-authority-act-1988.md#DLM126221) is called “the principal Act”.
 
 <a id="DLM293533"></a>
 
@@ -39,7 +37,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Purpose
 
-The purpose of this Act is to amend certain provisions of the Police Complaints Authority Act 1988 to ensure that they do not prevent the Commission of Inquiry into Police Conduct from gaining access to information needed in order to carry out its functions.
+The purpose of this Act is to amend certain provisions of the [Police Complaints Authority Act 1988](../1988/2-police-complaints-authority-act-1988.md#DLM126221) to ensure that they do not prevent the Commission of Inquiry into Police Conduct from gaining access to information needed in order to carry out its functions.
 
 <a id="DLM293536"></a>
 
@@ -50,9 +48,9 @@ For the purposes of this Act, but not the principal Act,—
 **Commission**—
 
 - (a) means the Commission of Inquiry into Police Conduct, the terms of reference for which are set out in the Supplement to the *Gazette* dated 20 February 2004; and
-- (b) includes any person authorised by the members of the Commission to exercise any power under section 4C of the Commissions of Inquiry Act 1908
+- (b) includes any person authorised by the members of the Commission to exercise any power under section [4C](../1908/25-commissions-of-inquiry-act-1908.md#DLM139155) of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130)
 
-**instruction communication** means any request by, or instruction or direction from, the Authority to the police to investigate a complaint, and any subsequent amendment or addition that is made to that request, instruction, or direction, made in accordance with sections 17(1)(b) or (c), 18(2), or 19 of the principal Act, but does not include any other part of the communication that was made
+**instruction communication** means any request by, or instruction or direction from, the Authority to the police to investigate a complaint, and any subsequent amendment or addition that is made to that request, instruction, or direction, made in accordance with sections [17(1)(b)](../1988/2-police-complaints-authority-act-1988.md#DLM126288) or [(c)](../1988/2-police-complaints-authority-act-1988.md#DLM126288), [18(2)](../1988/2-police-complaints-authority-act-1988.md#DLM126290), or [19](../1988/2-police-complaints-authority-act-1988.md#DLM126291) of the principal Act, but does not include any other part of the communication that was made
 
 **member of the police** includes a former member of the police (other than a person who is currently an officer or employee of the Authority)
 
@@ -69,6 +67,12 @@ For the purposes of this Act, but not the principal Act,—
 
 This Act expires at the close of the day that is 1 year after the date on which the Commission finally reports to the Governor-General.
 
+2008-03-27
+
+[Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004](#DLM293528)
+
+Commission reported to Governor-General on 26 March 2007.
+
 <a id="DLM293546"></a>
 
 ## Part 2 Disclosure to Commission of Inquiry into Police Conduct
@@ -77,38 +81,38 @@ This Act expires at the close of the day that is 1 year after the date on which 
 
 #### 6 Authority and staff to maintain secrecy
 
-Section 32 of the principal Act must be read as if, after subsection (2), the following subsections were inserted:
+Section [32](../1988/2-police-complaints-authority-act-1988.md#DLM126508) of the principal Act must be read as if, after subsection [(2)](../1988/2-police-complaints-authority-act-1988.md#DLM126508), the following subsections were inserted:
 
-> (“(2A) Subsection (1) does not prevent—
+> (2A) Subsection (1) does not prevent—
 >
-> - (“(a) the Authority, or any person holding any office or appointment under the Authority, from disclosing any matter (other than a restricted matter) in order to comply with any requirement, order, or direction of the Commission under section 4C of the Commissions of Inquiry Act 1908:
-> - (“(b) any member of the police who was involved in investigating a complaint or other matter that was received by or notified to or otherwise came to the attention of the Authority from disclosing any matter (other than a restricted matter)—
->   - (“(i) in order to comply with any requirement, order, or direction of the Commission under section 4C of the Commissions of Inquiry Act 1908 or a summons issued by the Commission under section 4D of that Act:
->   - (“(ii) in evidence before the Commission.
+> - (a) the Authority, or any person holding any office or appointment under the Authority, from disclosing any matter (other than a restricted matter) in order to comply with any requirement, order, or direction of the Commission under section 4C of the Commissions of Inquiry Act 1908:
+> - (b) any member of the police who was involved in investigating a complaint or other matter that was received by or notified to or otherwise came to the attention of the Authority from disclosing any matter (other than a restricted matter)—
+>   - (i) in order to comply with any requirement, order, or direction of the Commission under section 4C of the Commissions of Inquiry Act 1908 or a summons issued by the Commission under section 4D of that Act:
+>   - (ii) in evidence before the Commission.
 >
-> (“(2B) Before the Authority discloses to the Commission any matter which the Authority could not disclose but for subsection (2A), the Authority must obtain from the Commission—
+> (2B) Before the Authority discloses to the Commission any matter which the Authority could not disclose but for subsection (2A), the Authority must obtain from the Commission-
 >
-> - (“(a) an acknowledgement that the Commission is aware of the confidentiality that persons who have informed the Authority of the matter were entitled to expect under this Act before it was amended by the insertion of subsection (2A):
-> - (“(b) an undertaking that, in exercising its power and discretions, the Commission will take all steps necessary or desirable to protect that confidentiality, so far as this may be achieved without materially prejudicing the Commission’s ability to ascertain and report the truth, which steps may include—
->   - (“(i) restricting or prohibiting publication: or
->   - (“(ii) excluding persons from hearings.
+> - (a) an acknowledgement that the Commission is aware of the confidentiality that persons who have informed the Authority of the matter were entitled to expect under this Act before it was amended by the insertion of subsection (2A):
+> - (b) an undertaking that, in exercising its power and discretions, the Commission will take all steps necessary or desirable to protect that confidentiality, so far as this may be achieved without materially prejudicing the Commission's ability to ascertain and report the truth, which steps may include—
+>   - (i) restricting or prohibiting publication: or
+>   - (ii) excluding persons from hearings.
 >
-> (“(2C) Steps or restrictions referred to in subsection (2B)(b) may be waived with the informed consent of any person to whom this Act extends the benefit of confidentiality in respect of any matter but for subsection (2A).”
+> (2C) Steps or restrictions referred to in subsection (2B)(b) may be waived with the informed consent of any person to whom this Act extends the benefit of confidentiality in respect of any matter but for subsection (2A).
 
 <a id="DLM293548"></a>
 
 #### 7 Proceedings privileged
 
-(1) Section 33 of the principal Act must be read as if, after subsection (2), the following subsection were inserted:
+(1) Section [33](../1988/2-police-complaints-authority-act-1988.md#DLM126510) of the principal Act must be read as if, after subsection [(2)](../1988/2-police-complaints-authority-act-1988.md#DLM126510), the following subsection were inserted:
 
-> (“(2A) Nothing in subsection (1)(b) applies to any member of the police who is called to give evidence in proceedings before the Commission.”
+> (2A) Nothing in subsection (1)(b) applies to any member of the police who is called to give evidence in proceedings before the Commission.
 
-(2) Section 33 of the principal Act must be read as if, after subsection (3), the following subsection were inserted:
+(2) Section [33](../1988/2-police-complaints-authority-act-1988.md#DLM126510) of the principal Act must be read as if, after subsection [(3)](../1988/2-police-complaints-authority-act-1988.md#DLM126510), the following subsection were inserted:
 
-> (“(3A) Nothing in subsection (3) prevents—
+> (3A) Nothing in subsection (3) prevents—
 >
-> - (“(a) any matter (other than a restricted matter) from being disclosed to the Commission; or
-> - (“(b) evidence about any matter (other than a restricted matter) being given in proceedings before the Commission.”
+> - (a) any matter (other than a restricted matter) from being disclosed to the Commission; or
+> - (b) evidence about any matter (other than a restricted matter) being given in proceedings before the Commission.
 
 <a id="DLM293549"></a>
 
@@ -116,23 +120,19 @@ Section 32 of the principal Act must be read as if, after subsection (2), the fo
 
 Nothing in this Act affects—
 
-- (a) the privileges granted under section 25(1) of the principal Act; or
-- (b) the protections granted under section 25(3) and (4) of the principal Act; or
-- (c) the protections granted under section 33(1)(a) of the principal Act; or
-- (d) subject to section 7(1), the protections granted under section 33(1)(b) of the principal Act.
+- (a) the privileges granted under section [25(1)](../1988/2-police-complaints-authority-act-1988.md#DLM126299) of the principal Act; or
+- (b) the protections granted under section [25(3)](../1988/2-police-complaints-authority-act-1988.md#DLM126299) and [(4)](../1988/2-police-complaints-authority-act-1988.md#DLM126236) of the principal Act; or
+- (c) the protections granted under section [33(1)(a)](../1988/2-police-complaints-authority-act-1988.md#DLM126510) of the principal Act; or
+- (d) subject to section [7(1)](#DLM293548), the protections granted under section [33(l)(b)](../1988/2-police-complaints-authority-act-1988.md#DLM126510) of the principal Act.
 
 **Legislative history**
 
-30 March 2004 Introduction, first reading, and referral to Law and Order Committee (Bill 114–1)
+30 March 2004 Introduction, first reading, and referral to Law and Order Committee (Bill 114-1)
 
-3 May 2004 Reported from Law and Order Committee (Bill 114–2)
+3 May 2004 Reported from Law and Order Committee (Bill 114-2)
 
 11 May 2004 Second reading
 
-12 May 2004 Committee of the whole House (Bill 114–3)
+12 May 2004 Committee of the whole House (Bill 114-3)
 
 13 May 2004 Third reading
-
-19 May 2004 Royal assent
-
-This Act is administered in the Ministry of Justice.
