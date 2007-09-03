@@ -9,11 +9,11 @@ assent: "2001-11-13"
 
 # Employment Relations (Validation of Union Registration and Other Matters) Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/91/en/2001-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/91/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 13 November 2001
 
-**Commencement:** see section 2
+This Act is administered in the Department of Labour.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +23,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Employment Relations (Validation of Union Registration and Other Matters) Amendment Act 2001.
 
-(2) In this Act, the Employment Relations Act 2000 is called “the principal Act”.
+(2) In this Act, the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) is called “the principal Act”.
 
 <a id="DLM119931"></a>
 
@@ -56,26 +56,26 @@ The purpose of this Act is—
 
 (1) A society that the Registrar of Unions purported to register as a union before the commencement of the principal Act is deemed to be, and to have always been, registered as a union by the Registrar of Unions on 2 October 2000.
 
-(2) The registration of a society as a union on or after the commencement of the principal Act is not to be treated as unlawful or of no effect because the society’s application for registration as a union was made, or made and processed, before the commencement of the principal Act.
+(2) The registration of a society as a union on or after the commencement of the principal Act is not to be treated as unlawful or of no effect because the society's application for registration as a union was made, or made and processed, before the commencement of the principal Act.
 
 <a id="DLM119937"></a>
 
 #### 5 Certificates of registration
 
-(1) The certificate of registration of a society that section 4(1) applies to must be read, and has effect, as if the date of registration stated in the certificate were 2 October 2000.
+(1) The certificate of registration of a society that section [4(1)](#DLM119936) applies to must be read, and has effect, as if the date of registration stated in the certificate were 2 October 2000.
 
-(2) If the certificate of registration of a society that section 4(1) or (2) applies to has been cancelled for the purpose of issuing a second certificate referred to in subsection (3), the certificate of registration must be treated as if it had not been cancelled.
+(2) If the certificate of registration of a society that section [4(1)](#DLM119936) or [(2)](#DLM119936) applies to has been cancelled for the purpose of issuing a second certificate referred to in subsection [(3)](#DLM119937), the certificate of registration must be treated as if it had not been cancelled.
 
 (3) A second certificate of registration has no effect if the certificate was obtained—
 
-- (a) by a society that section 4(1) or (2) applies to; and
+- (a) by a society that section [4(1)](#DLM119936) or [(2)](#DLM119936) applies to; and
 - (b) after the commencement of the principal Act but before the commencement of this Act.
 
 (4) The Registrar of Unions may—
 
-- (a) issue a certificate of registration, showing a date of registration of 2 October 2000, to replace a certificate of registration referred to in subsection (1):
-- (b) issue a certificate of registration to replace a cancelled certificate of registration referred to in subsection (2) that has been destroyed:
-- (c) cancel a second certificate of registration referred to in subsection (3).
+- (a) issue a certificate of registration, showing a date of registration of 2 October 2000, to replace a certificate of registration referred to in subsection [(1)](#DLM119937):
+- (b) issue a certificate of registration to replace a cancelled certificate of registration referred to in subsection [(2)](#DLM119937) that has been destroyed:
+- (c) cancel a second certificate of registration referred to in subsection [(3)](#DLM119937).
 
 <a id="DLM119938"></a>
 
@@ -113,21 +113,21 @@ Nothing in this Act affects the power of the Court of Appeal to make an order fo
 
 #### 10 Role of Authority
 
-Section 157 of the principal Act is amended by inserting, after subsection (2), the following subsection:
+Section [157](../2000/24-employment-relations-act-2000.md#DLM60933) of the principal Act is amended by inserting, after subsection [(2)](../2000/24-employment-relations-act-2000.md#DLM60933), the following subsection:
 
-> (“(2A) Subsection (2)(a) does not require the Authority to allow the cross-examination of a party or person, but the Authority may, in its absolute discretion, permit such cross-examination.”
+> (2A) Subsection (2)(a) does not require the Authority to allow the cross-examination of a party or person, but the Authority may, in its absolute discretion, permit such cross-examination.
 
 <a id="DLM119944"></a>
 
 #### 11 Procedure
 
-Section 173 of the principal Act is amended by inserting, after subsection (1), the following subsection:
+Section [173](../2000/24-employment-relations-act-2000.md#DLM60957) of the principal Act is amended by inserting, after subsection [(1)](../2000/24-employment-relations-act-2000.md#DLM60957), the following subsection:
 
-> (“(1A) Subsection (1)(a) does not require the Authority to allow the cross-examination of a party or person, but the Authority may, in its absolute discretion, permit such cross-examination.”
+> (1A) Subsection (1)(a) does not require the Authority to allow the cross-examination of a party or person, but the Authority may, in its absolute discretion, permit such cross-examination.
 
 **Legislative history**
 
-3 October 2001 Introduction (Bill 161–1)
+3 October 2001 Introduction (Bill 161-1)
 
 10 October 2001 First reading and referral to Transport and Industrial Relations Committee
 
@@ -135,10 +135,8 @@ Section 173 of the principal Act is amended by inserting, after subsection (1), 
 
 1 November 2001 Second reading
 
-6 November 2001 Committee of the whole House (Bill 161–2)
+6 November 2001 Committee of the whole House (Bill 161-2)
 
 8 November 2001 Third reading
 
 13 November 2001 Royal assent
-
-This Act is administered in the Department of Labour.
