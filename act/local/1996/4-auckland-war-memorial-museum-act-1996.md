@@ -9,7 +9,7 @@ assent: "1996-09-02"
 
 # Auckland War Memorial Museum Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/local/1996/4/en/1996-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/local/1996/4/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 2 September 1996
 
@@ -31,29 +31,29 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Annual plan” means the annual plan described in section 22 of this Act:
+**Annual plan** means the annual plan described in section [22](#DLM83623) of this Act
 
-“Auckland Museum Enterprises Limited” means the company of that name incorporated under the Companies Act 1955 as a wholly owned subsidiary of the Auckland Institute and Museum Trust Board:
+**Auckland Museum Enterprises Limited** means the company of that name incorporated under The Companies Act 1955 as a wholly owned subsidiary of the Auckland Institute and Museum Trust Board
 
-“Auckland Museum Institute” and “Institute” means the learned society and membership body previously called the Auckland Institute and Museum and referred to in section 14 of this Act:
+**Auckland Museum Institute** and **Institute** means the learned society and membership body previously called the Auckland Institute and Museum and referred to in section [14](#DLM83613) of this Act
 
-“Board” means the Auckland Museum Trust Board referred to in section 3 of this Act:
+**Board** means the Auckland Museum Trust Board referred to in section [3](#DLM83602) of this Act
 
-“Contributing authorities” means the territorial authorities listed in the first column of the Schedule to this Act:
+**Contributing authorities** means the territorial authorities listed in the first column of the Schedule to this Act
 
-“Director” means the chief executive of the Museum appointed pursuant to section 17 of this Act:
+**Director** means the chief executive of the Museum appointed pursuant to section [17](#DLM83616) of this Act
 
-“Electoral College” and “Auckland Museum Electoral College” means the electoral college of territorial local authority representatives established by section 13 of this Act:
+**Electoral College** and **Auckland Museum Electoral College** means the electoral college of territorial local authority representatives established by section [13](#DLM83612) of this Act
 
-“Establishment day” means the day 6 weeks after the date on which this Act comes into force:
+**Establishment day** means the day 6 weeks after the date on which this Act comes into force
 
-“Financial year” means the period commencing on the 1st day of July and ending with the 30th day of June in any year:
+**Financial year** means the period commencing on the 1st day of July and ending with the 30th day of June in any year
 
-“Museum” means the museum known as the Auckland War Memorial Museum; and includes the operations, collections, and assets belonging to, in the possession of, or undertaken for that museum both present and future:
+**Museum** means the museum known as the Auckland War Memorial Museum; and includes the operations, collections, and assets belonging to, in the possession of, or undertaken for that museum both present and future
 
-“Taumata-a-Iwi” means the Maori Committee established pursuant to section 16 of this Act:
+**Taumata-a-Iwi** means the Maori Committee established pursuant to section [16](#DLM83615) of this Act
 
-“War Memorial Sanctuaries” means—
+**War Memorial Sanctuaries** means—
 
 - (a) The area known as the First World War Sanctuary, being that space located at the northern end of level two of the Auckland War Memorial Museum occupying four sides of the open atrium and containing the names of the Auckland Provincial war dead and a shrine in their honour; and
 - (b) The area known as the Second World War and Asian Wars Sanctuary and as the Hall of Memories, being that space running east/west at the midpoint of level two of the Auckland War Memorial Museum containing the names of the Auckland Provincial war dead of the Second World War, the names of war dead from the Asian Wars, and a shrine in their honour.
@@ -62,9 +62,9 @@ In this Act, unless the context otherwise requires,—
 
 #### 3 Constitution and powers of Board
 
-(1) There shall continue to be a body corporate to be called the Auckland Museum Trust Board which shall be the same body corporate as the Trust Board at present deemed to be registered under the provisions of the Charitable Trusts Act 1957 and called the Auckland Institute and Museum Trust Board.
+(1) There shall continue to be a body corporate to be called the Auckland Museum Trust Board which shall be the same body corporate as the Trust Board at present deemed to be registered under the provisions of The [Charitable Trusts Act 1957](../../public/1957/18-charitable-trusts-act-1957.md#DLM308795) and called the Auckland Institute and Museum Trust Board.
 
-(2) The Board shall from the establishment day cease to be deemed to be registered under the Charitable Trusts Act 1957; and the Registrar of Incorporated Societies is hereby empowered after the establishment day to amend the Register established under that Act accordingly.
+(2) The Board shall from the establishment day cease to be deemed to be registered under The [Charitable Trusts Act 1957](../../public/1957/18-charitable-trusts-act-1957.md#DLM308795); and the Registrar of Incorporated Societies is hereby empowered after the establishment day to amend the Register established under that Act accordingly.
 
 (3) The Board shall continue to have perpetual succession and a common seal and shall for the purpose of its functions under this Act have and be empowered to exercise all the rights, powers, and privileges, and may incur all the liabilities and obligations, of a natural person of full age and capacity.
 
@@ -76,15 +76,15 @@ In this Act, unless the context otherwise requires,—
 
 (1) The Board shall consist of 10 members of whom—
 
-- (a) Five shall be appointed (and reappointed or replaced in accordance with section 5 of this Act) by the contributing authorities in accordance with section 13 of this Act:
-- (b) Four shall be appointed (and reappointed or replaced in accordance with section 5 of this Act) by the Auckland Museum Institute in accordance with section 14 of this Act:
-- (c) One shall be a representative who shall be appointed (and reappointed or replaced in accordance with section 5 of this Act) by the Taumata-a-Iwi in accordance with section 16 of this Act.
+- (a) Five shall be appointed (and reappointed or replaced in accordance with section [5](#DLM83604) of this Act) by the contributing authorities in accordance with section [13](#DLM83612) of this Act:
+- (b) Four shall be appointed (and reappointed or replaced in accordance with section [5](#DLM83604) of this Act) by the Auckland Museum Institute in accordance with section [14](#DLM83613) of this Act:
+- (c) One shall be a representative who shall be appointed (and reappointed or replaced in accordance with section [5](#DLM83604) of this Act) by the Taumata-a-Iwi in accordance with section [16](#DLM83615) of this Act.
 
-(2) The members of the Board appointed pursuant to this section shall be persons who, in the opinion of those appointing them, have the management skills, experience, and professional judgment necessary for the carrying out of the Museum’s functions and achievement of the objectives as set out in sections 11 and 12 of this Act.
+(2) The members of the Board appointed pursuant to this section shall be persons who, in the opinion of those appointing them, have the management skills, experience, and professional judgment necessary for the carrying out of the Museum's functions and achievement of the objectives as set out in sections [11](#DLM83610) and [12](#DLM83611) of this Act.
 
 (3) No person who is currently an elected or appointed member of a contributing authority, the principal administrative officer of a contributing authority, an employee of a contributing authority who reports directly to the principal administrative officer, a member or employee of the Institute Council or the Taumata-a-Iwi, or a member of the Museum staff may be appointed or remain a member of the Board.
 
-(4) The first appointments to be made under paragraph (a) and paragraph (b) of subsection (1) of this section shall be made before the establishment day but if at least 5 members have been appointed by the establishment day the powers of the Board shall not be affected by any failure to appoint the remaining members.
+(4) The first appointments to be made under paragraph [(a)](#DLM83603) and paragraph [(b)](#DLM83603) of subsection (1) of this section shall be made before the establishment day but if at least 5 members have been appointed by the establishment day the powers of the Board shall not be affected by any failure to appoint the remaining members.
 
 (5) The term of office of the existing Trustees of the Auckland Institute and Museum Trust Board shall cease on the establishment day or (should fewer than 5 members have been appointed to the Board by the establishment day) then on the date by which not less than 5 members have been appointed.
 
@@ -92,11 +92,11 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Term of office of Board members
 
-(1) Subject to subsection (4) of this section and section 6 of this Act, every Board member shall be appointed for a term of *2* years commencing on the expiry of the previous term of appointment to that office.
+(1) Subject to subsection [(4)](#DLM83604) of this section and section [6](#DLM83605) of this Act, every Board member shall be appointed for a term of 2 years commencing on the expiry of the previous term of appointment to that office.
 
 (2) Every member shall be eligible for reappointment from time to time.
 
-(3) Where the term of appointment of a member expires or ceases that member, unless sooner vacating or deemed to be removed from office pursuant to section 6(1) of this Act, shall continue to hold office by virtue of appointment for the term that has expired until—
+(3) Where the term of appointment of a member expires or ceases that member, unless sooner vacating or deemed to be removed from office pursuant to section [6(1)](#DLM83605) of this Act, shall continue to hold office by virtue of appointment for the term that has expired until—
 
 - (a) That member is reappointed; or
 - (b) A successor to that member is appointed.
@@ -107,7 +107,7 @@ In this Act, unless the context otherwise requires,—
 - (b) Two of the members appointed by the Auckland Museum Institute shall hold office for a term of 1 year and 2 shall hold office for a term of 2 years:
 - (c) The term of each of the members so appointed shall (unless they otherwise agree among themselves) be determined by lot.
 
-(5) The term of office of Board members appointed pursuant to section 4(1) of this Act and to whom subsection (4) of this section applies, shall end on the first or second (as the case may be) anniversary of the establishment day.
+(5) The term of office of Board members appointed pursuant to section [4(1)](#DLM83603) of this Act and to whom subsection [(4)](#DLM83604) of this section applies, shall end on the first or second (as the case may be) anniversary of the establishment day.
 
 <a id="DLM83605"></a>
 
@@ -115,13 +115,13 @@ In this Act, unless the context otherwise requires,—
 
 (1) The term of appointment of a Board member shall cease and the vacancy so created shall be an extraordinary vacancy if that member—
 
-- (a) Dies or becomes a member or employee of one of the bodies referred to in section 4(3) of this Act or a member of the Museum staff; or
+- (a) Dies or becomes a member or employee of one of the bodies referred to in section [4(3)](#DLM83603) of this Act or a member of the Museum staff; or
 - (b) Is declared bankrupt; or
 - (c) Is absent without leave from 2 consecutive meetings of the Board; or
 - (d) Resigns office by written notice to the Secretary of the Board (but in that case, if the terms of resignation so permit, may continue to hold office until his or her successor is appointed); or
 - (e) Is convicted of an offence punishable by a term of imprisonment of 2 years or more; or
-- (f) Becomes subject to a compulsory treatment order made under Part II of the Mental Health (Compulsory Assessment and Treatment) Act 1992 or becomes a special patient as defined in section 2(1) of that Act; or
-- (g) Becomes a person in respect of whom an order is made pursuant to the Protection of Personal and Property Rights Act 1988.
+- (f) Becomes subject to a compulsory treatment order made under Part [2](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of The [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or becomes a special patient as defined in section [2(1)](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of that Act; or
+- (g) Becomes a person in respect of whom an order is made pursuant to The [Protection of Personal and Property Rights Act 1988](../../public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
 (2) An extraordinary vacancy shall be filled in the manner in which the appointment to the vacant office was originally made, and the member so appointed shall hold office only for the residue of the term of the vacating member.
 
@@ -147,9 +147,9 @@ In this Act, unless the context otherwise requires,—
 
 (7) At any meeting of the Board the person presiding shall have a deliberative vote and, in the case of an equality of votes, shall also have a casting vote.
 
-(8) Notwithstanding the provisions of subsections (4), (5), and (7) of this section or any other provision of this Act, in the case of all meetings held for the purpose of considering and preparing the draft annual plan,—
+(8) Notwithstanding the provisions of subsections [(4)](#DLM83606), [(5)](#DLM83606), and [(7)](#DLM83606) of this section or any other provision of this Act, in the case of all meetings held for the purpose of considering and preparing the draft annual plan,—
 
-- (a) Such meetings shall consist of a committee of the Board comprising Board members appointed by the Board of whom not less than half shall be Board members appointed by the Electoral College pursuant to section 13 of this Act:
+- (a) Such meetings shall consist of a committee of the Board comprising Board members appointed by the Board of whom not less than half shall be Board members appointed by the Electoral College pursuant to section [13](#DLM83612) of this Act:
 - (b) That committee shall appoint as chairperson for such meetings a member who is an appointee of the Electoral College, and that chairperson shall have a deliberative vote and, in the case of an equality of votes, shall also have a casting vote.
 
 <a id="DLM83607"></a>
@@ -160,9 +160,9 @@ In this Act, unless the context otherwise requires,—
 
 (2) The Board shall, as soon as practicable, adopt such procedural rules governing its affairs and the conduct of its meetings as it considers appropriate.
 
-(3) Notwithstanding subsection (2) of this section, meetings of the Board shall be conducted in public unless good grounds exist for excluding the public.
+(3) Notwithstanding subsection [(2)](#DLM83607) of this section, meetings of the Board shall be conducted in public unless good grounds exist for excluding the public.
 
-(4) Part VII of the Local Government Official Information and Meetings Act 1987 shall apply to the Board as if the Board were a local authority subject to that Part.
+(4) Part [7](../../public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of The [Local Government Official Information and Meetings Act 1987](../../public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) shall apply to the Board as if the Board were a local authority subject to that Part.
 
 <a id="DLM83608"></a>
 
@@ -170,7 +170,7 @@ In this Act, unless the context otherwise requires,—
 
 (1) Members of the Board may be paid such remuneration as the Board from time to time considers appropriate, but in fixing the level of remuneration the Board shall have regard to the public purpose of its functions and the extent of public funding of its activities.
 
-(2) Nothing in subsection (1) of this section shall authorise the Board to pay remuneration to any member of the Board in any financial year of a greater amount than is specified in the annual plan adopted for that financial year.
+(2) Nothing in subsection [(1)](#DLM83608) of this section shall authorise the Board to pay remuneration to any member of the Board in any financial year of a greater amount than is specified in the annual plan adopted for that financial year.
 
 <a id="DLM83609"></a>
 
@@ -184,7 +184,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 11 Objectives
 
-In carrying out its functions under section 12 of this Act, the Board shall recognise and provide for, in such manner as it considers appropriate, the following:
+In carrying out its functions under section [12](#DLM83611) of this Act, the Board shall recognise and provide for, in such manner as it considers appropriate, the following:
 
 - (a) The recording and presentation of the history and environment of the Auckland Region, New Zealand, the South Pacific and, in more general terms, the rest of the world:
 - (b) Conservation of the heritage of the Museum, and of global resources:
@@ -193,7 +193,7 @@ In carrying out its functions under section 12 of this Act, the Board shall reco
 - (e) Education which involves and entertains people to enrich their lives and promote the well-being of society:
 - (f) The advancement and promotion of cultural and scientific scholarship and research:
 - (g) Achievement of customer satisfaction by consultation, responsiveness, and continuous improvement:
-- (h) Leadership through professionalism, innovation, and coordination of effort with relevant organisations:
+- (h) Leadership through professionalism, innovation, and co-ordination of effort with relevant organisations:
 - (i) Greater financial self-sufficiency through the prudent operation of compatible revenue-producing and fund-raising activities which supplement public funding:
 - (j) Providing maximum community benefit from the resources available.
 
@@ -207,14 +207,14 @@ In carrying out its functions under section 12 of this Act, the Board shall reco
 
 - (a) To assume and continue to hold ownership and possession of the Museum:
 - (b) To exercise trusteeship in accordance with the terms of the respective trusts in respect of all assets ownership of which has heretofore been vested in the Auckland Institute and Museum Trust Board or in the Auckland Institute and Museum or which may in the future be vested in the Board, subject to any Trust:
-- (c) To observe and encourage the spirit of partnership and goodwill envisaged by the Treaty of Waitangi, the implications of mana Maori and elements in the care of Maori cultural property which only Maori can provide:
+- (c) To observe and encourage the spirit of partnership and goodwill envisaged by the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834), the implications of mana Maori and elements in the care of Maori cultural property which only Maori can provide:
 - (d) To adequately maintain, manage, and develop the Museum:
-- (e) To take such actions as it considers necessary or desirable to further the objectives set out in section 11 of this Act:
+- (e) To take such actions as it considers necessary or desirable to further the objectives set out in section [11](#DLM83610) of this Act:
 - (f) To develop appropriate sources of income additional to funding by the contributing authorities:
-- (g) To consult with the Taumata-a-Iwi on all matters set out in section 16(8) of this Act, and to take due regard of the advice given:
+- (g) To consult with the Taumata-a-Iwi on all matters set out in section [16(8)](#DLM83615) of this Act, and to take due regard of the advice given:
 - (h) To support the Auckland Museum Institute:
-- (i) To exercise the power of appointment of a Director in accordance with section 17 of this Act:
-- (j) To establish for the guidance of the Director broad lines of policy consistent with the objectives of the Museum and paragraphs (a) to (i) of this section:
+- (i) To exercise the power of appointment of a Director in accordance with section [17](#DLM83616) of this Act:
+- (j) To establish for the guidance of the Director broad lines of policy consistent with the objectives of the Museum and paragraphs [(a) to (i)](#DLM83611) of this section:
 - (k) To delegate, to committees or members of the Board, the Director, or other persons or bodies, such specific duties as the Board considers are best performed by those committees, persons, or bodies:
 - (l) To manage prudently the finances of the Museum.
 
@@ -240,7 +240,7 @@ In carrying out its functions under section 12 of this Act, the Board shall reco
 
 (7) The powers of the Electoral College shall not be affected by any vacancy in its membership.
 
-(8) The Electoral College shall make the appointments to the Museum Board required by section 4(1)(a) of this Act. All appointments shall be by majority vote and, in the case of an equality of votes, the person presiding shall have a casting vote as well as a deliberative vote.
+(8) The Electoral College shall make the appointments to the Museum Board required by section [4(1)(a)](#DLM83603) of this Act. All appointments shall be by majority vote and, in the case of an equality of votes, the person presiding shall have a casting vote as well as a deliberative vote.
 
 (9) Subject to the provisions of this Act, the Electoral College shall regulate its own proceedings.
 
@@ -255,16 +255,16 @@ In carrying out its functions under section 12 of this Act, the Board shall reco
 (3) The objects of the Institute shall be to—
 
 - (a) Function as a learned society:
-- (b) Support the Museum in its objectives and functions as specified in section 11 and section 12 of this Act:
+- (b) Support the Museum in its objectives and functions as specified in section [11](#DLM83610) and section [12](#DLM83611) of this Act:
 - (c) Affiliate with such learned societies, including the Royal Society of New Zealand, as the Institute may from time to time consider appropriate.
 
 (4) The Institute shall govern its own affairs through a Council elected in accordance with rules adopted and amended from time to time by the Institute.
 
-(5) The Institute Council shall call for nominations and exercise on behalf of the Institute the powers of appointment to the Board conferred by sections 4(1)(b), 5, and 6 of this Act.
+(5) The Institute Council shall call for nominations and exercise on behalf of the Institute the powers of appointment to the Board conferred by sections [4(1)(b)](#DLM83603), [5](#DLM83604), and [6](#DLM83605) of this Act.
 
 (6) The existing rules of the Institute shall remain in force until amended, except to the extent that they are inconsistent with the provisions of this Act.
 
-(7) Such of the President, Vice-President, Immediate Past President, and Councillors elected by members of the Auckland Institute and Museum as shall choose to remain in office shall hold office as the Institute Council until a Council is elected pursuant to the provisions of subsection (4) of this section.
+(7) Such of the President, Vice-President, Immediate Past President, and Councillors elected by members of the Auckland Institute and Museum as shall choose to remain in office shall hold office as the Institute Council until a Council is elected pursuant to the provisions of subsection [(4)](#DLM83613) of this section.
 
 <a id="DLM83614"></a>
 
@@ -274,9 +274,9 @@ In carrying out its functions under section 12 of this Act, the Board shall reco
 
 (2) The Institute and the Board shall recognise and give effect to such rights as were associated with life memberships and honorary life memberships of the Auckland Institute and Museum before the commencement of this Act.
 
-(3) The Institute’s rule may provide for both individual and corporate membership and for classes of membership.
+(3) The Institute's rule may provide for both individual and corporate membership and for classes of membership.
 
-(4) The Board shall grant borrowing rights to the Museum’s library to life members of the Institute and such other members as may contribute by specific subscription to the upkeep of the library. Borrowing rights shall be to such materials and on such terms and conditions as the Board from time to time determines, and the Board may, in the event of abuse of those rights by any member, withhold or withdraw such rights.
+(4) The Board shall grant borrowing rights to the Museum's library to life members of the Institute and such other members as may contribute by specific subscription to the upkeep of the library. Borrowing rights shall be to such materials and on such terms and conditions as the Board from time to time determines, and the Board may, in the event of abuse of those rights by any member, withhold or withdraw such rights.
 
 <a id="DLM83615"></a>
 
@@ -286,20 +286,20 @@ In carrying out its functions under section 12 of this Act, the Board shall reco
 
 (2) Each appointee to the Taumata-a-Iwi shall hold office for such period and on such terms as the Board shall in each case determine.
 
-(3) The first appointments to the Taumata-a-Iwi under subsection (1) of this section shall be made as soon as is practicable after establishment day.
+(3) The first appointments to the Taumata-a-Iwi under subsection [(1)](#DLM83615) of this section shall be made as soon as is practicable after establishment day.
 
 (4) No person who is a member of the Museum staff may be appointed or remain a member of the Taumata-a-Iwi.
 
-(5) The Taumata-a-Iwi shall exercise the powers of appointment to the Board conferred by sections 4(1)(c), 5, and 6 of this Act.
+(5) The Taumata-a-Iwi shall exercise the powers of appointment to the Board conferred by sections [4(1)(c)](#DLM83603), [5](#DLM83604), and [6](#DLM83605) of this Act.
 
 (6) The Taumata-a-Iwi shall regulate its own proceedings and shall, as soon as practicable, adopt such procedural rules governing its affairs and the conduct of its meetings as it considers appropriate.
 
 (7) Members of the Taumata-a-Iwi may be paid such remuneration as the Board considers appropriate, provided that such payments to any member in any financial year shall not exceed the amount specified for that purpose in the annual plan adopted for that financial year.
 
-(8) To assist the Board to ensure that the Board’s policies in relation to the matters set out in paragraphs (a) to (d) of this subsection accord properly with Maori values as well as matters provided for in the Treaty of Waitangi, the Taumata-a-Iwi shall review proposed policies and make recommendations to the Board in relation to those matters:
+(8) To assist the Board to ensure that the Board's policies in relation to the matters set out in paragraphs [(a) to (d)](#DLM83615) of this subsection accord properly with Maori values as well as matters provided for in the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834), the Taumata-a-Iwi shall review proposed policies and make recommendations to the Board in relation to those matters:
 
 - (a) Custodial policies, and guardianship of all Maori taonga of whatever kind and tribal source:
-- (b) Staffing policies, including taking affirmative action in recruitment and training programmes, which will lead Maori people into professional careers in New Zealand’s bicultural museums:
+- (b) Staffing policies, including taking affirmative action in recruitment and training programmes, which will lead Maori people into professional careers in New Zealand's bicultural museums:
 - (c) Display policies, including presentation of Maori taonga to the public in a culturally appropriate and informative manner:
 - (d) Development policies, including protection of both the substance and status of Maori taonga in any Museum development plan.
 
@@ -311,7 +311,7 @@ In carrying out its functions under section 12 of this Act, the Board shall reco
 
 (1) The Board shall appoint a Director who shall be the chief executive of the Museum.
 
-(2) The Board shall, in making any appointment under subsection (1) of this section, have regard to the need to appoint a person who—
+(2) The Board shall, in making any appointment under subsection [(1)](#DLM83616) of this section, have regard to the need to appoint a person who—
 
 - (a) Can discharge the specific responsibilities placed on the appointee; and
 - (b) Will imbue the employees of the Museum with a spirit of service to the community; and
@@ -331,9 +331,9 @@ The Director shall be responsible to the Board for—
 
 - (a) Employing, on behalf of the Board, staff of the Museum and negotiating their terms and conditions of employment:
 - (b) Implementing the decisions of the Board and ensuring that the affairs of the Board are conducted in a transparent and accountable manner:
-- (c) Providing services and advice to members of the Board, the Taumata-a-Iwi, and the Institute Council, and consulting with the Taumata-a-Iwi on all matters set out in section 12(2)(c) of this Act:
-- (d) Ensuring the effective, efficient, and economic management of the activities and planning of the Board in accordance with the objectives set out in section 11 of this Act:
-- (e) Ensuring that obligations imposed by the Treaty of Waitangi as they affect the Museum are taken into account:
+- (c) Providing services and advice to members of the Board, the Taumata-a-Iwi, and the Institute Council, and consulting with the Taumata-a-Iwi on all matters set out in section [12(2)(c)](#DLM83611) of this Act:
+- (d) Ensuring the effective, efficient, and economic management of the activities and planning of the Board in accordance with the objectives set out in section [11](#DLM83610) of this Act:
+- (e) Ensuring that obligations imposed by the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834) as they affect the Museum are taken into account:
 - (f) Carrying out such other functions as may be delegated to him or her by the Board:
 - (g) Maintaining liaison with, and giving administrative support to, the Electoral College.
 
@@ -343,7 +343,7 @@ The Director shall be responsible to the Board for—
 
 (1) The Board shall adopt, and the Director shall implement, a personnel policy that complies with the principle of being a good employer.
 
-(2) For the purposes of this section, a “good employer” is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+(2) For the purposes of this section, a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
 
 - (a) Good and safe working conditions; and
 - (b) An equal employment opportunities programme; and
@@ -356,7 +356,7 @@ The Director shall be responsible to the Board for—
 - (g) Recognition of the employment requirements of women; and
 - (h) Recognition of the employment requirements of persons with disabilities.
 
-(3) In addition to the requirements specified in subsections (1) and (2) of this section, the Board and the Director shall ensure that all employees maintain proper standards of integrity, conduct, and concern for the public interest.
+(3) In addition to the requirements specified in subsections [(1)](#DLM83618) and [(2)](#DLM83618) of this section, the Board and the Director shall ensure that all employees maintain proper standards of integrity, conduct, and concern for the public interest.
 
 <a id="DLM83619"></a>
 
@@ -364,15 +364,15 @@ The Director shall be responsible to the Board for—
 
 (1) All persons who, immediately before the establishment day, were employed by the Auckland Institute and Museum or the Auckland Institute and Museum Trust Board, shall on the establishment day transfer to or continue in the employment of the Board on the same terms and conditions, including preservation of continuity of service and the rights which arise in respect of length of service.
 
-(2) For the avoidance of doubt, it is declared that no person to whom subsection (1) of this section applies shall be entitled to receive any payment or other benefit by reason only of the operation of subsection (1) of this section.
+(2) For the avoidance of doubt, it is declared that no person to whom subsection [(1)](#DLM83619) of this section applies shall be entitled to receive any payment or other benefit by reason only of the operation of subsection [(1)](#DLM83619) of this section.
 
 <a id="DLM83620"></a>
 
-#### 21 Continuity of Board’s rights and obligations
+#### 21 Continuity of Board's rights and obligations
 
-(1) Subject to subsection (3) of this section, ownership and possession of the Museum shall, by operation of this Act, vest or continue to vest in the Board on and after the establishment day.
+(1) Subject to subsection [(3)](#DLM83620) of this section, ownership and possession of the Museum shall, by operation of this Act, vest or continue to vest in the Board on and after the establishment day.
 
-(2) On and after the establishment day the Board shall have or continue to have, and be responsible for, all rights and obligations which had previously reposed in the Auckland Institute and Museum, its Council, or the Auckland Institute and Museum Trust Board or Auckland Museum Enterprises Limited in respect of the property and rights described in subsection (1) of this section.
+(2) On and after the establishment day the Board shall have or continue to have, and be responsible for, all rights and obligations which had previously reposed in the Auckland Institute and Museum, its Council, or the Auckland Institute and Museum Trust Board or Auckland Museum Enterprises Limited in respect of the property and rights described in subsection [(1)](#DLM83620) of this section.
 
 (3) Every appointment of the Auckland Institute and Museum or the Auckland Institute and Museum Trust Board as beneficiary, trustee, custodian, or guardian of any collections, gifts, bequests, or cultural property of any kind, or as agent or as a fiduciary in any capacity, whether by will or other instrument or by statute, shall on the establishment day vest or continue to vest in and be deemed to be an appointment of the Board; and the Board shall have the rights, powers, capacities, authorities, duties, liabilities, and obligations of the Auckland Institute and Museum Trust Board and Auckland Institute and Museum in respect of and arising from every such appointment, but this provision shall not operate to prevent—
 
@@ -381,9 +381,9 @@ The Director shall be responsible to the Board for—
   - (i) After the establishment day, in the case of *inter vivos* gifts; or
   - (ii) By will dated after the establishment day in the case of testamentary gifts.
 
-(4) The vesting of all property or rights of any nature, whether tangible or intangible, in the Board or the Institute pursuant to this section of this Act shall not be treated as a disposition of property for the purposes of the Estate and Gift Duties Act 1968, or as a conveyance for the purposes of the Stamp and Cheque Duties Act 1971, or as a disposal or disposition for the purposes of section EG 19 of the Income Tax Act 1994.
+(4) The vesting of all property or rights of any nature, whether tangible or intangible, in the Board or the Institute pursuant to this section of this Act shall not be treated as a disposition of property for the purposes of The [Estate and Gift Duties Act 1968](../../public/1968/35-estate-and-gift-duties-act-1968.md#DLM385591), or as a conveyance for the purposes of The [Stamp and Cheque Duties Act 1971](../../public/1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728), or as a disposal or disposition for the purposes of sections [EE 37 to EE 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
-(5) Any income or gain derived by Auckland Museum Enterprises Limited in respect of the vesting of property or rights of any nature, whether tangible or intangible, in the Board or the Institute shall not be treated as assessable income for the purposes of the Income Tax Act 1994.
+(5) Any income or gain derived by Auckland Museum Enterprises Limited in respect of the vesting of property or rights of any nature, whether tangible or intangible, in the Board or the Institute shall not be treated as assessable income for the purposes of The [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
 (6) The vesting of all property or rights of any nature, whether tangible or intangible, in the Board or the Institute pursuant to this section of this Act shall be charged with goods and services tax at the rate of zero percent.
 
@@ -397,24 +397,31 @@ The Director shall be responsible to the Board for—
 
 (8) The resolutions, acts, and omissions of the Council of the Auckland Institute and Museum and the Auckland Institute and Museum Trust Board before the establishment day shall be deemed to be resolutions, acts, and omissions of the Auckland Museum Trust Board.
 
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “sections EE 37 to EE 44 of the Income Tax Act 2004” for the words “section EG 19 of the Income Tax Act 1994”.
+- Subsection (5) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+
+</details>
+
 <a id="DLM83623"></a>
 
 #### 22 Annual plan
 
-(1) In this section, the term “the committee” means the committee of the Board constituted under section 7(8) of this Act.
+(1) In this section, the term **the committee** means the committee of the Board constituted under section [7(8)](#DLM83606) of this Act.
 
 (2) The committee shall prepare, on behalf of the Board, for each financial year a draft annual plan, which shall outline in particular terms for the financial year to which the plan relates, and in general terms for each of the following 2 financial years,—
 
-- (a) Subject to section 11 of this Act, the intended significant policies and objectives of the Board; and
+- (a) Subject to section [11](#DLM83610) of this Act, the intended significant policies and objectives of the Board; and
 - (b) The nature and scope of the significant activities to be undertaken; and
 - (c) The performance targets and other measures by which performance may be judged in relation to the objectives; and
 - (d) The indicative costs of the activities of the Board; and
 - (e) The sources of funds for those activities; and
 - (f) The details of any proposed charges to be made for access to any part or parts or service or services of the Museum; and
-- (g) The indicative amount of the levy which is proposed under section 23 of this Act; and
+- (g) The indicative amount of the levy which is proposed under section [23](#DLM83625) of this Act; and
 - (h) The maximum remuneration payable by the Board during the financial year to—
-  - (i) Any member of the Board, pursuant to section 9(2) of this Act; and
-  - (ii) Any member of the Taumata-a-Iwi, pursuant to section 16(7) of this Act.
+  - (i) Any member of the Board, pursuant to section [9(2)](#DLM83608) of this Act; and
+  - (ii) Any member of the Taumata-a-Iwi, pursuant to section [16(7)](#DLM83615) of this Act.
 
 (3) During the preparation of, and before the publication of the draft annual plan, the chairperson of the committee shall meet with the chairperson of the Electoral College as often as may be necessary to determine if aspects of the annual plan, including the amount of the proposed levy, should be referred to a meeting or meetings of the committee and the Electoral College, either jointly or separately, for consideration before the draft annual plan is published.
 
@@ -424,19 +431,19 @@ The Director shall be responsible to the Board for—
 
 (6) Any person, including any contributing authority, the Taumata-a-Iwi, the Institute Council, and the Electoral College, may within 1 month after publication of the draft annual plan, make a written submission to the Board in relation to any matters contained in the draft annual plan.
 
-(7) Where any contributing authority makes a submission under subsection (6) of this section, that authority shall also send a copy of that submission to the Electoral College.
+(7) Where any contributing authority makes a submission under subsection [(6)](#DLM83623) of this section, that authority shall also send a copy of that submission to the Electoral College.
 
-(8) The Board shall give to every person making a submission under subsection (6) of this section a reasonable opportunity to appear and be heard in relation to that submission.
+(8) The Board shall give to every person making a submission under subsection [(6)](#DLM83623) of this section a reasonable opportunity to appear and be heard in relation to that submission.
 
-(9) Subject to section 8(3) of this Act, every meeting of the Board (or of any committee of the Board) at which submissions are heard or at which the Board deliberates on the proposed annual plan shall be open to the public.
+(9) Subject to section [8(3)](#DLM83607) of this Act, every meeting of the Board (or of any committee of the Board) at which submissions are heard or at which the Board deliberates on the proposed annual plan shall be open to the public.
 
 (10) After considering the submissions and making such modifications to the draft annual plan as the Board may consider appropriate in the light of the submissions, the Board shall refer the draft annual plan to the Electoral College for approval of the levy.
 
-(11) If the Board and the Electoral College cannot reach agreement on the amount of the levy, the dispute shall be referred to an independent arbitrator appointed by them both, (or by the Minister of Local Government if they are unable to agree on the person to be appointed) who will determine the levy taking into account the minimum obligations placed on the Board by this Act and the submissions of both parties and the levy so determined shall be the levy to be made for that financial year under section 23(1) of this Act.
+(11) If the Board and the Electoral College cannot reach agreement on the amount of the levy, the dispute shall be referred to an independent arbitrator appointed by them both, (or by the Minister of Local Government if they are unable to agree on the person to be appointed) who will determine the levy taking into account the minimum obligations placed on the Board by this Act and the submissions of both parties and the levy so determined shall be the levy to be made for that financial year under section [23(1)](#DLM83625) of this Act.
 
-(12) Every determination pursuant to subsection (11) of this section shall be made in time for the Board to comply with its responsibilities under subsection (5) of section 23 of this Act on or before the 30th day of April immediately preceding the commencement of the financial year to which the levy relates and it shall be incumbent upon the committee, the Electoral College and the Board to comply with the requirements of subsections (2) to (11) of this section by such dates as will enable the requirements of this subsection to be met.
+(12) Every determination pursuant to subsection [(11)](#DLM83623) of this section shall be made in time for the Board to comply with its responsibilities under subsection [(5)](#DLM83625) of section 23 of this Act on or before the 30th day of April immediately preceding the commencement of the financial year to which the levy relates and it shall be incumbent upon the committee, the Electoral College and the Board to comply with the requirements of subsections [(2) to (11)](#DLM83623) of this section by such dates as will enable the requirements of this subsection to be met.
 
-(13) After approval of the levy (either in the amount stipulated in the draft annual plan referred to the Electoral College under subsection (10) of this section or in such other amount as may subsequently be agreed upon between the Board and the Electoral College) or determination of the levy pursuant to subsection (11) of this section, the Board shall adopt the draft annual plan as referred to the Electoral College under subsection (10) of this section, subject to any modifications required by any difference in the amount of the levy agreed with the Electoral College or determined pursuant to subsection (11) of this section.
+(13) After approval of the levy (either in the amount stipulated in the draft annual plan referred to the Electoral College under subsection [(10)](#DLM83623) of this section or in such other amount as may subsequently be agreed upon between the Board and the Electoral College) or determination of the levy pursuant to subsection [(11)](#DLM83623) of this section, the Board shall adopt the draft annual plan as referred to the Electoral College under subsection [(10)](#DLM83623) of this section, subject to any modifications required by any difference in the amount of the levy agreed with the Electoral College or determined pursuant to subsection [(11)](#DLM83623) of this section.
 
 (14) The annual plan shall be adopted by the Board no later than the 30th day of April immediately preceding the commencement of the financial year to which the annual plan applies.
 
@@ -449,33 +456,47 @@ The Director shall be responsible to the Board for—
 
 #### 23 Contributions by local authorities to Museum funding
 
-(1) Subject to the provisions of subsection (7) of this section and section 25 of this Act, the Board may, for each financial year, for the purposes of funding its activities (including maintenance, operations, and development) under this Act, by resolution make a levy against the contributing authorities of such amount and in such manner as is authorised or is required by this Act.
+(1) Subject to the provisions of subsection [(7)](#DLM83625) of this section and section [25](#DLM83631) of this Act, the Board may, for each financial year, for the purposes of funding its activities (including maintenance, operations, and development) under this Act, by resolution make a levy against the contributing authorities of such amount and in such manner as is authorised or is required by this Act.
 
 (2) For the purposes of this section—
 
-- (a) The capital value of rateable property within the district of each contributing authority shall be deemed to be the capital value thereof as at a date as near as is reasonably practicable to the last day of the financial year preceding by one year the financial year in respect of which the levy is to be made, such value being determined under the Valuation of Land Act 1951 and certified as correct by the Valuer-General who shall (without further direction than is contained herein) apply thereto the provisions of Part XIV of the Rating Powers Act 1988:
+- (a) the capital value of a rating unit within the district of each contributing authority must be treated as being the capital value of the unit at a date as near as is reasonably practicable to the last day of the financial year that preceded by 1 year the financial year in respect of which the levy will be made:
 - (b) The population of the district of each contributing authority shall be that which is ascertained or calculated by the Government Statistician as at a date as near as is reasonably practicable to the last day of the financial year preceding by one year the financial year in respect of which the levy is to be made, and a certificate by the Government Statistician shall be conclusive evidence in that respect.
 
-(3) An adjustment of the capital value of rateable property and of the population of the district of each contributing authority, each calculated as aforesaid, shall be made by multiplying that capital value and that population by the differential factor shown opposite the name of each contributing authority in the Schedule to this Act.
+(3) An adjustment of the capital value of rating units and of the population of the district of each contributing authority, each calculated as aforesaid, shall be made by multiplying that capital value and that population by the differential factor shown opposite the name of each contributing authority in the Schedule to this Act.
 
-(4) The total amount of the levy against each contributing authority shall not exceed in any year l/50c in the dollar on the total capital value of rateable property in its district (adjusted as aforesaid) plus 2.5c per person of the population of its district (adjusted as aforesaid).
+(4) The total amount of the levy against each contributing authority shall not exceed in any year 1/50c in the dollar on the total capital value of rating units in its district (adjusted as aforesaid) plus 2.5c per person of the population of its district (adjusted as aforesaid).
 
-(5) The Board shall, in the resolution referred to in subsection (1) of this section, or, if the levy is fixed by arbitration, in a separate resolution for that purpose, fix the amount to be levied against each of the contributing authorities, and a copy of the resolution shall be forwarded to each of the contributing authorities on or before the 30th day of April preceding the financial year in respect of which the levy is made. The relevant amount so levied shall be due and payable by each contributing authority on the 1st day of July next following, and shall be paid out of the general revenues of the contributing authority.
+(5) The Board shall, in the resolution referred to in subsection [(1)](#DLM83625) of this section, or, if the levy is fixed by arbitration, in a separate resolution for that purpose, fix the amount to be levied against each of the contributing authorities, and a copy of the resolution shall be forwarded to each of the contributing authorities on or before the 30th day of April preceding the financial year in respect of which the levy is made. The relevant amount so levied shall be due and payable by each contributing authority on the 1st day of July next following, and shall be paid out of the general revenues of the contributing authority.
 
 (6) If the district of a contributing authority is altered as the result of the total or partial absorption thereof by any other local authority (whether or not that local authority is a contributing authority) or as the result of the contributing authority absorbing the whole or part of the district of any other local authority (whether or not that local authority is a contributing authority) or as the result of the amalgamation of a contributing authority with any other local authority (whether or not that local authority is a contributing authority) or as the result of the division of a contributing authority into 2 or more local authorities, the area that was hitherto subject to a levy in terms of this Act shall continue to be so subject, but upon the terms and conditions following:
 
 - (a) The area or areas previously subject to the levy shall continue to be so subject and the differential factor previously applicable thereto shall continue to apply unless an area is absorbed into the district of another contributing authority, in which case the differential factor applicable to the latter shall apply to the area for the year after the happening of that event and thereafter:
 - (b) No account shall be taken of the fact that the foregoing circumstances may result in part only of the district of a local authority being levied:
-- (c) Nothing in paragraphs (a) and (b) of this subsection shall enable the Board to impose a levy upon any area that, at the date on which this Act came into force, is outside the districts of the contributing authorities:
-- (d) Notwithstanding the provisions of paragraphs (a) and (b) of this subsection, the Local Government Commission is hereby empowered, in the exercise of its jurisdiction in regard to the constitution, alteration, union, or abolition of the district of a territorial authority, to review the effect of the said paragraphs upon the matter before it, and to make such other provision in that behalf and for such period as it may think appropriate.
+- (c) Nothing in paragraphs [(a)](#DLM83625) and [(b)](#DLM83625) of this subsection shall enable the Board to impose a levy upon any area that, at the date on which this Act came into force, is outside the districts of the contributing authorities:
+- (d) Notwithstanding the provisions of paragraphs [(a)](#DLM83625) and [(b)](#DLM83625) of this subsection, the Local Government Commission is hereby empowered, in the exercise of its jurisdiction in regard to the constitution, alteration, union, or abolition of the district of a territorial authority, to review the effect of the said paragraphs upon the matter before it, and to make such other provision in that behalf and for such period as it may think appropriate.
 
-(7) The Board shall not make any levy under this section until the annual plan for that financial year has been adopted under section 22(14) of this Act.
+(7) The Board shall not make any levy under this section until the annual plan for that financial year has been adopted under section [22(14)](#DLM83623) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(a) was substituted, as from 1 July 2003, by section [137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6). *See* section [137(2)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Subsection (3) was amended, as from 1 July 2003, by section [137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “rating units” for the words “rateable property”. *See* section [137(2)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Subsection (4) was amended, as from 1 July 2003, by section [137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “rating units” for the words “rateable property”. *See* section [137(2)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of that Act as to the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+
+</details>
 
 <a id="DLM83629"></a>
 
 #### 24 Separate rate
 
-For the purposes of section 16 of the Rating Powers Act 1988, the payment of any levy under section 23(5) of this Act shall be deemed to be a contribution to a service for the benefit of the whole district of the contributing authority.
+<details><summary>Amendment history</summary>
+
+- Section 24 was repealed, as from 28 June 2006, by section [14](../../public/2006/28-local-government-rating-amendment-act-2006.md#DLM374355) Local Government (Rating) Amendment Act 2006 (2006 No 28).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM83631"></a>
 
@@ -497,29 +518,29 @@ Notwithstanding any other provision of this Act but without limiting its powers 
 
 (1) An auditor shall be appointed by the Board on the recommendation of the Electoral College.
 
-(2) The provisions of section 223f of the Local Government Act 1974 shall apply to the Board as if it were a local authority constituted under that Act.
+(2) The provisions of section [223F](../../public/1974/66-local-government-act-1974.md#DLM419619) of The [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531) shall apply to the Board as if it were a local authority constituted under that Act.
 
 <a id="DLM83634"></a>
 
 #### 28 Annual report
 
-(1) The Board shall prepare and adopt, in respect of each financial year, a report assessing the performance of the Board against the policies, objectives, activities, performance targets, indicative costs, and sources of funds specified in the annual plan adopted in respect of that financial year under section 22 of this Act.
+(1) The Board shall prepare and adopt, in respect of each financial year, a report assessing the performance of the Board against the policies, objectives, activities, performance targets, indicative costs, and sources of funds specified in the annual plan adopted in respect of that financial year under section [22](#DLM83623) of this Act.
 
-(2) The report adopted under subsection (1) of this section shall contain audited financial statements for the year consisting of—
+(2) The report adopted under subsection [(1)](#DLM83634) of this section shall contain audited financial statements for the year consisting of—
 
 - (a) A statement of financial position; and
 - (b) An overall operating statement; and
 - (c) A statement of cash flows; and
 - (d) Such other statements as may be necessary to fairly reflect the financial position of the Board, the resources available to it, and the financial results of its operations.
 
-(3) The report adopted under subsection (1) of this section shall contain—
+(3) The report adopted under subsection [(1)](#DLM83634) of this section shall contain—
 
-- (a) The auditor’s report—
-  - (i) On the financial statements specified in subsection (2) of this section; and
+- (a) The auditor's report—
+  - (i) On the financial statements specified in subsection [(2)](#DLM83634) of this section; and
   - (ii) On the performance targets and other measures by which performance has been judged in relation to the objectives; and
-- (b) Such other information as is necessary to enable an informed assessment of the operations of the Board for the financial year and the projected performance of the Board for the financial year as set out in the plan adopted in respect of the financial year under section 22 of this Act.
+- (b) Such other information as is necessary to enable an informed assessment of the operations of the Board for the financial year and the projected performance of the Board for the financial year as set out in the plan adopted in respect of the financial year under section [22](#DLM83623) of this Act.
 
-(4) The report adopted under subsection (1) of this section shall be adopted before the end of the fifth month after the close of the financial year to which it relates.
+(4) The report adopted under subsection [(1)](#DLM83634) of this section shall be adopted before the end of the fifth month after the close of the financial year to which it relates.
 
 (5) Where the Board adopts a report under this section, it shall—
 
@@ -530,23 +551,23 @@ Notwithstanding any other provision of this Act but without limiting its powers 
 
 #### 29 Contributing authorities to report on involvement
 
-Each contributing authority shall include in its annual report prepared under section 223e of the Local Government Act 1974, in respect of each financial year, information concerning its involvement with, and its financial contributions to, the Board.
+Each contributing authority shall include in its annual report prepared under section [223E](../../public/1974/66-local-government-act-1974.md#DLM419610) of The [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531), in respect of each financial year, information concerning its involvement with, and its financial contributions to, the Board.
 
 <a id="DLM83636"></a>
 
 #### 30 Registers
 
-(1) No Registrar of Deeds or District Land Registrar or other person charged with the keeping of any books or registers is obliged solely by reason of this Act to change the name of the Board in those books or registers or in any document.
+(1) No registrar of Deeds or District Land Registrar or other person charged with the keeping of any books or registers is obliged solely by reason of this Act to change the name of the Board in those books or registers or in any document.
 
 (2) The presentation to any such Registrar or person of any instrument, whether or not comprising an instrument of transfer by the Board,—
 
 - (a) Executed or purporting to be executed by the Board; and
-- (b) Relating to the property, rights, and appointments defined in section 21(1), (2), and (3) of this Act; and
+- (b) Relating to the property, rights, and appointments defined in section [21(1)](#DLM83620), [(2)](#DLM83620), and [(3)](#DLM83620) of this Act; and
 - (c) Containing a recital that the name of the Board has been changed by virtue of this Act or, as the case may require, that the property, rights, or appointments concerned have vested in the Board by virtue of this Act—
 
 shall be, in the absence of proof to the contrary, sufficient evidence that the name of the Board has been changed or that the property, rights, or appointments referred to in that instrument is or are vested in the Board.
 
-(3) Except as provided in this section, nothing in this Act derogates from the provisions of the Land Transfer Act 1952.
+(3) Except as provided in this section, nothing in this Act derogates from the provisions of The [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
 (4) The Registrar of a register relating to property or rights which is transferable only in books kept by a company or in a manner directed by or under an Act shall, on written application under the seal of the Board, register the Board in its new name as the holder of that property or right.
 
@@ -559,35 +580,35 @@ shall be, in the absence of proof to the contrary, sufficient evidence that the 
 - (a) The Auckland Museum Endowment Act 1882:
 - (b) The Auckland War Memorial Museum Maintenance Act 1979:
 - (c) The Auckland War Memorial Museum Maintenance Amendment Act 1980:
-- (d) The Local Authorities (Members’ Interests) Amendment Act 1988:
-- (e) Section 48 of the Local Government Reform (Transitional Provisions) Act 1990.
+- (d) The Local Authorities (Members' Interests) Amendment Act 1988:
+- (e) Section 48 of The Local Government Reform (Transitional Provisions) Act 1990.
 
 (2) The following orders are hereby revoked:
 
-- (a) The Auckland War Memorial Museum Maintenance Amendment Act Commencement Order 1980 (S.R. 1980/260 and *Gazette*, 1980, Volume III, page 4039):
-- (b) Part XII of the Local Government (Auckland Region) Reorganisation Order 1989 (*Gazette*, 1989, Volume III, page 2271).
+- (a) The Auckland War Memorial Museum Maintenance Amendment Act Commencement Order 1980 (SR 1980/260 and *Gazette*, 1980, Volume III, page 4039):
+- (b) Part XII of The Local Government (Auckland Region) Reorganisation Order 1989 (*Gazette*, 1989, Volume III, page 2271).
 
 <a id="DLM83638"></a>
 
 #### 32 Amendment to other Acts
 
-(1) The Ombudsmen Act 1975 is hereby amended by omitting from Part III of the First Schedule the words “The Auckland Institute and Museum Trust Board”, and substituting the words “The Auckland Museum Trust Board”.
+(1) The [Ombudsmen Act 1975](../../public/1975/9-ombudsmen-act-1975.md#DLM430983) is hereby amended by omitting from Part [3](../../public/1975/9-ombudsmen-act-1975.md#DLM431685) of Schedule 1 the words “The Auckland Institute and Museum Trust Board”, and substituting the words “The Auckland Museum Trust Board”.
 
-(2) The Local Authorities (Members’ Interests) Act 1968 is hereby amended by omitting from Part II of the First Schedule the item relating to “The Council of the Auckland Institute and Museum”, and inserting, after the item relating to the Auckland Electric Power Board, an item relating to “The Auckland Museum Trust Board”.
+(2) The [Local Authorities (Members' Interests) Act 1968](../../public/1968/147-local-authorities-members-interests-act-1968.md#DLM390002) is hereby amended by omitting from Part [2](../../public/1968/147-local-authorities-members-interests-act-1968.md#DLM390522) of Schedule 1 the item relating to “The Council of the Auckland Institute and Museum”, and inserting, after the item relating to the Auckland Electric Power Board, an item relating to “The Auckland Museum Trust Board”.
 
-(3) The Antiquities Act 1975 is hereby amended by omitting from the Schedule the words “Auckland Institute and Museum, Auckland”, and substituting the words “Auckland War Memorial Museum, Auckland”.
+(3) The [Antiquities Act 1975](../../public/1975/41-antiquities-act-1975.md#DLM432115) is hereby amended by omitting from the Schedule the words “Auckland Institute and Museum, Auckland”, and substituting the words “Auckland War Memorial Museum, Auckland”.
 
 <a id="DLM83639"></a>
 
 #### 33 Interim control
 
-Between the coming into force of this Act and the establishment day, the Council of the Auckland Institute and Museum and the Auckland Institute and Museum Trust Board shall continue to exercise and be responsible for their respective responsibilities concerning the Auckland War Memorial Museum and its contents under the Auckland War Memorial Museum Maintenance Act 1979, as if that Act had not been repealed.
+Between the coming into force of this Act and the establishment day, the Council of the Auckland Institute and Museum and the Auckland Institute and Museum Trust Board shall continue to exercise and be responsible for their respective responsibilities concerning the Auckland War Memorial Museum and its contents under The Auckland War Memorial Museum Maintenance Act 1979, as if that Act had not been repealed.
 
 <a id="DLM83640"></a>
 
-## Schedule Representatives of Contributing Authorities
+## Schedule Representatives of contributing authorities
 
-Section 13(2)
+Section [13(2)](#DLM83612)
 
 | Name of Contributing Authority | Differential Factor | Members of Electoral College |
 | --- | --- | --- |
