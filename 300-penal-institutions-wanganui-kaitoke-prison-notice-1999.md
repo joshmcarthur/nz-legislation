@@ -1,0 +1,72 @@
+---
+title: "Penal Institutions (Wanganui (Kaitoke) Prison) Notice 1999"
+work: "secondary-legislation/pco-drafted/1999/300"
+number: "SR 1999/300"
+gazetted: "1999-09-09"
+---
+
+<a id="DLM293653"></a>
+
+# Penal Institutions (Wanganui (Kaitoke) Prison) Notice 1999
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/300-penal-institutions-wanganui-kaitoke-prison-notice-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/300-penal-institutions-wanganui-kaitoke-prison-notice-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/300-penal-institutions-wanganui-kaitoke-prison-notice-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/300/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+This notice is administered in the Department of Corrections.
+
+PURSUANT to section 4 of the Penal Institutions Act 1954, the Minister of Corrections gives the following notice.
+
+<a id="DLM293657"></a>
+
+#### 1 Title and commencement
+
+(1) This notice may be cited as the Penal Institutions (Wanganui (Kaitoke) Prison) Notice 1999.
+
+(2) This notice takes effect from 9 September 1999.
+
+<a id="DLM293658"></a>
+
+#### 2 Wanganui (Kaitoke) Prison
+
+The land described in the Schedule is declared to be a prison, to be known as Wanganui (Kaitoke) Prison.
+
+<a id="DLM293659"></a>
+
+#### 3 Revocation
+
+The Penal Institutions (Wanganui (Kaitoke) Prison) Notice 1998 (footnote: SR 1998/123) is revoked.
+
+<a id="DLM293661"></a>
+
+## Schedule Wanganui (Kaitoke) Prison
+
+Cl [2](#DLM293658)
+
+All that parcel of land in the Wellington Land District containing 2964 square metres, more or less, situate in the District of Wanganui, being Section 514, Left Bank Wanganui River, and being all the land comprised and described in certificate of title No 48C/762, Wellington Registry; and
+
+All that parcel of land in the Wellington Land District containing 4.4354 hectares, more or less, situate in the District of Wanganui, being Lot 3 on Deposited Plan 46128, and being all the land comprised and described in certificate of title No 48C/763, Wellington Registry; and
+
+All that parcel of land in the Wellington Land District containing 11.4903 hectares, more or less, situate in the District of Wanganui, being Lot 2 on Deposited Plan 46128, and Section 1 on Survey Office Plan 36413, and being all the land comprised and described in certificate of title No 48C/764, Wellington Registry; and
+
+All that parcel of land in the Wellington Land District containing 1.6564 hectares, more or less, situate in the District of Wanganui, being Section 475, Left Bank Wanganui River, and being all the land comprised and described in certificate of title No 48C/765, Wellington Registry; and
+
+All that parcel of land in the Wellington Land District containing 2.0963 hectares, more or less, situate in the District of Wanganui, being Section 479, Left Bank Wanganui River, and being all the land comprised and described in certificate of title No 48C/766, Wellington Registry; and
+
+All that parcel of land in the Wellington Land District containing 29.1895 hectares, more or less, situate in the District of Wanganui, being Sections 478 and 480, Left Bank Wanganui River, and being all the land comprised and described in certificate of title No 48C/767, Wellington Registry.
+
+Dated at Wellington this 2nd day of September 1999.
+
+CR SIMICH,
+
+Minister of Corrections.
+
+<a id="DLM293663"></a>
+
+## Explanatory note
+
+*This note is not part of the notice, but is intended to indicate its general effect.*
+
+This notice, which takes effect from 9 September 1999, is made under the Penal Institutions Act 1954. It declares the land described in the Schedule to be a prison, to be known as Wanganui (Kaitoke) Prison. This notice replaces a 1998 notice relating to the prison. The only change is the exclusion of certain land that no longer forms part of the prison.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 9 September 1999.
