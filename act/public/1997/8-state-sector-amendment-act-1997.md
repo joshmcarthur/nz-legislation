@@ -9,11 +9,11 @@ assent: "1997-05-02"
 
 # State Sector Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/8-state-sector-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/8-state-sector-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/8/en/1997-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/8-state-sector-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/8-state-sector-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/8/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 2 May 1997
 
-An Act to amend the State Sector Act 1988 so that it no longer applies to kindergarten associations or their employees
+An Act to amend the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) so that it no longer applies to kindergarten associations or their employees
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,36 +21,47 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the State Sector Amendment Act 1997, and is part of the State Sector Act 1988 (“the principal Act”).
+(1) This Act may be cited as the State Sector Amendment Act 1997, and is part of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) (“the principal Act”).
 
 (2) This Act comes into force on the day after the date on which it receives the Royal assent.
 
 <a id="DLM407974"></a>
 
-## Part 1 Amendments to State Sector Act 1988
+## Part 1 Amendments to [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Part 1 (comprising sections 2 and 3) was repealed, as from 2 October 2000 by section [241](../2000/24-employment-relations-act-2000.md#DLM61488) Employment Relations Act 2000 (2000 No 24).
+
+</details>
 
 <a id="DLM407976"></a>
 
 #### 2 Interpretation (section 2)
 
-Section 2 of the principal Act is amended—
+<details><summary>Amendment history</summary>
 
-- (a) By repealing paragraph (c) of the definition of the term “Education service”; and
-- (b) By repealing paragraph (b) of the definition of the term “employer”.
+- Part 1 (comprising sections 2 and 3) was repealed, as from 2 October 2000 by section [241](../2000/24-employment-relations-act-2000.md#DLM61488) Employment Relations Act 2000 (2000 No 24).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM407978"></a>
 
-#### 3 Interpretation (section 84)
+#### 3 Interpretation (section [84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md))
 
-(1) Section 84 of the principal Act is amended by repealing paragraph (b) of the definition of the term “employer” (as amended by section 2(3) of the Education Amendment Act 1992), and substituting the following paragraph:
+<details><summary>Amendment history</summary>
 
-> - (“(b) In relation to any institution that is subject to Part IX of the Education Act 1989, for the application period (within the meaning of subsection (1) of section 91a of the Education Act 1989) means the chief executive of the Ministry (within the meaning of that subsection):”.
+- Part 1 (comprising sections 2 and 3) was repealed, as from 2 October 2000 by section [241](../2000/24-employment-relations-act-2000.md#DLM61488) Employment Relations Act 2000 (2000 No 24).
 
-(2) Section 2(3) of the Education Amendment Act 1992 is consequentially repealed.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM407980"></a>
 
-## Part 2 Consequential Amendments
+## Part 2 Consequential amendments
 
 ### Amendment to Crimes Act 1961
 
@@ -58,7 +69,7 @@ Section 2 of the principal Act is amended—
 
 #### 4 Interpretation (section 99)
 
-Section 99 of the Crimes Act 1961 is amended by omitting from the definition of the term “official”, the words “Government Superannuation Fund Act 1956”, and substituting the words “State Sector Act 1988”.
+This section amended the definition of the term **official** in s 99 [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43).
 
 ### Amendment to Electoral Act 1993
 
@@ -66,9 +77,7 @@ Section 99 of the Crimes Act 1961 is amended by omitting from the definition of 
 
 #### 5 Interpretation (section 3)
 
-Section 3(1) of the Electoral Act 1993 is amended by repealing subparagraph (i) of paragraph (b) of the definition of the term “public servant”, and substituting the following subparagraph:
-
-> - (“(i) The Education service as defined in the State Sector Act 1988; or”.
+This section substituted para (b)(i) of the definition of the term **public servant** in s [3(1)](../1993/87-electoral-act-1993.md#DLM307525) [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
 ### Amendment to Government Superannuation Fund Act 1956
 
@@ -76,19 +85,10 @@ Section 3(1) of the Electoral Act 1993 is amended by repealing subparagraph (i) 
 
 #### 6 Interpretation (section 2)
 
-(1) Section 2(1) of the Government Superannuation Fund Act 1956 is amended by repealing paragraph (b) of the definition of the term “controlling authority” (as that paragraph was substituted by section 31(1) of the State Sector Amendment Act (No. 2) 1989), and substituting the following paragraph:
+<details><summary>Amendment history</summary>
 
-> - (“(b) A contributor employed in the Education service, means—
->   - (“(i) The employer as defined in section 2 of the State Sector Act 1988; and
->   - (“(ii) In respect of any kindergarten recognised as a free kindergarten by the Minister of Education, the free kindergarten association by which that kindergarten is controlled:”.
+- Section 6 was repealed, as from 2 October 2000 by section [241](../2000/24-employment-relations-act-2000.md#DLM61488) Employment Relations Act 2000 (2000 No 24).
 
-(2) Section 2(1) of the Government Superannuation Fund Act 1956 is amended by repealing the definition of the term “Education service” (as substituted by section 31(2) of the State Sector Amendment Act (No. 2) 1989), and substituting the following definition:
+</details>
 
-> “‘Education service’ means—
->
-> - (“(a) Education service as defined in section 2 of the State Sector Act 1988; or
-> - (“(b) Service in the employment of any kindergarten within the meaning of the Education Act 1964:”.
-
-(3) Section 31 of the State Sector Amendment Act (No. 2) 1989 is consequentially repealed.
-
-This Act is administered in the State Services Commission.
+*\[Repealed\]*
