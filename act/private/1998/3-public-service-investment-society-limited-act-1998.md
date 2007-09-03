@@ -9,25 +9,29 @@ assent: "1998-10-06"
 
 # Public Service Investment Society Limited Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1998/3-public-service-investment-society-limited-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1998/3-public-service-investment-society-limited-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1998/3-public-service-investment-society-limited-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/private/1998/3/en/1998-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1998/3-public-service-investment-society-limited-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1998/3-public-service-investment-society-limited-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1998/3-public-service-investment-society-limited-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/private/1998/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 6 October 1998
 
-An Act to enable The Public Service Investment Society Limited to be registered as a company under the Companies Act 1993
+An Act to enable The Public Service Investment Society Limited to be registered as a company under The [Companies Act 1993](../../public/1993/105-companies-act-1993.md#DLM319569)
+
+<a id="DLM118918"></a>
+
+## Preamble
 
 WHEREAS:
 
-- (A.) The Public Service Investment Society Limited is a society incorporated under the Industrial and Provident Societies Act 1908 with approximately 130,000 members:
-- (B.) The society wishes to be registered as a company under the Companies Act 1993 with the initial shares in the company held by the members of the society:
-- (C.) Section 14a of the Industrial and Provident Societies Act 1908 enables industrial and provident societies to be registered as companies, but requires an application for registration as a company to be signed by all the initial shareholders:
+- (A.) The Public Service Investment Society Limited is a society incorporated under The [Industrial and Provident Societies Act 1908](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) with approximately 130,000 members:
+- (B.) The society wishes to be registered as a company under The [Companies Act 1993](../../public/1993/105-companies-act-1993.md#DLM319569) with the initial shares in the company held by the members of the society:
+- (C.) Section [14A](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144629) of the [Industrial and Provident Societies Act 1908](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) enables industrial and provident societies to be registered as companies, but requires an application for registration as a company to be signed by all the initial shareholders:
 - (D.) It is impracticable for the society to obtain the signatures of all its members to an application for registration as a company:
-- (E.) Registration of the society as a company in accordance with section 14a of the Industrial and Provident Societies Act 1908 may result in the company becoming liable for the payment of taxes and duties:
+- (E.) Registration of the society as a company in accordance with section [14A](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144629) of the [Industrial and Provident Societies Act 1908](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) may result in the company becoming liable for the payment of taxes and duties:
 - (F.) It is not considered appropriate that liability for taxes and duties should be incurred as a result solely of a change in the legal status of the society:
 - (G.) The society wishes that provision is made for other matters in connection with its registration as a company:
 - (H.) Legislation is the only means by which the society can be registered as a company conveniently and without the risk of adverse tax and other consequences:
 - (I.) The objects of this Act can be attained only by legislation:
 
-Be it therefore enacted by the Parliament of New Zealand as follows:
+BE IT THEREFORE ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM118921"></a>
 
@@ -41,49 +45,49 @@ This Act may be cited as the Public Service Investment Society Limited Act 1998.
 
 In this Act, unless the context otherwise requires,—
 
-“Board” means the board of the society:
+**Board** means the board of the society
 
-“Company” means the company that exists on the registration of the society as a company in accordance with this Act:
+**Company** means the company that exists on the registration of the society as a company in accordance with this Act
 
-“Instrument” includes—
+**Instrument** includes—
 
 - (a) An instrument that creates, evidences, modifies, or extinguishes rights, interests, or liabilities or would do so if it or a copy of it were lodged, filed, or registered under an Act; and
 - (b) A judgment, order, or process of a court:
 
-“Liabilities” means liabilities, debts, charges, duties, and obligations (whether present or future, actual or contingent, or payable or to be observed or performed in New Zealand or elsewhere):
+**Liabilities** means liabilities, debts, charges, duties, and obligations (whether present or future, actual or contingent, or payable or to be observed or performed in New Zealand or elsewhere)
 
-“Property” means real or personal property; and includes—
+**Property** means real or personal property; and includes—
 
 - (a) Choses in action and money:
 - (b) Goodwill:
 - (c) Rights, interests, and claims in or to property, whether arising from, accruing under, created or evidenced by, or the subject of, an instrument and whether liquidated or unliquidated, actual, contingent, or prospective:
 
-“Rights” means rights, powers, privileges, and immunities, whether actual, contingent, or prospective:
+**Rights** means rights, powers, privileges, and immunities, whether actual, contingent, or prospective
 
-“Security”—
+**Security**—
 
 - (a) Means a mortgage, charge (whether legal or equitable), debenture, bill of exchange, promissory note, guarantee, indemnity, defeasance, hypothecation, instrument by way of security, lien, pledge, or other security for the payment of money or for the discharge of an obligation or liability and whether on demand or not, present or future, actual or contingent; and
 - (b) Includes an agreement or undertaking to give or execute whether on demand or not any of the things referred to in paragraph (a):
 
-“Society” means The Public Service Investment Society Limited, a society registered under the Industrial and Provident Societies Act 1908:
+**Society** means The Public Service Investment Society Limited, a society registered under The [Industrial and Provident Societies Act 1908](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144405)
 
-“Undertaking” means the property, rights, and liabilities of the society.
+**Undertaking** means the property, rights, and liabilities of the society.
 
 <a id="DLM118941"></a>
 
 #### 3 Society may decide to be registered as company
 
-(1) The society may, by special resolution, decide to apply to be registered as a company under the Companies Act 1993.
+(1) The society may, by special resolution, decide to apply to be registered as a company under The [Companies Act 1993](../../public/1993/105-companies-act-1993.md#DLM319569).
 
-(2) The special resolution must be passed in the manner prescribed by section 14 of the Industrial and Provident Societies Act 1908.
+(2) The special resolution must be passed in the manner prescribed by section [14](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144624) of the [Industrial and Provident Societies Act 1908](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144405).
 
 <a id="DLM118942"></a>
 
 #### 4 Registration as company
 
-(1) The board may, at any time, deliver to the Registrar of Companies a copy of the special resolution and an application for registration under section 12 of the Companies Act 1993.
+(1) The board may, at any time, deliver to the Registrar of Companies a copy of the special resolution and an application for registration under section [12](../../public/1993/105-companies-act-1993.md#DLM320111) of the [Companies Act 1993](../../public/1993/105-companies-act-1993.md#DLM319569).
 
-(2) Section 12(1)(d) of the Companies Act 1993 (which requires the initial shareholders to consent in writing to becoming shareholders) does not apply to the application. Instead, the application and any other documents required to accompany it may be signed by 2 members of the board.
+(2) Section [12(1)(d)](../../public/1993/105-companies-act-1993.md#DLM320111) of the [Companies Act 1993](../../public/1993/105-companies-act-1993.md#DLM319569) (which requires the initial shareholders to consent in writing to becoming shareholders) does not apply to the application. Instead, the application and any other documents required to accompany it may be signed by 2 members of the board.
 
 (3) The Registrar of Companies must—
 
@@ -164,7 +168,7 @@ Nothing in this Act and nothing done under this Act—
 
 #### 13 Taxes and duties
 
-(1) For the purposes of the Inland Revenue Acts (as that term is defined in section 3 of the Tax Administration Act 1994),—
+(1) For the purposes of the Inland Revenue Acts (as that term is defined in section [3](../../public/1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../../public/1994/166-tax-administration-act-1994.md#DLM348342)),—
 
 - (a) The society and the company are the same person; and
 - (b) A transaction entered into by, and an act of, the society must be treated—
@@ -176,13 +180,19 @@ Nothing in this Act and nothing done under this Act—
 - (a) The person acquired the voting interest or the market value interest in the company after its registration; and
 - (b) Immediately prior to the cancellation of the registration of the society the person was a member of the society and the interest in the company was acquired solely by virtue of that membership.
 
-(3) The terms “voting interest” and “market value interest” have the same meanings as they have in the Income Tax Act 1994.
+(3) The terms **voting interest** and **market value interest** have the same meanings as they have in The [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+
+</details>
 
 <a id="DLM118955"></a>
 
-#### 14 Application of sections 14a and 14b of Industrial and Provident Societies Act 1908
+#### 14 Application of sections [14A](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144629) and [14B](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144631) of [Industrial and Provident Societies Act 1908](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144405)
 
-Sections 14a and 14b of the Industrial and Provident Societies Act 1908 do not apply to the society or the company.
+Sections [14A](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144629) and [14B](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144631) of the [Industrial and Provident Societies Act 1908](../../public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) do not apply to the society or the company.
 
 <a id="DLM118956"></a>
 
