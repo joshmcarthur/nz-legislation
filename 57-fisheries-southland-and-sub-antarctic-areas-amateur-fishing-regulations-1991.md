@@ -2,6 +2,7 @@
 title: "Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991"
 work: "secondary-legislation/pco-drafted/1991/57"
 number: "SR 1991/57"
+made: "1991-04-08"
 gazetted: "1991-04-11"
 ---
 
@@ -9,9 +10,15 @@ gazetted: "1991-04-11"
 
 # Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Agriculture and Fisheries.
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+These regulations are administered in the Ministry of Fisheries .
 
 PURSUANT to section [89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -773,6 +780,22 @@ within those waters of Paterson Inlet lying inside a straight line drawn from Ac
 
 </details>
 
+<a id="DLM1089619"></a>
+
+#### 5C Dredging restrictions in Foveaux Strait
+
+No person may use, or have in the person's possession, a dredge with a bar or bit that is more than 1 m long within—
+
+- (a) those waters of Foveaux Strait bounded by a straight line commencing at Saddle Point on Stewart Island (at 46°43.31′S and 167°58.56′E) to Garden Point (at 46°46.46′S and 168°00.18′E) then by a straight line to Mamaku Point (at 46°51.70′S and 168°08.64′E) then along the mean high-water mark to the point of commencement:
+- (b) those waters of Foveaux Strait bounded by a straight line commencing at North Head on Ruapuke Island (at 46°44.20′S and 168°31.92′E) to Seal Rock (at 46°45.05′S and 168°35.82′E) then to the westernmost point of Green Island (at 46°46.2′S and 168°34.0′E) then to Parangiaio Point on Ruapuke Island (at 46°46.25′S and 168.32.58′E) then along the mean high-water mark to the point of commencement:
+- (c) those waters of Paterson Inlet bounded by a straight line commencing at Ackers Point (at 46°53.8′S and 168°09.8′E) to Sprat Point on Bench Island (at 46°54.02′S and 168°14.04′E) then along the mean high-water mark to the southwesternmost point on Bench Island (at 46°54.82′S and 168°13.68′E) then by a straight line to East Cape on Stewart Island (at 47°00.9′S and 168°13.8′E) then along the mean high-water mark to the point of commencement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5C: inserted, on 1 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/246-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2007 (SR 2007/246).
+
+</details>
+
 <a id="DLM146313"></a>
 
 #### 6 Taking and possession of red coral prohibited
@@ -783,7 +806,7 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 
 #### 7 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(4)](#DLM146176), [4(7)](#DLM146180), [4AA(5)](#DLM146190), [4AAB(3)](#DLM146193), [4A](#DLM146195), [5(1A)](#DLM146198) or [(3)](#DLM146198), [5A](#DLM146302), [5AA(1)(a)](#DLM146305) or [(2)](#DLM146305), [5B(2)](#DLM146310), or [6](#DLM146313).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(4)](#DLM146176), [4(7)](#DLM146180), [4AA(5)](#DLM146190), [4AAB(3)](#DLM146193), [4A](#DLM146195), [5(1A)](#DLM146198) or [(3)](#DLM146198), [5A](#DLM146302), [5AA(1)(a)](#DLM146305) or [(2)](#DLM146305), [5B(2)](#DLM146310), [5C](#DLM1089619), or [6](#DLM146313).
 
 (2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [4(8)](#DLM146180), [4AA(6)](#DLM146190), [5(1B)](#DLM146198) or [(4)](#DLM146198), [5AA(3)](#DLM146305), or [5B(3)](#DLM146310).
 
@@ -810,6 +833,7 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7(1): amended, on 1 October 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/246-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2007 (SR 2007/246).
 - Subclause (1) was amended by regulation 5 Fisheries (Southland and Sub-Antarctic areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289) by substituting the words “any provision of these regulations other than regulation 6 of these regulations” for the words “regulation 4 or regulation 5 of these regulations”.
 - Subclause (1A) was inserted, as from 15 July 1999, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/183-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 1999 (SR 1999/183).
 - Subclause (3) was substituted, as from 1 October 1994, by regulation 6 Fisheries (Southland and Sub-Antarctic areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173).
@@ -874,3 +898,17 @@ The 3 restrictions are as follows:
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 11 April 1991.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991. It incorporates all the amendments to the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2007 (SR 2007/246)
