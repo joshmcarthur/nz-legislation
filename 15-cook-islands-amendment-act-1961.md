@@ -9,23 +9,23 @@ assent: "1961-10-18"
 
 # Cook Islands Amendment Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/15-cook-islands-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/15-cook-islands-amendment-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/15-cook-islands-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/15/en/1961-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/15-cook-islands-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/15-cook-islands-amendment-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/15-cook-islands-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/15/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 October 1961
 
-An Act to amend the Cook Islands Act 1915
+This Act is administered in the Ministry of Foreign Affairs and Trade.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+An Act to amend the Cook Islands Act 1915
 
 <a id="DLM327319"></a>
 
 #### 1 Short Title
 
-This Act may be cited as the Cook Islands Amendment Act 1961, and shall be read together with and deemed part of the Cook Islands Act 1915 (footnote: \*Reprinted 1958, Vol. 2, p. 851<br>Amendment: 1960, No. 32) (hereinafter referred to as the principal Act).
+This Act may be cited as the Cook Islands Amendment Act 1961, and shall be read together with and deemed part of the [Cook Islands Act 1915](../1915/40-cook-islands-act-1915.md#DLM181593) (hereinafter referred to as the principal Act).
 
 <a id="DLM327320"></a>
 
-## Part I Intoxicating Liquor
+## Part 1 Intoxicating liquor
 
 <a id="DLM327321"></a>
 
@@ -33,33 +33,69 @@ This Act may be cited as the Cook Islands Amendment Act 1961, and shall be read 
 
 This Part of this Act shall come into force on a date to be appointed for the commencement thereof by the Governor-General, by Proclamation. Different dates may be so appointed for the commencement of this Part in different islands of the Cook Islands.
 
+<details><summary>Amendment history</summary>
+
+- Part 1 of this Act came into force in the Cook Islands, as from 1 March 1964; see regulation 2 Cook Islands Amendment Act Commencement Order 1964 (SR 1964/24).
+
+</details>
+
 <a id="DLM327323"></a>
 
 #### 3 Interpretation
 
 In this Part of this Act, unless the context otherwise requires,—
 
-“The Cook Islands” includes the Island of Niue:
+**The Cook Islands**
 
-“Intoxicating liquor” means alcohol and any liquor containing alcohol; but, except as may be otherwise provided by any Ordinance or regulation, does not include—
+<details><summary>Amendment history</summary>
+
+- The Cook Islands: omitted, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39).
+
+</details>
+
+**Intoxicating liquor** means alcohol and any liquor containing alcohol; but, except as may be otherwise provided by any Act of the Legislative Assembly of the Cook Islands or any Ordinance or regulation, does not include—
 
 - (a) Perfumery or medicinal preparations containing spirit:
 - (b) Methylated spirit and other preparations containing spirit but not suitable for human consumption:
-- (c) Fermented or other liquor which on analysis is found to contain two or fewer parts per cent of proof spirit:
+- (c) Fermented or other liquor which on analysis is found to contain 2 or fewer parts percent of proof spirit.
 
-“Resident Commissioner”, in relation to the Island of Niue, means the Resident Commissioner of Niue, and, in relation to the Cook Islands other than Niue, means the Resident Commissioner of the Cook Islands; and in each case includes a Deputy Resident Commissioner lawfully acting in place of the Resident Commissioner.
+<details><summary>Amendment history</summary>
+
+- Intoxicating liquor: amended, as from 7 June 1965, by section [3(2)](../1965/120-reserves-and-other-lands-disposal-act-1965.md#DLM373768) Cook Islands Amendment Act 1965 (1965 No 120) by inserting the words “any Act of the Legislative Assembly of the Cook Islands or”.
+
+</details>
+
+**Resident Commissioner**
+
+<details><summary>Amendment history</summary>
+
+- Resident Commissioner: omitted, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39).
+
+</details>
 
 <a id="DLM327333"></a>
 
 #### 4 Liquor control authority
 
-(1) Subject to the provisions of this Part of this Act, the Legislative Assembly of the Cook Islands and the Niue Island Assembly, as the case may be may, by Ordinance,—
+(1) Subject to the provisions of this Part of this Act, the Legislative Assembly of the Cook Islands may by Act ,—
 
-- (a) Constitute an authority in the Cook Islands other than Niue or, as the case may be, in Niue, for the purpose of controlling the sale and consumption of intoxicating liquor in the Cook Islands other than Niue or, as the case may be, in Niue:
-- (b) Make provision for the appointment of the Chairman and members of the authority by the Resident Commissioner:
-- (c) Make provision for the sale and consumption of intoxicating liquor in the Cook Islands other than Niue or in Niue, as the case may be.
+- (a) Constitute an authority in the Cook Islands for the purpose of controlling the sale and consumption of intoxicating liquor in the Cook Islands :
+- (b) Make provision for the appointment of the Chairman and members of the authority by the High Commissioner:
+- (c) Make provision for the sale and consumption of intoxicating liquor in the Cook Islands .
 
-(2) In the exercise of its functions and powers, the authority shall comply with such policy directions as may from time to time be given to it by the Minister.
+(2) In the exercise of its functions and powers, the authority shall comply with such policy directions as may from time to time be given to it by the Premier of the Cook Islands.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1) by inserting the words “may by Act”.
+- Subsection (1) was further amended, as from 1 January 1967 by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39) by omitting the words “and the Niue Island Assembly, as the case may be, may, by Ordinance”.
+- Subsection (1)(a) was amended, as from 1 January 1967 by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39) by omitting the words “other than Niue or, as the case may be, in Niue”.
+- Subsection (1)(b) was amended, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39) by substituting the words “High Commissioner” for the words “Resident Commissioner”.
+- Subsection (1)(c) was amended, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39) by omitting the words “other than Niue or in Niue, as the case may be”.
+- Subsection (2) was amended, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1) by inserting the words “in the case of an authority constituted in Niue, and by the Premier of the Cook Islands, in the case of an authority constituted in the Cook Islands other than Niue”.
+- Subsection (2) was further amended, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39) by substituting the words “the Premier of the Cook Islands” for the words “the Minister in the case of an authority constituted in Niue, and by the Premier of the Cook Islands, in the case of an authority constituted in the Cook Islands other than Niue”.
+
+</details>
 
 <a id="DLM327341"></a>
 
@@ -67,33 +103,41 @@ In this Part of this Act, unless the context otherwise requires,—
 
 (1) It shall not be lawful for any person to manufacture intoxicating liquor in the Cook Islands.
 
-(2) Every person who commits an offence against this section is liable to imprisonment for a term not exceeding six months or to a fine not exceeding fifty pounds.
+(2) Every person who commits an offence against this section is liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100.
 
 <a id="DLM327342"></a>
 
-#### 6 Importation of intoxicating liquor
+#### 6
 
-(1) Except as provided in section 7 of this Act, it shall not be lawful for any person to import any intoxicating liquor into the Cook Islands.
+<details><summary>Amendment history</summary>
 
-(2) Every person who commits an offence against subsection (1) of this section is liable to imprisonment for a term not exceeding one year or to a fine not exceeding one hundred pounds.
+- This section was repealed, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+- In the original subsection (3) the references to the Customs Act 1966 (1966 No 39) and section 70 of that Act were substituted, as from 1 January 1967, for references to the Customs Act 1913 and section 47 of that Act pursuant to section 311(1) Customs Act 1966 (1966 No 19).
 
-(3) Every person who in New Zealand is knowingly concerned in the exportation of intoxicating liquor from New Zealand or elsewhere for importation into the Cook Islands in breach of this section shall be deemed to have committed an offence against the Customs Act 1913, and is liable accordingly to the penalty provided in section 47 of that Act, and the liquor may be seized and shall be forfeited and disposed of under that Act.
+</details>
 
-(4) Every person who in New Zealand is knowingly concerned in the importation or attempted importation of intoxicating liquor in breach of this section is liable to a fine not exceeding two hundred pounds.
+*\[Repealed\]*
 
 <a id="DLM327345"></a>
 
-#### 7 Resident Commissioner may import intoxicating liquor
+#### 7 High Commissioner may import intoxicating liquor
 
-(1) The Resident Commissioner may, for and on behalf of the Crown, and at the cost of the Cook Islands Treasury or the Niue Island Treasury, as the case may be, purchase in New Zealand or elsewhere and import into the Cook Islands such intoxicating liquor as he thinks is required from time to time, either for the hospitals and medical services of the Cook Islands or for sale in accordance with the provisions of this Part of this Act.
+(1) The High Commissioner may, for and on behalf of the Crown, and at the cost of the Cook Islands Treasury purchase in New Zealand or elsewhere and import into the Cook Islands such intoxicating liquor as he thinks is required from time to time, either for the hospitals and medical services of the Cook Islands or for sale in accordance with the provisions of this Part of this Act.
 
-(2) Any liquor so imported may be sold in accordance with the provisions of an Ordinance made under the powers conferred by section 4 of this Act and not otherwise.
+(2) Any liquor so imported may be sold in accordance with the provisions of an Act or Ordinance made under the powers conferred by section [4](#DLM327333) of this Act and not otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39) by substituting the words “High Commissioner” for the words “Resident Commissioner”, and the words “or the Niue Island Treasury, as the case may be”, were omitted by that section and Act.
+- Subsection (2) was amended, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1) by inserting the words “Act or”.
+
+</details>
 
 <a id="DLM327348"></a>
 
 #### 8 Offences as to intoxicating liquor illegally manufactured or imported
 
-Every person is liable to imprisonment for a term not exceeding six months or to a fine not exceeding fifty pounds who—
+Every person is liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100 who—
 
 - (a) Carries or conceals any intoxicating liquor manufactured or imported in breach of the provisions of this Part of this Act; or
 - (b) Has any such liquor in his possession or under his control; or
@@ -103,13 +147,20 @@ Every person is liable to imprisonment for a term not exceeding six months or to
 
 #### 9 Sale of intoxicating liquor
 
-(1) It shall not be lawful for any person, other than the Resident Commissioner or such other person or persons as may from time to time be authorised by him in writing, to sell or offer for sale or have in his possession for sale any intoxicating liquor in the Cook Islands, and the Resident Commissioner and any person so authorised by the Resident Commissioner shall comply with the provisions of any Ordinance made under the powers conferred by section 4 of this Act.
+(1) It shall not be lawful for any person, other than the High Commissioner or such other person or persons as may from time to time be authorised by him in writing, to sell or offer for sale or have in his possession for sale any intoxicating liquor in the Cook Islands, and the High Commissioner and any person so authorised by the High Commissioner shall comply with the provisions of any Act or Ordinance made under the powers conferred by section [4](#DLM327333) of this Act.
 
 (2) For the purpose of this section a contract of barter, or any other contract under or by virtue of which the property in any intoxicating liquor passes to any person, shall be deemed to be a contract of sale.
 
 (3) In any prosecution for offering for sale or having in possession for sale any intoxicating liquor in breach of this section proof that any intoxicating liquor was found in the possession of the accused shall be evidence from which the High Court may infer that he had offered it for sale or had it in his possession for sale.
 
-(4) Every person who commits an offence against this section is liable to imprisonment for a term not exceeding one year or to a fine not exceeding one hundred pounds.
+(4) Every person who commits an offence against this section is liable to imprisonment for a term not exceeding one year or to a fine not exceeding $200.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1) by inserting the words “Act or”.
+- Subsection (1) was further amended, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39) by substituting the words “High Commissioner” for the words “Resident Commissioner”.
+
+</details>
 
 <a id="DLM327352"></a>
 
@@ -117,132 +168,116 @@ Every person is liable to imprisonment for a term not exceeding six months or to
 
 (1) It shall not be lawful in the Cook Islands for any person to give intoxicating liquor to any other person, if that other person—
 
-- (a) Is under the age of twenty-one years and is not a member of the household of the person giving the liquor; or
-- (b) Is known to the person giving the liquor not to be entitled to purchase intoxicating liquor pursuant to the provisions of an Ordinance made under the powers conferred by section 4 of this Act, unless that other person is a bona fide guest of the person giving the liquor:
+- (a) Is under the age of 21 years and is not a member of the household of the person giving the liquor; or
+- (b) Is known to the person giving the liquor not to be entitled to purchase intoxicating liquor pursuant to the provisions of an Act or Ordinance made under the powers conferred by section [4](#DLM327333) of this Act, unless that other person is a bona fide guest of the person giving the liquor:
 
 Provided that nothing in this subsection shall apply to the use of wine for sacramental purposes in accordance with the practice of the Christian religion or to the giving or administering of intoxicating liquor by or with the approval of a Medical Officer for medicinal purposes.
 
-(2) Every person who commits an offence against this section is liable to a fine not exceeding fifty pounds.
+(2) Every person who commits an offence against this section is liable to a fine not exceeding $100.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(b) was amended, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1) by inserting the words “Act or”.
+
+</details>
 
 <a id="DLM327354"></a>
 
 #### 11 Arrest of persons suspected of having illegally dealt with intoxicating liquor
 
-(1) Any constable or officer of Customs may arrest without warrant any person whom on reasonable grounds he suspects of having committed an offence against paragraph (a) or paragraph (b) of section 8 of this Act.
+(1) Any constable or officer of Customs may arrest without warrant any person whom on reasonable grounds he suspects of having committed an offence against paragraph [(a)](#DLM327348) or paragraph [(b)](#DLM327348) of section 8 of this Act.
 
-(2) Where any person is arrested without warrant under this section, the provisions of subsection (2) of section 281 and section 283 of the principal Act shall apply as if he had been arrested under the said section 281.
+(2) Where any person is arrested without warrant under this section, the provisions of subsection [(2)](../1915/40-cook-islands-act-1915.md#DLM183754) of section [281](../1915/40-cook-islands-act-1915.md#DLM183754) and section [283](../1915/40-cook-islands-act-1915.md#DLM183758) of the principal Act shall apply as if he had been arrested under the said section [281](../1915/40-cook-islands-act-1915.md#DLM183754).
 
 <a id="DLM327355"></a>
 
 #### 12 Seizure and forfeiture of intoxicating liquor
 
-(1) Any constable or officer of Customs may seize and remove any intoxicating liquor that on reasonable grounds he suspects has been manufactured, imported, carried, concealed, or sold in breach of the provisions of this Part of this Act or of any Ordinance made under the powers conferred by section 4 of this Act, and any vessel containing the liquor or used in its manufacture, importation, carriage, concealment, or sale.
+(1) Any constable or officer of Customs may seize and remove any intoxicating liquor that on reasonable grounds he suspects has been manufactured, imported, carried, concealed, or sold in breach of the provisions of this Part of this Act or of any Act or Ordinance made under the powers conferred by section [4](#DLM327333) of this Act, and any vessel containing the liquor or used in its manufacture, importation, carriage, concealment, or sale.
 
-(2) Upon the conviction for an offence against this Part of this Act or against any Ordinance made under the powers conferred by section 4 of this Act of any person appearing to the High Court to be an owner or to have been in possession of any intoxicating liquor or vessel seized under this section, or to be an owner or occupier of the place where the liquor or vessel was seized, the High Court, unless on special grounds it thinks it inadvisable to do so, shall make an order declaring the liquor or vessel or both to be forfeited, and thereupon the liquor or vessel or both shall be deemed to be forfeited to the Crown and may be sold or destroyed or otherwise disposed of as the Resident Commissioner directs.
+(2) Upon the conviction for an offence against this Part of this Act or against any Act or Ordinance made under the powers conferred by section [4](#DLM327333) of this Act of any person appearing to the High Court to be an owner or to have been in possession of any intoxicating liquor or vessel seized under this section, or to be an owner or occupier of the place where the liquor or vessel was seized, the High Court, unless on special grounds it thinks it inadvisable to do so, shall make an order declaring the liquor or vessel or both to be forfeited, and thereupon the liquor or vessel or both shall be deemed to be forfeited to the Crown and may be sold or destroyed or otherwise disposed of as the High Commissioner directs.
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (2) were amended, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1) by inserting the words “Act or”.
+- Subsection (2) was further amended, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39), by substituting the words “High Commissioner” for the words “Resident Commissioner”.
+
+</details>
 
 <a id="DLM327358"></a>
 
 #### 13 Search warrant
 
-(1) Any Judge or Commissioner of the High Court, if satisfied on oath that there is reasonable ground to believe that in any place, premises, vehicle, or ship there is any intoxicating liquor that has been manufactured, imported, sold, carried, or concealed in breach of the provisions of this Part of this Act or of any Ordinance made under the powers conferred by section 4 of this Act, may grant a warrant under his hand pursuant to the provisions of section 314 of the principal Act.
+(1) Any Judge or Commissioner of the High Court, if satisfied on oath that there is reasonable ground to believe that in any place, premises, vehicle, or ship there is any intoxicating liquor that has been manufactured, imported, sold, carried, or concealed in breach of the provisions of this Part of this Act or of any Act or Ordinance made under the powers conferred by section [4](#DLM327333) of this Act, may grant a warrant under his hand pursuant to the provisions of section [314](../1915/40-cook-islands-act-1915.md#DLM183926) of the principal Act.
 
-(2) Every person who, by himself or by any person in his employ or acting by his direction or with his consent, refuses or fails to admit without any unnecessary delay any officer demanding to enter any place, premises, vehicle, or ship pursuant to a warrant issued under the provisions of subsection (1) of this section, or hinders or obstructs any officer in the execution of any such warrant, is liable to a fine not exceeding ten pounds.
+(2) Every person who, by himself or by any person in his employ or acting by his direction or with his consent, refuses or fails to admit without any unnecessary delay any officer demanding to enter any place, premises, vehicle, or ship pursuant to a warrant issued under the provisions of subsection [(1)](#DLM327358) of this section, or hinders or obstructs any officer in the execution of any such warrant, is liable to a fine not exceeding $20.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1) by inserting the words “Act or”.
+
+</details>
 
 <a id="DLM327360"></a>
 
 #### 14 Persons found on premises deemed illegally dealing in intoxicating liquor
 
-When in the course of a search under a warrant issued pursuant to section 13 of this Act any intoxicating liquor has been seized,—
+When in the course of a search under a warrant issued pursuant to section [13](#DLM327358) of this Act any intoxicating liquor has been seized,—
 
-- (a) Without limiting the provisions of section 8 of this Act in any case to which that section applies, the occupier and the manager or other person in charge (if any) of the place, premises, vehicle, or ship searched shall each, until the contrary is proved, be deemed to have been unlawfully dealing in intoxicating liquor, and shall each be liable to a fine not exceeding ten pounds:
-- (b) Any other person found at the time on the place, premises, vehicle, or ship searched in whose possession or under whose control that liquor, or any container or package containing that liquor, was found shall, until the contrary is proved, be deemed to have been there for the purpose of illegally dealing in intoxicating liquor, and shall be liable to a fine not exceeding ten pounds.
+- (a) Without limiting the provisions of section [8](#DLM327348) of this Act in any case to which that section applies, the occupier and the manager or other person in charge (if any) of the place, premises, vehicle, or ship searched shall each, until the contrary is proved, be deemed to have been unlawfully dealing in intoxicating liquor, and shall each be liable to a fine not exceeding $20:
+- (b) Any other person found at the time on the place, premises, vehicle, or ship searched in whose possession or under whose control that liquor, or any container or package containing that liquor, was found shall, until the contrary is proved, be deemed to have been there for the purpose of illegally dealing in intoxicating liquor, and shall be liable to a fine not exceeding $20.
 
 <a id="DLM327361"></a>
 
 #### 15 Names of persons found on premises searched may be demanded
 
-(1) Where any constable or officer of Customs seizes any intoxicating liquor under the powers conferred by section 12 of this Act or by section 314 of the principal Act,—
+(1) Where any constable or officer of Customs seizes any intoxicating liquor under the powers conferred by section [12](#DLM327355) of this Act or by section [314](../1915/40-cook-islands-act-1915.md#DLM183926) of the principal Act,—
 
 - (a) He may demand the name and address of any person found present in the place, premises, vehicle, or ship where the liquor is seized, being the occupier or manager or other person in charge of the place, premises, vehicle, or ship or a person in whose possession or under whose control the liquor, or any container or package containing the liquor, has been found; and
 - (b) If he has reasonable grounds to suspect that the name or address given is false, he may examine that person further as to the correctness of that name and address.
 
 (2) If that person fails on demand to give his name and address or to answer satisfactorily the questions put to him, any constable may arrest him without warrant.
 
-(3) Where any person is arrested without warrant under this section, the provisions of subsection (2) of section 281 and section 283 of the principal Act shall apply as if he had been arrested under the said section 281.
+(3) Where any person is arrested without warrant under this section, the provisions of subsection [(2)](../1915/40-cook-islands-act-1915.md#DLM183754) of section [281](../1915/40-cook-islands-act-1915.md#DLM183754) and section [283](../1915/40-cook-islands-act-1915.md#DLM183758) of the principal Act shall apply as if he had been arrested under the said section [281](../1915/40-cook-islands-act-1915.md#DLM183754).
 
-(4) Every person who is requested by a constable or an officer of Customs under subsection (1) of this section to give his name and address and who fails to give the same or gives false information with respect to that name or address is liable to a fine not exceeding ten pounds.
+(4) Every person who is requested by a constable or an officer of Customs under subsection [(1)](#DLM327361) of this section to give his name and address and who fails to give the same or gives false information with respect to that name or address is liable to a fine not exceeding $20.
 
 <a id="DLM327362"></a>
 
-#### 16 Repeals and revocation
-
-(1) The following enactments are hereby repealed:
-
-- (a) Part XXII of the principal Act:
-- (b) Section 12 of the Cook Islands Amendment Act 192:
-- (c) So much of the Second Schedule to the Cook Islands Amendment Act 1957 as relates to section 602 of the principal Act.
-
-(2) The Order in Council made on the sixth day of February, nineteen hundred and twenty-two, and published in the *Gazette* on the ninth day of February, nineteen hundred and twenty-two, at page 422, making regulations as to the sale of intoxicating liquor in the Cook Islands, is hereby revoked.
+#### 16
 
 <a id="DLM327363"></a>
 
-#### 17 Reserved enactment
+#### 17
 
-The First Schedule to the Cook Islands Amendment Act 1957 is hereby amended by adding, in the appropriate columns thereof, the following words:
+<details><summary>Amendment history</summary>
 
-> “1961, No. 15—
->
-> The Cook Islands Amendment Act 1961
->
-> Part I.”
+- Section 17 was repealed, as from 17 November 1964, by section [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/70-cook-islands-amendment-act-1964.md) Cook Islands Amendment Act 1964 (1964 No 70).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM327365"></a>
 
-## Part II Miscellaneous Amendments
+## Part 2 Miscellaneous amendments
 
 <a id="DLM327366"></a>
 
-#### 18 Execution of renewals of leases
-
-The principal Act is hereby amended by inserting, after section 476, the following section:
-
-> #### “476a
->
-> (“(1) Notwithstanding any of the requirements of this Act as to the execution of instruments of alienation of Native land by Natives or descendants of Natives, the lessee under any lease of Native land (whether granted before or after the commencement of this section) who claims that he is entitled to a renewal of his lease may apply to the Native Land Court for an order directing the Registrar of the Court to execute, as agent of the owners, an instrument of renewal in accordance with the terms of the lease, and, if the Court is satisfied that—
->
-> - (“(a) The lessee is entitled to such a renewal; and
-> - (“(b) It is likely to be unduly difficult for the lessee to obtain within a reasonable time the execution by all the owners of an instrument of renewal in accordance with the provisions of the lease,—
->
-> the Court may make an order accordingly.
->
-> (“(2) On the making of an order under this section the Registrar shall have authority in accordance with the terms of the order to execute the renewal of the lease as if he were the duly appointed agent of the owners.
->
-> (“(3) Nothing in this section shall be construed to limit the authority of the High Court to make an order for specific performance or to grant to a lessee any other relief in respect of the default of the owners to renew any lease.”
+#### 18
 
 <a id="DLM327367"></a>
 
-#### 19 Pardon and remission of sentence
+#### 19
 
-The principal Act is hereby further amended by inserting in Part VI, after section 314a (as inserted by section 8 of the Cook Islands Amendment Act 1956), the following section:
+<details><summary>Amendment history</summary>
 
-> #### “314b
->
-> (“(1) When any person has been convicted of an offence by the High Court, whether before or after the commencement of this section, the Governor-General, by warrant signed by him, may pardon the offender, or may remit any portion of a sentence of imprisonment passed upon the offender or any portion of a fine imposed upon him, or may commute a sentence of death to one of imprisonment.
->
-> (“(2) In the case of an offender sentenced to imprisonment for a term of less than one year or to pay a fine not exceeding fifty pounds, the Resident Commissioner of the Cook Islands, with the concurrence of the Executive Committee of the Cook Islands, or, as the case may require, the Resident Commissioner of Niue, with the concurrence of the Niue Island Assembly, may exercise the like powers of pardon or remission.
->
-> (“(3) In the case of an offender sentenced to imprisonment for a term of one year or more, the Resident Commissioner of the Cook Islands, with the concurrence of the Executive Committee, or, as the case may require, the Resident Commissioner of Niue, with the concurrence of the Niue Island Assembly, may, if the conduct and industry of the offender have been satisfactory, remit not more than one-fourth of the sentence.
->
-> (“(4) Any such pardon or remission may be made subject to such conditions as the Governor-General or, as the case may be, the Resident Commissioner, with such concurrence as aforesaid, thinks fit.
->
-> (“(5) The Governor-General may in like manner pardon any offender who has given evidence which leads to the conviction of an accomplice.
->
-> (“(6) Nothing in this section shall affect the prerogative of mercy.”
+- Section 19 was repealed, as from 17 November 1964, by section [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/70-cook-islands-amendment-act-1964.md) Cook Islands Amendment Act 1964 (1964 No 70).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM327369"></a>
 
-#### 20 Execution of instrument by attorney
-
-Section 476 of the principal Act is hereby amended by omitting from subsection (1) the words “being a European”.
-
-This Act is administered in the Department of Island Territories.
+#### 20
