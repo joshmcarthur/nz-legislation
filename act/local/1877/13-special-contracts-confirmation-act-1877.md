@@ -9,7 +9,7 @@ assent: "1877-11-20"
 
 # Special Contracts Confirmation Act 1877
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1877/13-special-contracts-confirmation-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/13-special-contracts-confirmation-act-1877.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1877/13-special-contracts-confirmation-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/13/en/1877-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1877/13-special-contracts-confirmation-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/13-special-contracts-confirmation-act-1877.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1877/13-special-contracts-confirmation-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/13/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 20 November 1877
 
@@ -17,138 +17,294 @@ An Act to authorize the Governor to complete certain Unfulfilled Engagements rel
 
 <a id="DLM12875"></a>
 
-## Preamble.
+## Preamble
 
-WHEREAS verbal and written promises have from time to time been made to give pieces or parcels of land to Natives, who have thereupon in some cases occupied the land so promised to them, and erected buildings thereon, and in other cases have alienated the said lands and received full money consideration for the same from parties dealing with such Natives in good faith: And whereas during the course of years certain complications in respect of confiscated lands and exchanges thereof, and in respect of the sale, exchange, and grants of other lands of the Crown have arisen, and the same cannot be settled without special authority of law:
+WHEREAS verbal and written promises have from time to time been made to give pieces or parcels of land to Maori, who have thereupon in some cases occupied the land so promised to them, and erected buildings thereon, and in other cases have alienated the said lands and received full money consideration for the same from parties dealing with such Maori in good faith: And whereas during the course of years certain complications in respect of confiscated lands and exchanges thereof, and in respect of the sale, exchange, and grants of other lands of the Crown have arisen, and the same cannot be settled without special authority of law:
 
-Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+<details><summary>Amendment history</summary>
+
+- The word “Maori” was substituted, as from 27 November 1947, for the word “Native” pursuant to section [2(2)](../../public/1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59).
+
+</details>
+
+BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
 
 <a id="DLM12879"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-The Short Title of this Act shall be “The Special Contracts Confirmation Act, 1877.”
+The Short Title of this Act shall be The Special Contracts Confirmation Act 1877.
 
 <a id="DLM12880"></a>
 
-#### 2 Governor may fulfil contracts, &c., and issue grants in certain cases.
+#### 2 Governor may fulfil contracts, etc, and issue grants in certain cases
 
-The contracts, promises, or engagements severally enumerated in the Schedule to this Act are hereby ratified and confirmed, and it shall be lawful for the Governor to do all things that may be necessary for or towards the fulfilment or completion of any of the aforesaid contracts, promises, or engagements respectively; and every Crown grant made and issued in any such case shall be deemed to be legally made and issued.
+The contracts, promises, or engagements severally enumerated in the [Schedule](#DLM12881) to this Act are hereby ratified and confirmed, and it shall be lawful for the Governor to do all things that may be necessary for or towards the fulfilment or completion of any of the aforesaid contracts, promises, or engagements respectively; and every Crown grant made and issued in any such case shall be deemed to be legally made and issued.
 
 <a id="DLM12881"></a>
 
 ## Schedule
 
-<a id="LMS1298467"></a>
+<a id="DLM12882"></a>
 
-### I. Promises to Natives
+### I. Promises to Maori.
 
-- (1.) Tareha te Moananui.
+<details><summary>Amendment history</summary>
 
-  The promise of a grant to him inalienably of Section No. 606, Gough Island, Napier Harbour, containing ¼ acre.
+- The word “Maori” was substituted, as from 27 November 1947, for the word “Native” pursuant to section [2(2)](../../public/1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59).
 
-- (2.) Karaitiana Takamoana.
+</details>
 
-  The promise of a grant to him inalienably of Section 555, in the Town of Napier, containing ½ acre.
+<a id="DLM12884"></a>
 
-- (3.) Raihi te Toroa-atui.
+#### 1 Tareha te Moananui
 
-  The promise of a grant to him of 319 acres in the Waikato District, being Lot No. 150, Tamahere.
+<details><summary>Amendment history</summary>
 
-- (4.) Harete Hikairo.
+- Clauses 1, 2, 3, 5 and 7 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
-  The promise of a grant to her of 100 acres in the Komokorau Parish, Waikato District.
+</details>
 
-- (5.) Aihepene Kaihau.
+*\[Repealed\]*
 
-  The promise of a grant to him of 1 acre at West Waiuku, Auckland, being Lots Nos. 462, 463, 464, 469, Te Toro, containing ¼ acre each.
+<a id="DLM12886"></a>
 
-- (6.) Aihepene Taura Kaihau and eleven others.
+#### 2 Karaitiana Takamoana
 
-  The promise of a grant of 3 roods 38 perches in the Village of Waiuku, Auckland, to Aihepene Taura Kaihau and three other Natives, in equal shares.
+<details><summary>Amendment history</summary>
 
-  The promise of a grant of 3 roods 38 perches in the same place to Paoro Kahihi Waikato and six other Natives, in equal shares.
+- Clauses 1, 2, 3, 5 and 7 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
-- (7.) Erueti Tamaikowha.
+</details>
 
-  The promise of a grant to him of ½ acre at Opotiki, Bay of Plenty, being Lots Nos. 56 and 57, Opotiki, containing ¼ acre each.
+*\[Repealed\]*
 
-- (8.) Reihana Ikatahi and eight other Natives.
+<a id="DLM12888"></a>
 
-  The promise of a grant to the above-named of 225 acres 1 rood at Tikokino in Hawke’s Bay, being Lots Nos. 21, 22, 31, and 32, on the plan of the Agricultural Reserve in the Township of Hampden, on payment for the same by the said Natives of an upset price of 15s. per acre.
+#### 3 Raihi te Toroa-atui
 
-<a id="LMS1298468"></a>
+<details><summary>Amendment history</summary>
 
-### II. Engagements in Connection with Confiscated Lands
+- Clauses 1, 2, 3, 5 and 7 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
-- (1.) Campbell, Peter.
+</details>
 
-  For a grant to be issued to him for 10 acres 2 roods, Manutahi, originally part of Section No. 350, Patea District.
+*\[Repealed\]*
 
-- (2.) Kershaw, Philip.
+<a id="DLM12890"></a>
 
-  For a grant to be issued to him for 10 acres, to be selected by him in the Okotuku Block, Wellington District.
+#### 4 Harete Hikairo
 
-- (3.) Kyngdon, C. M.
+<details><summary>Amendment history</summary>
 
-  For a grant to be issued to him for 11 acres 2 roods 20 perches of the Urenui Town Belt, Taranaki.
+- Clauses 4, 6 and 8 were repealed, as from 31 March 1910, by section 431 Native Land Act 1909 (1909 No 15).
 
-- (4.) Mrs. Kyngdon.
+</details>
 
-  For a grant to be issued to her of Section 96 and part of an adjacent blind road at the closed end thereof, in Urenui Township, containing 2 roods 5·8 perches.
+*\[Repealed\]*
 
-- (5.) Riddiford, Frederick.
+<a id="DLM12892"></a>
 
-  For a grant to be issued to him of 101 acres 2 roods 10 perches, being Sections numbered 71 and 81, Patea District, Taranaki, on payment by Riddiford of the sum of £2 per acre for the land.
+#### 5 Aihepene Kaihau
 
-- (6.) Stewart, Vesey.
+<details><summary>Amendment history</summary>
 
-  The contract made on 24th June, 1874, between the Hon. Mr. O’Rorke, the then Secretary for Crown Lands, and Mr. Vesey Stewart, in relation to the Katikati Settlement, containing 10,000 acres, at Tauranga.
+- Clauses 1, 2, 3, 5 and 7 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
-  For grants to be issued in conformity with the terms of the above-named contract.
+</details>
 
-- (7.) Vincent, Charles (Representatives of).
+*\[Repealed\]*
 
-  For a grant to be issued to the above-named for a section not exceeding 400 acres, to be selected by the aforesaid representatives, in the Okotuku Block, Wellington District, on payment by the said representatives of the upset price of the section.
+<a id="DLM12894"></a>
 
-<a id="LMS1298469"></a>
+#### 6 Aihepene Taura Kaihau and eleven others
 
-### III. Engagements in Connection with Crown Lands
+<details><summary>Amendment history</summary>
 
-- (1.) Auckland.
+- Clauses 4, 6 and 8 were repealed, as from 31 March 1910, by section 431 Native Land Act 1909 (1909 No 15).
+- The word “Maori” was substituted, as from 27 November 1947, for the word “Native” pursuant to [section 2(2)](../../public/1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59).
 
-  For a grant to Nathan William Sharpe of 70 acres, part of Lot 192, Parish of Oruawharo, on the execution by the said Sharpe of a deed of conveyance and release to Her Majesty of 70 acres, part of Lot 109 of the aforesaid parish.
+</details>
 
-- (2.) Canterbury.
+*\[Repealed\]*
 
-  For a grant to F. Beechy of about 1 rood 20 perches, being portion of Rural Section No. 126, Governor’s Bay, not required for road, on his conveying for such road other portion of same section.
+<a id="DLM12897"></a>
 
-- (3.) Hawke’s Bay.
+#### 7 Erueti Tamaikowha
 
-  For a grant to H. R. Holder of Rural Sections Nos. 21, 163, 164, at Woodville, containing about 140 acres, on payment by Holder of £9 for an excess of acreage.
+<details><summary>Amendment history</summary>
 
-- (4.) Nelson.
+- Clauses 1, 2, 3, 5 and 7 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
-  For the issue of free grants of equal quantity of land to settlers at Motueka, whose own land has been washed away by floods.
+</details>
 
-  For the transfer to John J. Taylor, on payment by him of the sum of £175, of portion of Section No. 83, in the District of Waimea East.
+*\[Repealed\]*
 
-- (5.) Otago.
+<a id="DLM12899"></a>
 
-  For the conveyance to Samuel Goldston of part of Section 11, Block VII., Town District, Dunedin, containing 2·6 poles.
+#### 8 Reihana Ikatahi and eight other Maoris
 
-  For the issue of a free grant to Mrs. Turpin of ½ acre at Outram, being Sections Nos. 19 and 20, Block X., of the said town, her own land having been rendered valueless by floods.
+<details><summary>Amendment history</summary>
 
-- (6.) Stewart’s Island.
+- Clauses 4, 6 and 8 were repealed, as from 31 March 1910, by section 431 Native Land Act 1909 (1909 No 15).
+- The word “Maori” was substituted, as from 27 November 1947, for the word “Native” pursuant to section [2(2)](../../public/1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59).
+- The expression “$1.50” was substituted, as from 10 July 1967, for the expression “15 s” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
-  For grants to 35 old settlers of from 20 to 5 acres each, according to recommendation of Southland Waste Lands Board.
+</details>
 
-- (7.) Taranaki.
+*\[Repealed\]*
 
-  For grants to 22 immigrants of certain sections at the Inglewood Township, whereon they have erected cottages, on payment of the upset price of the sections respectively.
+<a id="DLM13103"></a>
 
-  For grants to Joshua Jones and Robert McMillan of 2,000 acres in the Moa District, on payment of the balance of the purchase-money originally agreed to be paid for the said land.
+### II. Engagements in connection with confiscated lands.
 
-- (8.) Wellington.
+<a id="DLM13104"></a>
 
-  For a grant to J. Nixon of 150 acres at Upokongaro, on the left bank of the Wanganui River.
+#### 1 Campbell, Peter
+
+<details><summary>Amendment history</summary>
+
+- Clauses 1 and 5 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM13106"></a>
+
+#### 2 Kershaw, Philip
+
+For a grant to be issued to him for 10 acres, to be selected by him in the Okotuku Block, Wellington District.
+
+<a id="DLM13107"></a>
+
+#### 3 Kyngdon, C M
+
+<details><summary>Amendment history</summary>
+
+- Clauses 3 and 4 were repealed, as from 6 October 1893, by section 3 Kyngdon Land Grant Act 1893 (1893 No 28(L)). That Act authorised the issue of a certificate of title for lands granted to Kyngdon and his wife and erroneously described in clauses 3 and 4.
+- Clause 3 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40). This repeal was apparently in error because clause 3 had already been repealed by section 3 Kyngdon Land Grant Act 1893 (1893 No 28(L)).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM13110"></a>
+
+#### 4 Mrs Kyngdon
+
+<details><summary>Amendment history</summary>
+
+- Clauses 3 and 4 were repealed, as from 6 October 1893, by section 3 Kyngdon Land Grant Act 1893 (1893 No 28(L)). That Act authorised the issue of a certificate of title lands for lands granted to Kyngdon and his wife and erroneously described in clauses 3 and 4.
+- Clause 4 was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40). This repeal was apparently in error because clause 4 had already been repealed by section 3 Kyngdon Land Grant Act 1893 (1893 No 28(L)).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM13113"></a>
+
+#### 5 Riddiford, Frederick
+
+<details><summary>Amendment history</summary>
+
+- Clauses 1 and 5 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- The expression “$4” was substituted, as from 10 July 1967, for the expression “£2” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM13116"></a>
+
+#### 6 Stewart, Vesey
+
+The contract made on 24th June, 1874, between the Hon Mr O'Rorke, the then Secretary for Crown Lands, and Mr Vesey Stewart, in relation to the Katikati Settlement, containing 10,000 acres, at Tauranga.
+
+For grants to be issued in conformity with the terms of the above-named contract.
+
+<a id="DLM13117"></a>
+
+#### 7 Vincent, Charles (Representatives of)
+
+For a grant to be issued to the above-named for a section not exceeding 400 acres, to be selected by the aforesaid representatives, in the Okotuku Block, Wellington District, on payment by the said representatives of the upset price of the section.
+
+<a id="DLM13118"></a>
+
+### 3 Engagements in connection with Crown lands.
+
+<a id="DLM13119"></a>
+
+#### 1 Auckland
+
+<details><summary>Amendment history</summary>
+
+- Clauses 1, 3, 4 and 7 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM13121"></a>
+
+#### 2 Canterbury
+
+For a grant to F Beechy of about 1 rood 20 perches, being portion of Rural Section No 126, Governor's Bay, not required for road, on his conveying for such road other portion of same section.
+
+<a id="DLM13122"></a>
+
+#### 3 Hawke's Bay
+
+<details><summary>Amendment history</summary>
+
+- Clauses 1, 3, 4 and 7 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- The expression “$18” was substituted, as from 10 July 1967, for the expression “£9” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM13125"></a>
+
+#### 4 Nelson
+
+<details><summary>Amendment history</summary>
+
+- Clauses 1, 3, 4 and 7 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- The expression “$350” was substituted, as from 10 July 1967, for the expression “£175” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM13128"></a>
+
+#### 5 Otago
+
+For the conveyance to Samuel Goldston of part of Section 11, Block VII, Town District, Dunedin, containing 2.6 poles.
+
+For the issue of a free grant to Mrs Turpin of 1/2 acre at Outram, being Sections Nos 19 and 20, Block X, of the said town, her own land having been rendered valueless by floods.
+
+<a id="DLM13129"></a>
+
+#### 6 Stewart's Island
+
+For grants to 35 old settlers of from 20 to 5 acres each, according to recommendation of Southland Waste Lands Board.
+
+<a id="DLM13130"></a>
+
+#### 7 Taranaki
+
+<details><summary>Amendment history</summary>
+
+- Clauses 1, 3, 4 and 7 were repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM13132"></a>
+
+#### 8 Wellington
+
+For a grant to J Nixon of 150 acres at Upokongaro, on the left bank of the Wanganui River.
