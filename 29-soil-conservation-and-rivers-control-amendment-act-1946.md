@@ -9,191 +9,220 @@ assent: "1946-10-12"
 
 # Soil Conservation and Rivers Control Amendment Act 1946
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/29/en/1946-10-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/29/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 12 October 1946
 
-An Act to amend the Soil Conservation and Rivers Control Act, 1941.
+This Act is administered in the Ministry for the Environment.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+An Act to amend the Soil Conservation and Rivers Control Act 1941
 
 <a id="DLM240814"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-**1941, No. 12**
-
-This Act may be cited as the Soil Conservation and Rivers Control Amendment Act, 1946, and shall be read together with and deemed part of the Soil Conservation and Rivers Control Act, 1941 (hereinafter referred to as the principal Act).
+This Act may be cited as the Soil Conservation and Rivers Control Amendment Act 1946, and shall be read together with and deemed part of the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) (hereinafter referred to as the principal Act).
 
 <a id="DLM240815"></a>
 
-#### 2 Special drainage or river authorities.
+#### 2 Special drainage or river authorities
 
 For the purposes of this Act and the principal Act, unless the context otherwise requires,—
 
-“Special drainage or river authority” means a Board, Trust, or other body which is constituted or established by an Act and which has powers or functions similar to the powers or functions of Drainage Boards or River Boards:
+**Special Act** means the Swamp Drainage Act 1915, the Hauraki Plains Act 1926, or any other local Act (except the Waihou and Ohinemuri Rivers Improvement Act 1910) which confers any functions or powers in respect of land drainage or river control on any Minister of the Crown or other person
 
-“Special drainage or river district” means the district of a special drainage or river authority.
+<details><summary>Amendment history</summary>
+
+- Special Act: inserted, as from 19 November 1948, by section [15(1)(a)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM249211) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Special Act: amended, as from 1 April 1957, by section [20(5)](../1956/34-rangitaiki-land-drainage-act-1956.md#DLM294745) Rangitaiki Land Drainage Act 1956 (1956 No 34) by omitting the words “the Rangitaiki Land Drainage Act 1910”.
+- Special Act: the Hauraki Plains Act 1926 was repealed, as from 1 December 1961, by section [14(12)(a)](../1961/128-reserves-and-other-lands-disposal-act-1961.md#DLM338443) Reserves and Other Lands Disposal Act 1961.
+
+</details>
+
+**Special drainage or river authority** means a Board, Trust, or other body which is constituted or established by an Act and which has powers or functions similar to the powers or functions of Drainage Boards or River Boards, and includes every Minister of the Crown and other person on whom any functions or powers in respect of land drainage or river control are conferred by a special Act
+
+<details><summary>Amendment history</summary>
+
+- Special drainage or river authority: amended, as from 19 November 1948, by section [15(1)(b)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM249211) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40) by inserting the words “and includes every Minister of the Crown and other person on whom any functions or powers in respect of land drainage or river control are conferred by a special Act”.
+
+</details>
+
+**Special drainage or river district** means the district of a special drainage or river authority, and includes every district or locality in respect of which any functions or powers in respect of land drainage or river control are conferred by a special Act on any Minister of the Crown or other person.
+
+<details><summary>Amendment history</summary>
+
+- Special drainage or river district: amended, as from 19 November 1948, by section [15(1)(c)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM249211) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40) by inserting the words “and includes every district or locality in respect of which any functions or powers in respect of land drainage or river control are conferred by a special Act on any Minister of the Crown or other person”.
+
+</details>
 
 <a id="DLM240827"></a>
 
-#### 3 Constitution of Soil Conservation and Rivers Control Council altered.
+#### 3
 
-(1) Section three of the principal Act is hereby amended by repealing subsection two, and substituting the following subsection:—
+<details><summary>Amendment history</summary>
 
-> (“(2) The Council shall consist of—
->
-> - (“(a) The Engineer-in-Chief of the Public Works Department:
-> - (“(b) The Under-Secretary for Lands:
-> - (“(c) The Director-General of the Department of Agriculture:
-> - (“(d) The Director of Forestry:
-> - (“(e) One person to represent the Commissioner of Works to be appointed by the Governor-General on the recommendation of the Minister:
-> - (“(f) Five persons to be appointed by the Governor-General on the recommendation of the Minister, one of whom shall be nominated by the Municipal Association of New Zealand (Incorporated) as representing Borough Councils and Town Boards; two by the New Zealand Counties Association, one as representing County Councils of the North Island and one as representing County Councils of the South Island; one by the Drainage and River Boards Association, or by the Catchment Boards’ Association, as representing River Boards, Drainage Boards, and Catchment Boards; and one by an organization of farmers, as representing agricultural and pastoral interests.”
+- Section 3 was repealed, as from 1 April 1983, by section 4(2)(a) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
-(2) The persons holding office at the time of the passing of this Act as representing local authorities, River Boards; Drainage Boards, and Catchment Boards shall as from the passing of this Act be deemed to have been appointed respectively as representing County Councils of the North Island and as representing River Boards, Drainage Boards, and Catchment Boards.
+</details>
 
-(3) On the passing of this Act the Governor-General may on the recommendation of the Minister appoint three persons to be members of the Council, one to represent the Commissioner of Works, one as representing Borough Councils and Town Boards, and one as representing County Councils of the South Island. Notwithstanding anything to the contrary in section three of the principal Act, the persons so appointed shall be appointed for a term expiring on the same day as the term of office of the appointed members of the Council in office on the passing of this Act.
-
-(4) Subsection two of section six of the principal Act is hereby amended by omitting the word “four”, and substituting the word “six”.
-
-**Repeal. 1945, No. 40**
-
-(5) Section seventy-seven of the Statutes Amendment Act, 1945, is hereby repealed.
+*\[Repealed\]*
 
 <a id="DLM240829"></a>
 
-#### 4 Regulations and by-laws as to soil conservation and land utilization.
+#### 4
 
-(1) Section fourteen of the principal Act is hereby amended by adding to subsection one the following paragraphs:—
+(1) *\[Blank\]*
 
-> - (“(f) Requiring persons to give notice of any continuing fire, and to use their best endeavours to control or extinguish fires:
-> - (“(g) Permitting any persons to go upon any land and to do any act or thing necessary or desirable for the purpose of extinguishing or controlling any fire, whether on that land or on any other land, and for that purpose to bring upon any land any machinery, vehicles, or equipment.”
+(2) *\[Blank\]*
 
-(2) Section one hundred and fifty of the principal Act is hereby amended by adding to subsection one the following paragraphs:—
+(3) *\[Repealed\]*
 
-> - (“(f) Requiring persons to give notice of any continuing fire, and to use their best endeavours to control or extinguish fires:
-> - (“(g) Permitting any persons to go upon any land and to do any act or thing necessary or desirable for the purpose of extinguishing or controlling any fire, whether on that land or on any other land, and for that purpose to bring upon any land any machinery, vehicles, or equipment.”
+(4) Any bylaw made under section [150](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232802) of the principal Act may provide for a right of appeal by any person aggrieved by anything done pursuant to the bylaw.
 
-(3) Any regulations made under section fourteen of the principal Act may provide for a right of appeal by any person aggrieved by anything done pursuant to the regulations.
+<details><summary>Amendment history</summary>
 
-(4) Any by-law made under section one hundred and fifty of the principal Act may provide for a right of appeal by any person aggrieved by anything done pursuant to the by-law.
+- Subsection (3) was repealed, as from 1 April 1988, by section [43(5)(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+
+</details>
 
 <a id="DLM240831"></a>
 
-#### 5 Management of soil conservation reserves by Catchment Boards.
+#### 5
 
-(1) Notwithstanding anything to the contrary in section sixteen of the principal Act, the Council may, by agreement with the Board of any catchment district in which a soil-conservation reserve is situated, delegate to the Board all or any of its powers in relation to the management and control of the reserve.
+<details><summary>Amendment history</summary>
 
-(2) Any delegation under this section may at any time be varied or revoked by the Council.
+- Section 5 was repealed, as from 1 April 1988, by section [44(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131668) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
-(3) Subsection one of section seventeen of the principal Act is hereby amended by inserting in paragraph (*b*), after the word “Council”, the words “or, in the case of a soil-conservation reserve under the management and control of a Board, without the written consent of the Board,”.
+</details>
 
-(4) In any case where the management and control of a soil-conservation reserve is delegated to a Catchment Board pursuant to the foregoing provisions of this section, the Council shall not grant any license pursuant to subsection three of section twenty of the principal Act except with the approval of the Board.
-
-(5) The Council and any Board to which the management and control of a soil-conservation reserve is delegated as aforesaid may from time to time agree as to the manner in which any income from the reserve is to be apportioned.
-
-(6) In any case where pursuant to section twenty of the principal Act a soil-conservation reserve is dealt with or disposed of under the Land Act, 1924, and, in the opinion of the Minister of Finance, the value thereof had been increased by improvements thereto carried out by a Catchment Board while the reserve was under its management and control, there shall be paid to the Board, without further appropriation than this Act, such amount as the Minister of Finance considers to be the amount of the Board’s expenditure (exclusive of any subsidies), but not exceeding the amount of the increase in value caused by the improvements.
+*\[Repealed\]*
 
 <a id="DLM240833"></a>
 
-#### 6 Extending provision for grants or loans by Council.
-
-(1) Section thirty of the principal Act is hereby amended by adding to subsection one the following paragraphs:—
-
-> - (“(f) Meeting the administration expenses of any Board for a period expiring not more than two years after the first meeting of the Board:
-> - (“(g) Enabling any local authority, Catchment Board, Drainage Board, or River Board to purchase plant and machinery for use for soil conservation or river control purposes.
-
-(2) The said section thirty is hereby further amended by adding the following subsection thereto:—
-
-> (“(5) Any Catchment Board may repay any loan made under this section out of the proceeds of any separate rate or special works rate levied under section eighty-six, section eighty-seven, or section eighty-eight of this Act, or, in the case of a loan made under paragraph (*e*) or paragraph (*f*) of subsection one hereof, out of the proceeds of any administrative rate levied under section eighty-four of this Act, and the Board may make provision for repayment as aforesaid in any agreement made under the last preceding subsection.”
+#### 6
 
 <a id="DLM240834"></a>
 
-#### 7 Delegation of powers, &c., by Boards to local authorities.
+#### 7 Delegation of powers, etc by Boards to local authorities
 
-In any case where pursuant to section one hundred and thirty of the principal Act any watercourses have been placed under the exclusive care, control, and management of a Catchment Board it shall be lawful, notwithstanding anything in that section or in section one hundred and twenty-five of the principal Act, for the Catchment Board, pursuant to the said section one hundred and twenty-five, to enter into a contract with the Board, local authority, or body corporate in which functions, powers, and duties in respect of the water-courses were formerly vested, whereby that Board, local authority, or body corporate agrees upon such terms and conditions as are contained in the contract to exercise functions, powers, or duties of the Catchment Board with respect to the care, control, and management of the watercourses, and it shall be lawful for that Board, local authority, or body corporate to exercise the functions, powers, and duties accordingly.
+In any case where pursuant to section [130](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232434) of the principal Act any watercourses have been placed under the exclusive care, control, and management of a Catchment Board it shall be lawful, notwithstanding anything in that section or in section [125](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232410) of the principal Act, for the Catchment Board, pursuant to the said section [125](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232410), to enter into a contract with the Board, local authority, or body corporate in which functions, powers, and duties in respect of the watercourses were formerly vested, whereby that Board, local authority, or body corporate agrees upon such terms and conditions as are contained in the contract to exercise functions, powers, or duties of the Catchment Board with respect to the care, control, and management of the watercourses, and it shall be lawful for that Board, local authority, or body corporate to exercise the functions, powers, and duties accordingly.
 
 <a id="DLM240835"></a>
 
-#### 8 Report as to dissolution of special drainage or river authorities.
+#### 8 Report as to dissolution of special drainage or river authorities
 
-(1) In any case where there is a special drainage or river district either wholly or partly within a catchment district, the Catchment Board shall in the report referred to in subsection one of section one hundred and forty-one of the principal Act, and may in any further report under that section, report as to the advisability of dissolving the special drainage or river authority or abolishing the special drainage or river district.
+(1) In any case where there is a special drainage or river district either wholly or partly within a catchment district, the Catchment Board shall in the report referred to in subsection [(1)](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232459) of section 141 of the principal Act, and may in any further report under that section, report as to the advisability of dissolving the special drainage or river authority or abolishing the special drainage or river district.
 
-(2) The Council after considering the report may, if it thinks fit, require the Catchment Board to present a petition to the Governor-General praying that the special drainage or river authority be dissolved and that the powers and functions thereof be transferred to the Catchment Board, or praying that the special drainage or river district be abolished.
+(2) The Minister after considering the report may, if the Minister thinks fit, require the Catchment Board to present a petition to the Governor-General praying that the special drainage or river authority be dissolved and that the powers and functions thereof be transferred to the Catchment Board, or praying that the special drainage or river district be abolished.
 
-(3) At any time after a special drainage or river authority has been dissolved and the powers and functions thereof transferred to a Catchment Board, the Board or the Council may, if it thinks fit, present a petition to the Governor-General praying that the special drainage or river district be abolished.
+(3) At any time after a special drainage or river authority has been dissolved and the powers and functions thereof transferred to a Catchment Board, the Board or the Minister may, if the Board or the Minister thinks fit, present a petition to the Governor-General praying that the special drainage or river district be abolished.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 1 April 1988, by section [44(2)(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131668) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by substituting the words “the Minister” for the word “it”.
+- Subsections (2) and (3) were amended, as from 1 April 1988, by section [44(2)(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131668) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by substituting the word “Minister” for the word “Authority”.
+- Subsection (3) was amended, as from 1 April 1988, by section [44(2)(c)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131668) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48) by substituting the words “the Board or the Minister thinks fit” for the words “it thinks fit”.
+
+</details>
 
 <a id="DLM240839"></a>
 
-#### 9 Procedure on petition.
+#### 9 Procedure on petition
 
 (1) On the presentation to the Governor-General of a petition pursuant to the last preceding section, the Minister of Internal Affairs shall publicly notify a notice setting out the proposal contained in the petition, and calling upon all persons affected to lodge their objections (if any) within one month after the first publication of the notice. Every such objection shall be in writing and shall be lodged in accordance with the terms of the notice.
 
-(2) After considering the petition and the objections so lodged (if any) the Governor-General may, if he thinks fit, direct a Commission consisting of a Magistrate either with or without one or two other persons to inquire and report to him upon the subject-matter of the petition and the objections thereto, and to make such recommendations therein as it thinks fit:
+(2) After considering the petition and the objections so lodged (if any) the Governor-General may, if he thinks fit, direct a Commission consisting of a District Court Judge either with or without one or 2 other persons to inquire and report to him upon the subject-matter of the petition and the objections thereto, and to make such recommendations therein as it thinks fit:
 
-Provided that if an objection is duly lodged by the special drainage or river authority to which the petition relates the Commission shall consist of a Magistrate and two other persons of whom one shall be nominated by the special drainage or river authority, unless the special drainage or river authority refuses to make a nomination in which case the Commission shall consist of a Magistrate alone.
+Provided that if an objection is duly lodged by the special drainage or river authority to which the petition relates the Commission shall consist of a District Court Judge and 2 other persons of whom one shall be nominated by the special drainage or river authority, unless the special drainage or river authority refuses to make a nomination in which case the Commission shall consist of a District Court Judge alone.
 
-(3) Every Commission appointed under this section shall have the powers of a Commission under the Commissions of Inquiry Act, 1908, and all the provisions of that Act shall apply thereto accordingly.
+(3) Every Commission appointed under this section shall have the powers of a Commission under the Commissions of Inquiry Act 1908, and all the provisions of that Act shall apply thereto accordingly.
 
 <a id="DLM240840"></a>
 
-#### 10 Dissolution of special drainage or river authority and substitution of Catchment Board.
+#### 10 Dissolution of special drainage or river authority and substitution of Catchment Board
 
 (1) If the Commission reports to the Governor-General that the special drainage or river authority should be dissolved and that the powers and functions thereof should be transferred to the Catchment Board, or if the special drainage or river authority has not duly lodged an objection, the Governor-General may by Order in Council dissolve the special drainage or river authority and transfer the powers and functions thereof to the Catchment Board.
 
 (2) On the coming into force of an Order in Council dissolving a special drainage or river authority and transferring the powers and functions thereof to a Catchment Board—
 
 - (a) The whole of the property, debts, liabilities, engagements, powers, and functions of the special drainage or river authority shall vest in and become the property, debts, liabilities, engagements, powers, and functions of the Catchment Board:
+
+  Provided that where the special drainage or river authority is a Minister of the Crown or any other person on whom any functions or powers in respect of land drainage or river control are conferred by a special Act, only property, debts, liabilities, engagements, powers, and functions of the Minister or of that person in respect of those functions and powers shall vest in and become the property, debts, liabilities, engagements, powers, and functions of the Catchment Board:
+
 - (b) Until the special drainage or river district is abolished the Catchment Board if it thinks fit may, subject to the provisions hereinafter contained, exercise all or any of the powers and functions of the special drainage or river authority within the special drainage or river district in the same manner and to the same extent as if it were the special drainage or river authority and that authority had not been dissolved:
+- (c) All references to the special drainage or river authority in any Act, regulation, rule, bylaw, order, or other enactment, or in any contract, agreement, application, licence, notice, or other document whatsoever, shall thereafter be read as references to the Catchment Board.
 
-  Provided that the total amount of rates levied pursuant to this paragraph for general and maintenance purposes, together with the total amount of general and separate rates levied pursuant to the principal Act, shall not exceed the amount of the maximum general rate referred to in section eighty-five of the principal Act:
+(3) Except as provided in subsection (4) of section [13](#DLM240847) of this Act, the powers of a special drainage or river authority of making and levying rates shall not be exercised by the Catchment Board after the expiration of 6 years from the date of the coming into force of the Order in Council, and rates levied or collected by the Catchment Board under the authority of this section shall be applied only for purposes for which rates could have been applied by the special drainage or river authority and shall not be applied towards the construction or maintenance of any works which were not in existence or under construction on the coming into force of the Order in Council.
 
-- (c) All references to the special drainage or river authority in any Act, regulation, rule, by-law, order, or other enactment, or in any contract, agreement, application, license, notice, or other document whatsoever, shall thereafter be read as references to the Catchment Board.
+(4) On the dissolution pursuant to section [142](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232461) of the principal Act of any internal Drainage Board or River Board, the provisions of subsections [(2)](#DLM240840) and [(3)](#DLM240840) of this section shall extend and apply with the necessary modifications for a period of 6 years from the date of the dissolution aforesaid, notwithstanding that the drainage district or river district has been abolished, as if the Board dissolved were a special drainage or river authority.
 
-(3) Except as provided in subsection four of section thirteen of this Act, the powers of a special drainage or river authority of making and levying rates shall not be exercised by the Catchment Board after the expiration of six years from the date of the coming into force of the Order in Council, and rates levied or collected by the Catchment Board under the authority of this section shall be applied only for purposes for which rates could have been applied by the special drainage or river authority and shall not be applied towards the construction or maintenance of any works which were not in existence or under construction on the coming into force of the Order in Council.
+<details><summary>Amendment history</summary>
 
-(4) On the dissolution pursuant to section one hundred and forty-two of the principal Act of any internal Drainage Board or River Board, the provisions of subsections two and three of this section shall extend and apply with the necessary modifications for a period of six years from the date of the dissolution aforesaid; notwithstanding that the drainage district or river district has been abolished, as if the Board dissolved were a special drainage or river authority.
+- The proviso to subsection (2)(a) was inserted, as from 19 November 1948, by section [15(3)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM249211) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- The proviso to subsection (2)(b) was amended, as from 29 June 1988, by section 208(1) Rating Powers Act (1988 No 97) by substituting the words “the total amount of general and separate rates levied pursuant to the Rating Powers Act 1988 shall not exceed the amount of the maximum general rate referred to in section 39 of that Act” for the words “the total amount of general and separate rates levied pursuant to the principal Act, shall not exceed the amount of the maximum general rate referred to in section 85 of the principal Act”.
+- The proviso to subsection (2)(b) was repealed, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6). *See* section [137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+
+</details>
 
 <a id="DLM240844"></a>
 
-#### 11 Abolition of special drainage or river district.
+#### 11 Abolition of special drainage or river district
 
 (1) If the Commission reports to the Governor-General that the special drainage or river district should be abolished, or if in the case of a petition for the abolition of the special drainage or river district the special drainage or river authority has not duly lodged an objection, the Governor-General may by Order in Council abolish the district and may, if the special drainage or river authority has not previously been dissolved, in like manner dissolve that authority.
 
-(2) Where a special drainage or river district is abolished and the powers and functions of the special drainage or river authority have not been previously transferred to a Catchment Board as provided in the last preceding section, the whole of the property, debts, liabilities, and engagements of the special drainage or river authority shall vest in and become the property, debts, liabilities, and engagements of the Catchment Board.
+(2) Where a special drainage or river district is abolished and the powers and functions of the special drainage or river authority have not been previously transferred to a Catchment Board as provided in the last preceding section, the whole of the property, debts, liabilities, and engagements of the special drainage or river authority shall vest in and become the property, debts, liabilities, and engagements of the Catchment Board:
+
+Provided that where the special drainage or river authority is a Minister of the Crown or any other person on whom any functions or powers in respect of land drainage or river control are conferred by a special Act, only property, debts, liabilities, and engagements of the Minister or person in respect of those functions and powers shall vest in and become the property, debts, liabilities, and engagements of the Catchment Board.
+
+<details><summary>Amendment history</summary>
+
+- The proviso to subsection (2) was inserted, as from 19 November 1948 by section [15(4)](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM249211) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+
+</details>
 
 <a id="DLM240846"></a>
 
-#### 12 Creditors not to be affected.
+#### 12 Creditors not to be affected
 
-No action taken under either of the last two preceding sections shall in any way affect the rights or interests of any debenture-holder or other creditor of the special drainage or river authority, or shall affect any special rate, and every such rate shall continue to be charged upon the whole of the area upon which it was charged before the action was taken, and it shall not by reason thereof become a charge on any additional area.
+No action taken under either of the last 2 preceding sections shall in any way affect the rights or interests of any debenture holder or other creditor of the special drainage or river authority, or shall affect any special rate, and every such rate shall continue to be charged upon the whole of the area upon which it was charged before the action was taken, and it shall not by reason thereof become a charge on any additional area.
 
 <a id="DLM240847"></a>
 
-#### 13 Adoption by Catchment Board of classification list of abolished district.
+#### 13
 
-(1) In any case where an internal drainage district, or internal river district, or a special drainage or river district has been abolished, whether before or after the passing of this Act, and it has become the function of a Catchment Board to undertake the care, control, and management of the watercourses which were formerly under the care, control, and management of the Board or authority of the district which has been abolished, the Catchment Board may by special order declare that any specified classification of the lands in that district which has previously been made by the Board or authority of that district for rating purposes, and the proportions fixed in relation thereto, shall continue in force as if they were a classification made and proportions fixed pursuant to the principal Act specially for the purposes of a separate rate upon all property liable to be rated within that portion of the catchment district which was situated within the district which has been abolished, and the classification and proportions shall thereupon be in force as if made for the purposes aforesaid by the Catchment Board under the principal Act, and shall continue in force for such period as may be determined by the Catchment Board expiring not later than six years after the dissolution of the Board or authority of the district which has been abolished:
+<details><summary>Amendment history</summary>
 
-Provided that no part of the proceeds of any separate rate levied pursuant to a classification so adopted shall be applied towards the construction or maintenance of any works which were not in existence at the time of the dissolution of the aforesaid Board or authority.
+- Repealed, as from 29 June 1988 by section 209(1) Rating Powers Act 1988 (1988 No 97).
 
-(2) If the Board or authority of the district that has been abolished made the classification and fixed the proportions for the purpose of levying rates on an acreage basis, the Catchment Board shall, while the classification and proportions remain in force, levy the separate rate on an acreage basis.
+</details>
 
-(3) The classification and proportions so continued in force may from time to time be amended as provided in section one hundred and five of the principal Act.
-
-(4) It is hereby declared that in any case where a Catchment Board assumes the liability of a Board or authority which has been dissolved for a special loan, the Catchment Board may, until the loan is repaid, continue to levy the special rate made as security for the loan upon the same basis, in accordance with the same classification, and in the same proportions as applied immediately before the dissolution of the Board or authority.
+*\[Repealed\]*
 
 <a id="DLM240849"></a>
 
-#### 14 Abolition of county drainage districts.
+#### 14 Abolition of county drainage districts
 
-(1) In any case where a district has been constituted under the Counties Act, 1920, for the construction of drainage-works and, pursuant to the principal Act, it has become the function of a Catchment Board to undertake the care, control, and management of the aforesaid drainage-works, the County Council may by special order abolish the district constituted by it as aforesaid under the Counties Act, 1920.
+(1) In any case where a district has been constituted under the Local Government Act 1974 for the construction of drainage works and, pursuant to the principal Act, it has become the function of a Catchment Board to undertake the care, control, and management of the aforesaid drainage works, the territorial authority may by special order abolish the district constituted by it as aforesaid under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531).
 
-(2) The provisions of the last preceding section shall extend and apply, with the necessary modifications, to enable a Catchment Board to adopt any classification and proportions made and fixed by a County Council in respect of rates for drainage purposes in any rating area in any case where it has become a function of the Board to undertake the care, control, and management of the drainage-works in the area notwithstanding that the County Council may not have abolished the district as aforesaid.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- In subsection (1) the former reference to the “Counties Act 1956” was substituted, as from 1 April 1957, for a reference to the “Counties Act 1920” pursuant to section 453(1) Counties Act 1956.
+- Subsection (1) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “the Local Government Act 1974” for the words “the Counties Act 1956”.
+- Subsections (1) and (2) were amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority” for the words “County Council”.
+
+</details>
 
 <a id="DLM240854"></a>
 
-#### 15 Subscriptions to Catchment Boards’ Association, and travelling-expenses.
+#### 15
 
-(1) Any Catchment Board affiliated to the New Zealand Catchment Boards’ Association may from time to time, out of its Administrative Funds, pay the annual subscription of the Board to the Association and the actual reasonable travelling-expenses of its representatives incurred in attending meetings of the conferences of the Association or any other meetings whatsoever called, or approved, by the Council.
+<details><summary>Amendment history</summary>
 
-(2) This section shall be deemed to have come into force on the first day of April, nineteen hundred and forty-six.
+- Section 15 was repealed, as from 17 November 1964, by section 5(2) Soil Conservation and Rivers Control Amendment Act 1964 (1964 No 59).
+
+</details>
+
+*\[Repealed\]*
