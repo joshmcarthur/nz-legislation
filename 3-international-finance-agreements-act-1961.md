@@ -9,13 +9,19 @@ assent: "1961-08-16"
 
 # International Finance Agreements Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/3-international-finance-agreements-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/3/en/1961-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/3-international-finance-agreements-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 16 August 1961
 
+This Act is administered in the Treasury
+
 An Act to make provision for the Government of New Zealand to become a member of the International Monetary Fund, the International Bank for Reconstruction and Development, and the International Finance Corporation, and to make further provision in respect thereof
 
-WHEREAS the International Monetary Fund and the International Bank for Reconstruction and Development were established pursuant to agreements drawn up at the United Nations Monetary and Financial Conference held in the month of July, nineteen hundred and forty-four: And whereas the International Finance Corporation was established pursuant to the Articles of Agreement approved by the Executive Directors of the International Bank for Reconstruction and Development on the eleventh day of April, nineteen hundred and fifty-five: And whereas the Fund and the Bank and the Corporation have prescribed terms and conditions (as set out in the Fourth, Fifth, and Sixth Schedules to this Act) upon which the Government of New Zealand may be admitted to membership of the Fund and the Bank and the Corporation: And whereas it is desirable to make provision accordingly:
+<a id="DLM326502"></a>
+
+## Preamble
+
+WHEREAS the International Monetary Fund and the International Bank for Reconstruction and Development were established pursuant to agreements drawn up at the United Nations Monetary and Financial Conference held in the month of July 1944: And whereas the International Finance Corporation was established pursuant to the Articles of Agreement approved by the Executive Directors of the International Bank for Reconstruction and Development on the 11th day of April 1955: And whereas the Fund and the Bank and the Corporation have prescribed terms and conditions (as set out in Schedules [4](#DLM327311), [5](#DLM327312), and [6](#DLM327313) to this Act) upon which the Government of New Zealand may be admitted to membership of the Fund and the Bank and the Corporation: And whereas it is desirable to make provision accordingly.
 
 BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
@@ -31,958 +37,1758 @@ This Act may be cited as the International Finance Agreements Act 1961.
 
 In this Act, unless the context otherwise requires,—
 
-“Bank” means the International Bank for Reconstruction and Development:
+**Bank** means the International Bank for Reconstruction and Development
 
-“Bank Agreement” means the Articles of Agreement set out in the Second Schedule to this Act, providing for the establishment and operation of the Bank:
+**Bank Agreement** means the Articles of Agreement set out in Schedule [2](#DLM326967) to this Act, providing for the establishment and operation of the Bank
 
-“Corporation” means the International Finance Corporation:
+**Corporation** means the International Finance Corporation
 
-“Corporation Agreement” means the Articles of Agreement set out in the Third Schedule to this Act, providing for the establishment and operation of the Corporation:
+**Corporation Agreement** means the Articles of Agreement set out in Schedule [3](#DLM326993) to this Act, providing for the establishment and operation of the Corporation
 
-“Fund” means the International Monetary Fund:
+**Fund** means the International Monetary Fund
 
-“Fund Agreement” means the Articles of Agreement set out in the First Schedule to this Act, providing for the establishment and operation of the Fund.
+**Fund Agreement** means the Articles of Agreement of the International Monetary Fund set out in Schedule [1](#DLM326544) to this Act, as that Schedule appears in the [Schedule](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438781) to the [International Finance Agreements Amendment Act 1976](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438781).
+
+<details><summary>Amendment history</summary>
+
+- Fund Agreement: this definition was substituted for the original definition by section [2](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438787) of the International Finance Agreements Amendment Act 1976.
+
+</details>
+
+**Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Minister: this definition was inserted, as from 25 June 1997, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) Treasurer (Statutory References) Act 1997 (1997 No 20).
+
+</details>
 
 <a id="DLM326523"></a>
 
 #### 3 Membership of the Fund, the Bank, and the Corporation
 
-Approval is hereby given to the New Zealand Government’s becoming a member of the Fund and of the Bank and of the Corporation in accordance with the Fund Agreement, the Bank Agreement, and the Corporation Agreement, and in accordance with the terms and conditions set out in the Fourth, Fifth, and Sixth Schedules to this Act.
+Approval is hereby given to the New Zealand Government's becoming a member of the Fund and of the Bank and of the Corporation in accordance with the Fund Agreement, the Bank Agreement, and the Corporation Agreement, and in accordance with the terms and conditions set out in Schedules [4](#DLM327311), [5](#DLM327312), and [6](#DLM327313) to this Act.
 
 <a id="DLM326524"></a>
 
 #### 4 Reserve Bank of New Zealand to be depository
 
-The Reserve Bank of New Zealand is hereby designated as the depository in New Zealand for all the holdings of New Zealand currency and of other assets of the Fund, the Bank, and the Corporation.
+(1) The Reserve Bank of New Zealand is hereby designated as the depository in New Zealand for all the holdings of New Zealand currency and of other assets of the Fund, the Bank, and the Corporation.
+
+(2) The Reserve Bank of New Zealand shall have power from time to time to acquire, hold, and deal with special drawing rights in accordance with the Fund Agreement; and, without limiting the generality of the expression **foreign exchange** in the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), special drawing rights shall be deemed to be foreign exchange for the purposes of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was inserted, as from 21 April 1978, by section [4](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438789) International Finance Agreements Amendment Act 1976 (1976 No 25).
+- Subsection (2) was substituted, as from 1 February 1990, by section [185](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202445) Reserve Bank of New Zealand Act 1989 (1989 No 157).
+
+</details>
 
 <a id="DLM326527"></a>
 
 #### 5 Payments under Agreements
 
-There shall be paid out of the National Development Loans Account or any other account of the Public Account, without further appropriation than this section,—
+There shall be paid out of public money, without further appropriation than this section,—
 
-- (a) All payments required to be made from time to time to the Fund under the terms set out in the Fourth Schedule to this Act and the provisions of the Fund Agreement:
-- (b) All payments required to be made from time to time to the Bank under the terms set out in the Fifth Schedule to this Act and the provisions of the Bank Agreement:
-- (c) All payments required to be made from time to time to the Corporation under the terms set out in the Sixth Schedule to this Act and the provisions of the Corporation Agreement.
+- (a) All payments required to be made from time to time to the Fund under the terms set out in Schedule [4](#DLM327311) to this Act and the provisions of the Fund Agreement:
+- (b) All payments required to be made from time to time to the Bank under the terms set out in Schedule [5](#DLM327312) to this Act and the provisions of the Bank Agreement:
+- (c) All payments required to be made from time to time to the Corporation under the terms set out in Schedule [6](#DLM327313) to this Act and the provisions of the Corporation Agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 5 was amended by section 160(1) of the Public Finance Act 1977 by omitting the words “National Development”.
+- Section 5 was further amended by section [86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “public money” for the words “the Loans Account or any other account of the Public Account”.
+
+</details>
 
 <a id="DLM326530"></a>
 
 #### 6 Power to borrow
 
-(1) The Minister of Finance may from time to time borrow on the security of and charged upon the public revenues of New Zealand such sums of money as are required to be paid by the Government of New Zealand under section 5 of this Act.
+(1) The Minister may from time to time borrow on the security of and charged upon the public revenues of New Zealand such sums of money as are required to be paid by the Government of New Zealand under section [5](#DLM326527) of this Act.
 
-(2) All money borrowed under the authority of this section shall, as and when borrowed, be paid to the Public Account for the credit of the National Development Loans Account or of any other account.
+(2) All money borrowed under the authority of this section shall, as and when borrowed, be paid to the Crown Bank Account.
 
-(3) All money borrowed under the authority of this section shall be borrowed under and subject to the provisions of the New Zealand Loans Act 1953.
+(3) All money borrowed under the authority of this section shall be borrowed under and subject to the provisions of Part [6](../1989/44-public-finance-act-1989.md#DLM162727) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 25 June 1997, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) Treasurer (Statutory References) Act 1997 (1997 No 20) by substituting the word “Minister” for the words “Minister of Finance”.
+- In subsection (2) the words “National Development” were omitted by section 160(1) of the Public Finance Act 1977. This subsection was amended, as from 1 July 1989, by section [86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “the Crown Bank Account” for the words “the Public Account for the credit of the Loans Account or of any other account”.
+- Subsection (3) (as amended by section 160(1) Public Finance Act 1977) was further amended, as from 1 July 1989, by section [86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “Part 6 of the Public Finance Act 1989” for the words “Part 5 of the Public Finance Act 1977”.
+- The provisions of subsection (2) and (3) apply to money borrowed under sections 3(3) and 4(4) of the International Finance Agreements Amendment Act 1966 and under sections 3(2) and 4(2) of the International Finance Agreements Amendment Act 1975.
+
+</details>
 
 <a id="DLM326535"></a>
 
 #### 7 Issue of securities
 
-The Minister of Finance is hereby authorised to create and issue securities, notes, or obligations, which shall be non-negotiable, non-interest bearing, and payable on demand, to the Fund in conformity with section 5 of Article III of the Fund Agreement, and to the Bank in conformity with section 12 of Article V of the Bank Agreement.
+The Minister is hereby authorised to create and issue securities, notes, or obligations, which shall be non-negotiable, non-interest bearing, and payable on demand, to the Fund in conformity with section [4](#DLM326553) of Article III of the Fund Agreement, and to the Bank in conformity with section [12](#DLM326977) of Article V of the Bank Agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 7 was amended, as from 21 April 1978, by section [5](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438790) International Finance Agreements Amendment Act 1976 (1976 No 25) by substituting the expression “section 4” for the expression “section 5”.
+- Section 7 was further amended, as from 25 June 1997, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) Treasurer (Statutory References) Act 1997 (1997 No 20) by substituting the word “Minister” for the words “Minister of Finance”.
+
+</details>
 
 <a id="DLM326538"></a>
 
 #### 8 Application of certain Articles
 
-(1) The first sentence of section 2(b) of Article VIII of the Fund Agreement (which relates to contracts that involve the currency of any member and are contrary to the exchange control regulations of that member) shall have the force of law in New Zealand.
+(1) The first sentence of section [2(b)](#DLM326558) of Article VIII of the Fund Agreement (which relates to contracts that involve the currency of any member and are contrary to the exchange control regulations of that member) shall have the force of law in New Zealand.
 
-(2) Sections 2 to 9 of Article IX of the Fund Agreement, sections 2 to 9 of Article VII of the Bank Agreement, and sections 2 to 9 and 11 of Article VI of the Corporation Agreement (which relate to status, immunities, and privileges) shall have the force of law in New Zealand.
+(2) Sections [2 to 9](#DLM326559) of Article IX of the Fund Agreement, sections [2 to 9](#DLM326979) of Article VII of the Bank Agreement, and sections [2 to 9](#DLM327304) and [11](#DLM327304) of Article VI of the Corporation Agreement (which relate to status, immunities, and privileges) shall have the force of law in New Zealand.
 
-(3) In this section, “New Zealand” includes the Cook Islands, the Tokelau Islands, and Western Samoa.
+(2A) Paragraph [(b)](#DLM326572) of Article XXI of the Fund Agreement (which relates to the exemption from taxation of special drawing rights and of operations and transactions in special drawing rights) shall have the force of law in New Zealand.
 
-(4) The Cook Islands Amendment Act 1957 is hereby amended by adding to the First Schedule the following words:
+(3) In this section, **New Zealand** includes the Cook Islands, and Tokelau.
 
-> “1961, No. 3—
->
-> The International Finance Agreements Act 1961 Section 8.”
+(4) *\[Repealed\]*
 
-(5) The Samoa Amendment Act 1957 is hereby amended by adding to the Second Schedule the following words:
+(5) *\[Repealed\]*
 
-> “1961, No. 3—
->
-> The International Finance Agreements Act 1961 Section 8.”
+<details><summary>Amendment history</summary>
 
-**SCHEDULES**
+- Subs (2A) was inserted by section [6](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438791) of the International Finance Agreements Amendment Act 1976.
+- In subsection (3), section 9 of the Western Samoa Act 1961 substituted for the words “the Tokelau Islands and Western Samoa” the words “and the Tokelau Islands”, and the reference to Tokelau was substituted for the reference to the Tokelau Islands by section [3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) Tokelau Amendment Act 1976.
+- Subsection (5) was repealed by section [10(1)](68-western-samoa-act-1961.md#DLM336823) of the Western Samoa Act 1961.
+- Subsection (4) was repealed by section [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/70-cook-islands-amendment-act-1964.md) of the Cook Islands Amendment Act 1964.
 
-<a id="LMS1476014"></a>
+</details>
 
-## FIRST SCHEDULE ARTICLES OF AGREEMENT OF THE INTERNATIONAL MONETARY FUND
+<a id="DLM326544"></a>
 
-Sections 2, 7, 8
+## Schedule 1
+
+Sections [2](#DLM326506), [7](#DLM326535), [8](#DLM326538)
+
+<details><summary>Amendment history</summary>
+
+- This Schedule was substituted for the original Schedule 1 by section [7](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438792) of the International Finance Agreements Amendment Act 1976.
+
+</details>
+
+<a id="DLM326546"></a>
+
+## ARTICLES OF AGREEMENT OF THE INTERNATIONAL MONETARY FUND
+
+<a id="DLM326547"></a>
+
+## Preamble
 
 The Governments on whose behalf the present Agreement is signed agree as follows:
 
-<a id="LMS1475912"></a>
+<a id="DLM326550"></a>
 
-### INTRODUCTORY ARTICLE
+#### INTRODUCTORY ARTICLE
 
-The International Monetary Fund is established and shall operate in accordance with the following provisions:
+- (i) The International Monetary Fund is established and shall operate in accordance with the provisions of this Agreement as originally adopted and subsequently amended.
+- (ii) To enable the Fund to conduct its operations and transactions, the Fund shall maintain a General Department and a Special Drawing Rights Department. Membership in the Fund shall give the right to participation in the Special Drawing Rights Department.
+- (iii) Operations and transactions authorised by this Agreement shall be conducted through the General Department, consisting in accordance with the provisions of this Agreement of the General Resources Account, the Special Disbursement Account, and the Investment Account; except that operations and transactions involving special drawing rights shall be conducted through the Special Drawing Rights Department.
 
-<a id="LMS1475913"></a>
+<a id="DLM326551"></a>
 
-### ARTICLE I PURPOSES
+#### ARTICLE I PURPOSES
 
 The purposes of the International Monetary Fund are:
 
-- (i) To promote international monetary cooperation through a permanent institution which provides the machinery for consultation and collaboration on international monetary problems:
-- (ii) To facilitate the expansion and balanced growth of international trade, and to contribute thereby to the promotion and maintenance of high levels of employment and real income and to the development of the productive resources of all members as primary objectives of economic policy:
-- (iii) To promote exchange stability, to maintain orderly exchange arrangements among members, and to avoid competitive exchange depreciation:
-- (iv) To assist in the establishment of a multilateral system of payments in respect of current transactions between members and in the elimination of foreign exchange restrictions which hamper the growth of world trade:
-- (v) To give confidence to members by making the Fund’s resources available to them under adequate safeguards, thus providing them with opportunity to correct maladjustments in their balance of payments without resorting to measures destructive of national or international prosperity:
+- (i) To promote international monetary co-operation through a permanent institution which provides the machinery for consultation and collaboration on international monetary problems.
+- (ii) To facilitate the expansion and balanced growth of international trade, and to contribute thereby to the promotion and maintenance of high levels of employment and real income and to the development of the productive resources of all members as primary objectives of economic policy.
+- (iii) To promote exchange stability, to maintain orderly exchange arrangements among members, and to avoid competitive exchange depreciation.
+- (iv) To assist in the establishment of a multilateral system of payments in respect of current transactions between members and in the elimination of foreign exchange restrictions which hamper the growth of world trade.
+- (v) To give confidence to members by making the general resources of the Fund temporarily available to them under adequate safeguards, thus providing them with opportunity to correct maladjustments in their balance of payments without resorting to measures destructive of national or international prosperity.
 - (vi) In accordance with the above, to shorten the duration and lessen the degree of disequilibrium in the international balances of payments of members.
 
-The Fund shall be guided in all its decisions by the purposes set forth in this article.
+The Fund shall be guided in all its policies and decisions by the purposes set forth in this article.
 
-<a id="LMS1475916"></a>
+<a id="DLM326552"></a>
 
-### ARTICLE II MEMBERSHIP
+#### ARTICLE II MEMBERSHIP
 
-<a id="LMS1475914"></a>
+**SECTION 1 ORIGINAL MEMBERS**
 
-#### SECTION 1 ORIGINAL MEMBERS
+The original members of the Fund shall be those of the countries represented at the United Nations Monetary and Financial Conference whose governments accept membership before December 31, 1945.
 
-The original members of the Fund shall be those of the countries represented at the United Nations Monetary and Financial Conference whose governments accept membership before the date specified in Article XX, section 2(e).
+**SECTION 2 OTHER MEMBERS**
 
-<a id="LMS1475915"></a>
+Membership shall be open to other countries at such times and in accordance with such terms as may be prescribed by the Board of Governors. These terms, including the terms for subscriptions, shall be based on principles consistent with those applied to other countries that are already members.
 
-#### SECTION 2 OTHER MEMBERS
+<a id="DLM326553"></a>
 
-Membership shall be open to the governments of other countries at such times and in accordance with such terms as may be prescribed by the Fund.
+#### ARTICLE III QUOTAS AND SUBSCRIPTIONS
 
-<a id="LMS1475922"></a>
+**SECTION 1 QUOTAS AND PAYMENT OF SUBSCRIPTIONS**
 
-### ARTICLE III QUOTAS AND SUBSCRIPTIONS
+Each member shall be assigned a quota expressed in special drawing rights. The quotas of the members represented at the United Nations Monetary and Financial Conference which accept membership before December 31, 1945 shall be those set forth in Schedule A. The quotas of other members shall be determined by the Board of Governors. The subscription of each member shall be equal to its quota and shall be paid in full to the Fund at the appropriate depository.
 
-<a id="LMS1475917"></a>
+**SECTION 2 ADJUSTMENT OF QUOTAS**
 
-#### SECTION 1 QUOTAS
+- (a) The Board of Governors shall at intervals of not more than 5 years conduct a general review, and if it deems it appropriate propose an adjustment, of the quotas of the members. It may also, if it thinks fit, consider at any other time the adjustment of any particular quota at the request of the member concerned.
+- (b) The Fund may at any time propose an increase in the quotas of those members of the Fund that were members on August 31, 1975 in proportion to their quotas on that date in a cumulative amount not in excess of amounts transferred under Article V, Section [12(f)(i)](#DLM326555) and [(j)](#DLM326555) from the Special Disbursement Account to the General Resources Account.
+- (c) An 85 percent majority of the total voting power shall be required for any change in quotas.
+- (d) The quota of a member shall not be changed until the member has consented and until payment has been made unless payment is deemed to have been made in accordance with Section [3(b)](#DLM326553) of this Article.
 
-Each member shall be assigned a quota. The quotas of the members represented at the United Nations Monetary and Financial Conference which accept membership before the date specified in Article XX, section 2(e), shall be those set forth in Schedule A. The quotas of other members shall be determined by the Fund.
+**SECTION 3 PAYMENTS WHEN QUOTAS ARE CHANGED**
 
-<a id="LMS1475918"></a>
+- (a) Each member which consents to an increase in its quota under Section [2(a)](#DLM326553) of this Article shall, within a period determined by the Fund, pay to the Fund 25 percent of the increase in special drawing rights, but the Board of Governors may prescribe that this payment may be made, on the same basis for all members, in whole or in part in the currencies of other members specified, with their concurrence, by the Fund, or in the member's own currency. A non-participant shall pay in the currencies of other members specified by the Fund, with their concurrence, a proportion of the increase corresponding to the proportion to be paid in special drawing rights by participants. The balance of the increase shall be paid by the member in its own currency. The Fund's holdings of a member's currency shall not be increased above the level at which they would be subject to charges under Article V, Section [8(b)(ii)](#DLM326555), as a result of payments by other members under this provision.
+- (b) Each member which consents to an increase in its quota under Section [2(b)](#DLM326553) of this Article shall be deemed to have paid to the Fund an amount of subscription equal to such increase.
+- (c) If a member consents to a reduction in its quota, the Fund shall, within 60 days, pay to the member an amount equal to the reduction. The payment shall be made in the member's currency and in such amount of special drawing rights or the currencies of other members specified, with their concurrence, by the Fund as is necessary to prevent the reduction of the Fund's holdings of the currency below the new quota, provided that in exceptional circumstances the Fund may reduce its holdings of the currency below the new quota by payment to the member in its own currency.
+- (d) A 70 percent majority of the total voting power shall be required for any decision under (a) above, except for the determination of a period and the specification of currencies under that provision.
 
-#### SECTION 2 ADJUSTMENT OF QUOTAS
+**SECTION 4 SUBSTITUTION OF SECURITIES FOR CURRENCY**
 
-The Fund shall at intervals of five years review, and if it deems it appropriate propose an adjustment of, the quotas of the members. It may also, if it thinks fit, consider at any other time the adjustment of any particular quota at the request of the member concerned. A four-fifths majority of the total voting power shall be required for any change in quotas and no quota shall be changed without the consent of the member concerned.
+The Fund shall accept from any member, in place of any part of the member's currency in the General Resources Account which in the judgment of the Fund is not needed for its operations and transactions, notes or similar obligations issued by the member or the depository designated by the member under Article XIII, Section [2](#DLM326558), which shall be non-negotiable, non-interest bearing and payable at their face value on demand by crediting the account of the Fund in the designated depository. This Section shall apply not only to currency subscribed by members but also to any currency otherwise due to, or acquired by, the Fund and to be placed in the General Resources Account.
 
-<a id="LMS1475919"></a>
+<a id="DLM326554"></a>
 
-#### SECTION 3 SUBSCRIPTIONS: TIME, PLACE, AND FORM OF PAYMENT
+#### ARTICLE IV OBLIGATIONS REGARDING EXCHANGE ARRANGEMENTS
 
-- (a) The subscription of each member shall be equal to its quota and shall be paid in full to the Fund at the appropriate depository on or before the date when the member becomes eligible under Article XX, section 4(c) or (d), to buy currencies from the Fund.
-- (b) Each member shall pay in gold, as a minimum, the smaller of:
-  - (i) Twenty-five per cent of its quota; or
-  - (ii) Ten per cent of its net official holdings of gold and United States dollars as at the date when the Fund notifies members under Article XX, section 4(a), that it will shortly be in a position to begin exchange transactions.
+**SECTION 1 GENERAL OBLIGATIONS OF MEMBERS**
 
-  Each member shall furnish to the Fund the data necessary to determine its net official holdings of gold and United States dollars.
+Recognising that the essential purpose of the international monetary system is to provide a framework that facilitates the exchange of goods, services, and capital among countries, and that sustains sound economic growth, and that a principal objective is the continuing development of the orderly underlying conditions that are necessary for financial and economic stability, each member undertakes to collaborate with the Fund and other members to assure orderly exchange arrangements and to promote a stable system of exchange rates. In particular, each member shall:
 
-- (c) Each member shall pay the balance of its quota in its own currency.
-- (d) If the net official holdings of gold and United States dollars of any member as at the date referred to in (b)(ii) above are not ascertainable because its territories have been occupied by the enemy, the Fund shall fix an appropriate alternative date for determining such holdings. If such date is later than that on which the country becomes eligible under Article XX, section 4(c) or (d), to buy currencies from the Fund, the Fund and the member shall agree on a provisional gold payment to be made under (b) above, and the balance of the member’s subscription shall be paid in the member’s currency, subject to appropriate adjustment between the member and the Fund when the net official holdings have been ascertained.
+- (i) endeavour to direct its economic and financial policies toward the objective of fostering orderly economic growth with reasonable price stability, with due regard to its circumstances;
+- (ii) seek to promote stability by fostering orderly underlying economic and financial conditions and a monetary system that does not tend to produce erratic disruptions;
+- (iii) avoid manipulating exchange rates or the international monetary system in order to prevent effective balance of payments adjustment or to gain an unfair competitive advantage over other members; and
+- (iv) follow exchange policies compatible with the undertakings under this Section.
 
-<a id="LMS1475920"></a>
+**SECTION 2 GENERAL EXCHANGE ARRANGEMENTS**
 
-#### SECTION 4 PAYMENTS WHEN QUOTAS ARE CHANGED
+- (a) Each member shall notify the Fund, within 30 days after the date of the second amendment of this Agreement, of the exchange arrangements it intends to apply in fulfilment of its obligations under Section [1](#DLM326554) of this Article, and shall notify the Fund promptly of any changes in its exchange arrangements.
+- (b) Under an international monetary system of the kind prevailing on January 1, 1976, exchange arrangements may include (i) the maintenance by a member of a value for its currency in terms of the special drawing right or another denominator, other than gold, selected by the member, or (ii) co-operative arrangements by which members maintain the value of their currencies in relation to the value of the currency or currencies of other members, or (iii) other exchange arrangements of a member's choice.
+- (c) To accord with the development of the international monetary system, the Fund, by an 85 percent majority of the total voting power, may make provision for general exchange arrangements without limiting the right of members to have exchange arrangements of their choice consistent with the purposes of the Fund and the obligations under Section [1](#DLM326554) of this Article.
 
-- (a) Each member which consents to an increase in its quota shall, within 30 days after the date of its consent, pay to the Fund 25 per cent of the increase in gold and the balance in its own currency. If, however, on the date when the member consents to an increase, its monetary reserves are less than its new quota, the Fund may reduce the proportion of the increase to be paid in gold.
-- (b) If a member consents to a reduction in its quota, the Fund shall, within 30 days after the date of the consent, pay to the member an amount equal to the reduction. The payment shall be made in the member’s currency and in such amount of gold as may be necessary to prevent reducing the Fund’s holdings of the currency below 75 per cent of the new quota.
+**SECTION 3 SURVEILLANCE OVER EXCHANGE ARRANGEMENTS**
 
-<a id="LMS1475921"></a>
+- (a) The Fund shall oversee the international monetary system in order to ensure its effective operation, and shall oversee the compliance of each member with its obligations under Section [1](#DLM326554) of this Article.
+- (b) In order to fulfil its functions under (a) above, the Fund shall exercise firm surveillance over the exchange rate policies of members, and shall adopt specific principles for the guidance of all members with respect to those policies. Each member shall provide the Fund with the information necessary for such surveillance, and, when requested by the Fund, shall consult with it on the member's exchange rate policies. The principles adopted by the Fund shall be consistent with co-operative arrangements by which members maintain the value of their currencies in relation to the value of the currency or currencies of other members, as well as with other exchange arrangements of a member's choice consistent with the purposes of the Fund and Section [1](#DLM326554) of this Article. These principles shall respect the domestic social and political policies of members, and in applying these principles the Fund shall pay due regard to the circumstances of members.
 
-#### SECTION 5 SUBSTITUTION OF SECURITIES FOR CURRENCY
+**SECTION 4 PAR VALUES**
 
-The Fund shall accept from any member in place of any part of the member’s currency which in the judgment of the Fund is not needed for its operations, notes or similar obligations issued by the member or the depository designated by the member under Article XIII, section 2, which shall be non-negotiable, non-interest bearing and payable at their par value on demand by crediting the account of the Fund in the designated depository. This section shall apply not only to currency subscribed by members, but also to any currency otherwise due to, or acquired by, the Fund.
+The Fund may determine, by an 85 percent majority of the total voting power, that international economic conditions permit the introduction of a widespread system of exchange arrangements based on stable but adjustable par values. The Fund shall make the determination on the basis of the underlying stability of the world economy, and for this purpose shall take into account price movements and rates of expansion in the economies of members. The determination shall be made in light of the evolution of the international monetary system, with particular reference to sources of liquidity, and, in order to ensure the effective operation of a system of par values, to arrangements under which both members in surplus and members in deficit in their balances of payments take prompt, effective, and symmetrical action to achieve adjustment, as well as to arrangements for intervention and the treatment of imbalances. Upon making such determination, the Fund shall notify members that the provisions of Schedule [C](#DLM326594) apply.
 
-<a id="LMS1475932"></a>
+**SECTION 5 SEPARATE CURRENCIES WITHIN A MEMBER'S TERRITORIES**
 
-### ARTICLE IV PAR VALUES OF CURRENCIES
+- (a) Action by a member with respect to its currency under this Article shall be deemed to apply to the separate currencies of all territories in respect of which the member has accepted this Agreement under Article XXXI, Section [2(g)](#DLM326583) unless the member declares that its action relates either to the metropolitan currency alone, or only to one or more specified separate currencies, or to the metropolitan currency and one or more specified separate currencies.
+- (b) Action by the Fund under this Article shall be deemed to relate to all currencies of a member referred to in (a) above unless the Fund declares otherwise.
 
-<a id="LMS1475923"></a>
+<a id="DLM326555"></a>
 
-#### SECTION 1 EXPRESSION OF PAR VALUES
+#### ARTICLE V OPERATIONS AND TRANSACTIONS OF THE FUND
 
-- (a) The par value of the currency of each member shall be expressed in terms of gold as a common denominator or in terms of the United States dollar of the weight and fineness in effect on 1 July 1944.
-- (b) All computations relating to currencies of members for the purpose of applying the provisions of this Agreement shall be on the basis of their par values.
+**SECTION 1 AGENCIES DEALING WITH THE FUND**
 
-<a id="LMS1475924"></a>
+Each member shall deal with the Fund only through its Treasury, central bank, stabilisation fund, or other similar fiscal agency, and the Fund shall deal only with or through the same agencies.
 
-#### SECTION 2 GOLD PURCHASES BASED ON PAR VALUES
+**SECTION 2 LIMITATION ON THE FUND'S OPERATIONS AND TRANSACTIONS**
 
-The Fund shall prescribe a margin above and below par value for transactions in gold by members, and no member shall buy gold at a price above par value plus the prescribed margin, or sell gold at a price below par value minus the prescribed margin.
+- (a) Except as otherwise provided in this Agreement, transactions on the account of the Fund shall be limited to transactions for the purpose of supplying a member, on the initiative of such member, with special drawing rights or the currencies of other members from the general resources of the Fund, which shall be held in the General Resources Account, in exchange for the currency of the member desiring to make the purchase.
+- (b) If requested, the Fund may decide to perform financial and technical services, including the administration of resources contributed by members, that are consistent with the purposes of the Fund. Operations involved in the performance of such financial services shall not be on the account of the Fund. Services under this subsection shall not impose any obligation on a member without its consent.
 
-<a id="LMS1475925"></a>
+**SECTION 3 CONDITIONS GOVERNING USE OF THE FUND'S GENERAL RESOURCES**
 
-#### SECTION 3 FOREIGN EXCHANGE DEALINGS BASED ON PARITY
+- (a) The Fund shall adopt policies on the use of its general resources, including policies on stand-by or similar arrangements, and may adopt special policies for special balance of payments problems, that will assist members to solve their balance of payments problems in a manner consistent with the provisions of this Agreement and that will establish adequate safeguards for the temporary use of the general resources of the Fund.
+- (b) A member shall be entitled to purchase the currencies of other members from the Fund in exchange for an equivalent amount of its own currency subject to the following conditions:
+  - (i) the member's use of the general resources of the Fund would be in accordance with the provisions of this Agreement and the Policies adopted under them:
+  - (ii) the member represents that it has a need to make the purchase because of its balance of payments or its reserve position or developments in its reserves:
+  - (iii) the proposed purchase would be a reserve tranche purchase, or would not cause the Fund's holdings of the purchasing member's currency to exceed 200 percent of its quota:
+  - (iv) the Fund has not previously declared under Section [5](#DLM326555) of this Article, Article VI, Section [1](#DLM326556), or Article XXVI, Section [2(a)](#DLM326577) that the member desiring to purchase is ineligible to use the general resources of the Fund.
+- (c) The Fund shall examine a request for a purchase to determine whether the proposed purchase would be consistent with the provisions of this Agreement and the policies adopted under them, provided that requests for reserve tranche purchases shall not be subject to challenge.
+- (d) The Fund shall adopt policies and procedures on the selection of currencies to be sold that take into account, in consultation with members, the balance of payments and reserve position of members and developments in the exchange markets, as well as the desirability of promoting over time balanced positions in the Fund, provided that if a member represents that it is proposing to purchase the currency of another member because the purchasing member wishes to obtain an equivalent amount of its own currency offered by the other member, it shall be entitled to purchase the currency of the other member unless the Fund has given notice under Article VII, Section [3](#DLM326557), that its holdings of the currency have become scarce.
+- (e)
+  - (i) Each member shall ensure that balances of its currency purchased from the Fund are balances of a freely usable currency or can be exchanged at the time of purchase for a freely usable currency of its choice at an exchange rate between the 2 currencies equivalent to the exchange rate between them on the basis of Article XIX, Section [7(a)](#DLM326570):
+  - (ii) Each member whose currency is purchased from the Fund or is obtained in exchange for currency purchased from the Fund shall collaborate with the Fund and other members to enable such balances of its currency to be exchanged, at the time of purchase, for the freely usable currencies of other members:
+  - (iii) An exchange under [(i)](#DLM326555) above of a currency that is not freely usable shall be made by the member whose currency is purchased unless that member and the purchasing member agree on another procedure:
+  - (iv) A member purchasing from the Fund the freely usable currency of another member and wishing to exchange it at the time of purchase for another freely usable currency shall make the exchange with the other member if requested by that member. The exchange shall be made for a freely usable currency selected by the other member at the rate of exchange referred to in (i) above.
+- (f) Under policies and procedures which it shall adopt, the Fund may agree to provide a participant making a purchase in accordance with this Section with special drawing rights instead of the currencies of other members.
 
-The maximum and the minimum rates for exchange transactions between the currencies of members taking place within their territories shall not differ from parity:
+**SECTION 4 WAIVER OF CONDITIONS**
 
-- (i) In the case of spot exchange transactions, by more than 1 per cent; and
-- (ii) In the case of other exchange transactions, by a margin which exceeds the margin for spot exchange transactions by more than the Fund considers reasonable.
+The Fund may in its discretion, and on terms which safeguard its interests, waive any of the conditions prescribed in Section [3(b)(iii)](#DLM326555) and [(iv)](#DLM326555) of this Article, especially in the case of members with a record of avoiding large or continuous use of the Fund's general resources. In making a waiver it shall take into consideration periodic or exceptional requirements of the member requesting the waiver. The Fund shall also take into consideration a member's willingness to pledge as collateral security acceptable assets having a value sufficient in the opinion of the Fund to protect its interests and may require as a condition of waiver the pledge of such collateral security.
 
-<a id="LMS1475926"></a>
+**SECTION 5 INELIGIBILITY TO USE THE FUND'S GENERAL RESOURCES**
 
-#### SECTION 4 OBLIGATIONS REGARDING EXCHANGE STABILITY
+Whenever the Fund is of the opinion that any member is using the general resources of the Fund in a manner contrary to the purposes of the Fund, it shall present to the member a report setting forth the views of the Fund and prescribing a suitable time for reply. After presenting such a report to a member, the Fund may limit the use of its general resources by the member. If no reply to the report is received from the member within the prescribed time, or if the reply received is unsatisfactory, the Fund may continue to limit the member's use of the general resources of the Fund or may, after giving reasonable notice to the member, declare it ineligible to use the general resources of the Fund.
 
-- (a) Each member undertakes to collaborate with the Fund to promote exchange stability, to maintain orderly exchange arrangements with other members, and to avoid competitive exchange alterations.
-- (b) Each member undertakes, through appropriate measures consistent with this Agreement, to permit within its territories exchange transactions between its currency and the currencies of other members only within the limits prescribed under section 3 of this article. A member whose monetary authorities, for the settlement of international transactions, in fact freely buy and sell gold within the limits prescribed by the Fund under section 2 of this article shall be deemed to be fulfilling this undertaking.
+**SECTION 6 OTHER PURCHASES AND SALES OF SPECIAL DRAWING RIGHTS BY THE FUND**
 
-<a id="LMS1475927"></a>
+- (a) The Fund may accept special drawing rights offered by a participant in exchange for an equivalent amount of the currencies of other members.
+- (b) The Fund may provide a participant, at its request, with special drawing rights for an equivalent amount of the currencies of other members. The Fund's holdings of a member's currency shall not be increased as a result of these transactions above the level at which the holdings would be subject to charges under Section [8(b)(ii)](#DLM326555) of this Article.
+- (c) The currencies provided or accepted by the Fund under this Section shall be selected in accordance with policies that take into account the principles of Section [3(d)](#DLM326555) or [7(i)](#DLM326555) of this Article. The Fund may enter into transactions under this Section only if a member whose currency is provided or accepted by the Fund concurs in that use of its currency.
 
-#### SECTION 5 CHANGES IN PAR VALUES
+**SECTION 7 REPURCHASE BY A MEMBER OF ITS CURRENCY HELD BY THE FUND**
 
-- (a) A member shall not propose a change in the par value of its currency except to correct a fundamental disequilibrium.
-- (b) A change in the par value of a member’s currency may be made only on the proposal of the member and only after consultation with the Fund.
-- (c) When a change is proposed, the Fund shall first take into account the changes, if any, which have already taken place in the initial par value of the member’s currency as determined under Article XX, section 4. If the proposed change, together with all previous changes, whether increases or decreases:
-  - (i) Does not exceed 10 per cent of the initial par value, the Fund shall raise no objection:
-  - (ii) Does not exceed a further 10 per cent of the initial par value, the Fund may either concur or object, but shall declare its attitude within 72 hours, if the member so requests:
-  - (iii) Is not within (i) or (ii) above, the Fund may either concur or object, but shall be entitled to a longer period in which to declare its attitude.
-- (d) Uniform changes in par values made under section 7 of this article shall not be taken into account in determining whether a proposed change falls within (i), (ii), or (iii) of (c) above.
-- (e) A member may change the par value of its currency without the concurrence of the Fund if the change does not affect the international transactions of members of the Fund.
-- (f) The Fund shall concur in a proposed change which is within the terms of (c)(ii) or (c)(iii) above if it is satisfied that the change is necessary to correct a fundamental disequilibrium. In particular, provided it is so satisfied, it shall not object to a proposed change because of the domestic, social, or political policies of the member proposing the change.
+- (a) A member shall be entitled to repurchase at any time the Fund's holdings of its currency that are subject to charges under Section [8(b)](#DLM326555) of this Article.
+- (b) A member that has made a purchase under Section [3](#DLM326555) of this Article will be expected normally, as its balance of payments and reserve position improves, to repurchase the Fund's holdings of its currency that result from the purchase and are subject to charges under Section [8(b)](#DLM326555) of this Article. A member shall repurchase these holdings if, in accordance with policies on repurchase that the Fund shall adopt and after consultation with the member, the Fund represents to the member that it should repurchase because of an improvement in its balance of payments and reserve position.
+- (c) A member that has made a purchase under Section [3](#DLM326555) of this Article shall repurchase the Fund's holdings of its currency that result from the purchase and are subject to charges under Section [8(b)](#DLM326555) of this Article not later than 5 years after the date on which the purchase was made. The Fund may prescribe that repurchase shall be made by a member in instalments during the period beginning 3 years and ending 5 years after the date of a purchase. The Fund, by an 85 percent majority of the total voting power, may change the periods for repurchase under this subsection, and any period so adopted shall apply to all members.
+- (d) The Fund, by an 85 percent majority of the total voting power, may adopt periods other than those that apply in accordance with (c) above, which shall be the same for all members, for the repurchase of holdings of currency acquired by the Fund pursuant to a special policy on the use of its general resources.
+- (e) A member shall repurchase, in accordance with policies that the Fund shall adopt by a 70 percent majority of the total voting power, the Fund's holdings of its currency that are not acquired as a result of purchases and are subject to charges under Section [8(b)(ii)](#DLM326555) of this Article.
+- (f) A decision prescribing that under a policy on the use of the general resources of the Fund the period for repurchase under (c) or (d) above shall be shorter than the one in effect under the policy shall apply only to holdings acquired by the Fund subsequent to the effective date of the decision.
+- (g) The Fund, on the request of a member, may postpone the date of discharge of a repurchase obligation, but not beyond the maximum period under (c) or (d) above or under policies adopted by the Fund under (e) above, unless the Fund determines, by a 70 percent majority of the total voting power, that a longer period for repurchase which is consistent with the temporary use of the general resources of the Fund is justified because discharge on the due date would result in exceptional hardship for the member.
+- (h) The Fund's policies under Section [3(d)](#DLM326555) of this Article may be supplemented by policies under which the Fund may decide after consultation with a member to sell under Section [3(b)](#DLM326555) of this Article its holdings of the member's currency that have not been repurchased in accordance with this Section 7, without prejudice to any action that the Fund may be authorised to take under any other provision of this Agreement.
+- (i) All repurchases under this Section shall be made with special drawing rights or with the currencies of other members specified by the Fund. The Fund shall adopt policies and procedures with regard to the currencies to be used by members in making repurchases that take into account the principles in Section [3(d)](#DLM326555) of this Article. The Fund's holdings of a member's currency that is used in repurchase shall not be increased by the repurchase above the level at which they would be subject to charges under Section [8(b)(ii)](#DLM326555) of this Article.
+- (j)
+  - (i) If a member's currency specified by the Fund under (i) above is not a freely usable currency, the member shall ensure that the repurchasing member can obtain it at the time of the repurchase in exchange for a freely usable currency selected by the member whose currency has been specified. An exchange of currency under this provision shall take place at an exchange rate between the 2 currencies equivalent to the exchange rate between them on the basis of Article XIX, Section [7(a)](#DLM326570):
+  - (ii) Each member whose currency is specified by the Fund for repurchase shall collaborate with the Fund and other members to enable repurchasing members, at the time of the repurchase, to obtain the specified currency in exchange for the freely usable currencies of other members:
+  - (iii) An exchange under [(j)(i)](#DLM326555) above shall be made with the member whose currency is specified unless that member and the repurchasing member agree on another procedure:
+  - (iv) If a repurchasing member wishes to obtain, at the time of the repurchase, the freely usable currency of another member specified by the Fund under (i) above, it shall, if requested by the other member, obtain the currency from the other member in exchange for a freely usable currency at the rate of exchange referred to in (j)(i) above. The Fund may adopt regulations on the freely usable currency to be provided in an exchange.
 
-<a id="LMS1475928"></a>
+**SECTION 8 CHARGES**
 
-#### SECTION 6 EFFECT OF UNAUTHORISED CHANGES
+- (a)
+  - (i) The Fund shall levy a service charge on the purchase by a member of special drawing rights or the currency of another member held in the General Resources Account in exchange for its own currency, provided that the Fund may levy a lower service charge on reserve tranche purchases than on other purchases. The service charge on reserve tranche purchases shall not exceed one-half of one percent.
+  - (ii) The Fund may levy a charge for stand-by or similar arrangements. The Fund may decide that the charge for an arrangement shall be offset against the service charge levied under (i) above on purchases under the arrangement.
+- (b) The Fund shall levy charges on its average daily balances of a member's currency held in the General Resources Account to the extent that they:
+  - (i) have been acquired under a policy that has been the subject of an exclusion under Article [XXX(c)](#DLM326582), or
+  - (ii) exceed the amount of the member's quota after excluding any balances referred to in (i) above.
 
-If a member changes the par value of its currency despite the objection of the Fund, in cases where the Fund is entitled to object, the member shall be ineligible to use the resources of the Fund unless the Fund otherwise determines; and if, after the expiration of a reasonable period, the difference between the member and the Fund continues, the matter shall be subject to the provisions of Article XV, section 2(b).
+  The rates of charge normally shall rise at intervals during the period in which balances are held.
 
-<a id="LMS1475929"></a>
+- (c) If a member fails to make a repurchase required under Section [7](#DLM326555) of this Article, the Fund, after consultation with the member on the reduction of the Fund's holdings of its currency, may impose such charges as the Fund deems appropriate on its holdings of the member's currency that should have been repurchased.
+- (d) A 70 percent majority of the total voting power shall be required for the determination of the rates of charge under (a) and (b) above, which shall be uniform for all members, and under (c) above.
+- (e) A member shall pay all charges in special drawing rights, provided that in exceptional circumstances the Fund may permit a member to pay charges in the currencies of other members specified by the Fund, after consultation with them, or in its own currency. The Fund's holdings of a member's currency shall not be increased as a result of payments by other members under this provision above the level at which they would be subject to charges under (b)(ii) above.
 
-#### SECTION 7 UNIFORM CHANGES IN PAR VALUES
+**SECTION 9 REMUNERATION**
 
-Notwithstanding the provisions of section 5(b) of this article, the Fund by a majority of the total voting power may make uniform proportionate changes in the par values of the currencies of all members, provided each such change is approved by every member which has 10 per cent or more of the total of the quotas. The par value of a member’s currency shall, however, not be changed under this provision if, within 72 hours of the Fund’s action, the member informs the Fund that it does not wish the par value of its currency to be changed by such action.
+- (a) The Fund shall pay remuneration on the amount by which the percentage of quota prescribed under (b) or (c) below exceeds the Fund's average daily balances of a member's currency held in the General Resources Account other than balances acquired under a policy that has been the subject of an exclusion under Article [XXX(c)](#DLM326582). The rate of remuneration, which shall be determined by the Fund by a 70 percent majority of the total voting power, shall be the same for all members and shall be not more than, nor less than four-fifths of, the rate of interest under Article XX, Section [3](#DLM326555). In establishing the rate of remuneration, the Fund shall take into account the rates of charge under Article V, Section [8(b)](#DLM326555).
+- (b) The percentage of quota applying for the purposes of (a) above shall be:
+  - (i) for each member that became a member before the second amendment of this Agreement, a percentage of quota corresponding to 75 percent of its quota on the date of the second amendment of this Agreement, and for each member that became a member after the date of the second amendment of this Agreement, a percentage of quota calculated by dividing the total of the amounts corresponding to the percentages of quota that apply to the other members on the date on which the member became a member by the total of the quotas of the other members on the same date; plus
+  - (ii) the amounts it has paid to the Fund in currency or special drawing rights under Article III, Section [3(a)](#DLM326553) since the date applicable under (b)(i) above; and minus
+  - (iii) the amounts it has received from the Fund in currency or special drawing rights under Article III, Section [3(c)](#DLM326553) since the date applicable under (b)(i) above.
+- (c) The Fund, by a 70 percent majority of the total voting power, may raise the latest percentage of quota applying for the purposes of (a) above to each member to:
+  - (i) a percentage, not in excess of 100 percent, that shall be determined for each member on the basis of the same criteria for all members, or
+  - (ii) one hundred percent for all members.
+- (d) Remuneration shall be paid in special drawing rights, provided that either the Fund or the member may decide that the payment to the member shall be made in its own currency.
 
-<a id="LMS1475930"></a>
+**SECTION 10 COMPUTATIONS**
 
-#### SECTION 8 MAINTENANCE OF GOLD VALUE OF THE FUND’S ASSETS
+- (a) The value of the Fund's assets held in the accounts of the General Department shall be expressed in terms of the special drawing right.
+- (b) All computations relating to currencies of members for the purpose of applying the provisions of this Agreement, except Article [IV](#DLM326554) and Schedule [C](#DLM326594), shall be at the rates at which the Fund accounts for these currencies in accordance with Section [11](#DLM326555) of this Article.
+- (c) Computations for the determination of amounts of currency in relation to quota for the purpose of applying the provisions of this Agreement shall not include currency held in the Special Disbursement Account or in the Investment Account.
 
-- (a) The gold value of the Fund’s assets shall be maintained notwithstanding changes in the par or foreign exchange value of the currency of any member.
-- (b) Whenever (i) the par value of a member’s currency is reduced, or (ii) the foreign exchange value of a member’s currency has, in the opinion of the Fund, depreciated to a significant extent within that member’s territories, the member shall pay to the Fund within a reasonable time an amount of its own currency equal to the reduction in the gold value of its currency held by the Fund.
-- (c) Whenever the par value of a member’s currency is increased, the Fund shall return to such member within a reasonable time an amount in its currency equal to the increase in the gold value of its currency held by the Fund.
-- (d) The provisions of this section shall apply to a uniform proportionate change in the par values of the currencies of all members, unless at the time when such a change is proposed the Fund decides otherwise.
+**SECTION 11 MAINTENANCE OF VALUE**
 
-<a id="LMS1475931"></a>
+- (a) The value of the currencies of members held in the General Resources Account shall be maintained in terms of the special drawing right in accordance with exchange rates under Article XIX, Section [7(a)](#DLM326570).
+- (b) An adjustment in the Fund's holdings of a member's currency pursuant to this Section shall be made on the occasion of the use of that currency in an operation or transaction between the Fund and another member and at such other times as the Fund may decide or the member may request. Payments to or by the Fund in respect of an adjustment shall be made within a reasonable time, as determined by the Fund, after the date of adjustment, and at any other time requested by the member.
 
-#### SECTION 9 SEPARATE CURRENCIES WITHIN A MEMBER’S TERRITORIES
+**SECTION 12 OTHER OPERATIONS AND TRANSACTIONS**
 
-A member proposing a change in the par value of its currency shall be deemed, unless it declares otherwise, to be proposing a corresponding change in the par value of the separate currencies of all territories in respect of which it has accepted this Agreement under Article XX, section 2(g). It shall, however, be open to a member to declare that its proposal relates either to the metropolitan currency alone, or only to one or more specified separate currencies, or to the metropolitan currency and one or more specified separate currencies.
+- (a) The Fund shall be guided in all its policies and decisions under this Section by the objectives set forth in Article VIII, Section [7](#DLM326558) and by the objective of avoiding the management of the price, or the establishment of a fixed price, in the gold market.
+- (b) Decisions of the Fund to engage in operations or transactions under (c), (d), and (e) below shall be made by an 85 percent majority of the total voting power.
+- (c) The Fund may sell gold for the currency of any member after consulting the member for whose currency the gold is sold, provided that the Fund's holdings of a member's currency held in the General Resources Account shall not be increased by the sale above the level at which they would be subject to charges under Section [8(b)(ii)](#DLM326555) of this Article without the concurrence of the member, and provided that, at the request of the member, the Fund at the time of sale shall exchange for the currency of another member such part of the currency received as would prevent such an increase. The exchange of a currency for the currency of another member shall be made after consultation with that member, and shall not increase the Fund's holdings of that member's currency above the level at which they would be subject to charges under Section [8(b)(ii)](#DLM326555) of this Article.
 
-<a id="LMS1475941"></a>
+  The Fund shall adopt policies and procedures with regard to exchanges that take into account the principles applied under Section [7(i)](#DLM326555) of this Article. Sales under this provision to a member shall be at a price agreed for each transaction on the basis of prices in the market.
 
-### ARTICLE V TRANSACTIONS WITH THE FUND
+- (d) The Fund may accept payments from a member in gold instead of special drawing rights or currency in any operations or transactions under this Agreement. Payments to the Fund under this provision shall be at a price agreed for each operation or transaction on the basis of prices in the market.
+- (e) The Fund may sell gold held by it on the date of the second amendment of this Agreement to those members that were members on August 31, 1975 and that agree to buy it, in proportion to their quotas on that date. If the Fund intends to sell gold under (c) above for the purpose of (f)(ii) below, it may sell to each developing member that agrees to buy it that portion of the gold which, if sold under (c) above, would have produced the excess that could have been distributed to it under (f)(iii) below. The gold that would be sold under this provision to a member that has been declared ineligible to use the general resources of the Fund under Section 5 of this Article shall be sold to it when the ineligibility ceases, unless the Fund decides to make the sale sooner. The sale of gold to a member under this subsection [(e)](#DLM326555) shall be made in exchange for its currency and at a price equivalent at the time of sale to one special drawing right per 0.888 671 gram of fine gold.
+- (f) Whenever under (c) above the Fund sells gold held by it on the date of the second amendment of this Agreement, an amount of the proceeds equivalent at the time of sale to one special drawing right per 0.888 671 gram of fine gold shall be placed in the General Resources Account and, except as the Fund may decide otherwise under (g) below, any excess shall be held in the Special Disbursement Account. The assets held in the Special Disbursement Account shall be held separately from the other accounts of the General Department, and may be used at any time:
+  - (i) to make transfers to the General Resources Account for immediate use in operations and transactions authorised by provisions of this Agreement other than this Section:
+  - (ii) for operations and transactions that are not authorised by other provisions of this Agreement but are consistent with the purposes of the Fund. Under this subsection [(f)(ii)](#DLM326555) balance of payments assistance may be made available on special terms to developing members in difficult circumstances, and for this purpose the Fund shall take into account the level of per capita income:
+  - (iii) for distribution to those developing members that were members on August 31, 1975, in proportion to their quotas on that date, of such part of the assets that the Fund decides to use for the purposes of (ii) above as corresponds to the proportion of the quotas of these members on the date of distribution to the total of the quotas of all members on the same date, provided that the distribution under this provision to a member that has been declared ineligible to use the general resources of the Fund under Section [5](#DLM326558) of this Article shall be made when the ineligibility ceases, unless the Fund decides to make the distribution sooner.
 
-<a id="LMS1475933"></a>
+  Decisions to use assets pursuant to (i) above shall be taken by a 70 percent majority of the total voting power, and decisions pursuant to (ii) and (iii) above shall be taken by an 85 percent majority of the total voting power.
 
-#### SECTION 1 AGENCIES DEALING WITH THE FUND
+- (g) The Fund may decide, by an 85 percent majority of the total voting power, to transfer a part of the excess referred to in (f) above to the Investment Account for use pursuant to the provisions of Article XII, Section [6(f)](#DLM326562).
+- (h) Pending uses specified under (f) above, the Fund may invest a member's currency held in the Special Disbursement Account in marketable obligations of that member or in marketable obligations of international financial organisations. The income of investment and interest received under (f)(ii) above shall be placed in the Special Disbursement Account. No investment shall be made without the concurrence of the member whose currency is used to make the investment. The Fund shall invest only in obligations denominated in special drawing rights or in the currency used for investment.
+- (i) The General Resources Account shall be reimbursed from time to time in respect of the expenses of administration of the Special Disbursement Account paid from the General Resources Account by transfers from the Special Disbursement Account on the basis of a reasonable estimate of such expenses.
+- (j) The Special Disbursement Account shall be terminated in the event of the liquidation of the Fund and may be terminated prior to liquidation of the Fund by a 70 percent majority of the total voting power. Upon termination of the account because of the liquidation of the Fund, any assets in this account shall be distributed in accordance with the provisions of Schedule K. Upon termination prior to liquidation of the Fund, any assets in this account shall be transferred to the General Resources Account for immediate use in operations and transactions. The Fund, by a 70 percent majority of the total voting power, shall adopt rules and regulations for the administration of the Special Disbursement Account.
 
-Each member shall deal with the Fund only through its Treasury, central bank, stabilisation fund or other similar fiscal agency and the Fund shall deal only with or through the same agencies.
+<a id="DLM326556"></a>
 
-<a id="LMS1475934"></a>
+#### ARTICLE VI CAPITAL TRANSFERS
 
-#### SECTION 2 LIMITATION ON THE FUND’S OPERATIONS
+**SECTION 1 USE OF THE FUND'S GENERAL RESOURCES FOR CAPITAL TRANSFERS**
 
-Except as otherwise provided in this Agreement, operations on the account of the Fund shall be limited to transactions for the purpose of supplying a member, on the initiative of such member, with the currency of another member in exchange for gold or for the currency of the member desiring to make the purchase.
+- (a) A member may not use the Fund's general resources to meet a large or sustained outflow of capital except as provided in Section [2](#DLM326556) of this Article, and the Fund may request a member to exercise controls to prevent such use of the general resources of the Fund. If, after receiving such a request, a member fails to exercise appropriate controls, the Fund may declare the member ineligible to use the general resources of the Fund.
+- (b) Nothing in this Section shall be deemed:
+  - (i) to prevent the use of the general resources of the Fund for capital transactions of reasonable amount required for the expansion of exports or in the ordinary course of trade, banking, or other business; or
+  - (ii) to affect capital movements which are met out of a member's own resources, but members undertake that such capital movements will be in accordance with the purposes of the Fund.
 
-<a id="LMS1475935"></a>
+**SECTION 2 SPECIAL PROVISIONS FOR CAPITAL TRANSFERS**
 
-#### SECTION 3 CONDITIONS GOVERNING USE OF THE FUND’S RESOURCES
+A member shall be entitled to make reserve tranche purchases to meet capital transfers.
 
-- (a) A member shall be entitled to buy the currency of another member from the Fund in exchange for its own currency subject to the following conditions:
-  - (i) The member desiring to purchase the currency represents that it is presently needed for making, in that currency, payments which are consistent with the provisions of this Agreement:
-  - (ii) The Fund has not given notice under Article VII, section 3, that its holdings of the currency desired have become scarce:
-  - (iii) The proposed purchase would not cause the Fund’s holdings of the purchasing member’s currency to increase by more than 25 per cent of its quota during the period of 12 months ending on the date of the purchase nor to exceed 200 per cent of its quota, but the 25 per cent limitation shall apply only to the extent that the Fund’s holdings of the member’s currency have been brought above 75 per cent of its quota if they had been below that amount:
-  - (iv) The Fund has not previously declared under section 5 of this article, Article IV, section 6, Article VI, section 1, or Article XV, section 2(a), that the member desiring to purchase is ineligible to use the resources of the Fund.
-- (b) A member shall not be entitled without the permission of the Fund to use the Fund’s resources to acquire currency to hold against forward exchange transactions.
+**SECTION 3 CONTROLS OF CAPITAL TRANSFERS**
 
-<a id="LMS1475936"></a>
+Members may exercise such controls as are necessary to regulate international capital movements, but no member may exercise these controls in a manner which will restrict payments for current transactions or which will unduly delay transfers of funds in settlement of commitments, except as provided in Article VII, Section [3(b)](#DLM326557) and in Article XIV, Section [2](#DLM326565).
 
-#### SECTION 4 WAIVER OF CONDITIONS
+<a id="DLM326557"></a>
 
-The Fund may, in its discretion, and on terms which safeguard its interests, waive any of the conditions prescribed in section 3(a) of this article, especially in the case of members with a record of avoiding large or continuous use of the Fund’s resources. In making a waiver it shall take into consideration periodic or exceptional requirements of the member requesting the waiver. The Fund shall also take into consideration a member’s willingness to pledge as collateral security gold, silver, securities, or other acceptable assets having a value sufficient in the opinion of the Fund to protect its interests and may require as a condition of waiver the pledge of such collateral security.
+#### ARTICLE VII REPLENISHMENT AND SCARCE CURRENCIES
 
-<a id="LMS1475937"></a>
+**SECTION 1 MEASURES TO REPLENISH THE FUND'S HOLDINGS OF CURRENCIES**
 
-#### SECTION 5 INELIGIBILITY TO USE THE FUND’S RESOURCES
+The Fund may, if it deems such action appropriate to replenish its holdings of any member's currency in the General Resources Account needed in connection with its transactions, take either or both of the following steps:
 
-Whenever the Fund is of the opinion that any member is using the resources of the Fund in a manner contrary to the purposes of the Fund, it shall present to the member a report setting forth the views of the Fund and prescribing a suitable time for reply. After presenting such a report to a member, the Fund may limit the use of its resources by the member. If no reply to the report is received from the member within the prescribed time, or if the reply received is unsatisfactory, the Fund may continue to limit the member’s use of the Fund’s resources or may, after giving reasonable notice to the member, declare it ineligible to use the resources of the Fund.
+- (i) propose to the member that, on terms and conditions agreed between the Fund and the member, the latter lend its currency to the Fund or that, with the concurrence of the member, the Fund borrow such currency from some other source either within or outside the territories of the member, but no member shall be under any obligation to make such loans to the Fund or to concur in the borrowing of its currency by the Fund from any other source:
+- (ii) require the member, if it is a participant, to sell its currency to the Fund for special drawing rights held in the General Resources Account, subject to Article XIX, Section [4](#DLM326570). In replenishing with special drawing rights, the Fund shall pay due regard to the principles of designation under Article XIX, Section [5](#DLM326570).
 
-<a id="LMS1475938"></a>
-
-#### SECTION 6 PURCHASES OF CURRENCIES FROM THE FUND FOR GOLD
-
-- (a) Any member desiring to obtain, directly or indirectly, the currency of another member for gold shall, provided that it can do so with equal advantage, acquire it by the sale of gold to the Fund.
-- (b) Nothing in this section shall be deemed to preclude any member from selling in any market gold newly produced from mines located within its territories.
-
-<a id="LMS1475939"></a>
-
-#### SECTION 7 REPURCHASE BY A MEMBER OF ITS CURRENCY HELD BY THE FUND
-
-- (a) A member may repurchase from the Fund and the Fund shall sell for gold any part of the Fund’s holdings of its currency in excess of its quota.
-- (b) At the end of each financial year of the Fund a member shall repurchase from the Fund with gold or convertible currencies, as determined in accordance with Schedule B, part of the Fund’s holdings of its currency under the following conditions:
-  - (i) Each member shall use in repurchases of its own currency from the Fund an amount of its monetary reserves equal in value to one-half of any increase that has occurred during the year in the Fund’s holdings of its currency, plus one-half of any increase, or minus one-half of any decrease, that has occurred during the year in the member’s monetary reserves. This rule shall not apply when a member’s monetary reserves have decreased during the year by more than the Fund’s holdings of its currency have increased:
-  - (ii) If after the repurchase described in (i) above (if required) has been made, a member’s holdings of another member’s currency (or of gold acquired from that member) are found to have increased by reason of transactions in terms of that currency with other members or persons in their territories, the member whose holdings of such currency (or gold) have thus increased shall use the increase to repurchase its own currency from the Fund.
-- (c) None of the adjustments described in (b) above shall be carried to a point at which:
-  - (i) The member’s monetary reserves are below its quota; or
-  - (ii) The Fund’s holdings of its currency are below 75 per cent of its quota; or
-  - (iii) The Fund’s holdings of any currency required to be used are above 75 per cent of the quota of the member concerned.
-
-<a id="LMS1475940"></a>
-
-#### SECTION 8 CHARGES
-
-- (a) Any member buying the currency of another member from the Fund in exchange for its own currency shall pay a service charge uniform for all members of 3/4 per cent in addition to the parity price. The Fund in its discretion may increase this service charge to not more than 1 per cent or reduce it to not less than 1/2 per cent.
-- (b) The Fund may levy a reasonable handling charge on any member buying gold from the Fund or selling gold to the Fund.
-- (c) The Fund shall levy charges uniform for all members which shall be payable by any member on the average daily balances of its currency held by the Fund in excess of its quota. These charges shall be at the following rates:
-  - (i) *On Amounts Not More Than 25 Per Cent in Excess of the Quota—No* charge for the first three months; 1/2 per cent per annum for the next nine months; and thereafter an increase in the charge of per cent for each subsequent year:
-  - (ii) *On Amounts More Than 25 Per Cent and Not More Than 50 Per Cent in Excess of the Quota*—An additional 1/2 per cent for the first year; and an additional 1/2 per cent for each subsequent year:
-  - (iii) *On Each Additional Bracket of 25 Per Cent in Excess of the Quota—*An additional 1/2 per cent for the first year, and an additional 1/2 per cent for each subsequent year.
-- (d) Whenever the Fund’s holdings of a member’s currency are such that the charge applicable to any bracket for any period has reached the rate of 4 per cent per annum, the Fund and the member shall consider means by which the Fund’s holdings of the currency can be reduced. Thereafter, the charges shall rise in accordance with the provisions of (c) above until they reach 5 per cent and failing agreement, the Fund may then impose such charges as it deems appropriate.
-- (e) The rates referred to in (c) and (d) above may be changed by a three-fourths majority of the total voting power.
-- (f) All charges shall be paid in gold. If, however, the member’s monetary reserves are less than one-half of its quota, it shall pay in gold only that proportion of the charges due which such reserves bear to one-half of its quota, and shall pay the balance in its own currency.
-
-<a id="LMS1475945"></a>
-
-### ARTICLE VI CAPITAL TRANSFERS
-
-<a id="LMS1475942"></a>
-
-#### SECTION 1 USE OF THE FUND’S RESOURCES FOR CAPITAL TRANSFERS
-
-- (a) A member may not make net use of the Fund’s resources to meet a large or sustained outflow of capital, and the Fund may request a member to exercise controls to prevent such use of the resources of the Fund. If, after receiving such a request, a member fails to exercise appropriate controls, the Fund may declare the member ineligible to use the resources of the Fund.
-- (b) Nothing in this section shall be deemed:
-  - (i) To prevent the use of the resources of the Fund for capital transactions of reasonable amount required for the expansion of exports or in the ordinary course of trade, banking or other business; or
-  - (ii) To affect capital movements which are met out of a member’s own resources of gold and foreign exchange, but members undertake that such capital movements will be in accordance with the purposes of the Fund.
-
-<a id="LMS1475943"></a>
-
-#### SECTION 2 SPECIAL PROVISIONS FOR CAPITAL TRANSFERS
-
-If the Fund’s holdings of the currency of a member have remained below 75 per cent of its quota for an immediately preceding period of not less than six months, such member, if it has not been declared ineligible to use the resources of the Fund under section 1 of this article, Article IV, section 6, Article V, section 5, or Article XV, section 2(a), shall be entitled, notwithstanding the provisions of section 1(a) of this article, to buy the currency of another member from the Fund with its own currency for any purpose, including capital transfers. Purchases for capital transfers under this section shall not, however, be permitted if they have the effect of raising the Fund’s holdings of the currency of the member desiring to purchase above 75 per cent of its quota, or of reducing the Fund’s holdings of the currency desired below 75 per cent of the quota of the member whose currency is desired.
-
-<a id="LMS1475944"></a>
-
-#### SECTION 3 CONTROLS OF CAPITAL TRANSFERS
-
-Members may exercise such controls as are necessary to regulate international capital movements, but no member may exercise these controls in a manner which will restrict payments for current transactions or which will unduly delay transfers of funds in settlement of commitments, except as provided in Article VII, section 3(b), and in Article XIV, section 2.
-
-<a id="LMS1475951"></a>
-
-### ARTICLE VII SCARCE CURRENCIES
-
-<a id="LMS1475946"></a>
-
-#### SECTION 1 GENERAL SCARCITY OF CURRENCY
+**SECTION 2 GENERAL SCARCITY OF CURRENCY**
 
 If the Fund finds that a general scarcity of a particular currency is developing, the Fund may so inform members and may issue a report setting forth the causes of the scarcity and containing recommendations designed to bring it to an end. A representative of the member whose currency is involved shall participate in the preparation of the report.
 
-<a id="LMS1475947"></a>
+**SECTION 3 SCARCITY OF THE FUND'S HOLDINGS**
 
-#### SECTION 2 MEASURES TO REPLENISH THE FUND’S HOLDINGS OF SCARCE CURRENCIES
-
-The Fund may, if it deems such action appropriate to replenish its holdings of any member’s currency, take either or both of the following steps:
-
-- (i) Propose to the member that, on terms and conditions agreed between the Fund and the member, the latter lend its currency to the Fund or that, with the approval of the member, the Fund borrow such currency from some other source either within or outside the territories of the member, but no member shall be under any obligation to make such loans to the Fund or to approve the borrowing of its currency by the Fund from any other source:
-- (ii) Require the member to sell its currency to the Fund for gold.
-
-<a id="LMS1475948"></a>
-
-#### SECTION 3 SCARCITY OF THE FUND’S HOLDINGS
-
-- (a) If it becomes evident to the Fund that the demand for a member’s currency seriously threatens the Fund’s ability to supply that currency, the Fund, whether or not it has issued a report under section 1 of this article, shall formally declare such currency scarce and shall thenceforth apportion its existing and accruing supply of the scarce currency with due regard to the relative needs of members, the general international economic situation, and any other pertinent considerations. The Fund shall also issue a report concerning its action.
-- (b) A formal declaration under (a) above shall operate as an authorisation to any member, after consultation with the Fund, temporarily to impose limitations on the freedom of exchange operations in the scarce currency. Subject to the provisions of Article IV, sections 3 and 4, the member shall have complete jurisdiction in determining the nature of such limitations, but they shall be no more restrictive than is necessary to limit the demand for the scarce currency to the supply held by, or accruing to, the member in question; and they shall be relaxed and removed as rapidly as conditions permit.
+- (a) If it becomes evident to the Fund that the demand for a member's currency seriously threatens the Fund's ability to supply that currency, the Fund, whether or not it has issued a report under Section [2](#DLM326557) of this Article, shall formally declare such currency scarce and shall thenceforth apportion its existing and accruing supply of the scarce currency with due regard to the relative needs of members, the general international economic situation, and any other pertinent considerations. The Fund shall also issue a report concerning its action.
+- (b) A formal declaration under (a) above shall operate as an authorisation to any member, after consultation with the Fund, temporarily to impose limitations on the freedom of exchange operations in the scarce currency. Subject to the provisions of Article [IV](#DLM326554) and Schedule [C](#DLM326594), the member shall have complete jurisdiction in determining the nature of such limitations, but they shall be no more restrictive than is necessary to limit the demand for the scarce currency to the supply held by, or accruing to, the member in question, and they shall be relaxed and removed as rapidly as conditions permit.
 - (c) The authorisation under (b) above shall expire whenever the Fund formally declares the currency in question to be no longer scarce.
 
-<a id="LMS1475949"></a>
+**SECTION 4 ADMINISTRATION OF RESTRICTIONS**
 
-#### SECTION 4 ADMINISTRATION OF RESTRICTIONS
+Any member imposing restrictions in respect of the currency of any other member pursuant to the provisions of Section [3(b)](#DLM326557) of this Article shall give sympathetic consideration to any representations by the other member regarding the administration of such restrictions.
 
-Any member imposing restrictions in respect of the currency of any other member pursuant to the provisions of section 3(b) of this article shall give sympathetic consideration to any representations by the other member regarding the administration of such restrictions.
+**SECTION 5 EFFECT OF OTHER INTERNATIONAL AGREEMENTS ON RESTRICTIONS**
 
-<a id="LMS1475950"></a>
+Members agree not to invoke the obligations of any engagements entered into with other members prior to this Agreement in such a manner as will prevent the operation of the provisions of this Article.
 
-#### SECTION 5 EFFECT OF OTHER INTERNATIONAL AGREEMENTS ON RESTRICTIONS
+<a id="DLM326558"></a>
 
-Members agree not to invoke the obligations of any engagements entered into with other members prior to this Agreement in such a manner as will prevent the operation of the provisions of this article.
+#### ARTICLE VIII GENERAL OBLIGATIONS OF MEMBERS
 
-<a id="LMS1475958"></a>
+**SECTION 1 INTRODUCTION**
 
-### ARTICLE VIII GENERAL OBLIGATIONS OF MEMBERS
+In addition to the obligations assumed under other articles of this Agreement, each member undertakes the obligations set out in this Article.
 
-<a id="LMS1475952"></a>
+**SECTION 2 AVOIDANCE OF RESTRICTIONS ON CURRENT PAYMENTS**
 
-#### SECTION 1 INTRODUCTION
+- (a) Subject to the provisions of Article VII, Section [3(b)](#DLM326556) and Article XIV, Section [2](#DLM326565), no member shall, without the approval of the Fund, impose restrictions on the making of payments and transfers for current international transactions.
+- (b) Exchange contracts which involve the currency of any member and which are contrary to the exchange control regulations of that member maintained or imposed consistently with this Agreement shall be unenforceable in the territories of any member. In addition, members may, by mutual accord, co-operate in measures for the purpose of making the exchange control regulations of either member more effective, provided that such measures and regulations are consistent with this Agreement.
 
-In addition to the obligations assumed under other articles of this Agreement, each member undertakes the obligations set out in this article.
+**SECTION 3 AVOIDANCE OF DISCRIMINATORY CURRENCY PRACTICES**
 
-<a id="LMS1475953"></a>
+No member shall engage in, or permit any of its fiscal agencies referred to in Article V, Section [1](#DLM326555) to engage in, any discriminatory currency arrangements or multiple currency practices, whether within or outside margins under Article [IV](#DLM326554) or prescribed by or under Schedule [C](#DLM326594), except as authorised under this Agreement or approved by the Fund. If such arrangements and practices are engaged in at the date when this Agreement enters into force, the member concerned shall consult with the Fund as to their progressive removal unless they are maintained or imposed under Article XIV, Section [2](#DLM326565), in which case the provisions of Section [3](#DLM326565) of that Article shall apply.
 
-#### SECTION 2 AVOIDANCE OF RESTRICTIONS ON CURRENT PAYMENTS
-
-- (a) Subject to the provisions of Article VII, section 3(b), and Article XIV, section 2, no member shall, without the approval of the Fund, impose restrictions on the making of payments and transfers for current international transactions.
-- (b) Exchange contracts which involve the currency of any member and which are contrary to the exchange control regulations of that member maintained or imposed consistently with this Agreement shall be unenforceable in the territories of any member. In addition, members may, by mutual accord, cooperate in measures for the purpose of making the exchange control regulations of either member more effective, provided that such measures and regulations are consistent with this Agreement.
-
-<a id="LMS1475954"></a>
-
-#### SECTION 3 AVOIDANCE OF DISCRIMINATORY CURRENCY PRACTICES
-
-No member shall engage in, or permit any of its fiscal agencies referred to in Article V, section 1, to engage in, any discriminatory currency arrangements or multiple currency practices except as authorised under this Agreement or approved by the Fund. If such arrangements and practices are engaged in at the date when this Agreement enters into force the member concerned shall consult with the Fund as to their progressive removal unless they are maintained or imposed under Article XIV, section 2, in which case the provisions of section 4 of that article shall apply.
-
-<a id="LMS1475955"></a>
-
-#### SECTION 4 CONVERTIBILITY OF FOREIGN-HELD BALANCES
+**SECTION 4 CONVERTIBILITY OF FOREIGN-HELD BALANCES**
 
 - (a) Each member shall buy balances of its currency held by another member if the latter, in requesting the purchase, represents:
-  - (i) That the balances to be bought have been recently acquired as a result of current transactions; or
-  - (ii) That their conversion is needed for making payments for current transactions.
+  - (i) that the balances to be bought have been recently acquired as a result of current transactions; or
+  - (ii) that their conversion is needed for making payments for current transactions.
 
-  The buying member shall have the option to pay either in the currency of the member making the request or in gold.
+  The buying member shall have the option to pay either in special drawing rights, subject to Article XIX, Section [4](#DLM326570), or in the currency of the member making the request.
 
-- (b) The obligation in (a) above shall not apply:
-  - (i) When the convertibility of the balances has been restricted consistently with section 2 of this article, or Article VI, section 3; or
-  - (ii) When the balances have accumulated as a result of transactions effected before the removal by a member of restrictions maintained or imposed under Article XIV, section 2; or
-  - (iii) When the balances have been acquired contrary to the exchange regulations of the member which is asked to buy them; or
-  - (iv) When the currency of the member requesting the purchase has been declared scarce under Article VII, section 3(a); or
-  - (v) When the member requested to make the purchase is for any reason not entitled to buy currencies of other members from the Fund for its own currency.
+- (b) The obligation in [(a)](#DLM326558) above shall not apply when:
+  - (i) the convertibility of the balances has been restricted consistently with Section [2](#DLM326558) of this Article or Article VI, Section [3](#DLM326556);
+  - (ii) the balances have accumulated as a result of transactions effected before the removal by a member of restrictions maintained or imposed under Article XIV, Section [2](#DLM326506);
+  - (iii) the balances have been acquired contrary to the exchange regulations of the member which is asked to buy them;
+  - (iv) the currency of the member requesting the purchase has been declared scarce under Article VII, Section [3(a)](#DLM326556); or
+  - (v) the member requested to make the purchase is for any reason not entitled to buy currencies of other members from the Fund for its own currency.
 
-<a id="LMS1475956"></a>
+**SECTION 5 FURNISHING OF INFORMATION**
 
-#### SECTION 5 FURNISHING OF INFORMATION
-
-- (a) The Fund may require members to furnish it with such information as it deems necessary for its operations, including, as the minimum necessary for the effective discharge of the Fund’s duties, national data on the following matters:
-  - (i) Official holdings at home and abroad of (1) gold, (2) foreign exchange:
-  - (ii) Holdings at home and abroad by banking and financial agencies, other than official agencies, of (1) gold, (2) foreign exchange:
-  - (iii) Production of gold:
-  - (iv) Gold exports and imports according to countries of destination and origin:
-  - (v) Total exports and imports of merchandise, in terms of local currency values, according to countries of destination and origin:
-  - (vi) International balance of payments, including (1) trade in goods and services, (2) gold transactions, (3) known capital transactions, and (4) other items:
-  - (vii) International investment position, i.e., investments within the territories of the member owned abroad and investments abroad owned by persons in its territories so far as it is possible to furnish this information:
-  - (viii) National income:
-  - (ix) Price indices, i.e., indices of commodity prices in wholesale and retail markets and of export and import prices:
-  - (x) Buying and selling rates for foreign currencies:
-  - (xi) Exchange control, i.e., a comprehensive statement of exchange controls in effect at the time of assuming membership in the Fund and details of subsequent changes as they occur:
-  - (xii) Where official clearing arrangements exist, details of amounts awaiting clearance in respect of commercial and financial transactions, and of the length of time during which such arrears have been outstanding.
-- (b) In requesting information the Fund shall take into consideration the varying ability of members to furnish the data requested. Members shall be under no obligation to furnish information in such detail that the affairs of individuals or corporations are disclosed. Members undertake, however, to furnish the desired information in as detailed and accurate a manner as is practicable, and, so far as possible, to avoid mere estimates.
+- (a) The fund may require members to furnish it with such information as it deems necessary for its activities, including, as the minimum necessary for the effective discharge of the Fund's duties, national data on the following matters:
+  - (i) official holdings at home and abroad of (1) gold, (2) foreign exchange;
+  - (ii) holdings at home and abroad by banking and financial agencies, other than official agencies, of (1) gold, (2) foreign exchange;
+  - (iii) production of gold;
+  - (iv) gold exports and imports according to countries of destination and origin;
+  - (v) total exports and imports of merchandise, in terms of local currency values, according to countries of destination and origin;
+  - (vi) international balance of payments, including (1) trade in goods and services, (2) gold transactions, (3) known capital transactions, and (4) other items;
+  - (vii) international investment position, ie, investments within the territories of the member owned abroad and investments abroad owned by persons in its territories so far as it is possible to furnish this information;
+  - (viii) national income;
+  - (ix) price indices, ie, indices of commodity prices in wholesale and retail markets and of export and import prices;
+  - (x) buying and selling rates for foreign currencies;
+  - (xi) exchange controls, ie, a comprehensive statement of exchange controls in effect at the time of assuming membership in the Fund and details of subsequent changes as they occur; and
+  - (xii) where official clearing arrangements exist, details of amounts awaiting clearance in respect of commercial and financial transactions, and of the length of time during which such arrears have been outstanding.
+- (b) In requesting information the Fund shall take into consideration the varying ability of members to furnish the data requested. Members shall be under no obligation to furnish information in such detail that the affairs of individuals or corporations are disclosed. Members undertake, however, to furnish the desired information in as detailed and accurate a manner as is practicable and, so far as possible, to avoid mere estimates.
 - (c) The Fund may arrange to obtain further information by agreement with members. It shall act as a centre for the collection and exchange of information on monetary and financial problems, thus facilitating the preparation of studies designed to assist members in developing policies which further the purposes of the Fund.
 
-<a id="LMS1475957"></a>
+**SECTION 6 CONSULTATION BETWEEN MEMBERS REGARDING EXISTING INTERNATIONAL AGREEMENTS**
 
-#### SECTION 6 CONSULTATION BETWEEN MEMBERS REGARDING EXISTING INTERNATIONAL AGREEMENTS
+Where under this Agreement a member is authorised in the special or temporary circumstances specified in the Agreement to maintain or establish restrictions on exchange transactions, and there are other engagements between members entered into prior to this Agreement which conflict with the application of such restrictions, the parties to such engagements shall consult with one another with a view to making such mutually acceptable adjustments as may be necessary. The provisions of this Article shall be without prejudice to the operation of Article VII, Section [5](#DLM326527).
 
-Where under this Agreement a member is authorised in the special or temporary circumstances specified in the Agreement to maintain or establish restrictions on exchange transactions, and there are other engagements between members entered into prior to this Agreement which conflict with the application of such restrictions, the parties to such engagements will consult with one another with a view to making such mutually acceptable adjustments as may be necessary. The provisions of this article shall be without prejudice to the operation of Article VII, section 5.
+**SECTION 7 OBLIGATION TO COLLABORATE REGARDING POLICIES ON RESERVE ASSETS**
 
-<a id="LMS1475969"></a>
+Each member undertakes to collaborate with the Fund and with other members in order to ensure that the policies of the member with respect to reserve assets shall be consistent with the objectives of promoting better international surveillance of international liquidity and making the special drawing right the principal reserve asset in the international monetary system.
 
-### ARTICLE IX STATUS, IMMUNITIES, AND PRIVILEGES
+<a id="DLM326559"></a>
 
-<a id="LMS1475959"></a>
+#### ARTICLE IX STATUS, IMMUNITIES, AND PRIVILEGES
 
-#### SECTION 1 PURPOSES OF ARTICLE
+**SECTION 1 PURPOSES OF ARTICLE**
 
-To enable the Fund to fulfil the functions with which it is entrusted, the status, immunities and privileges set forth in this article shall be accorded to the Fund in the territories of each member.
+To enable the Fund to fulfil the functions with which it is entrusted, the status, immunities, and privileges set forth in this Article shall be accorded to the Fund in the territories of each member.
 
-<a id="LMS1475960"></a>
+**SECTION 2 STATUS OF THE FUND**
 
-#### SECTION 2 STATUS OF THE FUND
+The Fund shall possess full juridical personality, and in particular, the capacity:
 
-The Fund shall possess full juridical personality, and, in particular, the capacity:
+- (i) to contract;
+- (ii) to acquire and dispose of immovable and movable property; and
+- (iii) to institute legal proceedings.
 
-- (i) To contract:
-- (ii) To acquire and dispose of immovable and movable property:
-- (iii) To institute legal proceedings.
-
-<a id="LMS1475961"></a>
-
-#### SECTION 3 IMMUNITY FROM JUDICIAL PROCESS
+**SECTION 3 IMMUNITY FROM JUDICIAL PROCESS**
 
 The Fund, its property and its assets, wherever located and by whomsoever held, shall enjoy immunity from every form of judicial process except to the extent that it expressly waives its immunity for the purpose of any proceedings or by the terms of any contract.
 
-<a id="LMS1475962"></a>
+**SECTION 4 IMMUNITY FROM OTHER ACTION**
 
-#### SECTION 4 IMMUNITY FROM OTHER ACTION
+Property and assets of the Fund, wherever located and by whomsoever held, shall be immune from search, requisition, confiscation, expropriation, or any other form of seizure by executive or legislative action.
 
-Property and assets of the Fund, wherever located and by whomsoever held, shall be immune from search, requisition, confiscation, expropriation or any other form of seizure by executive or legislative action.
-
-<a id="LMS1475963"></a>
-
-#### SECTION 5 IMMUNITY OF ARCHIVES
+**SECTION 5 IMMUNITY OF ARCHIVES**
 
 The archives of the Fund shall be inviolable.
 
-<a id="LMS1475964"></a>
+**SECTION 6 FREEDOM OF ASSETS FROM RESTRICTIONS**
 
-#### SECTION 6 FREEDOM OF ASSETS FROM RESTRICTIONS
+To the extent necessary to carry out the activities provided for in this Agreement, all property and assets of the Fund shall be free from restrictions, regulations, controls, and moratoria of any nature.
 
-To the extent necessary to carry out the operations provided for in this Agreement, all property and assets of the Fund shall be free from restrictions, regulations, controls and moratoria of any nature.
-
-<a id="LMS1475965"></a>
-
-#### SECTION 7 PRIVILEGE FOR COMMUNICATIONS
+**SECTION 7 PRIVILEGE FOR COMMUNICATIONS**
 
 The official communications of the Fund shall be accorded by members the same treatment as the official communications of other members.
 
-<a id="LMS1475966"></a>
+**SECTION 8 IMMUNITIES AND PRIVILEGES OF OFFICERS AND EMPLOYEES**
 
-#### SECTION 8 IMMUNITIES AND PRIVILEGES OF OFFICERS AND EMPLOYEES
+All Governors, Executive Directors, Alternates, members of committees, representatives appointed under Article XII, Section [3(j)](#DLM326523), advisors of any of the foregoing persons, officers, and employees of the Fund:
 
-All governors, executive directors, alternates, officers and employees of the Fund:
+- (i) shall be immune from legal process with respect to acts performed by them in their official capacity except when the Fund waives this immunity;
+- (ii) not being local nationals, shall be granted the same immunities from immigration restrictions, alien registration requirements, and national service obligations and the same facilities as regards exchange restrictions as are accorded by members to the representatives, officials, and employees of comparable rank of other members; and
+- (iii) shall be granted the same treatment in respect of travelling facilities as is accorded by members to representatives, officials, and employees of comparable rank of other members.
 
-- (i) Shall be immune from legal process with respect to acts performed by them in their official capacity, except when the Fund waives this immunity:
-- (ii) Not being local nationals, shall be granted the same immunities from immigration restrictions, alien registration requirements and national service obligations and the same facilities as regards exchange restrictions as are accorded by members to the representatives, officials, and employees of comparable rank of other members:
-- (iii) Shall be granted the same treatment in respect of travelling facilities as is accorded by members to representatives, officials and employees of comparable rank of other members.
+**SECTION 9 IMMUNITIES FROM TAXATION**
 
-<a id="LMS1475967"></a>
-
-#### SECTION 9 IMMUNITIES FROM TAXATION
-
-- (a) The Fund, its assets, property, income and its operations and transactions authorised by this Agreement shall be immune from all taxation and from all customs duties. The Fund shall also be immune from liability for the collection or payment of any tax or duty.
-- (b) No tax shall be levied on or in respect of salaries and emoluments paid by the Fund to executive directors, alternates, officers or employees of the Fund who are not local citizens, local subjects, or other local nationals.
+- (a) The Fund, its assets, property, income, and its operations and transactions authorised by this Agreement shall be immune from all taxation and from all customs duties. The Fund shall also be immune from liability for the collection or payment of any tax or duty.
+- (b) No tax shall be levied on or in respect of salaries and emoluments paid by the Fund to Executive Directors, Alternates, officers, or employees of the Fund who are not local citizens, local subjects, or other local nationals.
 - (c) No taxation of any kind shall be levied on any obligation or security issued by the Fund, including any dividend or interest thereon, by whomsoever held:
-  - (i) Which discriminates against such obligation or security solely because of its origin; or
-  - (ii) If the sole jurisdictional basis for such taxation is the place or currency in which it is issued, made payable or paid, or the location of any office or place of business maintained by the Fund.
+  - (i) which discriminates against such obligation or security solely because of its origin; or
+  - (ii) if the sole jurisdictional basis for such taxation is the place or currency in which it is issued, made payable or paid, or the location of any office or place of business maintained by the Fund.
 
-<a id="LMS1475968"></a>
+**SECTION 10 APPLICATION OF ARTICLE**
 
-#### SECTION 10 APPLICATION OF ARTICLE
+Each member shall take such action as is necessary in its own territories for the purpose of making effective in terms of its own law the principles set forth in this Article and shall inform the Fund of the detailed action which it has taken.
 
-Each member shall take such action as is necessary in its own territories for the purpose of making effective in terms of its own law the principles set forth in this article and shall inform the Fund of the detailed action which it has taken.
+<a id="DLM326560"></a>
 
-<a id="LMS1475970"></a>
+#### ARTICLE X RELATIONS WITH OTHER INTERNATIONAL ORGANISATIONS
 
-### ARTICLE X RELATIONS WITH OTHER INTERNATIONAL ORGANISATIONS
+The Fund shall co-operate within the terms of this Agreement with any general international organisation and with public international organisations having specialised responsibilities in related fields. Any arrangements for such co-operation which would involve a modification of any provision of this Agreement may be effected only after amendment to this Agreement under Article [XXVIII](#DLM326580).
 
-The Fund shall cooperate within the terms of this Agreement with any general international organisation and with public international organisations having specialised responsibilities in related fields. Any arrangements for such cooperation which would involve a modification of any provision of this Agreement may be effected only after amendment to this Agreement under Article XVII.
+<a id="DLM326561"></a>
 
-<a id="LMS1475973"></a>
+#### ARTICLE XI RELATIONS WITH NON-MEMBER COUNTRIES
 
-### ARTICLE XI RELATIONS WITH NON-MEMBER COUNTRIES
-
-<a id="LMS1475971"></a>
-
-#### SECTION 1 UNDERTAKINGS REGARDING RELATIONS WITH NON-MEMBER COUNTRIES
+**SECTION 1 UNDERTAKINGS REGARDING RELATIONS WITH NON-MEMBER COUNTRIES**
 
 Each member undertakes:
 
-- (i) Not to engage in, nor to permit any of its fiscal agencies referred to in Article V, section 1, to engage in, any transactions with a non-member or with persons in a non-member’s territories which would be contrary to the provisions of this Agreement or the purposes of the Fund;
-- (ii) Not to cooperate with a non-member or with persons in a non-member’s territories in practices which would be contrary to the provisions of this Agreement or the purposes of the Fund; and
-- (iii) To cooperate with the Fund with a view to the application in its territories of appropriate measures to prevent transactions with non-members or with persons in their territories which would be contrary to the provisions of this Agreement or the purposes of the Fund.
+- (i) not to engage in, nor to permit any of its fiscal agencies referred to in Article V, Section [1](#DLM326505) to engage in, any transactions with a non-member or with persons in a non-member's territories which would be contrary to the provisions of this Agreement or the purposes of the Fund;
+- (ii) not to co-operate with a non-member or with persons in a non-member's territories in practices which would be contrary to the provisions of this Agreement or the purposes of the Fund; and
+- (iii) to co-operate with the Fund with a view to the application in its territories of appropriate measures to prevent transactions with non-members or with persons in their territories which would be contrary to the provisions of this Agreement or the purposes of the Fund.
 
-<a id="LMS1475972"></a>
-
-#### SECTION 2 RESTRICTIONS ON TRANSACTIONS WITH NON-MEMBER COUNTRIES
+**SECTION 2 RESTRICTIONS ON TRANSACTIONS WITH NON-MEMBER COUNTRIES**
 
 Nothing in this Agreement shall affect the right of any member to impose restrictions on exchange transactions with non-members or with persons in their territories unless the Fund finds that such restrictions prejudice the interests of members and are contrary to the purposes of the Fund.
 
-<a id="LMS1475982"></a>
+<a id="DLM326562"></a>
 
-### ARTICLE XII ORGANISATION AND MANAGEMENT
+#### ARTICLE XII ORGANISATION AND MANAGEMENT
 
-<a id="LMS1475974"></a>
+**SECTION 1 STRUCTURE OF THE FUND**
 
-#### SECTION 1 STRUCTURE OF THE FUND
+The Fund shall have a Board of Governors, an Executive Board, a Managing Director, and a staff, and a Council if the Board of Governors decides, by an 85 percent majority of the total voting power, that the provisions of Schedule [D](#DLM326906) shall be applied.
 
-The Fund shall have a Board of Governors, Executive Directors, a Managing Director and a staff.
+**SECTION 2 BOARD OF GOVERNORS**
 
-<a id="LMS1475975"></a>
+- (a) All powers under this Agreement not conferred directly on the Board of Governors, the Executive Board, or the Managing Director shall be vested in the Board of Governors. The Board of Governors shall consist of one Governor and one Alternate appointed by each member in such manner as it may determine. Each Governor and each Alternate shall serve until a new appointment is made. No Alternate may vote except in the absence of his principal. The Board of Governors shall select one of the Governors as chairman.
+- (b) The Board of Governors may delegate to the Executive Board authority to exercise any powers of the Board of Governors, except the powers conferred directly by this Agreement on the Board of Governors.
+- (c) The Board of Governors shall hold such meetings as may be provided for by the Board of Governors or called by the Executive Board. Meetings of the Board of Governors shall be called whenever requested by 15 members or by members having one-quarter of the total voting power.
+- (d) A quorum for any meeting of the Board of Governors shall be a majority of the Governors having not less than two-thirds of the total voting power.
+- (e) Each Governor shall be entitled to cast the number of votes allotted under Section [5](#DLM326562) of this Article to the member appointing him.
+- (f) The Board of Governors may by regulation establish a procedure whereby the Executive Board, when it deems such action to be in the best interests of the Fund, may obtain a vote of the Governors on a specific question without calling a meeting of the Board of Governors.
+- (g) The Board of Governors, and the Executive Board to the extent authorised, may adopt such rules and regulations as may be necessary or appropriate to conduct the business of the Fund.
+- (h) Governors and Alternates shall serve as such without compensation from the Fund, but the Fund may pay them reasonable expenses incurred in attending meetings.
+- (i) The Board of Governors shall determine the remuneration to be paid to the Executive Directors and their Alternates and the salary and terms of the contract of service of the Managing Director.
+- (j) The Board of Governors and the Executive Board may appoint such committees as they deem advisable. Membership of committees need not be limited to Governors or Executive Directors or their Alternates.
 
-#### SECTION 2 BOARD OF GOVERNORS
+**SECTION 3 EXECUTIVE BOARD**
 
-- (a) All powers of the Fund shall be vested in the Board of Governors, consisting of one Governor and one alternate appointed by each member in such manner as it may determine. Each Governor and each alternate shall serve for five years, subject to the pleasure of the member appointing him, and may be reappointed. No alternate may vote except in the absence of his principal. The Board shall select one of the Governors as Chairman.
-- (b) The Board of Governors may delegate to the Executive Directors authority to exercise any powers of the Board, except the power to:
-  - (i) Admit new members and determine the conditions of their admission:
-  - (ii) Approve a revision of quotas:
-  - (iii) Approve a uniform change in the par value of the currencies of all members:
-  - (iv) Make arrangements to cooperate with other international organisations (other than informal arrangements of a temporary or administrative character):
-  - (v) Determine the distribution of the net income of the Fund:
-  - (vi) Require a member to withdraw:
-  - (vii) Decide to liquidate the Fund:
-  - (viii) Decide appeals from interpretations of this Agreement given by the Executive Directors.
-- (c) The Board of Governors shall hold an annual meeting and such other meetings as may be provided for by the Board or called by the Executive Directors. Meetings of the Board shall be called by the Directors whenever requested by five members or by members having one-quarter of the total voting power.
-- (d) A quorum for any meeting of the Board of Governors shall be a majority of the Governors exercising not less than two-thirds of the total voting power.
-- (e) Each Governor shall be entitled to cast the number of votes allotted under section 5 of this article to the member appointing him.
-- (f) The Board of Governors may by regulation establish a procedure whereby the Executive Directors, when they deem such action to be in the best interests of the Fund, may obtain a vote of the Governors on a specific question without calling a meeting of the Board.
-- (g) The Board of Governors, and the Executive Directors to the extent authorised, may adopt such rules and regulations as may be necessary or appropriate to conduct the business of the Fund.
-- (h) Governors and alternates shall serve as such without compensation from the Fund, but the Fund shall pay them reasonable expenses incurred in attending meetings.
-- (i) The Board of Governors shall determine the remuneration to be paid to the Executive Directors and the salary and terms of the contract of service of the Managing Director.
+- (a) The Executive Board shall be responsible for conducting the business of the Fund, and for this purpose shall exercise all the powers delegated to it by the Board of Governors.
+- (b) The Executive Board shall consist of Executive Directors with the Managing Director as chairman. Of the Executive Directors:
+  - (i) Five shall be appointed by the 5 members having the largest quotas; and
+  - (ii) Fifteen shall be elected by the other members.
 
-<a id="LMS1475976"></a>
+  For the purpose of each regular election of Executive Directors, the Board of Governors, by an 85 percent majority of the total voting power, may increase or decrease the number of Executive Directors in (ii) above. The number of Executive Directors in (ii) above shall be reduced by one or 2, as the case may be, if Executive Directors are appointed under (c) below, unless the Board of Governors decides, by an 85 percent majority of the total voting power, that this reduction would hinder the effective discharge of the functions of the Executive Board or of Executive Directors or would threaten to upset a desirable balance in the Executive Board.
 
-#### SECTION 3 EXECUTIVE DIRECTORS
+- (c) If, at the second regular election of Executive Directors and thereafter, the members entitled to appoint Executive Directors under (b)(i) above do not include the 2 members, the holdings of whose currencies by the Fund in the General Resources Account have been, on the average over the preceding 2 years, reduced below their quotas by the largest absolute amounts in terms of the special drawing right, either one or both of such members, as the case may be, may appoint an Executive Director.
+- (d) Elections of elective Executive Directors shall be conducted at intervals of 2 years in accordance with the provisions of Schedule [E](#DLM326914), supplemented by such regulations as the Fund deems appropriate. For each regular election of Executive Directors, the Board of Governors may issue regulations making changes in the proportion of votes required to elect Executive Directors under the provisions of Schedule [E](#DLM326914).
+- (e) Each Executive Director shall appoint an Alternate with full power to act for him when he is not present. When the Executive Directors appointing them are present, Alternates may participate in meetings but may not vote.
+- (f) Executive Directors shall continue in office until their successors are appointed or elected. If the office of an elected Executive Director becomes vacant more than 90 days before the end of his term, another Executive Director shall be elected for the remainder of the term by the members that elected the former Executive Director. A majority of the votes cast shall be required for election. While the office remains vacant, the Alternate of the former Executive Director shall exercise his powers, except that of appointing an Alternate.
+- (g) The Executive Board shall function in continuous session at the principal office of the Fund and shall meet as often as the business of the Fund may require.
+- (h) A quorum for any meeting of the Executive Board shall be a majority of the Executive Directors having not less than one-half of the total voting power.
+- (i)
+  - (i) Each appointed Executive Director shall be entitled to cast the number of votes allotted under Section [5](#DLM326562) of this Article to the member appointing him:
+  - (ii) If the votes allotted to a member that appoints an Executive Director under (c) above were cast by an Executive Director together with the votes allotted to other members as a result of the last regular election of Executive Directors, the member may agree with each of the other members that the number of votes allotted to it shall be cast by the appointed Executive Director. A member making such an agreement shall not participate in the election of Executive Directors:
+  - (iii) Each elected Executive Director shall be entitled to cast the number of votes which counted towards his election:
+  - (iv) When the provisions of Section [5(b)](#DLM326562) of this Article are applicable, the votes which an Executive Director would otherwise be entitled to cast shall be increased or decreased correspondingly. All the votes which an Executive Director is entitled to cast shall be cast as a unit.
+  - (v) When the suspension of the voting rights of a member is terminated under Article XXVI, Section [2(b)](#DLM326577), and the member is not entitled to appoint an Executive Director, the member may agree with all the members that have elected an Executive Director that the number of votes allotted to that member shall be cast by such Executive Director, provided that, if no regular election of Executive Directors has been conducted during the period of the suspension, the Executive Director in whose election the member had participated prior to the suspension, or his successor elected in accordance with paragraph [3(c)(i)](#DLM326965) of Schedule L or with [(f)](#DLM326562) above, shall be entitled to cast the number of votes allotted to the member. The member shall be deemed to have participated in the election of the Executive Director entitled to cast the number of votes allotted to the member.
+- (j) The Board of Governors shall adopt regulations under which a member not entitled to appoint an Executive Director under (b) above may send a representative to attend any meeting of the Executive Board when a request made by, or a matter particularly affecting, that member is under consideration.
 
-- (a) The Executive Directors shall be responsible for the conduct of the general operations of the Fund, and for this purpose shall exercise all the powers delegated to them by the Board of Governors.
-- (b) There shall be not less than 12 Directors who need not be Governors, and of whom:
-  - (i) Five shall be appointed by the five members having the largest quotas;
-  - (ii) Not more than two shall be appointed when the provisions of (c) below apply;
-  - (iii) Five shall be elected by the members not entitled to appoint directors, other than the American Republics; and
-  - (iv) Two shall be elected by the American Republics not entitled to appoint Directors.
+**SECTION 4 MANAGING DIRECTOR AND STAFF**
 
-    For the purposes of this paragraph, members means governments of countries whose names are set forth in Schedule A, whether they become members in accordance with Article XX or in accordance with Article II, section 2. When governments of other countries become members, the Board of Governors may, by a four-fifths majority of the total voting power, increase the number of Directors to be elected.
+- (a) The Executive Board shall select a Managing Director who shall not be a Governor or an Executive Director. The Managing Director shall be chairman of the Executive Board, but shall have no vote except a deciding vote in case of an equal division. He may participate in meetings of the Board of Governors, but shall not vote at such meetings. The Managing Director shall cease to hold office when the Executive Board so decides.
+- (b) The Managing Director shall be chief of the operating staff of the Fund and shall conduct, under the direction of the Executive Board, the ordinary business of the Fund. Subject to the general control of the Executive Board, he shall be responsible for the organization, appointment, and dismissal of the staff of the Fund.
+- (c) The Managing Director and the staff of the Fund, in the discharge of their functions, shall owe their duty entirely to the Fund and to no other authority. Each member of the Fund shall respect the international character of this duty and shall refrain from all attempts to influence any of the staff in the discharge of these functions.
+- (d) In appointing the staff the Managing Director shall, subject to the paramount importance of securing the highest standard of efficiency and of technical competence, pay due regard to the importance of recruiting personnel on as wide a geographical basis as possible.
 
-- (c) If, at the second regular election of Directors and thereafter, the members entitled to appoint Directors under (b)(i) above do not include the two members, the holdings of whose currencies by the Fund have been, on the average over the preceding two years, reduced below their quotas by the largest absolute amounts in terms of gold as a common denominator, either one or both such members, as the case may be, shall be entitled to appoint a Director.
-- (d) Subject to Article XX, section 3(b), elections of elective Directors shall be conducted at intervals of two years in accordance with the provisions of Schedule C, supplemented by such regulations as the Fund deems appropriate. Whenever the Board of Governors increases the number of Directors to be elected under (b) above, it shall issue regulations making appropriate changes in the proportion of votes required to elect Directors under the provisions of Schedule C.
-- (e) Each Director shall appoint an alternate with full power to act for him when he is not present. When the Directors appointing them are present, alternates may participate in meetings but may not vote.
-- (f) Directors shall continue in office until their successors are appointed or elected. If the office of an elected Director becomes vacant more than 90 days before the end of his term, another Director shall be elected for the remainder of the term by the members who elected the former Director. A majority of the votes cast shall be required for election. While the office remains vacant, the alternate of the former Director shall exercise his powers, except that of appointing an alternate.
-- (g) The Executive Directors shall function in continuous session at the principal office of the Fund and shall meet as often as the business of the Fund may require.
-- (h) A quorum for any meeting of the Executive Directors shall be a majority of the Directors representing not less than one-half of the voting power.
-- (i) Each appointed Director shall be entitled to cast the number of votes allotted under section 5 of this article to the member appointing him. Each elected Director shall be entitled to cast the number of votes which counted towards his election. When the provisions of section 5(b) of this article are applicable, the votes which a Director would otherwise be entitled to cast shall be increased or decreased correspondingly. All the votes which a Director is entitled to cast shall be cast as a unit.
-- (j) The Board of Governors shall adopt regulations under which a member not entitled to appoint a Director under (b) above may send a representative to attend any meeting of the Executive Directors when a request made by, or a matter particularly affecting, that member is under consideration.
-- (k) The Executive Directors may appoint such committees as they deem advisable. Membership of committees need not be limited to Governors or Directors or their alternates.
+**SECTION 5 VOTING**
 
-<a id="LMS1475977"></a>
+- (a) Each member shall have 250 votes plus one additional vote for each part of its quota equivalent to 100 000 special drawing rights.
+- (b) Whenever voting is required under Article V, Section [4](#DLM326555) or [5](#DLM326555), each member shall have the number of votes to which it is entitled under (a) above adjusted:
+  - (i) by the addition of one vote for the equivalent of each 400 000 special drawing rights of net sales of its currency from the general resources of the Fund up to the date when the vote is taken, or
+  - (ii) by the subtraction of one vote for the equivalent of each 400 000 special drawing rights of its net purchases under Article V, Section [3(b)](#DLM326555) and [(f)](#DLM326555) up to the date when the vote is taken,
 
-#### SECTION 4 MANAGING DIRECTOR AND STAFF
+  provided that neither net purchases nor net sales shall be deemed at any time to exceed an amount equal to the quota of the member involved.
 
-- (a) The Executive Directors shall select a Managing Director who shall not be a Governor or an Executive Director. The Managing Director shall be chairman of the Executive Directors, but shall have no vote except a deciding vote in case of an equal division. He may participate in meetings of the Board of Governors, but shall not vote at such meetings. The Managing Director shall cease to hold office when the Executive Directors so decide.
-- (b) The Managing Director shall be chief of the operating staff of the Fund and shall conduct, under the direction of the Executive Directors, the ordinary business of the Fund. Subject to the general control of the Executive Directors, he shall be responsible for the organisation, appointment and dismissal of the staff of the Fund.
-- (c) The Managing Director and the staff of the Fund, in the discharge of their functions, shall owe their duty entirely to the Fund and to no other authority. Each member of the Fund shall respect the international character of this duty and shall refrain from all attempts to influence any of the staff in the discharge of his functions.
-- (d) In appointing the staff the Managing Director shall, subject to the paramount importance of securing the highest standards of efficiency and of technical competence, pay due regard to the importance of recruiting personnel on as wide a geographical basis as possible.
+- (c) Except as otherwise specifically provided, all decisions of the Fund shall be made by a majority of the votes cast.
 
-<a id="LMS1475978"></a>
+**SECTION 6 RESERVES, DISTRIBUTION OF NET INCOME AND INVESTMENT**
 
-#### SECTION 5 VOTING
+- (a) The Fund shall determine annually what part of its net income shall be placed to general reserve or special reserve, and what part, if any, shall be distributed.
+- (b) The Fund may use the special reserve for any purpose for which it may use the general reserve, except distribution.
+- (c) If any distribution is made of the net income of any year, it shall be made to all members in proportion to their quotas.
+- (d) The Fund, by a 70 percent majority of the total voting power, may decide at any time to distribute any part of the general reserve. Any such distribution shall be made to all members in proportion to their quotas.
+- (e) Payments under (c) and (d) above shall be made in special drawing rights, provided that either the Fund or the member may decide that the payment to the member shall be made in its own currency.
+- (f)
+  - (i) The Fund may establish an Investment Account for the purposes of this subsection [(f)](#DLM326562). The assets of the Investment Account shall be held separately from the other accounts of the General Department:
+  - (ii) The Fund may decide to transfer to the Investment Account a part of the proceeds of the sale of gold in accordance with Article V, Section [12(g)](#DLM326555) and, by a 70 percent majority of the total voting power, may decide to transfer to the Investment Account, for immediate investment, currencies held in the General Resources Account. The amount of these transfers shall not exceed the total amount of the general reserve and the special reserve at the time of the decision:
+  - (iii) The Fund may invest a member's currency held in the Investment Account in marketable obligations of that member or in marketable obligations of international financial organisations. No investment shall be made without the concurrence of the member whose currency is used to make the investment. The Fund shall invest only in obligations denominated in special drawing rights or in the currency used for investment:
+  - (iv) The income of investment may be invested in accordance with the provisions of this subsection [(f)](#DLM326562). Income not invested shall be held in the Investment Account or may be used for meeting the expenses of conducting the business of the Fund:
+  - (v) The Fund may use a member's currency held in the Investment Account to obtain the currencies needed to meet the expenses of conducting the business of the Fund:
+  - (vi) The Investment Account shall be terminated in the event of liquidation of the Fund and may be terminated, or the amount of the investment may be reduced, prior to liquidation of the Fund by a 70 percent majority of the total voting power. The Fund, by a 70 percent majority of the total voting power, shall adopt rules and regulations regarding administration of the Investment Account, which shall be consistent with (vii), (viii), and (ix) below:
+  - (vii) Upon termination of the Investment Account because of liquidation of the Fund, any assets in this account shall be distributed in accordance with the provisions of Schedule [K](#DLM326950), provided that a portion of these assets corresponding to the proportion of the assets transferred to this account under Article V, Section [12(g)](#DLM326555) to the total of the assets transferred to this account shall be deemed to be assets held in the Special Disbursement Account and shall be distributed in accordance with Schedule K, paragraph [2(a)(ii)](#DLM326952):
+  - (viii) Upon termination of the Investment Account prior to liquidation of the Fund, a portion of the assets held in this account corresponding to the proportion of the assets transferred to this account under Article V, Section [12(g)](#DLM326555) to the total of the assets transferred to the account shall be transferred to the Special Disbursement Account if it has not been terminated, and the balance of the assets held in the Investment Account shall be transferred to the General Resources Account for immediate use in operations and transactions:
+  - (ix) On a reduction of the amount of the investment by the Fund, a portion of the reduction corresponding to the proportion of the assets transferred to the Investment Account under Article V, Section [12(g)](#DLM326555) to the total of the assets transferred to this account shall be transferred to the Special Disbursement Account if it has not been terminated, and the balance of the reduction shall be transferred to the General Resources Account for immediate use in operations and transactions.
 
-- (a) Each member shall have 250 votes plus one additional vote for each part of its quota equivalent to $(U.S.) 100,000.
-- (b) Whenever voting is required under Article V, section 4 or 5, each member shall have the number of votes to which it is entitled under (a) above, adjusted:
-  - (i) By the addition of one vote for the equivalent of each $(U.S.) 400,000 of net sales of its currency up to the date when the vote is taken; or
-  - (ii) By the subtraction of one vote for the equivalent of each $ (U.S.) 400,000 of its net purchases of the currencies of other members up to the date when the vote is taken:
+**SECTION 7 PUBLICATION OF REPORTS**
 
-    Provided that neither net purchases nor net sales shall be deemed at any time to exceed an amount equal to the quota of the member involved.
-
-- (c) For the purpose of all computations under this section, United States dollars shall be deemed to be of the weight and fineness in effect on 1 July 1944, adjusted for any uniform change under Article IV, section 7, if a waiver is made under section 8(d) of that article.
-- (d) Except as otherwise specifically provided, all decisions of the Fund shall be made by a majority of the votes cast.
-
-<a id="LMS1475979"></a>
-
-#### SECTION 6 DISTRIBUTION OF NET INCOME
-
-- (a) The Board of Governors shall determine annually what part of the Fund’s net income shall be placed to reserve and what part, if any, shall be distributed.
-- (b) If any distribution is made, there shall first be distributed a 2 per cent non-cumulative payment to each member on the amount by which 75 per cent of its quota exceeded the Fund’s average holdings of its currency during that year. The balance shall be paid to all members in proportion to their quotas. Payments to each member shall be made in its own currency.
-
-<a id="LMS1475980"></a>
-
-#### SECTION 7 PUBLICATION OF REPORTS
-
-- (a) The Fund shall publish an annual report containing an audited statement of its accounts, and shall issue, at intervals of three months or less, a summary statement of its transactions and its holdings of gold and currencies of members.
+- (a) The Fund shall publish an annual report containing an audited statement of its accounts, and shall issue, at intervals of 3 months or less, a summary statement of its operations and transactions and its holdings of special drawing rights, gold, and currencies of members.
 - (b) The Fund may publish such other reports as it deems desirable for carrying out its purposes.
 
-<a id="LMS1475981"></a>
+**SECTION 8 COMMUNICATION OF VIEWS TO MEMBERS**
 
-#### SECTION 8 COMMUNICATION OF VIEWS TO MEMBERS
+The Fund shall at all times have the right to communicate its views informally to any member on any matter arising under this Agreement. The Fund may, by a 70 percent majority of the total voting power, decide to publish a report made to a member regarding its monetary or economic conditions and developments which directly tend to produce a serious disequilibrium in the international balance of payments of members. If the member is not entitled to appoint an Executive Director, it shall be entitled to representation in accordance with Section [3(j)](#DLM326562) of this Article. The Fund shall not publish a report involving changes in the fundamental structure of the economic organization of members.
 
-The Fund shall at all times have the right to communicate its views informally to any member on any matter arising under this Agreement. The Fund may, by a two-thirds majority of the total voting power, decide to publish a report made to a member regarding its monetary or economic conditions and developments which directly tend to produce a serious disequilibrium in the international balance of payments of members. If the member is not entitled to appoint an Executive Director, it shall be entitled to representation in accordance with section 3(j) of this article. The Fund shall not publish a report involving changes in the fundamental structure of the economic organisation of members.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1475986"></a>
+- Note: Article XII, section 3(i)(v) was inserted by section 2(1) Reserve Bank of New Zealand Amendment Act 1992 (1992 No 32).
 
-### ARTICLE XIII OFFICES AND DEPOSITORIES
+</details>
 
-<a id="LMS1475983"></a>
+<a id="DLM326564"></a>
 
-#### SECTION 1 LOCATION OF OFFICES
+#### ARTICLE XIII OFFICES AND DEPOSITORIES
+
+**SECTION 1 LOCATION OF OFFICES**
 
 The principal office of the Fund shall be located in the territory of the member having the largest quota, and agencies or branch offices may be established in the territories of other members.
 
-<a id="LMS1475984"></a>
+**SECTION 2 DEPOSITORIES**
 
-#### SECTION 2 DEPOSITORIES
+- (a) Each member shall designate its central bank as a depository for all the Fund's holdings of its currency, or if it has no central bank it shall designate such other institution as may be acceptable to the Fund.
+- (b) The Fund may hold other assets, including gold, in the depositories designated by the 5 members having the largest quotas and in such other designated depositories as the Fund may select. Initially, at least one-half of the holdings of the Fund shall be held in the depository designated by the member in whose territories the Fund has its principal office and at least 40 percent shall be held in the depositories designated by the remaining members referred to above. However, all transfers of gold by the Fund shall be made with due regard to the costs of transport and anticipated requirements of the Fund. In an emergency the Executive Board may transfer all or any part of the Fund's gold holdings to any place where they can be adequately protected.
 
-- (a) Each member country shall designate its central bank as a depository for all the Fund’s holdings of its currency, or if it has no central bank it shall designate such other institution as may be acceptable to the Fund.
-- (b) The Fund may hold other assets, including gold, in the depositories designated by the five members having the largest quotas and in such other designated depositories as the Fund may select. Initially, at least one-half of the holdings of the Fund shall be held in the depository designated by the member in whose territories the Fund has its principal office and at least 40 per cent shall be held in the depositories designated by the remaining four members referred to above. However, all transfers of gold by the Fund shall be made with due regard to the costs of transport and anticipated requirements of the Fund. In an emergency the Executive Directors may transfer all or any part of the Fund’s gold holdings to any place where they can be adequately protected.
-
-<a id="LMS1475985"></a>
-
-#### SECTION 3 GUARANTEE OF THE FUND’S ASSETS
+**SECTION 3 GUARANTEE OF THE FUND'S ASSETS**
 
 Each member guarantees all assets of the Fund against loss resulting from failure or default on the part of the depository designated by it.
 
-<a id="LMS1475992"></a>
+<a id="DLM326565"></a>
 
-### ARTICLE XIV TRANSITIONAL PERIOD
+#### ARTICLE XIV TRANSITIONAL ARRANGEMENTS
 
-<a id="LMS1475987"></a>
+**SECTION 1 NOTIFICATION TO THE FUND**
 
-#### SECTION 1 INTRODUCTION
+Each member shall notify the Fund whether it intends to avail itself of the transitional arrangements in Section [2](#DLM326565) of this Article, or whether it is prepared to accept the obligations of Article VIII, Sections [2](#DLM326558), [3](#DLM326558), and [4](#DLM326558). A member availing itself of the transitional arrangements shall notify the Fund as soon thereafter as it is prepared to accept these obligations.
 
-The Fund is not intended to provide facilities for relief or reconstruction or to deal with international indebtedness arising out of the war.
+**SECTION 2 EXCHANGE RESTRICTIONS**
 
-<a id="LMS1475988"></a>
+A member that has notified the Fund that it intends to avail itself of transitional arrangements under this provision may, notwithstanding the provisions of any other Articles of this Agreement, maintain and adapt to changing circumstances the restrictions on payments and transfers for current international transactions that were in effect on the date on which it became a member. Members shall, however, have continuous regard in their foreign exchange policies to the purposes of the Fund, and, as soon as conditions permit, they shall take all possible measures to develop such commercial and financial arrangements with other members as will facilitate international payments and the promotion of a stable system of exchange rates. In particular, members shall withdraw restrictions maintained under this Section as soon as they are satisfied that they will be able, in the absence of such restrictions, to settle their balance of payments in a manner which will not unduly encumber their access to the general resources of the Fund.
 
-#### SECTION 2 EXCHANGE RESTRICTIONS
+**SECTION 3 ACTION OF THE FUND RELATING TO RESTRICTIONS**
 
-In the post-war transitional period members may, notwithstanding the provisions of any other articles of this Agreement, maintain and adapt to changing circumstances (and, in the case of members whose territories have been occupied by the enemy, introduce where necessary), restrictions on payments and transfers for current international transactions. Members shall however, have continuous regard in their foreign exchange policies to the purposes of the Fund; and, as soon as conditions permit, they shall take all possible measures to develop such commercial and financial arrangements with other members as will facilitate international payments and the maintenance of exchange stability. In particular, members shall withdraw restrictions maintained or imposed under this section as soon as they are satisfied that they will be able, in the absence of such restrictions, to settle their balance of payments in a manner which will not unduly encumber their access to the resources of the Fund.
+The Fund shall make annual reports on the restrictions in force under Section [2](#DLM326565) of this Article. Any member retaining any restrictions inconsistent with Article VIII, Sections [2](#DLM326558), [3](#DLM326558), or [4](#DLM326558) shall consult the Fund annually as to their further retention. The Fund may, if it deems such action necessary in exceptional circumstances, make representations to any member that conditions are favourable for the withdrawal of any particular restriction, or for the general abandonment of restrictions, inconsistent with the provisions of any other Articles of this Agreement. The member shall be given a suitable time to reply to such representations. If the Fund finds that the member persists in maintaining restrictions which are inconsistent with the purposes of the Fund, the member shall be subject to Article XXVI, Section [2(a)](#DLM326577).
 
-<a id="LMS1475989"></a>
+<a id="DLM326566"></a>
 
-#### SECTION 3 NOTIFICATION TO THE FUND
+#### ARTICLE XV SPECIAL DRAWING RIGHTS
 
-Each member shall notify the Fund before it becomes eligible under Article XX, section 4(c) or (d), to buy currency from the Fund, whether it intends to avail itself of the transitional arrangements in section 2 of this article, or whether it is prepared to accept the obligations of Article VIII, sections 2, 3, and 4. A member, availing itself of the transitional arrangements shall notify the Fund as soon thereafter as it is prepared to accept the above-mentioned obligations.
+**SECTION 1 AUTHORITY TO ALLOCATE SPECIAL DRAWING RIGHTS**
 
-<a id="LMS1475990"></a>
+To meet the need, as and when it arises, for a supplement to existing reserve assets, the Fund is authorised to allocate special drawing rights to members that are participants in the Special Drawing Rights Department.
 
-#### SECTION 4 ACTION OF THE FUND RELATING TO RESTRICTIONS
+**SECTION 2 VALUATION OF THE SPECIAL DRAWING RIGHT**
 
-Not later than three years after the date on which the Fund begins operations and in each year thereafter, the Fund shall report on the restrictions still in force under section 2 of this article. Five years after the date on which the Fund begins operations, and in each year thereafter, any member still retaining any restrictions inconsistent with Article VIII, sections 2, 3, or 4, shall consult the Fund as to their further retention. The Fund may, if it deems such action necessary in exceptional circumstances, make representations to any member that conditions are favourable for the withdrawal of any particular restriction, or for the general abandonment of restrictions, inconsistent with the provisions of any other article of this Agreement. The member shall be given a suitable time to reply to such representations. If the Fund finds that the member persists in maintaining restrictions which are inconsistent with the purposes of the Fund, the member shall be subject to Article XV, section 2(a).
+The method of valuation of the special drawing right shall be determined by the Fund by a 70 percent majority of the total voting power, provided, however, that an 85 percent majority of the total voting power shall be required for a change in the principle of valuation or a fundamental change in the application of the principle in effect.
 
-<a id="LMS1475991"></a>
+<a id="DLM326567"></a>
 
-#### SECTION 5 NATURE OF TRANSITIONAL PERIOD
+#### ARTICLE XVI GENERAL DEPARTMENT AND SPECIAL DRAWING RIGHTS DEPARTMENT
 
-In its relations with members, the Fund shall recognise that the postwar transitional period will be one of change and adjustment and in making decisions on requests occasioned thereby which are presented by any member it shall give the member the benefit of any reasonable doubt.
+**SECTION 1 SEPARATION OF OPERATIONS AND TRANSACTIONS**
 
-<a id="LMS1475996"></a>
+All operations and transactions involving special drawing rights shall be conducted through the Special Drawing Rights Department. All other operations and transactions on the account of the Fund authorised by or under this Agreement shall be conducted through the General Department. Operations and transactions pursuant to Article XVII, Section [2](#DLM326568) shall be conducted through the General Department as well as the Special Drawing Rights Department.
 
-### ARTICLE XV WITHDRAWAL FROM MEMBERSHIP
+**SECTION 2 SEPARATION OF ASSETS AND PROPERTY**
 
-<a id="LMS1475993"></a>
+All assets and property of the Fund, except resources administered under Article V, Section [2(b)](#DLM326555), shall be held in the General Department, provided that assets and property acquired under Article XX, Section [2](#DLM326571) and Articles [XXIV](#DLM326575) and [XXV](#DLM326576) and Schedules [H](#DLM326925) and [I](#DLM326930) shall be held in the Special Drawing Rights Department. Any assets or property held in one Department shall not be available to discharge or meet the liabilities, obligations, or losses of the Fund incurred in the conduct of the operations and transactions of the other Department, except that the expenses of conducting the business of the special Drawing Rights Department shall be paid by the Fund from the General Department which shall be reimbursed in special drawing rights from time to time by assessments under Article XX, Section [4](#DLM326571) made on the basis of a reasonable estimate of such expenses.
 
-#### SECTION 1 RIGHT OF MEMBERS TO WITHDRAW
+**SECTION 3 RECORDING AND INFORMATION**
 
-Any member may withdraw from the Fund at any time by transmitting a notice in writing to the Fund at its principal office. Withdrawals shall become effective on the date such notice is received.
+All changes in holdings of special drawing rights shall take effect only when recorded by the Fund in the Special Drawing Rights Department. Participants shall notify the Fund of the provisions of this Agreement under which special drawing rights are used. The Fund may require participants to furnish it with such other information as it deems necessary for its functions.
 
-<a id="LMS1475994"></a>
+<a id="DLM326568"></a>
 
-#### SECTION 2 COMPULSORY WITHDRAWAL
+#### ARTICLE XVII PARTICIPANTS AND OTHER HOLDERS OF SPECIAL DRAWING RIGHTS
 
-- (a) If a member fails to fulfil any of its obligations under this Agreement, the Fund may declare the member ineligible to use the resources of the Fund. Nothing in this section shall be deemed to limit the provisions of Article IV, section 6, Article V, section 5, or Article VI, section 1.
-- (b) If, after the expiration of a reasonable period the member persists in its failure to fulfil any of its obligations under this Agreement, or a difference between a member and the Fund under Article IV, section 6, continues, that member may be required to withdraw from membership in the Fund by a decision of the Board of Governors carried by a majority of the Governors representing a majority of the total voting power.
-- (c) Regulations shall be adopted to ensure that before action is taken against any member under (a) or (b) above, the member shall be informed in reasonable time of the complaint against it and given an adequate opportunity for stating its case, both orally and in writing.
+**SECTION 1 PARTICIPANTS**
 
-<a id="LMS1475995"></a>
+Each member of the Fund that deposits with the Fund an instrument setting forth that it undertakes all the obligations of a participant in the Special Drawing Rights Department in accordance with its law and that it has taken all steps necessary to enable it to carry out all of these obligations shall become a participant in the Special Drawing Rights Department as of the date the instrument is deposited, except that no member shall become a participant before the provisions of this Agreement pertaining exclusively to the Special Drawing Rights Department have entered into force and instruments have been deposited under this Section by members that have at least 75 percent of the total of quotas.
 
-#### SECTION 3 SETTLEMENT OF ACCOUNTS WITH MEMBERS WITHDRAWING
+**SECTION 2 FUND AS A HOLDER**
 
-When a member withdraws from the Fund, normal transactions of the Fund in its currency shall cease and settlement of all accounts between it and the Fund shall be made with reasonable dispatch by agreement between it and the Fund. If agreement is not reached promptly, the provisions of Schedule D shall apply to the settlement of accounts.
+The Fund may hold special drawing rights in the General Resources Account and may accept and use them in operations and transactions conducted through the General Resources Account with participants in accordance with the provisions of this Agreement or with prescribed holders in accordance with the terms and conditions prescribed under Section [3](#DLM326568) of this Article.
 
-<a id="LMS1475999"></a>
+**SECTION 3 OTHER HOLDERS**
 
-### ARTICLE XVI EMERGENCY PROVISIONS
+The Fund may prescribe:
 
-<a id="LMS1475997"></a>
+- (i) as holders, non-members, members that are non-participants, institutions that perform functions of a central bank for more than one member, and other official entities;
+- (ii) the terms and conditions on which prescribed holders may be permitted to hold special drawing rights and may accept and use them in operations and transactions with participants and other prescribed holders, and
+- (iii) the terms and conditions on which participants and the Fund through the General Resources Account may enter into operations and transactions in special drawing rights with prescribed holders.
 
-#### SECTION 1 TEMPORARY SUSPENSION
+An 85 percent majority of the total voting power shall be required for prescriptions under (i) above. The terms and conditions prescribed by the Fund shall be consistent with the provisions of this Agreement and the effective functioning of the Special Drawing Rights Department.
 
-- (a) In the event of an emergency or the development of unforeseen circumstances threatening the operations of the Fund, the Executive Directors by unanimous vote may suspend for a period of not more than 120 days the operation of any of the following provisions:
-  - (i) Article IV, sections 3 and 4(b):
-  - (ii) Article V, sections 2, 3, 7, 8(a) and (f):
-  - (iii) Article VI, section 2:
-  - (iv) Article XI, section 1.
-- (b) Simultaneously with any decision to suspend the operation of any of the foregoing provisions, the Executive Directors shall call a meeting of the Board of Governors for the earliest practicable date.
-- (c) The Executive Directors may not extend any suspension beyond 120 days. Such suspension may be extended, however, for an additional period of not more than 240 days, if the Board of Governors by a four-fifths majority of the total voting power so decides, but it may not be further extended except by amendment of this Agreement pursuant to Article XVII.
-- (d) The Executive Directors may, by a majority of the total voting power, terminate such suspension at any time.
+<a id="DLM326569"></a>
 
-<a id="LMS1475998"></a>
+#### ARTICLE XVIII ALLOCATION AND CANCELLATION OF SPECIAL DRAWING RIGHTS
 
-#### SECTION 2 LIQUIDATION OF THE FUND
+**SECTION 1 PRINCIPLES AND CONSIDERATIONS GOVERNING ALLOCATION AND CANCELLATION**
 
-- (a) The Fund may not be liquidated except by decision of the Board of Governors. In an emergency, if the Executive Directors decide that liquidation of the Fund may be necessary, they may temporarily suspend all transactions, pending decision by the Board.
-- (b) If the Board of Governors decides to liquidate the Fund, the Fund shall forthwith cease to engage in any activities except those incidental to the orderly collection and liquidation of its assets and the settlement of its liabilities, and all obligations of members under this Agreement shall cease except those set out in this article, in Article XVIII, paragraph (c), in Schedule D, paragraph 7, and in Schedule E.
-- (c) Liquidation shall be administered in accordance with the provisions of Schedule E.
+- (a) In all its decisions with respect to the allocation and cancellation of special drawing rights the Fund shall seek to meet the long-term global need, as and when it arises, to supplement existing reserve assets in such manner as will promote the attainment of its purposes and will avoid economic stagnation and deflation as well as excess demand and inflation in the world.
+- (b) The first decision to allocate special drawing rights shall take into account, as special considerations, a collective judgment that there is a global need to supplement reserves, and the attainment of a better balance of payments equilibrium, as well as the likelihood of a better working of the adjustment process in the future.
 
-<a id="LMS1476000"></a>
+**SECTION 2 ALLOCATION AND CANCELLATION**
 
-### ARTICLE XVII AMENDMENTS
+- (a) Decisions of the Fund to allocate or cancel special drawing rights shall be made for basic periods which shall run consecutively and shall be 5 years in duration. The first basic period shall begin on the date of the first decision to allocate special drawing rights or such later date as may be specified in that decision. Any allocations or cancellations shall take place at yearly intervals.
+- (b) The rates at which allocations are to be made shall be expressed as percentages of quotas on the date of each decision to allocate. The rates at which special drawing rights are to be cancelled shall be expressed as percentages of net cumulative allocations of special drawing rights on the date of each decision to cancel. The percentages shall be the same for all participants.
+- (c) In its decision for any basic period the Fund may provide, notwithstanding (a) and (b) above, that:
+  - (i) the duration of the basic period shall be other than 5 years; or
+  - (ii) the allocations or cancellations shall take place at other than yearly intervals, or
+  - (iii) the basis for allocations or cancellations shall be the quotas or net cumulative allocations on dates other than the dates of decisions to allocate or cancel.
+- (d) A member that becomes a participant after a basic period starts shall receive allocations beginning with the next basic period in which allocations are made after it becomes a participant unless the Fund decides that the new participant shall start to receive allocations beginning with the next allocation after it becomes a participant. If the Fund decides that a member that becomes a participant during a basic period shall receive allocations during the remainder of that basic period and the participant was not a member on the dates established under [(b)](#DLM326569) or [(c)](#DLM326569) above, the Fund shall determine the basis on which these allocations to the participant shall be made.
+- (e) A participant shall receive allocations of special drawing rights made pursuant to any decision to allocate unless:
+  - (i) the Governor for the participant did not vote in favour of the decision; and
+  - (ii) the participant has notified the Fund in writing prior to the first allocation of special drawing rights under that decision that it does not wish special drawing rights to be allocated to it under the decision. On the request of a participant, the Fund may decide to terminate the effect of the notice with respect to allocations of special drawing rights subsequent to the termination.
+- (f) If on the effective date of any cancellation the amount of special drawing rights held by a participant is less than its share of the special drawing rights that are to be cancelled, the participant shall eliminate its negative balance as promptly as its gross reserve position permits and shall remain in consultation with the Fund for this purpose. Special drawing rights acquired by the participant after the effective date of the cancellation shall be applied against its negative balance and cancelled.
 
-- (a) Any proposal to introduce modifications in this Agreement, whether emanating from a member, a Governor or the Executive Directors, shall be communicated to the Chairman of the Board of Governors who shall bring the proposal before the Board. If the proposed amendment is approved by the Board the Fund shall, by circular letter or telegram, ask all members whether they accept the proposed amendment. When three-fifths of the members, having four-fifths of the total voting power, have accepted the proposed amendment, the Fund shall certify the fact by a formal communication addressed to all members.
+**SECTION 3 UNEXPECTED MAJOR DEVELOPMENTS**
+
+The Fund may change the rates or intervals of allocation or cancellation during the rest of a basic period or change the length of a basic period or start a new basic period, if at any time the Fund finds it desirable to do so because of unexpected major developments.
+
+**SECTION 4 DECISIONS ON ALLOCATIONS AND CANCELLATIONS**
+
+- (a) Decisions under Section [2(a)](#DLM326569), [(b)](#DLM326569), and [(c)](#DLM326569) or Section [3](#DLM326569) of this Article shall be made by the Board of Governors on the basis of proposals of the Managing Director concurred in by the Executive Board.
+- (b) Before making any proposal, the Managing Director, after having satisfied himself that it will be consistent with the provisions of Section [1(a)](#DLM326569) of this Article, shall conduct such consultations as will enable him to ascertain that there is broad support among participants for the proposal. In addition, before making a proposal for the first allocation, the Managing Director shall satisfy himself that the provisions of Section [1(b)](#DLM326569) of this Article have been met and that there is broad support among participants to begin allocations; he shall make a proposal for the first allocation as soon after the establishment of the Special Drawing Rights Department as he is so satisfied.
+- (c) The Managing Director shall make proposals:
+  - (i) not later than 6 months before the end of each basic period;
+  - (ii) if no decision has been taken with respect to allocation or cancellation for a basic period, whenever he is satisfied that the provisions of (b) above have been met;
+  - (iii) when, in accordance with Section [3](#DLM326569) of this Article, he considers that it would be desirable to change the rate or intervals of allocation or cancellation or change the length of a basic period or start a new basic period; or
+  - (iv) within 6 months of a request by the Board of Governors or the Executive Board;
+
+  provided that, if under (i), (iii), or (iv) above the Managing Director ascertains that there is no proposal which he considers to be consistent with the provisions of Section [1](#DLM326569) of this Article that has broad support among participants in accordance with (b) above, he shall report to the Board of Governors and to the Executive Board.
+
+- (d) An 85 percent majority of the total voting power shall be required for decisions under Section [2(a)](#DLM326569), [(b)](#DLM326569), and [(c)](#DLM326569) or Section [3](#DLM326569) of this Article except for decisions under Section 3 with respect to a decrease in the rates of allocation.
+
+<a id="DLM326570"></a>
+
+#### ARTICLE XIX OPERATIONS AND TRANSACTIONS IN SPECIAL DRAWING RIGHTS
+
+**SECTION 1 USE OF SPECIAL DRAWING RIGHTS**
+
+Special drawing rights may be used in the operations and transactions authorised by or under this Agreement.
+
+**SECTION 2 OPERATIONS AND TRANSACTIONS BETWEEN PARTICIPANTS**
+
+- (a) A participant shall be entitled to use its special drawing rights to obtain an equivalent amount of currency from a participant designated under Section [5](#DLM326570) of this Article.
+- (b) A participant, in agreement with another participant, may use its special drawing rights to obtain an equivalent amount of currency from the other participant.
+- (c) The Fund, by a 70 percent majority of the total voting power, may prescribe operations in which a participant is authorised to engage in agreement with another participant on such terms and conditions as the Fund deems appropriate. The terms and conditions shall be consistent with the effective functioning of the Special Drawing Rights Department and the proper use of special drawing rights in accordance with this Agreement.
+- (d) The Fund may make representations to a participant that enters into any operation or transaction under (b) or (c) above that in the judgment of the Fund may be prejudicial to the process of designation according to the principles of Section [5](#DLM326570) of this Article or is otherwise inconsistent with Article [XXII](#DLM326573). A participant that persists in entering into such operations or transactions shall be subject to Article XXIII, Section [2(b)](#DLM326574).
+
+**SECTION 3 REQUIREMENT OF NEED**
+
+- (a) In transactions under Section [2(a)](#DLM326570) of this Article, except as otherwise provided in (c) below, a participant will be expected to use its special drawing rights only if it has a need because of its balance of payments or its reserve position or developments in its reserves, and not for the sole purpose of changing the composition of its reserves.
+- (b) The use of special drawing rights shall not be subject to challenge on the basis of the expectation in (a) above, but the Fund may make representations to a participant that fails to fulfill this expectation. A participant that persists in failing to fulfill this expectation shall be subject to Article XXIII, Section [2(b)](#DLM326574).
+- (c) The Fund may waive the expectation in (a) above in any transactions in which a participant uses special drawing rights to obtain an equivalent amount of currency from a participant designated under Section [5](#DLM326570) of this Article that would promote reconstitution by the other participant under Section [6(a)](#DLM326570) of this Article; prevent or reduce a negative balance of the other participant; or offset the effect of a failure by the other participant to fulfil the expectation in (a) above.
+
+**SECTION 4 OBLIGATION TO PROVIDE CURRENCY**
+
+- (a) A participant designated by the Fund under Section [5](#DLM326570) of this Article shall provide on demand a freely usable currency to a participant using special drawing rights under Section [2(a)](#DLM326570) of this Article. A participant's obligation to provide currency shall not extend beyond the point at which its holdings of special drawing rights in excess of its net cumulative allocation are equal to twice its net cumulative allocation or such higher limit as may be agreed between a participant and the Fund.
+- (b) A participant may provide currency in excess of the obligatory limit or any agreed higher limit.
+
+**SECTION 5 DESIGNATION OF PARTICIPANTS TO PROVIDE CURRENCY**
+
+- (a) The Fund shall ensure that a participant will be able to use its special drawing rights by designating participants to provide currency for specified amounts of special drawing rights for the purposes of Sections [2(a)](#DLM326570) and [4](#DLM326570) of this Article. Designations shall be made in accordance with the following general principles supplemented by such other principles as the Fund may adopt from time to time:
+  - (i) A participant shall be subject to designation if its balance of payments and gross reserve position is sufficiently strong, but this will not preclude the possibility that a participant with a strong reserve position will be designated even though its has a moderate balance of payments deficit. Participants shall be designated in such manner as will promote over time a balanced distribution of holdings of special drawing rights among them:
+  - (ii) Participants shall be subject to designation in order to promote reconstitution under Section [6(a)](#DLM326570) of this Article, to reduce negative balances in holdings of special drawing rights, or to offset the effect of failures to fulfill the expectation in Section [3(a)](#DLM326570) of this Article:
+  - (iii) In designating participants, the Fund normally shall give priority to those that need to acquire special drawing rights to meet the objectives of designation under (ii) above.
+- (b) In order to promote over time a balanced distribution of holdings of special drawing rights under (a)(i) above, the Fund shall apply the rules for designation in Schedule [F](#DLM326921) or such rules as may be adopted under (c) below.
+- (c) The rules for designation may be reviewed at any time and new rules shall be adopted if necessary. Unless new rules are adopted, the rules in force at the time of the review shall continue to apply.
+
+**SECTION 6 RECONSTITUTION**
+
+- (a) Participants that use their special drawing rights shall reconstitute their holdings of them in accordance with the rules for reconstitution in Schedule [G](#DLM326922) or such rules as may be adopted under (b) below.
+- (b) The rules for reconstitution may be reviewed at any time and new rules shall be adopted if necessary. Unless new rules are adopted or a decision is made to abrogate rules for reconstitution, the rules in force at the time of review shall continue to apply. A 70 percent majority of the total voting power shall be required for decisions to adopt, modify, or abrogate the rules for reconstitution.
+
+**SECTION 7 EXCHANGE RATES**
+
+- (a) Except as otherwise provided in [(b)](#DLM326570) below, the exchange rates for transactions between participants under Section [2(a)](#DLM326570) and [(b)](#DLM326570) of this Article shall be such that participants using special drawing rights shall receive the same value whatever currencies might be provided and whichever participants provide those currencies, and the Fund shall adopt regulations to give effect to this principle.
+- (b) The Fund, by an 85 percent majority of the total voting power, may adopt policies under which in exceptional circumstances the Fund, by a 70 percent majority of the total voting power, may authorise participants entering into transactions under Section [2(b)](#DLM326570) of this Article to agree on exchange rates other than those applicable under [(a)](#DLM326570) above.
+- (c) The Fund shall consult a participant on the procedure for determining rates of exchange for its currency.
+- (d) For the purpose of this provision the term participant includes a terminating participant.
+
+<a id="DLM326571"></a>
+
+#### ARTICLE XX SPECIAL DRAWING RIGHTS DEPARTMENT INTEREST AND CHARGES
+
+**SECTION 1 INTEREST**
+
+Interest at the same rate for all holders shall be paid by the Fund to each holder on the amount of its holdings of special drawing rights. The Fund shall pay the amount due to each holder whether or not sufficient charges are received to meet the payment of interest.
+
+**SECTION 2 CHARGES**
+
+Charges at the same rate for all participants shall be paid to the Fund by each participant on the amount of its net cumulative allocation of special drawing rights plus any negative balance of the participant or unpaid charges.
+
+**SECTION 3 RATE OF INTEREST AND CHARGES**
+
+The Fund shall determine the rate of interest by a 70 percent majority of the total voting power. The rate of charges shall be equal to the rote of interest.
+
+**SECTION 4 ASSESSMENTS**
+
+When it is decided under Article XVI, Section [2](#DLM326567) that reimbursement shall be made, the Fund shall levy assessments for this purpose at the same rate for all participants on their net cumulative allocations.
+
+**SECTION 5 PAYMENT OF INTEREST, CHARGES AND ASSESSMENTS**
+
+Interest, charges, and assessments shall be paid in special drawing rights. A participant that needs special drawing rights to pay any charge or assessment shall be obligated and entitled to obtain them, for currency acceptable to the Fund, in a transaction with the Fund conducted through the General Resources Account. If sufficient special drawing rights cannot be obtained in this way, the participant shall be obligated and entitled to obtain them with a freely usable currency from a participant which the Fund shall specify. Special drawing rights acquired by a participant after the date for payment shall be applied against its unpaid charges and cancelled.
+
+<a id="DLM326572"></a>
+
+#### ARTICLE XXI ADMINISTRATION OF THE GENERAL DEPARTMENT AND THE SPECIAL DRAWING RIGHTS DEPARTMENT
+
+- (a) The General Department and the Special Drawing Rights Department shall be administered in accordance with the provisions of Article [XII](#DLM326562), subject to the following provisions:
+  - (i) For meetings of or decisions by the Board of Governors on matters pertaining exclusively to the Special Drawing Rights Department only requests by, or the presence and the votes of, Governors appointed by members that are participants shall be counted for the purpose of calling meetings and determining whether a quorum exists or whether a decision is made by the required majority:
+  - (ii) For decisions by the Executive Board on matters pertaining exclusively to the Special Drawing Rights Department only Executive Directors appointed or elected by at least one member that is a participant shall be entitled to vote. Each of these Executive Directors shall be entitled to cast the number of votes allotted to the member which is a participant that appointed him or to the members that are participants whose votes counted towards his election. Only the presence of Executive Directors appointed or elected by members that are participants and the votes allotted to members that are participants shall be counted for the purpose of determining whether a quorum exists or whether a decision is made by the required majority. For the purposes of this provision, an agreement under Article XII, Section [3(i)(ii)](#DLM326562) by a member that is a participant shall entitle an appointed Executive Director to vote and cast the number of votes allotted to the member:
+  - (iii) Questions of the general administration of the Fund, including reimbursement under Article XVI, Section [2](#DLM326567), and any question whether a matter pertains to both Departments or exclusively to the Special Drawing Rights Department shall be decided as if they pertained exclusively to the General Department. Decisions with respect to the method of valuation of the special drawing right, the acceptance and holding of special drawing rights in the General Resources Account of the General Department and the use of them, and other decisions affecting the operations and transactions conducted through both the General Resources Account of the General Department and the Special Drawing Rights Department shall be made by the majorities required for decisions on matters pertaining exclusively to each Department. A decision on a matter pertaining to the Special Drawing Rights Department shall so indicate.
+- (b) In addition to the privileges and immunities that are accorded under Article [IX](#DLM326559) of this Agreement, no tax of any kind shall be levied on special drawing rights or on operations or transactions in special drawing rights.
+- (c) A question of interpretation of the provisions of this Agreement on matters pertaining exclusively to the Special Drawing Rights Department shall be submitted to the Executive Board pursuant to Article [XXIX(a)](#DLM326581) only on the request of a participant. In any case where the Executive Board has given a decision on a question of interpretation pertaining exclusively to the Special Drawing Rights Department only a participant may require that the question be referred to the Board of Governors under Article [XXIX(b)](#DLM326581). The Board of Governors shall decide whether a Governor appointed by a member that is not a participant shall be entitled to vote in the Committee on Interpretation on questions pertaining exclusively to the Special Drawing Rights Department.
+- (d) Whenever a disagreement arises between the Fund and a participant that has terminated its participation in the Special Drawing Rights Department or between the Fund and any participant during the liquidation of the Special Drawing Rights Department with respect to any matter arising exclusively from participation in the Special Drawing Rights Department, the disagreement shall be submitted to arbitration in accordance with the procedures in Article [XXIX(c)](#DLM326581).
+
+<a id="DLM326573"></a>
+
+#### ARTICLE XXII GENERAL OBLIGATIONS OF PARTICIPANTS
+
+In addition to the obligations assumed with respect to special drawing rights under other Articles of this Agreement, each participant undertakes to collaborate with the Fund and with other participants in order to facilitate the effective functioning of the Special Drawing Rights Department and the proper use of special drawing rights in accordance with this Agreement and with the objective of making the special drawing right the principal reserve asset in the international monetary system.
+
+<a id="DLM326574"></a>
+
+#### ARTICLE XXIII SUSPENSION OF OPERATIONS AND TRANSACTIONS IN SPECIAL DRAWING RIGHTS
+
+**SECTION 1 EMERGENCY PROVISIONS**
+
+In the event of an emergency or the development of unforeseen circumstances threatening the activities of the Fund with respect to the Special Drawing Rights Department, the Executive Board, by an 85 percent majority of the total voting power, may suspend for a period of not more than one year the operation of any of the provisions relating to operations and transactions in special drawing rights, and the provisions of Article XXVII, Section [1(b)](#DLM326579), [(c)](#DLM326579), and [(d)](#DLM326579) shall then apply.
+
+**SECTION 2 FAILURE TO FULFIL OBLIGATIONS**
+
+- (a) If the Fund finds that a participant has failed to fulfil its obligations under Article XIX, Section [4](#DLM326570), the right of the participant to use its special drawing rights shall be suspended unless the Fund otherwise decides.
+- (b) If the Fund finds that a participant has failed to fulfil any other obligation with respect to special drawing rights, the Fund may suspend the right of the participant to use special drawing rights it acquires after the suspension.
+- (c) Regulations shall be adopted to ensure that before action is taken against any participant under (a) or (b) above, the participant shall be informed immediately of the complaint against it and given an adequate opportunity for stating its case, both orally and in writing. Whenever the participant is thus informed of a complaint relating to (a) above, it shall not use special drawing rights pending the disposition of the complaint.
+- (d) Suspension under (a) or (b) above or limitation under (c) above shall not affect a participant's obligation to provide currency in accordance with Article XIX, Section [4](#DLM326570).
+- (e) The Fund may at any time terminate a suspension under (a) or (b) above, provided that a suspension imposed on a participant under (b) above for failure to fulfil the obligations under Article XIX, Section [(6)(a)](#DLM326570) shall not be terminated until 180 days after the end of the first calendar quarter during which the participant complies with the rules for reconstitution.
+- (f) The right of a participant to use its special drawing rights shall not be suspended because it has become ineligible to use the Fund's general resources under Article V, Section [5](#DLM326555), Article VI, Section [1](#DLM326556), or Article XXVI, Section [2(a)](#DLM326575). Article XXVI, Section [2](#DLM326575) shall not apply because a participant has failed to fulfill any obligations with respect to special drawing rights.
+
+<a id="DLM326575"></a>
+
+#### ARTICLE XXIV TERMINATION OF PARTICIPATION
+
+**SECTION 1 RIGHT TO TERMINATE PARTICIPATION**
+
+- (a) Any participant may terminate its participation in the Special Drawing Rights Department at any time by transmitting a notice in writing to the Fund at its principal office. Termination shall become effective on the date the notice is received.
+- (b) A participant that withdraws from membership in the Fund shall be deemed to have simultaneously terminated its participation in the Special Drawing Rights Department.
+
+**SECTION 2 SETTLEMENT ON TERMINATION**
+
+- (a) When a participant terminates its participation in the Special Drawing Rights Department, all operations and transactions by the terminating participant in special drawing rights shall cease except as otherwise permitted under an agreement made pursuant to (c) below in order to facilitate a settlement or as provided in Sections [3](#DLM326575), [5](#DLM326575), and [6](#DLM326575) of this Article or in Schedule [H](#DLM326925). Interest and charges that accrued to the date of termination and assessments levied before that date but not paid shall be paid in special drawing rights.
+- (b) The Fund shall be obligated to redeem all special drawing rights held by the terminating participant, and the terminating participant, shall be obligated to pay to the Fund an amount equal to its net cumulative allocation and any other amounts that may be due and payable because of its participation in the Special Drawing Rights Department. These obligations shall be set off against each other and the amount of special drawing rights held by the terminating participant that is used in the setoff to extinguish its obligation to the Fund shall be cancelled.
+- (c) A settlement shall be made with reasonable despatch by agreement between the terminating participant and the Fund with respect to any obligation of the terminating participant or the Fund after the setoff in (b) above. If agreement on a settlement is not reached promptly the provisions of Schedule [H](#DLM326925) shall apply.
+
+**SECTION 3 INTEREST AND CHARGES**
+
+After the date of termination the Fund shall pay interest on any outstanding balance of special drawing rights held by a terminating participant, and the terminating participant shall pay charges on any outstanding obligation owed to the Fund at the times and rates prescribed under Article [XX](#DLM326571). Payment shall be made in special drawing rights. A terminating participant shall be entitled to obtain special drawing rights with a freely usable currency to pay charges or assessments in a transaction with a participant specified by the Fund or by agreement from any other holder, or to dispose of special drawing rights received as interest in a transaction with any participant designated under Article XIX, Section [5](#DLM326570) or by agreement with any other holder.
+
+**SECTION 4 SETTLEMENT OF OBLIGATION TO THE FUND**
+
+Currency received by the Fund from a terminating participant shall be used by the Fund to redeem special drawing rights held by participants in proportion to the amount by which each participant's holdings of special drawing rights exceed its net cumulative allocation at the time the currency is received by the Fund. Special drawing rights so redeemed and special drawing rights obtained by a terminating participant under the provisions of this Agreement to meet any instalment due under an agreement on settlement or under Schedule [H](#DLM326925) and set off against that instalment shall be cancelled.
+
+**SECTION 5 SETTLEMENT OF OBLIGATION TO A TERMINATING PARTICIPANT**
+
+Whenever the Fund is required to redeem special drawing rights held by a terminating participant, redemption shall be made with currency provided by participants specified by the Fund. These participants shall be specified in accordance with the principles in Article XIX, Section [5](#DLM326570). Each specified participant shall provide at its option the currency of the terminating participant or a freely usable currency to the Fund and shall receive an equivalent amount of special drawing rights. However, a terminating participant may use its special drawing rights to obtain its own currency, a freely usable currency, or any other asset from any holder, if the Fund so permits.
+
+**SECTION 6 GENERAL RESOURCES ACCOUNT TRANSACTIONS**
+
+In order to facilitate settlement with a terminating participant, the Fund may decide that a terminating participant shall:
+
+- (i) use any special drawing rights held by it after the setoff in Section [2(b)](#DLM326575) of this Article, when they are to be redeemed, in a transaction with the Fund conducted through the General Resources Account to obtain its own currency or a freely usable currency at the option of the Fund, or
+- (ii) obtain special drawing rights in a transaction with the Fund conducted through the General Resources Account for a currency acceptable to the Fund to meet any charges or instalment due under an agreement or the provisions of Schedule H.
+
+<a id="DLM326576"></a>
+
+#### ARTICLE XXV LIQUIDATION OF THE SPECIAL DRAWING RIGHTS DEPARTMENT
+
+- (a) The Special Drawing Rights Department may not be liquidated except by decision of the Board of Governors. In an emergency, if the Executive Board decides that liquidation of the Special Drawing Rights Department may be necessary, it may temporarily suspend allocations or cancellations and all operations and transactions in special drawing rights pending decision by the Board of Governors. A decision by the Board of Governors to liquidate the Fund shall be a decision to liquidate both the General Department and the Special Drawing Rights Department.
+- (b) If the Board of Governors decides to liquidate the Special Drawing Rights Department, all allocations or cancellations and all operations and transactions in special drawing rights and the activities of the Fund with respect to the Special Drawing Rights Department shall cease except those incidental to the orderly discharge of the obligations of participants and of the Fund with respect to special drawing rights, and all obligations of the Fund and of participants under this Agreement with respect to special drawing rights shall cease except those set out in this Article, Article [XX](#DLM326571), Article [XXI (d)](#DLM326572), Article [XXIV](#DLM326575), Article [XXIX (c)](#DLM326581), and Schedule [H](#DLM326925), or any agreement reached under Article [XXIV](#DLM326575) subject to paragraph [4](#DLM326929) of Schedule H, and Schedule [I](#DLM326930).
+- (c) Upon liquidation of the Special Drawing Rights Department, interest and charges that accrued to the date of liquidation and assessments levied before that date but not paid shall be paid in special drawing rights. The Fund shall be obligated to redeem all special drawing rights held by holders, and each participant shall be obligated to pay the Fund an amount equal to its net cumulative allocation of special drawing rights and such other amounts as may be due and payable because of its participation in the Special Drawing Rights Department.
+- (d) Liquidation of the Special Drawing Rights Department shall be administered in accordance with the provisions of Schedule [I](#DLM326930).
+
+<a id="DLM326577"></a>
+
+#### ARTICLE XXVI WITHDRAWAL FROM MEMBERSHIP
+
+**SECTION 1 RIGHT OF MEMBERS TO WITHDRAW**
+
+Any member may withdraw from the Fund at any time by transmitting a notice in writing to the Fund at its principal office. Withdrawal shall become effective on the date such notice is received.
+
+**SECTION 2 COMPULSORY WITHDRAWAL**
+
+- (a) If a member fails to fulfil any of its obligations under this Agreement, the Fund may declare the member ineligible to use the general resources of the Fund. Nothing in this Section shall be deemed to limit the provisions of Article V, Section [5](#DLM326555) or Article VI, Section [1](#DLM326556).
+- (b) If, after the expiration of a reasonable period following a declaration of ineligibility under (a) above, the member persists in its failure to fulfil any of its obligations under this Agreement, the Fund may, by a seventy percent majority of the total voting power, suspend the voting rights of the member. During the period of the suspension, the provisions of Schedule L shall apply. The Fund may, by a 70 percent majority of the total voting power, terminate the suspension at any time.
+- (c) If, after the expiration of a reasonable period following a decision of suspension under (b) above, the member persists in its failure to fulfil any of its obligations under this Agreement, that member may be required to withdraw from membership in the Fund by a decision of the Board of Governors carried by a majority of the Governors having 85 percent of the total voting power.
+- (d) Regulations shall be adopted to ensure that before action is taken against any member under (a), (b), or (c) above, the member shall be informed in reasonable time of the complaint against it and given an adequate opportunity for stating its case, both orally and in writing.
+
+**SECTION 3 SETTLEMENT OF ACCOUNTS WITH MEMBERS WITHDRAWING**
+
+When a member withdraws from the Fund, normal operations and transactions of the Fund in its currency shall cease and settlement of all accounts between it and the Fund shall be made with reasonable despatch by agreement between it and the Fund. If agreement is not reached promptly, the provisions of Schedule J shall apply to the settlement of accounts.
+
+<details><summary>Amendment history</summary>
+
+- Article XXVI, section 2(b) and (c) substituted, as from 1 June 1993, by section 2(2) International Finance Agreements Amendment Act 1992 (1992 No 132).
+
+</details>
+
+<a id="DLM326579"></a>
+
+#### ARTICLE XXVII EMERGENCY PROVISIONS
+
+**SECTION 1 TEMPORARY SUSPENSION**
+
+- (a) In the event of an emergency or the development of unforeseen circumstances threatening the activities of the Fund, the Executive Board, by an 85 percent majority of the total voting power, may suspend for a period of not more than one year the operation of any of the following provisions:
+  - (i) Article V, Sections [2](#DLM326555), [3](#DLM326555), [7](#DLM326555), [8(a)(i)](#DLM326555) and [(e)](#DLM326555);
+  - (ii) Article VI, Section [2](#DLM326556);
+  - (iii) Article XI, Section [1](#DLM326561);
+  - (iv) Schedule C, paragraph [5](#DLM326599).
+- (b) A suspension of the operation of a provision under (a) above may not be extended beyond one year except by the Board of Governors which, by an 85 percent majority of the total voting power, may extend a suspension for an additional period of not more than 2 years if it finds that the emergency or unforeseen circumstances referred to in (a) above continue to exist.
+- (c) The Executive Board may, by a majority of the total voting power, terminate such suspension at any time.
+- (d) The Fund may adopt rules with respect to the subject matter of a provision during the period in which its operation is suspended.
+
+**SECTION 2 LIQUIDATION OF THE FUND**
+
+- (a) The Fund may not be liquidated except by decision of the Board of Governors. In an emergency, if the Executive Board decides that liquidation of the Fund may be necessary, it may temporarily suspend all operations and transactions, pending decision by the Board of Governors.
+- (b) If the Board of Governors decides to liquidate the Fund, the Fund shall forthwith cease to engage in any activities except those incidental to the orderly collection and liquidation of its assets and the settlement of its liabilities, and all obligations of members under this Agreement shall cease except those set out in this Article, in Article [XXIX(c)](#DLM326581), in Schedule J, paragraph [7](#DLM326946), and in Schedule [K](#DLM326950).
+- (c) Liquidation shall be administered in accordance with the provisions of Schedule [K](#DLM326950).
+
+<a id="DLM326580"></a>
+
+#### ARTICLE XXVIII AMENDMENTS
+
+- (a) Any proposal to introduce modifications in this Agreement, whether emanating from a member, a Governor, or the Executive Board, shall be communicated to the chairman of the Board of Governors who shall bring the proposal before the Board of Governors. If the proposed amendment is approved by the Board of Governors, the Fund shall, by circular letter or telegram, ask all members whether they accept the proposed amendment. When three-fifths of the members, having 85 percent of the total voting power, have accepted the proposed amendment, the Fund shall certify the fact by a formal communication addressed to all members.
 - (b) Notwithstanding (a) above, acceptance by all members is required in the case of any amendment modifying:
-  - (i) The right to withdraw from the Fund (Article XV, section 1):
-  - (ii) The provision that no change in a member’s quota shall be made without its consent (Article III, section 2):
-  - (iii) The provision that no change may be made in the par value of a member’s currency except on the proposal of that member (Article IV, section 5(b)).
-- (c) Amendments shall enter into force for all members three months after the date of the formal communication unless a shorter period is specified in the circular letter or telegram.
+  - (i) the right to withdraw from the Fund (Article XXVI, Section [1](#DLM326577));
+  - (ii) the provision that no change in a member's quota shall be made without its consent (Article III, Section [2(d)](#DLM326553)); and
+  - (iii) the provision that no change may be made in the par value of a member's currency except on the proposal of that member (Schedule C, paragraph [6](#DLM326900)).
+- (c) Amendments shall enter into force for all members 3 months after the date of the formal communication unless a shorter period is specified in the circular letter or telegram.
 
-<a id="LMS1476001"></a>
+<a id="DLM326581"></a>
 
-### ARTICLE XVIII INTERPRETATION
+#### ARTICLE XXIX INTERPRETATION
 
-- (a) Any question of interpretation of the provisions of this Agreement arising between any member and the Fund or between any members of the Fund shall be submitted to the Executive Directors for their decision. If the question particularly affects any member not entitled to appoint an executive director it shall be entitled to representation in accordance with Article XII, section 3(j).
-- (b) In any case where the Executive Directors have given a decision under (a) above, any member may require that the question be referred to the Board of Governors, whose decision shall be final. Pending the result of the reference to the Board, the Fund may, so far as it deems necessary, act on the basis of the decision of the Executive Directors.
-- (c) Whenever a disagreement arises between the Fund and a member which has withdrawn, or between the Fund and any member during liquidation of the Fund, such disagreement shall be submitted to arbitration by a tribunal of three arbitrators, one appointed by the Fund, another by the member or withdrawing member and an umpire who, unless the parties otherwise agree, shall be appointed by the President of the Permanent Court of International Justice or such other authority as may have been prescribed by regulation adopted by the Fund. The umpire shall have full power to settle all questions of procedure in any case where the parties are in disagreement with respect thereto.
+- (a) Any question of interpretation of the provisions of this Agreement arising between any member and the Fund of between any members of the Fund shall be submitted to the Executive Board for its decision. If the question particularly affects any member not entitled to appoint an Executive Director, it shall be entitled to representation in accordance with Article XII, Section [3(j)](#DLM326562).
+- (b) In any case where the Executive Board has given a decision under (a) above, any member may require, within 3 months from the date of the decision, that the question be referred to the Board of Governors, whose decision shall be final. Any question referred to the Board of Governors shall be considered by a Committee on Interpretation of the Board of Governors. Each Committee member shall have one vote. The Board of Governors shall establish the membership, procedures, and voting majorities of the Committee. A decision of the Committee shall be the decision of the Board of Governors unless the Board of Governors, by an 85 percent majority of the total voting power, decides otherwise. Pending the result of the reference to the board of Governors the Fund may, so far as it deems necessary, act on the basis of the decision of the Executive Board.
+- (c) Whenever a disagreement arises between the Fund and a member which has withdrawn, or between the Fund and any member during liquidation of the Fund, such disagreement shall be submitted to arbitration by a tribunal of 3 arbitrators, one appointed by the Fund, another by the member or withdrawing member, and an umpire who, unless the parties otherwise agree, shall be appointed by the President of the International Court of Justice or such other authority as may have been prescribed by regulation adopted by the Fund. The umpire shall have full power to settle all questions of procedure in any case where the parties are in disagreement with respect thereto.
 
-<a id="LMS1476002"></a>
+<a id="DLM326582"></a>
 
-### ARTICLE XIX EXPLANATION OF TERMS
+#### ARTICLE XXX EXPLANATION OF TERMS
 
-In interpreting the provisions of this Agreement the Fund and its members shall be guided by the following:
+In interpreting the provisions of this Agreement the Fund and its members shall be guided by the following provisions:
 
-- (a) A member’s monetary reserves means its net official holdings of gold, of convertible currencies of other members, and of the currencies of such non-members as the Fund may specify:
-- (b) The official holdings of a member means central holdings (that is, the holdings of its Treasury, central bank, stabilisation fund, or similar fiscal agency):
-- (c) The holdings of other official institutions or other banks within its territories may, in any particular case, be deemed by the Fund, after consultation with the member, to be official holdings to the extent that they are substantially in excess of working balances; provided that for the purpose of determining whether, in a particular case, holdings are in excess of working balances, there shall be deducted from such holdings amounts of currency due to official institutions and banks in the territories of members or non-members specified under (d) below:
-- (d) A member’s holdings of convertible currencies means its holdings of the currencies of other members which are not availing themselves of the transitional arrangements under Article XIV, section 2, together with its holdings of the currencies of such non-members as the Fund may from time to time specify. The term currency for this purpose includes without limitation coins, paper money, bank balances, bank acceptances, and government obligations issued with a maturity not exceeding 12 months:
-- (e) A member’s monetary reserves shall be calculated by deducting from its central holdings the currency liabilities to the Treasuries, central banks, stabilisation funds, or similar fiscal agencies of other members or non-members specified under (d) above, together with similar liabilities to other official institutions and other banks in the territories of members, or non-members specified under (d) above. To these net holdings shall be added the sums deemed to be official holdings of other official institutions and other banks under (c) above:
-- (f) The Fund’s holdings of the currency of a member shall include any securities accepted by the Fund under Article III, section 5:
-- (g) The Fund, after consultation with a member which is availing itself of the transitional arrangements under Article XIV, section 2, may deem holdings of the currency of that member which carry specified rights of conversion into another currency or into gold to be holdings of convertible currency for the purpose of the calculation of monetary reserves:
-- (h) For the purpose of calculating gold subscriptions under Article III, section 3, a member’s net official holdings of gold and United States dollars shall consist of its official holdings of gold and United States currency after deducting central holdings of its currency by other countries and holdings of its currency by other official institutions and other banks if these holdings carry specified rights of conversion into gold or United States currency:
-- (i) Payments for current transactions means payments which are not for the purpose of transferring capital, and includes, without limitation:
-  - (1) All payments due in connection with foreign trade, other current business, including services, and normal short-term banking and credit facilities;
-  - (2) Payments due as interest on loans and as net income from other investments;
-  - (3) Payments of moderate amount for amortisation of loans or for depreciation of direct investments;
-  - (4) Moderate remittances for family living expenses.
+- (a) The Fund's holdings of a member's currency in the General Resources Account shall include any securities accepted by the Fund under Article III, Section 4.
+- (b) Stand-by arrangement means a decision of the Fund by which a member is assured that it will be able to make purchases from the General Resources Account in accordance with the terms of the decision during a specified period and up to a specified amount.
+- (c) Reserve tranche purchase means a purchase by a member of special drawing rights or the currency of another member in exchange for its own currency which does not cause the Fund's holdings of the member's currency in the General Resources Account to exceed its quota, provided that for the purposes of this definition the Fund may exclude purchases and holdings under:
+  - (i) policies on the use of its general resources for compensatory financing of export fluctuations;
+  - (ii) policies on the use of its general resources in connection with the financing of contributions to international buffer stocks of primary products; and
+  - (iii) other policies on the use of its general resources in respect of which the Fund decides, by an 85 percent majority of the total voting power, that an exclusion shall be made.
+- (d) Payments for current transactions means payments which are not for the purpose of transferring capital, and includes, without limitation:
+  - (1) all payments due in connection with foreign trade, other current business, including services, and normal short-term banking and credit facilities;
+  - (2) payments due as interest on loans and as net income from other investments;
+  - (3) payments of moderate amount for amortisation of loans or for depreciation of direct investments; and
+  - (4) moderate remittances for family living expenses.
 
-The Fund may, after consultation with the members concerned, determine whether certain specific transactions are to be considered current transactions or capital transactions.
+  The Fund may, after consultation with the members conceded, determine whether certain specific transactions are to be considered current transactions or capital transactions.
 
-<a id="LMS1476013"></a>
+- (e) Net cumulative allocation of special drawing rights means the total amount of special drawing rights allocated to a participant less its share of special drawing rights that have been cancelled under Article XVIII, Section [2(a)](#DLM326569).
+- (f) A freely usable currency means a member's currency that the Fund determines (i) is, in fact widely used to make payments for international transactions, and (ii) is widely traded in the principal exchange markets.
+- (g) Members that were members on August 31, 1975 shall be deemed to include a member that accepted membership after that date pursuant to a resolution of the Board of Governors adopted before that date.
+- (h) Transaction of the Fund means exchanges of monetary assets by the Fund for other monetary assets. Operations of the Fund means other uses or receipts of monetary assets by the Fund.
+- (i) Transactions in special drawing rights means exchanges of special drawing rights for other monetary assets. Operations in special drawing rights means other uses of special drawing rights.
 
-### ARTICLE XX FINAL PROVISIONS
+<a id="DLM326583"></a>
 
-<a id="LMS1476003"></a>
+#### ARTICLE XXXI FINAL PROVISIONS
 
-#### SECTION 1 ENTRY INTO FORCE
+**SECTION 1 ENTRY INTO FORCE**
 
-This Agreement shall enter into force when it has been signed on behalf of governments having 65 per cent of the total of the quotas set forth in Schedule A and when the instruments referred to in section 2(a) of this article have been deposited on their behalf, but in no event shall this Agreement enter into force before 1 May 1945.
+This agreement shall enter into force when it has been signed on behalf of governments having 65 percent of the total of the quotas set forth in Schedule [A](#DLM326584) and when the instruments referred to in Section [2(a)](#DLM326583) of this Article have been deposited on their behalf, but in no event shall this Agreement enter into force before May 1, 1945.
 
-<a id="LMS1476004"></a>
-
-#### SECTION 2 SIGNATURE
+**SECTION 2 SIGNATURE**
 
 - (a) Each government on whose behalf this Agreement is signed shall deposit with the Government of the United States of America an instrument setting forth that it has accepted this Agreement in accordance with its law and has taken all steps necessary to enable it to carry out all of its obligations under this Agreement.
-- (b) Each government shall become a member of the Fund as from the date of the deposit on its behalf of the instrument referred to in (a) above, except that no government shall become a member before this Agreement enters into force under section 1 of this article.
-- (c) The Government of the United States of America shall inform the governments of all countries whose names are set forth in Schedule A, and all governments whose membership is approved in accordance with Article II, section 2, of all signatures of this Agreement and of the deposit of all instruments referred to in (a) above.
-- (d) At the time this Agreement is signed on its behalf, each government shall transmit to the Government of the United States of America one one-hundredth of 1 per cent of its total subscription in gold or United States dollars for the purpose of meeting administrative expenses of the Fund. The Government of the United States of America shall hold such funds in a special deposit account and shall transmit them to the Board of Governors of the Fund when the initial meeting has been called under section 3 of this Article. If this Agreement has not come into force by 31 December 1945, the Government of the United States of America shall return such funds to the governments that transmitted them.
-- (e) This Agreement shall remain open for signature at Washington on behalf of the governments of the countries whose names are set forth in Schedule A until 31 December 1945.
-- (f) After 31 December 1945, this Agreement shall be open for signature on behalf of the government of any country whose membership has been approved in accordance with Article II, section 2.
-- (g) By their signature of this Agreement, all governments accept it both on their own behalf and in respect of all their colonies, overseas territories, all territories under protection, suzerainty, or authority and all territories in respect of which they exercise a mandate.
-- (h) In the case of governments whose metropolitan territories have been under enemy occupation, the deposit of the instrument referred to in (a) above may be delayed until 180 days after the date on which these territories have been liberated. If, however, it is not deposited by any such government before the expiration of this period the signature affixed on behalf of that government shall become void and the portion of its subscription paid under (d) above shall be returned to it.
-- (i) Paragraphs (d) and (h) shall come into force with regard to each signatory government as from the date of its signature.
+- (b) Each country shall become a member of the Fund as from the date of the deposit on its behalf of the instrument referred to in (a) above, except that no country shall become a member before this Agreement enters into force under Section [1](#DLM326583) of this Article.
+- (c) The Government of the United States of America shall inform the governments of all countries whose names are set forth in Schedule [A](#DLM326584), and the governments of all countries whose membership is approved in accordance with Article II, Section [2](#DLM326552), of all signatures of this Agreement and of the deposit of all instruments referred to in (a) above.
+- (d) At the time this Agreement is signed on its behalf, each government shall transmit to the Government of the United States of America one one-hundredth of 1 percent of its total subscription in gold or United States dollars for the purpose of meeting administrative expenses of the Fund. The Government of the United States of America shall hold such funds in a special deposit account and shall transmit them to the Board of Governors of the Fund when the initial meeting has been called. If this Agreement has not come into force by December 31 1945, the Government of the United States of America shall return such funds to the governments that transmitted them.
+- (e) This Agreement shall remain open for signature at Washington on behalf of the governments of the countries whose names are set forth in Schedule [A](#DLM326584) until December 31, 1945.
+- (f) After December 31, 1945, this Agreement shall be open for signature on behalf of the government of any country whose membership has been approved in accordance with Article II, Section [2](#DLM326552).
+- (g) By their signature of this Agreement, all governments accept it both on their own behalf and in respect of all their colonies, overseas territories, all territories under their protection, suzerainty, or authority, and all territories in respect of which they exercise a mandate.
+- (h) Subsection [(d)](#DLM326583) above shall come into force with regard to each signatory government as from the date of its signature.
 
-<a id="LMS1476005"></a>
+\[The signature and depository clause reproduced below followed the text of Article [XX](#DLM326571) in the original Articles of Agreement\]
 
-#### SECTION 3 INAUGURATION OF THE FUND
+Done at Washington, in a single copy which shall remain deposited in the archives of the Government of the United States of America, which shall transmit certified copies to all governments whose names are set forth in Schedule [A](#DLM326584) and to all governments whose membership is approved in accordance with Article II, Section 2.
 
-- (a) As soon as this Agreement enters into force under section 1 of this article, each member shall appoint a Governor and the member having the largest quota shall call the first meeting of the Board of Governors.
-- (b) At the first meeting of the Board of Governors arrangements shall be made for the selection of provisional Executive Directors. The governments of the five countries for which the largest quotas are set forth in Schedule A shall appoint provisional Executive Directors. If one or more of such governments have not become members, the executive directorships they would be entitled to fill shall remain vacant until they become members, or until 1 January 1946, whichever is the earlier. Seven provisional Executive Directors shall be elected in accordance with the provisions of Schedule C and shall remain in office until the date of the first regular election of Executive Directors, which shall be held as soon as practicable after 1 January 1946.
-- (c) The Board of Governors may delegate to the provisional Executive Directors any powers except those which may not be delegated to the Executive Directors.
+<a id="DLM326584"></a>
 
-<a id="LMS1476006"></a>
+## Schedule A QUOTAS
 
-#### SECTION 4 INITIAL DETERMINATION OF PAR VALUES
+(In millions of United States dollar)
 
-- (a) When the Fund is of the opinion that it will shortly be in a position to begin exchange transactions, it shall so notify the members and shall request each member to communicate within 30 days the par value of its currency based on the rates of exchange prevailing on the sixtieth day before the entry into force of this Agreement. No member whose metropolitan territory has been occupied by the enemy shall be required to make such a communication while that territory is a theatre of major hostilities or for such period thereafter as the Fund may determine. When such a member communicates the par value of its currency the provisions of (d) below shall apply.
-- (b) The par value communicated by a member whose metropolitan territory has not been occupied by the enemy shall be the par value of that member’s currency for the purposes of this Agreement unless, within 90 days after the request referred to in (a) above has been received, (i) the member notifies the Fund that it regards the par value as unsatisfactory, or (ii) the Fund notifies the member that in its opinion the par value cannot be maintained without causing recourse to the Fund on the part of that member or others on a scale prejudicial to the Fund and to members. When notification is given under (i) or (ii) above, the Fund and the member shall, within a period determined by the Fund in the light of all relevant circumstances, agree upon a suitable par value for that currency. If the Fund and the member do not agree within the period so determined, the member shall be deemed to have withdrawn from the Fund on the date when the period expires.
-- (c) When the par value of a member’s currency has been established under (b) above, either by the expiration of 90 days without notification, or by agreement after notification, the member shall be eligible to buy from the Fund the currencies of other members to the full extent permitted in this Agreement, provided that the Fund has begun exchange transactions.
-- (d) In the case of a member whose metropolitan territory has been occupied by the enemy, the provisions of (b) above shall apply, subject to the following modifications:
-  - (i) The period of 90 days shall be extended so as to end on a date to be fixed by agreement between the Fund and the member:
-  - (ii) Within the extended period the member may, if the Fund has begun exchange transactions, buy from the Fund with its currency the currencies of other members, but only under such conditions and in such amounts as may be prescribed by the Fund:
-  - (iii) At any time before the date fixed under (i) above, changes may be made by agreement with the Fund in the par value communicated under (a) above.
-- (e) If a member whose metropolitan territory has been occupied by the enemy adopts a new monetary unit before the date to be fixed under (d)(i) above, the par value fixed by that member for the new unit shall be communicated to the Fund and the provisions of (d) above shall apply.
-- (f) Changes in par values agreed with the Fund under this section shall not be taken into account in determining whether a proposed change falls within (i), (ii), or (iii) of Article IV, section 5(c).
-- (g) A member communicating to the Fund a par value for the currency of its metropolitan territory shall simultaneously communicate a value, in terms of that currency, for each separate currency, where such exists, in the territories in respect of which it has accepted this Agreement under section 2(g) of this article, but no member shall be required to make a communication for the separate currency of a territory which has been occupied by the enemy while that territory is a theatre of major hostilities or for such period thereafter as the Fund may determine. On the basis of the par value so communicated, the Fund shall compute the par value of each separate currency. A communication or notification to the Fund under (a), (b), or (d) above regarding the par value of a currency, shall also be deemed, unless the contrary is stated, to be a communication or notification regarding the par value of all the separate currencies referred to above. Any member may, however, make a communication or notification relating to the metropolitan or any of the separate currencies alone. If the member does so, the provisions of the preceding paragraphs (including (d) above, if a territory where a separate currency exists has been occupied by the enemy) shall apply to each of these currencies separately.
-- (h) The Fund shall begin exchange transactions at such date as it may determine after members having 65 per cent of the total of the quotas set forth in Schedule A have become eligible, in accordance with the preceding paragraphs of this section, to purchase the currencies of other members, but in no event until after major hostilities in Europe have ceased.
-- (i) The Fund may postpone exchange transactions with any member if its circumstances are such that, in the opinion of the Fund, they would lead to use of the resources of the Fund in a manner contrary to the purposes of this Agreement or prejudicial to the Fund or the members.
-- (j) The par values of the currencies of governments which indicate their desire to become members after 31 December 1945 shall be determined in accordance with the provisions of Article II, section 2.
-
-Done at Washington, in a single copy which shall remain deposited in the archives of the Government of the United States of America which shall transmit certified copies to all governments whose names are set forth in Schedule A and to all governments whose membership is approved in accordance with Article II, section 2.
-
-\[*Here follow the signatures*.\]
-
-<a id="LMS1476008"></a>
-
-#### SCHEDULE A QUOTAS
-
-|  | $ U.S. (million) |  | $ U.S. (million) |
+| Australia | 200 | India | 400 |
 | --- | --- | --- | --- |
-| Australia | 200 | Iran | 25 |
-| Belgium | 225 | Iraq | 8 |
-| Bolivia | 10 | Liberia | 0·5 |
-| Brazil | 150 | Luxembourg | 10 |
-| Canada | 300 | Mexico | 90 |
-| Chile | 50 | Netherlands | 275 |
-| China | 550 | New Zealand | 50 |
-| Colombia | 50 | Nicaragua | 2 |
-| Costa Rica | 5 | Norway | 50 |
-| Cuba | 50 | Panama | 0·5 |
-| Czechoslovakia | 125 | Paraguay | 2 |
-| Denmark\* | \* | Peru | 25 |
-| Dominican Republic | 5 | Philippine Commonwealth | 15 |
-| Ecuador | 5 | Poland | 125 |
-| Egypt | 45 | Union of South Africa | 100 |
-| El Salvador | 2·5 | Union of Soviet Socialist |  |
-| Ethiopia | 6 | Republics | 1,200 |
-| France | 450 | United Kingdom | 1,300 |
-| Greece | 40 | United States | 2,750 |
+| Belgium | 225 | Iran | 25 |
+| Bolivia | 10 | Iraq | 8 |
+| Brazil | 150 | Liberia | .5 |
+| Canada | 300 | Luxembourg | 10 |
+| Chile | 50 | Mexico | 90 |
+| China | 550 | Netherlands | 275 |
+| Colombia | 50 | New Zealand | 50 |
+| Costa Rica | 5 | Nicaragua | 2 |
+| Cuba | 50 | Norway | 50 |
+| Czechoslovakia | 125 | Panama | .5 |
+| \*Denmark | \* | Paraguay | 2 |
+| Dominican Republic | 5 | Peru | 25 |
+| Ecuador | 5 | Phillipine Commonwealth | 15 |
+| Egypt | 45 | Poland | 125 |
+| El Salvador | 2.5 | Union of South Africa | 100 |
+| Ethiopia | 6 | Union of Soviet Socialist Republic | 1200 |
+| France | 450 | United Kingdom | 1300 |
+| Greece | 40 | United States | 2750 |
 | Guatemala | 5 | Uruguay | 15 |
 | Haiti | 5 | Venezuela | 15 |
-| Honduras | 2·5 | Yugoslavia | 60 |
-| Iceland | 1 |  |  |
-| India | 400 | Total | 8,800 |
+| Honduras | 2.5 | Yugoslavia | 60 |
+| Iceland | 1 | Total | 9100 |
+| \*The quota of Denmark shall be determined by the Fund after the Danish Government has declared its readiness to sign this Agreement but before signature takes place. |  |  |  |
 
-\*The quota of Denmark shall be determined by the Fund after the Danish Government has declared its readiness to sign this Agreement but before signature takes place.
+<a id="DLM326586"></a>
 
-<a id="LMS1476009"></a>
+## Schedule B TRANSITIONAL PROVISIONS WITH RESPECT TO REPURCHASE, PAYMENT OF ADDITIONAL SUBSCRIPTIONS, GOLD, AND CERTAIN OPERATIONAL MATTERS
 
-#### SCHEDULE B PROVISIONS WITH RESPECT TO REPURCHASE BY A MEMBER OF ITS CURRENCY HELD BY THE FUND
+<a id="DLM326587"></a>
 
-- (1.) In determining the extent to which repurchase of a member’s currency from the Fund under Article V, section 7(b), shall be made with each type of monetary reserve, that is, with gold and with each convertible currency, the following rule, subject to 2 below, shall apply:
-  - (a) If the member’s monetary reserves have not increased during the year, the amount payable to the Fund shall be distributed among all types of reserves in proportion to the member’s holdings thereof at the end of the year:
-  - (b) If the member’s monetary reserves have increased during the year, a part of the amount payable to the Fund equal to one-half of the increase shall be distributed among those types of reserves which have increased in proportion to the amount by which each of them has increased. The remainder of the sum payable to the Fund shall be distributed among all types of reserves in proportion to the member’s remaining holdings thereof:
-  - (c) If after all the repurchases required under Article V, section 7(b), had been made, the result would exceed any of the limits specified in Article V, section 7(c), the Fund shall require such repurchases to be made by the members proportionately in such manner that the limits will not be exceeded.
-- (2.) The Fund shall not acquire the currency of any non-member under Article V, section 7(b) and (c).
-- (3.) In calculating monetary reserves and the increase in monetary reserves during any year for the purpose of Article V, section 7(b) and (c), no account shall be taken, unless deductions have otherwise been made by the member for such holdings, of any increase in those monetary reserves which is due to currency previously inconvertible having become convertible during the year; or to holdings which are the proceeds of a long-term or medium-term loan contracted during the year; or to holdings which have been transferred or set aside for repayment of a loan during the subsequent year.
-- (4.) In the case of members whose metropolitan territories have been occupied by the enemy, gold newly produced during the five years after the entry into force of this Agreement from mines located within their metropolitan territories shall not be included in computations of their monetary reserves or of increases in their monetary reserves.
+#### 1
 
-<a id="LMS1476010"></a>
+Repurchase obligations that have accrued pursuant to Article V, Section [7(b)](#DLM326555) before the date of the second amendment of this Agreement and that remain undischarged at that date shall be discharged not later than the date or dates at which the obligations had to be discharged in accordance with the provisions of this Agreement before the second amendment.
 
-#### SCHEDULE C ELECTION OF EXECUTIVE DIRECTORS
+<a id="DLM326588"></a>
 
-- (1.) The election of the elective Executive Directors shall be by ballot of the Governors eligible to vote under Article XII, section 3(b)(iii) and (iv).
-- (2.) In balloting for the five Directors to be elected under Article XII, section 3(b)(iii), each of the Governors eligible to vote shall cast for one person all of the votes to which he is entitled under Article XII, section 5(a). The five persons receiving the greatest number of votes shall be Directors, provided that no person who received less than 19 per cent of the total number of votes that can be cast (eligible votes) shall be considered elected.
-- (3.) When five persons are not elected in the first ballot, a second ballot shall be held in which the person who received the lowest number of votes shall be ineligible for election and in which there shall vote only (a) those Governors who voted in the first ballot for a person not elected, and (b) those Governors whose votes for a person elected are deemed under 4 below to have raised the votes cast for that person above 20 per cent of the eligible votes.
-- (4.) In determining whether the votes cast by a Governor are to be deemed to have raised the total of any person above 20 per cent of the eligible votes, the 20 per cent shall be deemed to include, first, the votes of the Governor casting the largest number of votes for such person, then the votes of the Governor casting the next largest number, and so on until 20 per cent is reached.
-- (5.) Any Governor part of whose votes must be counted in order to raise the total of any person above 19 per cent shall be considered as casting all of his votes for such person even if the total votes for such person thereby exceed 20 per cent.
-- (6.) If, after the second ballot, five persons have not been elected, further ballots shall be held on the same principles until five persons have been elected, provided that after four persons are elected, the fifth may be elected by a simple majority of the remaining votes and shall be deemed to have been elected by all such votes.
-- (7.) The Directors to be elected by the American Republics under Article XII, section 3(b)(iv), shall be elected as follows:
-  - (a) Each of the Directors shall be elected separately:
-  - (b) In the election of the first Director, each Governor representing an American Republic eligible to participate in the election shall cast for one person all the votes to which he is entitled. The person receiving the largest number of votes shall be elected provided that he has received not less than 45 per cent of the total votes:
-  - (c) If no person is elected on the first ballot, further ballots shall be held, in each of which the person receiving the lowest number of votes shall be eliminated, until one person receives a number of votes sufficient for election under (b) above:
-  - (d) Governors whose votes contributed to the election of the first Director shall take no part in the election of the second Director:
-  - (e) Persons who did not succeed in the first election shall not be ineligible for election as the second Director:
-  - (f) A majority of the votes which can be cast shall be required for election of the second Director. If at the first ballot no person receives a majority, further ballots shall be held in each of which the person receiving the lowest number of votes shall be eliminated, until some person obtains a majority.
-  - (g) The second Director shall be deemed to have been elected by all the votes which could have been cast in the ballot securing his election.
+#### 2
 
-<a id="LMS1476011"></a>
+A member shall discharge with special drawing rights any obligation to pay gold to the Fund in repurchase or as a subscription that is outstanding at the date of the second amendment of this Agreement, but the Fund may prescribe that these payments may be made in whole or in part in the currencies of other members specified by the Fund. A non- participant shall discharge an obligation that must be paid in special drawing rights pursuant to this provision with the currencies of other members specified by the Fund.
 
-#### SCHEDULE D SETTLEMENT OF ACCOUNTS WITH MEMBERS WITHDRAWING
+<a id="DLM326589"></a>
 
-- (1.) The Fund shall be obligated to pay to a member withdrawing an amount equal to its quota, plus any other amounts due to it from the Fund, less any amounts due to the Fund, including charges accruing after the date of its withdrawal; but no payment shall be made until six months after the date of withdrawal. Payments shall be made in the currency of the withdrawing member.
-- (2.) If the Fund’s holdings of the currency of the withdrawing member are not sufficient to pay the net amount due from the Fund, the balance shall be paid in gold, or in such other manner as may be agreed. If the Fund and the withdrawing member do not reach agreement within six months of the date of withdrawal, the currency in question held by the Fund shall be paid forthwith to the withdrawing member. Any balance due shall be paid in 10 half-yearly instalments during the ensuing five years. Each such instalment shall be paid, at the option of the Fund, either in the currency of the withdrawing member acquired after its withdrawal or by the delivery of gold.
-- (3.) If the Fund fails to meet any instalment which is due in accordance with the preceding paragraphs, the withdrawing member shall be entitled to require the Fund to pay the instalment in any currency held by the Fund with the exception of any currency which has been declared scarce under Article VII, section 3.
-- (4.) If the Fund’s holdings of the currency of a withdrawing member exceed the amount due to it, and if agreement on the method of settling accounts is not reached within six months of the date of withdrawal, the former member shall be obligated to redeem such excess currency in gold or, at its option, in the currencies of members which at the time of redemption are convertible. Redemption shall be made at the parity existing at the time of withdrawal from the Fund. The withdrawing member shall complete redemption within five years of the date of withdrawal, or within such longer period as may be fixed by the Fund, but shall not be required to redeem in any half-yearly period more than one-tenth of the Fund’s excess holdings of its currency at the date of withdrawal plus further acquisitions of the currency during such half-yearly period. If the withdrawing member does not fulfil this obligation, the Fund may in an orderly manner liquidate in any market the amount of currency which should have been redeemed.
-- (5.) Any member desiring to obtain the currency of a member which has withdrawn shall acquire it by purchase from the Fund, to the extent that such member has access to the resources of the Fund and that such currency is available under 4 above.
-- (6.) The withdrawing member guarantees the unrestricted use at all times of the currency disposed of under 4 and 5 above for the purchase of goods or for payment of sums due to it or to persons within its territories. It shall compensate the Fund for any loss resulting from the difference between the par value of its currency on the date of withdrawal and the value realised by the Fund on disposal under 4 and 5 above.
-- (7.) In the event of the Fund going into liquidation under Article XVI, section 2, within six months of the date on which the member withdraws, the account between the Fund and that government shall be settled in accordance with Article XVI, section 2, and Schedule E.
+#### 3
 
-<a id="LMS1476012"></a>
+For the purposes of 2 above 0.888 671 gram of fine gold shall be equivalent to one special drawing right, and the amount of currency payable under 2 above shall be determined on that basis and on the basis of the value of the currency in terms of the special drawing right at the date of discharge.
 
-#### SCHEDULE E ADMINISTRATION OF LIQUIDATION
+<a id="DLM326590"></a>
 
-- (1.) In the event of liquidation the liabilities of the Fund other than the repayment of subscriptions shall have priority in the distribution of the assets of the Fund. In meeting each such liability the Fund shall use its assets in the following order:
-  - (a) The currency in which the liability is payable:
-  - (b) Gold:
-  - (c) All other currencies in proportion, so far as may be practicable, to the quotas of the members.
-- (2.) After the discharge of the Fund’s liabilities in accordance with 1 above, the balance of the Fund’s assets shall be distributed and apportioned as follows:
-  - (a) The Fund shall distribute its holdings of gold among the members whose currencies are held by the Fund in amounts less than their quotas. These members shall share the gold so distributed in the proportions of the amounts by which their quotas exceed the Fund’s holdings of their currencies:
-  - (b) The Fund shall distribute to each member one-half the Fund’s holdings of its currency but such distribution shall not exceed 50 per cent of its quota:
-  - (c) The Fund shall apportion the remainder of its holdings of each currency among all the members in proportion to the amounts due to each member after the distributions under (a) and (b) above.
-- (3.) Each member shall redeem the holdings of its currency apportioned to other members under 2(c) above, and shall agree with the Fund within three months after a decision to liquidate upon an orderly procedure for such redemption.
-- (4.) If a member has not reached agreement with the Fund within the three-month period referred to in 3 above, the Fund shall use the currencies of other members apportioned to that member under 2(c) above to redeem the currency of that member apportioned to other members. Each currency apportioned to a member which has not reached agreement shall be used, so far as possible, to redeem its currency apportioned to the members which have made agreements with the Fund under 3 above.
-- (5.) If a member has reached agreement with the Fund in accordance with 3 above, the Fund shall use the currencies of other members apportioned to that member under 2(c) above to redeem the currency of that member apportioned to other members which have made agreements with the Fund under 3 above. Each amount so redeemed shall be redeemed in the currency of the member to which it was apportioned.
-- (6.) After carrying out the preceding paragraphs, the Fund shall pay to each member the remaining currencies held for its account.
-- (7.) Each member whose currency has been distributed to other members under 6 above shall redeem such currency in gold or, at its option, in the currency of the member requesting redemption, or in such other manner as may be agreed between them. If the members involved do not otherwise agree, the member obligated to redeem shall complete redemption within five years of the date of distribution, but shall not be required to redeem in any half-yearly period more than one-tenth of the amount distributed to each other member. If the member does not fulfil this obligation, the amount of currency which should have been redeemed may be liquidated in an orderly manner in any market.
-- (8.) Each member whose currency has been distributed to other members under 6 above guarantees the unrestricted use of such currency at all times for the purchase of goods or for payment of sums due to it or to persons in its territories. Each member so obligated agrees to compensate other members for any loss resulting from the difference between the par value of its currency on the date of the decision to liquidate the Fund and the value realised by such members on disposal of its currency.
+#### 4
 
-<a id="LMS1476087"></a>
+A member's currency held by the Fund in excess of 75 percent of the member's quota at the date of the second amendment of this Agreement and not subject to repurchase under 1 above shall be repurchased in accordance with the following rules:
 
-## SECOND SCHEDULE ARTICLES OF AGREEMENT OF THE INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT
+- (i) Holdings that resulted from a purchase shall be repurchased in accordance with the policy on the use of the Fund's general resources under which the purchase was made.
+- (ii) Other holdings shall be repurchased not later than 4 years after the date of the second amendment of this Agreement.
 
-Sections 2, 7, 8(2)
+<a id="DLM326591"></a>
+
+#### 5
+
+Repurchases under 1 above that are not subject to 2 above, repurchases under 4 above, and any specification of currencies under 2 above shall be in accordance with Article V, Section [7(i)](#DLM326555).
+
+<a id="DLM326592"></a>
+
+#### 6
+
+All rules and regulations, rates, procedures, and decisions in effect at the date of the second amendment of this Agreement shall remain in effect until they are changed in accordance with the provisions of this Agreement.
+
+<a id="DLM326593"></a>
+
+#### 7
+
+To the extent that arrangements equivalent in effect to (a) and (b) below have not been completed before the date of the second amendment of this Agreement, the Fund shall:
+
+- (a) sell up to 25 million ounces of fine gold held by it on August 31, 1975 to those members that were members on that date and that agree to buy it, in proportion to their quotas on that date. The sale to a member under this subparagraph (a) shall be made in exchange for its currency and at a price equivalent at the time of sale to one special drawing right per 0.888 671 gram of fine gold, and
+- (b) sell up to 25 million ounces of fine gold held by it on August 31, 1975 for the benefit of developing members that were members on that date, provided, however, that the part of any profits or surplus value of the gold that corresponds to the proportion of such a member's quota on August 31, 1975 to the total of the quotas of all members on that date shall be transferred directly to each such member. The requirements under Article V, Section [12(c)](#DLM326555) that the Fund consult a member, obtain a member's concurrence, or exchange a member's currency for the currencies of other members in certain circumstances shall apply with respect to currency received by the Fund as a result of sales of gold under this provision, other than sales to a member in return for its own currency, and placed in the General Resources Account.
+
+Upon the sale of gold under this paragraph 7, an amount of the proceeds in the currencies received equivalent at the time of sale to one special drawing right per 0.888 671 gram of fine gold shall be placed in the General Resources Account and other assets held by the Fund under arrangements pursuant to (b) above shall be held separately from the general resources of the Fund. Assets that remain subject to disposition by the Fund upon termination of arrangements pursuant to (b) above shall be transferred to the Special Disbursement Account.
+
+<a id="DLM326594"></a>
+
+## Schedule C PAR VALUES
+
+<a id="DLM326595"></a>
+
+#### 1
+
+The Fund shall notify members that par values may be established for the purposes of this Agreement, in accordance with Article IV, Sections [1](#DLM326555), [3](#DLM326555), [4](#DLM326555), and [5](#DLM326555) and this Schedule, in terms of the special drawing right, or in terms of such other common denominator as is prescribed by the Fund. The common denominator shall not be gold or a currency.
+
+<a id="DLM326596"></a>
+
+#### 2
+
+A member that intends to establish a par value for its currency shall propose a par value to the Fund within a reasonable time after notice is given under 1 above.
+
+<a id="DLM326597"></a>
+
+#### 3
+
+Any member that does not intend to establish a par value for its currency under 1 above shall consult with the Fund and ensure that its exchange arrangements are consistent with the purposes of the Fund and are adequate to fulfil its obligations under Article IV, Section [1](#DLM326555).
+
+<a id="DLM326598"></a>
+
+#### 4
+
+The Fund shall concur in or object to a proposed par value within a reasonable period after receipt of the proposal. A proposed par value shall not take effect for the purposes of this Agreement if the Fund objects to it, and the member shall be subject to 3 above. The Fund shall not object because of the domestic social or political policies of the member proposing the par value.
+
+<a id="DLM326599"></a>
+
+#### 5
+
+Each member that has a par value for its currency undertakes to apply appropriate measures consistent with this Agreement in order to ensure that the maximum and the minimum rates for spot exchange transactions taking place within its territories between its currency and the currencies of other members maintaining par values shall not differ from parity by more than 4 1/2 percent or by such other margin or margins as the Fund may adopt by an 85 percent majority of the total voting power.
+
+<a id="DLM326900"></a>
+
+#### 6
+
+A member shall not propose a change in the par value of its currency except to correct, or prevent the emergence of, a fundamental disequilibrium. A change may be made only on the proposal of the member and only after consultation with the Fund.
+
+<a id="DLM326901"></a>
+
+#### 7
+
+When a change is proposed, the Fund shall concur in or object to the proposed par value within a reasonable period after receipt of the proposal. The Fund shall concur if it is satisfied that the change is necessary to correct, or prevent the emergence of, a fundamental disequilibrium. The Fund shall not object because of the domestic social or political policies of the member proposing the change. A proposed change in par value shall not take effect for the purposes of this Agreement if the Fund objects to it. If a member changes the par value of its currency despite the objection of the Fund, the member shall be subject to Article XXVI, Section [2](#DLM326577). Maintenance of an unrealistic par value by a member shall be discouraged by the Fund.
+
+<a id="DLM326902"></a>
+
+#### 8
+
+The par value of a member's currency established under this Agreement shall cease to exist for the purposes of this Agreement if the member informs the Fund that it intends to terminate the par value. The Fund may object to the termination of a par value by a decision taken by an 85 percent majority of the total voting power. If a member terminates a par value for its currency despite the objection of the Fund, the member shall be subject to Article XXVI, Section [2](#DLM326577). A par value established under this Agreement shall cease to exist for the purposes of this Agreement if the member terminates the par value despite the objection of the Fund, or if the Fund finds that the member does not maintain rates for a substantial volume of exchange transactions in accordance with 5 above, provided that the Fund may not make such finding unless it has consulted the member and given it 60 days notice of the Fund's intention to consider whether to make a finding.
+
+<a id="DLM326903"></a>
+
+#### 9
+
+If the par value of the currency of a member has ceased to exist under 8 above, the member shall consult with the Fund and ensure that its exchange arrangements are consistent with the purposes of the Fund and are adequate to fulfil its obligations under Article IV, Section [1](#DLM326555).
+
+<a id="DLM326904"></a>
+
+#### 10
+
+A member for whose currency the par value has ceased to exist under 8 above may, at any time, propose a new par value for its currency.
+
+<a id="DLM326905"></a>
+
+#### 11
+
+Notwithstanding 6 above, the Fund, by a 70 percent majority of the total voting power, may make uniform proportionate changes in all par values if the special drawing right is the common denominator and the changes will not affect the value of the special drawing right. The par value of a member's currency shall, however, not be changed under this provision if, within 7 days after the Fund's action, the member informs the Fund that it does not wish the par value of its currency to be changed by such action.
+
+<a id="DLM326906"></a>
+
+## Schedule D COUNCIL
+
+<a id="DLM326907"></a>
+
+#### 1
+
+- (a) Each member that appoints an Executive Director and each group of members that has the number of votes allotted to them cast by an elected Executive Director shall appoint to the Council one Councillor, who shall be a Governor, Minister in the government of a member, or person of comparable rank, and may appoint not more than 7 Associates. The Board of Governors may change, by an 85 percent majority of the total voting power, the number of Associates who may be appointed. A Councillor or Associate shall serve until a new appointment is made or until the next regular election of Executive Directors, whichever shall occur sooner.
+- (b) Executive Directors, or in their absence their Alternates, and Associates shall be entitled to attend meetings of the Council, unless the Council decides to hold a restricted session. Each member and each group of members that appoints a Councillor shall appoint an Alternate who shall be entitled to attend a meeting of the Council when the Councillor is not present, and shall have full power to act for the Councillor.
+
+<a id="DLM326908"></a>
+
+#### 2
+
+- (a) The Council shall supervise the management and adaptation of the international monetary system, including the continuing operation of the adjustment process and developments in global liquidity, and in this connection shall review developments in the transfer of real resources to developing countries.
+- (b) The Council shall consider proposals pursuant to Article [XXVIII (a)](#DLM326580) to amend the Articles of Agreement.
+
+<a id="DLM326909"></a>
+
+#### 3
+
+- (a) The Board of Governors may delegate to the Council authority to exercise any powers of the Board of Governors except the powers conferred directly by this Agreement on the Board of Governors.
+- (b) Each Councillor shall be entitled to cast the number of votes allotted under Article XII, Section [5](#DLM326562) to the member or group of members appointing him. A Councillor appointed by a group of members may cast separately the votes allotted to each member in the group. If the number of votes allotted to a member cannot be cast by an Executive Director, the member may make arrangements with a Councillor for casting the number of votes allotted to the member.
+- (c) The Council shall not take any action pursuant to powers delegated by the Board of Governors that is inconsistent with any action taken by the Board of Governors and the Executive Board shall not take any action pursuant to powers delegated by the Board of Governors that is inconsistent with any action taken by either the Board of Governors or the Council.
+
+<a id="DLM326910"></a>
+
+#### 4
+
+The Council shall select a Councillor as chairman, shall adopt regulations as may be necessary or appropriate to perform its functions, and shall determine any aspect of its procedure. The Council shall hold such meetings as may be provided for by the Council or called by the Executive Board.
+
+<a id="DLM326911"></a>
+
+#### 5
+
+- (a) The Council shall have powers corresponding to those of the Executive Board under the following provisions: Article XII, Section 2(c), (f), (g), and (j); Article XVIII, Section 4(a) and Section 4(c)(iv); Article XXIII, Section 1; and Article XXVII, Section 1(a).
+- (b) For decisions by the Council on matters pertaining exclusively to the Special Drawing Rights Department only Councillors appointed by a member that is a participant or a group of members at least one member of which is a participant shall be entitled to vote. Each of these Councillors shall be entitled to cast the number of votes allotted to the member which is a participant that appointed him or to the members that are participants in the group of members that appointed him, and may cast the votes allotted to a participant with which arrangements have been made pursuant to the last sentence of [3(b)](#DLM326909) above.
+- (c) The Council may by regulation establish a procedure whereby the Executive Board may obtain a vote of the Councillors on a specific question without a meeting of the Council when in the judgment of the Executive Board an action must be taken by the Council which should not be postponed until the next meeting of the Council and which does not warrant the calling of a special meeting.
+- (d) Article IX, Section [8](#DLM326559) shall apply to Councillors, their Alternates, and Associates, and to any other person entitled to attend a meeting of the Council.
+- (e) For the purposes of [(b)](#DLM326911) and [3(b)](#DLM326909) above, an agreement under Article XII, Section [3(i)(ii)](#DLM326562) by a member, or by a member that is a participant, shall entitle a councillor to vote and cast the number of votes allotted to the member.
+- (f) When an Executive Director is entitled to cast the number of votes allotted to a member pursuant to Article XII, Section [3(i)(v)](#DLM326562), the Councillor appointed by the group whose members elected such Executive Director shall be entitled to vote and cast the number of votes allotted to such member. The member shall be deemed to have participated in the appointment of the Councillor entitled to vote and cast the number of votes allotted to the member.
+
+<details><summary>Amendment history</summary>
+
+- New FIRST SCHEDULE Schedule D, paragraph 5(f) was inserted by section 2(3) of 1992 No 132.
+
+</details>
+
+<a id="DLM326913"></a>
+
+#### 6
+
+The first sentence of Article XII, Section [2(a)](#DLM326562) shall be deemed to include a reference to the Council.
+
+<a id="DLM326914"></a>
+
+## Schedule E ELECTION OF EXECUTIVE DIRECTORS
+
+<a id="DLM326915"></a>
+
+#### 1
+
+The election of the elective Executive Directors shall be by ballot of the Governors eligible to vote.
+
+<a id="DLM326916"></a>
+
+#### 2
+
+In balloting for the Executive Directors to be elected, each of the Governors eligible to vote shall cast for one person all of the votes to which he is entitled under Article XII, Section [5(a)](#DLM326562). The 15 persons receiving the greatest number of votes shall be Executive Directors, provided that no person who received less than 4 percent of the total number of votes that can be cast (eligible votes) shall be considered elected.
+
+<a id="DLM326917"></a>
+
+#### 3
+
+When 15 persons are not elected in the first ballot, a second ballot shall be held in which there shall vote only (a) those Governors who voted in the first ballot for a person not elected, and (b) those Governors whose votes for a person elected are deemed under 4 below to have raised the votes cast for that person above 9 percent of the eligible votes. If in the second ballot there are more candidates than the number of Executive Directors to be elected, the person who received the lowest number of votes in the first ballot shall be ineligible for election.
+
+<a id="DLM326918"></a>
+
+#### 4
+
+In determining whether the votes cast by a Governor are to be deemed to have raised the total of any person above 9 percent of the eligible votes the 9 percent shall be deemed to include, first, the votes of the Governor casting the largest number of votes for such person, then the votes of the Governor casting the next largest number, and so on until 9 percent is reached.
+
+<a id="DLM326919"></a>
+
+#### 5
+
+Any Governor part of whose votes must be counted in order to raise the total of any person above 4 percent shall be considered as casting all of his votes for such person even if the total votes for such person thereby exceed 9 percent.
+
+<a id="DLM326920"></a>
+
+#### 6
+
+If, after the second ballot, 15 persons have not been elected, further ballots shall be held on the same principles until 15 persons have been elected, provided that after 14 persons are elected, the 15th may be elected by a simple majority of the remaining votes and shall be deemed to have been elected by all such votes.
+
+<a id="DLM326921"></a>
+
+## Schedule F DESIGNATION
+
+During the first basic period the rules for designation shall be as follows:
+
+- (a) Participants subject to designation under Article XIX, Section [5(a)(i)](#DLM326570) shall be designated for such amounts as will promote over time equality in the ratios of the participants' holdings of special drawing rights in excess of their net cumulative allocations to their official holdings of gold and foreign exchange.
+- (b) The formula to give effect to (a) above shall be such that participants subject to designation shall be designated:
+  - (i) in proportion to their official holdings of gold and foreign exchange when the ratios described in (a) above are equal; and
+  - (ii) in such manner as gradually to reduce the difference between the ratios described in (a) above that are low and the ratios that are high.
+
+<a id="DLM326922"></a>
+
+## Schedule G RECONSTITUTION
+
+<a id="DLM326923"></a>
+
+#### 1
+
+During the first basic period the rules for reconstitution shall be as follows:
+
+- (a)
+  - (i) A participant shall so use and reconstitute its holdings of special drawing rights that, 5 years after the first allocation and at the end of each calendar quarter thereafter, the average of its total daily holdings of special drawing rights over the most recent 5-year period will be not less than 30 percent of the average of its daily net cumulative allocation of special drawing rights over the same period:
+  - (ii) Two years after the first allocation and at the end of each calendar month thereafter the Fund shall make calculations for each participant so as to ascertain whether and to what extent the participant would need to acquire special drawing rights between the date of the calculation and the end of any 5-year period in order to comply with the requirement in (a)(i) above. The Fund shall adopt regulations with respect to the bases on which these calculations shall be made and with respect to the timing of the designation of participants under Article XIX, Section [5(a)(ii)](#DLM326570), in order to assist them to comply with the requirement in (a)(i) above:
+  - (iii) The Fund shall give special notice to a participant when the calculations under (a)(ii) above indicate that it is unlikely that the participant will be able to comply with the requirement in (a)(i) above unless it ceases to use special drawing rights for the rest of the period for which the calculation was made under (a)(ii) above:
+  - (iv) A participant that needs to acquire special drawing rights to fulfil this obligation shall be obligated and entitled to obtain them, for currency acceptable to the Fund, in a transaction with the Fund conducted through the General Resources Account. If sufficient special drawing rights to fulfil this obligation cannot be obtained in this way, the participant shall be obligated and entitled to obtain them with a freely usable currency from a participant which the Fund shall specify:
+- (b) Participants shall also pay due regard to the desirability of pursuing over time a balanced relationship between their holdings of special drawing rights and their other reserves.
+
+<a id="DLM326924"></a>
+
+#### 2
+
+If a participant fails to comply with the rules for reconstitution, the Fund shall determine whether or not the circumstances justify suspension under Article XXIII, Section [2(b)](#DLM326574).
+
+<a id="DLM326925"></a>
+
+## Schedule H TERMINATION OF PARTICIPATION
+
+<a id="DLM326926"></a>
+
+#### 1
+
+If the obligation remaining after the setoff under Article XXIV, Section [2(b)](#DLM326575) is to the terminating participant and agreement on settlement between the Fund and the terminating participant is not reached within 6 months of the date of termination, the Fund shall redeem this balance of special drawing rights in equal half-yearly instalments within a maximum of 5 years of the date of termination. The Fund shall redeem this balance as it may determine, either (a) by the payment to the terminating participant of the amounts provided by the remaining participants to the Fund in accordance with Article XXIV, Section [5](#DLM326575), or (b) by permitting the terminating participant to use its special drawing rights to obtain its own currency or a freely usable currency from a participant specified by the Fund, the General Resources Account, or any other holder.
+
+<a id="DLM326927"></a>
+
+#### 2
+
+If the obligation remaining after the setoff under Article XXIV, Section [2(b)](#DLM326575) is to the Fund and agreement on settlement is not reached within 6 months of the date of termination, the terminating participant shall discharge this obligation in equal half-yearly instalments within 3 years of the date of termination or within such longer period as may be fixed by the Fund. The terminating participant shall discharge this obligation, as the Fund may determine, either (a) by the payment to the Fund of a freely usable currency, or (b) by obtaining special drawing rights, in accordance with Article XXIV, Section [6](#DLM326575), from the General Resources Account or in agreement with a participant specified by the Fund or from any other holder, and the setoff of these special drawing rights against the instalment due.
+
+<a id="DLM326928"></a>
+
+#### 3
+
+Instalments under either 1 or 2 above shall fall due 6 months after the date of termination and at intervals of 6 months thereafter.
+
+<a id="DLM326929"></a>
+
+#### 4
+
+In the event of the Special Drawing Rights Department going into liquidation under Article [XXV](#DLM326576) within 6 months of the date a participant terminates its participation, the settlement between the Fund and that government shall be made in accordance with Article [XXV](#DLM326576) and Schedule [I](#DLM326930).
+
+<a id="DLM326930"></a>
+
+## Schedule I ADMINISTRATION OF LIQUIDATION OF THE SPECIAL DRAWING RIGHTS DEPARTMENT
+
+<a id="DLM326931"></a>
+
+#### 1
+
+In the event of liquidation of the Special Drawing Rights Department, participants shall discharge their obligations to the Fund in 10 half- yearly instalments, or in such longer period as the Fund may decide is needed, in a freely usable currency and the currencies of participants holding special drawing rights to be redeemed in any instalment to the extent of such redemption, as determined by the Fund. The first half-yearly payment shall be made 6 months after the decision to liquidate the Special Drawing Rights Department.
+
+<a id="DLM326932"></a>
+
+#### 2
+
+If it is decided to liquidate the Fund within 6 months of the date of the decision to liquidate the Special Drawing Rights Department, the liquidation of the Special Drawing Rights Department shall not proceed until special drawing rights held in the General Resources Account have been distributed in accordance with the following rule:
+
+After the distributions made under [2(a)](#DLM326952) and [(b)](#DLM326952) of Schedule K, the Fund shall apportion its special drawing rights held in the General Resources Account among all members that are participants in proportion to the amounts due to each participant after the distribution under 2(b). To determine the amount due to each member for the purpose of apportioning the remainder of its holdings of each currency under [2(d)](#DLM326952) of Schedule K, the Fund shall deduct the distribution of special drawing rights made under this rule.
+
+<a id="DLM326933"></a>
+
+#### 3
+
+With the amounts received under 1 above, the Fund shall redeem special drawing rights held by holders in the following manner and order:
+
+- (a) Special drawing rights held by governments that have terminated their participation more than 6 months before the date the Board of Governors decides to liquidate the Special Drawing Rights Department shall be redeemed in accordance with the terms of any agreement under Article [XXIV](#DLM326576) or Schedule [H](#DLM326925):
+- (b) Special drawing rights held by holders that are not participants shall be redeemed before those held by participants, and shall be redeemed in proportion to the amount held by each holder:
+- (c) The Fund shall determine the proportion of special drawing rights held by each participant in relation to its net cumulative allocation. The Fund shall first redeem special drawing rights from the participants with the highest proportion until this proportion is reduced to that of the second highest proportion; the Fund shall then redeem the special drawing rights held by these participants in accordance with their net cumulative allocations until the proportions are reduced to that of the third highest proportion; and this process shall be continued until the amount available for redemption is exhausted.
+
+<a id="DLM326934"></a>
+
+#### 4
+
+Any amount that a participant will be entitled to receive in redemption under 3 above shall be set off against any amount to be paid under 1 above.
+
+<a id="DLM326935"></a>
+
+#### 5
+
+During liquidation the Fund shall pay interest on the amount of special drawing rights held by holders, and each participant shall pay charges on the net cumulative allocation of special drawing rights to it less the amount of any payments made in accordance with 1 above. The rates of interest and charges and the time of payment shall be determined by the Fund. Payments of interest and charges shall be made in special drawing rights to the extent possible. A participant that does not hold sufficient special drawing rights to meet any charges shall make the payment with a currency specified by the Fund. Special drawing rights received as charges in amounts needed for administrative expenses shall not be used for the payment of interest, but shall be transferred to the Fund and shall be redeemed first and with the currencies used by the Fund to meet its expenses.
+
+<a id="DLM326936"></a>
+
+#### 6
+
+While a participant is in default with respect to any payment required by 1 or 5 above, no amounts shall be paid to it in accordance with 3 or 5 above.
+
+<a id="DLM326937"></a>
+
+#### 7
+
+If after the final payments have been made to participants each participant not in default does not hold special drawing rights in the same proportion to its net cumulative allocation, those participants holding a lower proportion shall purchase from those holding a higher proportion such amounts in accordance with arrangements made by the Fund as will make the proportion of their holdings of special drawing rights the same. Each participant in default shall pay to the Fund its own currency in an amount equal to its default. The Fund shall apportion this currency and any residual claims among participants in proportion to the amount of special drawing rights held by each and these special drawing rights shall be cancelled. The Fund shall then close the books of the Special Drawing Rights Department and all of the Fund's liabilities arising from the allocations of special drawing rights and the administration of the Special Drawing Rights Department shall cease.
+
+<a id="DLM326938"></a>
+
+#### 8
+
+Each participant whose currency is distributed to other participants under this Schedule guarantees the unrestricted use of such currency at all times for the purchase of goods or for payments of sums due to it or to persons in its territories. Each participant so obligated agrees to compensate other participants for any loss resulting from the difference between the value at which the Fund distributed its currency under this Schedule and the value realised by such participants on disposal of its currency.
+
+<a id="DLM326939"></a>
+
+## Schedule J SETTLEMENT OF ACCOUNTS WITH MEMBERS WITHDRAWING
+
+<a id="DLM326940"></a>
+
+#### 1
+
+The settlement of accounts with respect to the General Resources Account shall be made according to 1 to 6 of this Schedule. The Fund shall be obligated to pay to a member withdrawing an amount equal to its quota, plus any other amounts due to it from the Fund, less any amounts due to the Fund, including charges accruing after the date of its withdrawal; but no payment shall be made until 6 months after the date of withdrawal. Payments shall be made in the currency of the withdrawing member, and for this purpose the Fund may transfer to the General Resources Account holdings of the member's currency in the Special Disbursement Account or in the Investment Account in exchange for an equivalent amount of the currencies of other members in the General Resources Account selected by the Fund with their concurrence.
+
+<a id="DLM326941"></a>
+
+#### 2
+
+If the Fund's holdings of the currency of the withdrawing member are not sufficient to pay the net amount due from the Fund, the balance shall be paid in a freely usable currency, or in such other manner as may be agreed. If the Fund and the withdrawing member do not reach agreement within 6 months of the date of withdrawal, the currency in question held by the Fund shall be paid forthwith to the withdrawing member. Any balance due shall be paid in 10 half-yearly instalments during the ensuing 5 years. Each such instalment shall be paid, at the option of the Fund, either in the currency of the withdrawing member acquired after its withdrawal or in a freely usable currency.
+
+<a id="DLM326942"></a>
+
+#### 3
+
+If the Fund fails to meet any instalment which is due in accordance with the preceding paragraphs, the withdrawing member shall be entitled to require the Fund to pay the instalment in any currency held by the Fund with the exception of any currency which has been declared scarce under Article VII, Section [3](#DLM326557).
+
+<a id="DLM326943"></a>
+
+#### 4
+
+If the Fund's holdings of the currency of a withdrawing member exceed the amount due to it, and if agreement on the method of settling accounts is not reached within 6 months of the date of withdrawal, the former member shall be obligated to redeem such excess currency in a freely usable currency. Redemption shall be made at the rates at which the Fund would sell such currencies at the time of withdrawal from the Fund. The withdrawing member shall complete redemption within 5 years of the date of withdrawal, or within such longer period as may be fixed by the Fund, but shall not be required to redeem in any half-yearly period more than one-tenth of the Fund's excess holdings of its currency at the date of withdrawal plus further acquisitions of the currency during such half-yearly period. If the withdrawing member does not fulfil this obligation, the Fund may in an orderly manner liquidate in any market the amount of currency which should have been redeemed.
+
+<a id="DLM326944"></a>
+
+#### 5
+
+Any member desiring to obtain the currency of a member which has withdrawn shall acquire it by purchase from the Fund, to the extent that such member has access to the general resources of the Fund and that such currency is available under [4](#DLM326943) above.
+
+<a id="DLM326945"></a>
+
+#### 6
+
+The withdrawing member guarantees the unrestricted use at all times of the currency disposed of under 4 and 5 above for the purchase of goods or for payment of sums due to it or to persons within its territories. It shall compensate the Fund for any loss resulting from the difference between the value of its currency in terms of the special drawing right on the date of withdrawal and the value realized in terms of the special drawing right by the Fund on disposal under 4 and 5 above.
+
+<a id="DLM326946"></a>
+
+#### 7
+
+If the withdrawing member is indebted to the Fund as the result of transactions conducted through the Special Disbursement Account under Article V, Section [12(f)(ii)](#DLM326555), the indebtedness shall be discharged in accordance with the terms of the indebtedness.
+
+<a id="DLM326947"></a>
+
+#### 8
+
+If the Fund holds the withdrawing member's currency in the Special Disbursement Account or in the Investment Account, the Fund may in an orderly manner exchange in any market for the currencies of members the amount of the currency of the withdrawing member remaining in each account after use under 1 above, and the proceeds of the exchange of the amount in each account shall be kept in that account. Paragraph 5 above and the first sentence of 6 above shall apply to the withdrawing member's currency.
+
+<a id="DLM326948"></a>
+
+#### 9
+
+If the Fund holds obligations of the withdrawing member in the Special Disbursement Account pursuant to Article V, Section [12(h)](#DLM326555), or in the Investment Account, the Fund may hold them until the date of maturity or dispose of them sooner. Paragraph 8 above shall apply to the proceeds of such disinvestment.
+
+<a id="DLM326949"></a>
+
+#### 10
+
+In the event of the Fund going into liquidation under Article XXVII, Section [2](#DLM326579) within 6 months of the date on which the member withdraws, the accounts between the Fund and that government shall be settled in accordance with Article XXVII, Section [2](#DLM326579) and Schedule [K](#DLM326950).
+
+<a id="DLM326950"></a>
+
+## Schedule K ADMINISTRATION OF LIQUIDATION
+
+<a id="DLM326951"></a>
+
+#### 1
+
+In the event of liquidation the liabilities of the Fund other than the repayment of subscriptions shall have priority in the distribution of the assets of the Fund. In meeting each such liability the Fund shall use its assets in the following order:
+
+- (a) the currency in which the liability is payable;
+- (b) gold;
+- (c) all other currencies in proportion, so far as may be practicable, to the quotas of the members.
+
+<a id="DLM326952"></a>
+
+#### 2
+
+After the discharge of the Fund's liabilities in accordance with 1 above, the balance of the Fund's assets shall be distributed and apportioned as follows:
+
+- (a)
+  - (i) The Fund shall calculate the value of gold held on August 31, 1975 that it continues to hold on the date of the decision to liquidate. The calculation shall be made in accordance with 9 below and also on the basis of one special drawing right per 0.888 671 gram of fine gold on the date of liquidation. Gold equivalent to the excess of the former value over the latter shall be distributed to those members that were members on August 31, 1975 in proportion to their quotas on that date:
+  - (ii) The Fund shall distribute any assets held in the Special Disbursement Account on the date of the decision to liquidate to those members that were members on August 31, 1975 in proportion to their quotas on that date. Each type of asset shall be distributed proportionately to members:
+- (b) The Fund shall distribute its remaining holdings of gold among the members whose currencies are held by the Fund in amounts less that their quotas in the proportions, but not in excess of, the amounts by which their quotas exceed the Fund's holdings of their currencies:
+- (c) The Fund shall distribute to each member one-half the Fund's holdings of its currency but such distribution shall not exceed 50 percent of its quota:
+- (d) The Fund shall apportion the remainder of its holdings of gold and each currency:
+  - (i) among all the members in proportion to, but not in excess of, the amounts due to each member after the distributions under (b) and (c) above, provided that distribution under 2(a) above shall not be taken into account for determining the amounts due, and
+  - (ii) any excess holdings of gold and currency among all the members in proportion to their quotas.
+
+<a id="DLM326953"></a>
+
+#### 3
+
+Each member shall redeem the holdings of its currency apportioned to other members under 2(d) above, and shall agree with the Fund within 3 months after a decision to liquidate upon an orderly procedure for such redemption.
+
+<a id="DLM326954"></a>
+
+#### 4
+
+If a member has not reached agreement with the Fund within the 3-month period referred to in 3 above, the Fund shall use the currencies of other members apportioned to that member under 2(d) above to redeem the currency of that member apportioned to other members. Each currency apportioned to a member which has not reached agreement shall be used, so far as possible, to redeem its currency apportioned to the members which have made agreements with the Fund under 3 above.
+
+<a id="DLM326955"></a>
+
+#### 5
+
+If a member has reached agreement with the Fund in accordance with 3 above, the Fund shall use the currencies of other members apportioned to that member under 2(d) above to redeem the currency of that member apportioned to other members which have made agreements with the Fund under 3 above. Each amount so redeemed shall be redeemed in the currency of the member to which it was apportioned.
+
+<a id="DLM326956"></a>
+
+#### 6
+
+After carrying out the steps in the preceding paragraphs, the Fund shall pay to each member the remaining currencies held for its account.
+
+<a id="DLM326957"></a>
+
+#### 7
+
+Each member whose currency has been distributed to other members under 6 above shall redeem such currency in the currency of the member requesting redemption, or in such other manner as may be agreed between them. If the members involved do not otherwise agree, the member obligated to redeem shall complete redemption within 5 years of the date of distribution, but shall not be required to redeem in any half-yearly period more than one-tenth of the amount distributed to each other member. If the member does not fulfil this obligation, the amount of currency which should have been redeemed may be liquidated in an orderly manner in any market.
+
+<a id="DLM326958"></a>
+
+#### 8
+
+Each member whose currency has been distributed to other members under 6 above guarantees the unrestricted use of such currency at all times for the purchase of goods or for payment of sums due to it or to persons in its territories. Each member so obligated agrees to compensate other members for any loss resulting from the difference between the value of its currency in terms of the special drawing right on the date of the decision to liquidate the Fund and the value in terms of the special drawing right realized# by such members on disposal of its currency.
+
+<a id="DLM326959"></a>
+
+#### 9
+
+The Fund shall determine the value of gold under this Schedule on the basis of prices in the market.
+
+<a id="DLM326960"></a>
+
+#### 10
+
+For the purposes of this Schedule, quotas shall be deemed to have been increased to the full extent to which they could have been increased in accordance with Article III, Section [2(b)](#DLM326553) of this Agreement.
+
+<a id="DLM326961"></a>
+
+## Schedule L SUSPENSION OF VOTING RIGHTS
+
+<details><summary>Amendment history</summary>
+
+- FIRST SCHEDULE: Schedule L was inserted by section 2(4) International Finance Agreements Amendment Act 1992 (1992 No 132).
+
+</details>
+
+In the case of a suspension of voting rights of a member under Article XXVI, Section [2(b)](#DLM326577), the following provisions shall apply:
+
+<a id="DLM326963"></a>
+
+#### 1
+
+The member shall not:
+
+- (a) participate in the adoption of a proposed amendment of this Agreement, or be counted in the total number of members for that purpose, except in the case of an amendment requiring acceptance by all members under Article [XXVIII(b)](#DLM326580) or pertaining exclusively to the Special Drawing Rights Department;
+- (b) appoint a Governor or Alternate Governor, appoint or participate in the appointment of a Councillor or Alternate Councillor, or appoint, elect, or participate in the election of an Executive Director.
+
+<a id="DLM326964"></a>
+
+#### 2
+
+The number of votes allotted to the member shall not be cast in any organ of the Fund. They shall not be included in the calculation of the total voting power, except for purposes of the acceptance of a proposed amendment pertaining exclusively to the Special Drawing Rights Department.
+
+<a id="DLM326965"></a>
+
+#### 3
+
+- (a) The Governor and Alternate Governor appointed by the member shall cease to hold office.
+- (b) The Councillor and Alternate Councillor appointed by the member, or in whose appointment the member has participated, shall cease to hold office, provided that, if such Councillor was entitled to cast the number of votes allotted to other members whose voting rights have not been suspended, another Councillor and Alternate Councillor shall be appointed by such other members under Schedule D, and, pending such appointment, the Councillor and Alternate Councillor shall continue to hold office, but for a maximum of 30 days from the date of the suspension.
+- (c) The Executive Director appointed or elected by the member, or in whose election the member has participated, shall cease to hold office, unless such Executive Director was entitled to cast the number of votes allotted to other members whose voting rights have not been suspended. In the latter case:
+  - (i) if more than 90 days remain before the next regular election of Executive Directors, another Executive Director shall be elected for the remainder of the term by such other members by a majority of the votes cast; pending such election, the Executive Director shall continue to hold office, but for a maximum of 30 days from the date of suspension;
+  - (ii) if not more than 90 days remain before the next regular election of Executive Directors, the Executive Director shall continue to hold office for the remainder of the term.
+
+The member shall be entitled to send a representative to attend any meeting of the Board of Governors, the Council, or the Executive Board, but not any meeting of their committees, when a request made by, or a matter particularly affecting, the member is under consideration.
+
+|  |  |  |
+| --- | --- | --- |
+| LIST OF ARTICLES AND SECTIONS |  |  |
+| INTRODUCTORY ARTICLE |  |  |
+| I. | PURPOSES |  |
+| II. | MEMBERSHIP |  |
+|  | 1. | Original members |
+|  | 2. | Other members |
+| III. | QUOTAS AND SUBSCRIPTIONS |  |
+|  | 1. | Quotas and payment of subscriptions |
+|  | 2. | Adjustment of quotas |
+|  | 3. | Payments when quotas are changed |
+|  | 4. | Substitution of securities for currency |
+| IV. | OBLIGATIONS REGARDING EXCHANGE ARRANGEMENTS |  |
+|  | 1. | General obligations of members |
+|  | 2. | General exchange arrangements |
+|  | 3. | Surveillance over exchange arrangements |
+|  | 4. | Par values |
+|  | 5. | Separate currencies within a member's territories |
+| V. | OPERATIONS AND TRANSACTIONS OF THE FUND |  |
+|  | 1. | Agencies dealing with the Fund |
+|  | 2. | Limitation on the Fund's operations and transactions |
+|  | 3. | Conditions governing use of the Fund's general resources |
+|  | 4. | Waiver of conditions |
+|  | 5. | Ineligibility to use the Fund's general resources |
+|  | 6. | Other purchases and sales of special drawing rights by the Fund |
+|  | 7. | Repurchase by a member of its currency held by the Fund |
+|  | 8. | Charges |
+|  | 9. | Remuneration |
+|  | 10. | Computations |
+|  | 11. | Maintenance of value |
+|  | 12. | Other operations and transactions |
+| VI. | CAPITAL TRANSFERS |  |
+|  | 1. | Use of the Fund's general resources for capital transfers |
+|  | 2. | Special provisions for capital transfers |
+|  | 3. | Controls of capital transfers |
+| VII. | REPLENISHMENT AND SCARCE CURRENCIES |  |
+|  | 1. | Measures to replenish the Fund's holdings of currencies |
+|  | 2. | General scarcity of currency |
+|  | 3. | Scarcity of the Fund's holdings |
+|  | 4. | Administration of restrictions |
+|  | 5. | Effect of other international agreements on restrictions |
+| VIII. | GENERAL OBLIGATIONS OF MEMBERS |  |
+|  | 1. | Introduction |
+|  | 2. | Avoidance of restrictions on current payments |
+|  | 3. | Avoidance of discriminatory currency practices |
+|  | 4. | Convertibility of foreign-held balances |
+|  | 5. | Furnishing of information |
+|  | 6. | Consultation between members regarding existing international agreements |
+|  | 7. | Obligation to collaborate regarding policies on reserve assets |
+| IX. | STATUS, IMMUNITIES, AND PRIVILEGES |  |
+|  | 1. | Purposes of Article |
+|  | 2. | Status of the Fund |
+|  | 3. | Immunity from judicial process |
+|  | 4. | Immunity from other action |
+|  | 5. | Immunity of archives |
+|  | 6. | Freedom of assets from restrictions |
+|  | 7. | Privilege for communications |
+|  | 8. | Immunities and privileges of officers and employees |
+|  | 9. | Immunities from taxation |
+|  | 10. | Application of Article |
+| X. | RELATIONS WITH OTHER INTERNATIONAL ORGANISATIONS |  |
+| XI. | RELATIONS WITH NON-MEMBER COUNTRIES |  |
+|  | 1. | Undertakings regarding relations with non-member countries |
+|  | 2. | Restrictions on transactions with non-member countries |
+| XII. | ORGANISATION AND MANAGEMENT |  |
+|  | 1. | Structure of the Fund |
+|  | 2. | Board of Governors |
+|  | 3. | Executive Board |
+|  | 4. | Managing Director and staff |
+|  | 5. | Voting |
+|  | 6. | Reserves, distribution of net income, and investment |
+|  | 7. | Publication of reports |
+|  | 8. | Communication of views to members |
+| XIII. | OFFICES AND DEPOSITORIES |  |
+|  | 1. | Location of offices |
+|  | 2. | Depositories |
+|  | 3. | Guarantee of the Fund's assets |
+| XIV. | TRANSITIONAL ARRANGEMENTS |  |
+|  | 1. | Notification to the Fund |
+|  | 2. | Exchange restrictions |
+|  | 3. | Action of the Fund relating to restrictions |
+| XV. | SPECIAL DRAWING RIGHTS |  |
+|  | 1. | Authority to allocate special drawing rights |
+|  | 2. | Valuation of the special drawing right |
+| XVI. | GENERAL DEPARTMENT AND SPECIAL DRAWING RIGHTS DEPARTMENT |  |
+|  | 1. | Separation of operations and transactions |
+|  | 2. | Separation of assets and property |
+|  | 3. | Recording and information |
+| XVII. | PARTICIPANTS AND OTHER HOLDERS OF SPECIAL DRAWING RIGHTS |  |
+|  | 1. | Participants |
+|  | 2. | Fund as a holder |
+|  | 3. | Other holders |
+| XVIII. | ALLOCATION AND CANCELLATION OF SPECIAL DRAWING RIGHTS |  |
+|  | 1. | Principles and considerations governing allocation and cancellation |
+|  | 2. | Allocation and cancellation |
+|  | 3. | Unexpected major developments |
+|  | 4. | Decisions on allocations and cancellations |
+| XIX. | OPERATIONS AND TRANSACTIONS IN SPECIAL DRAWING RIGHTS |  |
+|  | 1. | Use of special drawing rights |
+|  | 2. | Operations and transactions between participants |
+|  | 3. | Requirement of need |
+|  | 4. | Obligation to provide currency |
+|  | 5. | Designation of participants to provide currency |
+|  | 6. | Reconstitution |
+|  | 7. | Exchange rates |
+| XX. | SPECIAL DRAWING RIGHTS DEPARTMENT INTEREST AND CHARGES |  |
+|  | 1. | Interest |
+|  | 2. | Charges |
+|  | 3. | Rate of interest and charges |
+|  | 4. | Assessments |
+|  | 5. | Payment of interest, charges, and assessments |
+| XXI. | ADMINISTRATION OF THE GENERAL DEPARTMENT AND THE SPECIAL DRAWING RIGHTS DEPARTMENT |  |
+| XXII. | GENERAL OBLIGATIONS OF PARTICIPANTS |  |
+| XXIII. | SUSPENSION OF OPERATIONS AND TRANSACTIONS IN SPECIAL DRAWING RIGHTS |  |
+|  | 1. | Emergency provisions |
+|  | 2. | Failure to fulfil obligations |
+| XXIV. | TERMINATION OF PARTICIPATION |  |
+|  | 1. | Right to terminate participation |
+|  | 2. | Settlement on termination |
+|  | 3. | Interest and charges |
+|  | 4. | Settlement of obligation to the Fund |
+|  | 5. | Settlement of obligation to a terminating participant |
+|  | 6. | General Resources Account transactions |
+| XXV. | LIQUIDATION OF THE SPECIAL DRAWING RIGHTS DEPARTMENT |  |
+| XXVI. | WITHDRAWAL FROM MEMBERSHIP |  |
+|  | 1. | Right of members to withdraw |
+|  | 2. | Compulsory withdrawal |
+|  | 3. | Settlement of accounts with members withdrawing |
+| XXVII. | EMERGENCY PROVISIONS |  |
+|  | 1. | Temporary suspension |
+|  | 2. | Liquidation of the Fund |
+| XXVIII. | AMENDMENTS |  |
+| XXIX. | INTERPRETATION |  |
+| XXX. | EXPLANATION OF TERMS |  |
+| XXXI. | FINAL PROVISIONS |  |
+|  | 1. | Entry into force |
+|  | 2. | Signature |
+| SCHEDULES |  |  |
+| A. | QUOTAS |  |
+| B. | TRANSITIONAL PROVISIONS WITH RESPECT TO REPURCHASE, PAYMENT OF ADDITIONAL SUBSCRIPTIONS, GOLD, AND CERTAIN OPERATIONAL MATTERS |  |
+| C. | PAR VALUES |  |
+| D. | COUNCIL |  |
+| E. | ELECTION OF EXECUTIVE DIRECTORS |  |
+| F. | DESIGNATION |  |
+| G. | RECONSTITUTION |  |
+| H. | TERMINATION OF PARTICIPATION |  |
+| I. | ADMINISTRATION OF LIQUIDATION OF THE SPECIAL DRAWING RIGHTS DEPARTMENT |  |
+| J. | SETTLEMENT OF ACCOUNTS WITH MEMBERS WITHDRAWING |  |
+| K. | ADMINISTRATION OF LIQUIDATION |  |
+| L. | SUSPENSION OF VOTING RIGHTS |  |
+
+<a id="DLM326967"></a>
+
+## Schedule 2
+
+Sections [2](#DLM326506), [7](#DLM326535), [8(2)](#DLM326538)
+
+<a id="DLM326968"></a>
+
+## ARTICLES OF AGREEMENT OF THE INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT
+
+<a id="DLM326969"></a>
+
+## Preamble
 
 The Governments on whose behalf the present Agreement is signed agree as follows:
 
-<a id="LMS1476015"></a>
+<a id="DLM326972"></a>
 
-### INTRODUCTORY ARTICLE
+#### INTRODUCTORY ARTICLE
 
 The International Bank for Reconstruction and Development is established and shall operate in accordance with the following provisions:
 
-<a id="LMS1476016"></a>
+<a id="DLM326973"></a>
 
-### ARTICLE I PURPOSES
+#### ARTICLE I PURPOSES
 
 The purposes of the Bank are:
 
@@ -994,410 +1800,322 @@ The purposes of the Bank are:
 
 The Bank shall be guided in all its decisions by the purposes set forth above.
 
-<a id="LMS1476027"></a>
+<a id="DLM326974"></a>
 
-### ARTICLE II MEMBERSHIP IN AND CAPITAL OF THE BANK
+#### ARTICLE II MEMBERSHIP IN AND CAPITAL OF THE BANK
 
-<a id="LMS1476017"></a>
+**SECTION 1 MEMBERSHIP**
 
-#### SECTION 1 MEMBERSHIP
-
-- (a) The original members of the Bank shall be those members of the International Monetary Fund which accept membership in the Bank before the date specified in Article XI, section 2(e).
+- (a) The original members of the Bank shall be those members of the International Monetary Fund which accept membership in the Bank before the date specified in Article XI, Section [2(e)](#DLM326983).
 - (b) Membership shall be open to other members of the Fund, at such times and in accordance with such terms as may be prescribed by the Bank.
 
-<a id="LMS1476018"></a>
-
-#### SECTION 2 AUTHORISED CAPITAL
+**SECTION 2 AUTHORISED CAPITAL**
 
 - (a) The authorised capital stock of the Bank shall be $10,000,000,000, in terms of United States dollars of the weight and fineness in effect on 1 July 1944. The capital stock shall be divided into 100,000 shares having a par value of $100,000 each, which shall be available for subscription only by members.
 - (b) The capital stock may be increased when the Bank deems it advisable by a three-fourths majority of the total voting power.
 
-<a id="LMS1476019"></a>
+**SECTION 3 SUBSCRIPTION OF SHARES**
 
-#### SECTION 3 SUBSCRIPTION OF SHARES
-
-- (a) Each member shall subscribe shares of the capital stock of the Bank. The minimum number of shares to be subscribed by the original members shall be those set forth in Schedule A. The minimum number of shares to be subscribed by other members shall be determined by the Bank, which shall reserve a sufficient portion of its capital stock for subscription by such members.
+- (a) Each member shall subscribe shares of the capital stock of the Bank. The minimum number of shares to be subscribed by the original members shall be those set forth in Schedule [A](#DLM327309). The minimum number of shares to be subscribed by other members shall be determined by the Bank, which shall reserve a sufficient portion of its capital stock for subscription by such members.
 - (b) The Bank shall prescribe rules laying down the conditions under which members may subscribe shares of the authorised capital stock of the Bank in addition to their minimum subscriptions.
 - (c) If the authorised capital stock of the Bank is increased, each member shall have a reasonable opportunity to subscribe, under such conditions as the Bank shall decide, a proportion of the increase of stock equivalent to the proportion which its stock theretofore subscribed bears to the total capital stock of the Bank, but no member shall be obligated to subscribe any part of the increased capital.
 
-<a id="LMS1476020"></a>
-
-#### SECTION 4 ISSUE PRICE OF SHARES
+**SECTION 4 ISSUE PRICE OF SHARES**
 
 Shares included in the minimum subscriptions of original members shall be issued at par. Other shares shall be issued at par unless the Bank by a majority of the total voting power decides in special circumstances to issue them on other terms.
 
-<a id="LMS1476021"></a>
+**SECTION 5 DIVISION AND CALLS OF SUBSCRIBED CAPITAL**
 
-#### SECTION 5 DIVISION AND CALLS OF SUBSCRIBED CAPITAL
+The subscription of each member shall be divided into 2 parts as follows:
 
-The subscription of each member shall be divided into two parts as follows:
-
-- (i) Twenty per cent shall be paid or subject to call under section 7(i) of this article as needed by the Bank for its operations:
-- (ii) The remaining 80 per cent shall be subject to call by the Bank only when required to meet obligations of the Bank created under Article IV, sections 1(a)(ii) and (iii).
+- (i) Twenty percent shall be paid or subject to call under section [7(i)](#DLM326974) of this Article as needed by the Bank for its operations:
+- (ii) The remaining 80 percent shall be subject to call by the Bank only when required to meet obligations of the Bank created under Article IV, section [1(a)(ii)](#DLM326976) and [(iii)](#DLM326976).
 
 Calls on unpaid subscriptions shall be uniform on all shares.
 
-<a id="LMS1476022"></a>
-
-#### SECTION 6 LIMITATION ON LIABILITY
+**SECTION 6 LIMITATION ON LIABILITY**
 
 Liability on shares shall be limited to the unpaid portion of the issue price of the shares.
 
-<a id="LMS1476023"></a>
-
-#### SECTION 7 METHOD OF PAYMENT OF SUBSCRIPTIONS FOR SHARES
+**SECTION 7 METHOD OF PAYMENT OF SUBSCRIPTIONS FOR SHARES**
 
 Payment of subscriptions for shares shall be made in gold or United States dollars and in the currencies of the members as follows:
 
-- (i) Under section 5(i) of this article, 2 per cent of the price of each share shall be payable in gold or United States dollars, and, when calls are made, the remaining 18 per cent shall be paid in the currency of the member:
-- (ii) When a call is made under section 5(ii) of this article, payment may be made at the option of the member either in gold, United States dollars or in the currency required to discharge the obligations of the Bank for the purpose for which the call is made:
-- (iii) When a member makes payments in any currency under (i) and (ii) above, such payments shall be made in amounts equal in value to the member’s liability under the call. This liability shall be a proportionate part of the subscribed capital stock of the Bank as authorised and defined in section 2 of this article.
+- (i) Under Section [5(i)](#DLM326974) of this Article, 2 percent of the price of each share shall be payable in gold or United States dollars, and, when calls are made, the remaining 18 percent shall be paid in the currency of the member:
+- (ii) When a call is made under Section [5(ii)](#DLM326974) of this Article, payment may be made at the option of the member either in gold, United States dollars or in the currency required to discharge the obligations of the Bank for the purpose for which the call is made:
+- (iii) When a member makes payments in any currency under (i) and (ii) above, such payments shall be made in amounts equal in value to the member's liability under the call. This liability shall be a proportionate part of the subscribed capital stock of the Bank as authorised and defined in Section [2](#DLM326974) of this Article.
 
-<a id="LMS1476024"></a>
+**SECTION 8 TIME OF PAYMENT OF SUBSCRIPTIONS**
 
-#### SECTION 8 TIME OF PAYMENT OF SUBSCRIPTIONS
-
-- (a) The 2 per cent payable on each share in gold or United States dollars under section 7(i) of this article shall be paid within 60 days of the date on which the Bank begins operations, provided that:
-  - (i) Any original member of the Bank whose metropolitan territory has suffered from enemy occupation or hostilities during the present war shall be granted the right to postpone payment of 1/2 per cent until five years after that date:
+- (a) The 2 percent payable on each share in gold or United States dollars under Section [7(i)](#DLM326974) of this Article shall be paid within 60 days of the date on which the Bank begins operations, provided that:
+  - (i) Any original member of the Bank whose metropolitan territory has suffered from enemy occupation or hostilities during the present war shall be granted the right to postpone payment of 1/2 percent until 5 years after that date:
   - (ii) An original member who cannot make such a payment because it has not recovered possession of its gold reserves which are still seized or immobilised as a result of the war may postpone all payment until such date as the Bank shall decide.
-- (b) The remainder of the price of each share payable under section 7(i) of this article shall be paid as and when called by the Bank, provided that:
-  - (i) The Bank shall, within one year of its beginning operations, call not less than 8 per cent of the price of the share in addition to the payment of 2 per cent referred to in (a) above:
-  - (ii) Not more than 5 per cent of the price of the share shall be called in any period of three months.
+- (b) The remainder of the price of each share payable under section [7(i)](#DLM326974) of this Article shall be paid as and when called by the Bank, provided that:
+  - (i) The Bank shall, within one year of its beginning operations, call not less than 8 percent of the price of the share in addition to the payment of 2 percent referred to in (a) above:
+  - (ii) Not more than 5 percent of the price of the share shall be called in any period of 3 months.
 
-<a id="LMS1476025"></a>
+**SECTION 9 MAINTENANCE OF VALUE OF CERTAIN CURRENCY HOLDINGS OF THE BANK**
 
-#### SECTION 9 MAINTENANCE OF VALUE OF CERTAIN CURRENCY HOLDINGS OF THE BANK
-
-- (a) Whenever (i) the par value of a member’s currency is reduced, or (ii) the foreign exchange value of a member’s currency has, in the opinion of the Bank, depreciated to a significant extent within that member’s territories, the member shall pay to the Bank within a reasonable time an additional amount of its own currency sufficient to maintain the value, as of the time of initial subscription, of the amount of the currency of such member, which is held by the Bank and derived from currency originally paid in to the Bank by the member under Article II, section 7(i), from currency referred to in Article IV, section 2(b), or from any additional currency furnished under the provisions of the present paragraph, and which has not been repurchased by the member for gold or for the currency of any member which is acceptable to the Bank.
-- (b) Whenever the par value of a member’s currency is increased, the Bank shall return to such member within a reasonable time an amount of that member’s currency equal to the increase in the value of the amount of such currency described in (a) above.
+- (a) Whenever (i) the par value of a member's currency is reduced, or (ii) the foreign exchange value of a member's currency has, in the opinion of the Bank, depreciated to a significant extent within that member's territories, the member shall pay to the Bank within a reasonable time an additional amount of its own currency sufficient to maintain the value, as of the time of initial subscription, of the amount of the currency of such member, which is held by the Bank and derived from currency originally paid in to the Bank by the member under Article II, Section [7(i)](#DLM326974), from currency referred to in Article IV, Section [2(b)](#DLM326976), or from any additional currency furnished under the provisions of the present paragraph, and which has not been repurchased by the member for gold or for the currency of any member which is acceptable to the Bank.
+- (b) Whenever the par value of a member's currency is increased, the Bank shall return to such member within a reasonable time an amount of that member's currency equal to the increase in the value of the amount of such currency described in (a) above.
 - (c) The provisions of the preceding paragraphs may be waived by the Bank when a uniform proportionate change in the par values of the currencies of all its members is made by the International Monetary Fund.
 
-<a id="LMS1476026"></a>
-
-#### SECTION 10 RESTRICTION ON DISPOSAL OF SHARES
+**SECTION 10 RESTRICTION ON DISPOSAL OF SHARES**
 
 Shares shall not be pledged or encumbered in any manner whatever and they shall be transferable only to the Bank.
 
-<a id="LMS1476033"></a>
+<a id="DLM326975"></a>
 
-### ARTICLE III GENERAL PROVISIONS RELATING TO LOANS AND GUARANTEES
+#### ARTICLE III GENERAL PROVISIONS RELATING TO LOANS AND GUARANTEES
 
-<a id="LMS1476028"></a>
-
-#### SECTION 1 USE OF RESOURCES
+**SECTION 1 USE OF RESOURCES**
 
 - (a) The resources and the facilities of the Bank shall be used exclusively for the benefit of members with equitable consideration to projects for development and projects for reconstruction alike.
 - (b) For the purpose of facilitating the restoration and reconstruction of the economy of members whose metropolitan territories have suffered great devastation from enemy occupation or hostilities, the Bank, in determining the conditions and terms of loans made to such members, shall pay special regard to lightening the financial burden and expediting the completion of such restoration and reconstruction.
 
-<a id="LMS1476029"></a>
-
-#### SECTION 2 DEALINGS BETWEEN MEMBERS AND THE BANK
+**SECTION 2 DEALINGS BETWEEN MEMBERS AND THE BANK**
 
 Each member shall deal with the Bank only through its Treasury, central bank, stabilisation fund or other similar fiscal agency, and the Bank shall deal with members only by or through the same agencies.
 
-<a id="LMS1476030"></a>
+**SECTION 3 LIMITATIONS ON GUARANTEES AND BORROWINGS OF THE BANK**
 
-#### SECTION 3 LIMITATIONS ON GUARANTEES AND BORROWINGS OF THE BANK
+The total amount outstanding of guarantees, participations in loans and direct loans made by the Bank shall not be increased at any time, if by such increase the total would exceed 100 percent of the unimpaired subscribed capital, reserves and surplus of the Bank.
 
-The total amount outstanding of guarantees, participations in loans and direct loans made by the Bank shall not be increased at any time, if by such increase the total would exceed 100 per cent of the unimpaired subscribed capital, reserves and surplus of the Bank.
-
-<a id="LMS1476031"></a>
-
-#### SECTION 4 CONDITIONS ON WHICH THE BANK MAY GUARANTEE OR MAKE LOANS
+**SECTION 4 CONDITIONS ON WHICH THE BANK MAY GUARANTEE OR MAKE LOANS**
 
 The Bank may guarantee, participate in, or make loans to any member or any political subdivision thereof and any business, industrial, and agricultural enterprise in the territories of a member, subject to the following conditions:
 
 - (i) When the member in whose territories the project is located is not itself the borrower, the member or the central bank or some comparable agency of the member which is acceptable to the Bank, fully guarantees the repayment of the principal and the payment of interest and other charges on the loan:
 - (ii) The Bank is satisfied that in the prevailing market conditions the borrower would be unable otherwise to obtain the loan under conditions which in the opinion of the Bank are reasonable for the borrower:
-- (iii) A competent committee, as provided for in Article V, section 7, has submitted a written report recommending the project after a careful study of the merits of the proposal:
+- (iii) A competent committee, as provided for in Article V, Section [7](#DLM326977), has submitted a written report recommending the project after a careful study of the merits of the proposal:
 - (iv) In the opinion of the Bank the rate of interest and other charges are reasonable and such rate, charges and the schedule for repayment of principal are appropriate to the project:
 - (v) In making or guaranteeing a loan, the Bank shall pay due regard to the prospects that the borrower, and, if the borrower is not a member, that the guarantor, will be in position to meet its obligations under the loan; and the Bank shall act prudently in the interests both of the particular member in whose territories the project is located and of the members as a whole:
 - (vi) In guaranteeing a loan made by other investors, the Bank receives suitable compensation for its risk:
 - (vii) Loans made or guaranteed by the Bank shall, except in special circumstances, be for the purpose of specific projects of reconstruction or development.
 
-<a id="LMS1476032"></a>
-
-#### SECTION 5 USE OF LOANS GUARANTEED, PARTICIPATED IN, OR MADE BY THE BANK
+**SECTION 5 USE OF LOANS GUARANTEED, PARTICIPATED IN, OR MADE BY THE BANK**
 
 - (a) The Bank shall impose no conditions that the proceeds of a loan shall be spent in the territories of any particular member or members.
 - (b) The Bank shall make arrangements to ensure that the proceeds of any loan are used only for the purposes for which the loan was granted, with due attention to considerations of economy and efficiency and without regard to political or other non-economic influences or considerations.
 - (c) In the case of loans made by the Bank, it shall open an account in the name of the borrower, and the amount of the loan shall be credited to this account in the currency or currencies in which the loan is made. The borrower shall be permitted by the Bank to draw on this account only to meet expenses in connection with the project as they are actually incurred.
 
-<a id="LMS1476044"></a>
+<a id="DLM326976"></a>
 
-### ARTICLE IV OPERATIONS
+#### ARTICLE IV OPERATIONS
 
-<a id="LMS1476034"></a>
+**SECTION 1 METHODS OF MAKING OR FACILITATING LOANS**
 
-#### SECTION 1 METHODS OF MAKING OR FACILITATING LOANS
-
-- (a) The Bank may make or facilitate loans which satisfy the general conditions of Article III in any of the following ways:
-  - (i) By making or participating in direct loans out of its own funds corresponding to its unimpaired paid-up capital and surplus and, subject to section 6 of this article, to its reserves:
+- (a) The Bank may make or facilitate loans which satisfy the general conditions of Article [III](#DLM326976) in any of the following ways:
+  - (i) By making or participating in direct loans out of its own funds corresponding to its unimpaired paid-up capital and surplus and, subject to Section [6](#DLM326976) of this Article, to its reserves:
   - (ii) By making or participating in direct loans out of funds raised in the market of a member, or otherwise borrowed by the Bank:
   - (iii) By guaranteeing in whole or in part loans made by private investors through the usual investment channels.
 - (b) The Bank may borrow funds under (a)(ii) above or guarantee loans under (a)(iii) above only with the approval of the member in whose markets the funds are raised and the member in whose currency the loan is denominated, and only if those members agree that the proceeds may be exchanged for the currency of any other member without restriction.
 
-<a id="LMS1476035"></a>
+**SECTION 2 AVAILABILITY AND TRANSFERABILITY OF CURRENCIES**
 
-#### SECTION 2 AVAILABILITY AND TRANSFERABILITY OF CURRENCIES
+- (a) Currencies paid into the Bank under Article II, Section [7(i)](#DLM326974), shall be loaned only with the approval in each case of the member whose currency is involved; provided, however, that if necessary, after the Bank's subscribed capital has been entirely called, such currencies shall, without restriction by the members whose currencies are offered, be used or exchanged for the currencies required to meet contractual payments of interest, other charges or amortisation on the Bank's own borrowings, or to meet the Bank's liabilities with respect to such contractual payments on loans guaranteed by the Bank.
+- (b) Currencies received by the Bank from borrowers or guarantors in payment on account of principal of direct loans made with currencies referred to in (a) above shall be exchanged for the currencies of other members or reloaned only with the approval in each case of the members whose currencies are involved; provided, however, that if necessary, after the Bank's subscribed capital has been entirely called, such currencies shall without restriction by the members whose currencies are offered, be used or exchanged for the currencies required to meet contractual payments of interest, other charges or amortisation on the Bank's own borrowings, or to meet the Bank's liabilities with respect to such contractual payments on loans guaranteed by the Bank.
+- (c) Currencies received by the Bank from borrowers or guarantors in payment on account of principal of direct loans made by the Bank under section [1(a)(ii)](#DLM326976) of this article, shall be held and used without restriction by the members, to make amortisation payments, or to anticipate payment of or repurchase part or all of the Bank's own obligations.
+- (d) All other currencies available to the Bank, including those raised in the market or otherwise borrowed under Section [1(a)(ii)](#DLM326976) of this Article, those obtained by the sale of gold, those received as payments of interest and other charges for direct loans made under section [1(a)(i)](#DLM326976) and [(ii)](#DLM326976), and those received as payments of commissions and other charges under Section [1(a)(iii)](#DLM326976), shall be used or exchanged for other currencies or gold required in the operations of the Bank without restriction by the members whose currencies are offered.
+- (e) Currencies raised in the markets of members by borrowers on loans guaranteed by the Bank under Section [1(a)(iii)](#DLM326976) of this Article, shall also be used or exchanged for other currencies without restriction by such members.
 
-- (a) Currencies paid into the Bank under Article II, section 7(i), shall be loaned only with the approval in each case of the member whose currency is involved; provided, however, that if necessary, after the Bank’s subscribed capital has been entirely called, such currencies shall, without restriction by the members whose currencies are offered, be used or exchanged for the currencies required to meet contractual payments of interest, other charges or amortisation on the Bank’s own borrowings, or to meet the Bank’s liabilities with respect to such contractual payments on loans guaranteed by the Bank.
-- (b) Currencies received by the Bank from borrowers or guarantors in payment on account of principal of direct loans made with currencies referred to in (a) above shall be exchanged for the currencies of other members or reloaned only with the approval in each case of the members whose currencies are involved; provided, however, that if necessary, after the Bank’s subscribed capital has been entirely called, such currencies shall without restriction by the members whose currencies are offered, be used or exchanged for the currencies required to meet contractual payments of interest, other charges or amortisation on the Bank’s own borrowings, or to meet the Bank’s liabilities with respect to such contractual payments on loans guaranteed by the Bank.
-- (c) Currencies received by the Bank from borrowers or guarantors in payment on account of principal of direct loans made by the Bank under section 1(a)(ii) of this article, shall be held and used without restriction by the members, to make amortisation payments, or to anticipate payment of or repurchase part or all of the Bank’s own obligations.
-- (d) All other currencies available to the Bank, including those raised in the market or otherwise borrowed under section 1(a)(ii) of this article, those obtained by the sale of gold, those received as payments of interest and other charges for direct loans made under sections 1(a)(i) and (ii), and those received as payments of commissions and other charges under section 1(a)(iii), shall be used or exchanged for other currencies or gold required in the operations of the Bank without restriction by the members whose currencies are offered.
-- (e) Currencies raised in the markets of members by borrowers on loans guaranteed by the Bank under section 1(a)(iii) of this article, shall also be used or exchanged for other currencies without restriction by such members.
+**SECTION 3 PROVISION OF CURRENCIES FOR DIRECT LOANS**
 
-<a id="LMS1476036"></a>
-
-#### SECTION 3 PROVISION OF CURRENCIES FOR DIRECT LOANS
-
-The following provisions shall apply to direct loans under section 1(a)(i) and (ii) of this article:
+The following provisions shall apply to direct loans under Section [1(a)(i)](#DLM326976) and [(ii)](#DLM326976) of this Article:
 
 - (a) The Bank shall furnish the borrower with such currencies of members other than the member in whose territories the project is located as are needed by the borrower for expenditures to be made in the territories of such other members to carry out the purposes of the loan:
 - (b) The Bank may, in exceptional circumstances when local currency required for the purposes of the loan cannot be raised by the borrower on reasonable terms, provide the borrower as part of the loan with an appropriate amount of that currency:
-- (c) The Bank, if the project gives rise indirectly to an increased need for foreign exchange by the member in whose territories the project is located, may in exceptional circumstances provide the borrower as part of the loan with an appropriate amount of gold or foreign exchange not in excess of the borrower’s local expenditure in connection with the purposes of the loan:
-- (d) The Bank may, in exceptional circumstances, at the request of a member in whose territories a portion of the loan is spent, repurchase with gold or foreign exchange a part of that member’s currency thus spent, but in no case shall the part so repurchased exceed the amount by which the expenditure of the loan in those territories gives rise to an increased need for foreign exchange.
+- (c) The Bank, if the project gives rise indirectly to an increased need for foreign exchange by the member in whose territories the project is located, may in exceptional circumstances provide the borrower as part of the loan with an appropriate amount of gold or foreign exchange not in excess of the borrower's local expenditure in connection with the purposes of the loan:
+- (d) The Bank may, in exceptional circumstances, at the request of a member in whose territories a portion of the loan is spent, repurchase with gold or foreign exchange a part of that member's currency thus spent, but in no case shall the part so repurchased exceed the amount by which the expenditure of the loan in those territories gives rise to an increased need for foreign exchange.
 
-<a id="LMS1476037"></a>
+**SECTION 4 PAYMENT PROVISIONS FOR DIRECT LOANS**
 
-#### SECTION 4 PAYMENT PROVISIONS FOR DIRECT LOANS
-
-Loan contracts under section 1(a)(i) or (ii) of this article shall be made in accordance with the following payment provisions:
+Loan contracts under Section [1(a)(i)](#DLM326976) or [(ii)](#DLM326976) of this Article shall be made in accordance with the following payment provisions:
 
 - (a) The terms and conditions of interest and amortisation payments, maturity and dates of payment of each loan shall be determined by the Bank. The Bank shall also determine the rate and any other terms and conditions of commission to be charged in connection with such loans.
 
-  In the case of loans made under section 1(a)(ii) of this article during the first 10 years of the Bank’s operations, this rate of commission shall be not less than 1 per cent per annum and not greater than 1½ per cent per annum, and shall be charged on the outstanding portion of any such loan. At the end of this period of 10 years, the rate of commission may be reduced by the Bank with respect both to the outstanding portions of loans already made and to future loans, if the reserve accumulated by the Bank under section 6 of this article and out of other earnings is considered by it sufficient to justify a reduction. In the case of future loans the Bank shall also have discretion to increase the rate of commission beyond the above limit, if experience indicates that an increase is advisable:
+  In the case of loans made under Section [1(a)(ii)](#DLM326976) of this Article during the first 10 years of the Bank's operations, this rate of commission shall be not less than 1 percent per annum and not greater than 1 1/2 percent per annum, and shall be charged on the outstanding portion of any such loan. At the end of this period of 10 years, the rate of commission may be reduced by the Bank with respect both to the outstanding portions of loans already made and to future loans, if the reserve accumulated by the Bank under Section 6 of this Article and out of other earnings is considered by it sufficient to justify a reduction. In the case of future loans the Bank shall also have discretion to increase the rate of commission beyond the above limit, if experience indicates that an increase is advisable:
 
-- (b) All loan contracts shall stipulate the currency or currencies in which payments under the contract shall be made to the Bank. At the option of the borrower, however, such payments may be made in gold, or subject to the agreement of the Bank, in the currency of a member other than that prescribed in the contract.
-  - (i) In the case of loans made under section 1(a)(i) of this article, the loan contracts shall provide that payments to the Bank of interest, other charges and amortisation shall be made in the currency loaned, unless the member whose currency is loaned agrees that such payments shall be made in some other specified currency or currencies. These payments, subject to the provisions of Articles II, section 9(c), shall be equivalent to the value of such contractual payments at the time the loans were made, in terms of a currency specified for the purpose by the Bank by a three-fourths majority of the total voting power.
-  - (ii) In the case of loans made under section 1(a)(ii) of this article, the total amount outstanding and payable to the Bank in any one currency shall at no time exceed the total amount of the outstanding borrowings made by the Bank under section 1(a)(ii) and payable in the same currency:
+- (b) All loan contracts shall stipulate the currency or currencies in which payments under the contract shall be made to the Bank. At the option of the borrower, however, such payments may be made in gold, or subject to the agreement of the Bank, in the currency of a member other than that prescribed in the contract:
+  - (i) In the case of loans made under Section [1(a)(i)](#DLM326976) of this Article, the loan contracts shall provide that payments to the Bank of interest, other charges and amortisation shall be made in the currency loaned, unless the member whose currency is loaned agrees that such payments shall be made in some other specified currency or currencies. These payments subject to the provisions of Article II, Section [9(c)](#DLM326974), shall be equivalent to the value of such contractual payments at the time the loans were made, in terms of a currency specified for the purpose by the Bank by a three-fourths majority of the total voting power:
+  - (ii) In the case of loans made under Section [1(a)(ii)](#DLM326976) of this Article, the total amount outstanding and payable to the Bank in any one currency shall at no time exceed the total amount of the outstanding borrowings made by the Bank under Section [1(a)(ii)](#DLM326976) and payable in the same currency:
 - (c) If a member suffers from an acute exchange stringency, so that the service of any loan contracted by that member or guaranteed by it or by one of its agencies cannot be provided in the stipulated manner, the member concerned may apply to the Bank for a relaxation of the conditions of payment. If the Bank is satisfied that some relaxation is in the interests of the particular member and of the operations of the Bank and of its members as a whole, it may take action under either, or both, of the following paragraphs with respect to the whole, or part, of the annual service:
-  - (i) The Bank may, in its discretion, make arrangements with the member concerned to accept service payments on the loan in the member’s currency for periods not to exceed three years upon appropriate terms regarding the use of such currency and the maintenance of its foreign exchange value; and for the repurchase of such currency on appropriate terms:
+  - (i) The Bank may, in its discretion, make arrangements with the member concerned to accept service payments on the loan in the member's currency for periods not to exceed 3 years upon appropriate terms regarding the use of such currency and the maintenance of its foreign exchange value; and for the repurchase of such currency on appropriate terms:
   - (ii) The Bank may modify the terms of amortisation or extend the life of the loan, or both.
 
-<a id="LMS1476038"></a>
+**SECTION 5 GUARANTEES**
 
-#### SECTION 5 GUARANTEES
-
-- (a) In guaranteeing a loan placed through the usual investment channels, the Bank shall charge a guarantee commission payable periodically on the amount of the loan outstanding at a rate determined by the Bank. During the first 10 years of the Bank’s operations this rate shall be not less than 1 per cent per annum and not greater than 1½ per cent per annum. At the end of this period of 10 years the rate of commission may be reduced by the Bank with respect both to the outstanding portions of loans already guaranteed and to future loans if the reserves accumulated by the Bank under section 6 of this article and out of other earnings are considered by it sufficient to justify a reduction. In the case of future loans the Bank shall also have discretion to increase the rate of commission beyond the above limit if experience indicates that an increase is advisable.
+- (a) In guaranteeing a loan placed through the usual investment channels, the Bank shall charge a guarantee commission payable periodically on the amount of the loan outstanding at a rate determined by the Bank. During the first 10 years of the Bank's operations this rate shall be not less than 1 percent per annum and not greater than 1 1/2 percent per annum. At the end of this period of 10 years the rate of commission may be reduced by the Bank with respect both to the outstanding portions of loans already guaranteed and to future loans if the reserves accumulated by the Bank under Section [6](#DLM326976) of this Article and out of other earnings are considered by it sufficient to justify a reduction. In the case of future loans the Bank shall also have discretion to increase the rate of commission beyond the above limit if experience indicates that an increase is advisable.
 - (b) Guarantee commissions shall be paid directly to the Bank by the borrower.
 - (c) Guarantees by the Bank shall provide that the Bank may terminate its liability with respect to interest if, upon default by the borrower and by the guarantor, if any, the Bank offers to purchase, at par and interest accrued to a date designated in the offer, the bonds or other obligations guaranteed.
 - (d) The Bank shall have power to determine any other terms and conditions of the guarantee.
 
-<a id="LMS1476039"></a>
+**SECTION 6 SPECIAL RESERVE**
 
-#### SECTION 6 SPECIAL RESERVE
+The amount of commissions received by the Bank under Sections [4](#DLM326976) and [5](#DLM326976) of this Article shall be set aside as a special reserve, which shall be used only for meeting liabilities of the Bank in accordance with Section [7](#DLM326976) of this Article. The special reserve shall be held in such liquid form, permitted under this Agreement, as the Executive Directors may decide.
 
-The amount of commissions received by the Bank under sections 4 and 5 of this article shall be set aside as a special reserve, which shall be used only for meeting liabilities of the Bank in accordance with section 7 of this article. The special reserve shall be held in such liquid form, permitted under this Agreement, as the Executive Directors may decide.
-
-<a id="LMS1476040"></a>
-
-#### SECTION 7 METHODS OF MEETING LIABILITIES OF THE BANK IN CASE OF DEFAULTS
+**SECTION 7 METHODS OF MEETING LIABILITIES OF THE BANK IN CASE OF DEFAULTS**
 
 In cases of default on loans made, participated in, or guaranteed by the Bank:
 
-- (a) The Bank shall make such arrangements as may be feasible to adjust the obligations under the loans, including arrangements under or analogous to those provided in section 4(c) of this article:
-- (b) The payments in discharge of the Bank’s liabilities on borrowings or guarantees under sections 1(a)(ii) and (iii) of this article shall be charged:
-  - (i) First, against the special reserve provided in section 6 of this article;
+- (a) The Bank shall make such arrangements as may be feasible to adjust the obligations under the loans, including arrangements under or analogous to those provided in Section [4(c)](#DLM326976) of this Article:
+- (b) The payments in discharge of the Bank's liabilities on borrowings or guarantees under Section [1(a)(ii)](#DLM326976) and [(iii)](#DLM326976) of this Article shall be charged:
+  - (i) First, against the special reserve provided in Section [6](#DLM326976) of this Article:
   - (ii) Then, to the extent necessary and at the discretion of the Bank, against the other reserves, surplus and capital available to the Bank.
-- (c) Whenever necessary to meet contractual payments of interest, other charges or amortisation on the Bank’s own borrowings, or to meet the Bank’s liabilities with respect to similar payments on loans guaranteed by it, the Bank may call an appropriate amount of the unpaid subscriptions of members in accordance with Article II, sections 5 and 7. Moreover, if it believes that a default may be of long duration, the Bank may call an additional amount of such unpaid subscriptions not to exceed in any one year 1 per cent of the total subscriptions of the members for the following purposes:
-  - (i) To redeem prior to maturity or otherwise discharge its liability on all or part of the outstanding principal of any loan guaranteed by it in respect of which the debtor is in default.
+- (c) Whenever necessary to meet contractual payments of interest, other charges or amortisation on the Bank's own borrowings, or to meet the Bank's liabilities with respect to similar payments on loans guaranteed by it, the Bank may call an appropriate amount of the unpaid subscriptions of members in accordance with Article II, Sections [5](#DLM326974) and [7](#DLM326974). Moreover, if it believes that a default may be of long duration, the Bank may call an additional amount of such unpaid subscriptions not to exceed in any one year 1 percent of the total subscriptions of the members for the following purposes:
+  - (i) To redeem prior to maturity or otherwise discharge its liability on all or part of the outstanding principal of any loan guaranteed by it in respect of which the debtor is in default:
   - (ii) To repurchase or otherwise discharge its liability on all or part of its own outstanding borrowings.
 
-<a id="LMS1476041"></a>
-
-#### SECTION 8 MISCELLANEOUS OPERATIONS
+**SECTION 8 MISCELLANEOUS OPERATIONS**
 
 In addition to the operations specified elsewhere in this Agreement, the Bank shall have the power:
 
 - (i) To buy and sell securities it has issued and to buy and sell securities which it has guaranteed or in which it has invested, provided that the Bank shall obtain the approval of the member in whose territories the securities are to be bought or sold:
 - (ii) To guarantee securities in which it has invested for the purpose of facilitating their sale:
 - (iii) To borrow the currency of any member with the approval of that member:
-- (iv) To buy and sell such other securities as the Directors by a three-fourths majority of the total voting power may deem proper for the investment of all or part of the special reserve under section 6 of this article.
+- (iv) To buy and sell such other securities as the Directors by a three-fourths majority of the total voting power may deem proper for the investment of all or part of the special reserve under Section [6](#DLM326976) of this Article.
 
 In exercising the powers conferred by this section, the Bank may deal with any person, partnership, association, corporation or other legal entity in the territories of any member.
 
-<a id="LMS1476042"></a>
-
-#### SECTION 9 WARNING TO BE PLACED ON SECURITIES
+**SECTION 9 WARNING TO BE PLACED ON SECURITIES**
 
 Every security guaranteed or issued by the Bank shall bear on its face a conspicuous statement to the effect that it is not an obligation of any government unless expressly stated on the security.
 
-<a id="LMS1476043"></a>
+**SECTION 10 POLITICAL ACTIVITY PROHIBITED**
 
-#### SECTION 10 POLITICAL ACTIVITY PROHIBITED
+The Bank and is officers shall not interfere in the political affairs of any member; nor shall they be influenced in their decisions by the political character of the member or members concerned. Only economic considerations shall be relevant to their decisions, and these considerations shall be weighed impartially in order to achieve the purposes stated in Article [I](#DLM326973).
 
-The Bank and its officers shall not interfere in the political affairs of any member; nor shall they be influenced in their decisions by the political character of the member or members concerned. Only economic considerations shall be relevant to their decisions, and these considerations shall be weighed impartially in order to achieve the purposes stated in Article I.
+<a id="DLM326977"></a>
 
-<a id="LMS1476059"></a>
+#### ARTICLE V ORGANISATION AND MANAGEMENT
 
-### ARTICLE V ORGANISATION AND MANAGEMENT
-
-<a id="LMS1476045"></a>
-
-#### SECTION 1 STRUCTURE OF THE BANK
+**SECTION 1 STRUCTURE OF THE BANK**
 
 The Bank shall have a Board of Governors, Executive Directors, a President and such other officers and staff to perform such duties as the Bank may determine.
 
-<a id="LMS1476046"></a>
+**SECTION 2 BOARD OF GOVERNORS**
 
-#### SECTION 2 BOARD OF GOVERNORS
-
-- (a) All the powers of the Bank shall be vested in the Board of Governors consisting of one Governor and one alternate appointed by each member in such manner as it may determine. Each Governor and each alternate shall serve for five years, subject to the pleasure of the member appointing him, and may be reappointed. No alternate may vote except in the absence of his principal. The Board shall select one of the Governors as Chairman.
+- (a) All the powers of the Bank shall be vested in the Board of Governors consisting of one Governor and one Alternate appointed by each member in such manner as it may determine. Each Governor and each Alternate shall serve for 5 years, subject to the pleasure of the member appointing him, and may be reappointed. No Alternate may vote except in the absence of his principal. The Board shall select one of the Governors as Chairman.
 - (b) The Board of Governors may delegate to the Executive Directors authority to exercise any powers of the Board, except the power to:
   - (i) Admit new members and determine the conditions of their admission:
   - (ii) Increase or decrease the capital stock:
   - (iii) Suspend a member:
   - (iv) Decide appeals from interpretations of this Agreement given by the Executive Directors:
-  - (v) Make arrangements to cooperate with other international organisations (other than informal arrangements of a temporary and administrative character):
-  - (vi) Decide to suspend permanently the operations of the Bank and to distribute its assets:
+  - (v) Make arrangements to co-operate with other international organisations (other than informal arrangements of a temporary and administrative character):
+  - (vi) Decide to suspend permanently the operations of the Bank and to distribute is assets:
   - (vii) Determine the distribution of the net income of the Bank.
-- (c) The Board of Governors shall hold an annual meeting and such other meetings as may be provided for by the Board or called by the Executive Directors. Meetings of the Board shall be called by the Directors whenever requested by five members or by members having one-quarter of the total voting power.
+- (c) The Board of Governors shall hold an annual meeting and such other meetings as may be provided for by the Board or called by the Executive Directors. Meetings of the Board shall be called by the Directors whenever requested by 5 members or by members having one-quarter of the total voting power.
 - (d) A quorum for any meeting of the Board of Governors shall be a majority of the Governors, exercising not less than two-thirds of the total voting power.
-- (e) The Board of Governors may by regulation establish a procedure whereby the Executive Directors, when they deem such action to be in the best interests of the Bank, may obtain a vote of the Governors on a specific question without calling a meeting of the Board.
+- (e) The Board of Governors may be regulation establish a procedure whereby the Executive Directors, when they deem such action to be in the best interests of the Bank, may obtain a vote of the Governors on a specific question without calling a meeting of the Board.
 - (f) The Board of Governors, and the Executive Directors to the extent authorised, may adopt such rules and regulations as may be necessary or appropriate to conduct the business of the Bank.
-- (g) Governors and alternates shall serve as such without compensation from the Bank, but the Bank shall pay them reasonable expenses incurred in attending meetings.
+- (g) Governors and Alternates shall serve as such without compensation from the Bank, but the Bank shall pay them reasonable expenses incurred in attending meetings.
 - (h) The Board of Governors shall determine the remuneration to be paid to the Executive Directors and the salary and terms of the contract of service of the President.
 
-<a id="LMS1476047"></a>
-
-#### SECTION 3 VOTING
+**SECTION 3 VOTING**
 
 - (a) Each member shall have 250 votes, plus one additional vote for each share of stock held.
 - (b) Except as otherwise specifically provided, all matters before the Bank shall be decided by a majority of the votes cast.
 
-<a id="LMS1476048"></a>
-
-#### SECTION 4 EXECUTIVE DIRECTORS
+**SECTION 4 EXECUTIVE DIRECTORS**
 
 - (a) The Executive Directors shall be responsible for the conduct of the general operations of the Bank, and for this purpose, shall exercise all the powers delegated to them by the Board of Governors.
-- (b) There shall be 12 Executive Directors, who need not be Governors, and of whom:
-  - (i) Five shall be appointed, one by each of the five members having the largest number of shares:
-  - (ii) Seven shall be elected according to Schedule B by all the Governors other than those appointed by the five members referred to in (i) above.
+- (b) There shall be 12 Executive Directors, who need not be Governors and of whom:
+  - (i) Five shall be appointed, one by each of the 5 members having the largest number of shares;
+  - (ii) Seven shall be elected according to Schedule B by all the Governors other than those appointed by the 5 members referred to in (i) above.
 
-  For the purpose of this paragraph, “members” means governments of countries whose names are set forth in Schedule A, whether they are original members or become members in accordance with Article II, section 1(b). When governments of other countries become members, the Board of Governors may, by a four-fifths majority of the total voting power, increase the total number of Directors by increasing the number of Directors to be elected.
+  For the purpose of this paragraph, “members” means governments of countries whose names are set forth in Schedule [A](#DLM326984), whether they are original members or become members in accordance with Article II, Section [1(b)](#DLM326974). When governments of other countries become members, the Board of Governors may, by a four-fifths majority of the total voting power, increase the total number of Directors by increasing the number of Directors to be elected.
 
-  Executive Directors shall be appointed or elected every two years.
+  Executive Directors shall be appointed or elected every 2 years.
 
-- (c) Each Executive Director shall appoint an alternate with full power to act for him when he is not present. When the Executive Directors appointing them are present, alternates may participate in meetings but shall not vote.
-- (d) Directors shall continue in office until their successors are appointed or elected. If the office of an elected Director becomes vacant more than 90 days before the end of his term, another Director shall be elected for the remainder of the term by the Governors who elected the former Director. A majority of the votes cast shall be required for election. While the office remains vacant, the alternate of the former Director shall exercise his powers, except that of appointing an alternate.
+- (c) Each Executive Director shall appoint an Alternate with full power to act for him when he is not present. When the Executive Directors appointing them are present, Alternates may participate in meetings but shall not vote.
+- (d) Directors shall continue in office until their successors are appointed or elected. If the office of an elected Director becomes vacant more than 90 days before the end of his term, another Director shall be elected for the remainder of the term by the Governors who elected the former Director. A majority of the votes cast shall be required for election. While the office remains vacant, the Alternate of the former Director, shall exercise his powers, except that of appointing an Alternate.
 - (e) The Executive Directors shall function in continuous session at the principal office of the Bank and shall meet as often as the business of the Bank may require.
 - (f) A quorum for any meeting of the Executive Directors shall be a majority of the Directors, exercising not less than one-half of the total voting power.
-- (g) Each appointed Director shall be entitled to cast the number of votes allotted under section 3 of this article to the member appointing him. Each elected Director shall be entitled to cast the number of votes which counted toward his election. All the votes which a Director is entitled to cast shall be cast as a unit.
-- (h) The Board of Governors shall adopt regulations under which a member not entitled to appoint a Director under (b) above may send a representative to attend any meeting of the Executive Directors when a request made by, or a matter particularly affecting, that member is under consideration.
-- (i) The Executive Directors may appoint such committees as they deem advisable. Membership of such committees need not be limited to Governors or Directors or their alternates.
+- (g) Each appointed Director shall be entitled to cast the number of votes allotted under Section [3](#DLM326977) of this Article to the member appointing him. Each elected Director shall be entitled to cast the number of votes which counted toward his election. All the votes which a Director is entitled to cast shall be cast as a unit.
+- (h) The Board of Governors shall adopt regulations under which a member not entitled to appoint a Director under [(b)](#DLM326977) above may send a representative to attend any meeting of the Executive Directors when a request made by, or a matter particularly affecting, that member is under consideration.
+- (i) The Executive Directors may appoint such Committees as they deem advisable. Membership of such committees need not be limited to Governors or Directors or their Alternates.
 
-<a id="LMS1476049"></a>
+**SECTION 5 PRESIDENT AND STAFF**
 
-#### SECTION 5 PRESIDENT AND STAFF
-
-- (a) The Executive Directors shall select a President who shall not be a Governor or an Executive Director or an alternate for either. The President shall be Chairman of the Executive Directors, but shall have no vote except a deciding vote in case of an equal division. He may participate in meetings of the Board of Governors, but shall not vote at such meetings. The President shall cease to hold office when the Executive Directors so decide.
+- (a) The Executive Directors shall select a President who shall not be a Governor or an Executive Director or an Alternate for either. The President shall be Chairman of the Executive Directors, but shall have no vote except a deciding vote in case of an equal division. He may participate in meetings of the Board of Governors, but shall not vote at such meetings. The President shall cease to hold office when the Executive Directors so decide.
 - (b) The President shall be chief of the operating staff of the Bank and shall conduct, under the direction of the Executive Directors, the ordinary business of the Bank. Subject to the general control of the Executive Directors, he shall be responsible for the organisation, appointment and dismissal of the officers and staff.
-- (c) The President, officers and staff of the Bank, in the discharge of their offices, owe their duty entirely to the Bank and to no other authority. Each member of the Bank shall respect the international character of this duty and shall refrain from all attempts to influence any of them in the discharge of their duties.
+- (c) The President, officers and staff of the Bank, in the discharge of their officers, owe their duty entirely to the Bank and to no other authority. Each member of the Bank shall respect the international character of this duty and shall refrain from all attempts to influence any of them in the discharge of their duties.
 - (d) In appointing the officers and staff the President shall, subject to the paramount importance of securing the highest standards of efficiency and of technical competence, pay due regard to the importance of recruiting personnel on as wide a geographical basis as possible.
 
-<a id="LMS1476050"></a>
+**SECTION 6 ADVISORY COUNCIL**
 
-#### SECTION 6 ADVISORY COUNCIL
+- (a) There shall be an Advisory Council of not less than 7 persons selected by the Board of Governors including representatives of banking, commercial, industrial, labour, and agricultural interests, and with as wide a national representation as possible. In those fields where specialised international organisations exist, the members of the Council representative of those fields shall be selected in agreement with such organisations. The Council shall advise the Bank on matters of general policy. The Council shall meet annually and on such other occasions as the Bank may request.
+- (b) Councillors shall serve for 2 years, and may be reappointed. They shall be paid their reasonable expenses incurred in behalf of the Bank.
 
-- (a) There shall be an Advisory Council of not less than seven persons selected by the Board of Governors including representatives of banking, commercial, industrial, labour, and agricultural interests, and with as wide a national representation as possible. In those fields where specialised international organisations exist, the members of the Council representative of those fields shall be selected in agreement with such organisations. The Council shall advise the Bank on matters of general policy. The Council shall meet annually and on such other occasions as the Bank may request.
-- (b) Councillors shall serve for two years and may be reappointed. They shall be paid their reasonable expenses incurred on behalf of the Bank.
+**SECTION 7 LOAN COMMITTEES**
 
-<a id="LMS1476051"></a>
+The committees required to report on loans under Article III, section [4](#DLM326975), shall be appointed by the Bank. Each such committee shall include an expert selected by the Governor representing the member in whose territories the project is located and one or more members of the technical staff of the Bank.
 
-#### SECTION 7 LOAN COMMITTEES
+**SECTION 8 RELATIONSHIP TO OTHER INTERNATIONAL ORGANISATIONS**
 
-The committees required to report on loans under Article III, section 4, shall be appointed by the Bank. Each such committee shall include an expert selected by the Governor representing the member in whose territories the project is located and one or more members of the technical staff of the Bank.
-
-<a id="LMS1476052"></a>
-
-#### SECTION 8 RELATIONSHIP TO OTHER INTERNATIONAL ORGANISATIONS
-
-- (a) The Bank, within the terms of this Agreement, shall cooperate with any general international organisation and with public international organisations having specialised responsibilities in related fields. Any arrangements for such cooperation which would involve a modification of any provision of this Agreement may be effected only after amendment to this Agreement under Article VIII.
+- (a) The Bank, within the terms of this Agreement, shall co-operate with any general international organisation and with public international organisations having specialised responsibilities in related fields. Any arrangements for such co-operation which would involve a modification of any provision of this Agreement may be effected only after amendment to this Agreement under Article [VIII](#DLM326980).
 - (b) In making decisions on applications for loans or guarantees relating to matters directly within the competence of any international organisation of the types specified in the preceding paragraph and participated in primarily by members of the Bank, the Bank shall give consideration to the views and recommendations of such organisation.
 
-<a id="LMS1476053"></a>
-
-#### SECTION 9 LOCATION OF OFFICES
+**SECTION 9 LOCATION OF OFFICES**
 
 - (a) The principal office of the Bank shall be located in the territory of the member holding the greatest number of shares.
 - (b) The Bank may establish agencies or branch offices in the territories of any member of the Bank.
 
-<a id="LMS1476054"></a>
-
-#### SECTION 10 REGIONAL OFFICES AND COUNCILS
+**SECTION 10 REGIONAL OFFICES AND COUNCILS**
 
 - (a) The Bank may establish regional offices and determine the location of, and the areas to be covered by, each regional office.
 - (b) Each regional office shall be advised by a regional council representative of the entire area and selected in such manner as the Bank may decide.
 
-<a id="LMS1476055"></a>
+**SECTION 11 DEPOSITORIES**
 
-#### SECTION 11 DEPOSITORIES
+- (a) Each member shall designate its central bank as a depository for all the Bank's holdings of its currency or, if it has no central bank, it shall designate such other institution as may be acceptable to the Bank.
+- (b) The Bank may hold other assets, including gold, in depositories designated by the 5 members having the largest number of shares and, in such other designated depositories as the Bank may select. Initially, at least one-half of the gold holdings of the Bank shall be held in the depository designated by the member in whose territory the Bank has its principal office, and at least 40 percent shall be held in the depositories designated by the remaining 4 members referred to above, each of such depositories to hold, initially, not less than the amount of gold paid on the shares of the member designating it. However, all transfers of gold by the Bank shall be made with due regard to the cost of transport and anticipated requirements of the Bank. In an emergency the Executive Directors may transfer all or any part of the Bank's gold holdings to any place where they can be adequately protected.
 
-- (a) Each member shall designate its central bank as a depository for all the Bank’s holdings of its currency or, if it has no central bank, it shall designate such other institution as may be acceptable to the Bank.
-- (b) The Bank may hold other assets, including gold, in depositories designated by the five members having the largest number of shares and in such other designated depositories as the Bank may select. Initially, at least one-half of the gold holdings of the Bank shall be held in the depository designated by the member in whose territory the Bank has its principal office, and at least 40 per cent shall be held in the depositories designated by the remaining four members referred to above, each of such depositories to hold, initially, not less than the amount of gold paid on the shares of the member designating it. However, all transfers of gold by the Bank shall be made with due regard to the cost of transport and anticipated requirements of the Bank. In an emergency the Executive Directors may transfer all or any part of the Bank’s gold holdings to any place where they can be adequately protected.
+**SECTION 12 FORM OF HOLDINGS OF CURRENCY**
 
-<a id="LMS1476056"></a>
+The Bank shall accept from any member, in place of any part of the member's currency paid into the Bank under Article II, Section [7(i)](#DLM326974), or to meet amortisation payments on loans made with such currency, and not needed by the Bank in its operations, notes or similar obligations issued by the government of the member or the depository designated by such member, which shall be non-negotiable, non-interest bearing and payable at their par value on demand by credit to the account of the Bank in the designated depository.
 
-#### SECTION 12 FORM OF HOLDINGS OF CURRENCY
+**SECTION 13 PUBLICATION OF REPORTS AND PROVISION OF INFORMATION**
 
-The Bank shall accept from any member, in place of any part of the member’s currency paid into the Bank under Article II, section 7(i), or to meet amortisation payments on loans made with such currency, and not needed by the Bank in its operations, notes or similar obligations issued by the government of the member or the depository designated by such member, which shall be non-negotiable, non-interest bearing and payable at their par value on demand by credit to the account of the Bank in the designated depository.
-
-<a id="LMS1476057"></a>
-
-#### SECTION 13 PUBLICATION OF REPORTS AND PROVISION OF INFORMATION
-
-- (a) The Bank shall publish an annual report containing an audited statement of its accounts and shall circulate to members at intervals of three months or less a summary statement of its financial position and a profit and loss statement showing the results of its operations.
+- (a) The Bank shall publish an annual report containing an audited statement of its accounts and shall circulate to members at intervals of 3 months or less a summary statement of its financial position and a profit and loss statement showing the results of its operations.
 - (b) The Bank may publish such other reports as it deems desirable to carry out its purposes.
 - (c) Copies of all reports, statements and publications made under this section shall be distributed to members.
 
-<a id="LMS1476058"></a>
+**SECTION 14 ALLOCATION OF NET INCOME**
 
-#### SECTION 14 ALLOCATION OF NET INCOME
+- (a) The Board of Governors shall determine annually what part of the Bank's net income, after making provision for reserves, shall be allocated to surplus, and what part, if any, shall be distributed.
+- (b) If any part is distributed, up to 2 percent non-cumulative shall be paid, as a first charge against the distribution for any year, to each member on the basis of the average amount of the loans outstanding during the year made under Article IV, Section [1(a)(i)](#DLM326976), out of currency corresponding to its subscription. If 2 percent is paid as a first charge, any balance remaining to be distributed shall be paid to all members in proportion to their shares. Payments to each member shall be made in its own currency, or, if that currency is not available, in other currency acceptable to the member. If such payments are made in currencies other than the member's own currency, the transfer of the currency and its use by the receiving member after payment shall be without restriction by the members.
 
-- (a) The Board of Governors shall determine annually what part of the Bank’s net income, after making provision for reserves, shall be allocated to surplus, and what part, if any, shall be distributed.
-- (b) If any part is distributed, up to 2 per cent non-cumulative shall be paid, as a first charge against the distribution for any year, to each member on the basis of the average amount of the loans outstanding during the year made under Article IV, section 1(a)(i), out of currency corresponding to its subscription. If 2 per cent is paid as a first charge, any balance remaining to be distributed shall be paid to all members in proportion to their shares. Payments to each member shall be made in its own currency, or, if that currency is not available, in other currency acceptable to the member. If such payments are made in currencies other than the member’s own currency, the transfer of the currency and its use by the receiving member after payment shall be without restriction by the members.
+<a id="DLM326978"></a>
 
-<a id="LMS1476065"></a>
+#### ARTICLE VI WITHDRAWAL AND SUSPENSION OF MEMBERSHIP: SUSPENSION OF OPERATIONS
 
-### ARTICLE VI WITHDRAWAL AND SUSPENSION OF MEMBERSHIP: SUSPENSION OF OPERATIONS
-
-<a id="LMS1476060"></a>
-
-#### SECTION 1 RIGHT OF MEMBERS TO WITHDRAW
+**SECTION 1 RIGHT OF MEMBERS TO WITHDRAW**
 
 Any member may withdraw from the Bank at any time by transmitting a notice in writing to the Bank at its principal office. Withdrawal shall become effective on the date such notice is received.
 
-<a id="LMS1476061"></a>
-
-#### SECTION 2 SUSPENSION OF MEMBERSHIP
+**SECTION 2 SUSPENSION OF MEMBERSHIP**
 
 If a member fails to fulfil any of its obligations to the Bank, the Bank may suspend its membership by decision of a majority of the Governors, exercising a majority of the total voting power. The member so suspended shall automatically cease to be a member one year from the date of its suspension unless a decision is taken by the same majority to restore the member to good standing.
 
 While under suspension, a member shall not be entitled to exercise any rights under this Agreement, except the right of withdrawal, but shall remain subject to all obligations.
 
-<a id="LMS1476062"></a>
+**SECTION 3 CESSATION OF MEMBERSHIP IN INTERNATIONAL MONETARY FUND**
 
-#### SECTION 3 CESSATION OF MEMBERSHIP IN INTERNATIONAL MONETARY FUND
+Any member which ceases to be a member of the International Monetary Fund shall automatically cease after 3 months to be a member of the Bank unless the Bank by three-fourths of the total voting power has agreed to allow it to remain a member.
 
-Any member which ceases to be a member of the International Monetary Fund shall automatically cease after three months to be a member of the Bank unless the Bank by three-fourths of the total voting power has agreed to allow it to remain a member.
-
-<a id="LMS1476063"></a>
-
-#### SECTION 4 SETTLEMENT OF ACCOUNTS WITH GOVERNMENTS CEASING TO BE MEMBERS
+**SECTION 4 SETTLEMENT OF ACCOUNTS WITH GOVERNMENTS CEASING TO BE MEMBERS**
 
 - (a) When a government ceases to be a member, it shall remain liable for its direct obligations to the Bank and for its contingent liabilities to the Bank so long as any part of the loans or guarantees contracted before it ceased to be a member are outstanding; but it shall cease to incur liabilities with respect to loans and guarantees entered into thereafter by the Bank and to share either in the income or the expenses of the Bank.
 - (b) At the time a government ceases to be a member, the Bank shall arrange for the repurchase of its shares as a part of the settlement of accounts with such government in accordance with the provisions of (c) and (d) below. For this purpose the repurchase price of the shares shall be the value shown by the books of the Bank on the day the government ceases to be a member.
 - (c) The payment for shares repurchased by the Bank under this section shall be governed by the following conditions:
-  - (i) Any amount due to the government for its shares shall be withheld so long as the government, its central bank or any of its agencies remains liable, as borrower or guarantor, to the Bank, and such amount may at the option of the Bank, be applied on any such liability as it matures. No amount shall be withheld on account of the liability of the government resulting from its subscription for shares under Article II, section 5(ii). In any event, no amount due to a member for its shares shall be paid until six months after the date upon which the government ceases to be a member:
+  - (i) Any amount due to the government for its shares shall be withheld so long as the government, its central bank or any of its agencies remains liable, as borrower or guarantor, to the Bank, and such amount may at the option of the Bank, be applied on any such liability as it matures. No amount shall be withheld on account of the liability of the government resulting from its subscription for shares under Article II, Section [5(ii)](#DLM326974). In any event, no amount due to a member for its shares shall be paid until 6 months after the date upon which the government ceases to be a member:
   - (ii) Payments for shares may be made from time to time, upon their surrender by the government, to the extent by which the amount due as the repurchase price in (b) above exceeds the aggregate of liabilities on loans and guarantees in (c)(i) above until the former member has received the full repurchase price:
   - (iii) Payments shall be made in the currency of the country receiving payment or at the option of the Bank in gold:
-  - (iv) If losses are sustained by the Bank on any guarantees, participations in loans, or loans which were outstanding on the date when the government ceased to be a member, and the amount of such losses exceeds the amount of the reserve provided against losses on the date when the government ceased to be a member, such government shall be obligated to repay upon demand the amount by which the repurchase price of its shares would have been reduced, if the losses had been taken into account when the repurchase price was determined. In addition, the former member government shall remain liable on any call for unpaid subscriptions under Article II, section 5(ii), to the extent that it would have been required to respond if the impairment of capital had occurred and the call had been made at the time the repurchase price of its shares was determined.
-- (d) If the Bank suspends permanently its operations under section 5(b) of this article, within six months of the date upon which any government ceases to be a member, all rights of such government shall be determined by the provisions of section 5 of this article.
+  - (iv) If losses are sustained by the Bank on any guarantees, participations in loans, or loans which were outstanding on the date when the government ceases to be a member, and the amount of such losses exceeds the amount of the reserve provided against losses on the date when the government ceased to be a member, such government shall be obligated to repay upon demand the amount by which the repurchase price of its shares would have been reduced, if the losses had been taken into account when the repurchase price was determined. In addition, the former member government shall remain liable on any call for unpaid subscriptions under Article II, Section [5(ii)](#DLM326974), to the extent that it would have been required to respond if the impairment of capital had occurred and the call had been made at the time the repurchase price of its shares was determined.
+- (d) If the Bank suspends permanently its operations under Section [5(b)](#DLM326978) of this Article, within 6 months of the date upon which any government ceases to be a member, all rights of such government shall be determined by the provisions of Section [5](#DLM326978) of this Article.
 
-<a id="LMS1476064"></a>
-
-#### SECTION 5 SUSPENSION OF OPERATIONS AND SETTLEMENT OF OBLIGATIONS
+**SECTION 5 SUSPENSION OF OPERATIONS AND SETTLEMENT OF OBLIGATIONS**
 
 - (a) In an emergency the Executive Directors may suspend temporarily operations in respect of new loans and guarantees pending an opportunity for further consideration and action by the Board of Governors.
 - (b) The Bank may suspend permanently its operations in respect of new loans and guarantees by vote of a majority of the Governors, exercising a majority of the total voting power. After such suspension of operations the Bank shall forthwith cease all activities, except those incident to the orderly realisation, conservation, and preservation of its assets and settlement of its obligations.
@@ -1406,7 +2124,7 @@ Any member which ceases to be a member of the International Monetary Fund shall 
 - (e) No distribution shall be made to members on account of their subscriptions to the capital stock of the Bank until:
   - (i) All liabilities to creditors have been discharged or provided for; and
   - (ii) A majority of the Governors, exercising a majority of the total voting power, have decided to make a distribution.
-- (f) After a decision to make a distribution has been taken under (e) above, the Executive Directors may by a two-thirds majority vote make successive distributions of the assets of the Bank to members until all of the assets have been distributed. This distribution shall be subject to the prior settlement of all outstanding claims of the Bank against each member.
+- (f) After a decision to make a distribution has been taken under (e) above, the Executive Directors may be a two-thirds majority vote make successive distributions of the assets of the Bank to members until all of the assets have been distributed. This distribution shall be subject to the prior settlement of all outstanding claims of the Bank against each member.
 - (g) Before any distribution of assets is made, the Executive Directors shall fix the proportionate share of each member according to the ratio of its shareholding to the total outstanding shares of the Bank.
 - (h) The Executive Directors shall value the assets to be distributed as at the date of distribution and then proceed to distribute in the following manner:
   - (i) There shall be paid to each member in its own obligations or those of its official agencies or legal entities within its territories, in so far as they are available for distribution, an amount equivalent in value to its proportionate share of the total amount to be distributed:
@@ -1415,19 +2133,15 @@ Any member which ceases to be a member of the International Monetary Fund shall 
   - (iv) Any remaining assets held by the Bank after payments have been made to members under (i), (ii), and (iii) above shall be distributed *pro rata* among the members.
 - (i) Any member receiving assets distributed by the Bank in accordance with (h) above shall enjoy the same rights with respect to such assets as the Bank enjoyed prior to their distribution.
 
-<a id="LMS1476076"></a>
+<a id="DLM326979"></a>
 
-### ARTICLE VII STATUS, IMMUNITIES, AND PRIVILEGES
+#### ARTICLE VII STATUS, IMMUNITIES, AND PRIVILEGES
 
-<a id="LMS1476066"></a>
+**SECTION 1 PURPOSE OF ARTICLE**
 
-#### SECTION 1 PURPOSE OF ARTICLE
+To enable the Bank to fulfil the functions with which it is entrusted, the status, immunities and privileges set forth in this Article shall be accorded to the Bank in the territories of each member.
 
-To enable the Bank to fulfil the functions with which it is entrusted, the status, immunities and privileges set forth in this article shall be accorded to the Bank in the territories of each member.
-
-<a id="LMS1476067"></a>
-
-#### SECTION 2 STATUS OF THE BANK
+**SECTION 2 STATUS OF THE BANK**
 
 The Bank shall possess full juridical personality, and, in particular, the capacity:
 
@@ -1435,52 +2149,38 @@ The Bank shall possess full juridical personality, and, in particular, the capac
 - (ii) To acquire and dispose of immovable and movable property:
 - (iii) To institute legal proceedings.
 
-<a id="LMS1476068"></a>
+**SECTION 3 POSITION OF THE BANK WITH REGARD TO JUDICIAL PROCESS**
 
-#### SECTION 3 POSITION OF THE BANK WITH REGARD TO JUDICIAL PROCESS
+Actions may be brought against the Bank only in a Court of competent jurisdication in the territories of a member in which the Bank has an office, has appointed an agent for the purpose of accepting service or notice of process, or has issued or guaranteed securities. No actions shall, however, be brought by members or persons acting for or deriving claims from members. The property and assets of the Bank shall, wheresoever located and by whomsoever held, by immune from all forms of seizure, attachment or execution before the delivery of final judgment against the Bank.
 
-Actions may be brought against the Bank only in a Court of competent jurisdiction in the territories of a member in which the Bank has an office, has appointed an agent for the purpose of accepting service or notice of process, or has issued or guaranteed securities. No actions shall, however, be brought by members or persons acting for or deriving claims from members. The property and assets of the Bank shall, wheresoever located and by whomsoever held, be immune from all forms of seizure, attachment or execution before the delivery of final judgment against the Bank.
-
-<a id="LMS1476069"></a>
-
-#### SECTION 4 IMMUNITY OF ASSETS FROM SEIZURE
+**SECTION 4 IMMUNITY OF ASSETS FROM SEIZURE**
 
 Property and assets of the Bank, wherever located and by whomsoever held, shall be immune from search, requisition, confiscation, expropriation or any other form of seizure by executive or legislative action.
 
-<a id="LMS1476070"></a>
-
-#### SECTION 5 IMMUNITY OF ARCHIVES
+**SECTION 5 IMMUNITY OF ARCHIVES**
 
 The archives of the Bank shall be inviolable.
 
-<a id="LMS1476071"></a>
-
-#### SECTION 6 FREEDOM OF ASSETS FROM RESTRICTIONS
+**SECTION 6 FREEDOM OF ASSETS FROM RESTRICTIONS**
 
 To the extent necessary to carry out the operations provided for in this Agreement and subject to the provisions of this Agreement, all property and assets of the Bank shall be free from restrictions, regulations, controls and moratoria of any nature.
 
-<a id="LMS1476072"></a>
-
-#### SECTION 7 PRIVILEGE FOR COMMUNICATIONS
+**SECTION 7 PRIVILEGE FOR COMMUNICATIONS**
 
 The official communications of the Bank shall be accorded by each member the same treatment that it accords to the official communications of other members.
 
-<a id="LMS1476073"></a>
+**SECTION 8 IMMUNITIES AND PRIVILEGES OF OFFICERS AND EMPLOYEES**
 
-#### SECTION 8 IMMUNITIES AND PRIVILEGES OF OFFICERS AND EMPLOYEES
-
-All Governors, Executive Directors, alternates, officers and employees of the Bank:
+All Governors, Executive Directors, Alternates, officers and employees of the Bank:
 
 - (i) Shall be immune from legal process with respect to acts performed by them in their official capacity except when the Bank waives this immunity:
 - (ii) Not being local nationals, shall be accorded the same immunities from immigration restrictions, alien registration requirements and national service obligations and the same facilities as regards exchange restrictions as are accorded by members to the representatives, officials, and employees of comparable rank of other members:
 - (iii) Shall be granted the same treatment in respect of travelling facilities as is accorded by members to representatives, officials and employees of comparable rank of other members.
 
-<a id="LMS1476074"></a>
-
-#### SECTION 9 IMMUNITIES FROM TAXATION
+**SECTION 9 IMMUNITIES FROM TAXATION**
 
 - (a) The Bank, its assets, property, income and its operations and transactions authorised by this Agreement, shall be immune from all taxation and from all Customs duties. The Bank shall also be immune from liability for the collection or payment of any tax or duty.
-- (b) No tax shall be levied on or in respect of salaries and emoluments paid by the Bank to Executive Directors, alternates, officials or employees of the Bank who are not local citizens, local subjects, or other local nationals.
+- (b) No tax shall be levied on or in respect of salaries and emoluments paid by the Bank to Executive Directors, Alternates, officials or employees of the Bank who are not local citizens, local subjects, or other local nationals.
 - (c) No taxation of any kind shall be levied on any obligation or security issued by the Bank (including any dividend or interest thereon) by whomsoever held:
   - (i) Which discriminates against such obligation or security solely because it is issued by the Bank; or
   - (ii) If the sole jurisdictional basis for such taxation is the place or currency in which it is issued, made payable or paid, or the location of any office or place of business maintained by the Bank.
@@ -1488,209 +2188,220 @@ All Governors, Executive Directors, alternates, officers and employees of the Ba
   - (i) Which discriminates against such obligation or security solely because it is guaranteed by the Bank; or
   - (ii) If the sole jurisdictional basis for such taxation is the location of any office or place of business maintained by the Bank.
 
-<a id="LMS1476075"></a>
+**SECTION 10 APPLICATION OF ARTICLE**
 
-#### SECTION 10 APPLICATION OF ARTICLE
+Each member shall take such action as is necessary in its own territories for the purpose of making effective in terms of its own law the principles set forth in this Article, and shall inform the Bank of the detailed action which it has taken.
 
-Each member shall take such action as is necessary in its own territories for the purpose of making effective in terms of its own law the principles set forth in this article, and shall inform the Bank of the detailed action which it has taken.
+<a id="DLM326980"></a>
 
-<a id="LMS1476077"></a>
-
-### ARTICLE VIII AMENDMENTS
+#### ARTICLE VIII AMENDMENTS
 
 - (a) Any proposal to introduce modifications in this Agreement, whether emanating from a member, a Governor or the Executive Directors, shall be communicated to the Chairman of the Board of Governors, who shall bring the proposal before the Board. If the proposed amendment is approved by the Board, the Bank shall, by circular letter or telegram, ask all members whether they accept the proposed amendment. When three-fifths of the members, having four-fifths of the total voting power, have accepted the proposed amendment, the Bank shall certify the fact by a formal communication addressed to all members.
 - (b) Notwithstanding (a) above, acceptance by all members is required in the case of any amendment modifying:
-  - (i) The right to withdraw from the Bank provided in Article VI, section 1:
-  - (ii) The right secured by Article II, section 3(c):
-  - (iii) The limitation on liability provided in Article II, section 6.
-- (c) Amendments shall enter into force for all members three months after the date of the formal communication unless a shorter period is specified in the circular letter or telegram.
+  - (i) The right to withdraw from the Bank provided in Article VI, Section [1](#DLM326978):
+  - (ii) The right secured by Article II, Section [3(c)](#DLM326974):
+  - (iii) The limitation on liability provided in Article II, Section [6](#DLM326974).
+- (c) Amendments shall enter into force for all members 3 months after the date of the formal communication unless a shorter period is specified in the circular letter or telegram.
 
-<a id="LMS1476078"></a>
+<a id="DLM326981"></a>
 
-### ARTICLE IX INTERPRETATION
+#### ARTICLE IX INTERPRETATION
 
-- (a) Any question of interpretation of the provisions of this Agreement arising between any member and the Bank or between any members of the Bank shall be submitted to the Executive Directors for their decision. If the question particularly affects any member not entitled to appoint an Executive Director, it shall be entitled to representation in accordance with Article V, section 4(h).
+- (a) Any question of interpretation of the provisions of this Agreement arising between any member and the Bank or between any members of the Bank shall be submitted to the Executive Directors for their decision. If the question particularly affects any member not entitled to appoint an Executive Director, it shall be entitled to representation in accordance with Article V, Section [4(h)](#DLM326977).
 - (b) In any case where the Executive Directors have given a decision under (a) above, any member may require that the question be referred to the Board of Governors, whose decision shall be final. Pending the result of the reference to the Board, the Bank may so far as it deems necessary, act on the basis of the decision of the Executive Directors.
-- (c) Whenever a disagreement arises between the Bank and a country which has ceased to be a member, or between the Bank and any member during the permanent suspension of the Bank, such disagreement shall be submitted to arbitration by a tribunal of three arbitrators, one appointed by the Bank, another by the country involved and an umpire who, unless the parties otherwise agree, shall be appointed by the President of the Permanent Court of International Justice or such other authority as may have been prescribed by regulation adopted by the Bank. The umpire shall have full power to settle all questions of procedure in any case where the parties are in disagreement with respect thereto.
+- (c) Whenever a disagreement arises between the Bank and a country which has ceased to be a member, or between the Bank and any member during the permanent suspension of the Bank, such disagreement shall be submitted to arbitration by a tribunal of 3 arbitrators, one appointed by the Bank, another by the country involved and an umpire who, unless the parties otherwise agree, shall be appointed by the President of the Permanent Court of International Justice or such other authority as may have been prescribed by regulation adopted by the Bank. The umpire shall have full power to settle all questions of procedure in any case where the parties are in disagreement with respect thereto.
 
-<a id="LMS1476079"></a>
+<a id="DLM326982"></a>
 
-### ARTICLE X APPROVAL DEEMED GIVEN
+#### ARTICLE X APPROVAL DEEMED GIVEN
 
-Whenever the approval of any member is required before any act may be done by the Bank, except in Article VIII, approval shall be deemed to have been given unless the member presents an objection within such reasonable period as the Bank may fix in notifying the member of the proposed act.
+Whenever the approval of any member is required before any act may be done by the Bank, except in Article [VIII](#DLM326980), approval shall be deemed to have been given unless the member presents an objection within such reasonable period as the Bank may fix in notifying the member of the proposed act.
 
-<a id="LMS1476086"></a>
+<a id="DLM326983"></a>
 
-### ARTICLE XI FINAL PROVISIONS
+#### ARTICLE XI FINAL PROVISIONS
 
-<a id="LMS1476080"></a>
+**SECTION 1 ENTRY INTO FORCE**
 
-#### SECTION 1 ENTRY INTO FORCE
+This Agreement shall enter into force when it has been signed on behalf of governments whose minimum subscriptions comprise not less than 65 percent of the total subscriptions set forth in Schedule [A](#DLM326984) and when the instruments referred to in Section [2(a)](#DLM326983) of this Article have been deposited on their behalf, but in no event shall this Agreement enter into force before 1 May 1945.
 
-This Agreement shall enter into force when it has been signed on behalf of governments whose minimum subscriptions comprise not less than 65 per cent of the total subscriptions set forth in Schedule A and when the instruments referred to in section 2(a) of this article have been deposited on their behalf, but in no event shall this Agreement enter into force before 1 May 1945.
+**SECTION 2 SIGNATURE**
 
-<a id="LMS1476081"></a>
-
-#### SECTION 2 SIGNATURE
-
-- (a) Each government on whose behalf this Agreement is signed shall deposit with the Government of the United States of America an instrument setting forth that it has accepted this Agreement in accordance with its law and has taken all steps necessary to enable it to carry out all of its obligations under this Agreement.
-- (b) Each government shall become a member of the Bank as from the date of the deposit on its behalf of the instrument referred to in (a) above, except that no government shall become a member before this Agreement enters into force under section 1 of this article.
-- (c) The Government of the United States of America shall inform the governments of all countries whose names are set forth in Schedule A, and all governments whose membership is approved in accordance with Article II, section 1(b), of all signatures of this Agreement and of the deposit of all instruments referred to in (a) above.
-- (d) At the time this Agreement is signed on its behalf, each government shall transmit to the Government of the United States of America one one-hundredth of 1 per cent of the price of each share in gold or United States dollars for the purpose of meeting administrative expenses of the Bank. This payment shall be credited on account of the payment to be made in accordance with Article II, section 8(a). The Government of the United States of America shall hold such funds in a special deposit account and shall transmit them to the Board of Governors of the Bank when the initial meeting has been called under section 3 of this article. If this Agreement has not come into force by 31 December 1945, the Government of the United States of America shall return such funds to the governments that transmitted them.
-- (e) This Agreement shall remain open for signature at Washington on behalf of the governments of the countries whose names are set forth in Schedule A until 31 December 1945.
-- (f) After 31 December 1945 this Agreement shall be open for signature on behalf of the government of any country whose membership has been approved in accordance with Article II, section 1(b).
+- (a) Each government on whose behalf this Agreement is signed shall deposit with the Government of the United States of America an instrument seting forth that it has accepted this Agreement in accordance with its law and has taken all steps necessary to enable it to carry out all of its obligations under this Agreement.
+- (b) Each government shall become a member of the Bank as from the date of the deposit on its behalf of the instrument referred to in [(a)](#DLM326983) above, except that no government shall become a member before this Agreement enters into force under Section [1](#DLM326983) of this Article.
+- (c) The Government of the United States of America shall inform the governments of all countries whose names are set forth in Schedule [A](#DLM326984), and all governments whose membership is approved in accordance with Article II, Section [1(b)](#DLM326974), of all signatures of this Agreement and of the deposit of all instruments referred to in [(a)](#DLM326983) above.
+- (d) At the time this Agreement is signed on its behalf, each government shall transmit to the Government of the United States of America one one-hundredth of 1 percent of the price of each share in gold or United States dollars for the purpose of meeting administrative expenses of the Bank. This payment shall be credited on account of the payment to be made in accordance with Article II, Section [8(a)](#DLM326974). The Government of the United States of America shall hold such funds in a special deposit account and shall transmit them to the Board of Governors of the Bank when the intial meeting has been called under Section [3](#DLM326983) of this Article. If this Agreement has not come into force by 31 December 1945, the Government of the United States of America shall return such funds to the governments that transmitted them.
+- (e) This Agreement shall remain open for signature at Washington on behalf of the governments of the countries whose names are set forth in Schedule [A](#DLM326984) until 31 December 1945.
+- (f) After 31 December 1945 this Agreement shall be open for signature on behalf of the government of any country, whose membership has been approved in accordance with Article II, Section [1(b)](#DLM326974).
 - (g) By their signature of this Agreement, all governments accept it both on their own behalf and in respect of all their colonies, overseas territories, all territories under their protection, suzerainty, or authority and all territories in respect of which they exercise a mandate.
-- (h) In the case of governments whose metropolitan territories have been under enemy occupation, the deposit of the instrument referred to in (a) above may be delayed until 180 days after the date on which these territories have been liberated. If, however, it is not deposited by any such government before the expiration of this period, the signature affixed on behalf of that government shall become void and the portion of its subscription paid under (d) above shall be returned to it.
-- (i) Paragraphs (d) and (h) shall come into force with regard to each signatory government as from the date of its signature.
+- (h) In the case of governments whose metropolitan territories have been under enemy occupation, the deposit of the instrument referred to in [(a)](#DLM326983) above may be delayed until 180 days after the date on which these territories have been liberated. If, however, it is not deposited by any such government before the expiration of this period, the signature affixed on behalf of that government shall become void and the portion of its subscription paid under [(d)](#DLM326983) above shall be returned to it.
+- (i) Paragraph [(d)](#DLM326983) and [(h)](#DLM326983) shall come into force with regard to each signatory government as from the date of its signature.
 
-<a id="LMS1476082"></a>
+**SECTION 3 INAUGURATION OF THE BANK**
 
-#### SECTION 3 INAUGURATION OF THE BANK
-
-- (a) As soon as this Agreement enters into force under section 1 of this article, each member shall appoint a Governor and the member to whom the largest number of shares is allocated in Schedule A shall call the first meeting of the Board of Governors.
-- (b) At the first meeting of the Board of Governors arrangements shall be made for the selection of provisional Executive Directors. The governments of the five countries to which the largest number of shares are allocated in Schedule A shall appoint provisional Executive Directors. If one or more of such governments have not become members the executive directorships which they would be entitled to fill shall remain vacant until they become members, or until 1 January 1946, whichever is the earlier. Seven provisional Executive Directors shall be elected in accordance with the provisions of Schedule B and shall remain in office until the date of the first regular election of Executive Directors which shall be held as soon as practicable after 1 January 1946.
+- (a) As soon as this Agreement enters into force under Section [1](#DLM326983) of this Article, each member shall appoint a Governor and the member to whom the largest number of shares is allocated in Schedule [A](#DLM326984) shall call the first meeting of the Board of Governors.
+- (b) At the first meeting of the Board of Governors arrangements shall be made for the selection of provisional Executive Directors. The governments of the 5 countries to which the largest number of shares are allocated in Schedule [A](#DLM326984) shall appoint provisional Executive Directors. If one or more of such governments have not become members the executive directorships which they would be entitled to fill shall remain vacant until they become members, or until 1 January 1946, whichever is the earlier. Seven provisional Executive Directors shall be elected in accordance with the provisions of Schedule B and shall remain in office until the date of the first regular election of Executive Directors which shall be held as soon as practicable after 1 January 1946.
 - (c) The Board of Governors may delegate to the provisional Executive Directors any powers except those which may not be delegated to the Executive Directors.
 - (d) The Bank shall notify members when it is ready to commence operations.
 
-Done at Washington, in a single copy which shall remain deposited in the archives of the Government of the United States of America which shall transmit certified copies to all governments whose names are set forth in Schedule A and to all governments whose membership is approved in accordance with Article II, section 1(b).
+Done at Washington, in a single copy which shall remain deposited in the archives of the Government of the United States of America which shall transmit certified copies to all governments whose names are set forth in Schedule [A](#DLM326984) and to all governments whose membership is approved in accordance with Article II, Section [1(b)](#DLM326974).
 
-\[*Here follow the signatures*.\]
+\[Here follow the signatures.\]
 
-<a id="LMS1476084"></a>
+<a id="DLM326984"></a>
 
-#### SCHEDULE A SUBSCRIPTIONS
+## Schedule A SUBSCRIPTIONS
 
-|  | $ (million) |  | $((million) |
+|  | $(million) |  | $(million) |
 | --- | --- | --- | --- |
-| Australia | 200 | Iran | 24 |
-| Belgium | 225 | Iraq | 6 |
-| Bolivia | 7 | Liberia | 0·5 |
-| Brazil | 105 | Luxembourg | 10 |
-| Canada | 325 | Mexico | 65 |
-| Chile | 35 | Netherlands | 275 |
-| China | 600 | New Zealand | 50 |
-| Colombia | 35 | Nicaragua | 0·8 |
-| Costa Rica | 2 | Norway | 50 |
-| Cuba | 35 | Panama | 0·2 |
-| Czechoslovakia | 125 | Paraguay | 0·8 |
-| \*Denmark | \* | Peru | 17·5 |
-| Dominican Republic | 2 | Philippine Commonwealth | 15 |
-| Ecuador | 3·2 | Poland | 125 |
-| Egypt | 40 | Union of South Africa | 100 |
-| El Salvador | 1 | Union of Soviet Socialist |  |
-| Ethiopia | 3 | Republics | 1,200 |
-| France | 450 | United Kingdom | 1,300 |
-| Greece | 25 | United States | 3,175 |
-| Guatemala | 2 | Uruguay | 10·5 |
-| Haiti | 2 | Venezuela | 10·5 |
-| Honduras | 1 | Yugoslavia | 40 |
-| Iceland | 1 |  |  |
-| India | 400 | Total | 9,100 |
+| Australia | 200 | India | 400 |
+| Belgium | 225 | Iran | 25 |
+| Bolivia | 10 | Iraq | 8 |
+| Brazil | 150 | Liberia | .5 |
+| Canada | 300 | Luxembourg | 10 |
+| Chile | 50 | Mexico | 90 |
+| China | 550 | Netherlands | 275 |
+| Colombia | 50 | New Zealand | 50 |
+| Costa Rica | 5 | Nicaragua | 2 |
+| Cuba | 50 | Norway | 50 |
+| Czechoslovakia | 125 | Panama | .5 |
+| \*Denmark | \* | Paraguay | 2 |
+| Dominican Republic | 5 | Peru | 25 |
+| Ecuador | 5 | Phillipine Commonwealth | 15 |
+| Egypt | 45 | Poland | 125 |
+| El Salvador | 2.5 | Union of South Africa | 100 |
+| Ethiopia | 6 | Union of Soviet Socialist Republic | 1200 |
+| France | 450 | United Kingdom | 1300 |
+| Greece | 40 | United States | 2750 |
+| Guatemala | 5 | Uruguay | 15 |
+| Haiti | 5 | Venezuela | 15 |
+| Honduras | 2.5 | Yugoslavia | 60 |
+| Iceland | 1 | Total | 9100 |
+| \*The quota of Denmark shall be determined by the Fund after the Danish Government has declared its readiness to sign this Agreement but before signature takes place. |  |  |  |
 
-\*The subscription of Denmark shall be determined by the Bank after Denmark accepts membership in accordance with these Articles of Agreement.
+<a id="DLM326986"></a>
 
-<a id="LMS1476085"></a>
+## Schedule B ELECTION OF EXECUTIVE DIRECTORS
 
-#### SCHEDULE B ELECTION OF EXECUTIVE DIRECTORS
+<a id="DLM326987"></a>
 
-- (1.) The election of the elective Executive Directors shall be by ballot of the Governors eligible to vote under Article V, section 4(b).
-- (2.) In balloting for the elective Executive Directors, each Governor eligible to vote shall cast for one person all of the votes to which the member appointing him is entitled under section 3 of Article V. The seven persons receiving the greatest number of votes shall be Executive Directors, except that no person who receives less than 14 per cent of the total of the votes which can be cast (eligible votes) shall be considered elected.
-- (3.) When seven persons are not elected on the first ballot, a second ballot shall be held in which the person who received the lowest number of votes shall be ineligible for election and in which there shall vote only (a) those Governors who voted in the first ballot for a person not elected and (b) those Governors whose votes for a person elected are deemed under 4 below to have raised the votes cast for that person above 15 per cent of the eligible votes.
-- (4.) In determining whether the votes cast by a Governor are to be deemed to have raised the total of any person above 15 per cent of the eligible votes, the 15 per cent shall be deemed to include, first, the votes of the Governor casting the largest number of votes for such person, then the votes of the Governor casting the next largest number, and so on until 15 per cent is reached.
-- (5.) Any Governor, part of whose votes must be counted in order to raise the total of any person above 14 per cent, shall be considered as casting all of his votes for such person even if the total votes for such person thereby exceed 15 per cent.
-- (6.) If, after the second ballot, seven persons have not been elected, further ballots shall be held on the same principles until seven persons have been elected, provided that after six persons are elected, the seventh may be elected by a simple majority of the remaining votes and shall be deemed to have been elected by all such votes.
+#### 1
 
-<a id="LMS1476145"></a>
+The election of the elective executive Directors shall be by ballot of the Governors eligible to vote under Article V, Section [4(b)](#DLM326977).
 
-## THIRD SCHEDULE ARTICLES OF AGREEMENT OF THE INTERNATIONAL FINANCE CORPORATION
+<a id="DLM326988"></a>
 
-Sections 2, 8(2)
+#### 2
+
+In balloting for the elective Executive Directors, each Governor eligible to vote shall cast for one person all of the votes to which the member appointing him is entitled under Section [3](#DLM326977) of Article V. The 7 persons receiving the greatest number of votes shall be Executive Directors, except that no person who receives less than 14 percent of the total of the votes which can be cast (eligible votes) shall be considered elected.
+
+<a id="DLM326989"></a>
+
+#### 3
+
+When 7 persons are not elected on the first ballot, a second ballot shall be held in which the person who received the lowest number of votes shall be ineligible for election and in which there shall vote only (a) those Governors who voted in the first ballot for a person not elected and (b) those Governors whose votes for a person elected are deemed under 4 below to have raised the votes cast for that person above 15 percent of the eligible votes.
+
+<a id="DLM326990"></a>
+
+#### 4
+
+In determining whether the votes cast by a Governor are to be deemed to have raised the total of any person above 15 percent of the eligible votes, the 15 percent shall be deemed to include, first, the votes of the Governor casting the largest number of votes for such person, then the votes of the Governor casting the next largest number, and so on until 15 percent is reached.
+
+<a id="DLM326991"></a>
+
+#### 5
+
+Any Governor, part of whose votes must be counted in order to raise the total of any person above 14 percent, shall be considered as casting all of his votes for such person even if the total votes for such person thereby exceed 15 percent.
+
+<a id="DLM326992"></a>
+
+#### 6
+
+If after the second ballot, 7 persons have not been elected, further ballots shall be held on the same principles until 7 persons have been elected, provided that after 6 persons are elected, the seventh, may be elected by a simple majority of the remaining votes and shall be deemed to have been elected by all such votes.
+
+<a id="DLM326993"></a>
+
+## Schedule 3
+
+Sections [2](#DLM326506), [8(2)](#DLM326538)
+
+<a id="DLM326994"></a>
+
+## ARTICLES OF AGREEMENT OF THE INTERNATIONAL FINANCE CORPORATION
+
+<a id="DLM326995"></a>
+
+## Preamble
 
 The governments on whose behalf this Agreement is signed agree as follows:
 
-<a id="LMS1476088"></a>
+<a id="DLM326998"></a>
 
-### INTRODUCTORY ARTICLE
+#### INTRODUCTORY ARTICLE
 
 The International Finance Corporation (hereinafter called the Corporation) is established and shall operate in accordance with the following provisions:
 
-<a id="LMS1476089"></a>
+<a id="DLM326999"></a>
 
-### ARTICLE I PURPOSE
+#### ARTICLE I PURPOSE
 
 The purpose of the Corporation is to further economic development by encouraging the growth of productive private enterprise in member countries, particularly in the less developed areas, thus supplementing the activities of the International Bank for Reconstruction and Development (hereinafter called the Bank). In carrying out this purpose, the Corporation shall:
 
 - (i) In association with private investors, assist in financing the establishment, improvement and expansion of productive private enterprises which would contribute to the development of its member countries by making investments, without guarantee of repayment by the member government concerned, in cases where sufficient private capital is not available on reasonable terms;
 - (ii) Seek to bring together investment opportunities domestic and foreign private capital and experienced management; and
-- (iii) Seek to stimulate, and to help create conditions conducive to, the flow of private capital, domestic and foreign, into productive investment in member countries.
+- (iii) Seek to stimulate and to help create conditions conducive to, the flow of private capital, domestic and foreign, into productive investment in member countries.
 
-The Corporation shall be guided in all its decisions by the provisions of this article.
+The Corporation shall be guided in all its decisions by the provisions of this Article.
 
-<a id="LMS1476095"></a>
+<a id="DLM327300"></a>
 
-### ARTICLE II MEMBERSHIP AND CAPITAL
+#### ARTICLE II MEMBERSHIP AND CAPITAL
 
-<a id="LMS1476090"></a>
+**SECTION 1 MEMBERSHIP**
 
-#### SECTION 1 MEMBERSHIP
-
-- (a) The original members of the Corporation shall be those members of the Bank listed in Schedule A hereto which shall, on or before the date specified in Article IX, section 2(c), accept membership in the Corporation.
+- (a) The original members of the Corporation shall be those members of the Bank listed in Schedule [A](#DLM327309) hereto which shall, on or before the date specified in Article IX, Section [2(c)](#DLM327307), accept membership in the Corporation.
 - (b) Membership shall be open to other members of the Bank at such times and in accordance with such terms as may be prescribed by the Corporation.
 
-<a id="LMS1476091"></a>
-
-#### SECTION 2 CAPITAL STOCK
+**SECTION 2 CAPITAL STOCK**
 
 - (a) The authorised capital stock of the Corporation shall be $100,000,000, in terms of United States dollars.
-- (b) The authorised capital stock shall be divided into 100,000 shares having a par value of $ (U.S.) 1,000 each. Any such shares not initially subscribed by original members shall be available for subsequent subscription in accordance with section 3(d) of this article.
+- (b) The authorised capital stock shall be divided into 100,000 shares having a par value of $(US)1,000 each. Any such shares not initially subscribed by original members shall be available for subsequent subscription in accordance with Section [3(d)](#DLM327300) of this Article.
 - (c) The amount of capital stock at any time authorised may be increased by the Board of Governors as follows:
-  - (i) By a majority of the votes cast, in case such increase is necessary for the purpose of issuing shares of capital stock on initial subscription by members other than original members, provided that the aggregate of any increases authorised pursuant to this subparagraph shall not exceed 10,000 shares;
-  - (ii) In any other case, by a three-fourths majority of the total voting power.
-- (d) In case of an increase authorised pursuant to paragraph (c)(ii) above, each member shall have a reasonable opportunity to subscribe, under such conditions as the Corporation shall decide, to a proportion of the increase of stock equivalent to the proportion which its stock theretofore subscribed bears to the total capital stock of the Corporation, but no member shall be obligated to subscribe to any part of the increased capital.
-- (e) Issuance of shares of stock, other than those subscribed either on initial subscription or pursuant to paragraph (d) above, shall require a three-fourths majority of the total voting power.
+  - (i) By a majority of the votes cast, in case such increase is necessary for the purpose of issuing shares of capital stock on initial subscription by members other than original members, provided that the aggregate of any increases authorised pursuant to this subparagraph shall not exceed 10,000 shares:
+  - (ii) In any other case, by a four-fifths majority of the total voting power.
+- (d) In case of an increase authorised pursuant to paragraph [(c)(ii)](#DLM327300) above, each member shall have a reasonable opportunity to subscribe, under such conditions as the Corporation shall decide, to a proportion of the increase of stock equivalent to the proportion which its stock theretofore subscribed bears to the total capital stock of the Corporation, but no member shall be obligated to subscribe to any part of the increased capital.
+- (e) Issuance of shares of stock, other than those subscribed either on initial subscription or pursuant to paragraph [(d)](#DLM327300) above, shall require a three-fourths majority of the total voting power.
 - (f) Shares of stock of the Corporation shall be available for subscription only by, and shall be issued only to, members.
 
-<a id="LMS1476092"></a>
+**SECTION 3 SUBSCRIPTIONS**
 
-#### SECTION 3 SUBSCRIPTIONS
-
-- (a) Each original member shall subscribe to the number of shares of stock set forth opposite its name in Schedule A. The number of shares of stock to be subscribed by other members shall be determined by the Corporation.
+- (a) Each original member shall subscribe to the number of shares of stock set forth opposite its name in Schedule [A](#DLM327309). The number of shares of stock to be subscribed by other members shall be determined by the Corporation.
 - (b) Shares of stock initially subscribed by original members shall be issued at par.
-- (c) The initial subscription of each original member shall be payable in full within 30 days after either the date on which the Corporation shall begin operations pursuant to Article IX, section 3(b), or the date on which such original member becomes a member, whichever shall be later, or at such date thereafter as the Corporation shall determine. Payment shall be made in gold or United States dollars in response to a call by the Corporation which shall specify the place or places of payment.
+- (c) The intial subscription of each original member shall be payable in full within 30 days after either the date on which the Corporation shall begin operations pursuant to Article IX, Section [3(b)](#DLM327307), or the date on which such original member becomes a member, whichever shall be later, or at such date thereafter as the Corporation shall determine. Payment shall be made in gold or United States dollars in response to a call by the Corporation which shall specify the place or places of payment.
 - (d) The price and other terms of subscription of shares of stock to be subscribed, otherwise than on initial subscription by original members, shall be determined by the Corporation.
 
-<a id="LMS1476093"></a>
-
-#### SECTION 4 LIMITATION ON LIABILITY
+**SECTION 4 LIMITATION ON LIABILITY**
 
 No member shall be liable, by reason of its membership, for obligations of the Corporation.
 
-<a id="LMS1476094"></a>
-
-#### SECTION 5 RESTRICTION ON TRANSFERS AND PLEDGES OF SHARES
+**SECTION 5 RESTRICTION ON TRANSFERS AND PLEDGES OF SHARES**
 
 Shares of stock shall not be pledged or encumbered in any manner whatever, and shall be transferable only to the Corporation.
 
-<a id="LMS1476105"></a>
+<a id="DLM327301"></a>
 
-### ARTICLE III OPERATIONS
+#### ARTICLE III OPERATIONS
 
-<a id="LMS1476096"></a>
-
-#### SECTION 1 FINANCING OPERATIONS
+**SECTION 1 FINANCING OPERATIONS**
 
 The Corporation may make investments of its funds in productive private enterprises in the territories of its members. The existence of a government or other public interest in such an enterprise shall not necessarily preclude the Corporation from making an investment therein.
 
-<a id="LMS1476097"></a>
+**SECTION 2 FORMS OF FINANCING**
 
-#### SECTION 2 FORMS OF FINANCING
-
-- (a) The Corporation’s financing shall not take the form of investments in capital stock. Subject to the foregoing, the Corporation may make investments of its funds in such form or forms as it may deem appropriate in the circumstances, including (but without limitation) investments according to the holder thereof the right to participate in earnings and the right to subscribe to, or to convert the investment into, capital stock.
+- (a) The Corporation's financing shall not take the form of investments in capital stock. Subject to the foregoing, the Corporation may make investments of its funds in such form or forms as it may deem appropriate in the circumstances, including (but without limitation) investments according to the holder thereof the right to participate in earnings and the right to subscribe to, or to convert the investment into, capital stock.
 - (b) The Corporation shall not itself exercise any right to subscribe to, or to convert any investment into, capital stock.
 
-<a id="LMS1476098"></a>
-
-#### SECTION 3 OPERATIONAL PRINCIPLES
+**SECTION 3 OPERATIONAL PRINCIPLES**
 
 The operations of the Corporation shall be conducted in accordance with the following principles:
 
@@ -1702,61 +2413,45 @@ The operations of the Corporation shall be conducted in accordance with the foll
 - (vi) The Corporation shall seek to revolve its funds by selling its investments to private investors whenever it can appropriately do so on satisfactory terms:
 - (vii) The Corporation shall seek to maintain a reasonable diversification in its investments.
 
-<a id="LMS1476099"></a>
-
-#### SECTION 4 PROTECTION OF INTERESTS
+**SECTION 4 PROTECTION OF INTERESTS**
 
 Nothing in this Agreement shall prevent the Corporation, in the event of actual or threatened default on any of its investments, actual or threatened insolvency of the enterprise in which such investment shall have been made, or other situations which, in the opinion of the Corporation, threaten to jeopardise such investment, from taking such action and exercising such rights as it may deem necessary for the protection of its interests.
 
-<a id="LMS1476100"></a>
+**SECTION 5 APPLICABILITY OF CERTAIN FOREIGN EXCHANGE RESTRICTIONS**
 
-#### SECTION 5 APPLICABILITY OF CERTAIN FOREIGN EXCHANGE RESTRICTIONS
+Funds received or payable to the Corporation in respect of an investment of the Corporation made in any member's territories pursuant to Section [1](#DLM327301) of this Article shall not be free, solely by reason of any provision of this Agreement, from generally applicable foreign exchange restrictions, regulations and controls in force in the territories of that member.
 
-Funds received by or payable to the Corporation in respect of an investment of the Corporation made in any member’s territories pursuant to section 1 of this article shall not be free, solely by reason of any provision of this Agreement, from generally applicable foreign exchange restrictions, regulations and controls in force in the territories of that member.
-
-<a id="LMS1476101"></a>
-
-#### SECTION 6 MISCELLANEOUS OPERATIONS
+**SECTION 6 MISCELLANEOUS OPERATIONS**
 
 In addition to the operations specified elsewhere in this Agreement, the Corporation shall have the power to:
 
 - (i) Borrow funds, and in that connection to furnish such collateral or other security therefor as it shall determine; provided, however, that before making a public sale of its obligations in the markets of a member, the Corporation shall have obtained the approval of that member and of the member in whose currency the obligations are to be denominated:
-- (ii) Invest funds not needed in its financing operations in such obligations as it may determine and invest funds held by it for pension or similar purposes in any marketable securities, all without being subject to the restrictions imposed by other sections of this article:
+- (ii) Invest funds not needed in its financing operations in such obligations as it may determine and invest funds held by it for pension or similar purposes in any marketable securities, all without being subject to the restrictions imposed by other Sections of this Article:
 - (iii) Guarantee securities in which it has invested in order to facilitate their sale:
 - (iv) Buy and sell securities it has issued or guaranteed or in which it has invested:
 - (v) Exercise such other powers incidental to its business as shall be necessary or desirable in furtherance of its purposes.
 
-<a id="LMS1476102"></a>
-
-#### SECTION 7 VALUATION OF CURRENCIES
+**SECTION 7 VALUATION OF CURRENCIES**
 
 Whenever it shall become necessary under this Agreement to value any currency in terms of the value of another currency, such valuation shall be as reasonably determined by the Corporation after consultation with the International Monetary Fund.
 
-<a id="LMS1476103"></a>
-
-#### SECTION 8 WARNING TO BE PLACED ON SECURITIES
+**SECTION 8 WARNING TO BE PLACED ON SECURITIES**
 
 Every security issued or guaranteed by the Corporation shall bear on its face a conspicuous statement to the effect that it is not an obligation of the Bank or, unless expressly stated on the security, of any government.
 
-<a id="LMS1476104"></a>
-
-#### SECTION 9 POLITICAL ACTIVITY PROHIBITED
+**SECTION 9 POLITICAL ACTIVITY PROHIBITED**
 
 The Corporation and its officers shall not interfere in the political affairs of any member; nor shall they be influenced in their decisions by the political character of the member or members concerned. Only economic considerations shall be relevant to their decisions, and these considerations shall be weighed impartially in order to achieve the purposes stated in this Agreement.
 
-<a id="LMS1476118"></a>
+<a id="DLM327302"></a>
 
-### ARTICLE IV ORGANISATION AND MANAGEMENT
+#### ARTICLE IV ORGANISATION AND MANAGEMENT
 
-<a id="LMS1476106"></a>
-
-#### SECTION 1 STRUCTURE OF THE CORPORATION
+**SECTION 1 STRUCTURE OF THE CORPORATION**
 
 The Corporation shall have a Board of Governors, a Board of Directors, a Chairman of the Board of Directors, a President and such other officers and staff to perform such duties as the Corporation may determine.
 
-<a id="LMS1476107"></a>
-
-#### SECTION 2 BOARD OF GOVERNORS
+**SECTION 2 BOARD OF GOVERNORS**
 
 - (a) All the powers of the Corporation shall be vested in the Board of Governors.
 - (b) Each Governor and Alternate Governor of the Bank appointed by a member of the Bank which is also a member of the Corporation shall *ex officio* be a Governor or Alternate Governor, respectively, of the Corporation. No Alternate Governor may vote except in the absence of his principal. The Board of Governors shall select one of the Governors as Chairman of the Board of Governors. Any Governor or Alternate Governor shall cease to hold office if the member by which he was appointed shall cease to be a member of the Corporation.
@@ -1765,7 +2460,7 @@ The Corporation shall have a Board of Governors, a Board of Directors, a Chairma
   - (ii) Increase or decrease the capital stock:
   - (iii) Suspend a member:
   - (iv) Decide appeals from interpretations of this Agreement given by the Board of Directors:
-  - (v) Make arrangements to cooperate with other international organisations (other than informal arrangements of a temporary and administrative character):
+  - (v) Make arrangements to co-operate with other international organisations (other than informal arrangements of a temporary and administrative character):
   - (vi) Decide to suspend permanently the operations of the Corporation and to distribute its assets:
   - (vii) Declare dividends:
   - (viii) Amend this Agreement.
@@ -1776,178 +2471,132 @@ The Corporation shall have a Board of Governors, a Board of Directors, a Chairma
 - (h) The Board of Governors, and the Board of Directors to the extent authorised, may adopt such rules and regulations as may be necessary or appropriate to conduct the business of the Corporation.
 - (i) Governors and Alternate Governors shall serve as such without compensation from the Corporation.
 
-<a id="LMS1476108"></a>
-
-#### SECTION 3 VOTING
+**SECTION 3 VOTING**
 
 - (a) Each member shall have 250 votes plus one additional vote for each share of stock held.
 - (b) Except as otherwise expressly provided, all matters before the Corporation shall be decided by a majority of the votes cast.
 
-<a id="LMS1476109"></a>
-
-#### SECTION 4 BOARD OF DIRECTORS
+**SECTION 4 BOARD OF DIRECTORS**
 
 - (a) The Board of Directors shall be responsible for the conduct of the general operations of the Corporation, and for this purpose shall exercise all the powers given to it by this Agreement or delegated to it by the Board of Governors.
-- (b) The Board of Directors of the Corporation shall be composed *ex officio* of each Executive Director of the Bank who shall have been either (i) appointed by a member of the Bank which is also a member of the Corporation, or (ii) elected in an election in which the votes of at least one member of the Bank which is also a member of the Corporation shall have counted towards his election. The Alternate to each such Executive Director of the Bank shall *ex officio* be an Alternate Director of the Corporation. Any Director shall cease to hold office if the member by which he was appointed, or if all the members whose votes counted toward his election, shall cease to be members of the Corporation.
+- (b) The Board of Directors of the Corporation shall be composed *ex officio* of each Executive Director of the Bank who shall have been either (i) appointed by a member of the Bank which is also a member of the Corporation, or (ii) elected in an election in which the votes of at least one member of the Bank which is also a member of the Corporation shall have counted towards his election. The Alternate to each such Executive Director of the Bank shall *ex officio* be an Alternate Director of the Corporation. Any director shall cease to hold office if the member by which he was appointed, or if all the members whose votes counted toward his election, shall cease to be members of the Corporation.
 - (c) Each Director who is an appointed Executive Director of the Bank shall be entitled to cast the number of votes which the member by which he was so appointed is entitled to cast in the Corporation. Each Director who is an elected Executive Director of the Bank shall be entitled to cast the number of votes which the member or members of the Corporation whose votes counted toward his election in the Bank are entitled to cast in the Corporation. All the votes which a Director is entitled to cast shall be cast as a unit.
 - (d) An Alternate Director shall have full power to act in the absence of the Director who shall have appointed him. When a Director is present, his alternate may participate in meetings but shall not vote.
 - (e) A quorum for any meeting of the Board of Directors shall be a majority of the Directors exercising not less than one-half of the total voting power.
 - (f) The Board of Directors shall meet as often as the business of the Corporation may require.
 - (g) The Board of Governors shall adopt regulations under which a member of the Corporation not entitled to appoint an Executive Director of the Bank may send a representative to attend any meeting of the Board of Directors of the Corporation when a request made by, or a matter particularly affecting, that member is under consideration.
 
-<a id="LMS1476110"></a>
-
-#### SECTION 5 CHAIRMAN, PRESIDENT, AND STAFF
+**SECTION 5 CHAIRMAN, PRESIDENT, AND STAFF**
 
 - (a) The President of the Bank shall be *ex officio* Chairman of the Board of Directors of the Corporation, but shall have no vote except a deciding vote in case of an equal division. He may participate in meetings of the Board of Governors but shall not vote at such meetings.
-- (b) The President of the Corporation shall be appointed by the Board of Directors on the recommendation of the Chairman. The President shall be chief of the operating staff of the Corporation. Under the direction of the Board of Directors and the general supervision of the Chairman, he shall conduct the ordinary business of the Corporation and under their general control shall be responsible for the organisation, appointment and dismissal of the officers and staff. The President may participate in meetings of the Board of Directors but shall not vote at such meetings. The President shall cease to hold office by decision of the Board of Directors in which the Chairman concurs.
+- (b) The President of the Corporation shall be appointed by the Board of Directors on the recommendation of the Chairman. The President shall be chief of the operating staff of the Corporation. Under the direction of the Board of Directors and the general supervision of the Chiarman, he shall conduct the ordinary business of the Corporation and under their general control shall be responsible for the organisation, appointment and dismissal of the officers and staff. The President may participate in meetings of the Board of Directors but shall not vote at such meetings. The President shall cease to hold office by decision of the Board of Directors in which the Chairman concurs.
 - (c) The President, officers and staff of the Corporation, in the discharge of their offices, owe their duty entirely to the Corporation and to no other authority. Each member of the Corporation shall respect the international character of this duty and shall refrain from all attempts to influence any of them in the discharge of their duties.
-- (d) Subject to the paramount importance of securing the highest standards of efficiency and of technical competence, due regard shall be paid, in appointing the officers and staff of the Corporation, to the importance of recruiting personnel on as wide a geographical basis as possible.
+- (d) Subject to the paramount importance of securing the highest standards of efficiency and of technical competence, due regard shall be paid, in appointing the officers and staff of the Corporation, to the importance of recruiting personnel on as wide a geographic basis as possible.
 
-<a id="LMS1476111"></a>
-
-#### SECTION 6 RELATIONSHIP TO THE BANK
+**SECTION 6 RELATIONSHIP TO THE BANK**
 
 - (a) The Corporation shall be an entity separate and distinct from the Bank and the funds of the Corporation shall be kept separate and apart from those of the Bank. The Corporation shall not lend to or borrow from the Bank. The provisions of this section shall not prevent the Corporation from making arrangements with the Bank regarding facilities, personnel and services and arrangements for reimbursement of administrative expenses paid in the first instance by either organisation on behalf of the other.
 - (b) Nothing in this Agreement shall make the Corporation liable for the acts or obligations of the Bank, or the Bank liable for the acts or obligations of the Corporation.
 
-<a id="LMS1476112"></a>
-
-#### SECTION 7 RELATIONS WITH OTHER INTERNATIONAL ORGANISATIONS
+**SECTION 7 RELATIONS WITH OTHER INTERNATIONAL ORGANISATIONS**
 
 The Corporation, acting through the Bank, shall enter into formal arrangements with the United Nations and may enter into such arrangements with other public international organisations having specialised responsibilities in related fields.
 
-<a id="LMS1476113"></a>
-
-#### SECTION 8 LOCATION OF OFFICES
+**SECTION 8 LOCATION OF OFFICES**
 
 The principal office of the Corporation shall be in the same locality as the principal office of the Bank. The Corporation may establish other offices in the territories of any member.
 
-<a id="LMS1476114"></a>
+**SECTION 9 DEPOSITORIES**
 
-#### SECTION 9 DEPOSITORIES
+Each member shall designate its central bank as a depository in which the Corporation may keep holdings of such member's currency or other assets of the Corporation or, if it has no central bank, it shall designate for such purpose such other institution as may be acceptable to the Corporation.
 
-Each member shall designate its central bank as a depository in which the Corporation may keep holdings of such member’s currency or other assets of the Corporation or, if it has no central bank, it shall designate for such purpose such other institution as may be acceptable to the Corporation.
-
-<a id="LMS1476115"></a>
-
-#### SECTION 10 CHANNEL OF COMMUNICATION
+**SECTION 10 CHANNEL OF COMMUNICATION**
 
 Each member shall designate an appropriate authority with which the Corporation may communicate in connection with any matter arising under this Agreement.
 
-<a id="LMS1476116"></a>
-
-#### SECTION 11 PUBLICATION OF REPORTS AND PROVISION OF INFORMATION
+**SECTION 11 PUBLICATION OF REPORTS AND PROVISION OF INFORMATION**
 
 - (a) The Corporation shall publish an annual report containing an audited statement of its accounts and shall circulate to members at appropriate intervals a summary statement of its financial position and a profit and loss statement showing the results of its operations.
 - (b) The Corporation may publish such other reports as it deems desirable to carry out its purposes.
 - (c) Copies of all reports, statements and publications made under this section shall be distributed to members.
 
-<a id="LMS1476117"></a>
+**SECTION 12 DIVIDENDS**
 
-#### SECTION 12 DIVIDENDS
-
-- (a) The Board of Governors may determine from time to time what part of the Corporation’s net income and surplus, after making appropriate provision for reserves, shall be distributed as dividends.
+- (a) The Board of Governors may determine from time to time what part of the Corporation's net income and surplus, after making appropriate provision for reserves, shall be distributed as dividends.
 - (b) Dividends shall be distributed *pro rata* in proportion to capital stock held by members.
 - (c) Dividends shall be paid in such manner and in such currency or currencies as the Corporation shall determine.
 
-<a id="LMS1476124"></a>
+<a id="DLM327303"></a>
 
-### ARTICLE V WITHDRAWAL, SUSPENSION OF MEMBERSHIP, SUSPENSION OF OPERATIONS
+#### ARTICLE V WITHDRAWAL, SUSPENSION OF MEMBERSHIP, SUSPENSION OF OPERATIONS
 
-<a id="LMS1476119"></a>
-
-#### SECTION 1 WITHDRAWAL BY MEMBERS
+**SECTION 1 WITHDRAWAL BY MEMBERS**
 
 Any member may withdraw from membership in the Corporation at any time by transmitting a notice in writing to the Corporation at its principal office. Withdrawal shall become effective upon the date such notice is received.
 
-<a id="LMS1476120"></a>
-
-#### SECTION 2 SUSPENSION OF MEMBERSHIP
+**SECTION 2 SUSPENSION OF MEMBERSHIP**
 
 - (a) If a member fails to fulfil any of its obligations to the Corporation, the Corporation may suspend its membership by decision of a majority of the Governors, exercising a majority of the total voting power. The member so suspended shall automatically cease to be a member one year from the date of its suspension unless a decision is taken by the same majority to restore the member to good standing.
 - (b) While under suspension, a member shall not be entitled to exercise any rights under this Agreement except the right of withdrawal, but shall remain subject to all obligations.
 
-<a id="LMS1476121"></a>
-
-#### SECTION 3 SUSPENSION OR CESSATION OF MEMBERSHIP IN THE BANK
+**SECTION 3 SUSPENSION OR CESSATION OF MEMBERSHIP IN THE BANK**
 
 Any member which is suspended from membership in, or ceases to be a member of, the Bank shall automatically be suspended from membership in, or cease to be a member of, the Corporation, as the case may be.
 
-<a id="LMS1476122"></a>
+**SECTION 4 RIGHTS AND DUTIES OF GOVERNMENTS CEASING TO BE MEMBERS**
 
-#### SECTION 4 RIGHTS AND DUTIES OF GOVERNMENTS CEASING TO BE MEMBERS
-
-- (a) When a government ceases to be a member it shall remain liable for all amounts due from it to the Corporation. The Corporation shall arrange for the repurchase of such government’s capital stock as a part of the settlement of accounts with it in accordance with the provisions of this section, but the government shall have no other rights under this Agreement except as provided in this section and in Article VIII (c).
-- (b) The Corporation and the government may agree on the repurchase of the capital stock of the government on such terms as may be appropriate under the circumstances, without regard to the provisions of paragraph (c) below. Such agreement may provide, among other things, for a final settlement of all obligations of the government to the Corporation.
-- (c) If such agreement shall not have been made within six months after the government ceases to be a member or such other time as the Corporation and such government may agree, the repurchase price of the government’s capital stock shall be the value thereof shown by the books of the Corporation on the day when the government ceases to be a member. The repurchase of the capital stock shall be subject to the following conditions:
+- (a) When a government ceases to be a member it shall remain liable for all amounts due from it to the Corporation. The Corporation shall arrange for the repurchase of such government's capital stock as a part of the settlement of accounts with it in accordance with the provisions of this section, but the government shall have no other rights under this Agreement except as provided in this Section and in Article [VIII(c)](#DLM327306).
+- (b) The Corporation and the government may agree on the repurchase of the capital stock of the government on such terms as may be appropriate under the circumstances, without regard to the provisions of paragraph [(c)](#DLM327303) below. Such agreement may provide, among other things, for a final settlement of all obligations of the government to the Corporation.
+- (c) If such agreement shall not have been made within 6 months after the government ceases to be a member or such other time as the Corporation and such government may agree, the repurchase price of the government's capital stock shall be the value thereof shown by the books of the Corporation on the day when the government ceases to be a member. The repurchase of the capital stock shall be subject to the following conditions:
   - (i) Payments for shares of stock may be made from time to time, upon their surrender by the government, in such instalments, at such times and in such available currency or currencies as the Corporation reasonably determines, taking into account the financial position of the Corporation:
   - (ii) Any amount due to the government for its capital stock shall be withheld so long as the government or any of its agencies remains liable to the Corporation for payment of any amount and such amount may, at the option of the Corporation, be set off, as it becomes payable, against the amount due from the Corporation:
-  - (iii) If the Corporation sustains a net loss on the investments made pursuant to Article III, section 1, and held by it on the date when the government ceases to be a member, and the amount of such loss exceeds the amount of the reserves provided therefor on such date, such government shall repay on demand the amount by which the repurchase price of its shares of stock would have been reduced if such loss had been taken into account when the repurchase price was determined.
-- (d) In no event shall any amount due to a government for its capital stock under this section be paid until six months after the date upon which the government ceases to be a member. If within six months of the date upon which any government ceases to be a member the Corporation suspends operations under section 5 of this article, all rights of such government shall be determined by the provisions of such section 5 and such government shall be considered still a member of the Corporation for purposes of such section 5, except that it shall have no voting rights.
+  - (iii) If the Corporation sustains a net loss on the investments made pursuant to Article III, Section [1](#DLM327301), and held by it on the date when the government ceases to be a member, and the amount of such loss exceeds the amount of the reserves provided therefor on such date, such government shall repay on demand the amount by which the repurchase price of its shares of stock would have been reduced if such loss had been taken into account when the repurchase price was determined.
+- (d) In no event shall any amount due to a government for its capital stock under this section be paid until 6 months after the date upon which the government ceases to be a member. If within 6 months of the date upon which any government ceases to be a member the Corporation suspends operations under Section [5](#DLM327303) of this Article, all rights of such government shall be determined by the provisions of such Section [5](#DLM327303) and such government shall be considered still a member of the Corporation for purposes of such Section [5](#DLM327303), except that it shall have no voting rights.
 
-<a id="LMS1476123"></a>
-
-#### SECTION 5 SUSPENSION OF OPERATIONS AND SETTLEMENT OF OBLIGATIONS
+**SECTION 5 SUSPENSION OF OPERATIONS AND SETTLEMENT OF OBLIGATIONS**
 
 - (a) The Corporation may permanently suspend its operations by vote of a majority of the Governors exercising a majority of the total voting power. After such suspension of operations the Corporation shall forthwith cease all activities, except those incident to the orderly realisation, conservation and preservation of its assets and settlement of its obligations. Until final settlement of such obligations and distribution of such assets, the Corporation shall remain in existence and all mutual rights and obligations of the Corporation and its members under this Agreement shall continue unimpaired, except that no member shall be suspended or withdraw and that no distribution shall be made to members except as in this section provided.
-- (b) No distribution shall be made to members on account of their subscriptions to the capital stock of the Corporation until all liabilities to creditors shall have been discharged or provided for and until the Board of Governors, by vote of a majority of the Governors exercising a majority of the total voting power, shall have decided to make such distribution.
+- (b) No distribution shall be made to members on account of their subscriptions to the capital stock of the Corporation until all liabilities to creditors shall have been discharged or provided for and until the Board of Governors, by vote of a majority of the Governors exercising a majority of the total voting power, shall have decided to make such distribtion.
 - (c) Subject to the foregoing, the Corporation shall distribute the assets of the Corporation to members *pro rata* in proportion to capital stock held by them, subject, in the case of any member, to prior settlement of all outstanding claims by the Corporation against such member. Such distribution shall be made at such times, in such currencies, and in cash or other assets as the Corporation shall deem fair and equitable. The shares distributed to the several members need not necessarily be uniform in respect of the type of assets distributed or of the currencies in which they are expressed.
-- (d) Any member receiving assets distributed by the Corporation pursuant to this section shall enjoy the same rights with respect to such assets as the Corporation enjoyed prior to their distribution.
+- (d) Any member receiving assets distributed by the Corporation pursuant to this Section shall enjoy the same rights with respect to such assets as the Corporation enjoyed prior to their distribution.
 
-<a id="LMS1476136"></a>
+<a id="DLM327304"></a>
 
-### ARTICLE VI STATUS, IMMUNITIES, AND PRIVILEGES
+#### ARTICLE VI STATUS, IMMUNITIES, AND PRIVILEGES
 
-<a id="LMS1476125"></a>
-
-#### SECTION 1 PURPOSES OF ARTICLE
+**SECTION 1 PURPOSES OF ARTICLE**
 
 To enable the Corporation to fulfil the functions with which it is entrusted, the status, immunities and privileges set forth in this article shall be accorded to the Corporation in the territories of each member.
 
-<a id="LMS1476126"></a>
-
-#### SECTION 2 STATUS OF THE CORPORATION
+**SECTION 2 STATUS OF THE CORPORATION**
 
 The Corporation shall possess full juridical personality and, in particular, the capacity:
 
-- (i) To contract;
-- (ii) To acquire and dispose of immovable and movable property;
+- (i) To contract:
+- (ii) To acquire and dispose of immovable and movable property:
 - (iii) To institute legal proceedings.
 
-<a id="LMS1476127"></a>
-
-#### SECTION 3 POSITION OF THE CORPORATION WITH REGARD TO JUDICIAL PROCESS
+**SECTION 3 POSITION OF THE CORPORATION WITH REGARD TO JUDICIAL PROCESS**
 
 Actions may be brought against the Corporation only in a Court of competent jurisdiction in the territories of a member in which the Corporation has an office, has appointed an agent for the purpose of accepting service or notice of process, or has issued or guaranteed securities. No actions shall, however, be brought by members or persons acting for or deriving claims from members. The property and assets of the Corporation shall, wheresoever located and by whomsoever held, be immune from all forms of seizure, attachment or execution before the delivery of final judgment against the Corporation.
 
-<a id="LMS1476128"></a>
-
-#### SECTION 4 IMMUNITY OF ASSETS FROM SEIZURE
+**SECTION 4 IMMUNITY OF ASSETS FROM SEIZURE**
 
 Property and assets of the Corporation, wherever located and by whomsoever held, shall be immune from search, requisition, confiscation, expropriation or any other form of seizure by executive or legislative action.
 
-<a id="LMS1476129"></a>
-
-#### SECTION 5 IMMUNITY OF ARCHIVES
+**SECTION 5 IMMUNITY OF ARCHIVES**
 
 The archives of the Corporation shall be inviolable.
 
-<a id="LMS1476130"></a>
+**SECTION 6 FREEDOM OF ASSETS FROM RESTRICTIONS**
 
-#### SECTION 6 FREEDOM OF ASSETS FROM RESTRICTIONS
+To the extent necessary to carry out the operations provided for in this Agreement and subject to the provisions of Article III, Section [5](#DLM327301), and the other provisions of this Agreement, all property and assets of the Corporation shall be free from restrictions, regulations, controls and moratoria of any nature.
 
-To the extent necessary to carry out the operations provided for in this Agreement and subject to the provisions of Article III, section 5, and the other provisions of this Agreement, all property and assets of the Corporation shall be free from restrictions, regulations, controls and moratoria of any nature.
-
-<a id="LMS1476131"></a>
-
-#### SECTION 7 PRIVILEGE FOR COMMUNICATIONS
+**SECTION 7 PRIVILEGE FOR COMMUNICATIONS**
 
 The official communications of the Corporation shall be accorded by each member the same treatment that it accords to the official communications of other members.
 
-<a id="LMS1476132"></a>
-
-#### SECTION 8 IMMUNITIES AND PRIVILEGES OF OFFICERS AND EMPLOYEES
+**SECTION 8 IMMUNITIES AND PRIVILEGES OF OFFICERS AND EMPLOYEES**
 
 All Governors, Directors, Alternates, officers and employees of the Corporation:
 
@@ -1955,9 +2604,7 @@ All Governors, Directors, Alternates, officers and employees of the Corporation:
 - (ii) Not being local nationals, shall be accorded the same immunities from immigration restrictions, alien registration requirements and national service obligations and the same facilities as regards exchange restrictions as are accorded by members to the representatives, officials, and employees of comparable rank of other members:
 - (iii) Shall be granted the same treatment in respect of travelling facilities as is accorded by members to representatives, officials and employees of comparable rank of other members.
 
-<a id="LMS1476133"></a>
-
-#### SECTION 9 IMMUNITIES FROM TAXATION
+**SECTION 9 IMMUNITIES FROM TAXATION**
 
 - (a) The Corporation, its assets, property, income and its operations and transactions authorised by this Agreement, shall be immune from all taxation and from all Customs duties. The Corporation shall also be immune from liability for the collection or payment of any tax or duty.
 - (b) No tax shall be levied on or in respect of salaries and emoluments paid by the Corporation to Directors, Alternates, officials or employees of the Corporation who are not local citizens, local subjects, or other local nationals.
@@ -1968,79 +2615,68 @@ All Governors, Directors, Alternates, officers and employees of the Corporation:
   - (i) Which discriminates against such obligation or security solely because it is guaranteed by the Corporation; or
   - (ii) If the sole jurisdictional basis for such taxation is the location of any office or place of business maintained by the Corporation.
 
-<a id="LMS1476134"></a>
+**SECTION 10 APPLICATION OF ARTICLE**
 
-#### SECTION 10 APPLICATION OF ARTICLE
+Each member shall take such action as is necessary in its own territories for the purpose of making effective in terms of its own law the principles set forth in this Article and shall inform the Corporation of the detailed action which it has taken.
 
-Each member shall take such action as is necessary in it own territories for the purpose of making effective in terms of its own law the principles set forth in this article and shall inform the Corporation of the detailed action which it has taken.
+**SECTION 11 WAIVER**
 
-<a id="LMS1476135"></a>
+The Corporation in its discretion may waive any of the privileges and immunities conferred under this Article to such extent and upon such conditions as it may determine.
 
-#### SECTION 11 WAIVER
+<a id="DLM327305"></a>
 
-The Corporation in its discretion may waive any of the privileges and immunities conferred under this article to such extent and upon such conditions as it may determine.
+#### ARTICLE VII AMENDMENTS
 
-<a id="LMS1476137"></a>
+- (a) This Agreement may be amended by vote of three-fifths of the Governors exercising 85 percent of the total voting power.
+- (b) Notwithstanding paragraph [(a)](#DLM327305) above, the affirmative vote of all Governors is required in the case of any amendment modifying:
+  - (i) The right to withdraw from the Corporation provided in Article V, Section [1](#DLM327303);
+  - (ii) The pre-emptive right secured by Article II, Section [2(d)](#DLM327300);
+  - (iii) The limitation on liability provided in Article II, Section [4](#DLM327300).
+- (c) Any proposal to amend this Agreement, whether emanating from a member, a Governor or the Board of Directors, shall be communicated to the Chairman of the Board of Governors, who shall bring the proposal before the Board of Governors. When an amendment has been duly adopted, the Corporation shall so certify by formal communication addressed to all members. Amendments shall enter into force for all members 3 months after the date of the formal communication unless the Board of Governors shall specify a shorter period.
 
-### ARTICLE VII AMENDMENTS
+<a id="DLM327306"></a>
 
-- (a) This Agreement may be amended by vote of three-fifths of the Governors exercising four-fifths of the total voting power.
-- (b) Notwithstanding paragraph (a) above, the affirmative vote of all Governors is required in the case of any amendment modifying:
-  - (i) The right to withdraw from the Corporation provided in Article V, section 1;
-  - (ii) The pre-emptive right secured by Article II, section 2(d);
-  - (iii) The limitation on liability provided in Article II, section 4.
-- (c) Any proposal to amend this Agreement, whether emanating from a member, a Governor or the Board of Directors, shall be communicated to the Chairman of the Board of Governors, who shall bring the proposal before the Board of Governors. When an amendment has been duly adopted, the Corporation shall so certify by formal communication addressed to all members. Amendments shall enter into force for all members three months after the date of the formal communication unless the Board of Governors shall specify a shorter period.
+#### ARTICLE VIII INTERPRETATION AND ARBITRATION
 
-<a id="LMS1476138"></a>
-
-### ARTICLE VIII INTERPRETATION AND ARBITRATION
-
-- (a) Any question of interpretation of the provisions of this Agreement arising between any member and the Corporation or between any members of the Corporation shall be submitted to the Board of Directors for its decision. If the question particularly affects any member of the Corporation not entitled to appoint an Executive Director of the Bank, it shall be entitled to representation in accordance with Article IV, section 4(g).
+- (a) Any question of interpretation of the provisions of this Agreement arising between any member and the Corporation or between any members of the Corporation shall be submitted to the Board of Directors for its decision. If the question particularly affects any member of the Corporation not entitled to appoint an Executive Director of the Bank, it shall be entitled to representation in accordance with Article IV, Section [4(g)](#DLM327302).
 - (b) In any case where the Board of Directors has given a decision under (a) above, any member may require that the question be referred to the Board of Governors, whose decision shall be final. Pending the result of the reference to the Board of Governors, the Corporation may, so far as it deems necessary, act on the basis of the decision of the Board of Directors.
-- (c) Whenever a disagreement arises between the Corporation and a country which has ceased to be a member, or between the Corporation and any member during the permanent suspension of the Corporation, such disagreement shall be submitted to arbitration by a tribunal of three arbitrators, one appointed by the Corporation, another by the country involved and an umpire who, unless the parties otherwise agree, shall be appointed by the President of the International Court of Justice or such other authority as may have been prescribed by regulation adopted by the Corporation. The umpire shall have full power to settle all questions of procedure in any case where the parties are in disagreement with respect thereto.
+- (c) Whenever a disagreement arises between the Corporation and a country which has ceased to be a member, or between the Corporation and any member during the permanent suspension of the Corporation, such disagreement shall be submitted to arbitration by a tribunal of 3 arbitrators, one appointed by the Corporation, another by the country involved and an umpire who, unless the parties otherwise agree, shall be appointed by the President of the International Court of Justice or such other authority as may have been prescribed by regulation adopted by the Corporation. The umpire shall have full power to settle all questions of procedure in any case where the parties are in disagreement with respect thereto.
 
-<a id="LMS1476144"></a>
+<a id="DLM327307"></a>
 
-### ARTICLE IX FINAL PROVISIONS
+#### ARTICLE IX FINAL PROVISIONS
 
-<a id="LMS1476139"></a>
+**SECTION 1 ENTRY INTO FORCE**
 
-#### SECTION 1 ENTRY INTO FORCE
+This Agreement shall enter into force when it has been signed on behalf of not less than 30 governments whose subscriptions comprise not less than 75 percent of the total subscriptions set forth in Schedule [A](#DLM327309) and when the instruments referred to in Section [2(a)](#DLM327307) of this Article have been deposited on their behalf, but in no event shall this Agreement enter into force before October 1955.
 
-This Agreement shall enter into force when it has been signed on behalf of not less than 30 governments whose subscriptions comprise not less than 75 per cent of the total subscriptions set forth in Schedule A and when the instruments referred to in section 2(a) of this article have been deposited on their behalf, but in no event shall this Agreement enter into force before 1 October 1955.
-
-<a id="LMS1476140"></a>
-
-#### SECTION 2 SIGNATURE
+**SECTION 2 SIGNATURE**
 
 - (a) Each government on whose behalf this Agreement is signed shall deposit with the Bank an instrument setting forth that it has accepted this Agreement without reservation in accordance with its law and has taken all steps necessary to enable it to carry out all of its obligations under this Agreement.
-- (b) Each government shall become a member of the Corporation as from the date of the deposit on its behalf of the instrument referred to in paragraph (a) above, except that no government shall become a member before this Agreement enters into force under section 1 of this article.
-- (c) This Agreement shall remain open for signature until the close of business on 31 December 1956 at the principal office of the Bank on behalf of the governments of the countries whose names are set forth in Schedule A.
-- (d) After this Agreement shall have entered into force, it shall be open for signature on behalf of the government of any country whose membership has been approved pursuant to Article II, section 1(b).
+- (b) Each government shall become a member of the Corporation as from the date of the deposit on its behalf of the instrument referred to in paragraph [(a)](#DLM327307) above, except that no government shall become a member before this Agreement enters into force under Section [1](#DLM327307) of this Article.
+- (c) This Agreement shall remain open for signature until the close of business on 31 December 1956 at the principal office of the Bank on behalf of the governments of the countries whose names are set forth in Schedule [A](#DLM327309).
+- (d) After this Agreement shall have entered into force, it shall be open for signature on behalf of the government of any country whose membership has been approved pursuant to Article II, Section [1(b)](#DLM327300).
 
-<a id="LMS1476141"></a>
+**SECTION 3 INAUGURATION OF THE CORPORATION**
 
-#### SECTION 3 INAUGURATION OF THE CORPORATION
-
-- (a) As soon as this Agreement enters into force under section 1 of this article the Chairman of the Board of Directors shall call a meeting of the Board of Directors.
+- (a) As soon as this Agreement enters into force under Section [1](#DLM327307) of this Article the Chairman of the Board of Directors shall call a meeting of the Board of Directors.
 - (b) The Corporation shall begin operations on the date when such meeting is held.
 - (c) Pending the first meeting of the Board of Governors, the Board of Directors may exercise all the powers of the Board of Governors except those reserved to the Board of Governors under this Agreement.
 
-Done at Washington, in a single copy which shall remain deposited in the archives of the International Bank for Reconstruction and Development, which has indicated by its signature below its agreement to act as depository of this Agreement and to notify all governments whose names are set forth in Schedule A of the date when this Agreement shall enter into force under Article IX, section 1, hereof.
+Done at Washington, in a single copy which shall remain deposited in the archives of the International Bank for Reconstruction and Development, which has indicated by its signature below its agreement to act as depository of this Agreement and to notify all governments whose names are set forth in Schedule [A](#DLM327309) of the date when this Agreement shall enter into force under Article IX, Section [1](#DLM327307), hereof.
 
-International Bank for Reconstruction and Development:
+|  |  |
+| --- | --- |
+|  | International Bank for Reconstruction and Development: |
+|  | EUGENE R. BLACK |
+|  | President |
+| \[Here follow the signatures.\] |  |
 
-EUGENE R. BLACK
+<a id="DLM327309"></a>
 
-President
+## Schedule A Subscriptions to Capital Stock of the International Finance Corporation
 
-\[*Here follow the signatures*.\]
-
-<a id="LMS1476143"></a>
-
-#### SCHEDULE A SUBSCRIPTIONS TO CAPITAL STOCK OF THE INTERNATIONAL FINANCE CORPORATION
-
-| Country | Number of Shares | Amount $(U.S.) |
+| Country | Number of Shares | Amount $(US) |
 | --- | --- | --- |
 | Australia | 2,215 | 2,215,000 |
 | Austria | 554 | 554,000 |
@@ -2098,19 +2734,19 @@ President
 | Uruguay | 116 | 116,000 |
 | Venezuela | 116 | 116,000 |
 | Yugoslavia | 443 | 443,000 |
-| Total | 100,000 | $100,000,000 |
+| TOTAL | 100,000 | $100,000,000 |
 
-<a id="LMS1476146"></a>
+<a id="DLM327311"></a>
 
-## FOURTH SCHEDULE RESOLUTION OF BOARD OF GOVERNORS SETTING FORTH THE TERMS AND CONDITIONS GOVERNING ADMISSION TO MEMBERSHIP IN THE INTERNATIONAL MONETARY FUND
+## Schedule 4 Resolution of Board of Governors setting forth the terms and conditions governing admission to membership in the International Monetary Fund
 
-Sections 3, 5(a)
+Sections [3](#DLM326523), [5(a)](#DLM326527)
 
-WHEREAS, the Government of New Zealand on April 17, 1961, applied for admission to membership in the International Monetary Fund in accordance with Section 2 of Article II of the Articles of Agreement of the Fund; and
+WHEREAS, the Government of New Zealand on April 17, 1961, applied for admission to membership in the International Monetary Fund in accordance with Section [2](#DLM326552) of Article II of the Articles of Agreement of the Fund; and
 
-WHEREAS, pursuant to Section 21 of the By-Laws of the Fund, the Executive Directors have consulted with representatives of that Government and have agreed upon the terms and conditions which, in the opinion of the Executive Directors, the Board of Governors may wish to prescribe for admitting New Zealand to membership in the Fund;
+WHEREAS, pursuant to Section 21 of the bylaws of the Fund, the Executive Directors have consulted with representatives of that Government and have agreed upon the terms and conditions which, in the opinion of the Executive Directors, the Board of Governors may wish to prescribe for admitting New Zealand to membership in the Fund;
 
-Now, THEREFORE, the Board of Governors, having considered the recommendations of the Executive Directors, hereby resolves that the terms and conditions upon which New Zealand shall be admitted to membership in the Fund shall be as follows:
+NOW, THEREFORE, the Board of Governors, having considered the recommendations of the Executive Directors, hereby resolves that the terms and conditions upon which New Zealand shall be admitted to membership in the Fund shall be as follows:
 
 - (1.) *Definitions:* As used in this Resolution:
   - (a) The term “Fund” means International Monetary Fund.
@@ -2118,26 +2754,26 @@ Now, THEREFORE, the Board of Governors, having considered the recommendations of
   - (c) The term “dollars” or “$” means United States dollars of the weight and fineness in effect on July 1, 1944.
 - (2.) *Quota:* The quota of New Zealand shall be $125 million.
 - (3.) *Subscription:* The subscription of New Zealand shall be equal to its quota, and not less than $18 million of the subscription shall be paid in gold and the balance in the currency of New Zealand.
-- (4.) *Payment and Subscription:* The portion of the subscription to be paid in gold shall be paid not later than the day the Articles are signed on behalf of New Zealand. In case New Zealand does not acquire membership in the Fund the gold so paid shall be returned to it by the Fund. The remaining part of the subscription which has not been paid in gold shall be paid before the thirtieth day after the initial par value of the currency of New Zealand has been agreed in accordance with paragraph 5 below.
-- (5.) *Determination of Par Value:* Within 30 days after the Fund so requests, New Zealand shall communicate to the Fund a proposed par value for its currency, and within 60 days following the Fund’s receipt of the proposed par value, New Zealand and the Fund shall agree on an initial par value for the currency; provided that the Fund may extend the period of 60 days and that New Zealand shall be deemed to have withdrawn from the Fund if agreement on a par value has not been reached when the extended period expires. In the period between accepting membership and the establishment of an initial par value pursuant to this paragraph, New Zealand shall not change its exchange rates prevailing at the time of accepting membership without agreement with the Fund after prior consultation.
-- (6.) *Exchange Transactions with the Fund:* New Zealand may not engage in exchange transactions with the Fund (a) before the thirtieth day after the par value of its currency has been agreed in accordance with paragraph 5 above and (b) before its subscription has been fully paid.
-- (7.) *Representation and Information:* Before accepting membership in the Fund, New Zealand shall represent to the Fund that it has taken all action necessary to sign and deposit the Instrument of Acceptance and sign the Articles, as contemplated by paragraph 8(a) and (b) of this Resolution, and New Zealand shall furnish to the Fund such information in respect of such action as the Fund may request.
-- (8.) *Acceptance of Membership:* After the Fund shall have informed the Government of the United States of America that New Zealand has complied with the conditions set forth in paragraph 7 of this Resolution, New Zealand shall become a member of the Fund as of the date when New Zealand shall have complied with the following requirements:
+- (4.) *Payment and Subscription:* The portion of the subscription to be paid in gold shall be paid not later than the day the Articles are signed on behalf of New Zealand. In case New Zealand does not acquire membership in the Fund the gold so paid shall be returned to it by the Fund. The remaining part of the subscription which has not been paid in gold shall be paid before the thirtieth day after the initial par value of the currency of New Zealand has been agreed in accordance with paragraph [5](#DLM327311) below.
+- (5.) *Determination of Par Value:* Within 30 days after the Fund so requests, New Zealand shall communicate to the Fund a proposed par value for its currency, and within 60 days following the Fund's receipt of the proposed par value, New Zealand and the Fund shall agree on an initial par value for the currency; provided that the Fund may extend the period of 60 days and that New Zealand shall be deemed to have withdrawn from the Fund if agreement on a par value has not been reached when the extended period expires. In the period between accepting membership and the establishment of an initial par value pursuant to this paragraph, New Zealand shall not change its exchange rates prevailing at the time of accepting membership without agreement with the Fund after prior consultation.
+- (6.) *Exchange Transactions with the Fund:* New Zealand may not engage in exchange transactions with the Fund (a) before the thirtieth day after the par value of its currency has been agreed in accordance with paragraph [5](#DLM327311) above and (b) before its subscription has been fully paid.
+- (7.) *Representation and Information:* Before accepting membership in the Fund, New Zealand shall represent to the Fund that it has taken all action necessary to sign and deposit the Instrument of Acceptance and sign the Articles, as contemplated by paragraph [8(a)](#DLM327311) and [(b)](#DLM327311) of this Resolution, and New Zealand shall furnish to the Fund such information in respect of such action as the Fund may request.
+- (8.) *Acceptance of Membership:* After the Fund shall have informed the Government of the United States of America that New Zealand has complied with the conditions set forth in paragraph [7](#DLM327311) of this Resolution, New Zealand shall become a member of the Fund as of the date when New Zealand shall have complied with the following requirements:
   - (a) New Zealand shall deposit with the Government of the United States of America an instrument stating that it has accepted in accordance with its law the Articles and all the terms and conditions prescribed in this Resolution, and that it has taken all steps necessary to enable it to carry out all its obligations under the Articles and this Resolution; and
   - (b) New Zealand shall sign the original copy of the Articles held in the Archives of the Government of the United States of America.
-- (9.) *Limitation on Period for Acceptance of Membership:* New Zealand may accept membership in the Fund pursuant to this Resolution within six months of the effective date of this Resolution, which date shall be the date of its adoption by the Board of Governors; provided, however, that, if extraordinary circumstances are deemed by the Executive Directors to warrant an extension of the period during which the applicant may accept membership pursuant to this Resolution, the Executive Directors may extend such period until such later date as they may determine.
+- (9.) *Limitation on Period for Acceptance of Membership:* New Zealand may accept membership in the Fund pursuant to this Resolution within 6 months of the effective date of this Resolution, which date shall be the date of its adoption by the Board of Governors; provided, however, that, if extraordinary circumstances are deemed by the Executive Directors to warrant an extension of the period during which the applicant may accept membership pursuant to this Resolution, the Executive Directors may extend such period until such later date as they may determine.
 
-<a id="LMS1476147"></a>
+<a id="DLM327312"></a>
 
-## FIFTH SCHEDULE RESOLUTION OF BOARD OF GOVERNORS SETTING FORTH THE TERMS AND CONDITIONS GOVERNING ADMISSION TO MEMBERSHIP IN THE INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT
+## Schedule 5 Resolution of Board of Governors setting forth the terms and conditions governing admission to membership in the International Bank for Reconstruction and Development
 
-Sections 3, 5(b)
+Sections [3](#DLM326523), [5(b)](#DLM326527)
 
-WHEREAS, the Government of New Zealand has applied for admission to membership in the International Bank for Reconstruction and Development in accordance with Section 1(b) of Article II of the Articles of Agreement of the Bank; and
+WHEREAS, the Government of New Zealand has applied for admission to membership in the International Bank for Reconstruction and Development in accordance with Section [1(b)](#DLM326974) of Article II of the Articles of Agreement of the Bank; and
 
-WHEREAS, pursuant to Section 20 of the By-Laws of the Bank, the Executive Directors, after consultation with representatives of the Government of New Zealand, have made recommendations to the Board of Governors regarding this application;
+WHEREAS, pursuant to Section 20 of the bylaws of the Bank, the Executive Directors, after consultation with representatives of the Government of New Zealand, have made recommendations to the Board of Governors regarding this application;
 
-Now, THEREFORE, the Board of Governors hereby RESOLVES:
+NOW, THEREFORE, the Board of Governors hereby RESOLVES:
 
 THAT the terms and conditions upon which New Zealand shall be admitted to membership in the Bank shall be as follows:
 
@@ -2152,46 +2788,44 @@ THAT the terms and conditions upon which New Zealand shall be admitted to member
 - (4.) *Payments on Subscription:*
   - (a) Before accepting membership in the Bank, New Zealand shall pay to the Bank on account of the subscription price of one-half of such shares:
     - (i) Gold or United States dollars equal to 2% thereof; and
-    - (ii) An amount in its own currency which, at the appropriate prevailing exchange rate, shall be equal to 18% thereof
-  - (b) With respect to the subscription price of the other one-half of such shares, the 2% portion payable in gold or United States dollars and the 18% portion payable in the currency of the member shall be left uncalled, as set forth in Resolution No. 129, on the same basis as the 2% and 18% portions of subscriptions made pursuant to Resolution No. 128 of the Board of Governors.
-- (5.) *Representation and Information:* Before accepting membership in the Bank, New Zealand shall represent to the Bank that it has taken all action necessary to sign and deposit the instrument of acceptance and sign the Articles as contemplated by paragraph 6(d) and (e) of this Resolution and New Zealand shall furnish to the Bank such information in respect of such action as the Bank may request.
-- (6.) *Acceptance of Membership:* New Zealand shall become a member of the Bank, with a subscription as set forth in paragraph 2 of this Resolution, as of the date when New Zealand shall have complied with the following requirements:
-  - (a) Become a member of the International Monetary Fund;
-  - (b) Made the payments called for by paragraph 4 of this Resolution;
-  - (c) Furnished the representation, and such information as may have been requested, pursuant to paragraph 5 of this Resolution;
-  - (d) Deposited with the Government of the United States of America an instrument stating that it has accepted in accordance with its law the Articles and all the terms and conditions prescribed in this Resolution, and that it has taken all steps necessary to enable it to carry out all its obligations under the Articles and this Resolution;
+    - (ii) An amount in its own currency which, at the appropriate prevailing exchange rate, shall be equal to 18% thereof:
+  - (b) With respect to the subscription price of the other one-half of such shares, the 2% portion payable in gold or United States dollars and the 18% portion payable in the currency of the member shall be left uncalled, as set forth in Resolution No 129, on the same basis as the 2% and 18% portions of subscriptions made pursuant to Resolution No 128 of the Board of Governors.
+- (5.) *Representation and Information:* Before accepting membership in the Bank, New Zealand shall represent to the Bank that it has taken all action necessary to sign and deposit the instrument of acceptance and sign the Articles as contemplated by paragraph [6(d)](#DLM327312) and [(e)](#DLM327312) of this Resolution and New Zealand shall furnish to the Bank such information in respect of such action as the Bank may request.
+- (6.) *Acceptance of Membership:* New Zealand shall become a member of the Bank, with a subscription as set forth in paragraph [2](#DLM327312) of this Resolution, as of the date when New Zealand shall have complied with the following requirements:
+  - (a) Become a member of the International Monetary Fund:
+  - (b) Made the payments called for by paragraph [4](#DLM327312) of this Resolution:
+  - (c) Furnished the representation, and such information as may have been requested, pursuant to paragraph [5](#DLM327312) of this Resolution:
+  - (d) Deposited with the Government of the United States of America an instrument stating that it has accepted in accordance with its law the Articles and all the terms and conditions prescribed in this Resolution, and that it has taken all steps necessary to enable it to carry out all its obligations under the Articles and this Resolution:
   - (e) Signed the original copy of the Articles held in the Archives of the Government of the United States of America.
-- (7.) *Limitation on Period for Acceptance of Membership:* New Zealand may accept membership in the Bank pursuant to this Resolution until January 19, 1962, provided, however, that, if extraordinary circumstances are deemed by the Executive Directors to warrant an extension of the period during which New Zealand may accept membership pursuant to this Resolution, the Executive Directors may extend such period.
+- (7.) *Limitation on Period for Acceptance of Membership*. New Zealand may accept membership in the Bank pursuant to this Resolution until January 19, 1962, provided, however, that, if extraordinary circumstances are deemed by the Executive Directors to warrant an extension of the period during which New Zealand may accept membership pursuant to this Resolution, the Executive Directors may extend such period.
 
-<a id="LMS1476148"></a>
+<a id="DLM327313"></a>
 
-## SIXTH SCHEDULE RESOLUTION OF BOARD OF GOVERNORS SETTING FORTH THE TERMS AND CONDITIONS GOVERNING ADMISSION TO MEMBERSHIP IN THE INTERNATIONAL FINANCE CORPORATION
+## Schedule 6 Resolution of Board of Governors setting forth the terms and conditions governing admission to membership in the International Finance Corporation
 
-Sections 3, 5(c)
+Sections [3](#DLM326523), [5(c)](#DLM326527)
 
-WHEREAS, the Government of New Zealand has applied for admission to membership in the International Finance Corporation in accordance with Section 1(b) of Article II of the Articles of Agreement of the Corporation; and
+WHEREAS, the Government of New Zealand has applied for admission to membership in the International Finance Corporation in accordance with Section [1(b)](#DLM327300) of Article II of the Articles of Agreement of the Corporation; and
 
-WHEREAS, pursuant to Section 17 of the By-Laws of the Corporation, the Board of Directors, after consultation with representatives of the Government of New Zealand, have made recommendations to the Board of Governors regarding the application of said Government;
+WHEREAS, pursuant to Section 17 of the bylaws of the Corporation, the Board of Directors, after consultation with representatives of the Government of New Zealand, have made recommendations to the Board of Governors regarding the application of said Government;
 
-Now THEREFORE, the Board of Governors hereby RESOLVES:
+NOW THEREFORE, the Board of Governors hereby RESOLVES:
 
 THAT the terms and conditions upon which New Zealand shall be admitted to membership in the Corporation shall be as follows:
 
 - (1.) *Definitions:* As used in this Resolution:
-  - (a) *\[Blank\]*
-  - (b) “Articles” means the Articles of Agreement of the Corporation.
-  - (c) “Dollars” or “$” means United States dollars.
-  - (d) “Subscription” means the capital stock of the Corporation subscribed by a member.
+  - (a) “Corporation” means International Finance Corporation:
+  - (b) “Articles” means the Articles of Agreement of the Corporation:
+  - (c) “Dollars” or “$” means United States dollars:
+  - (d) “Subscription” means the capital stock of the Corporation subscribed by a member:
   - (e) “Member” means member of the Corporation.
 - (2.) *Subscription:* By accepting membership in the Corporation, New Zealand shall subscribe to 923 shares of the capital stock of the Corporation at the par value of $1,000 per share.
 - (3.) *Membership in the Bank:* Before accepting membership in the Corporation, New Zealand shall accept membership in and become a member of the International Bank for Reconstruction and Development.
 - (4.) *Payments on Subscription:* Before accepting membership in the Corporation, New Zealand shall pay $923,000 to the Corporation in full payment of the capital stock subscribed.
 - (5.) *Information:* Before accepting membership in the Corporation, New Zealand shall furnish to the Corporation such information relating to its application for membership as the Corporation may request.
-- (6.) *Acceptance of Membership:* New Zealand shall become a member of the Corporation, with a subscription as set forth in paragraph 2 of this Resolution, as of the date when New Zealand shall have complied with the following requirements:
-  - (a) Made the payment called for by paragraph 4 of this Resolution;
-  - (b) Furnished such information as may have been requested by the Corporation pursuant to paragraph 5 of this Resolution;
+- (6.) *Acceptance of Membership:* New Zealand shall become a member of the Corporation, with a subscription as set forth in paragraph [2](#DLM327313) of this Resolution, as of the date when New Zealand shall have complied with the following requirements:
+  - (a) Made the payment called for by paragraph [4](#DLM327313) of this Resolution;
+  - (b) Furnished such information as may have been requested by the Corporation pursuant to paragraph [5](#DLM327313) of this Resolution;
   - (c) Deposited with the International Bank for Reconstruction and Development an instrument stating that it has accepted without reservation in accordance with its law the Articles and all the terms and conditions prescribed in this Resolution, and that it has taken all steps necessary to enable it to carry out all its obligations under the Articles and this Resolution; and
   - (d) Signed the original copy of the Articles held by the International Bank for Reconstruction and Development.
 - (7.) *Limitation on Period for Acceptance of Membership:* New Zealand may accept membership in the Corporation pursuant to this Resolution until January 19, 1962, provided, however, that, if extraordinary circumstances are deemed by the Board of Directors to warrant an extension of the period during which New Zealand may accept membership pursuant to this Resolution, the Board of Directors may extend such period.
-
-This Act is administered in the Treasury.
