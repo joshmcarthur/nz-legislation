@@ -1,5 +1,5 @@
 ---
-title: "New Zealand Superannuation Act 2001"
+title: "New Zealand Superannuation and Retirement Income Act 2001"
 work: "act/public/2001/84"
 number: "2001 No 84"
 assent: "2001-10-11"
@@ -7,13 +7,19 @@ assent: "2001-10-11"
 
 <a id="DLM113923"></a>
 
-# New Zealand Superannuation Act 2001
+# New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2001-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 11 October 2001
 
-**Commencement:** see section 2
+This Act is administered in the Department of Work and Income and the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- The title of this Act was amended, as from 21 April 2005, by section [5(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346469) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by inserting the words “and Retirement Income” after the word “Superannuation”.
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -21,7 +27,13 @@ The Parliament of New Zealand enacts as follows:
 
 #### 1 Title
 
-This Act is the New Zealand Superannuation Act 2001.
+This Act is the New Zealand Superannuation and Retirement Income Act 2001.
+
+<details><summary>Amendment history</summary>
+
+- Section 1 was amended, as from 21 April 2005, by section [5(2)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346469) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by inserting the words “and Retirement Income” after the word “Superannuation”.
+
+</details>
 
 <a id="DLM113930"></a>
 
@@ -29,7 +41,7 @@ This Act is the New Zealand Superannuation Act 2001.
 
 (1) This Act comes into force on the day after the date on which it receives the Royal assent.
 
-(2) Sections 42 to 45 (capital and other contributions to the Fund) apply in relation to the financial year commencing on 1 July 2001 and every subsequent financial year.
+(2) Sections [42 to 45](#DLM114293) (capital and other contributions to the Fund) apply in relation to the financial year commencing on 1 July 2001 and every subsequent financial year.
 
 <a id="DLM113931"></a>
 
@@ -48,58 +60,94 @@ The purpose of this Act is—
 
 #### 4 Interpretation of Part 1 and Schedule 1
 
-(1) In Part 1 and Schedule 1, unless the context otherwise requires,—
+(1) In Part [1](#DLM113985) and Schedule [1](#DLM115004), unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the department
 
-**department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of Part 1
+**department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of Part [1](#DLM113985)
 
-**New Zealand superannuation** means the entitlements under Part 1, including both the standard and non-standard entitlements.
+**New Zealand superannuation** means the entitlements under Part [1](#DLM113985), including both the standard and non-standard entitlements.
 
-(2) In this Act, unless the context otherwise requires, any expression used in Part 1 or Schedule 1 but not defined in this Act has the same meaning as it has in the Social Security Act 1964.
+(2) In this Act, unless the context otherwise requires, any expression used in Part [1](#DLM113985) or Schedule [1](#DLM115004) but not defined in this Act has the same meaning as it has in the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
 <a id="DLM113939"></a>
 
 #### 5 Interpretation of Parts 2 and 3 and Schedule 3
 
-(1) In Parts 2 and 3 and Schedule 3, unless the context otherwise requires,—
+(1) In Parts [2](#DLM114280) and [3](#DLM114859) and Schedule [3](#DLM115023), unless the context otherwise requires,—
 
-**board** means the Guardians of New Zealand Superannuation board referred to in section 53
+**board** means the Guardians of New Zealand Superannuation board
+
+<details><summary>Amendment history</summary>
+
+- board: this definition was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “referred to in section 53”.
+
+</details>
 
 **board member** means a member of the Guardians of New Zealand Superannuation board
 
-**capital contribution** means any money referred to in section 43 or section 44 or section 46
+**capital contribution** means any money referred to in section [43](#DLM114296) or section [44](#DLM114801) or section [46](#DLM114805)
 
-**custodian** means a person appointed under section 63(1) to act as custodian of the Fund, or any part of the Fund
+**custodian** means a person appointed under section [63(1)](#DLM114840) to act as custodian of the Fund, or any part of the Fund
 
 **entity** means any person, whether corporate or unincorporate
 
-**Fund** means the New Zealand Superannuation Fund established under section 37
+**Fund** means the New Zealand Superannuation Fund established under section [37](#DLM114283)
 
-**Guardians** means the entity called the Guardians of New Zealand Superannuation established under section 48
+**Guardians** means the entity called the Guardians of New Zealand Superannuation established under section [48](#DLM114809)
 
 **invest** means to carry on any activity, do any act, or enter into any transaction that the Guardians consider to be for the purpose, directly or indirectly, of—
 
 - (a) enhancing or protecting the value of the Fund:
 - (b) managing, or enabling the management of, the Fund
 
-**Minister** means the Minister of Finance, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of Parts 2 and 3 or particular provisions of this Act
+**Minister** means the Minister of Finance, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of Parts [2](#DLM114280) and [3](#DLM114859) or particular provisions of this Act
 
-**net cost** is the cost of New Zealand superannuation entitlements net of any tax deduction made or required to be made under the PAYE rules in the Income Tax Act 1994
+**net cost** is the cost of New Zealand superannuation entitlements net of any tax deduction made or required to be made under the PAYE rules in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-**New Zealand superannuation—**
+<details><summary>Amendment history</summary>
 
-- (a) means the entitlements to New Zealand superannuation under Part 1, including both the standard and non-standard entitlements; and
-- (b) includes, for the avoidance of doubt in Part 2 and Schedule 3, entitlements to New Zealand superannuation under Part 1 as modified under section 19 of the Social Welfare (Transitional Provisions) Act 1990 (adoption of reciprocity agreement with other countries)
+- net cost: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
-**required annual capital contribution** has the same meaning as in section 43
+</details>
 
-**subsidiary—**
+**New Zealand superannuation**—
 
-- (a) means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993; and
-- (b) includes an entity that is classified as a subsidiary in any relevant approved financial reporting standard (within the meaning of section 2(1) of the Financial Reporting Act 1993).
+- (a) means the entitlements to New Zealand superannuation under Part [1](#DLM113985), including both the standard and non-standard entitlements; and
+- (b) includes, for the avoidance of doubt in Part [2](#DLM114280) and Schedule [3](#DLM115023), entitlements to New Zealand superannuation under Part [1](#DLM113985) as modified under section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) (adoption of reciprocity agreement with other countries)
 
-(2) In this Act, unless the context otherwise requires, the terms **contingent liability, Crown, Crown Bank Account, expenses, financial year, Government, public money**, and **Treasury** have the meanings given to them by section 2(1) of the Public Finance Act 1989.
+**required annual capital contribution** has the same meaning as in section [43](#DLM114296)
+
+**subsidiary**—
+
+- (a) means a subsidiary within the meaning of sections [5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and
+- (b) includes an entity that is classified as a subsidiary in any relevant approved financial reporting standard (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)).
+
+(2) In this Act, unless the context otherwise requires, the terms, **Crown**, **Crown Bank Account**, **expenses**, **financial year**, **Government**, **public money**, and **Treasury** have the meanings given to them by section [2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113) by omitting the words “contingent liability,”.
+
+</details>
+
+<a id="DLM113976"></a>
+
+#### 5A Interpretation of Part [4](#DLM114879) and Schedule [6](#DLM115485)
+
+In Part [4](#DLM114879) and in Schedule [6](#DLM115485), unless the context otherwise requires,—
+
+**Commissioner** means the office of the Retirement Commissioner continued by this Part
+
+**Government** means the Executive Government of New Zealand
+
+**Minister** means the Minister of the Crown who is, with the authority of the Prime Minister, responsible for the administration of Part [4](#DLM114879)
+
+<details><summary>Amendment history</summary>
+
+- Section 5A was inserted, as from 21 April 2005, by section [6](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346470) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
 
 <a id="DLM113984"></a>
 
@@ -119,11 +167,17 @@ This Act binds the Crown.
 
 (1) Every person is entitled to receive New Zealand superannuation who attains the age of 65 years.
 
-(2) However, a person is not entitled to receive New Zealand superannuation in respect of any period for which he or she has made an election under any of clauses 25, 68, or 72 of Schedule 1 of the Accident Insurance Act 1998 to be entitled to weekly compensation under that Act rather than to New Zealand superannuation.
+(2) However, a person is not entitled to receive New Zealand superannuation in respect of any period for which he or she has made an election under any of clause [52](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105404) or clause [68](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105440) or clause [72](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105448) of Schedule 1 of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) to be entitled to weekly compensation under that Act rather than to New Zealand superannuation.
 
-(3) Subsection (1) applies subject to the provisions of this Part and of the Social Security Act 1964.
+(3) Subsection [(1)](#DLM113987) applies subject to the provisions of this Part and of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
-1990 No 26 s 3
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 11 May 2005, by section [63(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45) by substituting the words “clause 52 or clause 68 or clause 72 of Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001” for the words “clauses 25, 68, or 72 of Schedule 1 of the Accident Insurance Act 1998”.
+
+</details>
 
 <a id="DLM113989"></a>
 
@@ -135,7 +189,7 @@ No person is entitled to New Zealand superannuation unless the person—
 - (b) has been both resident and present in New Zealand for a period or periods aggregating not less than 10 years since attaining the age of 20 years; and
 - (c) has also been both resident and present in New Zealand for a period or periods aggregating not less than 5 years since attaining the age of 50 years.
 
-1990 No 26 s 4(1)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM113990"></a>
 
@@ -148,23 +202,29 @@ No person is entitled to New Zealand superannuation unless the person—
 - (c) in the case of any applicant, any period of absence while serving in any capacity as a member of any naval, military, or air force of any Commonwealth country or serving in connection with any war in which New Zealand forces were involved as a member of any organisation attached to any of those forces:
 - (d) in the case of any applicant, any period of absence while serving in any capacity as an accredited volunteer appointed by Volunteer Service Abroad Incorporated.
 
-(2) Subsection (1) applies only if the chief executive is satisfied that during the absence of the applicant he or she remained ordinarily resident in New Zealand.
+(2) Subsection [(1)](#DLM113990) applies only if the chief executive is satisfied that during the absence of the applicant he or she remained ordinarily resident in New Zealand.
 
-1990 No 26 s 4(2)(a)–(d)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [4(2)(a)-(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM113991"></a>
 
 #### 10 Periods of absence as missionary also not counted
 
-(1) In determining the period an applicant has been present in New Zealand, no account is taken of any period of absence while engaged in missionary work outside New Zealand as a member of, or on behalf of, any religious body or, as the case may be, during any period that the applicant was absent from New Zealand with his or her spouse while that spouse was engaged in that missionary work.
+(1) In determining the period an applicant has been present in New Zealand, no account is taken of any period of absence while engaged in missionary work outside New Zealand as a member of, or on behalf of, any religious body or, as the case may be, during any period that the applicant was absent from New Zealand with his or her spouse or partner while that spouse or partner was engaged in that missionary work.
 
-(2) Subsection (1) applies only if the chief executive is satisfied that the applicant was either born in New Zealand or was ordinarily resident in New Zealand immediately before leaving New Zealand to engage in the missionary work or, as the case may be, to accompany or join his or her spouse.
+(2) Subsection [(1)](#DLM113991) applies only if the chief executive is satisfied that the applicant was either born in New Zealand or was ordinarily resident in New Zealand immediately before leaving New Zealand to engage in the missionary work or, as the case may be, to accompany or join his or her spouse or partner.
 
-(3) Unless otherwise expressly provided in the agreement, the provisions of subsection (1) are not modified by the provisions of any agreement entered into by the Government of New Zealand with the Government of any other country, whether before or after the commencement of this section, providing for reciprocity in social security benefits between their respective countries or the provisions of any Act or Order in Council giving effect to the agreement.
+(3) Unless otherwise expressly provided in the agreement, the provisions of subsection [(1)](#DLM113991) are not modified by the provisions of any agreement entered into by the Government of New Zealand with the Government of any other country, whether before or after the commencement of this section, providing for reciprocity in social security benefits between their respective countries or the provisions of any Act or Order in Council giving effect to the agreement.
 
 (4) In this section, **missionary work** includes the advancement of religion or education and the maintenance, care, or relief, of orphans, or the aged, infirm, sick, or needy.
 
-1990 No 26 s 4(2)(e), (3), (4)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [4(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (2) were amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words “or partner” after the word “spouse” wherever it appears.
+
+</details>
 
 <a id="DLM113993"></a>
 
@@ -172,24 +232,34 @@ No person is entitled to New Zealand superannuation unless the person—
 
 New Zealand superannuation commences on the date on which the applicant becomes entitled to receive it or the date on which the application for it is received by the department, whichever is the later date.
 
-1990 No 26 s 5
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM113994"></a>
 
 #### 12 Standard rates of New Zealand superannuation
 
-(1) The rate of New Zealand superannuation payable to any person is the appropriate rate stated in clause 1 or clause 2 of Schedule 1.
+(1) The rate of New Zealand superannuation payable to any person is the appropriate rate stated in clause [1](#DLM115004) or clause [2](#DLM115004) of Schedule 1.
 
-(2) A married person whose spouse is not entitled to receive New Zealand superannuation may elect to receive the appropriate rate stated in either clause 1 or clause 2 of that schedule.
+(2) A person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation may elect to receive the appropriate rate stated in either clause [1](#DLM115004) or clause [2](#DLM115004) of that schedule.
 
-(3) However, an election to receive New Zealand superannuation under clause 2 of Schedule 1 does not take effect until the employment has ceased in a case where—
+(3) However, an election to receive New Zealand superannuation under clause [2](#DLM115004) of Schedule 1 does not take effect until the employment has ceased in a case where—
 
-- (a) that married person’s spouse is or was in employment under a contract of service; and
-- (b) the combined income of the married person and his or her spouse, during that employment, is or was enough to prevent receipt of New Zealand superannuation under clause 2 of that schedule.
+- (a) that person's spouse or partner is or was in employment under a contract of service; and
+- (b) the combined income of the person and his or her spouse or partner, during that employment, is or was enough to prevent receipt of New Zealand superannuation under clause [2](#DLM115004) of that schedule.
 
-(4) A person who has made an election under subsection (2) may at any time change that election.
+(4) A person who has made an election under subsection [(2)](#DLM113994) may at any time change that election.
 
-1990 No 26 s 6
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “person who is married or in a civil union and” for “married person”.
+- Subsection (2) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or partner” after “spouse”.
+- Subsection (2) was amended, as from 1 April 2007, by section [4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or in a de facto relationship” after “union”.
+- Subsection (3)(a) and (b) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by omitting “married”.
+- Subsection (3)(a) and (b) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or partner” after “spouse”.
+
+</details>
 
 ### Living alone payments
 
@@ -197,14 +267,14 @@ New Zealand superannuation commences on the date on which the applicant becomes 
 
 #### 13 Living alone payments
 
-(1) Any unmarried person who receives New Zealand superannuation and who is living alone in his or her principal place of residence is entitled to receive a living alone payment.
+(1) Any single person who receives New Zealand superannuation and who is living alone in his or her principal place of residence is entitled to receive a living alone payment.
 
-(2) The living alone payment is included in the appropriate rate stated in clause 1(a) of Schedule 1.
+(2) The living alone payment is included in the appropriate rate stated in clause [1(a)](#DLM115004) of Schedule 1.
 
 (3) A person is considered to be living alone only if he or she—
 
-- (a) occupies a principal place of residence that is referred to in subsection (4); and
-- (b) does not share that residence or household expenses (including accommodation expenses) with any person of or over the age of 18 years other than—
+- (a) occupies a principal place of residence that is referred to in subsection [(4)](#DLM114201); and
+- (b) does not share that residence with any person of or over the age of 18 years other than—
   - (i) a dependent child of or over that age; or
   - (ii) a temporary visitor who stays less than 13 weeks in any period of 26 weeks.
 
@@ -219,9 +289,16 @@ New Zealand superannuation commences on the date on which the applicant becomes 
 
 - (c) a hotel room, motel unit, a room in a licensed boardinghouse, or a unit of accommodation in a caravan park.
 
-(5) In this section, **territorial sea of New Zealand** and **internal waters** have the same meanings as in the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977.
+(5) In this section, **territorial sea of New Zealand** and **internal waters** have the same meanings as in the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).
 
-1990 No 26 s 18A
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting the word “single” for the word “unmarried”.
+- Subsection (3)(b) was amended, as from 1 July 2006, by section [4](../2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md#DLM374600) New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31) by omitting the words “or household expenses (including accommodation expenses)”.
+
+</details>
 
 <a id="DLM114204"></a>
 
@@ -232,12 +309,18 @@ New Zealand superannuation commences on the date on which the applicant becomes 
 - (a) the date on which the applicant becomes entitled to receive it; or
 - (b) the date on which the application is received.
 
-(2) However, if an application for a living alone payment is made as a result of the death of the spouse of the applicant, the living alone payment commences on—
+(2) However, if an application for a living alone payment is made as a result of the death of the spouse or partner of the applicant, the living alone payment commences on—
 
 - (a) the date on which the applicant becomes entitled to receive it if the application is received within 28 days after the date of entitlement; or
 - (b) the date on which the application is received if it is received 28 days or more after the date of entitlement.
 
-1990 No 26 s 18B
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [18B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words “or partner” after the word “spouse”.
+
+</details>
 
 ### Annual adjustment of New Zealand superannuation
 
@@ -249,97 +332,153 @@ New Zealand superannuation commences on the date on which the applicant becomes 
 
 **CPI** means the consumers price index-all groups published by the Department of Statistics
 
-**earner premium** means the levy and premium payable under subsections (1) and (2) of section 283 of the Accident Insurance Act 1998
+**earner premium**
 
-**standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in section NC 8 of the Income Tax Act 1994.
+<details><summary>Amendment history</summary>
 
-(2) Subject to subsection (3), the rates of New Zealand superannuation stated in paragraphs (a), (b), and (c) of clause 1 and paragraph (b) of clause 2 of Schedule 1 must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
+- earner premium: this definition was repealed, as from 11 May 2005, by section [63(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
-(3) Every Order in Council made under subsection (2) must adjust the rates of New Zealand superannuation, subject to subsection (4),—
+</details>
 
-- (a) so that the weekly amounts referred to in section 16 are set in accordance with that section; and
-- (b) so that the rate of New Zealand superannuation stated in paragraph (b) of clause 2 of Schedule 1 preserves its proportional relationship (after the deduction of standard tax) to the rates stated in paragraphs (a), (b), and (c) of clause 1 of that schedule.
+**standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in section [NC 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+
+<details><summary>Amendment history</summary>
+
+- standard tax: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+
+</details>
+
+(2) Subject to subsection [(3)](#DLM114207), the rates of New Zealand superannuation stated in paragraphs [(a)](#DLM115004), [(b)](#DLM115004), and [(c)](#DLM115004) of clause 1 and paragraph [(b)](#DLM115004) of clause 2 of Schedule 1 must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
+
+(3) Every Order in Council made under subsection [(2)](#DLM114207) must adjust the rates of New Zealand superannuation, subject to subsection [(4)](#DLM114207),—
+
+- (a) so that the weekly amounts referred to in section [16](#DLM114216) are set in accordance with that section; and
+- (b) so that the rate of New Zealand superannuation stated in paragraph (b) of clause 2 of Schedule 1 preserves its proportional relationship (after the deduction of standard tax) to the rates stated in paragraphs [(a)](#DLM115004), [(b)](#DLM115004), and [(c)](#DLM115004) of clause 1 of that schedule.
 
 (4) An adjustment under this section must not reduce the weekly amounts payable under this section.
 
-(5) Subsections (3) to (6) of section 61H of the Social Security Act 1964 apply to every Order in Council made under subsection (2) as if that Order in Council were made under that section.
+(5) Subsections [(3) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of section 61H of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) apply to every Order in Council made under subsection [(2)](#DLM114207) as if that Order in Council were made under that section.
 
-(6) Every Order in Council made under subsection (2) comes into force or is considered to come into force on 1 April of the calendar year in which it is made, and applies to New Zealand superannuation payable on and after that date.
+(6) Every Order in Council made under subsection [(2)](#DLM114207) comes into force or is considered to come into force on 1 April of the calendar year in which it is made, and applies to New Zealand superannuation payable on and after that date.
 
-1990 No 26 s 13A(1), (2), (3)(d), (3A), (4), (5)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [13A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM114216"></a>
 
 #### 16 Annual adjustment of New Zealand superannuation: relationship to net average wage
 
-The annual adjustment of New Zealand superannuation under section 15 must ensure that—
+(1) The annual adjustment of New Zealand superannuation under section [15](#DLM114207) must ensure that—
 
-- (a) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a married couple, both of whom are qualified to receive New Zealand superannuation, is not less than 65% or more than 72.5% of the average ordinary time weekly earnings (males and females combined) as determined by the last Quarterly Employment Survey of wages published by the Department of Statistics before 1 March in each year (after the deduction of standard tax and the earner premium payable on those earnings):
-- (b) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a single person who has been granted a living alone payment is 65% of the weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a married couple, both of whom are qualified to receive New Zealand superannuation:
-- (c) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a single person who has not been granted a living alone payment is 60% of the weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a married couple, both of whom are qualified to receive New Zealand superannuation.
+- (a) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union or in a de facto relationship, both of whom are qualified to receive New Zealand superannuation, is not less than 65% or more than 72.5% of the average ordinary time weekly earnings (males and females combined) as determined by the last Quarterly Employment Survey of wages published by the Department of Statistics before 1 March in each year (after the deduction of standard tax and the earner levies payable on those earnings):
+- (b) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a single person who has been granted a living alone payment is 65% of the weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union, both of whom are qualified to receive New Zealand superannuation:
+- (c) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a single person who has not been granted a living alone payment is 60% of the weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union, both of whom are qualified to receive New Zealand superannuation.
 
-1990 No 26 s 13A(3)(a)–(c)
+(2) In this section, **earner levies** means the levies payable under section [219(1)](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) and [(2)](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
-### Non-standard. New Zealand superannuation entitlements
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [13A(3)(a)-(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Paragraphs (a) to (c) were amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “couple who are married or in a civil union” for “married couple”.
+- Paragraph (a) was amended, as from 11 May 2005, by section [63(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45) by substituting “earner levies” for “earner premium”.
+- Subsection (1)(a) was amended, as from 1 April 2007, by section [4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or in a de facto relationship” after “union” wherever it appears.
+- Subsection (2) was inserted, as from 11 May 2005, by section [63(4)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+
+</details>
+
+### Non-standard New Zealand superannuation entitlements
 
 <a id="DLM114223"></a>
 
-#### 17 Entitlement to benefits for spouses of persons receiving means-tested residential disability services
+#### 17 Entitlement to benefits for spouses or partners of persons in long-term residential care in hospital or rest home
 
-(1) This section applies to any person who is not receiving residential care disability services, where—
-
-- (a) the person’s spouse is receiving residential care disability services funded wholly or partly under the New Zealand Public Health and Disability Act 2000; and
-- (b) the spouse’s financial means to pay or contribute to the cost of the services has been assessed under section 69F of the Social Security Act 1964; and
-- (c) the spouse commenced receiving those services (as purchased or funded wholly or in part under the Health and Disability Services Act 1993), on or after 1 July 1993.
+(1) This section applies to any person who is not in long-term residential care and whose spouse or partner is in long-term residential care in a hospital or rest home, whether or not the spouse or partner is a resident assessed as requiring care (within the meaning of section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)).
 
 (2) Every person to whom this section applies is entitled to receive—
 
-- (a) New Zealand superannuation at the appropriate rate payable to a person who is unmarried, in any case where that person is entitled to receive New Zealand superannuation in his or her own right; or
-- (b) New Zealand superannuation at the appropriate rate payable to a person who is unmarried, in any case where—
+- (a) New Zealand superannuation at the appropriate rate payable to a person who is single, in any case where that person is entitled to receive New Zealand superannuation in his or her own right; or
+- (b) New Zealand superannuation at the appropriate rate payable to a person who is single, in any case where—
   - (i) that person is not entitled to New Zealand superannuation in his or her own right; but
-  - (ii) his or her spouse is entitled to New Zealand superannuation and was entitled to make and had made an election under section 6(2) or section 11(2) of the Social Welfare (Transitional Provisions) Act 1990 before 1 October 1991; or
-  - (c) an emergency benefit under section 61 of the Social Security Act 1964 at the appropriate rate of an invalid’s benefit payable to a person who is unmarried or is unmarried with 1 or more dependent children, as the case may be, in any other case.
+  - (ii) his or her spouse or partner is entitled to New Zealand superannuation and was entitled to make and had made an election under section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or section [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) before 1 October 1991; or
+- (c) an emergency benefit under section [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) at the appropriate rate of an invalid's benefit payable to a person who is single or is single with 1 or more dependent children, as the case may be, in any other case.
 
-(3) Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of that person that has been included in the annual income of that person and his or her spouse for the purpose of assessing financial means under section 69F(3) of the Social Security Act 1964.
+(3) Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person's spouse or partner under Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
 
 SR 1993/250 cl 3
 
+<details><summary>Amendment history</summary>
+
+- The heading to section 17 was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words “or partners” after the word “spouses”.
+- The heading to section 17 was amended, as from 1 July 2006, by section [5(1)](../2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md#DLM374601) New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31) by substituting the words “in long-term residential care in hospital or rest home” for the words “receiving means-tested residential disability services”.
+- Subsection (1)(a) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words “or partner” after the word “spouse”.
+- Subsection (1)(b) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting the words “financial means of the spouse or partner” for the words “spouse's financial means”.
+- Subsection (1)(c) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words “or partner” after the word “spouse”.
+- Subsection (1) was substituted, as from 1 July 2005, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Subsection (1) was substituted, as from 1 July 2006, by section [5(2)](../2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md#DLM374601) New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
+- Subsection (2) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting the word “single” for the word “unmarried” wherever it appears.
+- Subsections (2)(b)(ii) and (3) were amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words “or partner” after the word “spouse”.
+- Subsection (3) was substituted, as from 1 July 2005, by section [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+
+</details>
+
 <a id="DLM114234"></a>
 
-#### 18 Living alone rate of payment for spouses of persons receiving means-tested residential disability services
+#### 18 Living alone rate of payment for spouses or partners of persons in long-term residential care in hospital or rest home
 
-However, every person to whom section 17(2)(a) or (b) applies is entitled to receive New Zealand superannuation at the appropriate rate stated in clause 1(a) of Schedule 1 if the person has been granted a living alone payment under section 13.
+However, every person to whom section [17(2)(a)](#DLM114223) or [(b)](#DLM114223) applies is entitled to receive New Zealand superannuation at the appropriate rate stated in clause [1(a)](#DLM115004) of Schedule 1 if the person has been granted a living alone payment under section [13](#DLM114201).
 
 SR 1993/250 cl 4
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 18 was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words “or partners” after the word “spouses”.
+- The heading to section 18 was amended, as from 1 July 2006, by section [6](../2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md#DLM374602) New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31) by substituting the words “in long-term residential care in hospital or rest home” for the words “receiving means-tested residential disability services”.
+
+</details>
 
 <a id="DLM114237"></a>
 
 #### 19 Hospital rates of New Zealand superannuation
 
-(1) For the purposes of this section, **hospital** means a hospital provided by a District Health Board within the meaning of the New Zealand Public Health and Disability Act 2000; and includes a psychiatric security institution within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
+(1) For the purposes of this section, **hospital** means a hospital provided by a District Health Board within the meaning of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); and includes a psychiatric security institution within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
 
-(2) This section applies to a married person with no dependent children and an unmarried person who receives New Zealand superannuation, or who becomes entitled to receive New Zealand superannuation.
+(2) This section applies to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, and a single person who receives New Zealand superannuation, or who becomes entitled to receive New Zealand superannuation.
 
 (3) The rate of New Zealand superannuation payable to a person who is a patient in a hospital for a period of 13 weeks or less is not affected.
 
-(4) The rate of New Zealand superannuation payable to a person who is a patient in a hospital for more than 13 weeks is, on and after the commencement of the 14th week of hospitalisation, the rate stated in clause 3 of Schedule 1.
+(4) The rate of New Zealand superannuation payable to a person who is a patient in a hospital for more than 13 weeks is, on and after the commencement of the 14th week of hospitalisation, the rate stated in clause [3](#DLM115004) of Schedule 1.
 
-(5) Subsection (3) does not apply to a person who is a patient in a hospital and who is receiving residential care disability services that have been funded wholly or partly under the New Zealand Public Health and Disability Act 2000, and whose financial means to pay for those services have been assessed under section 69F of the Social Security Act 1964.
+(5) Subsection [(3)](#DLM114237) does not apply to a resident assessed as requiring care (as defined in section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) who is a patient in a hospital and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section [141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or section [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
 
-(6) However, the chief executive may, at the chief executive’s discretion,—
+(6) However, the chief executive may, at the chief executive's discretion,—
 
-- (a) pay to any patient to whom subsection (3) applies a higher rate than the rate stated in clause 3 of Schedule 1 after having regard to the patient’s personal financial circumstances; or
-- (b) pay to any of those patients a lower rate than the rate so stated after having regard to the patient’s capacity to appreciate the payments.
+- (a) pay to any patient to whom subsection [(3)](#DLM114237) applies a higher rate than the rate stated in clause [3](#DLM115004) of Schedule 1 after having regard to the patient's personal financial circumstances; or
+- (b) pay to any of those patients a lower rate than the rate so stated after having regard to the patient's capacity to appreciate the payments.
 
-(7) If, after 13 weeks’ hospitalisation, a married person’s New Zealand superannuation is reduced under subsection (4) or subsection (5), and that person’s spouse is either not in hospital or has been in hospital for less than 13 weeks, any New Zealand superannuation payable to or for the spouse must be increased, on the same date as the effective date of that reduction, by an amount equal to the difference between the maximum rate of New Zealand superannuation payable to an unmarried person and the maximum rate of New Zealand superannuation payable to a married person whose spouse is receiving New Zealand superannuation.
+(7) If, after 13 weeks' hospitalisation, the New Zealand superannuation of a person who is married or in a civil union or in a de facto relationship is reduced under subsection [(4)](#DLM114237) or subsection [(5)](#DLM114237), and that person's spouse or partner is either not in hospital or has been in hospital for less than 13 weeks, any New Zealand superannuation payable to or for the spouse or partner must be increased, on the same date as the effective date of that reduction, by an amount equal to the difference between—
 
-(8) In any case where the rate of New Zealand superannuation has been reduced in accordance with this section and the super-annuitant in hospital is absent from the hospital for not more than 28 days, the rate of New Zealand superannuation payable on return to hospital must be determined as if that absence has not occurred.
+- (a) the maximum rate of New Zealand superannuation payable to a single person; and
+- (b) the maximum rate of New Zealand superannuation payable to a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is receiving New Zealand superannuation.
 
-(9) This section does not entitle an unmarried person or a married couple to receive a greater amount of New Zealand superannuation, as a result of hospitalisation, than would otherwise have been payable.
+(8) In any case where the rate of New Zealand superannuation has been reduced in accordance with this section and the superannuitant in hospital is absent from the hospital for not more than 28 days, the rate of New Zealand superannuation payable on return to hospital must be determined as if that absence has not occurred.
 
-(10) This section applies despite anything to the contrary in the Social Security Act 1964 or in the Social Welfare (Transitional Provisions) Act 1990.
+(9) This section does not entitle a single person or a couple who are married or in a civil union or in a de facto relationship to receive a greater amount of New Zealand superannuation, as a result of hospitalisation, than would otherwise have been payable.
 
-1964 No 136 s 75
+(10) This section applies despite anything to the contrary in the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or in the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md).
+
+[1964 No 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) s [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “person who is married or in a civil union and who has no dependent children, and a single” for “married person with no dependent children and an unmarried”.
+- Subsection (2) was amended, as from 1 April 2007, by section [4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or in a de facto relationship” after “union”.
+- Subsection (5) was substituted, as from 1 July 2005, by section [12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Subsection (7) was substituted, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Subsection (7) was amended, as from 1 April 2007, by section [4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or in a de facto relationship” after “union” in both places it appears.
+- Subsection (9) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “a single person or a couple who are married or in a civil union” for “an unmarried person or a married couple”.
+- Subsection (9) was amended, as from 1 April 2007, by section [4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or in a de facto relationship” after “union”.
+
+</details>
 
 <a id="DLM114246"></a>
 
@@ -348,16 +487,24 @@ SR 1993/250 cl 4
 (1) This section applies if—
 
 - (a) a person receives New Zealand superannuation; and
-- (b) the person’s spouse is either—
-  - (i) a patient in a hospital as defined in section 19; or
-  - (ii) a person receiving residential care disability services funded wholly or partly under the New Zealand Public Health and Disability Act 2000, and has had his or her financial means assessed under section 69F of the Social Security Act 1964; and
-- (c) that spouse receives a reduced benefit under section 19(4) or (5).
+- (b) the person's spouse or partner is either—
+  - (i) a patient in a hospital as defined in section [19](#DLM114237); or
+  - (ii) a resident assessed as requiring care (as defined in section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section [141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or section [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
+- (c) that spouse or partner receives a reduced benefit under section [19(4)](#DLM114237) or [(5)](#DLM113939).
 
-(2) The chief executive must grant a special disability allowance at the rate stated in clause 4 of Schedule 1, for the purpose of defraying expenses arising from the spouse’s hospitalisation.
+(2) The chief executive must grant a special disability allowance at the rate stated in clause [4](#DLM115004) of Schedule 1, for the purpose of defraying expenses arising from the spouse's or partner's hospitalisation.
 
-(3) This section applies despite anything in section 69C of the Social Security Act 1964 but subject to section 68A of that Act.
+(3) This section applies despite anything in section [69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) but subject to section [68A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
 
-1964 No 136 s 69C(5)
+[1964 No 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) s [69C(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(b) and (c) were amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words “or partner” after the word “spouse”.
+- Subsection (1)(b)(ii) was substituted, as from 1 July 2005, by section [12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Subsection (2) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words “or partner's” after the word “spouse's”.
+
+</details>
 
 ### Payment overseas of New Zealand superannuation
 
@@ -365,9 +512,9 @@ SR 1993/250 cl 4
 
 #### 21 Effect of absence from New Zealand on New Zealand superannuation
 
-A person is not entitled to New Zealand superannuation while that person is absent from New Zealand except as provided in sections 22 to 29 or in any agreement or convention adopted under section 19 of the Social Welfare (Transitional Provisions) Act 1990.
+A person is not entitled to New Zealand superannuation while that person is absent from New Zealand except as provided in sections [22 to 29](#DLM114252) or in any agreement or convention adopted under section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md).
 
-1990 No 26 s 17A(1)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM114252"></a>
 
@@ -375,42 +522,55 @@ A person is not entitled to New Zealand superannuation while that person is abse
 
 New Zealand superannuation that would otherwise be payable to a person is payable in respect of the first 26 weeks of any absence from New Zealand if—
 
-- (a) the person’s absence does not exceed 30 weeks; or
-- (b) the person’s absence exceeds 30 weeks and the chief executive is satisfied that the absence beyond 30 weeks is due to circumstances beyond that person’s control that he or she could not reasonably have foreseen before departure.
+- (a) the person's absence does not exceed 30 weeks; or
+- (b) the person's absence exceeds 30 weeks and the chief executive is satisfied that the absence beyond 30 weeks is due to circumstances beyond that person's control that he or she could not reasonably have foreseen before departure.
 
-1990 No 26 s 17A(2)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM114253"></a>
 
 #### 23 Absences up to 2 years for medical treatment
 
-The chief executive may pay New Zealand superannuation to any person who would otherwise be entitled to receive it, but who is absent from New Zealand for any period or periods not exceeding 2 years in total because that person or his or her spouse, dependent child, or sibling is receiving medical treatment overseas for which the Ministry of Health is granting assistance.
+The chief executive may pay New Zealand superannuation to any person who would otherwise be entitled to receive it, but who is absent from New Zealand for any period or periods not exceeding 2 years in total because that person or his or her spouse or partner, dependent child, or sibling is receiving medical treatment overseas for which the Ministry of Health is granting assistance.
 
-1990 No 26 s 17A(3)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 23 was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words “or partner” after the word “spouse”.
+
+</details>
 
 <a id="DLM114255"></a>
 
-#### 24 Absences up to 52 weeks with aid agencies
+#### 24 Absences up to 156 weeks with aid agencies
 
 (1) The chief executive may pay New Zealand superannuation to any person who—
 
 - (a) is otherwise entitled to receive it; and
-- (b) is absent from New Zealand for a period not exceeding 52 weeks; and
+- (b) is absent from New Zealand for a period not exceeding 156 weeks; and
 - (c) is engaged, while absent from New Zealand, in full-time voluntary and unpaid humanitarian work for a recognised aid agency that—
   - (i) has, as its principal function, the giving of aid and assistance to less advantaged communities in 1 or more other countries; and
   - (ii) has not deprived another person of paid employment to engage the person to do that work on an unpaid basis.
 
-(2) The chief executive of the Ministry of Foreign Affairs and Trade must determine any question that arises as to whether an aid agency fulfils the qualifications set out in subsection (1).
+(2) The chief executive of the Ministry of Foreign Affairs and Trade must determine any question that arises as to whether an aid agency fulfils the qualifications set out in subsection [(1)](#DLM114255).
 
-1990 No 26 s 17A(3A), (3B)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17A(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 24 was amended, as from 1 July 2006, by section [7(1)](../2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md#DLM374603) New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31) by substituting the expression “156” for the expression “52”.
+- Subsection (1)(b) was amended, as from 1 July 2006, by section [7(2)](../2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md#DLM374603) New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31) by substituting the expression “156” for the expression “52”.
+
+</details>
 
 <a id="DLM114258"></a>
 
 #### 25 Date absence commences
 
-If a person who is absent from New Zealand would have become entitled to New Zealand superannuation during his or her absence but for section 21, the person’s absence is to be regarded as having commenced on the day he or she would have become entitled to New Zealand superannuation.
+If a person who is absent from New Zealand would have become entitled to New Zealand superannuation during his or her absence but for section [21](#DLM114251), the person's absence is to be regarded as having commenced on the day he or she would have become entitled to New Zealand superannuation.
 
-1990 No 26 s 17A(4)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM114259"></a>
 
@@ -418,80 +578,95 @@ If a person who is absent from New Zealand would have become entitled to New Zea
 
 (1) A person who is entitled to receive New Zealand superannuation and who leaves New Zealand to reside in a country with which New Zealand has no agreement relating to reciprocity of social security monetary benefits is entitled, while residing in that country, to be paid 50% of the gross rate of New Zealand superannuation (excluding any living alone payment), as the case may be, that he or she would be entitled to receive if he or she resided in New Zealand.
 
-(2) However, if a married person whose spouse is not entitled to receive New Zealand superannuation has made or is entitled to make an election under section 12, that married person is only entitled to be paid under this section 50% of the gross rate payable under clause 1(c) of Schedule 1.
+(2) However, if a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation has made or is entitled to make an election under section [12](#DLM113994), that person who is married or in a civil union or in a de facto relationship is only entitled to be paid under this section 50% of the gross rate payable under clause [1(c)](#DLM115004) of Schedule 1.
 
 (3) A person is not entitled to receive payment overseas under this section unless,—
 
 - (a) on the date of application for the payment, he or she is ordinarily resident and present in New Zealand and is on that date entitled to receive New Zealand superannuation or will be so entitled before leaving New Zealand; and
 - (b) the applicant intends to reside for more than 26 weeks in the overseas country to which the application relates, being a country with which New Zealand has no agreement relating to reciprocity of social security monetary benefits.
 
-1990 No 26 s 17(1), (2)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “person who is married or in a civil union and” for “married person” in the first place it appears.
+- Subsection (2) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or partner” after “spouse”.
+- Subsection (2) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “person who is married or in a civil union” for “married person” in the second place it appears.
+- Subsection (9) was amended, as from 1 April 2007, by section [4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or in a de facto relationship” after “union” in both places it appears.
+
+</details>
 
 <a id="DLM114264"></a>
 
 #### 27 Applications after leaving New Zealand
 
-(1) This section applies if a person did not make an application for payment under section 26 while ordinarily resident and present in New Zealand because he or she left New Zealand intending to be absent for 26 weeks or less.
+(1) This section applies if a person did not make an application for payment under section [26](#DLM114259) while ordinarily resident and present in New Zealand because he or she left New Zealand intending to be absent for 26 weeks or less.
 
-(2) The chief executive may accept an application for payment in accordance with section 26 if satisfied that the absence for more than 26 weeks is or was due to circumstances beyond the applicant’s control that could not reasonably have been foreseen before leaving New Zealand.
+(2) The chief executive may accept an application for payment in accordance with section [26](#DLM114259) if satisfied that the absence for more than 26 weeks is or was due to circumstances beyond the applicant's control that could not reasonably have been foreseen before leaving New Zealand.
 
-(3) If the chief executive has accepted an application under subsection (2) and, after the applicant left New Zealand, the applicant has been paid any instalment of New Zealand superannuation in accordance with sections 21 to 25, no liability to repay any of those instalments arises merely because the applicant fails to return to New Zealand within the period allowed for by those sections.
+(3) If the chief executive has accepted an application under subsection [(2)](#DLM114264) and, after the applicant left New Zealand, the applicant has been paid any instalment of New Zealand superannuation in accordance with sections [21 to 25](#DLM114251), no liability to repay any of those instalments arises merely because the applicant fails to return to New Zealand within the period allowed for by those sections.
 
-1990 No 26 s 17(3). (4)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM114265"></a>
 
 #### 28 Date of commencement of payment overseas
 
-(1) The date of commencement of payment overseas of New Zealand superannuation under section 26 is the first pay day after the date of the applicant’s departure from New Zealand.
+(1) The date of commencement of payment overseas of New Zealand superannuation under section [26](#DLM114259) is the first pay day after the date of the applicant's departure from New Zealand.
 
-(2) However, in the case of an application under section 27, the date of commencement is the first pay day after the date on which the application was received by the department.
+(2) However, in the case of an application under section [27](#DLM114264), the date of commencement is the first pay day after the date on which the application was received by the department.
 
-1990 No 26 s 17(4)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM114266"></a>
 
 #### 29 Relationship with other benefit provisions
 
-(1) If New Zealand superannuation payable overseas in accordance with section 26 is directly reduced under section 70 of the Social Security Act 1964, the amount payable is 50% of the reduced gross rate that would be payable in New Zealand.
+(1) If New Zealand superannuation payable overseas in accordance with section [26](#DLM114259) is directly reduced under section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the amount payable is 50% of the reduced gross rate that would be payable in New Zealand.
 
-(2) A person who is receiving New Zealand superannuation overseas under section 26 is not entitled to receive any supplementary or special benefit, lump sum payment, or any other assistance under the Social Security Act 1964 or under any welfare programme approved under section 124(1)(d) of that Act.
+(2) A person who is receiving New Zealand superannuation overseas under section [26](#DLM114259) is not entitled to receive any supplementary or special benefit, temporary additional support, lump sum payment, or any other assistance under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or under any welfare programme approved under section [124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
 
-(3) Despite the provisions of section 80 of the Social Security Act 1964, on the death of a person who receives New Zealand superannuation overseas under section 26, the benefit terminates on a date to be determined by the chief executive, being a date not more than 4 weeks after the date of death.
+(3) Despite the provisions of section [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), on the death of a person who receives New Zealand superannuation overseas under section [26](#DLM114259), the benefit terminates on a date to be determined by the chief executive, being a date not more than 4 weeks after the date of death.
 
-(4) Except as otherwise provided in this section, the provisions of the Social Security Act 1964 (other than sections 75, 75A, and 76) apply to New Zealand superannuation being paid overseas under section 26.
+(4) Except as otherwise provided in this section, the provisions of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (other than sections [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [75A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and 76) apply to New Zealand superannuation being paid overseas under section [26](#DLM114259).
 
-(5) This section and sections 26 to 28 apply despite sections 74(a) and 77 of the Social Security Act 1964, but subject to the provisions of this section and of sections 26 to 28 and 30 to 35.
+(5) This section and sections [26 to 28](#DLM114259) apply despite sections [74(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), but subject to the provisions of this section and of sections [26 to 28](#DLM114259) and [30 to 35](#DLM114268).
 
-1990 No 26 s 17(1), (6)–(9)
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [(6)-(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 1 April 2006, by section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by inserting the words “temporary additional support,” after the words “special benefit,”. *See* sections [23 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM114268"></a>
 
 #### 30 Specified Pacific country
 
-(1) In sections 31 to 35, **specified Pacific country** means a country or territory—
+(1) In sections [31 to 35](#DLM114270), **specified Pacific country** means a country or territory—
 
-- (a) that is listed in Schedule 2; and
-- (b) that is not a country with which New Zealand has a reciprocal agreement in force under section 19 of the Social Welfare (Transitional Provisions) Act 1990, which relates to the portability of New Zealand superannuation.
+- (a) that is listed in Schedule [2](#DLM115022); and
+- (b) that is not a country with which New Zealand has a reciprocal agreement in force under section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), which relates to the portability of New Zealand superannuation.
 
-(2) The Governor-General may from time to time, by Order in Council, amend Schedule 2 by—
+(2) The Governor-General may from time to time, by Order in Council, amend Schedule [2](#DLM115022) by—
 
 - (a) adding the name of any Pacific country or territory; or
 - (b) omitting the former name of a country or territory and substituting its new name.
 
 (3) The Order in Council must state the date on which it takes effect, which may be a date before the date on which it is made.
 
-(4) The Order in Council applies to payments of New Zealand superannuation under section 31 payable on or after the date on which the order takes effect.
+(4) The Order in Council applies to payments of New Zealand superannuation under section [31](#DLM114270) payable on or after the date on which the order takes effect.
 
-(5) Section 61H(3) to (6) of the Social Security Act 1964 applies to every Order in Council made under subsection (2)(a) as if it had been made under that section.
+(5) Section [61H(3) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) applies to every Order in Council made under subsection [(2)(a)](#DLM114268) as if it had been made under that section.
 
-1990 No 26 s 17B
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM114270"></a>
 
 #### 31 Entitlement to be paid New Zealand superannuation in specified Pacific country
 
-(1) A person entitled to receive New Zealand superannuation is entitled to be paid the benefit in a specified Pacific country at a rate calculated under section 32 if subsection (2) or subsection (3) applies to the person.
+(1) A person entitled to receive New Zealand superannuation is entitled to be paid the benefit in a specified Pacific country at a rate calculated under section [32](#DLM114271) if subsection [(2)](#DLM114270) or subsection [(3)](#DLM114270) applies to the person.
 
 (2) This subsection applies to a person—
 
@@ -505,70 +680,83 @@ If a person who is absent from New Zealand would have become entitled to New Zea
 (3) This subsection applies to a person—
 
 - (a) who—
-  - (i) was being paid New Zealand superannuation while resident in a specified Pacific country immediately before 1 October 1999 under section 17 of the Social Welfare (Transitional Provisions) Act 1990; or
-  - (ii) was being paid New Zealand superannuation while resident in the Cook Islands, Niue, or Tokelau immediately before 1 October 1999 under section 17B of the Social Welfare (Transitional Provisions) Act 1990 as it was immediately before that date; and
+  - (i) was being paid New Zealand superannuation while resident in a specified Pacific country immediately before 1 October 1999 under section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md); or
+  - (ii) was being paid New Zealand superannuation while resident in the Cook Islands, Niue, or Tokelau immediately before 1 October 1999 under section [17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) as it was immediately before that date; and
 - (b) who is resident in a specified Pacific country when each payment of New Zealand superannuation is due to be made to him or her.
 
-1990 No 26 s 17BA
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17BA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM114271"></a>
 
 #### 32 Rates of payment of New Zealand superannuation payable to people resident in specified Pacific countries
 
-(1) The rate of New Zealand superannuation payable under section 31 is,—
+(1) The rate of New Zealand superannuation payable under section [31](#DLM114270) is,—
 
 - (a) in the case of a person who has resided in New Zealand for 20 or more years since turning 20 years, the base rate:
 - (b) in the case of a person who has resided in New Zealand for 10 or more years but fewer than 20 years since turning 20 years, an amount calculated using the following formula:
 
-  ![Image](84-new-zealand-superannuation-act-2001/2001_no_84_new_zealand_superannuation_act_2001_eqn1.jpg)
+  ![Image](84-new-zealand-superannuation-act-2001/act_nzl_pub.2001_084_bdy_pt.1_sg.25_s.32_ss.1_p.b_eqn.86_gph.87_v1.jpg)
 
   where—
 
   - (a) is the base rate
   - (b) is the whole number of years the person has resided in New Zealand since turning 20 years:
-- (c) in the case of a person who is resident in a specified Pacific country and was being paid New Zealand superannuation immediately before 1 October 1999 under section 17 or section 17B of the Social Welfare (Transitional Provisions) Act 1990 as it was immediately before that date, the higher of—
+- (c) in the case of a person who is resident in a specified Pacific country and was being paid New Zealand superannuation immediately before 1 October 1999 under section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or section [17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) as it was immediately before that date, the higher of—
   - (i) the amount he or she was being paid immediately before that date; and
-  - (ii) the appropriate amount payable under paragraph (a) or paragraph (b).
+  - (ii) the appropriate amount payable under paragraph [(a)](#DLM114271) or paragraph [(b)](#DLM114271).
 
 (2) For the purposes of this section, the base rate is,—
 
-- (a) in the case of a single person, the amount stated in clause (1)(b) of Schedule 1; and
-- (b) in the case of a married person, the amount stated in clause (1)(c) of that schedule.
+- (a) in the case of a single person, the amount stated in clause [(1)(b)](#DLM115004) of Schedule 1; and
+- (b) in the case of a person who is married or in a civil union or in a de facto relationship, the amount stated in clause [(1)(c)](#DLM115004) of that schedule.
 
-(3) However, if section 70 of the Social Security Act 1964 applies, that amount must be reduced by the amount deducted in accordance with that section.
+(3) However, if section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) applies, that amount must be reduced by the amount deducted in accordance with that section.
 
-1990 No 26 s 17C
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(b) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “person who is married or in a civil union” for “married person”.
+- Subsection (2)(b) was amended, as from 1 April 2007, by section [4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or in a de facto relationship” after “union”.
+
+</details>
 
 <a id="DLM114276"></a>
 
 #### 33 Commencement and termination of payments
 
-(1) The commencement date of payment of a benefit under section 31 is the first pay day after the date of the person’s departure from New Zealand.
+(1) The commencement date of payment of a benefit under section [31](#DLM114270) is the first pay day after the date of the person's departure from New Zealand.
 
-(2) When a person being paid a benefit under section 31 dies, the benefit terminates on a date to be determined by the chief executive, being a date not more than 4 weeks after the date of death.
+(2) When a person being paid a benefit under section [31](#DLM114270) dies, the benefit terminates on a date to be determined by the chief executive, being a date not more than 4 weeks after the date of death.
 
-1990 No 26 s 17D
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM114277"></a>
 
 #### 34 Effect on other benefits
 
-A person being paid a benefit under section 31 is not entitled to receive—
+A person being paid a benefit under section [31](#DLM114270) is not entitled to receive—
 
-- (a) any supplementary or special benefit, lump sum payment, payment under a welfare programme approved under section 124(1)(d) of the Social Security Act 1964, or any other assistance under that Act; or
-- (b) a living alone payment under section 13.
+- (a) any supplementary or special benefit, temporary additional support, lump sum payment, payment under a welfare programme approved under section [124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or any other assistance under that Act; or
+- (b) a living alone payment under section [13](#DLM114201).
 
-1990 No 26 s 17E
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (a) was amended, as from 1 April 2006, by section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by inserting the words “temporary additional support,” after the words “special benefit,”. *See* sections [23 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM114279"></a>
 
-#### 35 Application of this Act and Social Security Act 1964
+#### 35 Application of this Act and [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-(1) Sections 21 to 29 do not apply in respect of New Zealand superannuation being paid in a specified Pacific country under section 31.
+(1) Sections [21 to 29](#DLM114251) do not apply in respect of New Zealand superannuation being paid in a specified Pacific country under section [31](#DLM114270).
 
-(2) The Social Security Act 1964 (except sections 74(a), 75, 75A, 76, 77, and 80) applies to New Zealand superannuation being paid in a specified Pacific country under section 31.
+(2) The [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (except sections 74(a), [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [75A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) applies to New Zealand superannuation being paid in a specified Pacific country under section [31](#DLM114270).
 
-1990 No 26 s 17F
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [17F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <a id="DLM114280"></a>
 
@@ -584,7 +772,7 @@ This Part—
 - (b) provides for payments into and out of the Fund:
 - (c) establishes the Guardians of New Zealand Superannuation to manage and administer the Fund:
 - (d) requires the Guardians to invest the Fund on a prudent, commercial basis:
-- (e) empowers the Minister to give directions to the Guardians regarding the Government’s expectations as to the Fund’s performance, and requires the Guardians to have regard to those directions:
+- (e) empowers the Minister to give directions to the Guardians regarding the Government's expectations as to the Fund's performance, and requires the Guardians to have regard to those directions:
 - (g) provides for other matters relating to the Fund and the Guardians.
 
 ### New Zealand Superannuation Fund
@@ -602,11 +790,11 @@ This section establishes the New Zealand Superannuation Fund (the **Fund**).
 The Fund consists of—
 
 - (a) the capital contributions payable under this Act:
-- (b) money payable under section 45 to cover the expected net cost of New Zealand superannuation entitlements that are payable in the current year:
+- (b) money payable under section [45](#DLM114804) to cover the expected net cost of New Zealand superannuation entitlements that are payable in the current year:
 - (c) Fund investments:
 - (d) money accruing from the investment of the Fund:
 - (e) any other money that may be lawfully payable into the Fund:
-- (f) money in the Crown Bank Account opened under section 39.
+- (f) money in the Crown Bank Account opened under section [39](#DLM114286).
 
 <a id="DLM114286"></a>
 
@@ -616,11 +804,21 @@ The Fund consists of—
 
 (2) The Guardians must maintain and operate the accounts in accordance with any directions given by the Minister or the Treasury.
 
+(2A) Sections [114](../2004/115-crown-entities-act-2004.md#DLM330363) and [115](../2004/115-crown-entities-act-2004.md#DLM330364) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) do not apply to a direction under subsection [(2)](#DLM114286).
+
 (3) The Guardians must ensure that the accounts are not overdrawn at any time.
 
-(4) The Public Finance Act 1989 (except sections 23, 24, 25, 79, and 80) applies to the accounts with necessary modifications.
+(4) The [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (except sections [65I](../1989/44-public-finance-act-1989.md#DLM162921), [65J](../1989/44-public-finance-act-1989.md#DLM162923), [79](../1989/44-public-finance-act-1989.md#DLM163149), and [80](../1989/44-public-finance-act-1989.md#DLM163151)) applies to the accounts with necessary modifications.
 
-(5) Money in the accounts is public money for the purpose of the Public Finance Act 1989. Other Fund money is not public money for that purpose.
+(5) Money in the accounts is public money for the purpose of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808). Other Fund money is not public money for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2A) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (4) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the expression “24, 25,”.
+- Subsection (4) was amended, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words “sections 65I, 65J, 79, and 80” for the words “sections 23, 24, 25, 79, and 80”. The expression “24, 25,” had already been omitted, see above.
+
+</details>
 
 <a id="DLM114290"></a>
 
@@ -639,9 +837,9 @@ The Fund is the property of the Crown.
 - (a) to pay any fee that is payable to an investment manager or custodian in respect of the Fund:
 - (b) to meet any other obligation that is directly related to the operation of the Fund:
 - (c) to pay the taxation liabilities arising in respect of the Fund:
-- (d) to meet any capital withdrawal under section 47.
+- (d) to meet any capital withdrawal under section [47](#DLM114807).
 
-(3) No payment may be made out of the Fund except in accordance with subsection (1) or subsection (2) and unless it has been authorised by the Guardians.
+(3) No payment may be made out of the Fund except in accordance with subsection [(1)](#DLM114291) or subsection [(2)](#DLM114291) and unless it has been authorised by the Guardians.
 
 ### Required capital contributions to Fund
 
@@ -649,14 +847,21 @@ The Fund is the property of the Crown.
 
 #### 42 Process for calculating capital contributions to Fund
 
-(1) The Treasury must, each financial year, calculate the amount of the annual capital contribution to the Fund required under section 43.
+(1) The Treasury must, each financial year, calculate the amount of the annual capital contribution to the Fund required under section [43](#DLM114296).
 
-(2) The Treasury must include, in the economic and fiscal update prepared under section 8(1) of the Fiscal Responsibility Act 1994,—
+(2) The Treasury must include, in the economic and fiscal update prepared under section [26O](../1989/44-public-finance-act-1989.md#DLM161688) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808),—
 
 - (a) the amount of the required annual capital contribution so calculated for the financial year; and
 - (b) a statement of the assumptions and judgments on which the calculations are based.
 
-(3) The Fiscal Responsibility Act 1994 (including, without limitation, section 12) applies to the matters that are included in the economic and fiscal update under this section as if they were required to be included under that Act.
+(3) Part [2](../1989/44-public-finance-act-1989.md#DLM161663) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (including, without limitation, section [26W](../1989/44-public-finance-act-1989.md#DLM162006)) applies to the matters that are included in the economic and fiscal update under this section as if they were required to be included under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words “section 26O of the Public Finance Act 1989” for the words “section 8(1) of the Fiscal Responsibility Act 1994”.
+- Subsection (3) was amended, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words “Part 2 of the Public Finance Act 1989 (including, without limitation, section 26W)” for the words “The Fiscal Responsibility Act 1994 (including, without limitation, section 12)”.
+
+</details>
 
 <a id="DLM114296"></a>
 
@@ -664,29 +869,43 @@ The Fund is the property of the Crown.
 
 The required annual capital contribution for each financial year is—
 
-![Image](84-new-zealand-superannuation-act-2001/2001_no_84_new_zealand_superannuation_act_2001_eqn2.jpg)
+![Image](84-new-zealand-superannuation-act-2001/act_nzl_pub.2001_084_bdy_pt.2_sg.32_s.43_eqn.88_gph.89_v1.jpg)
 
 where—
 
-- (a) is the percentage of that year’s GDP that, if the same percentage of the GDP that is projected for each of the next 40 years were contributed (by way of either or both of annual required capital contributions and annual expense payments under section 45) each year for the next 40 years, would be just sufficient, taking into account the Fund balance at the start of that year and projected Fund investment income over the next 40 years, to enable the Fund to meet the expected net cost of the New Zealand superannuation entitlements payable out of the Fund over the next 40 years
-- (GDP) is the projected annual gross domestic product of New Zealand
-- (b) is the expected net cost of the New Zealand super-annuation entitlements payable out of the Fund in the year
-- (net cost) is the cost of New Zealand superannuation entitlements net of any tax deduction made or required to be made under the PAYE rules in the Income Tax Act 1994
-- (next 40 years) means the financial year for which the required annual capital contribution is being calculated plus each of the following 39 financial years.
+|  |  |
+| --- | --- |
+| a | is the percentage of that year's GDP that, if the same percentage of the GDP that is projected for each of the next 40 years were contributed (by way of either or both of annual required capital contributions and annual expense payments under section [45](#DLM114804)) each year for the next 40 years, would be just sufficient, taking into account the Fund balance at the start of that year and projected Fund investment income over the next 40 years, to enable the Fund to meet the expected net cost of the New Zealand superannuation entitlements payable out of the Fund over the next 40 years |
+| GDP | is the projected annual gross domestic product of New Zealand |
+| b | is the expected net cost of the New Zealand superannuation entitlements payable out of the Fund in the year |
+| net cost | is the cost of New Zealand superannuation entitlements net of any tax deduction made or required to be made under the PAYE rules in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) |
+| next 40 years | means the financial year for which the required annual capital contribution is being calculated plus each of the following 39 financial years. |
+
+<details><summary>Amendment history</summary>
+
+- net cost: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+
+</details>
 
 <a id="DLM114801"></a>
 
 #### 44 Lesser amounts of annual capital contribution
 
-(1) If the Government intends to pay less into the Fund in any financial year than the required annual capital contribution, the Minister must include, in the fiscal strategy report prepared under section 7 of the Fiscal Responsibility Act 1994,—
+(1) If the Government intends to pay less into the Fund in any financial year than the required annual capital contribution, the Minister must include, in the fiscal strategy report prepared under Part [2](../1989/44-public-finance-act-1989.md#DLM161663) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808),—
 
-- (a) the amount of the required annual capital contribution stated in the economic and fiscal update under section 42 in respect of the financial year; and
+- (a) the amount of the required annual capital contribution stated in the economic and fiscal update under section [42](#DLM114293) in respect of the financial year; and
 - (b) a statement of the amount of annual capital contribution actually to be paid into the Fund in that year; and
-- (c) a statement of the reasons for the Government’s departure from the required annual capital contribution; and
-- (d) a statement of the Government’s intentions regarding future contributions to the Fund; and
+- (c) a statement of the reasons for the Government's departure from the required annual capital contribution; and
+- (d) a statement of the Government's intentions regarding future contributions to the Fund; and
 - (e) a statement of the approach the Government intends to take to ensure that the Fund will be sufficient to meet the payments of New Zealand superannuation entitlements expected to be made over the next 40-year period.
 
 (2) The requirements of this section do not apply if the required annual capital contribution is less than zero.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words “Part 2 of the Public Finance Act 1989” for the words “section 7 of the Fiscal Responsibility Act 1994”.
+
+</details>
 
 ### Other contributions to Fund
 
@@ -696,7 +915,7 @@ where—
 
 (1) The Minister must ensure that sufficient money is transferred into the Fund in each financial year to meet the net cost of the New Zealand superannuation entitlements that are payable out of the Fund during that year.
 
-(2) The requirement in subsection (1) is additional to, and separate from, the obligation to make required annual capital contributions.
+(2) The requirement in subsection [(1)](#DLM114804) is additional to, and separate from, the obligation to make required annual capital contributions.
 
 <a id="DLM114805"></a>
 
@@ -722,26 +941,40 @@ The Minister may pay any money into the Fund that is additional to that required
 
 (1) This section establishes the Guardians of New Zealand Superannuation (the **Guardians**).
 
-(2) The Guardians are a Crown entity for the purposes of the Public Finance Act 1989.
+(2) The Guardians are a Crown entity for the purposes of the section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Guardians except to the extent that this Act provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “section 7 of the Crown Entities Act 2004” for the expression “Public Finance Act 1989”.
+- Subsection (3) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM114813"></a>
 
 #### 49 Body corporate status and powers
 
-(1) The Guardians are a body corporate with perpetual succession.
+(1) *\[Repealed\]*
 
-(2) The Guardians have—
+(2) *\[Repealed\]*
 
-- (a) full capacity to carry on or undertake any activity or business, do any act, or enter into any transaction; and
-- (b) for the purposes of paragraph (a), full rights, powers, and privileges.
+(3) Sections [100](../2004/115-crown-entities-act-2004.md#DLM330345) and [160 to 164](../2004/115-crown-entities-act-2004.md#DLM330565) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) do not apply to the Guardians in relation to the Fund.
 
-(3) The Guardians may exercise their powers only for the purpose of carrying out their functions.
+(4) There are no restrictions on the Guardians' power to invest the Fund, other than as provided by sections [58](#DLM114833), [59](#DLM114834), and [64](#DLM114843).
 
-(4) There are no restrictions on the Guardians’ investment powers, other than as provided by sections 58, 59, and 64.
+(5) This section is subject to section [50](#DLM114817) (borrowing).
 
-(5) This section is subject to section 50 (borrowing).
+[1993 No 105](../1993/105-companies-act-1993.md#DLM319569) s [16(1)](../1993/105-companies-act-1993.md#DLM320117)
 
-1993 No 105 s 16(1)
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (2) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (3) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (4) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “power to invest the Fund” for the words “investment powers”.
+
+</details>
 
 <a id="DLM114817"></a>
 
@@ -749,11 +982,18 @@ The Minister may pay any money into the Fund that is additional to that required
 
 (1) The Guardians may not, except with the approval of the Minister of Finance,—
 
-- (a) borrow money (neither on behalf of the Guardians nor in respect of the Fund); nor
+- (a) borrow money ( in respect of the Fund); nor
 - (b) mortgage or charge any of the real or personal property of the Fund, whether present or future, as security; nor
-- (c) hold any financial instrument that places or may place a liability or a contingent liability on the Guardians, the Fund, or the Crown.
+- (c) hold any financial instrument that places or may place a liability or a contingent liability on the Fund, or the Crown.
 
-(2) The Minister’s approval may be given for any class of transactions in subsection (1)(a) to (c).
+(2) The Minister's approval may be given for any class of transactions in subsection [(1)(a) to (c)](#DLM114817).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “neither on behalf of the Guardians nor”.
+- Subsection (1)(c) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “the Guardians,”.
+
+</details>
 
 <a id="DLM114820"></a>
 
@@ -775,26 +1015,46 @@ The expenses of the Guardians must be met out of money appropriated by Parliamen
 
 #### 53 Role of board
 
-(1) All decisions relating to the business of the Guardians are to be made by or under the authority of a board called the Guardians of New Zealand Superannuation board (the **board**).
+<details><summary>Amendment history</summary>
 
-(2) The board has all the powers necessary for managing, and for directing or supervising the management of, the business of the Guardians.
+- Section 53 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM114825"></a>
 
 #### 54 Membership of board
 
-The board must consist of at least 5, but not more than 7, board members appointed by the Governor-General on the recommendation of the Minister.
+(1) The board must consist of at least 5, but not more than 7, board members appointed by the Governor-General on the recommendation of the Minister.
 
-### Members’ appointments
+(2) This section applies despite section [28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+### Members' appointments
 
 <a id="DLM114828"></a>
 
 #### 55 Criteria for appointments
 
-The Minister must only recommend a person for appointment as a board member who,—
+(1) The Minister must only recommend a person for appointment as a board member who,—
 
-- (a) in the Minister’s opinion, has substantial experience, training, and expertise in the management of financial investments; and
+- (a) in the Minister's opinion, has substantial experience, training, and expertise in the management of financial investments; and
 - (b) has been nominated by the nominating committee.
+
+(2) This section applies in addition to section [29](../2004/115-crown-entities-act-2004.md#DLM329955) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM114830"></a>
 
@@ -808,7 +1068,7 @@ The Minister must only recommend a person for appointment as a board member who,
 
 (4) The Minister must notify the nominating committee of persons who the Minister considers to have an interest in appointments to the board, and the nominating committee must consult with those persons or representatives of those persons.
 
-(5) Subsection (4) does not limit consultation or the calling for expressions of interest in appointments.
+(5) Subsection [(4)](#DLM114830) does not limit consultation or the calling for expressions of interest in appointments.
 
 (6) After receiving nominations for appointment from the nominating committee, the Minister must consult with representatives of other political parties in Parliament before recommending that the Governor-General appoints a person to the board.
 
@@ -816,7 +1076,7 @@ The Minister must only recommend a person for appointment as a board member who,
 
 #### 57 Further provisions applying to board
 
-Schedule 3 applies to the board and its members.
+Schedule [3](#DLM115023) applies to the board and its members.
 
 ### Investment of Fund
 
@@ -830,7 +1090,7 @@ Schedule 3 applies to the board and its members.
 
 - (a) best-practice portfolio management; and
 - (b) maximising return without undue risk to the Fund as a whole; and
-- (c) avoiding prejudice to New Zealand’s reputation as a responsible member of the world community.
+- (c) avoiding prejudice to New Zealand's reputation as a responsible member of the world community.
 
 <a id="DLM114834"></a>
 
@@ -838,21 +1098,27 @@ Schedule 3 applies to the board and its members.
 
 (1) The Guardians must use their best endeavours to ensure that the Fund does not control any other entity or hold a percentage of the voting rights in any other entity that would require it to seek control of that entity.
 
-(2) If a contravention of subsection (1) arises (through inadvertence or otherwise), the Guardians must take all reasonable steps to remedy the default as soon as practicable.
+(2) If a contravention of subsection [(1)](#DLM114834) arises (through inadvertence or otherwise), the Guardians must take all reasonable steps to remedy the default as soon as practicable.
 
 (3) For the purposes of this Act, an entity is controlled by the Fund if—
 
 - (a) the entity is a subsidiary of the Fund; or
-- (b) the Fund controls the entity within the meaning of any relevant approved financial reporting standard (within the meaning of section 2(1) of the Financial Reporting Act 1993); or
-- (c) the Fund can control directly or indirectly the composition of the board of the entity within the meaning of sections 7 and 8 of the Companies Act 1993 (which, for the purposes of this paragraph, are to be read with all necessary modifications).
+- (b) the Fund controls the entity within the meaning of any relevant approved financial reporting standard (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)); or
+- (c) the Fund can control directly or indirectly the composition of the board of the entity within the meaning of sections [7](../1993/105-companies-act-1993.md#DLM320102) and [8](../1993/105-companies-act-1993.md#DLM320104) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (which, for the purposes of this paragraph, are to be read with all necessary modifications).
 
-(4) This section does not prevent the board establishing a subsidiary of the Guardians.
+(4) This section does not prevent the board establishing a Crown entity subsidiary of the Guardians (within the meaning of section [8](../2004/115-crown-entities-act-2004.md#DLM329647) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “Crown entity subsidiary of the Guardians (within the meaning of section 8 of the Crown Entities Act 2004)” for the words “subsidiary of the Guardians”.
+
+</details>
 
 <a id="DLM114836"></a>
 
 #### 60 Establishment of investment policies, standards, and procedures
 
-(1) The Guardians must establish, and adhere to, investment policies, standards, and procedures for the Fund that are consistent with their duty to invest the Fund on a prudent, commercial basis, in accordance with section 58.
+(1) The Guardians must establish, and adhere to, investment policies, standards, and procedures for the Fund that are consistent with their duty to invest the Fund on a prudent, commercial basis, in accordance with section [58](#DLM114833).
 
 (2) The Guardians must review those investment policies, standards, and procedures for the Fund at least annually.
 
@@ -865,7 +1131,7 @@ A statement of investment policies, standards, and procedures must cover (but is
 - (a) the classes of investments in which the Fund is to be invested and the selection criteria for investments within those classes; and
 - (b) the determination of benchmarks or standards against which the performance of the Fund as a whole, and classes of investments and individual investments, will be assessed; and
 - (c) standards for reporting the investment performance of the Fund; and
-- (d) ethical investment, including policies, standards, or procedures for avoiding prejudice to New Zealand’s reputation as a responsible member of the world community; and
+- (d) ethical investment, including policies, standards, or procedures for avoiding prejudice to New Zealand's reputation as a responsible member of the world community; and
 - (e) the balance between risk and return in the overall Fund portfolio; and
 - (f) the fund management structure; and
 - (g) the use of options, futures, and other derivative financial instruments; and
@@ -882,9 +1148,15 @@ A statement of investment policies, standards, and procedures must cover (but is
 
 (2) Different persons may be appointed for different parts of the Fund.
 
-(3) The Guardians must state, in each instrument of appointment, the powers and rights of the person appointed (including, without limitation, the extent of that person’s power to delegate any of those powers and rights).
+(3) The Guardians must state, in each instrument of appointment, the powers and rights of the person appointed (including, without limitation, the extent of that person's power to delegate any of those powers and rights).
 
-(4) This section does not limit section 49.
+(4) This section does not limit section [49](#DLM114813) of this Act or section [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “of this Act or section 17 of the Crown Entities Act 2004”.
+
+</details>
 
 <a id="DLM114840"></a>
 
@@ -896,9 +1168,15 @@ A statement of investment policies, standards, and procedures must cover (but is
 
 (3) An appointment may be on any terms and conditions that the Guardians think fit.
 
-(4) The Guardians must specify, in each instrument of appointment, the powers and rights of the person or persons appointed (including, without limitation, the extent of that person’s powers to delegate any of those powers and rights).
+(4) The Guardians must specify, in each instrument of appointment, the powers and rights of the person or persons appointed (including, without limitation, the extent of that person's powers to delegate any of those powers and rights).
 
-(5) This section does not limit section 49.
+(5) This section does not limit section [49](#DLM114813) of this Act or section [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (5) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “of this Act or section 17 of the Crown Entities Act 2004”.
+
+</details>
 
 ### Ministerial directions
 
@@ -906,22 +1184,26 @@ A statement of investment policies, standards, and procedures must cover (but is
 
 #### 64 Ministerial directions
 
-(1) The Minister may, after consultation with the Guardians, give directions to the Guardians regarding the Government’s expectations as to the Fund’s performance, including the Government’s expectations as to risk and return.
+(1) The Minister may, after consultation with the Guardians, give directions to the Guardians regarding the Government's expectations as to the Fund's performance, including the Government's expectations as to risk and return.
 
-(2) The Minister must not give a direction that is inconsistent with the Guardians’ duty to invest the Fund on a prudent, commercial basis, in accordance with section 58.
+(2) The Minister must not give a direction that is inconsistent with the Guardians' duty to invest the Fund on a prudent, commercial basis, in accordance with section [58](#DLM114833).
 
-(3) Any direction must be given in writing, dated, and be signed by the Minister.
+(3) Despite section [104](../2004/115-crown-entities-act-2004.md#DLM330352) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) the Minister may not give a direction to the Guardians in respect of the Fund except in accordance with this section.
 
-(4) As soon as practicable after giving the direction, the Minister must—
+(4) *\[Repealed\]*
 
-- (a) present a copy of it to the House of Representatives; and
-- (b) publish a copy of it in the *Gazette*.
-
-(5) The Guardians must have regard to any direction given by the Minister under subsection (1).
+(5) *\[Repealed\]*
 
 (6) The Guardians must notify the Minister of how the entity proposes to have regard to any direction.
 
-(7) The Guardians’ annual report must include a statement of how the entity is having regard, or has had regard, during the year to any Ministerial directions given under this section.
+(7) The Guardians' annual report must include a statement of how the entity is having regard, or has had regard, during the year to any Ministerial directions given under this section.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsections (4) and (5) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 ### Accountability
 
@@ -929,11 +1211,17 @@ A statement of investment policies, standards, and procedures must cover (but is
 
 #### 65 Statement of intent
 
-The statement of intent of the Guardians prepared each financial year under Part V of the Public Finance Act 1989 must include (in addition to any other requirements)—
+The statement of intent of the Guardians prepared each financial year under Part [4](../2004/115-crown-entities-act-2004.md#DLM330504) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) must include (in addition to any other requirements)—
 
-- (a) a statement of the board’s expectations about the performance of the Fund over the next financial year, in sufficient detail to enable meaningful assessment against those expectations after the end of that financial year; and
+- (a) a statement of the board's expectations about the performance of the Fund over the next financial year, in sufficient detail to enable meaningful assessment against those expectations after the end of that financial year; and
 - (b) a statement of the key risks to the performance of the Fund over the coming year and the actions being taken by the board to manage those risks; and
 - (c) forecast financial statements of the Fund for the next financial year, including a statement of accounting policies.
+
+<details><summary>Amendment history</summary>
+
+- Section 65 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “Part 4 of the Crown Entities Act 2004” for the words “Part 5 of the Public Finance Act 1989”.
+
+</details>
 
 <a id="DLM114849"></a>
 
@@ -941,13 +1229,13 @@ The statement of intent of the Guardians prepared each financial year under Part
 
 (1) The Guardians must ensure that financial statements for the Fund are prepared for each financial year.
 
-(2) The annual financial statements must be prepared in accordance with generally accepted accounting practice (as defined in section 3 of the Financial Reporting Act 1993) as if the Fund were a reporting entity.
+(2) The annual financial statements must be prepared in accordance with generally accepted accounting practice (as defined in section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)) as if the Fund were a reporting entity.
 
 <a id="DLM114850"></a>
 
 #### 67 Auditor-General is auditor of Fund
 
-(1) The Fund is to be treated as if it were a public entity as defined in section 4 of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+(1) The Fund is to be treated as if it were a public entity as defined in section [4](10-public-audit-act-2001.md#DLM88548) of the [Public Audit Act 2001](10-public-audit-act-2001.md#DLM88540) and, in accordance with that Act, the Auditor-General is its auditor.
 
 (2) The Guardians must, not later than 90 days after the end of the financial year, forward the annual financial statements of the Fund to the Auditor-General.
 
@@ -957,15 +1245,22 @@ The statement of intent of the Guardians prepared each financial year under Part
 
 #### 68 Annual report
 
-The annual report of the Guardians prepared each financial year under Part V of the Public Finance Act 1989 must include (in addition to any other requirements, such as the entity’s own financial statements)—
+The annual report of the Guardians prepared each financial year under Part [4](../2004/115-crown-entities-act-2004.md#DLM330504) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) must include (in addition to any other requirements, such as the entity's own financial statements)—
 
-- (a) the financial statements of the Fund for that financial year prepared under section 66; and
-- (b) a statement of responsibility for the financial statements of the Fund, signed by the chairperson of the board and the chief executive of the Guardians (if any), and comprising the same statements that are required by section 42(2) of the Public Finance Act 1989 as if the Fund were a Crown entity; and
+- (a) the financial statements of the Fund for that financial year prepared under section [66](#DLM114849); and
+- (b) a statement of responsibility for the financial statements of the Fund, signed by the chairperson of the board and the chief executive of the Guardians (if any), and comprising the same statements that are required by section [155](../2004/115-crown-entities-act-2004.md#DLM330557) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) as if the Fund were a Crown entity; and
 - (c) the audit report on the financial statements; and
-- (d) an analysis and explanation of the performance of the Fund over that financial year, including a comparison with the Guardians’ expectations about the performance of the Fund that were set out in the statement of intent relating to that financial year; and
-- (e) a statement of the investment policies, standards, and procedures for the Fund established by the Guardians under section 60; and
+- (d) an analysis and explanation of the performance of the Fund over that financial year, including a comparison with the Guardians' expectations about the performance of the Fund that were set out in the statement of intent relating to that financial year; and
+- (e) a statement of the investment policies, standards, and procedures for the Fund established by the Guardians under section [60](#DLM114836); and
 - (f) a statement signed by the chairperson of the board and the chief executive of the Guardians (if any) certifying whether or not the investment policies, standards, and procedures for the Fund have been complied with throughout that financial year; and
 - (g) a schedule of the investment managers and custodians used by the Guardians during that financial year and the classes of investments for which each was responsible.
+
+<details><summary>Amendment history</summary>
+
+- Section 68 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “Part 4 of the Crown Entities Act 2004” for the words “Part 5 of the Public Finance Act 1989”.
+- Paragraph (b) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “section 155 of the Crown Entities Act 2004” for the words “section 42(2) of the Public Finance Act 1989”.
+
+</details>
 
 <a id="DLM114854"></a>
 
@@ -973,13 +1268,19 @@ The annual report of the Guardians prepared each financial year under Part V of 
 
 (1) The Guardians must report to the Minister on the Fund at those intervals that the Minister may require.
 
-(2) The Guardians’ report must include any information that the Minister may require.
+(2) The Guardians' report must include any information that the Minister may require.
 
 <a id="DLM114855"></a>
 
 #### 70 Auditor-General to be auditor of Guardians
 
-The Guardians are a public entity as defined in section 4 of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is the auditor of the Guardians and any subsidiary of the Guardians.
+<details><summary>Amendment history</summary>
+
+- Section 70 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 ### Performance reviews
 
@@ -1022,14 +1323,14 @@ The Guardians are a public entity as defined in section 4 of the Public Audit Ac
 
 (1) A leader of a political party represented in Parliament may notify the Minister, in writing,—
 
-- (a) of the party’s agreement to either Part 1 or Part 2 (or both); or
-- (b) of the withdrawal of that party’s agreement to either Part 1 or Part 2 (or both).
+- (a) of the party's agreement to either Part [1](#DLM113985) or Part [2](#DLM114280) (or both); or
+- (b) of the withdrawal of that party's agreement to either Part [1](#DLM113985) or Part [2](#DLM114280) (or both).
 
-(2) The Minister must, as soon as practicable after receiving a notification, make a recommendation to the Governor-General for an Order in Council to add or omit the name of the party to or from the relevant part or parts of Schedule 4, as the case may be.
+(2) The Minister must, as soon as practicable after receiving a notification, make a recommendation to the Governor-General for an Order in Council to add or omit the name of the party to or from the relevant part or parts of Schedule [4](#DLM115453), as the case may be.
 
-(3) The Minister must also make a recommendation to the Governor-General for an Order in Council to omit the name of a political party from Schedule 4 if the party is no longer represented in Parliament.
+(3) The Minister must also make a recommendation to the Governor-General for an Order in Council to omit the name of a political party from Schedule [4](#DLM115453) if the party is no longer represented in Parliament.
 
-(4) The Governor-General may, by Order in Council made on the recommendation of the Minister under subsection (2) or subsection (3), add names to, and omit names from, Schedule 4 in accordance with this section.
+(4) The Governor-General may, by Order in Council made on the recommendation of the Minister under subsection [(2)](#DLM114861) or subsection [(3)](#DLM114861), add names to, and omit names from, Schedule [4](#DLM115453) in accordance with this section.
 
 <a id="DLM114862"></a>
 
@@ -1039,8 +1340,8 @@ The Guardians are a public entity as defined in section 4 of the Public Audit Ac
 
 (2) That statement must include (without limitation)—
 
-- (a) whether consultation has taken place with the parties that are in agreement with the Part proposed to be amended (as listed in Schedule 4):
-- (b) whether consultation has taken place with the Guardians (to the extent that the amendment relates to Part 2):
+- (a) whether consultation has taken place with the parties that are in agreement with the Part proposed to be amended (as listed in Schedule [4](#DLM115453)):
+- (b) whether consultation has taken place with the Guardians (to the extent that the amendment relates to Part [2](#DLM114280)):
 - (c) the results of the consultation.
 
 (3) If the House of Representatives resolves that the balance in the Fund should be allocated to individual retirement accounts for all eligible contributors, the Guardians must report to the Minister and the Minister of Social Services and Employment, within 12 months of the date of the resolution, on the best means of allocating that balance to residents aged 18 or more having regard to the income tax paid by those individuals since 1 July 2001.
@@ -1049,15 +1350,27 @@ The Guardians are a public entity as defined in section 4 of the Public Audit Ac
 
 <a id="DLM114864"></a>
 
-#### 74 Amendment to Ombudsmen Act 1975
+#### 74 Amendment to [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
 
-The Ombudsmen Act 1975 is amended by inserting in Part II of the First Schedule, in its appropriate alphabetical order, the item “The Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation.”
+<details><summary>Amendment history</summary>
+
+- Sections 74 and 75 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM114866"></a>
 
-#### 75 Amendments to Public Finance Act 1989
+#### 75 Amendments to [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
 
-The Public Finance Act 1989 is amended by inserting in the Fourth, Fifth, and Sixth Schedules, in its appropriate alphabetical order, the item “The Guardians of New Zealand Superannuation.”
+<details><summary>Amendment history</summary>
+
+- Sections 74 and 75 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 ### Taxation
 
@@ -1065,17 +1378,26 @@ The Public Finance Act 1989 is amended by inserting in the Fourth, Fifth, and Si
 
 #### 76 Taxation of Fund and Guardians
 
-(1) The Fund is subject to income tax on any income derived from the Fund’s investments, and that income is to be treated as gross income of the Fund under the Income Tax Act 1994.
+(1) The Fund is subject to income tax on any income derived from the Fund's investments, and that income is to be treated as income of the Fund under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
-(2) The Fund may claim allowable deductions under section BD 2 of the Income Tax Act 1994.
+(2) The Fund may claim deductions under section [BD 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
 (3) The Fund is treated as if it were a body corporate for tax purposes.
 
-(4) The Fund is not required to establish and maintain an imputation credit account under section ME 1 of the Income Tax Act 1994.
+(4) The Fund is not required to establish and maintain an imputation credit account under section [ME 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
-(5) The Guardians are a public authority for the purposes of the Inland Revenue Acts.
+(5) *\[Repealed\]*
 
-(6) In subsection (5), **Inland Revenue Acts** has the same meaning as in section 3(1) of the Tax Administration Act 1994.
+(6) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “income of the Fund under the Income Tax Act 2004” for the words “gross income of the Fund under the Income Tax Act 1994”.
+- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “deductions under section BD 2 of the Income Tax Act 2004” for the words “allowable deductions under section BD 2 of the Income Tax Act 1994”.
+- Subsection (4) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Subsections (5) and (6) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 ### Consequential amendments and revocation
 
@@ -1083,7 +1405,7 @@ The Public Finance Act 1989 is amended by inserting in the Fourth, Fifth, and Si
 
 #### 77 Consequential amendments to other Acts
 
-The Acts specified in Schedule 5 are consequentially amended in the manner set out in that schedule.
+The Acts specified in Schedule [5](#DLM115462) are consequentially amended in the manner set out in that schedule.
 
 <a id="DLM114876"></a>
 
@@ -1097,9 +1419,190 @@ The Social Security (Disability Services) Regulations 1993 (SR 1993/250) are con
 
 #### 79 Transitional provision for existing New Zealand superannuation entitlements
 
-Every person who, immediately before the commencement of this section, was entitled to receive New Zealand superannuation entitlements under the Social Security Act 1964 or the Social Welfare (Transitional Provisions) Act 1990 or the Social Security (Disability Services) Regulations 1993 is entitled to receive the corresponding New Zealand superannuation entitlements under Part 1.
+Every person who, immediately before the commencement of this section, was entitled to receive New Zealand superannuation entitlements under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or the Social Security (Disability Services) Regulations 1993 is entitled to receive the corresponding New Zealand superannuation entitlements under Part [1](#DLM113985).
 
-1990 No 26 s 7
+[1990 No 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) s [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<a id="DLM114879"></a>
+
+## Part 4 Retirement Commissioner
+
+<details><summary>Amendment history</summary>
+
+- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section [7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
+
+<a id="DLM114881"></a>
+
+#### 80 Purpose of this Part
+
+The purpose of this Part is to continue the office of the Retirement Commissioner and to set out the Commissioner's functions, powers, and duties.
+
+<details><summary>Amendment history</summary>
+
+- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section [7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
+
+<a id="DLM114883"></a>
+
+#### 81 Interpretation of this Part and Schedule [6](#DLM115485)
+
+In this Part and in Schedule [6](#DLM115485), the terms **Commissioner**, **Government**, and **Minister** have the meanings set out in section [5A](#DLM113976).
+
+<details><summary>Amendment history</summary>
+
+- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section [7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
+
+### Provisions relating to constitution and appointment of Retirement Commissioner
+
+<a id="DLM114886"></a>
+
+#### 82 Retirement Commissioner
+
+(1) There continues to be a Commissioner called the Retirement Commissioner.
+
+(2) The Commissioner continues to be a corporation sole.
+
+(3) The Commissioner is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+(4) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Commissioner except to the extent that this Act expressly applies otherwise.
+
+(5) The Commissioner is the board for the purposes of section [10](../2004/115-crown-entities-act-2004.md#DLM329649) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section [7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
+
+### Functions, powers, and duties of Commissioner
+
+<a id="DLM114889"></a>
+
+#### 83 Functions
+
+The functions of the Commissioner are as follows:
+
+- (a) to develop and promote methods of improving the effectiveness of the retirement income policies from time to time implemented by the Government of New Zealand, including the promotion of education about retirement income issues and the publication of information about those issues:
+- (b) to monitor the effects of retirement income policies that are being implemented in New Zealand:
+- (c) to review the retirement income policies being implemented by the Government and to report to the Minister by 31 December 2007 and at 3-yearly intervals thereafter, in accordance with section [84](#DLM114891):
+- (d) to advise on retirement income issues, when requested to do so by the Minister:
+- (e) to monitor the effectiveness of persons (whether referred to as ombudsmen or by any other term) who have been appointed (other than under statutory authority) to consider complaints and disputes about savings and investments; and to consider any issues addressed to the Commissioner by any such person and, if appropriate, to make recommendations to any person:
+- (f) to collect and publish information for the purpose of enabling the fulfilment of any of the functions referred to in this section:
+- (g) to perform such other functions as are conferred on the Commissioner by this Act or any other enactment.
+
+1993 No 148 s 6
+
+<details><summary>Amendment history</summary>
+
+- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section [7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
+
+<a id="DLM114891"></a>
+
+#### 84 Periodic reviews
+
+(1) For each review to be conducted under section [83(c)](#DLM114889), the Minister must, not later than 12 months before the date on which the review is required to be completed, specify, by notice in writing addressed to the Commissioner,—
+
+- (a) the aspects of retirement income policies being implemented by the Government of New Zealand that the review is required to address; and
+- (b) the topics to be discussed in the Commissioner's report.
+
+(2) Before giving a notice under subsection [(1)](#DLM114891) the Minister must consult with the Commissioner about the matters to be included in it.
+
+(3) The Minister must, as soon as practicable after giving a notice under subsection [(1)](#DLM114891), present a copy of that notice to the House of Representatives.
+
+(4) Each review conducted under section [83(c)](#DLM114889) must address the aspects of retirement income policy required to be addressed by the notice relating to that review and the report must discuss the topics required to be discussed by that notice.
+
+(5) The Minister must, as soon as practicable after receiving a report under section [83(c)](#DLM114889), present a copy of the report to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section [7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
+
+<a id="DLM114893"></a>
+
+#### 85 Discretion in relation to performance and exercise of functions and powers
+
+(1) Subject to the provisions of this Part and of any other enactment, the Commissioner has complete discretion in the performance or exercise, and the manner of the performance or exercise, of any function or power of the Commissioner.
+
+(2) Without limiting subsection [(1)](#DLM114893), the Commissioner may at any time, if he or she considers it appropriate,—
+
+- (a) comment publicly on any matter relating to his or her functions; or
+- (b) deliver to the Minister a report in writing on any retirement income issues that he or she considers the Minister should be advised of.
+
+(3) The Minister must, as soon as practicable after receiving a report under subsection [(2)(b)](#DLM114893), present a copy of that report to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section [7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
+
+<a id="DLM114895"></a>
+
+#### 86 Provisions applying to Commissioner
+
+The provisions in Schedule [6](#DLM115485) apply to the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section [7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
+
+### Transitional and miscellaneous provisions
+
+<a id="DLM114898"></a>
+
+#### 87 Continuation of office, appointment of Commissioner, and employment of employees
+
+(1) The office continued by section [82](#DLM114886) is the office of Retirement Commissioner established by section 5 of the Retirement Income Act 1993, and, accordingly, every reference to the Retirement Commissioner in an enactment or document made before the commencement of this Part is a reference to the Retirement Commissioner continued by section [82](#DLM114886).
+
+(2) On the commencement of this Part, the person who, immediately before that commencement, held office as Retirement Commissioner under the Retirement Income Act 1993 is to be taken to have been appointed as Commissioner under section [28](../2004/115-crown-entities-act-2004.md#DLM329954) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)—
+
+- (a) for a term that expires on 16 January 2010; and
+- (b) subject to the determination under the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636) that applied to the person immediately before that commencement.
+
+(3) This Part does not affect the employment of any person who, immediately before the commencement of this Part, was an employee of the Retirement Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section [7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
+
+<a id="DLM115000"></a>
+
+#### 88 Application of this Part to matters commenced under Retirement Income Act 1993 or [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364)
+
+(1) The Commissioner may continue or complete any act, matter, or thing commenced by the Commissioner under the Retirement Income Act 1993 or the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) but not completed on the commencement of this Part.
+
+(2) The provisions of this Part apply with all necessary modifications to the continuation or completion of any act, matter, or thing referred to in subsection [(1)](#DLM115000).
+
+<details><summary>Amendment history</summary>
+
+- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section [7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
+
+<a id="DLM115002"></a>
+
+#### 89 References to New Zealand Superannuation Act 2001
+
+Unless the context otherwise requires, any reference to the New Zealand Superannuation Act 2001 in any enactment, rule, order, agreement, deed, or document of any other kind in force on the commencement of this section must be read as a reference to the New Zealand Superannuation and Retirement Income Act 2001.
+
+<details><summary>Amendment history</summary>
+
+- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section [7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
 
 <a id="DLM115004"></a>
 
@@ -1109,16 +1612,38 @@ ss 12, 19, 20, 26, 32
 
 The following rates are before deduction of tax:
 
-|  |  | $ |
-| --- | --- | --- |
-| 1 | - (a) to an unmarried person who has been granted a living alone payment under section 13 | 282.78 a week |
-| - (b) to an unmarried person who has not been granted a living alone payment under section 13 | 260.12 a week |  |
-| - (c) to a married person | 214.38 a week |  |
-| 2 | Alternative rate for a married person whose spouse is not entitled to receive New Zealand superannuation or a veteran’s pension— |  |
-| - (a) to a married person who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | 428.76 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b) of this clause, whichever is the greater |  |
-| - (b) to any other married person | 407.34 a week, subject to Income Test 3 |  |
-| 3 | Hospital rate payable under section 19 to a married person with no dependent children, or an unmarried person, who receives New Zealand superannuation | An amount that, after income tax is deducted under tax code M (as stated in section NC 8 of the Income Tax Act 1994) is equal to $28.30 a week |
-| 4 | Rate of special disability allowance under section 20 | 28.30 a week |
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  |  |  | $ |
+| 1 | (a) | to a single person who has been granted a living alone payment under section [13](#DLM114201) | $336.65 a week |
+|  | (b) | to a single person who has not been granted a living alone payment under section [13](#DLM114201) | $309.66 a week |
+|  | (c) | to a person who is married or in a civil union or in a de facto relationship | $255.70 a week |
+| 2 | Alternative rate for a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran's pension |  |  |
+|  | (a) | to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran's pension at the alternative rate before 1 October 1991 | $511.40 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b) of this clause, whichever is the greater |
+|  | (b) | to any other person who is married or in a civil union or in a de facto relationship | $486.56 a week, subject to Income Test 3 |
+| 3 | Hospital rate payable under section [19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation |  | An amount that, after income tax is deducted under tax code M (as stated in section [NC 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) is equal to $32.69 a week |
+| 4 | Rate of special disability allowance under section [20](#DLM114246) |  | $32.69 a week |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: clauses 1(a), 1(b), 1(c), 2(a), 2(b), 3, and 4 were amended, as from 1 April 2002, by clause 6 Social Security (Rates of Benefits and Allowances) Order 2002 (SR 2002/53) by substituting “288.31”, “264.90”, “218.50”, “437.00”, “415.28”, and “28.30” for “282781”, “260.12”, “214.38”, “428.76”, “407.34”, and “28.30”, respectively.
+- Schedule 1: clauses 1(a), 1(b), 1(c), 2(a), 2(b), 3, and 4 were amended, as from 1 April 2003, by 6 Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44) by substituting “296.49”, “272.58”, “224.76”, “449.52”, “427.34”, “29.60”, and “29.60” for “288.31”, “264.90”, “218.50”, “437.00”, “415.28”, “28.82”, and “28.82”, respectively.
+- Schedule 1: clauses 1(a), 1(b), 1(c), 2(a), 2(b), 3, and 4 were amended, as from 1 April 2004, by clause 6 Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52) by substituting “301.33”, “277.13”, “228.52”, “457.04”, “434.60”, “30.06”, and “30.06” for “296.49”, “272.58”, “224.76”, “449.52”, “427.34”, “29.60”, and “29.60”, respectively.
+- Schedule 1: clause 3 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Schedule 1: clauses 1(a), 1(b), 1(c), 2(a), 2(b), 3, and 4 were amended, as from 1 April 2005, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42) by substituting “309.73”, “285.02”, “235.16”, “470.32”, “447.00”, “30.87”, and “30.87” for “301.33”, “277.13”, “228.52”, “457.04”, “434.60”, “30.06”, and “30.06”, respectively.
+- Schedule 1: clause 1(a) and (b) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “a single” for “an unmarried”.
+- Schedule 1: clause 1(c) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “person who is married or in a civil union” for “married person”.
+- Schedule 1: clause 2 was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “person who is married or in a civil union and” for “married person” in the first place it appears.
+- Schedule 1: clause 2 was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or partner” after “spouse” in the first place it appears.
+- Schedule 1: clause 2(a) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “person who is married or in a civil union and” for “married person”.
+- Schedule 1: clause 2(b) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “person who is married or in a civil union” for “married person”.
+- Schedule 1: clause 3 was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “person who is married or in a civil union and who has no dependent children, or a single” for “married person with no dependent children, or an unmarried”.
+- Schedule 1: clauses 1(a), (1)(b), (1)(c), 2(a), 2(b), 3, and 4 were amended, as from 1 April 2006, by clause 5 Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44) by substituting “320.13”, “294.37”, “243.06”, “486.12”, “462.22”, “31.85”, and “31.85” for “309.73”, “285.02”, “235.16”, “470.32”, “447.00”, “30.87”, and “30.87”, respectively.
+- Schedule 1: clauses 1(a), (1)(b), (1)(c), 2(a), 2(b), 3, and 4 were amended, as from 1 April 2007, by clause [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60) by substituting “331.40”, “304.74”, “251.63”, “503.26”, “478.72”, “32.69”, and “32.69” for “320.13”, “294.37”, “243.06”, “486.12”, “462.22”, “31.85”, and “31.85”, respectively.
+- Schedule 1: clauses 1(a), (1)(b), (1)(c), 2(a), and 2(b) were amended, as from 1 April 2007, by clause [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) and [6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60) by substituting “336.65”, “309.66”, “255.70”, “511.40”, and “486.56” for “331.40”, “304.74”, “251.63”, “503.26”, and “478.72”, respectively.
+- Schedule 1: clauses (1)(c), 2, and 3 were amended, as from 1 April 2007, by section [4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or in a de facto relationship” after “union” wherever it appears.
+
+</details>
 
 <a id="DLM115022"></a>
 
@@ -1172,9 +1697,9 @@ Wallis and Futuna
 
 <a id="DLM115023"></a>
 
-## Schedule 3 Further provisions relating to board of Guardians of New Zealand Superannuation
+## Schedule 3 Further provisions relating to Board of Guardians of New Zealand Superannuation
 
-s 57
+s [57](#DLM114831)
 
 <a id="DLM115024"></a>
 
@@ -1186,415 +1711,548 @@ This schedule applies to the board and its members.
 
 #### 2 Interpretation
 
-In this schedule, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**board** means the board of the Guardians
+- Clause 2 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-**entity** means the Crown entity known as the Guardians of New Zealand Superannuation
+</details>
 
-**member** means a member of the board
-
-**quorum** means a majority of board members as provided for in clause 33
-
-**transaction** means a matter stated in clause 19(2).
+*\[Repealed\]*
 
 <a id="DLM115027"></a>
 
 #### 3 Method of appointment
 
-(1) The Governor-General appoints a member by sending written notice to the member and a copy to the entity.
+(1) The Governor-General appoints a member, despite section [28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(2) Promptly after sending the notice, the Minister must publish a copy in the *Gazette*.
+(2) Section [28(2)](../2004/115-crown-entities-act-2004.md#DLM329954) and [(3)](../2004/115-crown-entities-act-2004.md#DLM329954) of that Act apply.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM115029"></a>
 
 #### 4 When appointment takes effect
 
-Every member takes office from the date stated in the notice of appointment.
+<details><summary>Amendment history</summary>
+
+- Clause 4 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115031"></a>
 
 #### 5 Position where concurrent office
 
-A person appointed as a member may hold that office concurrently with any other office.
+<details><summary>Amendment history</summary>
 
-### Term of office
+- Clause 5 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM115033"></a>
+
+###### Term of office
 
 <a id="DLM115034"></a>
 
 #### 6 Term of office
 
-Except as otherwise provided in this Act, a member—
+A member holds office for 5 years or any shorter period stated in the notice of appointment, despite section [32(1)](../2004/115-crown-entities-act-2004.md#DLM329959) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-- (a) holds office for a term not exceeding 5 years; and
-- (b) may be reappointed; and
-- (c) continues in office after the expiry of his or her term of office (unless the member resigns or is removed from office) until—
-  - (i) the member is reappointed; or
-  - (ii) the member’s successor is appointed; or
-  - (iii) the member is informed in writing by the Minister that the member is not to be reappointed.
+<details><summary>Amendment history</summary>
 
-### Duties of board members
+- Clause 6 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+<a id="DLM115036"></a>
+
+###### Duties of board members
+
+<details><summary>Amendment history</summary>
+
+- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM115038"></a>
 
 #### 7 Duties of members
 
-(1) A member, when exercising powers or performing duties as a member, must act—
+<details><summary>Amendment history</summary>
 
-- (a) in good faith; and
-- (b) with reasonable care, diligence, and skill; and
-- (c) with honesty and integrity.
+- Clauses 7 to 9 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) The board—
+</details>
 
-- (a) must ensure that the entity, and any subsidiary of the entity, acts in a manner consistent with the functions and powers of the entity, and with the entity’s statement of intent and purchase agreement, and any directions given under section 64; and
-- (b) must ensure that the activities of the entity, and those of its subsidiaries, are conducted efficiently and effectively; and
-- (c) must have regard to the interests of creditors of the entity, and endeavour to ensure that the entity operates in a financially responsible manner.
+*\[Repealed\]*
 
-### Liability of members
+<a id="DLM115040"></a>
+
+###### Liability of members
+
+<details><summary>Amendment history</summary>
+
+- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM115042"></a>
 
 #### 8 Liability of members and committee members
 
-(1) A member is not personally liable, in any action taken against him or her by the entity, for any liability of the entity, or for any act done or omitted to be done by the entity or the board or by any person acting under a delegation of the entity’s functions and powers, provided the member acted in good faith in pursuance or intended pursuance of the functions or powers of the entity.
+<details><summary>Amendment history</summary>
 
-(2) Every member is indemnified by the entity—
+- Clauses 7 to 9 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-- (a) for costs and damages for any civil liability arising from any action brought by a third party, provided the member was acting in good faith and in pursuance or intended pursuance of the functions or powers of the entity; and
-- (b) for costs arising from any successfully defended criminal action relating to actions or omissions in his or her capacity as a member.
+</details>
 
-(3) The Crown must meet any costs and damages arising from this indemnity out of money appropriated by Parliament.
+*\[Repealed\]*
 
-(4) References in this clause to members include references to members of any committee of the board and employees.
+<a id="DLM115044"></a>
 
-### Resignation and removal of members
+###### Resignation and removal of members
+
+<details><summary>Amendment history</summary>
+
+- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM115046"></a>
 
 #### 9 Resignation
 
-(1) A member may resign from office by sending a written notice to the Minister and a copy to the entity.
+<details><summary>Amendment history</summary>
 
-(2) Unless the Minister earlier removes the member from office, the notice takes effect on the later of—
+- Clauses 7 to 9 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-- (a) the day the Minister receives it; or
-- (b) the day the member states in it for the purpose.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115048"></a>
 
 #### 10 Removal from office
 
-(1) The Governor-General may, on the advice of the Minister, remove a member from office for a reason that in the Minister’s opinion justifies the removal.
+(1) The Governor-General may, on the advice of the Minister, remove a member from office for a reason that in the Minister's opinion justifies the removal.
 
-(2) Those reasons include (without limitation) any reason relating to the member’s performance of, or ability to perform, his or her duties or responsibilities as a member, the board’s performance of its collective duties, or misconduct by the member.
+(2) Subclause [(1)](#DLM115048) applies despite section [37](../2004/115-crown-entities-act-2004.md#DLM329964) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
 (3) The Governor-General removes a member by sending written notice to the member and a copy to the entity.
 
-(4) The written notice must state the reason for the removal.
+(4) *\[Repealed\]*
 
-(5) The removal takes effect on the later of—
+(5) *\[Repealed\]*
 
-- (a) the day the member receives the notice; or
-- (b) the day the Governor-General states in it for the purpose.
+(6) *\[Repealed\]*
 
-(6) A member is not entitled to any compensation or other payment relating to his or her removal from office.
+<details><summary>Amendment history</summary>
 
-### Vacancies in the entity’s membership
+- Subclause (2) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subclauses (4) to (6) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+<a id="DLM115051"></a>
+
+###### Vacancies in the entity's membership
 
 <a id="DLM115052"></a>
 
 #### 11 Effect of vacancy in membership
 
-The functions and powers of the entity are not affected by any vacancy in the board’s membership.
+<details><summary>Amendment history</summary>
 
-### Remuneration
+- Clauses 11 to 22 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM115054"></a>
+
+###### Remuneration
 
 <a id="DLM115055"></a>
 
 #### 12 Remuneration
 
-The Minister must approve payments to, or for, the members of the board, being remuneration for services as members of the board or reimbursement of expenses incurred by board members in carrying on the affairs of the board.
+<details><summary>Amendment history</summary>
 
-### Chairperson and deputy chairperson
+- Clauses 11 to 22 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM115057"></a>
+
+###### Chairperson and deputy chairperson
 
 <a id="DLM115058"></a>
 
 #### 13 Appointment
 
-(1) The Governor-General, on the recommendation of the Minister, may appoint 1 of the members as the chairperson and another member as the deputy chairperson.
+<details><summary>Amendment history</summary>
 
-(2) However, no person may, at the same time, hold the office of both chairperson and deputy chairperson.
+- Clauses 11 to 22 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) The Governor-General appoints a chairperson or deputy chairperson by sending written notice to the member and a copy to the entity.
+</details>
 
-(4) The person takes office as chairperson or deputy chairperson from the date stated in the notice of appointment.
+*\[Repealed\]*
 
 <a id="DLM115060"></a>
 
 #### 14 Term of office
 
-Every person appointed as chairperson or deputy chairperson holds that office until the person—
+<details><summary>Amendment history</summary>
 
-- (a) resigns from that office; or
-- (b) is removed from it by the Minister; or
-- (c) ceases to be a member.
+- Clauses 11 to 22 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115062"></a>
 
 #### 15 Resignation
 
-(1) A chairperson or deputy chairperson may resign from that office by sending written notice to the Minister and a copy to the entity stating the date on which the resignation takes effect.
+<details><summary>Amendment history</summary>
 
-(2) A chairperson or deputy chairperson who resigns from that office continues to be a member of the board unless he or she also resigns from that office under clause 9.
+- Clauses 11 to 22 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115064"></a>
 
-#### 16 Exercise of chairperson’s functions, duties, and powers during vacancy, etc
+#### 16 Exercise of chairperson's functions, duties, and powers during vacancy, etc
 
-During a vacancy in the office of chairperson, or while the chairperson is for any reason unable to perform the functions, duties, and powers of the chairperson, the deputy chairperson has and may exercise all of the functions, duties, and powers of the chairperson.
+<details><summary>Amendment history</summary>
 
-### Acts not to be called into question
+- Clauses 11 to 22 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM115066"></a>
+
+###### Acts not to be called into question
 
 <a id="DLM115067"></a>
 
 #### 17 Acts not to be called into question
 
-No one may question the following in any proceedings on the grounds that the occasion for the appointment had not arisen or had ceased:
+<details><summary>Amendment history</summary>
 
-- (a) an appointment of a member to act as chairperson or deputy chairperson:
-- (b) an act done by that member while acting as chairperson or deputy chairperson:
-- (c) an act done by the board while any member is acting as chairperson or deputy chairperson:
-- (d) an act done by the board or any member while the member continues to hold office under clause 6(c).
+- Clauses 11 to 22 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115069"></a>
 
-#### 18 Validity of members’ acts
+#### 18 Validity of members' acts
 
-The acts of a person as a member are valid even though—
+<details><summary>Amendment history</summary>
 
-- (a) the person’s appointment was defective; or
-- (b) the person was not qualified for appointment.
+- Clauses 11 to 22 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-### Disclosure of interest
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM115071"></a>
+
+###### Disclosure of interest
 
 <a id="DLM115072"></a>
 
 #### 19 Obligation to disclose interest
 
-(1) A member who (except as a member) is interested, directly or indirectly, in any of the matters listed in subclause (2) must, as soon as practicable after the member knows about the relevant facts, disclose the nature of the interest in accordance with clause 21.
+<details><summary>Amendment history</summary>
 
-(2) The matters are—
+- Clauses 11 to 22 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-- (a) the entity’s performance of its functions or exercise of a power:
-- (b) an arrangement, agreement, or contract, made or entered into, or proposed to be made or entered into, by the entity.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115074"></a>
 
 #### 20 Meaning of interested
 
-A member is **interested** in a transaction to which the board is a party if, and only if, the member—
+<details><summary>Amendment history</summary>
 
-- (a) is a party to, or will or may derive a material financial benefit from, the transaction; or
-- (b) has a material financial interest in another party to the transaction; or
-- (c) is a director, officer, member, or trustee of another party to, or person who will or may derive a material financial benefit from, the transaction; or
-- (d) is the parent, child, or spouse of another party to, or person who will or may derive a material financial benefit from, the transaction; or
-- (e) is otherwise directly or indirectly materially interested in the transaction.
+- Clauses 11 to 22 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115076"></a>
 
 #### 21 Disclosure of interest
 
-(1) A member must, immediately after becoming aware of the fact that he or she is interested in a transaction or proposed transaction with the entity, cause to be entered in the interests register, and disclose to the board,—
+<details><summary>Amendment history</summary>
 
-- (a) the nature and monetary value of the member’s interest, if the monetary value is able to be quantified; or
-- (b) the nature and extent of the member’s interest, if the monetary value cannot be quantified.
+- Clauses 11 to 22 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) A general notice entered in the interests register or disclosed to the board to the effect that a member is a shareholder, director, officer, member, or trustee, of another named company or other person and is to be regarded as interested in any transaction that may, after the date of the entry or disclosure, be entered into with that company or person is a sufficient disclosure of interest for that transaction.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115078"></a>
 
 #### 22 Consequences of disclosure
 
-A member who discloses his or her interest under clause 21—
+<details><summary>Amendment history</summary>
 
-- (a) must not take part in any deliberation or decision of the board concerning the matter; and
-- (b) is to be disregarded for the purpose of forming a quorum for a meeting of the board during which a deliberation or decision relating to the matter occurs or is made.
+- Clauses 11 to 22 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115080"></a>
 
 #### 23 Matters to be delegated to committee
 
-The board must delegate a deliberation or decision to a committee if the effect of clause 22 is that there is not a quorum of members able to take part in the deliberation or decision, or to form a quorum.
+The board must delegate a deliberation or decision to a committee if the effect of section [66](../2004/115-crown-entities-act-2004.md#DLM330300) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) is that there is not a quorum of members able to take part in the deliberation or decision, or to form a quorum.
+
+<details><summary>Amendment history</summary>
+
+- Clause 23 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “section 66 of the Crown Entities Act 2004” for the expression “clause 22”.
+
+</details>
 
 <a id="DLM115082"></a>
 
 #### 24 Members of committee to which matters delegated
 
-A committee to which a deliberation or decision is delegated under clause 23 must consist of a majority of persons—
+(1) A committee to which a deliberation or decision is delegated under clause [23](#DLM115080) must consist of a majority of persons—
 
 - (a) who are not interested in the transaction; and
 - (b) in the case of members of the committee who are not members of the board, who are appointed by the board with the agreement of the Minister.
+
+(2) This clause is an exception to clause [14](../2004/115-crown-entities-act-2004.md#DLM331147) of Schedule 5 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Subclause (2) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM115084"></a>
 
 #### 25 Effect of non-compliance
 
-The validity of a transaction entered into by the entity is not affected by the fact that a member fails to comply with the disclosure requirements in clauses 19 to 24.
+<details><summary>Amendment history</summary>
 
-### Use of information
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM115086"></a>
+
+###### Use of information
 
 <a id="DLM115087"></a>
 
-#### 26 Restrictions on disclosure or use of entity’s information
+#### 26 Restrictions on disclosure or use of entity's information
 
-(1) A member must not disclose to any person, or make use of, or act on, any information that is only available to the member in that capacity.
+<details><summary>Amendment history</summary>
 
-(2) Subclause (1) does not prevent a member—
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-- (a) being required or authorised by this Act or any other Act to disclose, use, or act on, the information; or
-- (b) disclosing, using, or acting on the information for the purposes of the entity or the requirements of the law; or
-- (c) disclosing the information to the Minister.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115089"></a>
 
 #### 27 When member may rely on certain information and advice
 
-(1) A member, when exercising powers or performing duties as a member, may rely on reports, statements, financial data, and other information prepared or supplied, and on professional or expert advice given, by any of the persons listed in subclause (2).
+<details><summary>Amendment history</summary>
 
-(2) The persons are—
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-- (a) any person who the member believes on reasonable grounds is reliable and competent in relation to the matters concerned; or
-- (b) any other member or committee on which the member did not serve concerning matters within the member’s or committee’s designated authority; or
-- (c) the Minister.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115091"></a>
 
-#### 28 When clause 27 applies
+#### 28 When clause [27](#DLM115089) applies
 
-Clause 27 applies to a member only if the member—
+<details><summary>Amendment history</summary>
 
-- (a) acts in good faith; and
-- (b) makes proper inquiry if the need for inquiry is indicated by the circumstances; and
-- (c) has no knowledge that the reliance is unwarranted.
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-### Procedure of board: general
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM115093"></a>
+
+###### Procedure of board: general
 
 <a id="DLM115094"></a>
 
 #### 29 Procedure generally
 
-Except as otherwise provided in this Act, the board may regulate its own procedure.
+<details><summary>Amendment history</summary>
 
-### Procedure of board: meetings
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM115096"></a>
+
+###### Procedure of board: meetings
 
 <a id="DLM115097"></a>
 
 #### 30 Ordinary meetings
 
-The board must appoint the times and places for all its ordinary meetings.
+<details><summary>Amendment history</summary>
+
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115099"></a>
 
 #### 31 Special meetings
 
-(1) The chairperson, or any 2 members, may at any time call a special meeting of the board by giving each member for the time being in New Zealand a written notice stating—
+<details><summary>Amendment history</summary>
 
-- (a) the time and place of the meeting; and
-- (b) the business to be transacted at it.
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) The members must be given—
+</details>
 
-- (a) at least 7 days’ notice of the meeting; or
-- (b) if they are satisfied that the business to be transacted is urgent, any shorter period of notice that all members entitled to be notified agree.
-
-(3) The notice must be either given to a member or sent to the member’s last known address in New Zealand.
-
-(4) Only the business stated in the notice may be transacted at that meeting.
+*\[Repealed\]*
 
 <a id="DLM115401"></a>
 
 #### 32 Methods of holding meetings
 
-A meeting of the board may be held either—
+<details><summary>Amendment history</summary>
 
-- (a) by a number of the members who constitute a quorum, being assembled together at the place, date, and time appointed for the meeting; or
-- (b) by means of audio, or audio and visual, or electronic communication, by which all members participating and constituting a quorum can simultaneously communicate with each other throughout the meeting.
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115403"></a>
 
 #### 33 Quorum
 
-(1) A quorum for a meeting of the board is a majority of the members at the time the meeting is held.
+<details><summary>Amendment history</summary>
 
-(2) No business may be transacted at a meeting of the board if a quorum is not present.
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115405"></a>
 
 #### 34 Who presides at meetings
 
-(1) The chairperson must preside at all meetings of the board at which he or she is present.
+<details><summary>Amendment history</summary>
 
-(2) If the chairperson is not present, or if there is no chairperson, the deputy chairperson, if present, must preside.
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) The members present must appoint 1 of their number to be the chairperson for the meeting if—
+</details>
 
-- (a) the chairperson and the deputy chairperson are not present; or
-- (b) there is no chairperson and no deputy chairperson.
-
-(4) The elected person has and may exercise all the powers, duties, and functions of the chairperson for the purposes of the meeting.
+*\[Repealed\]*
 
 <a id="DLM115407"></a>
 
 #### 35 Voting at meetings
 
-All resolutions of the board must be decided by a majority of the votes cast.
+<details><summary>Amendment history</summary>
+
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115409"></a>
 
 #### 36 Resolutions
 
-(1) A resolution in writing, signed or assented to by letter, facsimile message, or electronic message by all members, is as valid and effectual as if it had been passed at a meeting of the board duly called and constituted.
+<details><summary>Amendment history</summary>
 
-(2) The resolution may consist of several documents in the same form, each signed or appearing to have been sent by 1 or more members.
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115411"></a>
 
 #### 37 Method of contracting
 
-(1) A contract or other enforceable obligation may be entered into by the entity as stated in subclauses (2) to (5).
+<details><summary>Amendment history</summary>
 
-(2) An obligation that, if entered into by an individual, would be required to be by deed, may be entered into on behalf of the entity in writing, signed under the name of the entity by—
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-- (a) 2 or more of its members; or
-- (b) 1 or more attorneys appointed by the entity in accor dance with clause 38.
+</details>
 
-(3) An obligation that, if entered into by an individual, is required to be in writing, may be entered into on behalf of the entity in writing by a person acting under the entity’s express or implied authority.
-
-(4) An obligation that, if entered into by an individual, is not required to be in writing, may be entered into on behalf of the entity in writing or orally by a person acting under the entity’s express or implied authority.
-
-(5) The entity may, in addition to complying with subclauses (2) to (4), affix its common seal, if it has one, to the contract or document containing the enforceable obligation.
-
-(6) This clause applies to a contract or other obligation—
-
-- (a) whether or not that contract or obligation was entered into in New Zealand; and
-- (b) whether or not the law governing the contract or obligation is the law of New Zealand.
+*\[Repealed\]*
 
 <a id="DLM115413"></a>
 
 #### 38 Attorneys
 
-(1) The entity may, by an instrument in writing executed in accordance with clause 37(2), appoint a person as its attorney either generally or for a specified matter.
+<details><summary>Amendment history</summary>
 
-(2) An act of the attorney in accordance with the instrument binds the entity.
+- Clauses 25 to 38 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-### Delegations
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM115415"></a>
+
+###### Delegations
 
 <a id="DLM115416"></a>
 
-#### 39 Ability for board to delegate functions and powers
+#### 39 Additional persons to whom delegations can be made
 
-The board may by writing, either generally or specifically, delegate any of the functions or powers of the entity to a committee of the board or to any person.
+The board may delegate any of the functions or powers of the board or the entity to all or any of the following, despite section [73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630):
+
+- (a) a person appointed to undertake the investment of any part of the Fund under section [62](#DLM114838):
+- (b) a custodian.
+
+<details><summary>Amendment history</summary>
+
+- Clause 39 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM115418"></a>
 
@@ -1602,417 +2260,505 @@ The board may by writing, either generally or specifically, delegate any of the 
 
 (1) The board must not delegate any of the following powers:
 
-- (a) the power of delegation in clause 39:
+- (a) *\[Repealed\]*
 - (b) the power to grant a power of attorney:
-- (c) the power to appoint an investment manager in section 62:
-- (d) the power to appoint a custodian in terms of section 63.
+- (c) the power to appoint an investment manager in section [62](#DLM114838):
+- (d) the power to appoint a custodian in terms of section [63](#DLM114840).
 
-(2) This clause does not limit sections 62 and 63 of this Act or clause 23 or clause 24 of this schedule.
+(2) This clause does not limit sections [62](#DLM114838) and [63](#DLM114840) of this Act or clause [23](#DLM115080) or clause [24](#DLM115082) of this schedule or section [73(4)](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Subclause (1)(a) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subclause (2) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “or section 73(4) of the Crown Entities Act 2004.”.
+
+</details>
 
 <a id="DLM115421"></a>
 
 #### 41 Effect of delegation
 
-(1) A person to whom any functions or powers are delegated under clause 39 may carry out those functions or exercise those powers in the same manner and with the same effect as if they had been conferred on the person directly by this Act and not by delegation.
+<details><summary>Amendment history</summary>
 
-(2) Subclause (1) is subject to any direction given or condition imposed by the board.
+- Clauses 41 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115423"></a>
 
 #### 42 Presumption of acting in accordance with delegation
 
-A person who appears to act under a delegation under clause 39 is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+<details><summary>Amendment history</summary>
+
+- Clauses 41 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115425"></a>
 
 #### 43 Other matters relating to delegation
 
-A delegation under clause 39—
+<details><summary>Amendment history</summary>
 
-- (a) is revocable at will, but the revocation does not take effect until it is communicated to the delegate; and
-- (b) continues in force according to its terms until it is revoked; and
-- (c) does not prevent the board from performing the functions or exercising the power.
+- Clauses 41 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-### Subsidiaries
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM115427"></a>
+
+###### Subsidiaries
+
+<details><summary>Amendment history</summary>
+
+- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM115429"></a>
 
 #### 44 Subsidiaries
 
-(1) The board must ensure that—
+<details><summary>Amendment history</summary>
 
-- (a) the functions and powers of any subsidiary of the entity are no broader than those of the entity; and
-- (b) the entity controls the majority of the board of the subsidiary at all times; and
-- (c) the entity holds more than 50% of the voting shares of the subsidiary at all times.
+- Clauses 41 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) Clauses 46 to 53 apply to any subsidiary as if every reference to the board were a reference to a subsidiary.
+</details>
 
-### Committees
+*\[Repealed\]*
+
+<a id="DLM115431"></a>
+
+###### Committees
+
+<details><summary>Amendment history</summary>
+
+- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM115433"></a>
 
 #### 45 Committees
 
-(1) The board may, by writing, appoint a committee to—
+<details><summary>Amendment history</summary>
 
-- (a) advise the board on any matters concerning the entity’s functions or powers that are referred to a committee by the board; or
-- (b) exercise any of the entity’s functions or powers that are delegated to the committee under clause 23 or clause 39.
+- Clauses 41 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) The board may, by resolution, alter, discharge, continue, or reconstitute a committee appointed under subclause (1).
+</details>
 
-(3) Committee members may be members of the board or other persons.
+*\[Repealed\]*
 
-(4) A committee may regulate its own procedure, subject to any direction from the board.
+<a id="DLM115435"></a>
 
-(5) Clauses 13 to 37 apply to the committee.
+###### Employees
 
-### Employees
+<details><summary>Amendment history</summary>
+
+- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM115437"></a>
 
 #### 46 Appointment of chief executive officer
 
-(1) The board may from time to time appoint a chief executive officer.
+<details><summary>Amendment history</summary>
 
-(2) The conditions of employment of a chief executive officer must be determined by the board.
+- Clauses 41 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) The board must not agree to any conditions of employment for a chief executive officer without—
+</details>
 
-- (a) consulting the State Services Commissioner; and
-- (b) having regard to all recommendations the Commissioner makes to the board within a reasonable time of being consulted; and
-- (c) if the board does not adopt the recommendations of the Commissioner, consulting (in the case of the Guardians) with the Minister or (in the case of a subsidiary of the Guardians) with the Guardians.
+*\[Repealed\]*
 
 <a id="DLM115439"></a>
 
 #### 47 Appointment of other employees
 
-(1) The chief executive officer may appoint those employees, including employees on secondment from other organisations, that he or she thinks necessary for the efficient performance of the entity’s functions, and may negotiate the terms and conditions of employment of those employees.
+<details><summary>Amendment history</summary>
 
-(2) Subject to the terms and conditions of employment, the chief executive officer may at any time terminate or suspend the employment of any of the entity’s employees.
+- Clauses 41 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115441"></a>
 
 #### 48 Personnel policy
 
-(1) The board must, if it appoints employees, operate a personnel policy that complies with the principle of being a good employer.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of this clause, a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+- Clauses 41 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-- (a) good and safe working conditions; and
-- (b) an equal employment opportunities programme; and
-- (c) the impartial selection of suitably qualified persons for appointment; and
-- (d) recognition of—
-  - (i) the aims and aspirations of Maori; and
-  - (ii) the employment requirements of Maori; and
-  - (iii) the need for involvement of Maori as employees; and
-- (e) opportunities for the enhancement of the abilities of individual employees; and
-- (f) recognition of the aims and aspirations, and the cultural differences, of ethnic or minority groups; and
-- (g) recognition of the employment requirements of women; and
-- (h) recognition of the employment requirements of persons with disabilities.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115443"></a>
 
 #### 49 Equal employment opportunities
 
-(1) The board must, if it appoints employees,—
+<details><summary>Amendment history</summary>
 
-- (a) develop and publish in each year an equal employment opportunities programme; and
-- (b) ensure in each year that the programme for that year is complied with and reported on within the board’s annual report.
+- Clauses 41 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) An equal employment opportunities programme means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality concerning the employment of any persons or group of persons.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115445"></a>
 
 #### 50 Choice of procedure
 
-If the circumstances giving rise to a personal grievance by a person employed by the board are also those that the person would be entitled to make a complaint under the Human Rights Act 1993, that person may take 1, but not both, of the following steps:
+<details><summary>Amendment history</summary>
 
-- (a) the person may invoke, for those circumstances, the procedures applicable to personal grievances under the Employment Relations Act 2000 or the relevant award or agreement; or
-- (b) the person may make, in relation to those circumstances, a complaint under the Human Rights Act 1993.
+- Clause 50 was repealed, as from 1 December 2004, by section [72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477) Employment Relations Amendment Act (No 2) 2004 (2004 No 86). *See* section [73](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316478) of that Act for the transitional provisions.
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115447"></a>
 
 #### 51 Superannuation or retiring allowances
 
-For the purpose of providing a superannuation fund or retiring allowances for its employees, the board may from time to time pay sums by way of subsidy or contribution into any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
+<details><summary>Amendment history</summary>
+
+- Clauses 51 and 52 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115449"></a>
 
 #### 52 Application of certain Acts to members and employees
 
-No person is deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of that person’s appointment under clause 46 or clause 47.
+<details><summary>Amendment history</summary>
+
+- Clauses 51 and 52 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM115451"></a>
 
 #### 53 Existing Government Superannuation Fund members
 
-(1) Despite clause 52, a person who, immediately before becoming an employee of the board, was a contributor to the Government Superannuation Fund under Part II or Part IIA of the Government Superannuation Fund Act 1956 is, for the purposes of that Act, considered to be employed in the Government service so long as that person continues to be an employee of the board; and that Act applies to that person in all respects as if that person’s service as an employee of the board were Government service.
+(1) Despite clause [52](#DLM115449), a person who, immediately before becoming an employee of the board, was a contributor to the Government Superannuation Fund under Part [2](../1956/47-superannuation-act-1956.md#DLM446395) or Part [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) is, for the purposes of that Act, considered to be employed in the Government service so long as that person continues to be an employee of the board; and that Act applies to that person in all respects as if that person's service as an employee of the board were Government service.
 
-(2) Nothing in subclause (1) entitles a person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+(2) Nothing in subclause [(1)](#DLM115451) entitles a person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
-(3) For the purposes of applying the Government Superannuation Fund Act 1956 in accordance with subclause (1), **controlling authority**, for that employee, means the board.
+(3) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) in accordance with subclause [(1)](#DLM115451), **controlling authority**, for that employee, means the board.
 
 <a id="DLM115453"></a>
 
 ## Schedule 4 Political parties in agreement with Act
 
-s 72
+s [72](#DLM114861)
 
-<a id="LMS1489708"></a>
+<a id="DLM115454"></a>
 
-#### Part 1
+### 1
 
-Political parties that are in agreement with Part 1 of Act
+Political parties that are in agreement with Part [1](#DLM113985) of Act
 
-<a id="LMS1489709"></a>
+- The Green Party
+- New Zealand Labour Party
+- New Zealand National Party
+- Progressive Coalition Party
+- United Future New Zealand
 
-#### Part 2
+<details><summary>Amendment history</summary>
+
+- The items relating to the Green Party and the New Zealand Labour Party were inserted, as from 20 November 2003, by clause [3](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216849) New Zealand Superannuation (Political Committee) Order 2003 (SR 2003/278).
+- The item relating to the New Zealand National Party was inserted, as from 13 January 2005, by clause [3](../../../secondary-legislation/pco-drafted/2004/431-new-zealand-superannuation-political-commitment-order-2004.md#DLM304133) New Zealand Superannuation (Political Committee) Order 2004 (SR 2004/431).
+- The items relating to the Progressive Coalition Party and United Future New Zealand were inserted, as from 20 November 2003, by clause [3](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216849) New Zealand Superannuation (Political Committee) Order 2003 (SR 2003/278).
+
+</details>
+
+<a id="DLM115458"></a>
+
+### 2
 
 Political parties that are in agreement with Part 2 of Act
+
+- New Zealand Labour Party
+- New Zealand National Party
+- Progressive Coalition Party
+- United Future New Zealand
+
+<details><summary>Amendment history</summary>
+
+- The item relating to the New Zealand Labour Party was inserted, as from 20 November 2003, by clause [4](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216852) New Zealand Superannuation (Political Committee) Order 2003 (2003/278).
+- The item relating to the New Zealand National Party was inserted, as from 13 January 2005, by clause [4](../../../secondary-legislation/pco-drafted/2004/431-new-zealand-superannuation-political-commitment-order-2004.md#DLM304134) New Zealand Superannuation (Political Committee) Order 2004 (SR 2004/431).
+- The items relating to the Progressive Coalition Party and United Future New Zealand were inserted, as from 20 November 2003, by clause [4](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216852) New Zealand Superannuation (Political Committee) Order 2003 (2003/278).
+
+</details>
 
 <a id="DLM115462"></a>
 
 ## Schedule 5 Consequential amendments to other Acts
 
-s 77
+s [77](#DLM114875)
 
-<a id="LMS1489710"></a>
+<a id="DLM115463"></a>
 
-#### Accident Insurance Act 1998 (1998 No 114)
+###### Accident Insurance Act 1998 (1998 No 114)
 
 Repeal the definition of **New Zealand superannuation qualification age** in section 13 and substitute:
 
-> **“New Zealand superannuation qualification age,—**
+> **New Zealand superannuation qualification age**,—
 >
-> - (“(a) for a person born before 1 April 1936, means the appropriate age set out in section 3 of the Social Welfare (Transitional Provisions) Act 1990 (before its repeal):
-> - (“(b) for any other person, means the age specified in section 7 of the New Zealand Superannuation Act 2001,—
+> - (a) for a person born before 1 April 1936, means the appropriate age set out in section 3 of the Social Welfare (Transitional Provisions) Act 1990 (before its repeal):
+> - (b) for any other person, means the age specified in section 7 of the New Zealand Superannuation Act 2001,—
 >
-> irrespective of whether or not the particular person qualifies for New Zealand superannuation at that or any other age”.
+> irrespective of whether or not the particular person qualifies for New Zealand superannuation at that or any other age.
 
-Repeal so much of Schedule 7 as relates to section 3(1A) of the Social Welfare (Transitional Provisions) Act 1990.
+Repeal so much of Schedule 7 as relates to section [3(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md).
 
-<a id="LMS1489711"></a>
+<a id="DLM115466"></a>
 
-#### Child Support Act 1991 (1991 No 142)
+###### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
 
-Insert in section 131, after the words “or under the Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
+Insert in section [131](../1991/142-child-support-act-1991.md#DLM256015), after the words “or under the Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”
 
-Insert in section 240(2)(d), after the words “or the Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
+Insert in section [240(2)(d)](../1991/142-child-support-act-1991.md#DLM257366), after the words “or the Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”
 
-Insert in section 263(2)(b)(iii), after the words “or the Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
+Insert in section [263(2)(b)(iii)](../1991/142-child-support-act-1991.md#DLM257746), after the words “or the Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”
 
-<a id="LMS1489712"></a>
+<a id="DLM115467"></a>
 
-#### Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96)
+###### [Employment Services and Income Support (Integrated Administration) Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) (1998 No 96)
 
-Repeal so much of the Schedule as relates to section 4 of the Social Welfare (Transitional Provisions) Act 1990.
+Repeal so much of the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) as relates to section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md).
 
-<a id="LMS1489713"></a>
+<a id="DLM115468"></a>
 
-#### Family Proceedings Act 1980 (1980 No 94)
+###### [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (1980 No 94)
 
-Insert in section 101A (as saved by section 259 of the Child Support Act 1991), after the words “or the Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
+Insert in section [101A](../1980/94-family-proceedings-act-1980.md#DLM41238) (as saved by section [259](../1991/142-child-support-act-1991.md#DLM257735) of the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)), after the words “or the Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
 
-<a id="LMS1489714"></a>
+<a id="DLM115469"></a>
 
-#### Housing Restructuring Act 1992 (1992 No 76)
+###### [Housing Restructuring Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) (1992 No 76)
 
-Insert in section 46(6), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “and the New Zealand Superannuation Act 2001”.
+Insert in section [46(6)](../1992/76-housing-restructuring-act-1992.md#DLM269812), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “and the New Zealand Superannuation Act 2001”.
 
-Omit from clause 2(a) of Schedule 2 the expression “clause 1(a) of the First Schedule of the Social Welfare (Transitional Provisions) Act 1990” and substitute the expression “clause 1(a) of Schedule 1 of the New Zealand Superannuation Act 2001”.
+Omit from clause [2(a)](../1992/76-housing-restructuring-act-1992.md#DLM270306) of Schedule 2 the expression “clause 1(a) of the First Schedule of the Social Welfare (Transitional Provisions) Act 1990” and substitute the expression “clause 1(a) of Schedule 1 of the New Zealand Superannuation Act 2001”.
 
-Omit from clause 2(b) of Schedule 2 the expression “clause 1(c) of the First Schedule of the Social Welfare (Transitional Provisions) Act 1990” and substitute the expression “clause 1(c) of Schedule 1 of the New Zealand Superannuation Act 2001”.
+Omit from clause [2(b)](../1992/76-housing-restructuring-act-1992.md#DLM270306) of Schedule 2 the expression “clause 1(c) of the First Schedule of the Social Welfare (Transitional Provisions) Act 1990” and substitute the expression “clause 1(c) of Schedule 1 of the New Zealand Superannuation Act 2001”.
 
-Repeal clause 9(a)(ii) of Schedule 2 and substitute:
+Repeal clause [9(a)(ii)](../1992/76-housing-restructuring-act-1992.md#DLM270321) of Schedule 2 and substitute:
 
-> - (“(ii) New Zealand superannuation under the New Zealand Superannuation Act 2001 or a veteran’s pension under the Social Welfare (Transitional Provisions) Act 1990; or”.
+> - (ii) New Zealand superannuation under the New Zealand Superannuation Act 2001 or a veteran's pension under the Social Welfare (Transitional Provisions) Act 1990; or.
 
-<a id="LMS1489715"></a>
+<a id="DLM115470"></a>
 
-#### Human Rights Act 1993 (1993 No 82)
+###### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
 
-Omit from section 21(1)(i)(i) the words “under section 3 of the Social Welfare (Transitional Provisions) Act 1990” and substitute the words “under section 7 of the New Zealand Superannuation Act 2001”.
+Omit from section [21(1)(i)(i)](../1993/82-human-rights-act-1993.md#DLM304475) the words “under section 3 of the Social Welfare (Transitional Provisions) Act 1990” and substitute the words “under section 7 of the New Zealand Superannuation Act 2001”.
 
-Omit from section 70(5)(d) the words “under section 3 of the Social Welfare (Transitional Provisions) Act 1990” and substitute the words “under section 7 of the New Zealand Superannuation Act 2001”.
+Omit from section [70(5)(d)](../1993/82-human-rights-act-1993.md#DLM304664) the words “under section 3 of the Social Welfare (Transitional Provisions) Act 1990” and substitute the words “under section 7 of the New Zealand Superannuation Act 2001”.
 
-<a id="LMS1489720"></a>
+<a id="DLM115471"></a>
 
-#### Income Tax Act 1994 (1994 No 164)
+###### Income Tax Act 1994 (1994 No 164)
 
-Repeal the definition of **living alone payment** in section OB 1 and substitute:
+*\[Repealed\]*
 
-> **“living alone payment** means a living alone payment paid or payable under section 18A of the Social Welfare (Transitional Provisions) Act 1990 or section 13 of the New Zealand Superannuation Act 2001”.
+<details><summary>Amendment history</summary>
 
-Repeal the definition of **New Zealand superannuation** in section OB 1 and substitute:
+- The item relating to the Income Tax Act 1994 was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 
-> **“New Zealand superannuation—**
+</details>
+
+<a id="DLM115473"></a>
+
+###### [Injury Prevention, Rehabilitation, and Compensation Act 2001](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49)
+
+Repeal the definition of **New Zealand superannuation qualification age** in section [6](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) and substitute:
+
+> **New Zealand superannuation qualification age**,—
 >
-> - (“(a) means New Zealand superannuation paid or payable under Part I of the Social Welfare (Transitional Provisions) Act 1990 or under Part 1 of the New Zealand Superannuation Act 2001:
-> - (“(b) includes—
->   - (“(i) any living alone payment paid or payable to a New Zealand superannuitant under section 18A of the Social Welfare (Transitional Provisions) Act 1990 or under section 13 of the New Zealand Superannuation Act 2001; and
->   - (“(ia) any amount paid under section 70(3)(b) of the Social Security Act 1964; and
->   - (“(ii) any national superannuation paid or payable, before 1 April 1994, under Part I of the Social Welfare (Transitional Provisions) Act 1990; but
-> - (“(c) does not include—
->   - (“(i) portable New Zealand superannuation; or
->   - (“(ii) any transitional retirement benefit paid or payable under Part I of the Social Welfare (Transitional Provisions) Act 1990; or
->   - (“(iii) any supplement or benefit paid or payable under any of sections 61DB, 61DC, 61DD, 61DE, 61E, 61EA, 61 FC, 61G, and 69C of the Social Security Act 1964”.
-
-Repeal the definition of **New Zealand superannuitant** in section OB 1 and substitute:
-
-> **“New Zealand superannuitant**, in relation to any income year,—
+> - (a) for a person born before 1 April 1936, means the appropriate age set out in section 3 of the Social Welfare (Transitional Provisions) Act 1990 (before its repeal):
+> - (b) for any other person, means the age specified in section 7 of the New Zealand Superannuation Act 2001,—
 >
-> - (“(a) means a person who receives New Zealand superannuation in the income year; but
-> - (“(b) does not include a person who receives New Zealand superannuation at a rate specified in clause 2 of the First Schedule of the Social Welfare (Transitional Provisions) Act 1990 or under clause 2 of Schedule 1 of the New Zealand Superannuation Act 2001”.
+> irrespective of whether or not the particular person qualifies for New Zealand superannuation at that or any other age.
 
-Repeal the definition of **portable New Zealand superannuation** in section OB 1 and substitute:
+Repeal so much of Schedule [6](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106199) as relates to section [3(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md).
 
-> **“portable New Zealand superannuation** means New Zealand superannuation paid or payable overseas under any provision of sections 17, 17BA, and 19 of the Social Welfare (Transitional Provisions) Act 1990 or under any provision of sections 26 to 29 and 31 of the New Zealand Superannuation Act 2001”.
+<a id="DLM115476"></a>
 
-<a id="LMS1489721"></a>
-
-#### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
-
-Repeal the definition of **New Zealand superannuation qualification age** in section 6 and substitute:
-
-> **“New Zealand superannuation qualification age,—**
->
-> - (“(a) for a person born before 1 April 1936, means the appropriate age set out in section 3 of the Social Welfare (Transitional Provisions) Act 1990 (before its repeal):
-> - (“(b) for any other person, means the age specified in section 7 of the New Zealand Superannuation Act 2001,—
->
-> irrespective of whether or not the particular person qualifies for New Zealand superannuation at that or any other age”.
-
-Repeal so much of Schedule 6 as relates to section 3(1A) of the Social Welfare (Transitional Provisions) Act 1990.
-
-<a id="LMS1489724"></a>
-
-#### Social Security Act 1964 (1964 No 136)
+###### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
 
 Add to paragraph (b)(i) of the definition of **benefit** in section 3(1) the words “and New Zealand superannuation payable under the New Zealand Superannuation Act 2001”.
 
-Add to paragraph (b)(ii) of the definition of **benefit** in section 3(1) the words “and a living alone payment payable under the New Zealand Superannuation Act 2001”.
+Add to paragraph (b)(ii) of the definition of **benefit** in section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “and a living alone payment payable under the New Zealand Superannuation Act 2001”.
 
-Insert in paragraph (f)(i) of the definition of **income** in section 3(1), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”. Add to paragraph (f) of the definition of **income-tested benefit** in section 3(1) the words “or at the rate in clause 2 of Schedule 1 of the New Zealand Superannuation Act 2001”.
+Insert in paragraph (f)(i) of the definition of **income** in section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
 
-Repeal the definition of **New Zealand superannuation** in section 3(1) and substitute:
+Add to paragraph (f) of the definition of **income-tested benefit** in section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “or at the rate in clause 2 of Schedule 1 of the New Zealand Superannuation Act 2001”.
 
-> **“New Zealand superannuation** means New Zealand superannuation payable under the New Zealand Superannuation Act 2001”.
+Repeal the definition of **New Zealand superannuation** in section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
-Insert in section 3(3), after the expression “Social Welfare (Transitional Provisions) Act 1990” the first time that it appears, the words “or the New Zealand Superannuation Act 2001”.
+> **New Zealand superannuation** means New Zealand superannuation payable under the New Zealand Superannuation Act 2001.
 
-Repeal section 3(3)(a) and substitute:
+Insert in section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990” the first time that it appears, the words “or the New Zealand Superannuation Act 2001”.
 
-> - (“(a) meets the residential qualification for New Zealand superannuation set out in the New Zealand Superannuation Act 2001; and”.
+Repeal section [3(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
-Insert in section 5(1), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
+> - (a) meets the residential qualification for New Zealand superannuation set out in the New Zealand Superannuation Act 2001; and.
 
-Insert in section ll(2)(a), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or under the New Zealand Superannuation Act 2001”.
+Insert in section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
 
-Insert in section ll(2)(f), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or under the New Zealand Superannuation Act 2001”.
+Insert in section [11(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or under the New Zealand Superannuation Act 2001”.
 
-Insert in section 12J(1), after paragraph (c):
+Insert in section [11(2)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or under the New Zealand Superannuation Act 2001”.
 
-> - (“(ca) “Part 1 of the New Zealand Superannuation Act 2001; or”.
+Insert in section [12J(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 
-Insert in section 61G(1), after the expression “Social Welfare (Transitional Provisions) Act 1990” in both places where it appears, the words “or the New Zealand Superannuation Act 2001”.
+> - (ca) Part 1 of the New Zealand Superannuation Act 2001; or.
 
-Insert in section 61H(1), after paragraph (c):
+Insert in section [61G(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990” in both places where it appears, the words “or the New Zealand Superannuation Act 2001”.
 
-> - (“(ca) amend Schedule 1 of the New Zealand Superannuation Act 2001; and”.
+Insert in section [61H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 
-Insert in section 64(1), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or in the New Zealand Superannuation Act 2001”.
+> - (ca) amend Schedule 1 of the New Zealand Superannuation Act 2001; and.
 
-Insert in section 64(2A), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or in the New Zealand Superannuation Act 2001”.
+Insert in section [64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or in the New Zealand Superannuation Act 2001”.
 
-Omit from section 66(1) the words “under section 16 of this Act”.
+Insert in section [64(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or in the New Zealand Superannuation Act 2001”.
 
-Insert in paragraph (a)(i) of the definition of **income** in section 69FA, after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
+Omit from section [66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “under section 16 of this Act”.
 
-Insert in section 69G(1), (2)(a) to (d), and (3)(a) and (b), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or under the New Zealand Superannuation Act 2001”.
+Insert in paragraph (a)(i) of the definition of **income** in section [69FA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
 
-Insert in section 69H(1) and (3), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or under the New Zealand Superannuation Act 2001”.
+Insert in section [69G(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [(2)(a) to (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or under the New Zealand Superannuation Act 2001”.
 
-Insert in section 70(1), (1)(a) and (b), (3)(a) and (b), and (4)(a), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or under the New Zealand Superannuation Act 2001”.
+Insert in section [69H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or under the New Zealand Superannuation Act 2001”.
 
-Insert in section 70, after subsection (3B), the following subsection:
+Insert in section [70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or under the New Zealand Superannuation Act 2001”.
 
-> (“(3C) If the benefit referred to in an arrangement made under subsection (3)(a) is New Zealand superannuation, the chief executive must pay any amount received from the overseas pensioner under the arrangement into the New Zealand Superannuation Fund established under the New Zealand Superannuation Act 2001, in accordance with arrangements made from time to time by the chief executive with the Guardians of New Zealand Superannuation.”
+Insert in section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after subsection [(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following subsection:
 
-Insert in section 71(1), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
+> (3C) If the benefit referred to in an arrangement made under subsection (3)(a) is New Zealand superannuation, the chief executive must pay any amount received from the overseas pensioner under the arrangement into the New Zealand Superannuation Fund established under the New Zealand Superannuation Act 2001, in accordance with arrangements made from time to time by the chief executive with the Guardians of New Zealand Superannuation.
 
-Insert in section 74, after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
+Insert in section [71(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
 
-Insert in section 74A(2), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
+Insert in section [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
 
-Add to section 75:
+Insert in section [74A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
 
-> (“(8) Nothing in this section applies to New Zealand superannuation under the New Zealand Superannuation Act 2001.”
+Add to section [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 
-Insert in section 77(1), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or in sections 21 to 29 of the New Zealand Superannuation Act 2001”.
+> (8) Nothing in this section applies to New Zealand superannuation under the New Zealand Superannuation Act 2001.
 
-Insert in section 80(1), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
+Insert in section [77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or in sections 21 to 29 of the New Zealand Superannuation Act 2001”.
 
-Insert in section 86(2), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or under the New Zealand Superannuation Act 2001”.
+Insert in section [80(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
 
-Insert in section 127(a), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
+Insert in section [86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or under the New Zealand Superannuation Act 2001”.
 
-Insert in section 132B(2)(c), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or of the New Zealand Superannuation Act 2001”.
+Insert in section [127(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or the New Zealand Superannuation Act 2001”.
 
-<a id="LMS1489725"></a>
+Insert in section [132B(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the expression “Social Welfare (Transitional Provisions) Act 1990”, the words “or of the New Zealand Superannuation Act 2001”.
 
-#### Social Security Amendment Act 1998 (1998 No 19)
+<a id="DLM115479"></a>
 
-Repeal so much of Part A of Schedule 1 as relates to the Social Welfare (Transitional Provisions) Act 1990.
+###### [Social Security Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) (1998 No 19)
 
-<a id="LMS1489726"></a>
+Repeal so much of Part [A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of Schedule 1 as relates to the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md).
 
-#### Social Welfare (Transitional Provisions) Act 1990 (1990 No 26)
+<a id="DLM115480"></a>
 
-Repeal sections 3 to 7.
+###### [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) (1990 No 26)
 
-Omit from sections 13A, 17 to 17C, and 18A the words “New Zealand superannuation or” in every place that they appear.
+Repeal sections [3 to 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md).
 
-Omit from sections 13A, 17 to 17C, and 17F the words “New Zealand superannuation and” in every place that they appear.
+Omit from sections [13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [17 to 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), and [18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) the words “New Zealand superannuation or” in every place that they appear.
 
-Amend section 19(1)(b) by inserting, after the expression “Social Security Act 1964”, the words “and of Part 1 of the New Zealand Superannuation Act 2001”.
+Omit from sections [13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [17 to 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), and [17F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) the words “New Zealand superannuation and” in every place that they appear.
 
-<a id="LMS1489727"></a>
+Amend section [19(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) by inserting, after the expression “Social Security Act 1964”, the words “and of Part 1 of the New Zealand Superannuation Act 2001”.
 
-#### Social Welfare (Transitional Provisions) Amendment Act (No 2) 1990 (1990 No 133)
+<a id="DLM115481"></a>
+
+###### Social Welfare (Transitional Provisions) Amendment Act (No 2) 1990 (1990 No 133)
 
 Repeal section 2.
 
-<a id="LMS1489728"></a>
+<a id="DLM115482"></a>
 
-#### Social Welfare (Transitional Provisions) Amendment Act (No 2) 1991 (1991 No 77)
+###### Social Welfare (Transitional Provisions) Amendment Act (No 2) 1991 (1991 No 77)
 
 Repeal section 3.
 
-<a id="LMS1489729"></a>
+<a id="DLM115483"></a>
 
-#### Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58)
+###### Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58)
 
 Repeal section 2.
 
-<a id="LMS1489730"></a>
+<a id="DLM115484"></a>
 
-#### Taxation (Remedial Provisions) Act 1996 (1996 No 159)
+###### [Taxation (Remedial Provisions) Act 1996](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407230) (1996 No 159)
 
-Repeal section 30(i)(j) and (k).
+Repeal section [30(1)(j)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407400) and [(k)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407400).
+
+<a id="DLM115485"></a>
+
+## Schedule 6 Provisions applying to Retirement Commissioner
+
+s [86](#DLM114895)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 was inserted, as from 21 April 2005, by section [8](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346493) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+</details>
+
+<a id="DLM115487"></a>
+
+#### 1 Superannuation or retiring allowances
+
+(1) For the purpose of providing a superannuation fund or retiring allowance for the Commissioner, sums by way of subsidy or contribution may be paid into any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) and approved by the Minister of Finance for the purposes of this clause.
+
+(2) Despite anything in this clause, any person who, immediately before being appointed as the Commissioner or as an employee of the Commissioner, is a contributor to the Government Superannuation Fund under Part [2](../1956/47-superannuation-act-1956.md#DLM446395) or Part [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) is considered, for the purposes of that Act, to be employed in the Government service so long as that person continues to hold office as the Commissioner or as an employee of the Commissioner, and that Act applies to that person in all respects as if service as or for the Commissioner were Government service.
+
+(3) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause [(2)](#DLM115487) entitles a person to become a contributor to the Government Superannuation Fund after the person has ceased to be a contributor.
+
+(4) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause [(2)](#DLM115487), to a person who holds office as the Commissioner or as an employee of the Commissioner and is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person, means the Commissioner.
+
+<a id="DLM115488"></a>
+
+###### Delegations
+
+<a id="DLM115489"></a>
+
+#### 2 Ability to delegate
+
+Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the Commissioner must not delegate the power to appoint an attorney under section [129](../2004/115-crown-entities-act-2004.md#DLM330396) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) without the prior written consent of the Minister.
 
 **Legislative history**
 
-28 November 2000 Introduction (Bill 89–1)
+28 November 2000 Introduction (Bill 89-1)
 
 13 December 2000 First reading and referral to Finance and Expenditure Committee
 
-12 June 2001 Reported from Finance and Expenditure Committee (Bill 89–2)
+12 June 2001 Reported from Finance and Expenditure Committee (Bill 89-2)
 
 24 July 2001 Second reading
 
-1, 28 August, 4, 5, 11 September, 3 October 2001 Committee of the whole House (Bill 89–3)
+1, 28 August, 4, 5, 11 September, 3 October 2001 Committee of the whole House (Bill 89-3)
 
 10 October 2001 Third reading
 
 11 October 2001 Royal assent
-
-This Act is administered in the Department of Work and Income and the Treasury.
