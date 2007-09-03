@@ -9,11 +9,9 @@ assent: "2005-05-16"
 
 # National Parks Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/62-national-parks-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/62-national-parks-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/62-national-parks-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/62/en/2005-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/62-national-parks-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/62-national-parks-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/62-national-parks-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/62/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 16 May 2005
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +21,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the National Parks Amendment Act 2005.
 
-(2) In this Act, the National Parks Act 1980 is called “the principal Act”.
+(2) In this Act, the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) is called “the principal Act”.
 
 <a id="DLM348463"></a>
 
@@ -35,12 +33,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 General policy for parks
 
-Section 44(6) of the principal Act is amended by omitting the words “, without limiting section 19 of this Act,”.
+Section [44(6)](../1980/66-national-parks-act-1980.md#DLM37993) of the principal Act is amended by omitting the words “, without limiting section 19 of this Act,”.
 
 **Legislative history**
 
 10 May 2005 Divided from Statutes Amendment Bill (No 4), third reading
-
-16 May 2005 Royal assent
-
-This Act is administered in the Department of Conservation.
