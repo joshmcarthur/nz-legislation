@@ -9,29 +9,23 @@ assent: "2000-02-27"
 
 # Hauraki Gulf Marine Park Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2000-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 27 February 2000
 
-**Commencement:** see section 2
+This Act is administered in the Department of Conservation.
 
 <a id="DLM52560"></a>
 
 ## Preamble
 
-(1) The Hauraki Gulf has a quality and diversity of biology and landscape that makes it outstanding within New Zealand. The islands of the Gulf are valued as the habitats of plants and animals, once common, now rare, and are often the only places in the world where these species exist naturally:
-
-(2) On some islands natural ecosystems remain intact while other islands have ecosystems that are evolving rapidly or are islands that provide opportunities for habitat restoration. A diverse marine environment extends from the deep ocean to bays, inlets, and harbours off the coastline and the shallow sea and broad intertidal flats of the Firth of Thames:
-
-(3) The Gulf has a rich history of human settlement and use. The Gulf is one of the earliest places of human settlement in New Zealand and for generations supported and was home to tangata whenua. While tangata whenua have no single name for the Gulf, the names Tikapa Moana and Te Moananui a Toi are recognised as referring to the Gulf. Auckland, the first seat of government, is also on its shore. Along the shores of the Gulf the changing culture and technologies can be traced through places like the pa, kainga, and garden sites of antiquity on every island, driving dams, copper and gold mines, whaling stations, timber mills, industrial sites, and grand and ordinary homes:
-
-(4) The Treaty of Waitangi was signed by tangata whenua of the Hauraki Gulf both at Waitangi and on the shores of the Gulf. The Treaty provides guarantees to both the Crown and tangata whenua and forms a basis for the protection, use, and management of the Gulf, its islands, and catchments. The Treaty continues to underpin the relationship between the Crown and tangata whenua. The assembled tribes of the Hauraki Gulf reaffirmed its importance to them in a statement from a hui at Motutapu Island, 14–15 November 1992 (**The Motutapu Accord**):
-
-(5) The hinterland of the Gulf is intensively developed and settled. Its shores contain New Zealand’s largest metropolitan area and extensive tracts of productive farm land. The coastal waters are of great importance to commerce in New Zealand. The Gulf contains the Port of Auckland, many smaller ports, and marinas. The Gulf is lived in and worked in, and is used for marine commerce, commercial fishing, and harbour and gulf transport. The Gulf is economically important:
-
-(6) People use the Gulf for recreation and for the sustenance of human health, well-being, and spirit. The natural amenity of the Gulf provides a sense of belonging for many New Zealanders and for them it is an essential touchstone with nature, the natural world, and the marine environment of an island nation:
-
-(7) The Gulf, its islands, and catchments have complex interrelationships that need to be well understood and managed. Many improvements have been made in the administration of statutory jurisdictions in the Gulf, the exercise of individual and collective responsibility, and stewardship of the Gulf. But the need for co-operation, and the need for integrated management, recognised in the establishment by local authorities of the Hauraki Gulf Forum, by Auckland City of “Vision Hauraki”, by tangata whenua in the Motutapu Accord, and by the Government in establishing in 1967 the Hauraki Gulf Maritime Park, still remains. The Gulf must be managed in a manner that crosses territorial jurisdictions, crosses land and water boundaries, and crosses cultures and that respects both conservation and development needs:
+- (1) The Hauraki Gulf has a quality and diversity of biology and landscape that makes it outstanding within New Zealand. The islands of the Gulf are valued as the habitats of plants and animals, once common, now rare, and are often the only places in the world where these species exist naturally:
+- (2) On some islands natural ecosystems remain intact while other islands have ecosystems that are evolving rapidly or are islands that provide opportunities for habitat restoration. A diverse marine environment extends from the deep ocean to bays, inlets, and harbours off the coastline and the shallow sea and broad intertidal flats of the Firth of Thames:
+- (3) The Gulf has a rich history of human settlement and use. The Gulf is one of the earliest places of human settlement in New Zealand and for generations supported and was home to tangata whenua. While tangata whenua have no single name for the Gulf, the names Tikapa Moana and Te Moananui a Toi are recognised as referring to the Gulf. Auckland, the first seat of government, is also on its shore. Along the shores of the Gulf the changing culture and technologies can be traced through places like the pa, kainga, and garden sites of antiquity on every island, driving dams, copper and gold mines, whaling stations, timber mills, industrial sites, and grand and ordinary homes:
+- (4) The [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) was signed by tangata whenua of the Hauraki Gulf both at Waitangi and on the shores of the Gulf. The Treaty provides guarantees to both the Crown and tangata whenua and forms a basis for the protection, use, and management of the Gulf, its islands, and catchments. The Treaty continues to underpin the relationship between the Crown and tangata whenua. The assembled tribes of the Hauraki Gulf reaffirmed its importance to them in a statement from a hui at Motutapu Island, 14-15 November 1992 (**The Motutapu Accord**):
+- (5) The hinterand of the Gulf is intensively developed and settled. Its shores contain New Zealand's largest metropolitan area and extensive tracts of productive farm land. The coastal waters are of great importance to commerce in New Zealand. The Gulf contains the Port of Auckland, many smaller ports, and marinas. The Gulf is lived in and worked in, and is used for marine commerce, commercial fishing, and harbour and gulf transport. The Gulf is economically important:
+- (6) People use the Gulf for recreation and for the sustenance of human health, well-being, and spirit. The natural amenity of the Gulf provides a sense of belonging for many New Zealanders and for them it is an essential touchstone with nature, the natural world, and the marine environment of an island nation:
+- (7) The Gulf, its islands, and catchments have complex interrelationships that need to be well understood and managed. Many improvements have been made in the administration of statutory jurisdictions in the Gulf, the exercise of individual and collective responsibility, and stewardship of the Gulf. But the need for co-operation, and the need for integrated management, recognised in the establishment by local authorities of the Hauraki Gulf Forum, by Auckland City of “Vision Hauraki”, by tangata whenua in the Motutapu Accord, and by the Government in establishing in 1967 the Hauraki Gulf Maritime Park, still remains. The Gulf must be managed in a manner that crosses territorial jurisdictions, crosses land and water boundaries, and crosses cultures and that respects both conservation and development needs:
 
 The Parliament of New Zealand therefore enacts as follows:
 
@@ -65,7 +59,7 @@ The purpose of this Act is to—
 
 In this Act, unless the context otherwise requires,—
 
-**administering body** has the same meaning as in section 2 of the Reserves Act 1977
+**administering body** has the same meaning as in section 2 of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
 
 **catchment** means any area of land where the surface water drains into the Hauraki Gulf
 
@@ -86,14 +80,14 @@ In this Act, unless the context otherwise requires,—
 
 **conservation area** means any land or foreshore that is—
 
-- (a) land or foreshore for the time being held under the Conservation Act 1987 for conservation purposes; or
+- (a) land or foreshore for the time being held under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) for conservation purposes; or
 - (b) land in respect of which an interest is held under the Conservation Act 1987 for conservation purposes
 
-**Conservation Board** means a Conservation Board established under section 6L of the Conservation Act 1987
+**Conservation Board** means a Conservation Board established under section [6L](../1987/65-conservation-act-1987.md#DLM104213) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**constituent party** means any Minister or local authority who has the power under section 16(2) to appoint 1 or more representatives to the Forum; and includes any tangata whenua representatives appointed under section 16(2)(e)
+**constituent party** means any Minister or local authority who has the power under section [16(2)](#DLM53153) to appoint 1 or more representatives to the Forum; and includes any tangata whenua representatives appointed under section [16(2)(e)](#DLM53153)
 
-**Deed of Recognition** means a deed entered into in accordance with section 44
+**Deed of Recognition** means a deed entered into in accordance with section [44](#DLM53187)
 
 **economic activity** includes marine commerce
 
@@ -104,7 +98,7 @@ In this Act, unless the context otherwise requires,—
 - (c) amenity values; and
 - (d) the social, economic, aesthetic, and cultural conditions which affect the matters stated in paragraphs (a) to (c) of this definition or which are affected by those matters
 
-**foreshore** means such parts of the bed, shore, or banks of the sea or a river as are covered and uncovered by the flow and ebb of the title at mean spring titles
+**foreshore** means such parts of the bed, shore, or banks of the sea or a river as are covered and uncovered by the flow and ebb of the tide at mean spring tides
 
 **Hauraki Gulf or Gulf** (which is generally referred to by Maori by the names Tikapa Moana and Te Moananui a Toi)—
 
@@ -113,35 +107,53 @@ In this Act, unless the context otherwise requires,—
   - (ii) the Waikato Region, as constituted by the Local Government (Waikato Region) Reorganisation Order 1989, *Gazette* 1989, Vol III, p 2460; and
 - (b) includes estuaries and the tidal parts of rivers and creeks on the east coast of the Auckland Region and the east coast of the Waikato Region
 
-**Hauraki Gulf Forum** or **Forum** means the body established under section 16
+**Hauraki Gulf Forum or Forum** means the body established under section [16](#DLM53153)
 
-**Hauraki Gulf Marine Park** or **Park** means the Park established under section 33
+**Hauraki Gulf Marine Park or Park** means the Park established under section [33](#DLM53174)
 
-**local authority** has the same meaning as in the Local Government Act 1974
+**local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**Maori land** and **Maori customary land** have the same meaning as in Te Ture Whenua Maori Act 1993
+<details><summary>Amendment history</summary>
 
-**marine mammal sanctuary** has the same meaning as in the Marine Mammals Protection Act 1978
+- local authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
+
+**Maori land** and **Maori customary land** have the same meaning as in [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)
+
+**marine mammal sanctuary** has the same meaning as in the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25372)
 
 **marine reserve** has the same meaning as in the Marine Reserves Act 1971
 
-**mataitai reserve** means a mataitai reserve declared by notice in the *Gazette* in accordance with the Fisheries Act 1996 and regulations made under that Act
+**mataitai reserve** means a mataitai reserve declared by notice in the *Gazette* in accordance with the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) and regulations made under that Act
 
 **Minister** means the Minister of Conservation
 
-**regional council** has the same meaning as in the Local Government Act 1974
+**regional council** means a regional council within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**regional park** means a regional park created under the Local Government Act 1974
+<details><summary>Amendment history</summary>
+
+- regional council: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
+
+**regional park** means a regional park created under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)
 
 **reserve** has the same meaning as in the Reserves Act 1977 or in any corresponding former Act; and includes any reserve established by any other Act
 
-**taiapure-local fishery** means a taiapure-local fishery established under Part IX of the Fisheries Act 1996
+**taiapure-local fishery** means a taiapure-local fishery established under Part [9](../1996/88-fisheries-act-1996.md#DLM397957) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
-**territorial authority** has the same meaning as in the Local Government Act 1974
+**territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+
+<details><summary>Amendment history</summary>
+
+- territorial authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
 
 **wildlife refuge** has the same meaning as in the Wildlife Act 1953
 
-**wildlife sanctuary** has the same meaning as in the Wildlife Act 1953.
+**wildlife sanctuary** has the same meaning as in the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813).
 
 <a id="DLM53128"></a>
 
@@ -153,13 +165,13 @@ This Act binds the Crown.
 
 #### 6 Treaty of Waitangi (Te Tiriti o Waitangi)
 
-(1) Subject to subsections (2) and (4), the provisions of Part 3 relating to the Park must be so interpreted and administered as to give effect to the principles of the Treaty of Waitangi (Te Tiriti o Waitangi).
+(1) Subject to subsections [(2)](#DLM53129) and [(4)](#DLM53129), the provisions of Part [3](#DLM53172) relating to the Park must be so interpreted and administered as to give effect to the principles of the [Te Tiriti o Waitangi (the Treaty of Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
-(2) Subsection (1) does not apply in respect of any area of the Park that is foreshore, seabed, private land, taiapure-local fishery, or mataitai.
+(2) Subsection [(1)](#DLM53129) does not apply in respect of any area of the Park that is foreshore, seabed, private land, taiapure-local fishery, or mataitai.
 
-(3) When carrying out its functions under Part 2, the Forum must have regard to the principles of the Treaty of Waitangi (Te Tiriti o Waitangi).
+(3) When carrying out its functions under Part [2](#DLM53151), the Forum must have regard to the principles of the [Te Tiriti o Waitangi (the Treaty of Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
-(4) Nothing in Part 1 or Part 3 or Part 4 limits, affects, or extends the obligations any person has in respect of the principles of the Treaty of Waitangi (Te Tiriti o Waitangi) under any of the Acts listed in Schedule 1, and those obligations must be fulfilled in accordance with those Acts.
+(4) Nothing in Part [1](#DLM53130) or Part [3](#DLM53172) or Part [4](#DLM53192) limits, affects, or extends the obligations any person has in respect of the principles of the [Te Tiriti o Waitangi (the Treaty of Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) under any of the Acts listed in Schedule [1](#DLM53199), and those obligations must be fulfilled in accordance with those Acts.
 
 <a id="DLM53130"></a>
 
@@ -196,58 +208,64 @@ To recognise the national significance of the Hauraki Gulf, its islands, and cat
 
 #### 9 Relationship of Act with Resource Management Act 1991
 
-(1) For the purposes of this section and section 10, the terms **district plan**, **plan**, **proposed plan**, **regional plan**, **regional policy statement**, **resource consent**, and **New Zealand coastal policy statement** have the same meaning as in the Resource Management Act 1991, and **regional council** and **district council** have the same meaning as in the Local Government Act 1974.
+(1) For the purposes of this section and section [10](#DLM53146), the terms **district plan**, **plan**, **proposed plan**, **regional plan**, **regional policy statement**, **resource consent**, and **New Zealand coastal policy statement** have the same meaning as in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), and **regional council** and **territorial authority** have the same meaning as in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-(2) A regional council must ensure that any part of a regional policy statement or a regional plan that applies to the Hauraki Gulf, its islands, and catchments, does not conflict with sections 7 and 8 of this Act.
+(2) A regional council must ensure that any part of a regional policy statement or a regional plan that applies to the Hauraki Gulf, its islands, and catchments, does not conflict with sections [7](#DLM53131) and [8](#DLM53132) of this Act.
 
-(3) A territorial authority must ensure that any part of a district plan that applies to the Hauraki Gulf, its islands, and catchments, does not conflict with sections 7 and 8 of this Act.
+(3) A territorial authority must ensure that any part of a district plan that applies to the Hauraki Gulf, its islands, and catchments, does not conflict with sections [7](#DLM53131) and [8](#DLM53132) of this Act.
 
-(4) A consent authority must, when considering an application for a resource consent for the Hauraki Gulf, its islands, and catchments, have regard to sections 7 and 8 of this Act in addition to the matters contained in the Resource Management Act 1991.
+(4) A consent authority must, when considering an application for a resource consent for the Hauraki Gulf, its islands, and catchments, have regard to sections [7](#DLM53131) and [8](#DLM53132) of this Act in addition to the matters contained in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-(5) The provisions of section 55 of the Resource Management Act 1991 apply as though sections 7 and 8 of this Act were a national policy statement and a regional council or a territorial authority must take action in accordance with that section and notify a change to a regional policy statement, plan, or proposed plan within 5 years of the date of commencement of this Act.
+(5) The provisions of section [55](../1991/69-resource-management-act-1991.md#DLM233372) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) apply as though sections [7](#DLM53131) and [8](#DLM53132) of this Act were a national policy statement and a regional council or a territorial authority must take action in accordance with that section and notify a change to a regional policy statement, plan, or proposed plan within 5 years of the date of commencement of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “**territorial authority** have the same meaning as in the Local Government Act 2002” for the words “**district council** have the same meaning as in the Local Government Act 1974”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
 
 <a id="DLM53146"></a>
 
 #### 10 Creation of New Zealand coastal policy statement by this Act
 
-(1) For the coastal environment of the Hauraki Gulf, sections 7 and 8 of this Act must be treated as a New Zealand coastal policy statement issued under the Resource Management Act 1991.
+(1) For the coastal environment of the Hauraki Gulf, sections [7](#DLM53131) and [8](#DLM53132) of this Act must be treated as a New Zealand coastal policy statement issued under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-(2) For the coastal environment of the Hauraki Gulf, if there is a conflict between sections 7 and 8 of this Act and the provisions of any New Zealand coastal policy statement issued under the Resource Management Act 1991, the New Zealand coastal policy statement prevails.
+(2) For the coastal environment of the Hauraki Gulf, if there is a conflict between sections [7](#DLM53131) and [8](#DLM53132) of this Act and the provisions of any New Zealand coastal policy statement issued under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the New Zealand coastal policy statement prevails.
 
-(3) The provisions of section 55 of the Resource Management Act 1991 apply to the New Zealand coastal policy statement created by this section and a regional council or a territorial authority must take action in accordance with that section and notify a change to a regional policy statement, plan, or proposed plan within 5 years of the date of commencement of this Act.
+(3) The provisions of section [55](../1991/69-resource-management-act-1991.md#DLM233372) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) apply to the New Zealand coastal policy statement created by this section and a regional council or a territorial authority must take action in accordance with that section and notify a change to a regional policy statement, plan, or proposed plan within 5 years of the date of commencement of this Act.
 
 <a id="DLM53147"></a>
 
-#### 11 Statements of general policy under Conservation Act 1987 and Acts in First Schedule of that Act
+#### 11 Statements of general policy under [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) and Acts in Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) of that Act
 
-(1) For the purposes of each of the following Acts for the Hauraki Gulf, sections 7 and 8 have the same effect as a statement of general policy approved under the following specified sections:
+(1) For the purposes of each of the following Acts for the Hauraki Gulf, sections [7](#DLM53131) and [8](#DLM53132) have the same effect as a statement of general policy approved under the following specified sections:
 
-- (a) Wildlife Act 1953, section 14C:
-- (b) Marine Reserves Act 1971, section 6:
-- (c) Reserves Act 1977, section 15A:
-- (d) Wild Animal Control Act 1977, section 5:
-- (e) Marine Mammals Protection Act 1978, section 3B:
-- (f) National Parks Act 1980, section 44:
-- (g) Conservation Act 1987, section 17B:
-- (h) New Zealand Walkways Act 1990, section 4.
+- (a) [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), section [14C](../1953/31-wildlife-act-1953.md#DLM277272):
+- (b) [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), section [6](../1971/15-marine-reserves-act-1971.md#DLM398129):
+- (c) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), section [15A](../1977/66-reserves-act-1977.md#DLM444488):
+- (d) [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), section [5](../1977/111-wild-animal-control-act-1977.md#DLM16979):
+- (e) [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110), section [3B](../1978/80-marine-mammals-protection-act-1978.md#DLM25196):
+- (f) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), section [44](../1980/66-national-parks-act-1980.md#DLM37993):
+- (g) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), section [17B](../1987/65-conservation-act-1987.md#DLM104294):
+- (h) [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md), section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md).
 
-(2) Where a statement of general policy is created by this section and the Act to which that statement of general policy applies contains a provision stating that the general policy must not derogate from the provisions of that Act, the requirement in subsection (1) may be implemented for the Hauraki Gulf only to the extent that implementation does not derogate from the provisions of that Act.
+(2) Where a statement of general policy is created by this section and the Act to which that statement of general policy applies contains a provision stating that the general policy must not derogate from the provisions of that Act, the requirement in subsection [(1)](#DLM53147) may be implemented for the Hauraki Gulf only to the extent that implementation does not derogate from the provisions of that Act.
 
 (3) Where a conservation management strategy or a conservation management plan made under an Act listed in this section derogates from a statement of general policy created by this section, the requirement that the strategy or plan must not derogate from a statement of general policy does not take effect for any statement of general policy made under this section until the date that the strategy or plan is next amended or reviewed.
 
 <a id="DLM53148"></a>
 
-#### 12 Amendment to Fisheries Act 1996
+#### 12 Amendment to [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
-Section 11(2)(b) of the Fisheries Act 1996 is amended by adding the expression “; and”, and by adding the following paragraph:
+Section [11(2)(b)](../1996/88-fisheries-act-1996.md#DLM395397) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) is amended by adding the expression “; and”, and by adding the following paragraph:
 
-> - (“(c) sections 7 and 8 of the Hauraki Gulf Marine Park Act 2000 (for the Hauraki Gulf as defined in that Act)—”.
+> - (c) sections 7 and 8 of the Hauraki Gulf Marine Park Act 2000 (for the Hauraki Gulf as defined in that Act)—.
 
 <a id="DLM53149"></a>
 
-#### 13 Obligation to have particular regard to sections 7 and 8
+#### 13 Obligation to have particular regard to sections [7](#DLM53131) and [8](#DLM53132)
 
-Except as provided in sections 9 to 12, in order to achieve the purpose of this Act, all persons exercising powers or carrying out functions for the Hauraki Gulf under any Act specified in Schedule 1 must, in addition to any other requirement specified in those Acts for the exercise of that power or the carrying out of that function, have particular regard to the provisions of sections 7 and 8 of this Act.
+Except as provided in sections [9 to 12](#DLM53133), in order to achieve the purpose of this Act, all persons exercising powers or carrying out functions for the Hauraki Gulf under any Act specified in Schedule [1](#DLM53199) must, in addition to any other requirement specified in those Acts for the exercise of that power or the carrying out of that function, have particular regard to the provisions of sections [7](#DLM53131) and [8](#DLM53132) and of this Act.
 
 <a id="DLM53150"></a>
 
@@ -255,13 +273,13 @@ Except as provided in sections 9 to 12, in order to achieve the purpose of this 
 
 (1) Nothing in this Act limits or affects any title or right to ownership of the foreshore, seabed, or other land or natural resources of the Hauraki Gulf, its islands, and catchments, whether that title or right to ownership is conferred by Act, common law, or in any other manner.
 
-(2) Nothing in this Act limits or affects the ability of any person to bring a claim or to continue any existing claim in any court or tribunal relating to the foreshore, seabed, or other land or natural resources of the Hauraki Gulf, its islands, and catchments arising out of the application of the Treaty of Waitangi, or any Act, or at common law, or in any other manner.
+(2) Nothing in this Act limits or affects the ability of any person to bring a claim or to continue any existing claim in any court or tribunal relating to the foreshore, seabed, or other land or natural resources of the Hauraki Gulf, its islands, and catchments arising out of the application of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), or any Act, or at common law, or in any other manner.
 
-(3) Nothing in this section limits or affects any remedy associated with any claim referred to in subsection (2).
+(3) Nothing in this section limits or affects any remedy associated with any claim referred to in subsection [(2)](#DLM53150).
 
 <a id="DLM53151"></a>
 
-## Part 2 Hauraki Gulf Forum
+## Part 2 Hauraki Gulf forum
 
 <a id="DLM53152"></a>
 
@@ -300,31 +318,37 @@ The Forum has the following purposes:
 - (e) 6 representatives of the tangata whenua of the Hauraki Gulf and its islands appointed by the Minister, after consultation with the tangata whenua and the Minister of Maori Affairs:
 - (f) 2 further representatives appointed by the Auckland Regional Council.
 
-(3) The representatives appointed in accordance with subsection (2)(d) or (f), or subsection (5) must be members of the local authority elected in accordance with the Local Government Act 1974.
+(3) The representatives appointed in accordance with subsection [(2)(d)](#DLM53153) or [(f)](#DLM53153), or subsection [(5)](#DLM53153) must be members of the local authority elected in accordance with the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
 
-(4) The representatives appointed in accordance with subsection (2)(f) may not vote on any resolution of the Forum.
+(4) The representatives appointed in accordance with subsection [(2)(f)](#DLM53153) may not vote on any resolution of the Forum.
 
 (5) If two-thirds or more of the constituent parties agree, a local authority whose powers and functions may have an effect on the Hauraki Gulf, its islands, and catchments, and whose inclusion in the Forum will further the interests of the Forum and of the Hauraki Gulf may join the Forum as a constituent party and appoint a representative to the Forum.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “Local Electoral Act 2001” for the words “Local Government Act 1974”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
 
 <a id="DLM53155"></a>
 
 #### 17 Functions of Forum
 
-(1) To promote sections 7 and 8, the Forum has the following functions in relation to the Hauraki Gulf, its islands, and catchments:
+(1) To promote sections [7](#DLM53131) and [8](#DLM53132), the Forum has the following functions in relation to the Hauraki Gulf, its islands, and catchments:
 
 - (a) to prepare a list of strategic issues, determine a priority for action on each issue, and regularly review that list:
 - (b) to facilitate and encourage co-ordinated financial planning, where possible, by the constituent parties:
 - (c) to obtain, share, and monitor information on the state of the natural and physical resources:
 - (d) to receive reports on the completion and implementation of deeds of recognition:
-- (e) to require and receive reports from constituent parties on the development and implementation of policies and strategies to address the issues identified under paragraph (a):
-  - (f) to receive reports from the tangata whenua of the Hauraki Gulf on the development and implementation of iwi management or development plans:
-  - (g) to prepare and publish, once every 3 years, a report on the state of the environment in the Hauraki Gulf, including information on progress towards integrated management and responses to the issues identified in accordance with paragraph (a):
-  - (h) to promote and advocate the integrated management and, where appropriate, the sustainable management of the Hauraki Gulf, its islands, and catchments:
-  - (i) to encourage, share, co-ordinate where appropriate, and disseminate educational and promotional material:
-  - (j) to liaise with, and receive reports from, persons and groups having an interest in the Hauraki Gulf and business and community interests to promote an interest in the purposes of the Forum:
-  - (k) to commission research into matters relating to the functions of the Forum.
+- (e) to require and receive reports from constituent parties on the development and implementation of policies and strategies to address the issues identified under paragraph [(a)](#DLM53155):
+- (f) to receive reports from the tangata whenua of the Hauraki Gulf on the development and implementation of iwi management or development plans:
+- (g) to prepare and publish, once every 3 years, a report on the state of the environment in the Hauraki Gulf, including information on progress towards integrated management and responses to the issues identified in accordance with paragraph [(a)](#DLM53155):
+- (h) to promote and advocate the integrated management and, where appropriate, the sustainable management of the Hauraki Gulf, its islands, and catchments:
+- (i) to encourage, share, co-ordinate where appropriate, and disseminate educational and promotional material:
+- (j) to liaise with, and receive reports from, persons and groups having an interest in the Hauraki Gulf and business and community interests to promote an interest in the purposes of the Forum:
+- (k) to commission research into matters relating to the functions of the Forum.
 
-(2) When carrying out its functions under subsection (1), the Forum must have particular regard to the historic, traditional, cultural, and spiritual relationship of tangata whenua with the natural, historic, and physical resources of the Hauraki Gulf, its islands, and catchments.
+(2) When carrying out its functions under subsection [(1)](#DLM53155), the Forum must have particular regard to the historic, traditional, cultural, and spiritual relationship of tangata whenua with the natural, historic, and physical resources of the Hauraki Gulf, its islands, and catchments.
 
 <a id="DLM53156"></a>
 
@@ -332,12 +356,12 @@ The Forum has the following purposes:
 
 (1) The Forum has the powers that are reasonably necessary to carry out its functions.
 
-(2) The Forum’s powers include the powers—
+(2) The Forum's powers include the powers—
 
 - (a) to consider issues related to its purpose; and
 - (b) to receive reports from constituent parties; and
 - (c) to make recommendations to constituent parties; and
-- (d) to advise any person who requests the Forum’s advice; and
+- (d) to advise any person who requests the Forum's advice; and
 - (e) to commission or undertake those activities that are necessary to achieve its purpose.
 
 (3) The Forum must not—
@@ -351,7 +375,7 @@ The Forum has the following purposes:
 
 (1) The administrative and servicing functions of the Forum and the costs of those functions must be agreed from time to time by the Forum.
 
-(2) Unless the constituent parties agree otherwise, the costs agreed under subsection (1) must be divided equally among the constituent parties and each constituent party must pay 1 share of the costs.
+(2) Unless the constituent parties agree otherwise, the costs agreed under subsection [(1)](#DLM53157) must be divided equally among the constituent parties and each constituent party must pay 1 share of the costs.
 
 (3) Administrative and servicing costs are not payable by constituent parties who are tangata whenua representatives.
 
@@ -359,34 +383,38 @@ The Forum has the following purposes:
 
 #### 20 Costs of other activities
 
-(1) The Forum may undertake an activity under section 18(2)(e) if—
+(1) The Forum may undertake an activity under section [18(2)(e)](#DLM53156) if—
 
 - (a) a majority of the representatives agrees to undertake the activity; and
 - (b) one or more of the constituent parties (other than tangata whenua representatives) agree in advance to pay the costs of the activity.
 
 (2) If the costs of an activity are not agreed in advance, the Forum must not proceed with the activity.
 
-(3) Section 18(3) does not affect the powers of a constituent party to take proceedings and, in particular, does not affect the powers of a constituent party to enforce an agreement made in accordance with subsection (1).
+(3) Section [18(3)](#DLM53156) does not affect the powers of a constituent party to take proceedings and, in particular, does not affect the powers of a constituent party to enforce an agreement made in accordance with subsection [(1)](#DLM53158).
 
-(4) This section does not apply to the administrative and servicing functions in section 19.
+(4) This section does not apply to the administrative and servicing functions in section [19](#DLM53157).
 
 <a id="DLM53159"></a>
 
 #### 21 Presentation of report
 
-The Forum must present a copy of each report prepared by it under section 17(1)(g) to the Minister.
+The Forum must present a copy of each report prepared by it under section [17(1)(g)](#DLM53155) to the Minister.
 
 <a id="DLM53160"></a>
 
-#### 22 Forum to be joint special committee
+#### 22 Forum to be joint committee
 
-(1) Subject to section 28, the Forum is to be treated as a joint special committee of the constituent local authorities appointed under section 114S of the Local Government Act 1974.
+(1) Subject to section [28](#DLM53168), the Forum is to be treated as a joint committee of the constituent local authorities appointed under clause [30(1)(b)](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-(2) Except as provided in subsection (3), Part VA of the Local Government Act 1974 applies with any necessary modifications to the Forum.
+(2) Clauses [20](../2002/84-local-government-act-2002.md#DLM175678), [22](../2002/84-local-government-act-2002.md#DLM175681), [23](../2002/84-local-government-act-2002.md#DLM175683), [24](../2002/84-local-government-act-2002.md#DLM175684), [26](../2002/84-local-government-act-2002.md#DLM175691), [28](../2002/84-local-government-act-2002.md#DLM175696), [29](../2002/84-local-government-act-2002.md#DLM175697), [30(2)](../2002/84-local-government-act-2002.md#DLM175699), and [30(4) to (10)](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) apply with any necessary modifications to the Forum.
 
-(3) Sections 114C to 114E, 114G, 114K, 114M, 114P(1) and (3), 114Q, and 114S(2), (4), and (5) of the Local Government Act 1974 do not apply, and section 114U of the Local Government Act 1974 applies only to representatives appointed by local authorities.
+(3) The Forum may appoint such subcommittees as it considers appropriate.
 
-(4) The Forum may appoint such subcommittees as it considers appropriate.
+<details><summary>Amendment history</summary>
+
+- Section 22 was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
 
 <a id="DLM53162"></a>
 
@@ -394,7 +422,13 @@ The Forum must present a copy of each report prepared by it under section 17(1)(
 
 (1) Unless three-quarters of the representatives present at a meeting of the Forum agree otherwise, at its meetings the Forum must follow the New Zealand Standard for standing orders (NZS: 9202:1992).
 
-(2) If the Forum agrees in accordance with subsection (1) to adopt other standing orders, those standing orders must not contravene the provisions of the Local Government Act 1974, the Local Government Official Information and Meetings Act 1987, or any other Act.
+(2) If the Forum agrees in accordance with subsection [(1)](#DLM53162) to adopt other standing orders, those standing orders must not contravene the provisions of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), or any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “Local Government Act 2002” for the words “Local Government Act 1974”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
 
 <a id="DLM53164"></a>
 
@@ -408,7 +442,7 @@ The Forum must present a copy of each report prepared by it under section 17(1)(
 
 #### 25 Appointment of chairperson
 
-The Forum may from time to time appoint 1 of the representatives to act as chairperson and that chairperson holds office for the period agreed by the Forum at the time of that chairperson’s appointment.
+The Forum may from time to time appoint 1 of the representatives to act as chairperson and that chairperson holds office for the period agreed by the Forum at the time of that chairperson's appointment.
 
 <a id="DLM53166"></a>
 
@@ -417,9 +451,9 @@ The Forum may from time to time appoint 1 of the representatives to act as chair
 Each constituent party (other than tangata whenua representatives)—
 
 - (a) may acquire, hold, and dispose of real or personal property for the use of the Forum; and
-- (b) may remunerate its representative or representatives for the cost of that person’s participation in the Forum; and
+- (b) may remunerate its representative or representatives for the cost of that person's participation in the Forum; and
 - (c) must provide to the Forum such information or reports as may be required by the Forum; and
-- (d) must pay administration and servicing costs in accordance with section 19 if required to do so; and
+- (d) must pay administration and servicing costs in accordance with section [19](#DLM53157) if required to do so; and
 - (e) must pay the costs of any activity that the constituent party has agreed to pay; and
 - (f) may carry out any other functions or duties specified in this Act.
 
@@ -455,12 +489,12 @@ The Auckland Regional Council must—
 
 (1) The Minister must pay to tangata whenua representatives on the Forum, from any appropriation by Parliament for this purpose,—
 
-- (a) remuneration by way of allowances, travelling allowances, and travelling expenses in accordance with the Fees and Travelling Allowances Act 1951; and
+- (a) remuneration by way of allowances, travelling allowances, and travelling expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952); and
 - (b) after agreement between the Minister and tangata whenua representatives, made before any costs are incurred, actual and reasonable communication costs and consultation costs incurred in the course of their work as tangata whenua representatives on the Forum.
 
-(2) If there is no agreement between the Minister and tangata whenua representatives under subsection (1)(b), the Minister may make such payment to tangata whenua representatives as the Minister considers appropriate in the circumstances.
+(2) If there is no agreement between the Minister and tangata whenua representatives under subsection [(1)(b)](#DLM53169), the Minister may make such payment to tangata whenua representatives as the Minister considers appropriate in the circumstances.
 
-(3) The provisions of the Fees and Travelling Allowances Act 1951 apply to any payment made under subsection (1)(a).
+(3) The provisions of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) apply to any payment made under subsection (1)(a).
 
 <a id="DLM53170"></a>
 
@@ -474,7 +508,7 @@ No representative on the Forum is personally liable for any liability of the For
 
 (1) The Forum must, on or before 31 August each year, report to the Minister on the exercise of its powers and the carrying out of its functions during the preceding year ending on 30 June.
 
-(2) The report must identify the progress made by the Forum towards achieving the purposes of the Forum set out in section 15.
+(2) The report must identify the progress made by the Forum towards achieving the purposes of the Forum set out in section [15](#DLM53152).
 
 (3) A copy of the annual report must be presented to the House of Representatives by the Minister.
 
@@ -501,40 +535,40 @@ The purposes of the Hauraki Gulf Marine Park are—
 
 (2) The Hauraki Gulf Marine Park consists of—
 
-- (a) all conservation areas, wildlife refuges, wildlife sanctuaries, reserves, marine mammal sanctuaries, and marine reserves held, managed, or administered by the Crown from time to time in accordance with the Conservation Act 1987 or any Act in the First Schedule of that Act within the Hauraki Gulf, its islands, and coastal area:
-- (b) any reserve controlled and managed from time to time by an administering body (whether or not that administering body is a local authority) under an appointment to control and manage made in accordance with the Reserves Act 1977 or any corresponding former Act, within the Hauraki Gulf, its islands, and coastal area:
+- (a) all conservation areas, wildlife refuges, wildlife sanctuaries, reserves, marine mammal sanctuaries, and marine reserves held, managed, or administered by the Crown from time to time in accordance with the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any Act in Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) of that Act within the Hauraki Gulf, its islands, and coastal area:
+- (b) any reserve controlled and managed from time to time by an administering body (whether or not that administering body is a local authority) under an appointment to control and manage made in accordance with the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or any corresponding former Act, within the Hauraki Gulf, its islands, and coastal area:
 - (c) all foreshore and seabed that is land owned by the Crown within the Hauraki Gulf other than foreshore or seabed held for defence purposes:
 - (d) all seawater within the Hauraki Gulf:
 - (e) all land of the Crown in the Hauraki Gulf, within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971:
-- (f) all land included in the Park in accordance with section 34 or section 35:
-- (g) all mataitai reserves and taiapure-local fisheries included in the Park in accordance with section 36.
+- (f) all land included in the Park in accordance with section [34](#DLM53175) or section [35](#DLM53176):
+- (g) all mataitai reserves and taiapure-local fisheries included in the Park in accordance with section [36](#DLM53177).
 
 (3) The inclusion of seawater in the Hauraki Gulf Marine Park is to give effect to the purposes of the Park and does not—
 
 - (a) give the Crown or any other person ownership of seawater; or
 - (b) affect the responsibilities of a regional council in the coastal marine area.
 
-(4) Land to which subsection (2)(a) applies and which is used for the purposes of education, defence, police, or prisons is not a part of the Park unless the Minister responsible for that use of the land requests the Minister to include the land in the Park; and the Minister may do so by notice in the *Gazette*.
+(4) Land to which subsection [(2)(a)](#DLM53174) applies and which is used for the purposes of education, defence, police, or prisons is not a part of the Park unless the Minister responsible for that use of the land requests the Minister to include the land in the Park; and the Minister may do so by notice in the *Gazette*.
 
-(5) Despite subsection (4), the land described in Part 1 of Schedule 4 that, at the commencement of this section, is held as a reserve and is used for defence purposes—
+(5) Despite subsection [(4)](#DLM53174), the land described in Part [1](#DLM53407) of Schedule 4 that, at the commencement of this section, is held as a reserve and is used for defence purposes—
 
-- (a) must be held, and treated as classified, as an historic reserve under section 18 of the Reserves Act 1977; and
-- (b) must be treated as included in the Park under subsection (2)(a).
+- (a) must be held, and treated as classified, as an historic reserve under section [18](../1977/66-reserves-act-1977.md#DLM444607) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
+- (b) must be treated as included in the Park under subsection [(2)(a)](#DLM53174).
 
-(6) If the land or any part of the land described in Part 2 of Schedule 4 that, at the commencement of this section, is held as a reserve and is used for defence purposes, is no longer required for defence purposes, the land—
+(6) If the land or any part of the land described in Part [2](#DLM53408) of Schedule 4 that, at the commencement of this section, is held as a reserve and is used for defence purposes, is no longer required for defence purposes, the land—
 
-- (a) must be held, and treated as classified as a recreation reserve under section 17 of the Reserves Act 1977; and
-- (b) must be treated as included in the Park under subsection (2)(a).
+- (a) must be held, and treated as classified as a recreation reserve under section [17](../1977/66-reserves-act-1977.md#DLM444605) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
+- (b) must be treated as included in the Park under subsection [(2)(a)](#DLM53174).
 
-(7) Despite any provision of the Defence Act 1990 and subsection (6), the Minister of Defence may administer and manage the land or any part of the land in Part 2 of Schedule 4 jointly with the Commissioner or an administering body for the purposes of the Park as if it were a recreation reserve under section 17 of the Reserves Act 1977.
+(7) Despite any provision of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) and subsection [(6)](#DLM53174), the Minister of Defence may administer and manage the land or any part of the land in Part [2](#DLM53408) of Schedule 4 jointly with the Commissioner or an administering body for the purposes of the Park as if it were a recreation reserve under section [17](../1977/66-reserves-act-1977.md#DLM444605) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
-(8) For the purposes of subsection (7), **Commissioner** has the same meaning as in section 2 of the Reserves Act 1977.
+(8) For the purposes of subsection [(7)](#DLM53174), Commissioner has the same meaning as in section [2](../1977/66-reserves-act-1977.md#DLM444310) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
 <a id="DLM53175"></a>
 
 #### 34 Inclusion of other public land in Park
 
-(1) If the person specified in subsection (2) consents to the inclusion of land located in the Hauraki Gulf, its islands, or coastal area and described in subsection (2) in the Park, the Minister may, by notice in the *Gazette*, include the land if, in the opinion of the Minister, the inclusion of that land is in accordance with the purpose of the Park.
+(1) If the person specified in subsection [(2)](#DLM53175) consents to the inclusion of land located in the Hauraki Gulf, its islands, or coastal area and described in subsection [(2)](#DLM53175) in the Park, the Minister may, by notice in the *Gazette*, include the land if, in the opinion of the Minister, the inclusion of that land is in accordance with the purpose of the Park.
 
 (2) The following land may be included in the Park in accordance with this section:
 
@@ -546,17 +580,17 @@ The purposes of the Hauraki Gulf Marine Park are—
 
 #### 35 Inclusion of land in private ownership in Park
 
-(1) If the owner of land located in the Hauraki Gulf, its islands, or coastal area and described in subsection (2) consents to the inclusion of that land in the Park, the Minister may, by notice in the *Gazette*, and after consulting the Forum and the Conservation Board for the area where the land is located, include the land if, in the opinion of the Minister, the inclusion of that land is in accordance with the purpose of the Park.
+(1) If the owner of land located in the Hauraki Gulf, its islands, or coastal area and described in subsection [(2)](#DLM53176) consents to the inclusion of that land in the Park, the Minister may, by notice in the *Gazette*, and after consulting the Forum and the Conservation Board for the area where the land is located, include the land if, in the opinion of the Minister, the inclusion of that land is in accordance with the purpose of the Park.
 
 (2) The following land may be included in the Park in accordance with this section:
 
-- (a) land subject to a conservation covenant entered into under section 77 of the Reserves Act 1977 or section 27 of the Conservation Act 1987:
-- (b) land subject to a Nga Whenua Rahui kawenata entered into under section 77A of the Reserves Act 1977 or section 27A of the Conservation Act 1987:
-- (c) land subject to a heritage covenant entered into under section 6 of the Historic Places Act 1993:
-- (d) land subject to an open space covenant entered into under section 22 of the Queen Elizabeth the Second National Trust Act 1977:
-- (e) land subject to a declaration under section 76 of the Reserves Act 1977 that it is protected private land:
-- (f) land controlled and managed by a Minister or an administering body for the purposes of the Reserves Act 1977 where the owner has agreed to the use of land for that purpose in accordance with section 38 of that Act:
-- (g) any land in the Hauraki Gulf, other than land owned by the Crown, whether or not it is subject to a covenant referred to in paragraphs (a) to (d), within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971.
+- (a) land subject to a conservation covenant entered into under section [77](../1977/66-reserves-act-1977.md#DLM444912) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or section [27](../1987/65-conservation-act-1987.md#DLM106603) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
+- (b) land subject to a Nga Whenua Rahui kawenata entered into under section [77A](../1977/66-reserves-act-1977.md#DLM444916) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or section [27A](../1987/65-conservation-act-1987.md#DLM106607) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
+- (c) land subject to a heritage covenant entered into under section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md):
+- (d) land subject to an open space covenant entered into under section [22](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005) of the [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800):
+- (e) land subject to a declaration under section [76](../1977/66-reserves-act-1977.md#DLM444911) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) that it is protected private land:
+- (f) land controlled and managed by a Minister or an administering body for the purposes of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) where the owner has agreed to the use of land for that purpose in accordance with section [38](../1977/66-reserves-act-1977.md#DLM444666) of that Act:
+- (g) any land in the Hauraki Gulf, other than land owned by the Crown, whether or not it is subject to a covenant referred to in paragraphs [(a) to (d)](#DLM53176), within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971.
 
 <a id="DLM53177"></a>
 
@@ -577,17 +611,17 @@ If, in the opinion of the Minister, the inclusion of a taiapure-local fishery or
 - (c) changes the ownership or management of areas of land, foreshore, seabed, or the waters of the Gulf:
 - (d) limits the powers and functions of a regional council in the coastal marine area.
 
-(3) Despite subsection (1), land included in the Park in accordance with section 33(2)(a), (b), (c), or (e) continues to be held, managed, or administered in accordance with the Conservation Act 1987, or any Act in the First Schedule of that Act, if any of those Acts applies to that land.
+(3) Despite subsection [(1)](#DLM53178), land included in the Park in accordance with section [33(2)(a)](#DLM53174), [(b)](#DLM53174), [(c)](#DLM53174), or [(e)](#DLM53174) continues to be held, managed, or administered in accordance with the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), or any Act in Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) of that Act, if any of those Acts applies to that land.
 
-### Removal of land, foreshore, seabed, waters, or fisheries from Park
+### Removal of land, foreshore, seabed, waters, or fisheries from park
 
 <a id="DLM53180"></a>
 
 #### 38 Removal of Crown-owned land from Park by Order in Council
 
-(1) The Governor-General may, by Order in Council, and acting on the recommendation of the Minister, remove any land in section 33(2)(a), (b), (c), and (e) from the Park.
+(1) The Governor-General may, by Order in Council, and acting on the recommendation of the Minister, remove any land in section [33(2)(a)](#DLM53174), [(b)](#DLM53174), [(c)](#DLM53174), and [(e)](#DLM53174) from the Park.
 
-(2) The Minister, before making a recommendation to the Governor-General under subsection (1), must be satisfied that the land no longer serves the purpose of the Park and have regard to the following matters:
+(2) The Minister, before making a recommendation to the Governor-General under subsection [(1)](#DLM53180), must be satisfied that the land no longer serves the purpose of the Park and have regard to the following matters:
 
 - (a) the existing use of the land:
 - (b) the purposes of the Act under which the land is held:
@@ -597,21 +631,21 @@ If, in the opinion of the Minister, the inclusion of a taiapure-local fishery or
 
 #### 39 Removal of Crown-owned land from Park by change of status of land
 
-(1) Land, marine mammal sanctuaries, and marine reserves in section 33(2)(a), (b), and (c) may be removed from the Park by any of the following actions:
+(1) Land, marine mammal sanctuaries, and marine reserves in section [33(2)(a)](#DLM53174), [(b)](#DLM53174), and [(c)](#DLM53174) may be removed from the Park by any of the following actions:
 
-- (a) exchanging a conservation area under section 16A of the Conservation Act 1987:
-- (b) disposing of a conservation area under section 26 of the Conservation Act 1987:
-- (c) exchanging a reserve under section 15 of the Reserves Act 1977:
-- (d) revoking a reserve under section 24 of the Reserves Act 1977:
+- (a) exchanging a conservation area under section [16A](../1987/65-conservation-act-1987.md#DLM104281) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
+- (b) disposing of a conservation area under section [26](../1987/65-conservation-act-1987.md#DLM104957) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
+- (c) exchanging a reserve under section [15](../1977/66-reserves-act-1977.md#DLM444484) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
+- (d) revoking a reserve under section [24](../1977/66-reserves-act-1977.md#DLM444632) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (e) revoking or disposing of a wildlife refuge or a wildlife sanctuary:
-- (f) varying, redefining, or abolishing a marine mammal sanctuary under section 22 of the Marine Mammals Protection Act 1978:
+- (f) varying, redefining, or abolishing a marine mammal sanctuary under section [22](../1978/80-marine-mammals-protection-act-1978.md#DLM25372) of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110):
 - (g) revoking a marine reserve.
 
-(2) Before taking an action under subsection (1), the Minister must, in addition to any requirements of a relevant Act, consider the purpose of the Park and be satisfied that the land or marine reserve no longer serves the purpose of the Park.
+(2) Before taking an action under subsection [(1)](#DLM53181), the Minister must, in addition to any requirements of a relevant Act, consider the purpose of the Park and be satisfied that the land or marine reserve no longer serves the purpose of the Park.
 
-(3) A local authority or the administering body of a reserve must, before requesting the revocation of a reserve under section 24 of the Reserves Act 1977, consider the purpose of the Park.
+(3) A local authority or the administering body of a reserve must, before requesting the revocation of a reserve under section [24](../1977/66-reserves-act-1977.md#DLM444632) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), consider the purpose of the Park.
 
-(4) The notice, Order in Council, or other instrument that carries out the action in subsection (1), must state that the land, marine mammal sanctuary, or marine reserve has been removed from the Park.
+(4) The notice, Order in Council, or other instrument that carries out the action in subsection [(1)](#DLM53181), must state that the land, marine mammal sanctuary, or marine reserve has been removed from the Park.
 
 <a id="DLM53182"></a>
 
@@ -629,12 +663,12 @@ The Minister may, by notice in the *Gazette*, and after considering the purpose 
 
 (1) The Minister may, by notice in the *Gazette*, remove from the Park—
 
-- (a) any land in private ownership specified in section 35; or
+- (a) any land in private ownership specified in section [35](#DLM53176); or
 - (b) any taiapure-local fishery or mataitai reserve.
 
 (2) The Minister may remove the land, taiapure-local fishery, or mataitai reserve from the Park if the Minister considers that the inclusion of that land, taiapure-local fishery, or mataitai reserve in the Park is no longer serving the purpose of the Park.
 
-(3) The Minister must remove the land, a taiapure-local fishery, or a mataitai reserve from the Park within 20 working days (as defined in the Conservation Act 1987) of receipt of a notice requiring the removal of that land, taiapure-local fishery, or mataitai reserve from the Park, from the person whose consent was necessary for inclusion of that land, taiapure-local fishery, or mataitai reserve in the Park.
+(3) The Minister must remove the land, a taiapure-local fishery, or a mataitai reserve from the Park within 20 working days (as defined in the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)) of receipt of a notice requiring the removal of that land, taiapure-local fishery, or mataitai reserve from the Park, from the person whose consent was necessary for inclusion of that land, taiapure-local fishery, or mataitai reserve in the Park.
 
 <a id="DLM53184"></a>
 
@@ -659,14 +693,14 @@ The Chief Surveyor is authorised and directed to do such things as may be necess
 (2) A Deed of Recognition—
 
 - (a) may not relate to any water:
-- (b) may not relate to any land included in the Park in accordance with section 35.
+- (b) may not relate to any land included in the Park in accordance with section [35](#DLM53176).
 
 (3) A Deed of Recognition—
 
-- (a) may record the Crown’s or local authority’s acknowledgement referred to in subsection (1); and
+- (a) may record the Crown's or local authority's acknowledgement referred to in subsection [(1)](#DLM53187); and
 - (b) must identify the area to which the Deed of Recognition relates; and
 - (c) may acknowledge, where appropriate, any statement of relationship by any others who claim tangata whenua status with the area; and
-- (d) without limiting section 46, must identify specific opportunities for contribution by tangata whenua to the management of the area by the Crown or a local authority.
+- (d) without limiting section [46](#DLM53189), must identify specific opportunities for contribution by tangata whenua to the management of the area by the Crown or a local authority.
 
 (4) A Deed of Recognition may be amended or revoked by agreement between the parties.
 
@@ -674,13 +708,13 @@ The Chief Surveyor is authorised and directed to do such things as may be necess
 
 #### 45 Purpose of Deed of Recognition
 
-Without limiting section 46, the only purpose of a Deed of Recognition is to identify opportunities for contribution by tangata whenua to the management of an area by the Crown or a local authority.
+Without limiting section [46](#DLM53189), the only purpose of a Deed of Recognition is to identify opportunities for contribution by tangata whenua to the management of an area by the Crown or a local authority.
 
 <a id="DLM53189"></a>
 
 #### 46 Effect of Deed of Recognition
 
-Except as provided in section 44(3)(d) and section 45, a Deed of Recognition—
+Except as provided in section [44(3)(d)](#DLM53187) and section [45](#DLM53188), a Deed of Recognition—
 
 - (a) does not affect the exercise of any power or the carrying out of any function or duty by any person under any Act, regulation, or bylaw; and
 - (b) must not be taken into account by any person in the exercise of any power or the carrying out of any function or duty under any Act, regulation, or bylaw by that person; and
@@ -708,128 +742,178 @@ When the Crown or local authority enters into a Deed of Recognition, or is a par
 
 #### 49 Consequential amendments
 
-The enactments specified in Schedule 2 are amended in the manner indicated in that schedule.
+The enactments specified in Schedule [2](#DLM53403) are amended in the manner indicated in that schedule.
+
+<a id="DLM53194"></a>
+
+#### 49A Transitional provisions
+
+(1) This section applies to an application for a resource consent for the Hauraki Gulf, its islands, and catchments—
+
+- (a) made before the commencement of this Act; but
+- (b) not finally determined before the commencement of the [Hauraki Gulf Marine Park Amendment Act 2001](../2001/36-hauraki-gulf-marine-park-amendment-act-2001.md#DLM95818).
+
+(2) The continuation and completion of an application (including rights of appeal) must be in accordance with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) as if this Act had not been enacted.
+
+(3) Subsection [(4)](#DLM53194) applies to an application that, under section [119(4)](../1991/69-resource-management-act-1991.md#DLM234883) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), has been referred back to the hearing committee or Environment Court for a recommendation or report on the matters contained in sections [7](#DLM53131) and [8](#DLM53132) of this Act.
+
+(4) The Minister must consider the application as if the referral back had not been made.
+
+(5) For the purposes of subsection [(4)](#DLM53194), the time period under section [119(1)](../1991/69-resource-management-act-1991.md#DLM234883) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) begins again from the date of the commencement of the [Hauraki Gulf Marine Park Amendment Act 2001](../2001/36-hauraki-gulf-marine-park-amendment-act-2001.md#DLM95818).
+
+<details><summary>Amendment history</summary>
+
+- Sections 49A and 49B were inserted, as from 16 June 2001, by section [3](../2001/36-hauraki-gulf-marine-park-amendment-act-2001.md#DLM95824) Hauraki Gulf Marine Park Amendment Act 2001 (2001 No 36).
+
+</details>
+
+<a id="DLM53196"></a>
+
+#### 49B Applications finally determined
+
+(1) This section applies to an application for a resource consent for the Hauraki Gulf, its islands, and catchments—
+
+- (a) made before the commencement of this Act; and
+- (b) finally determined—
+  - (i) before the commencement of the [Hauraki Gulf Marine Park Amendment Act 2001](../2001/36-hauraki-gulf-marine-park-amendment-act-2001.md#DLM95818); and
+  - (ii) without complying with section [9(4)](#DLM53133) of this Act.
+
+(2) A decision (including a decision on an appeal) relating to an application has effect, on and from the date it is made, as if this Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Sections 49A and 49B were inserted, as from 16 June 2001, by section [3](../2001/36-hauraki-gulf-marine-park-amendment-act-2001.md#DLM95824) Hauraki Gulf Marine Park Amendment Act 2001 (2001 No 36).
+
+</details>
 
 <a id="DLM53198"></a>
 
 #### 50 Map to indicate boundaries
 
-The catchment area and coastal marine area of the Hauraki Gulf are indicated in general terms only on the map in Schedule 3, and do not affect the definitions of the terms **coastal marine area**, **catchment**, or **Hauraki Gulf** in section 4, or any other provision of this Act.
+The catchment area and coastal marine area of the Hauraki Gulf are indicated in general terms only on the map in Schedule [3](#DLM53404), and do not affect the definitions of the terms coastal marine area, catchment, or Hauraki Gulf in section [4](#DLM52567), or any other provision of this Act.
 
 <a id="DLM53199"></a>
 
-## Schedule 1 Acts to which Part 1 applies
+## Schedule 1 Acts to which Part [1](#DLM53130) applies
 
-s 13
+s [13](#DLM53149)
 
-Biosecurity Act 1993 (Part V)
+[Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) (Part [5](../1993/95-biosecurity-act-1993.md#DLM315367))
 
-Conservation Act 1987
+[Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-Fisheries Act 1983
+[Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
 
-Fisheries Act 1996
+[Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
-Foreshore and Seabed Endowment Revesting Act 1991
+[Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md)
 
-Harbour Boards Dry Land Endowment Revesting Act 1991
+<details><summary>Amendment history</summary>
 
-Historic Places Act 1993
+- Foreshore and Seabed Act 2004: this item was inserted, as from 25 November 2004, by section [103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) Foreshore and Seabed Act 2004 (2004 No 93).
 
-Local Government Act 1974
+</details>
+
+<details><summary>Amendment history</summary>
+
+- Foreshore and Seabed Endowment Revesting Act 1991: this item was repealed, as from 25 November 2004, by section [103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) Foreshore and Seabed Act 2004 (2004 No 93).
+
+</details>
+
+[Harbour Boards Dry Land Endowment Revesting Act 1991](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM248777)
+
+[Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
+
+[Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)
+
+[Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+
+<details><summary>Amendment history</summary>
+
+- Local Government Act 2002: this item was inserted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
 
 Marine Farming Act 1971
 
-Marine Mammals Protection Act 1978
+[Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)
 
-Marine Reserves Act 1971
+[Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837)
 
-National Parks Act 1980
+[National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 
-Native Plants Protection Act 1934
+[Native Plants Protection Act 1934](../1934/15-native-plants-protection-act-1934.md#DLM216730)
 
-New Zealand Walkways Act 1990
+[New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md)
 
-Queen Elizabeth the Second National Trust Act 1977
+[Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800)
 
-Reserves Act 1977
+[Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
 
-Resource Management Act 1991
+[Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-Soil Conservation and Rivers Control Act 1941
+[Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364)
 
-Trade in Endangered Species Act 1989
+[Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965)
 
-Wild Animal Control Act 1977
+[Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622)
 
-Wildlife Act 1953
+[Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
 
 <a id="DLM53403"></a>
 
 ## Schedule 2 Enactments amended
 
-s 49
+s [49](#DLM53193)
 
-<a id="LMS1360159"></a>
+[Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) (RS Vol 36, p 1)
 
-#### Conservation Act 1987 (RS Vol 36, p 1)
+Insert in section [17D(1)](../1987/65-conservation-act-1987.md#DLM104299), after the words “[New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md)”, the words “Hauraki Gulf Marine Park Act 2000”:
 
-Insert in section 17D(1), after the words “New Zealand Walkways Act 1990”, the words “Hauraki Gulf Marine Park Act 2000:
+Insert in section [17E(4)](../1987/65-conservation-act-1987.md#DLM104603), after the words “[Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)”, the words “Hauraki Gulf Marine Park Act 2000”.
 
-Insert in section 17E(4), after the words “Marine Mammals Protection Act 1978”, the words “Hauraki Gulf Marine Park Act 2000”.
+[Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974) (RS Vol 36, p 223)
 
-<a id="LMS1360160"></a>
+Add to Schedule [1](../1986/127-environment-act-1986.md#DLM99782), after the item “Harbours Act 1950”, the item “Hauraki Gulf Marine Park Act 2000”.
 
-#### Environment Act 1986 (RS Vol 36, p 223)
+[Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) (RS Vol 35, p 347)
 
-Add to the First Schedule, after the item “Harbours Act 1950”, the item “Hauraki Gulf Marine Park Act 2000”.
-
-<a id="LMS1360161"></a>
-
-#### Local Government Official Information and Meetings Act 1987 (RS Vol 35, p 347)
-
-Insert in Part II of the First Schedule, after the item “The Greytown Trust Lands Trustees”, the item “Hauraki Gulf Forum”.
+Insert in Part [2](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123625) of Schedule 1, after the item “The Greytown Trust Lands Trustees”, the item “Hauraki Gulf Forum”.
 
 <a id="DLM53404"></a>
 
 ## Schedule 3 Map to indicate Hauraki Gulf
 
-s 50
+s [49](#DLM53193)
 
-![Image](1-hauraki-gulf-marine-park-act-2000/2000_no_1_hauraki_gulf_marine_park_act_2000_fig1.jpg)
+![Image](1-hauraki-gulf-marine-park-act-2000/act_nzl_pub.2000_001_end_sch.3_gph.31_v1.jpg)
 
 <a id="DLM53406"></a>
 
 ## Schedule 4 Description of HMNZS Tamaki Reserve
 
-s 33(5), (6), (7)
+<a id="DLM53407"></a>
 
-<a id="LMS1360164"></a>
-
-#### Part 1 Defence Land Held as Historic Reserve
+### 1 Defence land held as historic reserve
 
 All that land comprising 2.7755 hectares, more or less, being Section 3, SO Plan 69845.
 
-<a id="LMS1360165"></a>
+<a id="DLM53408"></a>
 
-#### Part 2 Land Held as Reserve for Defence Purposes
+### 2 Land held as reserve for defence purposes
 
 All that land comprising 8.2103 hectares, more or less, being Section 1 and Section 2, SO Plan 69845.
 
 **Legislative history**
 
-1998-11-24 Introduction and first reading (Bill 244–1)
+24 November 1988 Introduction and first reading (Bill 244 - 1)
 
-1998-11-24 Second reading and referral to Transport and Environment Committee
+24 November 1988 Second reading and referral to Transport and Environment Committee
 
-1999-07-16 Reported from Transport and Environment Committee (Bill 244–2)
+16 July 1999 Reported from Transport and Environment Committee (Bill 244 - 2)
 
-1999-07-29 Consideration of report
+29 July 1999 Consideration of report
 
-2000-02-22 Committee stage (Bill 244–3)
+22 February 2000 Committee stage (Bill 244 - 3)
 
-2000-02-23 Third reading
-
-2000-02-27 Royal assent
-
-This Act is administered in the Department of Conservation.
+24 February 2000 Third reading
