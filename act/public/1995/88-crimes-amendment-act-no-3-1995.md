@@ -9,9 +9,11 @@ assent: "1995-12-15"
 
 # Crimes Amendment Act (No 3) 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/88-crimes-amendment-act-no-3-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/88-crimes-amendment-act-no-3-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/88-crimes-amendment-act-no-3-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/88/en/1995-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/88-crimes-amendment-act-no-3-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/88-crimes-amendment-act-no-3-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/88-crimes-amendment-act-no-3-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/88/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 15 December 1995
+
+This Act is administered in the Ministry of Justice
 
 An Act to amend the Crimes Act 1961
 
@@ -21,7 +23,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Crimes Amendment Act (No. 3) 1995, and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as the principal Act).
+(1) This Act may be cited as the Crimes Amendment Act (No 3) 1995, and shall be read together with and deemed part of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (hereinafter referred to as the principal Act).
 
 (2) This Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
@@ -29,10 +31,6 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 2 Rules as to granting bail
 
-(1) Section 319(2) of the principal Act is hereby amended by adding the words “or against section 49(1)(a) or section 49(1)(b) of the Domestic Violence Act 1995 (which relate to contravention of a protection order)”.
+(1) This subsection amended s [319(2)](../1961/43-crimes-act-1961.md#DLM331258) of the principal Act.
 
-(2) Section 319 of the principal Act is hereby amended by adding the following subsection:
-
-> (“(6) In deciding, in relation to any person charged with an offence against section 49(1)(a) or section 49(1)(b) of the Domestic violence Act 1995, whether or not to grant bail to that person or allow that person to go at large, the need to protect the victim of the alleged offence shall be the paramount consideration.”
-
-This Act is administered in the Ministry of Justice and the Department for Courts.
+(2) This subsection inserted s [319(6)](../1961/43-crimes-act-1961.md#DLM331258) of the principal Act.
