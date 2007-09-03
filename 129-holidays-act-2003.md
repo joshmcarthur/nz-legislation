@@ -9,15 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2007-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
-
-**Version as at:** 17 May 2007
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 December 2003
-
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -206,8 +200,7 @@ This Act—
   - (i) productivity or incentive-based payments that are not a regular part of the employee's pay:
   - (ii) payments for overtime that are not a regular part of the employee's pay:
   - (iii) any one-off or exceptional payments:
-  - (iv) any discretionary payments that the employer is not bound, under the terms of the employee's employment agreement, to pay the employee:
-  - (v) any payment of any employer contribution to a superannuation scheme for the benefit of the employee.
+  - (iv) any discretionary payments that the employer is not bound, under the terms of the employee's employment agreement, to pay the employee.
 
 (2) If it is not possible to determine an employee's ordinary weekly pay under subsection [(1)](#DLM236852), the pay must be calculated in accordance with the following formula:
 
@@ -225,13 +218,6 @@ where—
 
 1981 No 15 s 4
 
-<details><summary>Amendment history</summary>
-
-- Section 8(1)(c)(iv): amended, on 17 May 2007, by [section 119](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107383) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 8(1)(c)(v): added, on 17 May 2007, by [section 119](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107383) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-
-</details>
-
 <a id="DLM236856"></a>
 
 #### 9 Meaning of relevant daily pay
@@ -242,8 +228,7 @@ where—
 - (b) includes—
   - (i) productivity or incentive-based payments (including commission) if those payments would have otherwise been received on the day concerned:
   - (ii) payments for overtime if those payments would have otherwise been received on the day concerned:
-  - (iii) the cash value of any board or lodgings provided by the employer to the employee; but
-- (c) excludes any payment of any employer contribution to a superannuation scheme for the benefit of the employee.
+  - (iii) the cash value of any board or lodgings provided by the employer to the employee.
 
 (2) To avoid doubt, if subsection [(1)(a)](#DLM236856) is to be applied in the case of a public holiday, the amount of pay does not include any amount that would be added by virtue of section [50(1)(a)](#DLM237128) (which relates to the requirement to pay time and a half).
 
@@ -262,8 +247,6 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1)(b)(iii): amended, on 17 May 2007, by [section 120](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107384) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 9(1)(c): added, on 17 May 2007, by [section 120](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107384) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Subsection (2) was amended, as from 22 October 2004, by section [4](../2004/85-holidays-amendment-act-2004.md#DLM315693) Holidays Amendment Act 2004 (2004 No 85) by substituting the words “section 50(1)(a) (which relates to the requirement to pay time and a half)” for the expression “section 50”.
 
 </details>
@@ -349,15 +332,12 @@ In this Act, unless the context otherwise requires, **gross earnings**, in relat
 - (c) also excludes—
   - (i) any payment to reimburse the employee for any actual costs incurred by the employee related to his or her employment:
   - (ii) any payment of a reasonably assessed amount to reimburse the employee for any costs incurred by the employee related to his or her employment:
-  - (iii) any payment of any employer contribution to a superannuation scheme for the benefit of the employee.
 
 1981 No 15 s 4
 
 <details><summary>Amendment history</summary>
 
 - Paragraph (b)(iii) was amended, as from 1 April 2004, by section [15](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240793) Volunteers Employment Protection Amendment Act 2004 (2004 No 12) by substituting the words “volunteers leave” for the words “protected voluntary service or training”.
-- Section 14(c)(ii): amended, on 17 May 2007, by [section 121](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107385) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 14(c)(iii): added, on 17 May 2007, by [section 121](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107385) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1945,16 +1925,16 @@ Revoke the definition of **public holiday** in regulation [2](../../../secondary
 
 .
 
-**Notes**
+**Legislative history**
 
-### 1 General
+18 February 2003 Introduction (Bill 32-1)
 
-This is an eprint of the Holidays Act 2003. It incorporates all the amendments to the Holidays Act 2003 as at 17 May 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 16 May 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+25 February 2003 First reading and referral to Transport and Industrial Relations Committee
 
-### 2 About this eprint
+24 November 2003 Reported from Transport and Industrial Relations Committee (Bill 32-2)
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+4 December 2003 Second reading
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+9 December 2003 Committee of the whole House (Bill 32-3)
 
-Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 119 to 121](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107383)
+16 December 2003 Third reading
