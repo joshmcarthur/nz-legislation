@@ -9,72 +9,102 @@ assent: "1920-11-09"
 
 # Land Drainage Amendment Act 1920
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/56-land-drainage-amendment-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/56-land-drainage-amendment-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/56-land-drainage-amendment-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/56/en/1920-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/56-land-drainage-amendment-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/56-land-drainage-amendment-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/56-land-drainage-amendment-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/56/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 9 November 1920
 
-An Act to amend the Land Drainage Act, 1908.
+This Act is administered in the Department of Internal Affairs.
+
+An Act to amend the [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976)
 
 BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
 
 <a id="DLM192043"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Land Drainage Amendment Act, 1920, and shall be read together with and deemed part of the Land Drainage Act, 1908 (hereinafter referred to as the principal Act).
+This Act may be cited as the Land Drainage Amendment Act 1920, and shall be read together with and deemed part of the [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976) (hereinafter referred to as the principal Act).
 
 <a id="DLM192044"></a>
 
-#### 2 Representation of subdivisions.
+#### 2 Representation of subdivisions
 
-(1.) The Board of any district may, in any special order subdividing the district under section sixteen of the principal Act, or in a subsequent special order in that behalf, fix the number of Trustees to be elected for any subdivision, and may in like manner from time to time alter the representation of any subdivision.
+(1) The Board of any district may, in any resolution subdividing the district under section [16](../1908/96-land-drainage-act-1908.md#DLM166859) of the principal Act, or in a subsequent resolution in that behalf, fix the number of Trustees to be elected for any subdivision, and may in like manner from time to time alter the representation of any subdivision.
 
-(2.) The total number of Trustees to be elected for all subdivisions shall not exceed the number of Trustees for the district fixed pursuant to section four of the principal Act.
+(2) The total number of Trustees to be elected for all subdivisions shall not exceed the number of Trustees for the district fixed pursuant to section [4](../1908/96-land-drainage-act-1908.md#DLM166809) of the principal Act.
 
-(3.) In any such case there shall be at least one Trustee for each subdivision of the district.
+(3) In any such case there shall be at least one Trustee for each subdivision of the district.
 
-(4.) If any candidate consents to be nominated for more than one subdivision at any election his nomination shall in every case be void.
+(4) If any candidate consents to be nominated for more than one subdivision at any election his nomination shall in every case be void.
 
-(5.) Every special order made under this section or section sixteen of the principal Act shall be forwarded to the Minister and be gazetted by him free of charge.
+(5) Every resolution made under this section or section [16](../1908/96-land-drainage-act-1908.md#DLM166859) of the principal Act shall be forwarded to the Minister and be gazetted by him free of charge.
 
-(6.) The powers conferred on the Board by this section and by section sixteen of the principal Act may be exercised by the Governor-General by Order in Council with respect to any new district constituted under section three of the principal Act.
+(6) The powers conferred on the Board by this section and by section [16](../1908/96-land-drainage-act-1908.md#DLM166859) of the principal Act may be exercised by the Governor-General by Order in Council with respect to any new district constituted under section [3](../1908/96-land-drainage-act-1908.md#DLM166807) of the principal Act.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the word “resolution” for the words “special order” in both places that they occur. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (5) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the word “resolution” for the words “special order”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
 
 <a id="DLM192047"></a>
 
-#### 3 Rolls for subdivisions.
+#### 3 Rolls for subdivisions
 
-(1.) In any district in which the Trustees are elected separately for the various subdivisions as hereinbefore provided the ratepayers list and roll provided for in sections six to eight of the principal Act shall be prepared separately for each subdivision.
+(1) In any district in which the Trustees are elected separately for the various subdivisions as hereinbefore provided the ratepayers list and roll provided for in sections [6 to 8](../1908/96-land-drainage-act-1908.md#DLM166811) of the principal Act shall be prepared separately for each subdivision.
 
-(2.) Only those persons whose names appear on the ratepayers roll for the time being of any subdivision shall be entitled to vote at an election of Trustees for that subdivision.
+(2) Only those persons whose names appear on the ratepayers roll for the time being of any subdivision shall be entitled to vote at an election of Trustees for that subdivision.
 
 <a id="DLM192048"></a>
 
-#### 4 Travelling-expenses.
+#### 4
 
-(1.) The Board may out of its funds pay to members such reasonable actual travelling-expenses as it thinks fit. Such payment shall be made only to members who are required to travel not less than five miles (counting one way only) on the business of the Board.
+<details><summary>Amendment history</summary>
 
-(2.) Nothing in section fourteen of the principal Act shall operate to confer on the Board the powers of a County Council under any Act with respect to the travelling-expenses of the Chairman and members of the County Council.
+- Section 4 was repealed, as from 10 May 1956, by section 3(2) Land Drainage Amendment Act 1956 (1956 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM192050"></a>
 
-#### 5 Additional powers as to by-laws.
+#### 5 Additional powers as to bylaws
 
-In addition to the powers conferred on it by section fifty of the principal Act the Board shall have and may exercise the same powers to make by-laws relating to drains and drainage-works as are conferred on County Councils by any Act.
+In addition to the powers conferred on it by section [50](../1908/96-land-drainage-act-1908.md#DLM167071) of the principal Act the Board shall have and may exercise the same powers to make bylaws relating to drains and drainage works as are conferred on a territorial authority under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+
+<details><summary>Amendment history</summary>
+
+- This section was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “a territorial authority under the Local Government Act 1974” for the words “County Council by any Act”.
+- Section 5 was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “a territorial authority under the Local Government Act 2002” for the words “a territorial authority under the Local Government Act 1974”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
 
 <a id="DLM192053"></a>
 
-#### 6 Application of Fencing Act, 1908.
+#### 6 Application of Fencing Act 1908
 
-The provisions of the Fencing Act, 1908 (requiring the occupiers of adjoining lands not divided by a sufficient fence to contribute in equal proportions to the erection of such a fence), shall apply as between a Drainage Board and the occupiers of lands adjoining any drain constructed, maintained, or controlled by the Board in like manner as if such drain and the adjoining lands were lands not divided by a sufficient fence within the meaning of the said Act.
+(1) *\[Repealed\]*
+
+(2) Where any drain (not being a drain constructed, maintained, or controlled by a Drainage Board) is constructed between adjoining lands (whether such drain is throughout its course on the land of one adjoining owner or is partly on the land of one such owner and partly on the land of any other such owner or owners), such drain, together with any embankment adjacent thereto, shall for the purposes of the Fencing Act 1908 be deemed to be a fence, and the provisions of sections 31 to 35 of the Fencing Act 1908 (relating to the repair of fences) shall apply thereto accordingly as if the cleansing, maintenance, and repair of such drain, or the maintenance and repair of such embankment, were the repair of a fence.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was inserted, as from 23 August 1922, by section [20](../1922/5-land-drainage-amendment-act-1922.md#DLM195354) Land Drainage Amendment Act 1922 (1922 No 5).
+- Subsection (2) was amended, as from 2 October 1958, by section 2(b) Land Drainage Amendment Act 1958 (1958 No 73) by omitting the words “as aforesaid”.
+- Section 6(1) was repealed, as from 2 October 1958 by section 2(a) Land Drainage Amendment Act 1958 (1958 No 73).
+
+</details>
 
 <a id="DLM192057"></a>
 
-#### 7 Merger of land-drainage district in borough.
+#### 7
 
-(1.) If at any time the whole of a district under the principal Act becomes a borough or part of a borough, the district shall thereby be deemed to be abolished and the Board thereof dissolved, and all property and the control of any land or thing vested in the Board at the time of its dissolution shall thereupon be vested in the Corporation or the Council of the borough; and all liabilities and engagements of the Board, and all proceedings pending by or against the Board, shall be liabilities and engagements of, and proceedings to be carried on by or against, the Corporation or the Council of the borough.
+<details><summary>Amendment history</summary>
 
-(2.) If at any time part of a district is included in a borough, that part shall thereupon cease to form part of the district, and the provisions of section one hundred and twenty-seven of the Municipal Corporations Act, 1908, or the corresponding provisions of any Act passed in substitution therefor, shall apply in respect of that part as between the Board of the district and the Council of the borough.
+- Section 7 was repealed, as from 1 April 1980, by section [9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) Local Government Amendment Act 1979 (1979 No 59).
 
-(3.) The foregoing provisions of this section shall apply to every such merger or alteration of a district as aforesaid effected prior to the passing of this Act, and in every such case an adjustment shall be made in accordance therewith within six months after the passing of this Act.
+</details>
 
-(4.) Nothing in this section shall in any way affect the rights or interests of any bondholder or other creditor of the Board, or shall relieve the ratepayers for the time being in the area affected from their liability to pay any special rate made by the Board as security for any loan.
+*\[Repealed\]*
