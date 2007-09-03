@@ -9,9 +9,11 @@ assent: "1977-06-09"
 
 # Chateau Companies Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/4-chateau-companies-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/4-chateau-companies-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/4-chateau-companies-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/4/en/1977-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/4-chateau-companies-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/4-chateau-companies-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/4-chateau-companies-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/4/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 9 June 1977
+
+This Act is administered in the Ministry of Commerce.
 
 An Act to make special provision for the vesting of the property of specified companies in trustees upon trust to sell the same and to hold the proceeds on trust for creditors of those companies, and for matters arising therefrom
 
@@ -23,7 +25,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Chateau Companies Act 1977.
 
-(2) This Act shall be deemed to have come into force at 7.30 p.m. on the 8th day of June 1977.
+(2) This Act shall be deemed to have come into force at 7.30 pm on the 8th day of June 1977.
 
 <a id="DLM442191"></a>
 
@@ -31,15 +33,33 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 In this Act, unless the context otherwise requires,—
 
-“Bank” means a bank within the meaning of the Banking Act 1908:
+**Bank** means a person carrying on in New Zealand the business of banking
 
-“Court” means the Supreme Court:
+<details><summary>Amendment history</summary>
 
-“Minister” means the Minister of Justice:
+- The words “person carrying on in New Zealand the business of banking” were substituted, as from 30 June 1995, for the words “bank within the meaning of the Banking Act 1982” pursuant to section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md) Banking Act Repeal Act 1995 (1995 No 32).
 
-“Trustee”, in relation to any company to which this Act applies, means the trustee or trustees for the time being of the assets of that company appointed by or under section 4 of this Act.
+</details>
 
-1974, No. 27, s. 2
+**Court** means the High Court
+
+<details><summary>Amendment history</summary>
+
+- The words “High Court” in the definition of Court were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+
+</details>
+
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+<details><summary>Amendment history</summary>
+
+- Minister: substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+
+</details>
+
+**Trustee**, in relation to any company to which this Act applies, means the trustee or trustees for the time being of the assets of that company appointed by or under section [4](#DLM442504) of this Act.
+
+1974 No 27 s 2
 
 <a id="DLM442503"></a>
 
@@ -51,7 +71,7 @@ This Act shall apply to the following companies:
 - (b) Chateau Hotels Limited:
 - (c) Chateau Commodore (Timaru) Limited.
 
-1974, No. 27, s. 3
+1974 No 27 s 3
 
 <a id="DLM442504"></a>
 
@@ -59,11 +79,11 @@ This Act shall apply to the following companies:
 
 (1) There shall be a trustee of the assets of each of the companies to which this Act applies.
 
-(2) The first trustee of the assets of each of the companies specified in paragraphs (a), (b), and (c) of section 3 of this Act shall be Kenneth James Jensen of Christchurch, Chartered Accountant.
+(2) The first trustee of the assets of each of the companies specified in paragraphs [(a)](#DLM442503), [(b)](#DLM442503), and [(c)](#DLM442503) of section 3 of this Act shall be Kenneth James Jensen of Christchurch, Chartered Accountant.
 
 (3) Every trustee of the assets of any company to which this Act applies shall hold office at the pleasure of the Minister, who may from time to time appoint a different or an additional person as trustee of the assets of the company.
 
-1974, No. 27, s. 4
+1974 No 27 s 4
 
 <a id="DLM442505"></a>
 
@@ -73,46 +93,58 @@ This Act shall apply to the following companies:
 
 (2) Upon the appointment by the Minister of a different or an additional person as trustee of the assets of any company to which this Act applies, all property and rights whatsoever of the company at the time of the appointment shall be and the same are hereby vested, without conveyance or assignment, in the person or persons who are thereafter to be the trustee or trustees of the assets of the company.
 
-(3) On the vesting under subsection (1) or subsection (2) of this section of the assets of Chateau Commodore (Blenheim) Limited and Chateau Hotels Limited respectively, the trustee in whom those assets vest shall take the land described in the First Schedule to this Act free from such reservations, restrictions, encumbrances, liens, caveats, and other interests as are existing at the commencement of this Act, except the easements shown on the titles to the land and any easements intended to be granted or reserved under section 351e of the Municipal Corporations Act 1954 and any caveat placed on the title to any land by the Corporation of any borough and any provision relating to fencing.
+(3) On the vesting under subsection [(1)](#DLM442505) or subsection [(2)](#DLM442505) of this section of the assets of Chateau Commodore (Blenheim) Limited and Chateau Hotels Limited respectively, the trustee in whom those assets vest shall take the land described in Schedule [1](#DLM442533) to this Act free from such reservations, restrictions, encumbrances, liens, caveats, and other interests as are existing at the commencement of this Act, except the easements shown on the titles to the land and any easements intended to be granted or reserved under section [243](../1991/69-resource-management-act-1991.md#DLM237620) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and any caveat placed on the title to any land by the Corporation of any borough and any provision relating to fencing.
 
-(4) On the vesting under subsection (1) or subsection (2) of this section of the assets of any company to which this Act applies, the trustee in whom those assets vest shall take all personal property of the company free from all encumbrances existing at the commencement of this Act.
+(4) On the vesting under subsection [(1)](#DLM442505) or subsection [(2)](#DLM442505) of this section of the assets of any company to which this Act applies, the trustee in whom those assets vest shall take all personal property of the company free from all encumbrances existing at the commencement of this Act.
 
-(5) On the vesting under subsection (1) or subsection (2) of this section of the assets of Chateau Commodore (Blenheim) Limited and Chateau Hotels Limited respectively in a trustee, the District Land Registrar for the land registration district in which the land is situated shall without further authority than this Act and upon notification make such entries in the register and generally do all such things as may be necessary to give full effect to the provisions of this section in relation to the land specified in the First Schedule to this Act, whether in the case of land that belonged to Chateau Hotels Limited immediately before the commencement of this Act it is registered in the name of that company or of Chateau Commodore (Hotels) Limited.
+(5) On the vesting under subsection [(1)](#DLM442505) or subsection [(2)](#DLM442505) of this section of the assets of Chateau Commodore (Blenheim) Limited and Chateau Hotels Limited respectively in a trustee, the District Land Registrar for the land registration district in which the land is situated shall without further authority than this Act and upon notification make such entries in the register and generally do all such things as may be necessary to give full effect to the provisions of this section in relation to the land specified in Schedule [1](#DLM442533) to this Act, whether in the case of land that belonged to Chateau Hotels Limited immediately before the commencement of this Act it is registered in the name of that company or of Chateau Commodore (Hotels) Limited.
 
-(6) In any case where any land, other than land specified in the First Schedule to this Act, vests in a trustee under this section, the District Land Registrar for the land registration district in which the land is situated, on the deposit with him of such plans and documents as he may require, shall make such entries in the register and generally do all such things as may be necessary to give full effect to the provisions of this section.
+(6) In any case where any land, other than land specified in Schedule [1](#DLM442533) to this Act, vests in a trustee under this section, the District Land Registrar for the land registration district in which the land is situated, on the deposit with him of such plans and documents as he may require, shall make such entries in the register and generally do all such things as may be necessary to give full effect to the provisions of this section.
 
-1974, No. 27, s. 5
+1974 No 27 s 5
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 1 October 1991, by substituting a reference to “section 243 of the Resource Management Act 1991” for the reference to “section 351E of the Municipal Corporations Act 1954”.
+
+</details>
 
 <a id="DLM442507"></a>
 
 #### 6 Sale of liquor licences to vest in trustee
 
-From the commencement of this Act the trustee of the assets of any company to which this Act applies shall be deemed to be the holder of any tourist house keeper’s licence or restaurant licence issued under the Sale of Liquor Act 1962 in respect of that company, and the Clerk of the appropriate Licensing Committee shall, without further authority than this Act, amend his records and any licence accordingly.
+From the commencement of this Act the trustee of the assets of any company to which this Act applies shall be deemed to be the holder of any on-licence issued under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) in respect of that company, and the Clerk of the appropriate Licensing Committee shall, without further authority than this Act, amend his records and any licence accordingly.
+
+<details><summary>Amendment history</summary>
+
+- The Sale of Liquor Act 1962 (1962 No 139) was repealed, as from 1 April 1990, by section [230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) Sale of Liquor Act 1989 (1989 No 63).
+
+</details>
 
 <a id="DLM442509"></a>
 
 #### 7 Duties and functions of trustee
 
-(1) In the exercise in relation to the assets of any company to which this Act applies of the powers and functions conferred upon the trustee of the company by this Act, it shall be the duty of the trustee to take possession of and protect and preserve those assets, to hold them for the benefit of creditors, to manage them, to realise them, and to hold the proceeds on trust to apply the same in accordance with sections 12 and 13 of this Act.
+(1) In the exercise in relation to the assets of any company to which this Act applies of the powers and functions conferred upon the trustee of the company by this Act, it shall be the duty of the trustee to take possession of and protect and preserve those assets, to hold them for the benefit of creditors, to manage them, to realise them, and to hold the proceeds on trust to apply the same in accordance with sections [12](#DLM442515) and [13](#DLM442516) of this Act.
 
-(2) Nothing in this section shall limit the powers conferred on any such trustee by or under sections 9, 10, and 11 of this Act.
+(2) Nothing in this section shall limit the powers conferred on any such trustee by or under sections [9](#DLM442511), [10](#DLM442513), and [11](#DLM442514) of this Act.
 
-1974, No. 27, s. 12
+1974 No 27 s 12
 
 <a id="DLM442510"></a>
 
-#### 8 Trustee’s duties in respect of certain land subject to a mortgage
+#### 8 Trustee's duties in respect of certain land subject to a mortgage
 
-(1) Where any interest in land, other than land specified in the First Schedule to this Act, vests in the trustee of the assets of a company to which this Act applies pursuant to section 5 of this Act and is subject to a mortgage or charge, the trustee shall either—
+(1) Where any interest in land, other than land specified in Schedule [1](#DLM442533) to this Act, vests in the trustee of the assets of a company to which this Act applies pursuant to section [5](#DLM442505) of this Act and is subject to a mortgage or charge, the trustee shall either—
 
-- (a) Register under the Land Transfer Act 1952 transmission of the interest in the land to him; or
+- (a) Register under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) transmission of the interest in the land to him; or
 - (b) Give notice to the mortgagee or other person entitled under the charge that he does not intend so to register transmission or cannot register transmission.
 
-(2) Notice under paragraph (b) of subsection (1) of this section shall be deemed to be notice to the mortgagee or any other person entitled under the charge that the interest of the company has vested in the trustee. Thereupon the mortgagee or person entitled under the charge shall, in the event of entering into possession or selling, be liable to account to the trustee as if the trustee were the registered proprietor.
+(2) Notice under paragraph [(b)](#DLM442510) of subsection [(1)](#DLM442510) of this section shall be deemed to be notice to the mortgagee or any other person entitled under the charge that the interest of the company has vested in the trustee. Thereupon the mortgagee or person entitled under the charge shall, in the event of entering into possession or selling, be liable to account to the trustee as if the trustee were the registered proprietor.
 
-(3) In any case where the trustee does not register transmission, whether or not notice has been given under paragraph (b) of subsection (1) of this section, if the company is in possession of the interest in the land at the commencement of this Act and remains in possession thereof until the discharge of the trustee under section 17 of this Act, the interest in the land shall thereupon revest in the company, subject to any order that the Court may make in relation thereto, whether before or after the revesting. In making any such order the Court shall have regard to the good faith of the company, the length of time from the commencement of this Act, the value of the improvements made since the commencement of this Act, and all other relevant matters.
+(3) In any case where the trustee does not register transmission, whether or not notice has been given under paragraph [(b)](#DLM442510) of subsection (1) of this section, if the company is in possession of the interest in the land at the commencement of this Act and remains in possession thereof until the discharge of the trustee under section [17](#DLM442520) of this Act, the interest in the land shall thereupon revest in the company, subject to any order that the Court may make in relation thereto, whether before or after the revesting. In making any such order the Court shall have regard to the good faith of the company, the length of time from the commencement of this Act, the value of the improvements made since the commencement of this Act, and all other relevant matters.
 
-1967, No. 54, s. 80
+[1967 No 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) s [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
 <a id="DLM442511"></a>
 
@@ -137,7 +169,7 @@ From the commencement of this Act the trustee of the assets of any company to wh
 - (o) To grant powers of attorney to any person in or out of New Zealand to do any act or thing with respect to the assets or affairs of the company that the trustee could personally do by virtue of this Act:
 - (p) To consult and employ counsel, solicitors, accountants, sharebrokers, and other persons.
 
-(2) In addition to the powers given by subsection (1) of this section, but subject to the provisions of this Act, the trustee may sell by private contract—
+(2) In addition to the powers given by subsection [(1)](#DLM442511) of this section, but subject to the provisions of this Act, the trustee may sell by private contract—
 
 - (a) Any perishable property:
 - (b) Any property offered for sale by public auction or public tender and not sold:
@@ -146,15 +178,21 @@ From the commencement of this Act the trustee of the assets of any company to wh
 
   Provided that the sale shall be in accordance with the terms of the authority so conferred:
 
-- (e) Securities in any company, securities of the Government of New Zealand, and securities issued by any local authority within the meaning of Part I of the Local Authorities Loans Act 1956, if the sale is made through a member of a registered stock exchange.
+- (e) Securities in any company, securities of the Government of New Zealand, and securities issued by any local authority within the meaning of Part 1 of the Local Authorities Loans Act 1956, if the sale is made through a person authorised to undertake trading activities on a registered exchange's market (within the meaning of section 2(1) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)).
 
 (3) Before exercising any of the powers conferred by the foregoing provisions of this section, the trustee may in his discretion apply to the Court *ex parte* for directions with respect to the exercise of those powers, and the Court may, on any such application, make such order declaring the rights of persons before the Court or otherwise, as the Court thinks just.
 
-(4) Where the trustee of any company to which this Act applies refuses to meet any liability incurred by any receiver under the power conferred on him by subsection (1)(i) of this section, the trustee shall, if so requested by the receiver and on giving notice to all interested parties, apply to the Court for directions with respect to the exercise of that power, and the Court may make such order as it thinks just.
+(4) Where the trustee of any company to which this Act applies refuses to meet any liability incurred by any receiver under the power conferred on him by subsection [(1)(i)](#DLM442511) of this section, the trustee shall, if so requested by the receiver and on giving notice to all interested parties, apply to the Court for directions with respect to the exercise of that power, and the Court may make such order as it thinks just.
 
 (5) Where a document is made or executed in professed exercise of the power to sell conferred by this section, the title of any person acquiring title thereunder shall not be impeachable except on the ground of fraud, or be affected on the ground that no case has arisen to authorise the sale, or that the power was otherwise improperly or irregularly exercised.
 
-1958, No. 23, s. 7; 1967, No. 54, s. 72
+1958 No 23 s 7; [1967 No 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) s [72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(e) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words “person authorised to undertake trading activities on a registered exchange's market (within the meaning of section 2(1) of the Securities Markets Act 1988)” for the words “member of a registered stock exchange”.
+
+</details>
 
 <a id="DLM442513"></a>
 
@@ -164,15 +202,15 @@ The trustee of any company to which this Act applies may at any time terminate a
 
 Provided that after the termination of his contract the person may, within 6 months of receiving notice of the termination, apply to the Court for compensation in respect of the contract; and that Court may award such compensation in respect of the contract as it considers just and reasonable having regard to the value of the consideration provided by the person, and to all amounts and benefits that the person has received under the contract, and to the conduct of the parties.
 
-1958, No. 23, s. 5a; 1959, No. 88, s. 4
+1958 No 23 s 5A; 1959 No 88 s 4
 
 <a id="DLM442514"></a>
 
 #### 11 Court may confer additional powers on trustee
 
-In addition to the powers conferred on the trustee of any company to which this Act applies by or under sections 9 and 10 of this Act, that trustee shall have, in relation to the assets of the company, such further powers (if any) as the Court, on application by the trustee in that behalf, may confer.
+In addition to the powers conferred on the trustee of any company to which this Act applies by or under sections [9](#DLM442511) and [10](#DLM442513) of this Act, that trustee shall have, in relation to the assets of the company, such further powers (if any) as the Court, on application by the trustee in that behalf, may confer.
 
-1958, No. 23, s. 8
+1958 No 23 s 8
 
 <a id="DLM442515"></a>
 
@@ -180,7 +218,7 @@ In addition to the powers conferred on the trustee of any company to which this 
 
 (1) All money received by the trustee of the assets of a company to which this Act applies, in respect of that company, shall be paid by him as soon as practicable into a trust account established by him at a bank, and shall be applied,—
 
-- (a) First, in payment of all costs, charges, and expenses (including costs, charges, and expenses in carrying on any business) incurred by the trustee and payable under section 16 of this Act:
+- (a) First, in payment of all costs, charges, and expenses (including costs, charges, and expenses in carrying on any business) incurred by the trustee and payable under section [16](#DLM442519) of this Act:
 - (b) Secondly, in payment of the preferential payments referred to in section 308 of the Companies Act 1955 and on the terms and conditions set out in that section and in section 101 of that Act, which last-mentioned section shall apply as if the trustee were a receiver:
 - (c) Thirdly, in payment of secured debts in accordance with such order or orders as the Court may make in that behalf:
 - (d) Fourthly, in payment of the balance, if any, to such person or persons as the Court orders.
@@ -191,7 +229,7 @@ In addition to the powers conferred on the trustee of any company to which this 
 
 #### 13 Settling of scheme of payments
 
-(1) In settling any scheme of payments under section 12 of this Act, the Court shall determine—
+(1) In settling any scheme of payments under section [12](#DLM442515) of this Act, the Court shall determine—
 
 - (a) The validity and value of each security as if this Act had not been passed:
 - (b) The priority of each valid claim in respect of each asset as if this Act had not been passed:
@@ -206,15 +244,15 @@ In addition to the powers conferred on the trustee of any company to which this 
 
 (1) It shall be the duty of all persons having possession and control of any books or records or documents or other property, whatsoever and wheresoever situated, belonging to any company to which this Act applies, forthwith after the commencement of this Act, to deliver or yield up possession of all such books, records, documents, or other property as aforesaid to the trustee of the assets of the company or his authorised agent.
 
-(2) If any person fails for not less than 14 days to comply with the requirements of subsection (1) of this section, he shall be guilty of an offence, and shall be liable on summary conviction to a fine not exceeding $200, and to a further fine not exceeding $20 for every day during which the offence has continued.
+(2) If any person fails for not less than 14 days to comply with the requirements of subsection [(1)](#DLM442517) of this section, he shall be guilty of an offence, and shall be liable on summary conviction to a fine not exceeding $200, and to a further fine not exceeding $20 for every day during which the offence has continued.
 
-(3) If any person fails to comply with the requirements of subsection (1) of this section, the trustee may at any time certify the failure to the Court (whether or not an offence has been committed under subsection (2) of this section), and the Court may thereupon inquire into the matter of the failure and, after hearing any witnesses who may be produced against or by or on behalf of the alleged offender, and after hearing any statement that may be offered in defence, may punish the offender in like manner as if he had been guilty of contempt of the Court.
+(3) If any person fails to comply with the requirements of subsection [(1)](#DLM442517) of this section, the trustee may at any time certify the failure to the Court (whether or not an offence has been committed under subsection [(2)](#DLM442517) of this section), and the Court may thereupon inquire into the matter of the failure and, after hearing any witnesses who may be produced against or by or on behalf of the alleged offender, and after hearing any statement that may be offered in defence, may punish the offender in like manner as if he had been guilty of contempt of the Court.
 
-(4) It shall be no defence to any proceedings under this section that the person in possession or control of any property as aforesaid is or was a trustee of the property for the company or entitled to a lien or other charge over that property, or was a receiver or manager of the property appointed under Part VII of the Companies Act 1955.
+(4) It shall be no defence to any proceedings under this section that the person in possession or control of any property as aforesaid is or was a trustee of the property for the company or entitled to a lien or other charge over that property, or was a receiver or manager of the property appointed under Part 7 of the Companies Act 1955.
 
-(5) The rights of any person who, in accordance with this section, delivers any property to the trustee of the assets of any company to which this Act applies or his authorised agent shall continue while the trusteeship continues as if the person had not so delivered the property; and on the termination of the trusteeship, subject to the provisions of this Act and unless the Court otherwise orders, the property shall be returned to the person who delivered it or to someone who derives a right to possession of the property from that person. The provisions of this subsection shall apply whether the person who delivers the property is a receiver or manager appointed under Part VII of the Companies Act 1955, or a person entitled to a lien or charge in respect of the property, or any other person having any rights whatsoever in respect thereof.
+(5) The rights of any person who, in accordance with this section, delivers any property to the trustee of the assets of any company to which this Act applies or his authorised agent shall continue while the trusteeship continues as if the person had not so delivered the property; and on the termination of the trusteeship, subject to the provisions of this Act and unless the Court otherwise orders, the property shall be returned to the person who delivered it or to someone who derives a right to possession of the property from that person. The provisions of this subsection shall apply whether the person who delivers the property is a receiver or manager appointed under Part 7 of the Companies Act 1955, or a person entitled to a lien or charge in respect of the property, or any other person having any rights whatsoever in respect thereof.
 
-1958, No. 23, s. 9
+1958 No 23 s 9
 
 <a id="DLM442518"></a>
 
@@ -226,25 +264,25 @@ In addition to the powers conferred on the trustee of any company to which this 
 
 (3) No action or proceeding shall be proceeded with or commenced against any company to which this Act applies or against any such trustee except by leave of the Court and subject to such terms as the Court may impose.
 
-1958, No. 23, s. 10; 1974, No. 27, s. 17(2)
+1958 No 23 s 10; 1974 No 27 s 17(2)
 
 <a id="DLM442519"></a>
 
 #### 16 Expenses of administration
 
-All costs, charges, and expenses properly incurred by the trustee of the assets of any company to which this Act applies in the exercise of his powers and functions under this Act in relation to that company (including such fees, commission, or other remuneration as may be approved by the Minister in respect of the services of the trustee and any charges incurred under section 9(1)(i) of this Act) shall be payable out of the assets of that company in priority to all other claims.
+All costs, charges, and expenses properly incurred by the trustee of the assets of any company to which this Act applies in the exercise of his powers and functions under this Act in relation to that company (including such fees, commission, or other remuneration as may be approved by the Minister in respect of the services of the trustee and any charges incurred under section [9(1)(i)](#DLM442511) of this Act) shall be payable out of the assets of that company in priority to all other claims.
 
-1958, No. 23, s. 11
+1958 No 23 s 11
 
 <a id="DLM442520"></a>
 
 #### 17 Discharge of trustee
 
-(1) When the realisation of the assets of any company to which this Act applies has been completed, and all money received by the trustee of the company has been distributed in accordance with sections 12 and 13 of this Act, the Governor-General may, by Order in Council, discharge the trustee, and declare that, subject to section 8(3) of this Act, this Act shall cease to apply to the company.
+(1) When the realisation of the assets of any company to which this Act applies has been completed, and all money received by the trustee of the company has been distributed in accordance with sections [12](#DLM442515) and [13](#DLM442516) of this Act, the Governor-General may, by Order in Council, discharge the trustee, and declare that, subject to section [8(3)](#DLM442510) of this Act, this Act shall cease to apply to the company.
 
 (2) Every such Order in Council shall have effect according to its tenor.
 
-1958, No. 23, s. 12
+1958 No 23 s 12
 
 <a id="DLM442521"></a>
 
@@ -256,9 +294,9 @@ All costs, charges, and expenses properly incurred by the trustee of the assets 
 
 (3) At the end of each 6-monthly period after the commencement of this Act the trustee shall report to the Minister on the financial affairs of the company and his management thereof.
 
-(4) In each period of 12 months and within one month after his discharge under section 17 of this Act the trustee shall submit a statement of accounts, duly audited, showing in detail his receipts and payments in respect of that company.
+(4) In each period of 12 months and within one month after his discharge under section [17](#DLM442520) of this Act the trustee shall submit a statement of accounts, duly audited, showing in detail his receipts and payments in respect of that company.
 
-1975, No. 25, s. 17
+[1975 No 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) s [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md)
 
 <a id="DLM442522"></a>
 
@@ -273,41 +311,55 @@ he commits an offence and is liable on conviction on indictment to imprisonment 
 
 (2) If in any prosecution for an offence alleged to have been committed against this section it is proved that the person charged with the offence has destroyed or altered any book, document, or record as aforesaid, or has sent or attempted to send or conspired to send out of New Zealand any such book, document, or record, or any other thing, the onus of proving that in so doing he had not acted in contravention of this section shall lie on him.
 
-(3) The First Schedule to the Summary Proceedings Act 1957 is hereby amended by inserting, in its appropriate alpha-' betical order in Part II, the following item:
+(3) Schedule 1 to the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) is hereby amended by inserting, in its appropriate alphabetical order in Part [2](../1957/87-summary-proceedings-act-1957.md#DLM311185), the following item:
 
 > |  |  |  |
 > | --- | --- | --- |
-> | “The Chateau Companies Act 1977 | 19 | Destroying or altering records.” |
+> | The Chateau Companies Act 1977 | 19 | Destroying or altering records. |
 
-1975, No. 25, s. 20
+[1975 No 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) s [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md)
 
 <a id="DLM442524"></a>
 
-#### 20 Duty to report offences, etc.
+#### 20 Duty to report offences, etc
 
 If it appears to the trustee of any company to which this Act applies that any person has been guilty of any offence against this Act, or of a breach of trust or any other offence in relation to that company, he shall report the matter to the Solicitor-General.
 
-1975, No. 25, s. 21
+[1975 No 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) s [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md)
 
 <a id="DLM442525"></a>
 
-#### 21 Advances of fees of trustee, etc.
+#### 21 Advances of fees of trustee, etc
 
-(1) With the consent of the Minister of Finance, there may be advanced, out of money in the Consolidated Revenue Account appropriated by Parliament for the purpose, to the trustee of any company to which this Act applies, such amounts as the Minister may approve in respect of the remuneration of the trustee as such.
+(1) With the consent of the Minister of Finance, there may be advanced, out of public money appropriated by Parliament for the purpose, to the trustee of any company to which this Act applies, such amounts as the Minister may approve in respect of the remuneration of the trustee as such.
 
-(2) All money so advanced to any trustee shall be refunded to the Crown out of money payable to that trustee in respect of the company, and the Crown shall have all the rights of the trustee to whom the advance was made to receive and recover such money. All money so refunded to the Crown shall be credited upon receipt to the Consolidated Revenue Account.
+(2) All money so advanced to any trustee shall be refunded to the Crown out of money payable to that trustee in respect of the company, and the Crown shall have all the rights of the trustee to whom the advance was made to receive and recover such money.
 
-(3) The Minister of Finance may, on behalf of the Crown and pursuant to section 110 of the Public Revenues Act 1953, guarantee the repayment of any money borrowed by the trustee for the payment of any general expenses (including salaries) payable in the exercise of his functions by the trustee while he has insufficient revenue for the payment thereof and the payment of interest on any money so borrowed.
+(3) The Minister of Finance may, on behalf of the Crown and pursuant to the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), guarantee the repayment of any money borrowed by the trustee for the payment of any general expenses (including salaries) payable in the exercise of his functions by the trustee while he has insufficient revenue for the payment thereof and the payment of interest on any money so borrowed.
 
-1975, No. 25, s. 22
+[1975 No 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) s [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 July 1989, by section [86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “public money” for the words “money in the Consolidated Account”.
+- Subsection (2) amended, as from 1 July 1989, by section [86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by omitting the words “All money so refunded to the Crown shall be credited upon receipt to the Consolidated Account.”.
+- Subsection (3) amended, as from 1 July 1989, by section [86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “the Public Finance Act 1989” for the words “section 86 of the Public Finance Act 1877”.
+
+</details>
 
 <a id="DLM442529"></a>
 
 #### 22 Special advances to companies
 
-The Minister of Finance may advance money, or guarantee pursuant to section 110 of the Public Revenues Act 1953 the advance of money with or without securities, to the trustee of any company to which this Act applies.
+The Minister of Finance may advance money, or guarantee pursuant to the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) the advance of money with or without securities, to the trustee of any company to which this Act applies.
 
-1975, No. 25, s. 23
+[1975 No 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) s [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 22 was amended, as from 1 July 1989, by section [86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “the Public Finance Act 1989” for the words “section 86 of the Public Finance Act 1977”. Those words replaced an earlier reference to “section 110 of the Public Revenues Act 1953” pursuant to section 160 Public Finance Act 1977 (1977 No 65).
+
+</details>
 
 <a id="DLM442531"></a>
 
@@ -317,9 +369,9 @@ The Minister of Finance may advance money, or guarantee pursuant to section 110 
 
 (2) Subject to the provisions of this Act, all the provisions of the Companies Act 1955 and all rules and regulations under that Act shall, so far as they are applicable, and with the necessary modifications, apply to any company to which this Act applies:
 
-Provided that, except as otherwise provided in this Act, the provisions of the Companies Act 1955 specified in the Second Schedule to this Act shall not apply to any such company.
+Provided that, except as otherwise provided in this Act, the provisions of the Companies Act 1955 specified in Schedule [2](#DLM442534) to this Act shall not apply to any such company.
 
-1975, No. 25, s. 24
+[1975 No 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) s [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md)
 
 <a id="DLM442532"></a>
 
@@ -327,13 +379,11 @@ Provided that, except as otherwise provided in this Act, the provisions of the C
 
 Except as expressly provided in this Act, nothing in this Act shall affect any existing rights against and liabilities of any person.
 
-**SCHEDULES**
+<a id="DLM442533"></a>
 
-<a id="LMS1155922"></a>
+## Schedule 1 Land of specified companies
 
-## FIRST SCHEDULE Land of Specified Companies
-
-Section 5
+Section [5](#DLM442505)
 
 FIRST, land formerly belonging to Chateau Commodore (Blenheim) Limited, being all those parcels of land situated in the Borough of Blenheim:
 
@@ -343,8 +393,8 @@ FIRST, land formerly belonging to Chateau Commodore (Blenheim) Limited, being al
 
 Secondly, land formerly belonging to Chateau Hotels Limited, being all those parcels of land situated in the Borough of Riccarton:
 
-- (a) Containing 1.2783 hectares or thereabouts, being Lot 1 on Deposited Plan 30546 and being all of, the land in certificate of title, Volume 12F, folio 82, Canterbury Registry.
-- (b) Containing 61 square metres or thereabouts, being Lot 5 on Deposited Plan 21960 Part Rural Section 163, being all of the land in certificate of title, Volume 1B, folio 764. Canterbury Registry.
+- (a) Containing 1.2783 hectares or thereabouts, being Lot 1 on Deposited Plan 30546 and being all of the land in certificate of title, Volume 12F, folio 82, Canterbury Registry.
+- (b) Containing 61 square metres or thereabouts, being Lot 5 on Deposited Plan 21960 Part Rural Section 163, being all of the land in certificate of title, Volume 1B, folio 764, Canterbury Registry.
 - (c) Containing 980 square metres or thereabouts, being Part Rural Section 163 and being all of the land in certificate of title, Volume 138, folio 212, Canterbury Registry.
 - (d) Containing 1012 square metres or thereabouts, being Part Rural Section 163, being all of the land in certificate of title, Volume 200, folio 11, Canterbury Registry.
 - (e) Containing 1265 square metres or thereabouts, being Lot 1 on Deposited Plan 5984 Part Rural Section 163 and being all of the land in certificate of title, Volume 336, folio 301, Canterbury Registry.
@@ -354,16 +404,14 @@ Secondly, land formerly belonging to Chateau Hotels Limited, being all those par
 - (i) Containing 506 square metres or thereabouts, being Part Rural Section 163 and being all of the land in certificate of title, Volume 485, folio 213, Canterbury Registry.
 - (j) Containing 1378 square metres or thereabouts, being Part Rural Section 163 and being all of the land in certificate of title, Volume 485, folio 214, Canterbury Registry.
 - (k) Containing 766 square metres or thereabouts, being Lot 1 on Deposited Plan 13764, Part Rural Section 163 and being all of the land in certificate of title, Volume 514, folio 261, Canterbury Registry.
-- (l) Containing 761 square metres or thereabouts, being Lot 3 on Deposited Plan 16745. Part Rural Section 163 and being all of the land in certificate of title, Volume 586, folio 33, Canterbury Registry.
+- (l) Containing 761 square metres or thereabouts, being Lot 3 on Deposited Plan 16745, Part Rural Section 163 and being all of the land in certificate of title, Volume 586, folio 33, Canterbury Registry.
 - (m) Containing 1616 square metres or thereabouts, being Lot 2, Deposited Plan 16745 Part Rural Section 163 and being all of the land in certificate of title, Volume 12A, folio 545, Canterbury Registry.
 - (n) Containing 1095 square metres or thereabouts, being Lot 2, Deposited Plan 30546 and being all the land in certificate of title, Volume 12F, folio 83, Canterbury Registry.
 
-<a id="LMS1155923"></a>
+<a id="DLM442534"></a>
 
-## SECOND SCHEDULE Provisions of Companies Act that do not Apply to Companies to Which this Act Applies
+## Schedule 2 Provisions of Companies Act that do not apply to companies to which this Act applies
 
-Section 23(2)
+Section [23(2)](#DLM442531)
 
-Sections 130 to 135 (both inclusive), 152 to 162 (both inclusive), 348(2), and 350.
-
-This Act is administered in the Department of Justice.
+- Sections 130 to 135 (both inclusive), 152 to 162 (both inclusive), 348(2), and 350.
