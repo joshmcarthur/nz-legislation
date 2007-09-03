@@ -9,11 +9,11 @@ assent: "2002-03-01"
 
 # Customs and Excise Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/2-customs-and-excise-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/2-customs-and-excise-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/2-customs-and-excise-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/2/en/2002-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/2-customs-and-excise-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/2-customs-and-excise-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/2-customs-and-excise-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/2/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 March 2002
 
-**Commencement:** see section 2
+This Act is administered in the New Zealand Customs Service.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +23,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Customs and Excise Amendment Act 2002.
 
-(2) In this Act, the Customs and Excise Act 1996 is called “the principal Act”.
+(2) In this Act, the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) is called “the principal Act”.
 
 <a id="DLM131325"></a>
 
@@ -47,13 +47,13 @@ The purpose of this Act is—
 
 <a id="DLM131328"></a>
 
-## Part 2 Amendments to Customs and Excise Act 1996 and related amendments
+## Part 2 Amendments to [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and related amendments
 
 <a id="DLM131329"></a>
 
-#### 4 Third Schedule amended
+#### 4 Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) amended
 
-The Third Schedule of the principal Act is amended by revoking so much as relates to Excise item numbers 99.75.15C and 99.75.18H and Tariff items 2710.19.11 and 2710.19.29, and substituting the Excise item numbers and Tariff items and rates of duty specified in the Schedule.
+Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the principal Act is amended by revoking so much as relates to Excise item numbers 99.75.15C and 99.75.18H and Tariff items 2710.19.11 and 2710.19.29, and substituting the Excise item numbers and Tariff items and rates of duty specified in the [Schedule](#DLM131331).
 
 <a id="DLM131330"></a>
 
@@ -63,7 +63,9 @@ The Third Schedule of the principal Act is amended by revoking so much as relate
 
 (2) Regulation 4(1) of the Transit New Zealand (Apportionment and Refund of Excise Duty) Regulations 1998 is amended by inserting, after paragraph (c), the following paragraph:
 
-> - (“(ca) for search and rescue purposes in a dedicated rescue vessel; or”.
+> - (ca) for search and rescue purposes in a dedicated rescue vessel; or
+
+.
 
 (3) Regulation 5(a) of the Transit New Zealand (Apportionment and Refund of Excise Duty) Regulations 1998 is amended by omitting the expression “15.3 cents”, and substituting the expression “19.941 cents”.
 
@@ -71,34 +73,28 @@ The Third Schedule of the principal Act is amended by revoking so much as relate
 
 <a id="DLM131331"></a>
 
-## Schedule Amendments to Third Schedule of Customs and Excise Act 1996 (excise and excise-equivalent duties)
+## Schedule Amendments to Schedule 3 of Customs and Excise Act 1996 (Excise and Excise-Equivalent Duties)
 
-s 4
+s [4](#DLM131329)
 
-<a id="LMS1233640"></a>
-
-## Part A Goods manufactured in New Zealand
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Excise item number | Goods | Unit | Rates of duty |
-| 99.75.15C | - Motor spirit with a Research Octane No. (RON) less than 92 (regular grade) which, if imported, would be classified within Tariff item 2710.19.11 or 2710.19.29 | per ℓ | 38.5¢<br>*plus* 8¢<br>per g of Pb |
-| 99.75.18H | - Motor spirit with a Research Octane No. (RON) 92 or greater (premium grade) which, if imported, would be classified within Tariff item 2710.19.11 or 2710.19.29 | per ℓ | 38.5¢<br>*plus* 8¢<br>per g of Pb |
-
-<a id="LMS1233642"></a>
-
-## Part B Imported goods
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Tariff item number | Goods | Unit | Rates of duty |
-| 2710.19.11 or 2710.19.29 | - Motor spirit with a Research Octane No. (RON) less than 92 (regular grade) which, if manufactured in New Zealand, would be classified within Excise item number 99.75.15C | per ℓ | 38.5¢<br>*plus* 8¢<br>per g of Pb |
-| 2710.19.11 or 2710.19.29 | - Motor spirit with a Research Octane No. (RON) 92 or greater (premium grade) which, if manufactured in New Zealand, would be classified within Excise item number 99.75.18H | per ℓ | 38.5¢<br>*plus* 8¢<br>per g of Pb |
+> ### A Goods Manufactured in New Zealand
+>
+> |  |  |  |  |
+> | --- | --- | --- | --- |
+> | Excise item number | Goods | Unit | Rates of duty |
+> | 99.75.15C | - Motor spirit with a Research Octane No. (RON) less than 92 (regular grade) which, if imported, would be classified within Tariff item 2710.19.11 or 2710.19.29 | per l | 38.5c *plus* 8c per g of Pb |
+> | 99.75.18H | - Motor spirit with a Research Octane No. (RON) 92 or greater (premium grade) which, if imported, would be classified within Tariff item 2710.19.11 or 2710.19.29 | per l | 38.5c *plus* 8c per g of Pb |
+>
+> ### B Imported Goods
+>
+> |  |  |  |  |
+> | --- | --- | --- | --- |
+> | Tariff item number | Goods | Unit | Rates of duty |
+> | 2710.19.11 or 2710.19.29 | - Motor spirit with a Research Octane No. (RON) less than 92 (regular grade) which, if manufactured in New Zealand, would be classified within Excise item number 99.75.15C | per l | 38.5c *plus* 8c per g of Pb |
+> | 2710.19.11 or 2710.19.29 | - Motor spirit with a Research Octane No. (RON) 92 or greater (premium grade) which, if manufactured in New Zealand, would be classified within Excise item number 99.75.18H | per l | 38.5c *plus* 8c per g of Pb |
 
 **Legislative history**
 
-28 February 2002 Introduction, first reading, second reading, committee of the whole House, third reading (Bill 203–1)
+28 February 2002 Introduction, first reading, second reading, committee of the whole House, third reading (Bill 203-1)
 
 1 March 2002 Royal assent
-
-This Act is administered in the New Zealand Customs Service.
