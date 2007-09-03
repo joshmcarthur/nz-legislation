@@ -9,9 +9,11 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/1993-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 26 August 1993
+
+This Act is administered in the Department of Justice.
 
 An Act to consolidate and amend the law relating to the censoring of films, videos, books, and other publications; and to repeal the Indecent Publications Act 1963, the Films Act 1983, and the Video Recordings Act 1987
 
@@ -23,13 +25,13 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Films, Videos, and Publications Classification Act 1993.
 
-(2) Sections 2 and 5, Part VI, section 149, and sections 174 to 177 of this Act, and the First Schedule to this Act, shall come into force on the day after the date on which this Act receives the Royal assent.
+(2) Sections [2](#DLM313301) and [5](#DLM313422), Part [6](#DLM313833), section [149](#DLM314419), and sections [174 to 177](#DLM314470) of this Act, and Schedule [1](#DLM314478) to this Act, shall come into force on the day after the date on which this Act receives the Royal assent.
 
-(3) Except as provided by subsection (2) of this section, this Act shall come into force on a date to be appointed by the Governor-General by Order in Council; and one or more Orders in Council may be made appointing different dates for different provisions and for different purposes.
+(3) Except as provided by subsection [(2)](#DLM312899) of this section, this Act shall come into force on a date to be appointed by the Governor-General by Order in Council; and one or more Orders in Council may be made appointing different dates for different provisions and for different purposes.
 
 <a id="DLM313300"></a>
 
-## Part I Preliminary Provisions
+## Part 1 Preliminary provisions
 
 <a id="DLM313301"></a>
 
@@ -37,47 +39,47 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Advertising poster” means any poster, placard, photograph, or other printed pictorial matter that is intended for use in the advertising of any publication (other than a film) to the public; and includes a miniature representation of the whole or part of any such poster; and also includes any enlarged representation of the whole or any part of any such poster:
+**Advertising poster** means any poster, placard, photograph, or other printed pictorial matter that is intended for use in the advertising of any publication (other than a film) to the public; and includes a miniature representation of the whole or part of any such poster; and also includes any enlarged representation of the whole or any part of any such poster
 
-“Authorised distributor”, in relation to a publication, means—
+**Authorised distributor**, in relation to a publication, means—
 
 - (a) The person who appears to the Classification Office to be lawfully entitled to distribute the publication in New Zealand; or
 - (b) Where there is no such person, the owner of the publication:
 
-“Board of Review” or “Board” means the Film and Literature Board of Review established by section 91 of this Act:
+**Board of Review** or **Board** means the Film and Literature Board of Review established by section [91](#DLM313874) of this Act
 
-“Book”—
+**Book**—
 
 - (a) Means any book, magazine, or periodical, whether in manuscript or final form; but
 - (b) Does not include a newspaper published at intervals of less than one month:
 
-“Broadcasting” has the same meaning as in section 2 of the Broadcasting Act 1989:
+**Broadcasting** has the same meaning as in section [2](../1989/25-broadcasting-act-1989.md#DLM155371) of the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364)
 
-“Cassette”, in relation to a video recording, means any case in which the video recording is kept and from which the video recording need not be removed in order for the video recording to be viewed:
+**Cassette**, in relation to a video recording, means any case in which the video recording is kept and from which the video recording need not be removed in order for the video recording to be viewed
 
-“Chief Censor” means the Chief Censor of Film and Literature appointed under section 80(1) of this Act:
+**Chief Censor** means the Chief Censor of Film and Literature appointed under section [80(1)](#DLM313851) of this Act
 
-“Classification” means the classification given to a publication under section 23 or section 55 or section 56 of this Act:
+**Classification** means the classification given to a publication under section [23](#DLM313453) or section [55](#DLM313812) or section [56](#DLM313814) of this Act
 
-“Classification Office” means the Office of Film and Literature Classification established under section 76 of this Act:
+**Classification Office** means the Office of Film and Literature Classification established under section [76](#DLM313843) of this Act
 
-“Classification officer” means a person appointed as a classification officer pursuant to section 80(2) of this Act:
+**Classification officer** means a person appointed as a classification officer pursuant to section [80(2)](#DLM313851) of this Act
 
-“Complaints officer” means a person designated under clause 3 of the First Schedule to this Act as a complaints officer:
+**Complaints officer** means a person designated under clause [3](#DLM314486) of Schedule 1 to this Act as a complaints officer
 
-“Deputy Chief Censor” means the Deputy Chief Censor of Film and Literature appointed under section 80(1) of this Act:
+**Deputy Chief Censor** means the Deputy Chief Censor of Film and Literature appointed under section [80(1)](#DLM313851) of this Act
 
-“Description” means the description of the contents of a film assigned to it under this Act:
+**Description** means the description of the contents of a film assigned to it under this Act
 
-“Display case”, in relation to a video recording, means any case or other container (other than a case or container that is not intended to be displayed to the public)—
+**Display case**, in relation to a video recording, means any case or other container (other than a case or container that is not intended to be displayed to the public)—
 
 - (a) In which the video recording is kept, or that is displayed, in any premises in which video recordings are supplied or offered for supply, to indicate that the video recording is available for supply; and
 - (b) That shows the title of that video recording; and
 - (c) That must be removed before the video recording can be viewed:
 
-“Exhibit”, in relation to a sound recording, means to play that sound recording:
+**Exhibit**, in relation to a sound recording, means to play that sound recording
 
-“Exhibit to the public”, in relation to a film,—
+**Exhibit to the public**, in relation to a film,—
 
 - (a) Means to screen or arrange or organise the screening of, or to assist any other person to screen or arrange or organise the screening of, the film—
   - (i) To the public, or any section of the public; or
@@ -87,113 +89,147 @@ In this Act, unless the context otherwise requires,—
 
 - (b) Does not include the broadcasting of the film;—
 
-  and “public exhibition” has a corresponding meaning:
+and **public exhibition** has a corresponding meaning
 
-“Film” means a cinematograph film, a video recording, and any other material record of visual moving images that is capable of being used for the subsequent display of those images; and includes any part of any film, and any copy or part of a copy of the whole or any part of a film:
+**Film** means a cinematograph film, a video recording, and any other material record of visual moving images that is capable of being used for the subsequent display of those images; and includes any part of any film, and any copy or part of a copy of the whole or any part of a film
 
-“Film poster” means any poster, placard, video slick, photograph, or other printed pictorial matter that is intended for use in the advertising or exhibition of any film to the public; and includes a miniature representation of the whole or part of any such poster; and also includes any enlarged representation of the whole or any part of any such poster:
+**Film poster** means any poster, placard, video slick, photograph, or other printed pictorial matter that is intended for use in the advertising or exhibition of any film to the public; and includes a miniature representation of the whole or part of any such poster; and also includes any enlarged representation of the whole or any part of any such poster
 
-“Information Unit” means the Information Unit established under section 88 of this Act:
+**Information Unit** means the Information Unit established under section [88](#DLM313869) of this Act
 
-“Inspector” means an Inspector of Publications holding office under subsection (1) or subsection (2) of section 103 of this Act; and includes a member of the Police:
+**Inspector** means an Inspector of Publications holding office under subsection [(1)](#DLM313889) or subsection [(2)](#DLM313889) of section 103 of this Act; and includes a member of the Police
 
-“Interim restriction order”,—
+**Interim restriction order**,—
 
-- (a) In Part IV of this Act, means an order made under section 49 of this Act:
-- (b) In Part V of this Act, means an order made under section 67 of this Act:
+- (a) In Part [4](#DLM313494) of this Act, means an order made under section [49](#DLM313805) of this Act:
+- (b) In Part [5](#DLM313816) of this Act, means an order made under section [67](#DLM313828) of this Act:
 
-“Issue”, in relation to a serial publication, means a separately published part of that publication:
+**Issue**, in relation to a serial publication, means a separately published part of that publication
 
-“Label” means a label issued in respect of a film under this Act:
+**Label** means a label issued in respect of a film or other publication under this Act
 
-“Labelling body” means the body for the time being approved by the Minister under section 72 of this Act:
+<details><summary>Amendment history</summary>
 
-“Minister” means the Minister of Internal Affairs:
+- Label: this definition was amended, as from 21 May 2005, by section [3(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333258) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by inserting the words “or other publication” after the word “film”.
 
-“Newspaper” means any newspaper within the meaning of the Newspapers and Printers Act 1955, or any periodical publication that is published (whether in New Zealand or elsewhere) at intervals not exceeding 40 days, or any copy of, or part of any copy of, any newspaper as so defined; and every publication that at any time accompanies and is distributed along with any newspaper shall be deemed to form part of the newspaper:
+</details>
 
-“Objectionable” has the meaning given to it in section 3 of this Act:
+**Labelling body** means the body for the time being approved by the Minister under section [72](#DLM313837) of this Act
 
-“Package” includes anything in which goods may be cased, covered, enclosed, contained, or packed:
+**Minister** means the Minister of Internal Affairs
 
-“Premises” means any building, enclosure, ground, or open-air space:
+**Newspaper** means any periodical publication published (whether in New Zealand or elsewhere) at intervals not exceeding 40 days, or any copy of, or part of any copy of, any such publication; and includes every publication that at any time accompanies and is distributed along with any newspaper
 
-“Printed matter” means any book, paper, pamphlet, periodical, letterpress, print, picture, photograph, lithograph, or other reproduction; but does not include—
+<details><summary>Amendment history</summary>
 
-- (a) Any newspaper registered under the Newspapers and Printers Act 1955; or
-- (b) Any printed matter of a purely official, religious, social, professional, scholastic, commercial, business, or trading character:
+- Newspaper: this definition was substituted, as from 27 April 1995, by section [3](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359360) Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 
-“Private residence” means a place of residence of any person in respect of which that person has the exclusive right of occupation; and includes—
+</details>
+
+**Objectionable** has the meaning given to it in section [3](#DLM313407) of this Act
+
+**Package** includes anything in which goods may be cased, covered, enclosed, contained, or packed
+
+**Premises** means any building, enclosure, ground, or open-air space
+
+**Printed matter** means any book, letterpress, lithograph, newspaper, pamphlet, paper, periodical, photograph, picture, print, or other reproduction; but does not include any reproduction of a purely business, commercial, official, professional, religious, scholastic, social, or trading character
+
+<details><summary>Amendment history</summary>
+
+- Printed matter: this definition was substituted, as from 27 April 1995, by section [4(1)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363) Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
+
+</details>
+
+**Private residence** means a place of residence of any person in respect of which that person has the exclusive right of occupation; and includes—
 
 - (a) Private rooms in any hotel, hostel, apartment building, or boardinghouse; and
 - (b) Motel units, cabins, and baches; and
 - (c) Any other places of temporary residence,—
 
-whether self-contained or not:
+whether self-contained or not
 
-“Publication” means—
+**Publication** means—
 
 - (a) Any film, book, sound recording, picture, newspaper, photograph, photographic negative, photographic plate, or photographic slide:
 - (b) Any print or writing:
-- (c) Any paper or other thing—
-  - (i) That has printed or impressed upon it, or otherwise shown upon it, any word, statement, sign, or representation; or
-  - (ii) On which is recorded or stored any information that, by the use of any computer or other electronic device, is capable of being reproduced or shown as any word, statement, sign, or representation:
+- (c) a paper or other thing that has printed or impressed upon it, or otherwise shown upon it, 1 or more (or a combination of 1 or more) images, representations, signs, statements, or words:
+- (d) a thing (including, but not limited to, a disc, or an electronic or computer file) on which is recorded or stored information that, by the use of a computer or other electronic device, is capable of being reproduced or shown as 1 or more (or a combination of 1 or more) images, representations, signs, statements, or words:
 
-“Public display”,—
+<details><summary>Amendment history</summary>
+
+- Publication: paragraph (c) of this definition was substituted, as from 22 February 2005, by section [3(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333258) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Publication: paragraph (d) of this definition was inserted, as from 22 February 2005, by section [3(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333258) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
+
+**Public display**,—
 
 - (a) In relation to a publication, means the display of that publication in a public place in circumstances that may reasonably be taken to indicate that the publication is available for supply:
 - (b) In relation to an advertising poster or a film poster, means the display of the poster in a public place in circumstances that may reasonably be taken to indicate that the publication to which the poster relates is available for supply:
 
-“Public place” has the same meaning as in section 2 of the Summary Offences Act 1981:
+**Public place** has the same meaning as in section [2](../1981/113-summary-offences-act-1981.md#DLM53353) of the [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347)
 
-“Rating” means the description of the audience for which a film is suitable (as determined in accordance with regulations made under this Act) assigned to a film under this Act:
+**Rating** means the description of the audience for which a film is suitable (as determined in accordance with regulations made under this Act) assigned to a film under this Act
 
-“Register” means the Register of Classification Decisions kept under section 39 of this Act:
+**Register** means the Register of Classification Decisions kept under section [39](#DLM313482) of this Act
 
-“Restricted publication” means a publication that is classified under section 23(2)(c) of this Act:
+**Restricted publication** means a publication that is classified under section [23(2)(c)](#DLM313453) of this Act
 
-“Search warrant” means a warrant issued under section 109 of this Act:
+**Search warrant** means a warrant issued under section [109](#DLM313896) or section [109A](#DLM313899) or section [109B](#DLM314101)
 
-“Secretary” means the Secretary for Internal Affairs:
+<details><summary>Amendment history</summary>
 
-“Serial publication”—
+- Search warrant: this definition was amended, as from 22 February 2005, by section [23(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the words “or section 109A or section 109B” for the words “of this Act”.
+
+</details>
+
+**Secretary** means the Secretary for Internal Affairs
+
+**Serial publication**—
 
 - (a) Means—
   - (i) A magazine or periodical published at substantially regular intervals:
   - (ii) Any printed publication divided into parts that are published separately at intervals; but
 - (b) Does not include a newspaper published at intervals of less than one month:
 
-“Serial publication order” means an order made under section 37(1) of this Act:
+**Serial publication order** means an order made under section [37(1)](#DLM313477) of this Act
 
-“Supply” means to sell, or deliver by way of hire, or offer for sale or hire:
+**Supply** means to sell, or deliver by way of hire, or offer for sale or hire
 
-“Supply to the public”, in relation to a film,—
+**Supply to the public**, in relation to a film,—
 
 - (a) Means supply by way of sale, hire, exchange, or loan, in the course of any business; and includes sale, hire, exchange, or loan by—
   - (i) Any public library; or
   - (ii) Any club or association, whether public or private, and whether incorporated or unincorporated, that, as part of its activities, makes films available to its members; but
 - (b) Does not include any supply of any film to any person who makes or distributes or supplies films, unless that person intends to supply that film to the public or, in the case of a club or association to which paragraph (a)(ii) of this definition applies, to its members;—
 
-and “public supply” has a corresponding meaning:
+and **public supply** has a corresponding meaning
 
-“Video game” means any video recording that is designed for use wholly or principally as a game:
+**Video game** means any video recording that is designed for use wholly or principally as a game
 
-“Video recording” means any disc, magnetic tape, or solid state recording device containing information by the use of which one or more series of visual images may be produced electronically and shown as a moving picture:
+**Video recording** means any disc, magnetic tape, or solid state recording device containing information by the use of which one or more series of visual images may be produced electronically and shown as a moving picture
 
-“Video slick”, in relation to a video recording, means any leaflet or notice (whether with or without illustrations or photographs) that contains information about the video recording and is intended to be affixed to, or inserted inside any sleeve of, any display case:
+**Video slick**, in relation to a video recording, means any leaflet or notice (whether with or without illustrations or photographs) that contains information about the video recording and is intended to be affixed to, or inserted inside any sleeve of, any display case
 
-“Wholesale distributor” means any person who imports for sale in New Zealand otherwise than to the public any printed matter published outside New Zealand:
+**Wholesale distributor** means any person who imports for sale in New Zealand otherwise than to the public any printed matter published outside New Zealand
 
-“Working day” means any day of the week other than—
+**Working day** means any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (b) A day in the period commencing with the 25th day of December in any year and ending with the 15th day of January in the following year.
 
 <a id="DLM313407"></a>
 
-#### 3 Meaning of “objectionable”
+#### 3 Meaning of **objectionable**
 
 (1) For the purposes of this Act, a publication is objectionable if it describes, depicts, expresses, or otherwise deals with matters such as sex, horror, crime, cruelty, or violence in such a manner that the availability of the publication is likely to be injurious to the public good.
+
+(1A) Without limiting subsection [(1)](#DLM313407), a publication deals with a matter such as sex for the purposes of that subsection if—
+
+- (a) the publication is or contains 1 or more visual images of 1 or more children or young persons who are nude or partially nude; and
+- (b) those 1 or more visual images are, alone, or together with any other contents of the publication, reasonably capable of being regarded as sexual in nature.
+
+(1B) Subsection [(1A)](#DLM313407) is for the avoidance of doubt.
 
 (2) A publication shall be deemed to be objectionable for the purposes of this Act if the publication promotes or supports, or tends to promote or support,—
 
@@ -204,7 +240,7 @@ and “public supply” has a corresponding meaning:
 - (e) Bestiality; or
 - (f) Acts of torture or the infliction of extreme violence or extreme cruelty.
 
-(3) In determining, for the purposes of this Act, whether or not any publication (other than a publication to which subsection (2) of this section applies) is objectionable or should be given a classification other than objectionable, particular weight shall be given to the extent and degree to which, and the manner in which, the publication—
+(3) In determining, for the purposes of this Act, whether or not any publication (other than a publication to which subsection [(2)](#DLM313407) of this section applies) is objectionable or should in accordance with section [23(2)](#DLM313453) be given a classification other than objectionable, particular weight shall be given to the extent and degree to which, and the manner in which, the publication—
 
 - (a) Describes, depicts, or otherwise deals with—
   - (i) Acts of torture, the infliction of serious physical harm, or acts of significant cruelty:
@@ -215,9 +251,9 @@ and “public supply” has a corresponding meaning:
 - (b) Exploits the nudity of children, or young persons, or both:
 - (c) Degrades or dehumanises or demeans any person:
 - (d) Promotes or encourages criminal acts or acts of terrorism:
-- (e) Represents (whether directly or by implication) that members of any particular class of the public are inherently inferior to other members of the public by reason of any characteristic of members of that class, being a characteristic that is a prohibited ground of discrimination specified in section 21(1) of the Human Rights Act 1993.
+- (e) Represents (whether directly or by implication) that members of any particular class of the public are inherently inferior to other members of the public by reason of any characteristic of members of that class, being a characteristic that is a prohibited ground of discrimination specified in section [21(1)](82-human-rights-act-1993.md#DLM304475) of the [Human Rights Act 1993](82-human-rights-act-1993.md#DLM304211).
 
-(4) In determining, for the purposes of this Act, whether or not any publication (other than a publication to which subsection (2) of this section applies) is objectionable or should be given a classification other than objectionable, the following matters shall also be considered:
+(4) In determining, for the purposes of this Act, whether or not any publication (other than a publication to which subsection [(2)](#DLM313407) of this section applies) is objectionable or should in accordance with section [23(2)](#DLM313453) be given a classification other than objectionable, the following matters shall also be considered:
 
 - (a) The dominant effect of the publication as a whole:
 - (b) The impact of the medium in which the publication is presented:
@@ -226,13 +262,97 @@ and “public supply” has a corresponding meaning:
 - (e) The purpose for which the publication is intended to be used:
 - (f) Any other relevant circumstances relating to the intended or likely use of the publication.
 
+<details><summary>Amendment history</summary>
+
+- Subsections (1A) and (1B) were inserted, as from 22 February 2005, by section [4(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333259) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsections (3) and (4) were amended, as from 22 February 2005, by section [4(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333259) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by inserting the words “in accordance with section 23(2)” after the word “should”..
+
+</details>
+
+<a id="DLM313410"></a>
+
+#### 3A Publication may be age-restricted if it contains highly offensive language likely to cause serious harm
+
+(1) A publication to which subsection [(2)](#DLM313410) applies may be classified as a restricted publication under section [23(2)(c)(i)](#DLM313453).
+
+(2) This subsection applies to a publication that contains highly offensive language to such an extent or degree that the availability of the publication would be likely, if not restricted to persons who have attained a specified age, to cause serious harm to persons under that age.
+
+(3) In this section, **highly offensive language** means language that is highly offensive to the public in general.
+
+<details><summary>Amendment history</summary>
+
+- Sections 3A to 3D were inserted, as from 22 February 2005, by section [5](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333260) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section [6](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333266) of that Act as to the transitional provision.
+
+</details>
+
+<a id="DLM313413"></a>
+
+#### 3B Publication may be age-restricted if likely to be injurious to public good for specified reasons
+
+(1) A publication to which subsection [(2)](#DLM313413) applies may be classified as a restricted publication under section [23(2)(c)(i)](#DLM313453).
+
+(2) This subsection applies to a publication that contains material specified in subsection [(3)](#DLM313413) to such an extent or degree that the availability of the publication would, if not restricted to persons who have attained a specified age, be likely to be injurious to the public good for any or all of the reasons specified in subsection [(4)](#DLM313413).
+
+(3) The material referred to in subsection [(2)](#DLM313413) is material that—
+
+- (a) describes, depicts, expresses, or otherwise deals with—
+  - (i) harm to a person's body whether it involves infliction of pain or not (for example, self-mutilation or similarly harmful body modification) or self-inflicted death; or
+  - (ii) conduct that, if imitated, would pose a real risk of serious harm to self or others or both; or
+  - (iii) physical conduct of a degrading or dehumanising or demeaning nature; or
+- (b) is or includes 1 or more visual images—
+  - (i) of a person's body; and
+  - (ii) that, alone, or together with any other contents of the publication, are of a degrading or dehumanising or demeaning nature.
+
+(4) The reasons referred to in subsection [(2)](#DLM313413) are that the general levels of emotional and intellectual development and maturity of persons under the specified age mean that the availability of the publication to those persons would be likely to—
+
+- (a) cause them to be greatly disturbed or shocked; or
+- (b) increase significantly the risk of them killing, or causing serious harm to, themselves, others, or both; or
+- (c) encourage them to treat or regard themselves, others, or both, as degraded or dehumanised or demeaned.
+
+<details><summary>Amendment history</summary>
+
+- Sections 3A to 3D were inserted, as from 22 February 2005, by section [5](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333260) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section [6](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333266) of that Act as to the transitional provision.
+
+</details>
+
+<a id="DLM313415"></a>
+
+#### 3C Procedure for classification under sections [3A](#DLM313410) and [3B](#DLM313413)
+
+In determining whether to classify a publication as a restricted publication in accordance with section [3A](#DLM313410) or section [3B](#DLM313413), the Classification Office must consider the matters specified in paragraphs [(a) to (f)](#DLM313407) of section 3(4).
+
+<details><summary>Amendment history</summary>
+
+- Sections 3A to 3D were inserted, as from 22 February 2005, by section [5](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333260) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section [6](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333266) of that Act as to the transitional provision.
+
+</details>
+
+<a id="DLM313417"></a>
+
+#### 3D How sections [3A](#DLM313410) and [3B](#DLM313413) relate to sections [3](#DLM313407) and [23(2)(c)](#DLM313453)
+
+Sections [3A](#DLM313410) and [3B](#DLM313413) are not limited by section [3](#DLM313407), and do not limit the Classification Office's power under sections [3](#DLM313407) and [23(2)(c)](#DLM313453) to classify a publication as a restricted publication.
+
+<details><summary>Amendment history</summary>
+
+- Sections 3A to 3D were inserted, as from 22 February 2005, by section [5](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333260) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section [6](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333266) of that Act as to the transitional provision.
+
+</details>
+
 <a id="DLM313419"></a>
 
-#### 4 Whether publication objectionable a matter of expert judgment
+#### 4 Classification of publications a matter of expert judgment
 
-(1) The question whether or not a publication is objectionable is a matter for the expert judgment of the person or body authorised or required, by or pursuant to this Act, to determine it, and evidence as to, or proof of, any of the matters or particulars that the person or body is required to consider in determining that question is not essential to its determination.
+(1) The question whether or not a publication is objectionable or should in accordance with section [23(2)](#DLM313453) be given a classification other than objectionable is a matter for the expert judgment of the person or body authorised or required, by or pursuant to this Act, to determine it, and evidence as to, or proof of, any of the matters or particulars that the person or body is required to consider in determining that question is not essential to its determination.
 
-(2) Without limiting subsection (1) of this section, where evidence as to, or proof of, any such matters or particulars is available to the body or person concerned, that body or person shall take that evidence or proof into consideration.
+(2) Without limiting subsection [(1)](#DLM313419) of this section, where evidence as to, or proof of, any such matters or particulars is available to the body or person concerned, that body or person shall take that evidence or proof into consideration.
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 4 was amended, as from 22 February 2005, by section [7(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333268) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the words “Classification of publications” for the words “Whether publication objectionable”.
+- Subsection (1) was amended, as from 22 February 2005, by section [7(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333268) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by inserting the words “or should in accordance with section 23(2) be given a classification other than objectionable” after the words “is objectionable”.
+
+</details>
 
 <a id="DLM313422"></a>
 
@@ -242,31 +362,31 @@ This Act binds the Crown.
 
 <a id="DLM313423"></a>
 
-## Part II Labelling of Films
+## Part 2 Labelling of films
 
-### Labelling Requirements
+### Labelling requirements
 
 <a id="DLM313425"></a>
 
 #### 6 Films to be labelled
 
-(1) Subject to sections 7 and 8 of this Act, a film must not be supplied to the public or offered for supply to the public unless—
+(1) Subject to sections [7](#DLM313426) and [8](#DLM313427) of this Act, a film must not be supplied to the public or offered for supply to the public unless—
 
 - (a) A label has been issued in respect of that film; and
 - (b) The requirements of this Act with respect to the affixing of that label are complied with.
 
-(2) Subject to sections 7 and 8 of this Act, a film must not be exhibited to the public unless—
+(2) Subject to sections [7](#DLM313426) and [8](#DLM313427) of this Act, a film must not be exhibited to the public unless—
 
 - (a) A label has been issued in respect of that film; and
 - (b) The requirements of this Act with respect to the display and advertisement of the contents of that label are complied with.
 
-1983, No. 130, ss. 7, 8; 1987, No. 85, s. 5
+1983 No 130 ss 7, 8; 1987 No 85 s 5
 
 <a id="DLM313426"></a>
 
 #### 7 Trade screenings
 
-Section 6 of this Act does not apply in respect of the private screening, for commercial purposes, of any film where—
+Section [6](#DLM313425) of this Act does not apply in respect of the private screening, for commercial purposes, of any film where—
 
 - (a) That screening is by—
   - (i) The maker, owner, or distributor of the film; or
@@ -274,18 +394,18 @@ Section 6 of this Act does not apply in respect of the private screening, for co
 - (b) That screening is to any person engaged in the film industry, or in any industry closely associated with the film industry; and
 - (c) That screening is carried out in accordance with normal trade practice before the maker, owner, or distributor applies for the issue of a label in respect of the film.
 
-1983, No. 130, s. 6
+1983 No 130 s 6
 
 <a id="DLM313427"></a>
 
 #### 8 Films exempt from labelling requirements
 
-(1) Subject to subsections (2) and (3) of this section, section 6 of this Act does not apply in respect of any of the following films:
+(1) Subject to subsections [(2)](#DLM313427) and [(3)](#DLM313427) of this section, section [6](#DLM313425) of this Act does not apply in respect of any of the following films:
 
 - (a) Any film owned, produced, or sponsored by, and relating to the policy, functions, or operations of,—
-  - (i) Any Government Department named in Part I of the First Schedule to the Ombudsmen Act 1975:
-  - (ii) Any organisation named in Part II of the First Schedule to the Ombudsmen Act 1975 or in the First Schedule to the Official Information Act 1982:
-  - (iii) Any local organisation named or specified in Part III of the First Schedule to the Ombudsmen Act 1975:
+  - (i) Any Government Department named in Part [1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 to the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983):
+  - (ii) Any organisation named in Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 to the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) or in Schedule [1](../1982/156-official-information-act-1982.md#DLM65921) to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784):
+  - (iii) Any local organisation named or specified in Part [3](../1975/9-ombudsmen-act-1975.md#DLM431685) of Schedule 1 to the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983):
 - (b) Any film directly related wholly or principally to personnel training and development, or public, business, or industrial administration, management, and organisation:
 - (c) Any film depicting wholly or principally agricultural, industrial, or manufacturing processes or technological development:
 - (d) Any pure, applied, physical, or natural scientific film:
@@ -295,7 +415,7 @@ Section 6 of this Act does not apply in respect of the private screening, for co
 - (h) Any film depicting wholly or principally sporting events or recreational activities:
 - (i) Any film that is designed to provide a record of an event or occasion (such as a wedding) for those who took part in the event or occasion or are connected with those who did so:
 - (j) Any film depicting wholly or mainly surgical or medical techniques and used for educational and instructional purposes:
-- (k) Any film that is wholly or mainly a commercial advertisement relating to the advertiser’s or sponsor’s activities:
+- (k) Any film that is wholly or mainly a commercial advertisement relating to the advertiser's or sponsor's activities:
 - (l) Any film directly related to the curriculum of pre-school, primary, secondary, or tertiary educational institutions:
 - (m) Any film wholly or mainly of a religious nature:
 - (n) Any film depicting wholly or mainly travel:
@@ -303,45 +423,45 @@ Section 6 of this Act does not apply in respect of the private screening, for co
 - (p) Any film intended for supply or exhibition solely to ethnic organisations:
 - (q) Any video game.
 
-(2) The Chief Censor may, at any time, require any person who proposes to exhibit to the public or supply to the public any film of a class mentioned in subsection (1) of this section, or who has exhibited to the public or supplied to the public any such film, to make an application under section 9 of this Act for the issue of a label in respect of that film.
+(2) The Chief Censor may, at any time, require any person who proposes to exhibit to the public or supply to the public any film of a class mentioned in subsection [(1)](#DLM313427) of this section, or who has exhibited to the public or supplied to the public any such film, to make an application under section [9](#DLM313429) of this Act for the issue of a label in respect of that film.
 
-(3) Nothing in subsection (1) of this section exempts any film from the requirements of section 6 of this Act if—
+(3) Nothing in subsection [(1)](#DLM313427) of this section exempts any film from the requirements of section [6](#DLM313425) of this Act if—
 
 - (a) The film is a restricted publication; or
-- (b) The Chief Censor has required the film to be submitted to the labelling body under subsection (2) of this section.
+- (b) The Chief Censor has required the film to be submitted to the labelling body under subsection [(2)](#DLM313427) of this section.
 
-1983, No. 130, ss. 9–12; 1987, No. 85, s. 6; 1990, No. 58, s. 4
+1983 No 130 ss 9-12; 1987 No 85 s 6; 1990 No 58 s 4
 
-### Issue of Labels
+### Issue of labels
 
 <a id="DLM313429"></a>
 
 #### 9 Applications for issue of label
 
-(1) Subject to subsection (2) of this section, the following persons may apply to the labelling body for the issue of a label in respect of a film:
+(1) Subject to subsection [(2)](#DLM313429) of this section, the following persons may apply to the labelling body for the issue of a label in respect of a film:
 
 - (a) Any person who is engaged in the production, distribution, public supply, or public exhibition of films:
 - (b) Any person who proposes to supply to the public or exhibit to the public the film in respect of which the application is made.
 
-(2) Subsection (1) of this section does not apply to any film—
+(2) Subsection [(1)](#DLM313429) of this section does not apply to any film—
 
 - (a) In respect of which a label has already been issued under this Act; or
 - (b) That has been classified under this Act as objectionable.
 
-(3) Subject to subsection (4) of this section, every application under subsection (1) of this section shall be accompanied by—
+(3) Subject to subsection [(4)](#DLM313429) of this section, every application under subsection [(1)](#DLM313429) of this section shall be accompanied by—
 
 - (a) A copy of the film in respect of which the application is made; and
 - (b) The fee set by the labelling body for such an application.
 
-(4) The labelling body may, in accordance with regulations made under this Act, exempt any applicant from the requirements of subsection (3)(a) of this section.
+(4) The labelling body may, in accordance with regulations made under this Act, exempt any applicant from the requirements of subsection [(3)(a)](#DLM313429) of this section.
 
-1983, No. 130, s. 8; 1987, No. 85, s. 12
+1983 No 130 s 8; 1987 No 85 s 12
 
 <a id="DLM313430"></a>
 
 #### 10 Issue of labels
 
-(1) Subject to any regulations made under this Act, on receiving an application under section 9(1) of this Act, the labelling body shall, as soon as practicable, examine the film and, subject to subsection (3) of this section and to section 12 of this Act, shall issue a label in respect of that film.
+(1) Subject to any regulations made under this Act, on receiving an application under section [9(1)](#DLM313429) of this Act, the labelling body shall, as soon as practicable, examine the film and, subject to subsection [(3)](#DLM313430) of this section and to section [12](#DLM313434) of this Act, shall issue a label in respect of that film.
 
 (2) The label shall contain—
 
@@ -350,21 +470,21 @@ Section 6 of this Act does not apply in respect of the private screening, for co
 
 (3) The labelling body shall not issue a label in respect of any film that has been classified by the Classification Office or the Board as objectionable.
 
-1987, No. 85, s. 13
+1987 No 85 s 13
 
 <a id="DLM313431"></a>
 
 #### 11 Rating and description applicable to copies
 
-For the purposes of this Part of this Act, the rating and description (if any) assigned to any film under section 10 of this Act shall apply to every copy of that film that is identical in content with it, whether or not the copy is in a different gauge or a different technical form.
+For the purposes of this Part of this Act, the rating and description (if any) assigned to any film under section [10](#DLM313430) of this Act shall apply to every copy of that film that is identical in content with it, whether or not the copy is in a different gauge or a different technical form.
 
-1983, No. 130, s. 8(5)–(8); 1987, No. 85, s. 13(3)
+1983 No 130 s 8(5)-(8); 1987 No 85 s 13(3)
 
 <a id="DLM313432"></a>
 
-## Part III Classification of Publications
+## Part 3 Classification of publications
 
-### Submission of Publications
+### Submission of publications
 
 <a id="DLM313434"></a>
 
@@ -372,43 +492,66 @@ For the purposes of this Part of this Act, the rating and description (if any) a
 
 (1) Where—
 
-- (a) An application is made under section 9(1) of this Act in respect of a film; and
-- (b) The labelling body is not permitted, under regulations made under this Act, to assign a rating to that film,—the labelling body shall submit that film to the Classification Office for examination and classification pursuant to section 23 of this Act.
+- (a) An application is made under section [9(1)](#DLM313429) of this Act in respect of a film; and
+- (b) The labelling body is not permitted, under regulations made under this Act, to assign a rating to that film,—
+
+the labelling body shall submit that film to the Classification Office for examination and classification pursuant to section [23](#DLM313453) of this Act.
+
+(1A) However, the labelling body is not required by subsection [(1)](#DLM313434) to submit a film to the Classification Office if—
+
+- (a) an item on the film has been classified under this Act as a restricted publication; and
+- (b) all other material included on the film is material to which the labelling body would, in accordance with regulations made under this Act, be permitted to assign a rating; and
+- (c) the labelling body may, without a direction of the Classification Office under section [36](#DLM313473), but in accordance with regulations made under this Act, issue in respect of the film a label containing the classification of, and any description assigned to, the item.
 
 (2) Where—
 
 - (a) The labelling body is having substantial difficulty in determining the appropriate rating to assign to a film; or
 - (b) There is disagreement among the persons who are carrying out the functions of the labelling body on the appropriate rating to assign to a film,—
 
-the labelling body may, subject to subsection (3) of this section, submit that film to the Classification Office for examination and classification pursuant to section 23 of this Act.
+the labelling body may, subject to subsection [(3)](#DLM313434) of this section, submit that film to the Classification Office for examination and classification pursuant to section [23](#DLM313453) of this Act.
 
-(3) The labelling body may submit a film to the Classification Office under subsection (2) of this section only with the leave of the Chief Censor. That leave may be obtained on application made on the form provided for that purpose by the Chief Censor.
+(3) The labelling body may submit a film to the Classification Office under subsection [(2)](#DLM313434) of this section only with the leave of the Chief Censor. That leave may be obtained on application made on the form provided for that purpose by the Chief Censor.
 
-(4) Where the Classification Office directs, under section 36 of this Act, that a label should be issued in respect of any film submitted to it under subsection (1) or subsection (2) of this section, the labelling body shall issue a label in accordance with the direction of the Classification Office.
+(4) Where the Classification Office directs, under section [36](#DLM313473) of this Act, that a label should be issued in respect of any film submitted to it under subsection [(1)](#DLM313434) or subsection [(2)](#DLM313434) of this section, the labelling body shall issue a label in accordance with the direction of the Classification Office.
 
-1987, No. 85, s. 15
+1987 No 85 s 15
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1A) was inserted, as from 22 February 2005, by section [8](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333269) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM313436"></a>
 
 #### 13 Submission of publications by others
 
-(1) Any of the following persons may submit a publication to the Classification Office for a decision on that publication’s classification:
+(1) Any of the following persons may submit a publication to the Classification Office for a decision on that publication's classification:
 
-- (a) The Comptroller of Customs:
+- (a) The Chief Executive of the New Zealand Customs Service:
+- (ab) the Commissioner of Police:
 - (b) The Secretary:
-- (c) Subject to subsection (2) of this section, any other person.
+- (c) Subject to subsection [(2)](#DLM313436) of this section, any other person.
 
-(2) A publication may be submitted to the Classification Office under subsection (1)(c) of this section only with the leave of the Chief Censor given under section 15 of this Act.
+(2) A publication may be submitted to the Classification Office under subsection [(1)(c)](#DLM313436) of this section only with the leave of the Chief Censor given under section [15](#DLM313441) of this Act.
 
-(3) The Chief Censor may, on his or her own motion, determine that any publication should be received for examination by the Classification Office. In any such case the Chief Censor shall, by notice in writing, direct the Comptroller of Customs or the Secretary to take all reasonable steps to obtain a copy of the publication and submit it to the Classification Office under paragraph (a) or, as the case requires, paragraph (b) of subsection (1) of this section.
+(3) The Chief Censor may, on his or her own motion, determine that any publication should be received for examination by the Classification Office. In any such case the Chief Censor shall, by notice in writing, direct the Chief Executive of the New Zealand Customs Service or the Secretary to take all reasonable steps to obtain a copy of the publication and submit it to the Classification Office under paragraph [(a)](#DLM313436) or, as the case requires, paragraph [(b)](#DLM313436) of subsection (1) of this section.
 
-1963, No. 22, s. 14(1), (2); 1987, No. 85, s. 19(1)–(3)
+1963 No 22 s 14(1), (2); 1987 No 85 s 19(1)-(3)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by substituting the words “Chief Executive of the New Zealand Customs Service” for the words “Comptroller of Customs”.
+- Subsection (1)(ab) was inserted, as from 22 February 2005, by section [9](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333270) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsection (3) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by substituting the words “Chief Executive of the New Zealand Customs Service” for the words “Comptroller of Customs”.
+
+</details>
 
 <a id="DLM313440"></a>
 
 #### 14 How to submit publications (officials)
 
-(1) A publication shall be submitted to the Classification Office under subsection (1)(a) or (b) of section 13 of this Act by lodging a notice of submission in the prescribed manner with the Classification Office.
+(1) A publication shall be submitted to the Classification Office under subsection [(1)(a)](#DLM313436) or [(b)](#DLM313436) of section 13 of this Act by lodging a notice of submission in the prescribed manner with the Classification Office.
 
 (2) Every notice of submission shall be in the form provided for that purpose by the Chief Censor.
 
@@ -417,19 +560,19 @@ the labelling body may, subject to subsection (3) of this section, submit that f
 - (a) The prescribed fee (if any); and
 - (b) A copy of the publication to which the notice relates.
 
-1963, No. 22, s. 14(4); 1987, No. 85, s. 19(4)
+1963 No 22 s 14(4); 1987 No 85 s 19(4)
 
 <a id="DLM313441"></a>
 
 #### 15 How to submit publications (others)
 
-(1) Every person who wishes to submit a publication to the Classification Office under section 13(1)(c) of this Act shall lodge a notice of submission in the prescribed manner with the Classification Office.
+(1) Every person who wishes to submit a publication to the Classification Office under section [13(1)(c)](#DLM313436) of this Act shall lodge a notice of submission in the prescribed manner with the Classification Office.
 
 (2) Every notice of submission shall be in the form provided for that purpose by the Chief Censor and shall be accompanied by the prescribed fee (if any).
 
-(3) Subject to section 16 of this Act, on receiving a notice of submission lodged under this section, the Chief Censor shall decide whether or not to give leave for the publication to be submitted to the Classification Office.
+(3) Subject to section [16](#DLM313442) of this Act, on receiving a notice of submission lodged under this section, the Chief Censor shall decide whether or not to give leave for the publication to be submitted to the Classification Office.
 
-(4) Where the Chief Censor grants leave under this section in relation to a publication, the publication shall be deemed to have been submitted to the Classification Office for a decision on that publication’s classification.
+(4) Where the Chief Censor grants leave under this section in relation to a publication, the publication shall be deemed to have been submitted to the Classification Office for a decision on that publication's classification.
 
 (5) Where, in relation to a publication, the Chief Censor grants, or refuses to grant, leave under this section, the Chief Censor shall give written notice of—
 
@@ -438,94 +581,110 @@ the labelling body may, subject to subsection (3) of this section, submit that f
 
 to the person who lodged the notice of submission.
 
-(6) Where, in relation to a publication, the Chief Censor refuses to grant leave under this section, every person shall, on request, and on payment of such fee (if any) as the Classification Office may determine, be entitled to a copy of the notice given pursuant to subsection (5) of this section in relation to that refusal.
+(6) Where, in relation to a publication, the Chief Censor refuses to grant leave under this section, every person shall, on request, and on payment of such fee (if any) as the Classification Office may determine, be entitled to a copy of the notice given pursuant to subsection [(5)](#DLM313441) of this section in relation to that refusal.
 
-1963, No. 22, s. 14(3), (4); 1987, No. 85, s. 19(4), (5)
+1963 No 22 s 14(3), (4); 1987 No 85 s 19(4), (5)
 
 <a id="DLM313442"></a>
 
 #### 16 Referral of notice of submission to complaints officer
 
-(1) Notwithstanding anything in subsection (3) of section 15 of this Act, where a notice of submission is lodged under that section, the Chief Censor may, in his or her discretion, refer the notice to a complaints officer.
+(1) Notwithstanding anything in subsection [(3)](#DLM313441) of section 15 of this Act, where a notice of submission is lodged under that section, the Chief Censor may, in his or her discretion, refer the notice to a complaints officer.
 
 (2) On any such referral, the complaints officer shall—
 
 - (a) Consider the publication; and
-- (b) Determine whether or not, in his or her opinion, the Chief Censor should give leave under section 15 of this Act for the publication to be submitted to the Classification Office; and
+- (b) Determine whether or not, in his or her opinion, the Chief Censor should give leave under section [15](#DLM313441) of this Act for the publication to be submitted to the Classification Office; and
 - (c) Report his or her opinion to the Chief Censor.
 
-(3) In making a determination under subsection (2) of this section, the complaints officer shall have regard to any guidelines issued for the purpose by the Chief Censor.
+(3) In making a determination under subsection [(2)](#DLM313442) of this section, the complaints officer shall have regard to any guidelines issued for the purpose by the Chief Censor.
 
-(4) Where the Chief Censor receives a report under subsection (2)(c) of this section in relation to a publication, the Chief Censor shall take the recommendation in that report into consideration in deciding, under section 15 of this Act, whether or not to grant leave for the publication to be submitted to the Classification Office.
+(4) Where the Chief Censor receives a report under subsection [(2)(c)](#DLM313442) of this section in relation to a publication, the Chief Censor shall take the recommendation in that report into consideration in deciding, under section [15](#DLM313441) of this Act, whether or not to grant leave for the publication to be submitted to the Classification Office.
 
 <a id="DLM313443"></a>
 
 #### 17 Submission to lapse if publication unobtainable
 
-(1) Where a notice of submission relating to a publication is lodged with the Classification Office under section 15(1) of this Act, and a copy of that publication is not submitted to the Classification Office, the Classification Office shall take all reasonable steps to obtain a copy of the publication.
+(1) Where a notice of submission relating to a publication is lodged with the Classification Office under section [15(1)](#DLM313441) of this Act, and a copy of that publication is not submitted to the Classification Office, the Classification Office shall take all reasonable steps to obtain a copy of the publication.
 
-(2) If the Classification Office, after taking such steps as are required by subsection (1) of this section, is unable to obtain a copy of the publication, that notice of submission shall lapse, and the Classification Office shall notify the person who submitted that notice accordingly.
+(2) If the Classification Office, after taking such steps as are required by subsection [(1)](#DLM313443) of this section, is unable to obtain a copy of the publication, that notice of submission shall lapse, and the Classification Office shall notify the person who submitted that notice accordingly.
 
-1987, No. 85, s. 19(6), (7)
+1987 No 85 s 19(6), (7)
 
 <a id="DLM313444"></a>
 
 #### 18 Publication not adaptable to equipment in Classification Office
 
-If any publication submitted under section 12 or section 13 or section 42 of this Act is not adaptable to the equipment in the Classification Office, the Classification Office may, except where section 17(1) of this Act applies, require the person submitting the publication to make it available for examination by the Classification Office at such place as the Classification Office directs, and to pay all or any of the costs associated with the examination of the publication at that place.
+If any publication submitted under section [12](#DLM313434) or section [13](#DLM313436) or section [42](#DLM313486) of this Act is not adaptable to the equipment in the Classification Office, the Classification Office may, except where section [17(1)](#DLM313443) of this Act applies, require the person submitting the publication to make it available for examination by the Classification Office at such place as the Classification Office directs, and to pay all or any of the costs associated with the examination of the publication at that place.
 
-1987, No. 85, s. 19(8)
+1987 No 85 s 19(8)
 
 <a id="DLM313445"></a>
 
 #### 19 Notification of submission
 
-Where a person submits a publication to the Classification Office under section 13 of this Act,—
+(1) This section applies if a person (the **submitter**) submits a publication to the Classification Office under section [13](#DLM313436).
 
-- (a) The Chief Censor shall forthwith direct the submitter to give notice of the submission to any other person that the Chief Censor reasonably believes should be given notice of the submission by reason of that person’s interest in the publication (being an interest as owner, maker, distributor, or publisher of the publication):
-- (b) The Chief Censor may, at any time before the publication has been classified by the Classification Office,—
-  - (i) Direct the submitter to give notice of the submission to any other specified person or class of persons, in such manner and within such time as the Chief Censor may specify:
-  - (ii) Direct the submitter to publicise the fact that the submission has been made, in such manner and within such time as the Chief Censor may specify.
+(2) The Chief Censor must immediately determine the notice of the submission that is to be given to any person (other than the submitter) who the Chief Censor reasonably believes should be given notice of the submission by reason of that person's interest in the publication (being an interest as owner, maker, distributor, or publisher of the publication).
 
-1963, No. 22, s. 14(4)
+(3) The Chief Censor may, before the publication has been classified by the Classification Office, determine—
+
+- (a) that notice of the submission is to be given to any other specified person or class of persons, in a manner and within a time the Chief Censor specifies:
+- (b) that the fact that the submission has been made is to be publicised, in a manner and within a time the Chief Censor specifies.
+
+(4) Having determined under subsection [(2)](#DLM313445) or subsection [(3)](#DLM313445) that notice is to be given or that a fact is to be publicised, unless subsection [(5)](#DLM313445) applies the Chief Censor must direct the submitter to give that notice or to publicise that fact.
+
+(5) The Chief Censor must arrange for the Classification Office to give that notice or to publicise that fact if satisfied that giving that notice or publicising that fact would place an undue burden on the submitter.
+
+<details><summary>Amendment history</summary>
+
+- Section 19 was substituted, as from 22 February 2005, by section [10(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333271) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section [10(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333271) of that Act as to the transitional provision.
+
+</details>
 
 <a id="DLM313448"></a>
 
 #### 20 Right to make submissions
 
-(1) The following persons may make written submissions to the Classification Office in respect of the classification of any publication submitted to the Classification Office under section 13 of this Act:
+(1) The following persons may make written submissions to the Classification Office in respect of the classification of any publication submitted to the Classification Office under section [13](#DLM313436) of this Act:
 
 - (a) The Secretary:
 - (b) The person who submitted the publication:
-- (c) Any person who is notified under paragraph (a) or paragraph (b)(i) of section 19 of this Act:
+- (c) Any person who is notified under section [19(4)](#DLM313445) or [(5)](#DLM313445):
 - (d) Such other persons who satisfy the Chief Censor that they are likely to be affected by the classification of the publication.
 
-(2) Where a publication is referred to the Classification Office under section 29(1) or section 41(3) of this Act, every person who is a party to the proceeding in respect of which that referral is made shall have the right to make written submissions to the Classification Office in respect of the classification of that publication.
+(2) Where a publication is referred to the Classification Office under section [29(1)](#DLM313463) or section [41(3)](#DLM313484) of this Act, every person who is a party to the proceeding in respect of which that referral is made shall have the right to make written submissions to the Classification Office in respect of the classification of that publication.
 
-1963, No. 22, s. 14(6)
+1963 No 22 s 14(6)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(c) was amended, as from 22 February 2005, by section [10(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333271) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the words “section 19(4) or (5)” for the words “paragraph (a) or paragraph (b)(i) of section 19 of this Act”. *See* section [10(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333271) of that Act as to the transitional provision.
+
+</details>
 
 <a id="DLM313450"></a>
 
 #### 21 Other assistance
 
-(1) In examining any publication for the purposes of this Part of this Act, the Classification Office may snow the publication to any person whom the Classification Office considers may be able to assist the Office in forming an opinion of the publication on which to base the decision of the Classification Office in respect of the publication.
+(1) In examining any publication for the purposes of this Part of this Act, the Classification Office may show the publication to any person whom the Classification Office considers may be able to assist the Office in forming an opinion of the publication on which to base the decision of the Classification Office in respect of the publication.
 
-(2) Nothing in this Act relating to the exhibition or display of publications shall apply to the exhibition or display of a publication by or at the request of the Classification Office for the purposes of subsection (1) of this section.
+(2) Nothing in this Act relating to the exhibition or display of publications shall apply to the exhibition or display of a publication by or at the request of the Classification Office for the purposes of subsection [(1)](#DLM313450) of this section.
 
 (3) In examining any publication for the purposes of this Part of this Act, the Classification Office may—
 
 - (a) Invite such persons as it thinks fit to make written submissions to the Classification Office in relation to the publication:
 - (b) Obtain information from such persons, and make such inquiries, as it thinks fit.
 
-1983, No. 130, s. 14; 1987, No. 85, s. 22
+1983 No 130 s 14; 1987 No 85 s 22
 
 <a id="DLM313451"></a>
 
 #### 22 No right to be heard
 
-It shall not be necessary for the Classification Office to hold any hearing, nor, subject to section 20 of this Act, shall any person have the right to appear before, or to be heard by, or to make submissions to, the Classification Office in relation to any matter that is before that Office.
+It shall not be necessary for the Classification Office to hold any hearing, nor, subject to section [20](#DLM313448) of this Act, shall any person have the right to appear before, or to be heard by, or to make submissions to, the Classification Office in relation to any matter that is before that Office.
 
-### Examination and Classification of Publications
+### Examination and classification of publications
 
 <a id="DLM313453"></a>
 
@@ -533,26 +692,33 @@ It shall not be necessary for the Classification Office to hold any hearing, nor
 
 (1) As soon as practicable after a publication has been submitted or referred to the Classification Office under this Act, the Classification Office shall examine the publication to determine the classification of the publication.
 
-(2) After examining a publication, and having taken into account the matters referred to in section 3 of this Act, the Classification Office shall classify the publication as—
+(2) After examining a publication, and having taken into account the matters referred to in sections [3 to 3D](#DLM313407), the Classification Office shall classify the publication as—
 
 - (a) Unrestricted; or
 - (b) Objectionable; or
 - (c) Objectionable except in any one or more of the following circumstances:
-  - (i) If the availability of the publication is restricted to persons who have attained a specified age:
+  - (i) If the availability of the publication is restricted to persons who have attained a specified age not exceeding 18 years:
   - (ii) If the availability of the publication is restricted to specified persons or classes of persons:
   - (iii) If the publication is used for one or more specified purposes.
 
 (3) Without limiting the power of the Classification Office to classify a publication as a restricted publication, a publication that would otherwise be classified as objectionable may be classified as a restricted publication in order that the publication may be made available to particular persons or classes of persons for educational, professional, scientific, literary, artistic, or technical purposes.
 
-1963, No. 22, s. 10; 1983, No. 130, s. 15(1), (2); 1987, No. 85, s. 23(1)
+1963 No 22 s 10; 1983 No 130 s 15(1), (2); 1987 No 85 s 23(1)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 22 February 2005, by section [11(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333274) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the words “sections 3 to 3D” for the words “section 3 of this Act”.
+- Subsection (2)(c)(i) was amended, as from 22 February 2005, by section [11(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333274) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by inserting the words “not exceeding 18 years” after the words “a specified age”.
+
+</details>
 
 <a id="DLM313456"></a>
 
 #### 24 Soundtrack to be considered
 
-Where a film is intended to be viewed with an accompanying soundtrack (whether or not the soundtrack is an integral part of the film), an examination of the film under section 23 of this Act shall also take into account the content of the soundtrack and its relationship to the film.
+Where a film is intended to be viewed with an accompanying soundtrack (whether or not the soundtrack is an integral part of the film), an examination of the film under section [23](#DLM313453) of this Act shall also take into account the content of the soundtrack and its relationship to the film.
 
-1983, No. 130, s. 13(5); 1987, No. 85, s. 21(4)
+1983 No 130 s 13(5); 1987 No 85 s 21(4)
 
 <a id="DLM313457"></a>
 
@@ -562,15 +728,15 @@ Where a film is intended to be viewed with an accompanying soundtrack (whether o
 
 (2) The making of a copy of any film or any soundtrack under this section shall not constitute an infringement of the copyright (if any) in that film or soundtrack or in any material incorporated in that film or soundtrack.
 
-1987, No. 85, s. 21(5), (6)
+1987 No 85 s 21(5), (6)
 
 <a id="DLM313458"></a>
 
 #### 26 Classification applies to identical copies
 
-For the purposes of this Act, the classification given to a publication under section 23 or section 55 or section 56 of this Act shall apply to every copy of that publication that is identical in content with it.
+For the purposes of this Act, the classification given to a publication under section [23](#DLM313453) or section [55](#DLM313812) or section [56](#DLM313814) of this Act shall apply to every copy of that publication that is identical in content with it.
 
-1987, No. 85, s. 23(2)
+1987 No 85 s 23(2)
 
 <a id="DLM313459"></a>
 
@@ -588,9 +754,10 @@ For the purposes of this Act, the classification given to a publication under se
 
 (4) The conditions that may be imposed pursuant to this section in respect of the public display of a publication (other than a film) are as follows:
 
-- (a) That when the publication is on public display, the classification given to the publication must be shown, in such manner as the Classification Office may specify, on—
-  - (i) The publication; or
-  - (ii) Any package in which the publication is kept:
+- (a) that, when the publication is on public display, the classification given to the publication must be shown by way of a label—
+  - (i) issued in accordance with a direction under section [36A(2)](#DLM313474); and either
+  - (ii) affixed to the publication in a manner specified by the Classification Office; or
+  - (iii) brought in some other, more practical or convenient way to the attention of persons to whom the publication is displayed in a manner specified by the Classification Office:
 - (b) That the publication must be publicly displayed only in a sealed package:
 - (c) That where the publication is publicly displayed in a package, the package must be made of opaque material:
 - (d) That—
@@ -620,28 +787,34 @@ For the purposes of this Act, the classification given to a publication under se
 
   or both, must not be publicly displayed in any place in which the film is available for supply, and must be shown in that place only to persons who make a direct request for the film or, as the case requires, the poster.
 
+<details><summary>Amendment history</summary>
+
+- Subsection (4)(a) was substituted, as from 21 May 2005, by section [12(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333275) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section [12(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333275) and [(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333275) of that Act as to the savings provisions relating to conditions imposed pursuant to the original subsection (4)(a).
+
+</details>
+
 <a id="DLM313461"></a>
 
 #### 28 Further provisions relating to conditions on public display of restricted publications
 
-(1) Any one or more of the conditions specified in subsection (4) or, as the case may require, subsection (5) of section 27 of this Act may be imposed in respect of a publication, and, without limiting the generality of the foregoing, any 2 or more conditions may be expressed as alternatives.
+(1) Any one or more of the conditions specified in subsection [(4)](#DLM313459) or, as the case may require, subsection [(5)](#DLM313459) of section 27 of this Act may be imposed in respect of a publication, and, without limiting the generality of the foregoing, any 2 or more conditions may be expressed as alternatives.
 
-(2) Subject to subsections (2) and (3) of section 27 of this Act, in determining whether to impose, or in imposing, in respect of a publication other than a book or a newspaper, the condition specified in section 27(4)(a) of this Act, the Classification Office shall have regard to the nature of the publication.
+(2) Subject to subsections [(2)](#DLM313459) and [(3)](#DLM313459) of section 27 of this Act, in determining whether to impose, or in imposing, in respect of a publication other than a book or a newspaper, the condition specified in section [27(4)(a)](#DLM313459) of this Act, the Classification Office shall have regard to the nature of the publication.
 
-(3) Nothing in section 27(5) of this Act limits or affects the powers of the Classification Office to examine or approve film posters under any regulations made under this Act.
+(3) Nothing in section [27(5)](#DLM313459) of this Act limits or affects the powers of the Classification Office to examine or approve film posters under any regulations made under this Act.
 
-(4) For the purposes of this Act, a condition imposed pursuant to subsection (4)(e) or subsection (5)(c) of section 27 of this Act prohibiting the public display of any thing in any place shall, in so far as the condition relates to the public display of that thing in any premises, prohibit the public display of that thing not only in those premises but also—
+(4) For the purposes of this Act, a condition imposed pursuant to subsection [(4)(e)](#DLM313459) or subsection [(5)(c)](#DLM313459) of section 27 of this Act prohibiting the public display of any thing in any place shall, in so far as the condition relates to the public display of that thing in any premises, prohibit the public display of that thing not only in those premises but also—
 
 - (a) On the exterior of those premises:
 - (b) In the immediate vicinity of those premises.
 
-### Referral of Publications by Courts
+### Referral of publications by courts
 
 <a id="DLM313463"></a>
 
 #### 29 Character of publications arising in court proceedings
 
-(1) Except as provided in subsections (2) and (3) of this section, where in any civil or criminal proceedings before a court (including any proceedings under section 116 of this Act) a question arises whether any publication—
+(1) Except as provided in subsections [(2)](#DLM313463) and [(3)](#DLM313463) of this section, where in any civil or criminal proceedings before a court (including any proceedings under section [116](#DLM314114) of this Act) a question arises whether any publication—
 
 - (a) Is objectionable; or
 - (b) Is objectionable except in any one or more of the following circumstances:
@@ -654,21 +827,21 @@ the court shall refer the question to the Classification Office for decision, an
 (2) Where in any civil or criminal proceedings the defendant admits that a publication—
 
 - (a) Is objectionable; or
-- (b) Is objectionable except in any one or more of the circumstances referred to in subsection (1)(b) of this section,—
+- (b) Is objectionable except in any one or more of the circumstances referred to in subsection [(1)(b)](#DLM313463) of this section,—
 
 the court may accept that admission and dispense with a reference to the Classification Office.
 
-(3) Where the Classification Office or the Board has classified a publication under this Act, the production in any proceedings of a copy, certified by the Classification Office, of the entry in the register recording that decision, together with a certificate from the Classification Office that the decision is still in force, shall be sufficient proof in any court of the decision, and if that decision is conclusive proof of the classification of that publication under section 41 of this Act, the court shall dispense with a reference to the Classification Office in those proceedings.
+(3) Where the Classification Office or the Board has classified a publication under this Act, the production in any proceedings of a copy, certified by the Classification Office, of the entry in the register recording that decision, together with a certificate from the Classification Office that the decision is still in force, shall be sufficient proof in any court of the decision, and if that decision is conclusive proof of the classification of that publication under section [41](#DLM313484) of this Act, the court shall dispense with a reference to the Classification Office in those proceedings.
 
-1963, No. 22, s. 12; 1987, No. 85, s. 20; 1990, No. 59, s. 4
+1963 No 22 s 12; 1987 No 85 s 20; 1990 No 59 s 4
 
 <a id="DLM313464"></a>
 
 #### 30 Report of findings to be sent to court
 
-Where the Classification Office has classified any publication referred to it pursuant to section 29(1) or section 41(3) of this Act, the Classification Office shall forward a report of its findings to the court that referred the publication.
+Where the Classification Office has classified any publication referred to it pursuant to section [29(1)](#DLM313463) or section [41(3)](#DLM313484) of this Act, the Classification Office shall forward a report of its findings to the court that referred the publication.
 
-1987, No. 85, s. 25(1)
+1987 No 85 s 25(1)
 
 <a id="DLM313465"></a>
 
@@ -676,89 +849,117 @@ Where the Classification Office has classified any publication referred to it pu
 
 Where,—
 
-- (a) In any civil or criminal proceedings, a publication is referred to the Classification Office pursuant to section 29(1) or section 41(3) of this Act by a court; and
+- (a) In any civil or criminal proceedings, a publication is referred to the Classification Office pursuant to section [29(1)](#DLM313463) or section [41(3)](#DLM313484) of this Act by a court; and
 - (b) The Classification Office makes a decision with respect to that publication,—
 
-then, subject to section 55(3) of this Act, that decision shall be of no effect in relation to those proceedings until,—
+then, subject to section [55(3)](#DLM313812) of this Act, that decision shall be of no effect in relation to those proceedings until,—
 
-- (c) If no application for a review of that decision is lodged pursuant to section 47 of this Act within the period of 30 working days prescribed by section 48(1)(b) of this Act, the expiry of that period; or
-- (d) If any such application for a review is lodged within that period, the Board has made a determination in relation to that review.
+- (c) if no application for a review of that decision is lodged pursuant to section [47](#DLM313496) before the relevant deadline specified in section [48A](#DLM313802), that deadline; or
+- (d) if an application for a review of that kind is lodged before that deadline, the Board has made a determination in relation to that review.
 
-1987, No. 85, s. 26
+1987 No 85 s 26
 
-### Excisions From and Alterations to Films
+<details><summary>Amendment history</summary>
+
+- Paragraphs (c) and (d) were substituted, as from 22 February 2005, by section [19(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333283) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section [18(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333282) of that Act as to this amendment applying only in respect of a decision of the Classification Office made as from 22 February 2005.
+
+</details>
+
+### Excisions from and alterations to films
 
 <a id="DLM313468"></a>
 
 #### 32 Excisions from and alterations to films
 
-Notwithstanding anything in section 23 of this Act, if, after examining a film under this Part of this Act (other than a film referred to it pursuant to section 29(1) or section 41(3) of this Act), the Classification Office is of the opinion that it would classify the film differently according to whether any specified part or parts of the film are excised from or left in the film, it shall, before making a final determination in respect of the classification of the film, follow the procedure prescribed by section 33 of this Act.
+Notwithstanding anything in section [23](#DLM313453) of this Act, if, after examining a film under this Part of this Act (other than a film referred to it pursuant to section [29(1)](#DLM313463) or section [41(3)](#DLM313484) of this Act), the Classification Office is of the opinion that it would classify the film differently according to whether any specified part or parts of the film are excised from or left in the film, it shall, before making a final determination in respect of the classification of the film, follow the procedure prescribed by section [33](#DLM313469) of this Act.
 
-1983, No. 130, s. 15(3); 1987, No. 85, s. 24(1)
+1983 No 130 s 15(3); 1987 No 85 s 24(1)
 
 <a id="DLM313469"></a>
 
 #### 33 Procedure for making excisions and alterations
 
-(1) In any case to which section 32 of this Act applies, the Classification Office shall notify the authorised distributor of the film of—
+(1) In any case to which section [32](#DLM313468) of this Act applies, the Classification Office shall notify the authorised distributor of the film of—
 
 - (a) The classification that the Classification Office would give to the film if any specified part or parts of the film were excised or altered to the satisfaction of the Classification Office; and
 - (b) The classification that the Classification Office would give to the film if the specified part or parts of the film were not excised or altered to the satisfaction of the Classification Office.
 
-(2) If the authorised distributor of the film agrees to each such excision or alteration to the satisfaction of the Classification Office, the Classification Office shall classify that film in accordance with section 23 of this Act as if each of the required excisions and alterations were made.
+(2) If the authorised distributor of the film agrees to each such excision or alteration to the satisfaction of the Classification Office, the Classification Office shall classify that film in accordance with section [23](#DLM313453) of this Act as if each of the required excisions and alterations were made.
 
-(3) If the authorised distributor of the film refuses or fails, within 20 working days after the date of the Classification Office’s notice, or within such further period as the Classification Office may allow, to agree to any such alteration or excision to the satisfaction of the Classification Office, the Classification Office shall classify the film in accordance with section 23 of this Act.
+(3) If the authorised distributor of the film refuses or fails, within 20 working days after the date of the Classification Office's notice, or within such further period as the Classification Office may allow, to agree to any such alteration or excision to the satisfaction of the Classification Office, the Classification Office shall classify the film in accordance with section [23](#DLM313453) of this Act.
 
-(4) If the authorised distributor of the film agrees to some but not all of the excisions or alterations, the Classification Office shall classify the film in accordance with section 23 of this Act as if the excisions and alterations agreed to by the authorised distributor of the film had been made.
+(4) If the authorised distributor of the film agrees to some but not all of the excisions or alterations, the Classification Office shall classify the film in accordance with section [23](#DLM313453) of this Act as if the excisions and alterations agreed to by the authorised distributor of the film had been made.
 
-(5) In determining whether to exercise, or in exercising, the Classification Office’s powers under this section in respect of any film, the Classification Office may consider the effect that any such excision or alteration may have on the continuity of the film or on its overall effect.
+(5) In determining whether to exercise, or in exercising, the Classification Office's powers under this section in respect of any film, the Classification Office may consider the effect that any such excision or alteration may have on the continuity of the film or on its overall effect.
 
-1983, No. 130, s. 16(1)–(7); 1987, No. 85, s. 24(2)–(6)
+1983 No 130 s 16(1)-(7); 1987 No 85 s 24(2)-(6)
 
 <a id="DLM313470"></a>
 
 #### 34 Classification to apply only if excisions and alterations actually made
 
-Where, pursuant to subsection (2) or subsection (4) of section 33 of this Act, the Classification Office classifies any film as if certain excisions or alterations had been made to that film,—
+Where, pursuant to subsection [(2)](#DLM313469) or subsection [(4)](#DLM313469) of section 33 of this Act, the Classification Office classifies any film as if certain excisions or alterations had been made to that film,—
 
 - (a) That classification shall apply in respect of that film only if those excisions or alterations are in fact made; and
 - (b) The Classification Office shall not direct the labelling body to issue a label in respect of that film unless the Classification Office is satisfied that those excisions or alterations have been made.
 
-1987, No. 85, s. 24(7)
+1987 No 85 s 24(7)
 
 <a id="DLM313471"></a>
 
 #### 35 Provisions to apply to soundtracks
 
-Sections 32 to 34 of this Act, so far as they are applicable and with the necessary modifications, shall apply with respect to any soundtrack intended to accompany the viewing of any film being examined.
+Sections [32 to 34](#DLM313468) of this Act, so far as they are applicable and with the necessary modifications, shall apply with respect to any soundtrack intended to accompany the viewing of any film being examined.
 
-1983, No. 130, s. 16(11); 1987, No. 85, s. 24(8)
+1983 No 130 s 16(11); 1987 No 85 s 24(8)
 
-### Issue of Labels
+### Issue of labels
 
 <a id="DLM313473"></a>
 
 #### 36 Issue of labels in respect of films
 
-(1) Where the Classification Office has examined and classified a film submitted to it pursuant to section 12 of this Act, the Classification Office shall, subject to subsection (4) of this section and to section 34(b) of this Act, direct the labelling body to issue a label in respect of that film.
+(1) Where the Classification Office has examined and classified a film submitted to it pursuant to section [12](#DLM313434) of this Act, the Classification Office shall, subject to subsection [(4)](#DLM313473) of this section and to section [34(b)](#DLM313470) of this Act, direct the labelling body to issue a label in respect of that film.
 
-(2) Where the Classification Office has examined and classified a film submitted to it under section 13 or section 42 of this Act, or referred to it pursuant to section 29(1) or section 41(3) of this Act, the Classification Office may, subject to section 34(b) of this Act, if the Classification Office is satisfied that the film is available for public supply or public exhibition, or is intended to be made available for public supply or public exhibition, direct the labelling body to issue a label in respect of that film.
+(2) Where the Classification Office has examined and classified a film submitted to it under section [13](#DLM313436) or section [42](#DLM313486) of this Act, or referred to it pursuant to section [29(1)](#DLM313463) or section [41(3)](#DLM313484) of this Act, the Classification Office may, subject to section [34(b)](#DLM313470) of this Act, if the Classification Office is satisfied that the film is available for public supply or public exhibition, or is intended to be made available for public supply or public exhibition, direct the labelling body to issue a label in respect of that film.
 
-(3) Every direction under subsection (1) or subsection (2) of this section shall specify, in respect of the film,—
+(3) Every direction under subsection [(1)](#DLM313473) or subsection [(2)](#DLM313473) of this section shall specify, in respect of the film,—
 
 - (a) Either,—
   - (i) Where the Classification Office has classified the film as unrestricted, the rating to be assigned to that film; or
   - (ii) Where the Classification Office has classified the film as a restricted publication, the classification of that film; and
 - (b) Where appropriate, the description to be assigned to that film; and
-- (c) Where, pursuant to section 27 of this Act, the Classification Office has imposed conditions on the public display of the film, or any film poster relating to the film, or both, those conditions.
+- (c) Where, pursuant to section [27](#DLM313459) of this Act, the Classification Office has imposed conditions on the public display of the film, or any film poster relating to the film, or both, those conditions.
 
 (4) The Classification Office shall not direct the labelling body to issue a label in respect of any film that the Classification Office has classified as objectionable.
 
-(5) Where, under subsection (2) of this section, the Classification Office directs the labelling body to issue a label in respect of any film, any label previously issued in respect of that film by the labelling body, and any previous direction by the Classification Office to the labelling body to issue a label in respect of that film, shall, for the purposes of this Act, be deemed to be cancelled.
+(5) Where, under subsection [(2)](#DLM313473) of this section, the Classification Office directs the labelling body to issue a label in respect of any film, any label previously issued in respect of that film by the labelling body, and any previous direction by the Classification Office to the labelling body to issue a label in respect of that film, shall, for the purposes of this Act, be deemed to be cancelled.
 
-1987, No. 85, s. 25(2)–(6)
+1987 No 85 s 25(2)-(6)
 
-### Serial Publications
+<a id="DLM313474"></a>
+
+#### 36A Issue of labels in respect of other publications that are classified as restricted publications
+
+(1) This subsection applies to a publication (other than a film) if the Classification Office has—
+
+- (a) examined the publication and classified it as a restricted publication; and
+- (b) imposed pursuant to section [27(4)(a)](#DLM313459) a condition requiring the classification given to the publication to be shown when it is on public display.
+
+(2) If subsection [(1)](#DLM313474) applies to a publication, the Classification Office must direct the labelling body to issue in respect of the publication a label that specifies the classification given to the publication.
+
+(3) Where, under subsection [(2)](#DLM313474), or following an order under section [55(1)(da)](#DLM313812), the Classification Office directs the labelling body to issue a label in respect of a publication, each of the following things is, for the purposes of this Act, deemed to be cancelled:
+
+- (a) any label previously issued in respect of the publication by the labelling body; and
+- (b) any previous direction by the Classification Office to the labelling body to issue a label in respect of the publication.
+
+<details><summary>Amendment history</summary>
+
+- Section 36A was inserted, as from 21 May 2005, by section [13](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333276) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
+
+### Serial publications
 
 <a id="DLM313477"></a>
 
@@ -778,15 +979,15 @@ Sections 32 to 34 of this Act, so far as they are applicable and with the necess
 (4) Where—
 
 - (a) The Classification Office makes a serial publication order under which the issues of a serial publication are to be treated as restricted publications; and
-- (b) The Classification Office has imposed conditions pursuant to section 27 of this Act in respect of any one or more issues of that serial publication (being issues on the basis of which that serial publication order is made),—
+- (b) The Classification Office has imposed conditions pursuant to section [27](#DLM313459) of this Act in respect of any one or more issues of that serial publication (being issues on the basis of which that serial publication order is made),—
 
 the Classification Office may include, as part of the terms of that order, such conditions on the public display of the issues to which the order applies, or any advertising posters relating to those issues, or both, as it would be empowered to impose pursuant to that section if those issues were classified as restricted publications.
 
-(5) While any serial publication order is in force in respect of any serial publication, no person shall do any act or thing in relation to any issue to which the order applies (other than an issue that has been classified by the Classification Office or the Board) that would be an offence against any of sections 123 to 129 of this Act if that issue were an objectionable publication or a restricted publication, as the serial publication order may require.
+(5) While any serial publication order is in force in respect of any serial publication, no person shall do any act or thing in relation to any issue to which the order applies (other than an issue that has been classified by the Classification Office or the Board) that would be an offence against any of sections [123 to 129](#DLM314143) of this Act if that issue were an objectionable publication or a restricted publication, as the serial publication order may require.
 
-(6) Where, pursuant to subsection (4) of this section, the Classification Office, as part of any serial publication order, includes any condition on the public display of the issues to which the order applies, or any advertising posters relating to those issues, or both, then, while that serial publication order is in force in respect of that serial publication, no person shall do any act or thing in relation to any such issue or, as the case requires, any such advertising poster that would be an offence against section 130 of this Act if that issue were a restricted publication and that condition had been imposed pursuant to section 27 of this Act.
+(6) Where, pursuant to subsection [(4)](#DLM313477) of this section, the Classification Office, as part of any serial publication order, includes any condition on the public display of the issues to which the order applies, or any advertising posters relating to those issues, or both, then, while that serial publication order is in force in respect of that serial publication, no person shall do any act or thing in relation to any such issue or, as the case requires, any such advertising poster that would be an offence against section [130](#DLM314162) of this Act if that issue were a restricted publication and that condition had been imposed pursuant to section [27](#DLM313459) of this Act.
 
-(7) Nothing in subsection (6) of this section applies in respect of any issue that has been classified by the Classification Office or the Board.
+(7) Nothing in subsection [(6)](#DLM313477) of this section applies in respect of any issue that has been classified by the Classification Office or the Board.
 
 (8) The Classification Office may, on the application of any of the following persons, revoke or vary the terms of any serial publication order:
 
@@ -795,26 +996,34 @@ the Classification Office may include, as part of the terms of that order, such 
 - (c) The owner, maker, publisher, or authorised distributor of the publication to which the order relates:
 - (d) Any other person who satisfies the Chief Censor that the person is detrimentally affected by the existence of the order.
 
-1963, No. 22, s. 15a; 1972, No. 136, s. 5
+1963 No 22 s 15A; 1972 No 136 s 5
 
-### Classification Decisions
+### Classification decisions
 
 <a id="DLM313479"></a>
 
 #### 38 Decisions of Classification Office
 
-(1) Where the Classification Office makes a decision in respect of any publication submitted to the Classification Office under section 13 or section 42 of this Act, the Classification Office shall give written notice of its decision to the person who submitted the publication to the Classification Office.
+(1) Where the Classification Office makes a decision in respect of any publication submitted to the Classification Office under section [13](#DLM313436) or section [42](#DLM313486) of this Act, the Classification Office shall give written notice of its decision to the person who submitted the publication to the Classification Office.
 
-(2) Every notice under subsection (1) of this section shall specify—
+(2) Every notice under subsection [(1)](#DLM313479) of this section shall specify—
 
 - (a) The reasons for the decision; and
 - (b) The classification given to the publication; and
-- (c) Where, pursuant to section 27 of this Act, the Classification Office has imposed conditions on the public display of the publication, or any advertising poster or film poster relating to the publication, or both, those conditions; and
-- (d) In the case of a film, the terms of any direction given to the labelling body to issue a label in respect of the film.
+- (c) Where, pursuant to section [27](#DLM313459) of this Act, the Classification Office has imposed conditions on the public display of the publication, or any advertising poster or film poster relating to the publication, or both, those conditions; and
+- (d) in the case of a film, the terms of any direction given to the labelling body under section [36](#DLM313473) to issue a label in respect of that film:
+- (e) in the case of a publication (other than a film) that is the subject of a condition imposed pursuant to section [27(4)(a)](#DLM313459), the terms of any direction given to the labelling body under section [36A(2)](#DLM313474) to issue a label in respect of that publication.
 
 (3) Every person shall, on request, and on payment of such fee (if any) as the Classification Office may determine, be entitled to a copy of any notice given pursuant to this section.
 
-1963, No. 22, s. 16(1); 1983, No. 130, s. 18; 1987, No. 85, s. 27
+1963 No 22 s 16(1); 1983 No 130 s 18; 1987 No 85 s 27
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(d) was substituted, as from 21 May 2005, by section [14](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333278) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsection (2)(e) was inserted, as from 21 May 2005, by section [14](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333278) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM313482"></a>
 
@@ -830,7 +1039,7 @@ the Classification Office may include, as part of the terms of that order, such 
 
 (3) The register shall be open to inspection by the public during ordinary office hours.
 
-1983, No. 130, s. 21; 1987, No. 85, s. 28; 1990, No. 58, s. 5; 1990, No. 59, s. 6
+1983 No 130 s 21; 1987 No 85 s 28; 1990 No 58 s 5; 1990 No 59 s 6
 
 <a id="DLM313483"></a>
 
@@ -838,22 +1047,22 @@ the Classification Office may include, as part of the terms of that order, such 
 
 (1) The Classification Office shall, not later than the 10th working day of every month, produce a list, in alphabetical order, of the publications that, during the month immediately preceding the month in which the list is produced, have been examined by the Classification Office or the Board and in respect of which the Classification Office or the Board has made a decision.
 
-(2) Every list produced in accordance with subsection (1) of this section shall contain—
+(2) Every list produced in accordance with subsection [(1)](#DLM313483) of this section shall contain—
 
 - (a) Such particulars of the publications listed in it as may be prescribed; and
-- (b) Such decisions of the Board as are required, pursuant to section 55(1)(e)(ii) of this Act, to be published by the Classification Office.
+- (b) Such decisions of the Board as are required, pursuant to section [55(1)(e)(ii)](#DLM313812) of this Act, to be published by the Classification Office.
 
-(3) The list produced in accordance with subsection (1) of this section shall be kept by the Classification Office, and shall be open to inspection by the public during ordinary office hours.
+(3) The list produced in accordance with subsection [(1)](#DLM313483) of this section shall be kept by the Classification Office, and shall be open to inspection by the public during ordinary office hours.
 
-(4) Every person shall, on request, and on payment of such fee (if any) as the Classification Office may determine, be entitled to a copy of any list produced in accordance with subsection (1) of this section.
+(4) Every person shall, on request, and on payment of such fee (if any) as the Classification Office may determine, be entitled to a copy of any list produced in accordance with subsection [(1)](#DLM313483) of this section.
 
-1983, No. 130, s. 21a; 1987, No. 85, s. 28a; 1990, No. 58, s. 6; 1990, No. 59, s. 6
+1983 No 130 s 21A; 1987 No 85 s 28A; 1990 No 58 s 6; 1990 No 59 s 6
 
 <a id="DLM313484"></a>
 
 #### 41 Decisions to be conclusive evidence
 
-(1) Subject to subsection (2) of this section and to sections 42, 47, and 58 of this Act, a subsisting decision of the Classification Office or of the Board in respect of any publication is conclusive evidence in any proceedings that the publication—
+(1) Subject to subsection [(2)](#DLM313484) of this section and to sections [42](#DLM313486), [47](#DLM313496), and [58](#DLM313818) of this Act, a subsisting decision of the Classification Office or of the Board in respect of any publication is conclusive evidence in any proceedings that the publication—
 
 - (a) Is not objectionable; or
 - (b) Is objectionable; or
@@ -862,34 +1071,46 @@ the Classification Office may include, as part of the terms of that order, such 
   - (ii) If the availability of the publication is restricted to specified persons or classes of persons:
   - (iii) If the publication is used for one or more specified purposes.
 
-(2) Where any person is charged with an offence against this Act or any other enactment, nothing in subsection (1) of this section shall prevent that person from challenging any decision of the Classification Office or the Board in respect of any publication if not less than 1 year has elapsed since that decision was recorded in any list produced in accordance with section 40 of this Act.
+(2) Where any person is charged with an offence against this Act or any other enactment, nothing in subsection [(1)](#DLM313484) of this section shall prevent that person from challenging any decision of the Classification Office or the Board in respect of any publication if not less than 1 year has elapsed since that decision was, in accordance with section [40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section [40(1)](#DLM313483).
 
-(3) Where subsection (2) of this section applies in respect of any decision of the Classification Office or the Board, the court shall, at the request of the person so charged, refer the decision to the Classification Office for reconsideration, or to the Board where the decision to be reconsidered is a decision of the Board.
+(3) Where subsection [(2)](#DLM313484) of this section applies in respect of any decision of the Classification Office or the Board, the court shall, at the request of the person so charged, refer the decision to the Classification Office for reconsideration, or to the Board where the decision to be reconsidered is a decision of the Board.
 
-1963, No. 22, s. 18(1), (2); 1987, No. 85, s. 29
+1963 No 22 s 18(1), (2); 1987 No 85 s 29
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 22 February 2005, by section [15](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333279) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the words “, in accordance with section 40(3), first made open to inspection by the public in a list produced in accordance with section 40(1)” for the words “recorded in any list produced in accordance with section 40 of this Act”.
+
+</details>
 
 <a id="DLM313486"></a>
 
 #### 42 Reconsideration of publications
 
-(1) Any person may, with the leave of the Chief Censor, submit any publication to the Classification Office for reconsideration of the last decision of the Classification Office or the Board in respect of that publication if not less than 3 years have elapsed since that decision was recorded in any list produced in accordance with section 40 of this Act, and the Classification Office may alter or confirm the previous decision.
+(1) Any person may, with the leave of the Chief Censor, submit any publication to the Classification Office for reconsideration of the last decision of the Classification Office or the Board in respect of that publication if not less than 3 years have elapsed since that decision was, in accordance with section [40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section [40(1)](#DLM313483), and the Classification Office may alter or confirm the previous decision.
 
-(2) Any owner, maker, publisher, or authorised distributor of a publication may submit that publication to the Classification Office for reconsideration of the last decision of the Classification Office or the Board in respect of that publication if not less than 3 years have elapsed since that decision was recorded in any list produced in accordance with section 40 of this Act, and the Classification Office may alter or confirm the previous decision.
+(2) Any owner, maker, publisher, or authorised distributor of a publication may submit that publication to the Classification Office for reconsideration of the last decision of the Classification Office or the Board in respect of that publication if not less than 3 years have elapsed since that decision was, in accordance with section [40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section [40(1)](#DLM313483), and the Classification Office may alter or confirm the previous decision.
 
-(3) Notwithstanding that the period specified in subsection (1) or subsection (2) of this section has not expired, any person may, with the leave of the Chief Censor, submit any publication to the Classification Office for reconsideration of any decision made in respect of it within the period referred to in those subsections if—
+(3) Notwithstanding that the period specified in subsection [(1)](#DLM313486) or subsection [(2)](#DLM313486) of this section has not expired, any person may, with the leave of the Chief Censor, submit any publication to the Classification Office for reconsideration of any decision made in respect of it within the period referred to in those subsections if—
 
 - (a) In the case of a film, the film has been substantially altered since that decision; or
 - (b) The Chief Censor is satisfied that there are special circumstances justifying reconsideration of the decision.
 
-1963, No. 22, s. 20; 1983, No. 130, s. 19; 1987, No. 85, s. 30; 1990, No. 59, s. 6(2)
+1963 No 22 s 20; 1983 No 130 s 19; 1987 No 85 s 30; 1990 No 59 s 6(2)
 
-### Film Posters
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (2) were amended, as from 22 February 2005, by section [16](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333280) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the words “, in accordance with section 40(3), first made open to inspection by the public in a list produced in accordance with section 40(1)” for the words “recorded in any list produced in accordance with section 40 of this Act”.
+
+</details>
+
+### Film posters
 
 <a id="DLM313489"></a>
 
 #### 43 Film posters
 
-Where, in accordance with regulations made under this Act, the Classification Office refuses to approve any film poster used or intended to be used in relation to the public supply or public exhibition of any film submitted to the Classification Office under section 12 or section 13 of this Act, sections 29(3), 39(2), 41, and 42 of this Act shall apply, with all necessary modifications, to the decision of the Classification Office.
+Where, in accordance with regulations made under this Act, the Classification Office refuses to approve any film poster used or intended to be used in relation to the public supply or public exhibition of any film submitted to the Classification Office under section [12](#DLM313434) or section [13](#DLM313436) of this Act, sections [29(3)](#DLM313463), [39(2)](#DLM313482), [41](#DLM313484), and [42](#DLM313486) of this Act shall apply, with all necessary modifications, to the decision of the Classification Office.
 
 ### Exemptions
 
@@ -903,12 +1124,12 @@ Where, in accordance with regulations made under this Act, the Classification Of
 
 (3) On receiving an application under this section in relation to a publication, the Classification Office,—
 
-- (a) After taking into account the matters referred to in section 3 of this Act; and
+- (a) After taking into account the matters referred to in section [3](#DLM313407) of this Act; and
 - (b) If it is satisfied that the publication should be made available to a limited class of persons or to a particular person for educational, professional, scientific, literary, artistic, or technical purposes,—
 
 may exempt that class of persons or that person from the provisions of this Act in respect of that publication for such period as the Classification Office thinks fit.
 
-(4) For the purposes of making a decision on any application under this section, section 21 of this Act, so far as applicable and with all necessary modifications, shall apply as if the Classification Office were examining the publication to which the application relates for the purposes of classification.
+(4) For the purposes of making a decision on any application under this section, section [21](#DLM313450) of this Act, so far as applicable and with all necessary modifications, shall apply as if the Classification Office were examining the publication to which the application relates for the purposes of classification.
 
 (5) The Classification Office shall not decline an application under this section without giving the applicant—
 
@@ -917,15 +1138,15 @@ may exempt that class of persons or that person from the provisions of this Act 
 
 (6) An exemption under this section may be granted absolutely, or subject to such conditions as may be specified in any regulations made under this Act or as may be imposed by the Classification Office.
 
-1963, No. 22, s. 31(1); 1987, No. 85, s. 64(1)
+1963 No 22 s 31(1); 1987 No 85 s 64(1)
 
 <a id="DLM313492"></a>
 
 #### 45 Notification of decision
 
-(1) Where the Classification Office makes a decision in respect of any application made under section 44 of this Act, the Classification Office shall give written notice of its decision to the applicant.
+(1) Where the Classification Office makes a decision in respect of any application made under section [44](#DLM313491) of this Act, the Classification Office shall give written notice of its decision to the applicant.
 
-(2) Every notice under subsection (1) of this section shall specify—
+(2) Every notice under subsection [(1)](#DLM313492) of this section shall specify—
 
 - (a) The reasons for the decision; and
 - (b) If the exemption has been granted, the terms of the exemption, including—
@@ -936,63 +1157,99 @@ may exempt that class of persons or that person from the provisions of this Act 
 
 #### 46 Burden of proof
 
-In any prosecution for an offence against this Act, the burden of proving that the defendant was exempted under section 44 of this Act and was acting in accordance with the terms of the exemption shall be on the defendant.
+In any prosecution for an offence against this Act, the burden of proving that the defendant was exempted under section [44](#DLM313491) of this Act and was acting in accordance with the terms of the exemption shall be on the defendant.
 
-1963, No. 22, s. 31(2); 1987, No. 85, s. 64(2)
+1963 No 22 s 31(2); 1987 No 85 s 64(2)
 
 <a id="DLM313494"></a>
 
-## Part IV Review of Classification Decisions
+## Part 4 Review of classification decisions
 
-### Applications for Review
+### Applications for review
 
 <a id="DLM313496"></a>
 
 #### 47 Right of review
 
-(1) Any of the persons specified in subsection (2) of this section who are dissatisfied with any decision of the Classification Office with respect to the classification of any publication shall be entitled, on application, to have the publication reviewed by the Board.
+(1) Any of the persons specified in subsection [(2)](#DLM313496) of this section who are dissatisfied with any decision of the Classification Office with respect to the classification of any publication shall be entitled, on application, to have the publication reviewed by the Board.
 
-(2) The following persons may seek a review under subsection (1) of this section:
+(2) The following persons may seek a review under subsection [(1)](#DLM313496) of this section:
 
-- (a) Where the publication has been submitted to the Classification Office pursuant to section 13 or section 42 of this Act, the person who submitted that publication:
-- (b) Where the publication has been submitted to the Classification Office by the labelling body pursuant to section 12 of this Act, the labelling body:
-- (c) Where the publication has been referred to the Classification Office by a court pursuant to section 29(1) or section 41(3) of this Act, any party to the proceeding in respect of which that referral was made:
+- (a) Where the publication has been submitted to the Classification Office pursuant to section [13](#DLM313436) or section [42](#DLM313486) of this Act, the person who submitted that publication:
+- (b) Where the publication has been submitted to the Classification Office by the labelling body pursuant to section [12](#DLM313434) of this Act, the labelling body:
+- (c) Where the publication has been referred to the Classification Office by a court pursuant to section [29(1)](#DLM313463) or section [41(3)](#DLM313484) of this Act, any party to the proceeding in respect of which that referral was made:
 - (d) In all cases, the owner, maker, publisher, or authorised distributor of the publication:
 - (e) With the leave of the Secretary, any other person.
 
-(3) Application for the leave of the Secretary under subsection (2)(e) of this section shall be made in the prescribed manner.
+(3) Every application for the leave of the Secretary under subsection [(2)(e)](#DLM313496) must—
 
-(4) For the purposes of this section, a decision of the Classification Office under section 27 of this Act to impose any condition on the public display of any restricted publication, or any advertising poster or film poster relating to a restricted publication, or both, or a refusal or failure to impose any such condition, or any particular such condition, under that section, shall be deemed to be a decision with respect to the classification of that publication.
+- (a) be made in the prescribed manner; and
+- (b) be lodged with the Secretary before the deadline specified in subsection [(3A)](#DLM313496).
 
-1983, No. 130, s. 30; 1987, No. 85, s. 36
+(3A) The deadline referred to in subsection [(3)(b)](#DLM313496) is the end of ordinary office hours on the 20th working day after the day on which the relevant decision of the Classification Office is, in accordance with section [40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section [40(1)](#DLM313483).
+
+(4) For the purposes of this section, a decision of the Classification Office under section [27](#DLM313459) of this Act to impose any condition on the public display of any restricted publication, or any advertising poster or film poster relating to a restricted publication, or both, or a refusal or failure to impose any such condition, or any particular such condition, under that section, shall be deemed to be a decision with respect to the classification of that publication.
+
+1983 No 130 s 30; 1987 No 85 s 36
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was substituted, as from 22 February 2005, by section [17(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333281) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section [17(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333281) of that Act as to this amendment applying only in respect of a decision of the Classification Office made as from 22 February 2005.
+- Subsection (3A) was inserted, as from 22 February 2005, by section [17(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333281) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section [17(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333281) of that Act as to this amendment applying only in respect of a decision of the Classification Office made as from 22 February 2005.
+
+</details>
 
 <a id="DLM313499"></a>
 
 #### 48 Applications for review
 
-(1) Every application for a review under section 47 of this Act shall—
+(1) Every application for a review under section [47](#DLM313496) of this Act shall—
 
 - (a) Be in the prescribed form; and
-- (b) Be lodged with the Secretary within 30 working days after the decision of the Classification Office has been recorded in any list produced in accordance with section 40 of this Act; and
+- (b) be lodged with the Secretary before the relevant deadline specified in section [48A](#DLM313802); and
 - (c) Be accompanied by the prescribed fee (if any).
 
-(2) The Secretary shall forthwith forward to the President of the Board every application for review received by the Secretary under this section.
+(2) On receiving under this section an application for review the Secretary must, if satisfied that it complies with subsection [(1)](#DLM313499), forward it forthwith to the President of the Board.
 
-1983, No. 130, s. 31; 1987, No. 85, s. 37; 1990, No. 58, s. 8(2)(a); 1990, No. 59, s. 6(2)
+1983 No 130 s 31; 1987 No 85 s 37; 1990 No 58 s 8(2)(a); 1990 No 59 s 6(2)
 
-### Interim Restrictions on Review
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(b) was substituted, as from 22 February 2005, by section [18(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333282) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section [18(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333282) of that Act as to this amendment applying only in respect of a decision of the Classification Office made as from 22 February 2005.
+- Subsection (2) was substituted, as from 22 February 2005, by section [18(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333282) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section [18(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333282) of that Act as to this amendment applying only in respect of a decision of the Classification Office made as from 22 February 2005.
+
+</details>
+
+<a id="DLM313802"></a>
+
+#### 48A Deadline for lodging applications for review
+
+The deadline referred to in section [48(1)(b)](#DLM313499) is,—
+
+- (a) if the person concerned requires the leave of the Secretary under section [47(2)(e)](#DLM313496) in order to seek the review, the end of ordinary office hours on whichever is the later of the following:
+  - (i) the 5th working day after the day on which that leave is granted by the Secretary; or
+  - (ii) the 30th working day after the day on which the relevant decision of the Classification Office is, in accordance with section [40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section [40(1)](#DLM313483); and
+- (b) in every other case, the end of ordinary office hours on the 30th working day after the day on which the relevant decision of the Classification Office is, in accordance with section [40(3)](#DLM313483), first made open to inspection by the public in a list produced in accordance with section [40(1)](#DLM313483).
+
+<details><summary>Amendment history</summary>
+
+- Section 48A was inserted, as from 22 February 2005, by section [19(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333283) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section [18(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333282) of that Act as to this amendment applying only in respect of a decision of the Classification Office made as from 22 February 2005.
+
+</details>
+
+### Interim restrictions on review
 
 <a id="DLM313805"></a>
 
 #### 49 Interim restriction orders
 
-(1) Any person who is entitled, under section 53(2) of this Act, to make written submissions to the Board in relation to a publication submitted for review under section 47 of this Act may, at any time before the review is completed, apply to the President of the Board for an interim restriction order in respect of the publication to which the review relates, and the President may, if satisfied that it is in the public interest to do so, make such an order accordingly.
+(1) Any person who is entitled, under section [53(2)](#DLM313810) of this Act, to make written submissions to the Board in relation to a publication submitted for review under section [47](#DLM313496) of this Act may, at any time before the review is completed, apply to the President of the Board for an interim restriction order in respect of the publication to which the review relates, and the President may, if satisfied that it is in the public interest to do so, make such an order accordingly.
 
-(2) Every application under subsection (1) of this section shall be dealt with as soon as practicable.
+(2) Every application under subsection [(1)](#DLM313805) of this section shall be dealt with as soon as practicable.
 
-(3) While an interim restriction order is in force, no person who has knowledge of the making of that order shall do any act or thing in relation to the publication to which the order relates that would be an offence against paragraph (c) or paragraph (d) or paragraph (e) of section 123(1) of this Act or against section 127 or section 129 of this Act if that publication were an objectionable publication.
+(3) While an interim restriction order is in force, no person who has knowledge of the making of that order shall do any act or thing in relation to the publication to which the order relates that would be an offence against paragraph [(c)](#DLM314143) or paragraph [(d)](#DLM314143) or paragraph [(e)](#DLM314143) of section 123(1) of this Act or against section [127](#DLM314155) or section [129](#DLM314159) of this Act if that publication were an objectionable publication.
 
-1963, No. 22, s. 14b; 1977, No. 79, s. 3; 1983, No. 130, s. 45
+1963 No 22 s 14B; 1977 No 79 s 3; 1983 No 130 s 45
 
 <a id="DLM313806"></a>
 
@@ -1007,7 +1264,7 @@ In any prosecution for an offence against this Act, the burden of proving that t
 
 (3) Every person on whom notice of the making of an interim restriction order is served shall, if that person has furnished the publication to which the order relates to any other person for distribution, exhibition, or supply, give, where practicable and as soon as reasonably practicable, a notice of the making of the order to that other person.
 
-1963, No. 22, ss. 14a(6), (7), 14b(4); 1972, No. 136, s. 3; 1977, No. 79, s. 3
+1963 No 22 ss 14A(6), (7), 14B(4); 1972 No 136 s 3; 1977 No 79 s 3
 
 <a id="DLM313807"></a>
 
@@ -1015,7 +1272,7 @@ In any prosecution for an offence against this Act, the burden of proving that t
 
 (1) Every interim restriction order shall come into force on the day on which it is made and, unless sooner revoked, shall remain in force until the review of the publication to which the order relates is completed by the Board.
 
-(2) The President of the Board may, on the application of any of the following persons, or on the President’s own motion, revoke an interim restriction order:
+(2) The President of the Board may, on the application of any of the following persons, or on the President's own motion, revoke an interim restriction order:
 
 - (a) The applicant for the order:
 - (b) The owner, maker, publisher, or authorised distributor of the publication to which the order relates:
@@ -1023,9 +1280,9 @@ In any prosecution for an offence against this Act, the burden of proving that t
 
 (3) Every order under this section that revokes an interim restriction order shall be published in the *Gazette*, and shall be advertised in such manner, and notified to such persons, as the President of the Board shall direct.
 
-1963, No. 22, s. 14b(3); 1977, No. 79, s. 3
+1963 No 22 s 14B(3); 1977 No 79 s 3
 
-### Conduct of Reviews
+### Conduct of reviews
 
 <a id="DLM313809"></a>
 
@@ -1035,46 +1292,46 @@ In any prosecution for an offence against this Act, the burden of proving that t
 
 (2) Every review under this Part of this Act shall be by way of re-examination of the publication by the Board without regard to the decision of the Classification Office.
 
-(3) The Board shall examine any publication submitted to it under section 47 of this Act to determine the classification of the publication.
+(3) The Board shall examine any publication submitted to it under section [47](#DLM313496) of this Act to determine the classification of the publication.
 
-(4) In determining the classification of any publication, the Board shall take into account the matters referred to in section 3 of this Act.
+(4) In determining the classification of any publication, the Board shall take into account the matters referred to in section [3](#DLM313407) of this Act.
 
-1983, No. 130, s. 33(1)–(3); 1987, No. 85, s. 38(1)–(3)
+1983 No 130 s 33(1)-(3); 1987 No 85 s 38(1)-(3)
 
 <a id="DLM313810"></a>
 
 #### 53 Procedure
 
-(1) Except as provided in subsections (2) to (4) of this section or in section 54 of this Act, neither the applicant for review nor any other person shall have the right to appear before, or to be heard by, or to make submissions to, the Board in respect of any review.
+(1) Except as provided in subsections [(2) to (4)](#DLM313810) of this section or in section [54](#DLM313811) of this Act, neither the applicant for review nor any other person shall have the right to appear before, or to be heard by, or to make submissions to, the Board in respect of any review.
 
 (2) The following persons shall be entitled to make written submissions to the Board in relation to a publication submitted for review:
 
 - (a) The applicant for review:
-- (b) If the applicant for review is a party to the proceeding referred to in section 47(2)(c) of this Act, every other party to that proceeding:
-- (c) Any other person who satisfies the Board that the person is likely to be affected by the Board’s decision.
+- (b) If the applicant for review is a party to the proceeding referred to in section [47(2)(c)](#DLM313496) of this Act, every other party to that proceeding:
+- (c) Any other person who satisfies the Board that the person is likely to be affected by the Board's decision.
 
 (3) The Board may, on the application of any person who is entitled to make written submissions to the Board in respect of the review, or on its own motion, hold a hearing for the purposes of hearing oral submissions in respect of any review.
 
-(4) At any hearing held by the Board under subsection (3) of this section, the following persons shall be entitled to appear and be heard, and may, with the leave of the Board, be represented by counsel or some other duly authorised person:
+(4) At any hearing held by the Board under subsection [(3)](#DLM313810) of this section, the following persons shall be entitled to appear and be heard, and may, with the leave of the Board, be represented by counsel or some other duly authorised person:
 
 - (a) Any person who is entitled to make written submissions to the Board in respect of the review:
-- (b) Any person who is invited, pursuant to any of subsections (2) to (4) of section 54 of this Act, to make submissions to the Board in respect of the review.
+- (b) Any person who is invited, pursuant to any of subsections [(2) to (4)](#DLM313811) of section 54 of this Act, to make submissions to the Board in respect of the review.
 
-1983, No. 130, s. 33(4); 1987, No. 85, s. 38(4)
+1983 No 130 s 33(4); 1987 No 85 s 38(4)
 
 <a id="DLM313811"></a>
 
 #### 54 Consultation
 
-(1) For the purposes of any review under this Part of this Act, the Board shall have the same power to consult any person (including the Classification Office), invite written submissions, obtain information, and make inquiries as is conferred on the Classification Office by section 21 of this Act.
+(1) For the purposes of any review under this Part of this Act, the Board shall have the same power to consult any person (including the Classification Office), invite written submissions, obtain information, and make inquiries as is conferred on the Classification Office by section [21](#DLM313450) of this Act.
 
-(2) If the Board consults the person submitting the publication for review, or receives written submissions from that person or any other person in accordance with section 53(2) of this Act, it shall notify the Classification Office of that fact, and invite the Classification Office to make submissions to the Board in relation to that publication.
+(2) If the Board consults the person submitting the publication for review, or receives written submissions from that person or any other person in accordance with section [53(2)](#DLM313810) of this Act, it shall notify the Classification Office of that fact, and invite the Classification Office to make submissions to the Board in relation to that publication.
 
-(3) If the Board consults the Classification Office otherwise than on purely technical matters, it shall notify the person submitting the publication for review, and, if that person is a party to the proceeding referred to in section 47(2)(c) of this Act, every other party to that proceeding, that it has done so, and invite that person and every other such party to make submissions to the Board in relation to that publication.
+(3) If the Board consults the Classification Office otherwise than on purely technical matters, it shall notify the person submitting the publication for review, and, if that person is a party to the proceeding referred to in section [47(2)(c)](#DLM313496) of this Act, every other party to that proceeding, that it has done so, and invite that person and every other such party to make submissions to the Board in relation to that publication.
 
-(4) If the Board consults any person who is a party to the proceeding referred to in section 47(2)(c) of this Act, it shall notify the Classification Office, and every other person who is a party to that proceeding, that it has done so, and invite the Classification Office and those persons to make submissions to the Board in relation to that publication.
+(4) If the Board consults any person who is a party to the proceeding referred to in section [47(2)(c)](#DLM313496) of this Act, it shall notify the Classification Office, and every other person who is a party to that proceeding, that it has done so, and invite the Classification Office and those persons to make submissions to the Board in relation to that publication.
 
-1983, No. 130, s. 33(5); 1987, No. 85, s. 38(5)–(7)
+1983 No 130 s 33(5); 1987 No 85 s 38(5)-(7)
 
 <a id="DLM313812"></a>
 
@@ -1082,30 +1339,37 @@ In any prosecution for an offence against this Act, the burden of proving that t
 
 (1) After examining any publication submitted to it for review, the Board shall—
 
-- (a) Classify the publication in accordance with section 23(2) of this Act; and
-- (b) Where the Board has classified the publication as a restricted publication, determine in accordance with section 27 of this Act whether or not conditions should be imposed in respect of the public display of that publication, or any advertising poster or, as the case requires, any film poster relating to the publication, or both, and if so, what conditions; and
+- (a) Classify the publication in accordance with section [23(2)](#DLM313453) of this Act; and
+- (b) Where the Board has classified the publication as a restricted publication, determine in accordance with section [27](#DLM313459) of this Act whether or not conditions should be imposed in respect of the public display of that publication, or any advertising poster or, as the case requires, any film poster relating to the publication, or both, and if so, what conditions; and
 - (c) Give written notice of its decision, and of the reasons for its decision, to—
   - (i) The applicant for review; and
   - (ii) The Classification Office; and
-  - (iii) If the review is in respect of a publication referred to the Classification Office by a court pursuant to section 29 or section 41(3) of this Act, to that court; and
-- (d) Where the review is in respect of a film submitted to the Classification Office pursuant to section 12 of this Act, order the Classification Office to direct the labelling body to issue a label in respect of that film pursuant to section 36 of this Act; and
+  - (iii) If the review is in respect of a publication referred to the Classification Office by a court pursuant to section [29](#DLM313463) or section [41(3)](#DLM313484) of this Act, to that court; and
+- (d) Where the review is in respect of a film submitted to the Classification Office pursuant to section [12](#DLM313434) of this Act, order the Classification Office to direct the labelling body to issue a label in respect of that film pursuant to section [36](#DLM313473) of this Act; and
+- (da) where the review is in respect of a publication (other than a film) and the Board imposes a condition pursuant to section [27(4)(a)](#DLM313459), order the Classification Office to direct the labelling body, in accordance with section [36A(2)](#DLM313474), to issue a label in respect of the publication; and
 - (e) Direct the Classification Office—
-  - (i) To enter the Board’s decision in the register; and
-  - (ii) To publish that decision in the next list produced, in accordance with section 40 of this Act, after the end of the month in which that direction is given.
+  - (i) To enter the Board's decision in the register; and
+  - (ii) To publish that decision in the next list produced, in accordance with section [40](#DLM313483) of this Act, after the end of the month in which that direction is given.
 
-(2) Notwithstanding anything in subsection (1) of this section, on any review of a publication, the Board shall have the same powers as are conferred on the Classification Office by this Act (other than the powers conferred by section 37 of this Act).
+(2) Notwithstanding anything in subsection [(1)](#DLM313812) of this section, on any review of a publication, the Board shall have the same powers as are conferred on the Classification Office by this Act (other than the powers conferred by section [37](#DLM313477) of this Act).
 
-(3) Where the Board makes any determination in relation to any publication submitted to it under section 47 of this Act, the decision of the Classification Office in relation to that publication (including any conditions imposed under section 27 of this Act), and the classification given to that publication by the Classification Office, shall, for the purposes of this Act, be deemed to be cancelled.
+(3) Where the Board makes any determination in relation to any publication submitted to it under section [47](#DLM313496) of this Act, the decision of the Classification Office in relation to that publication (including any conditions imposed under section [27](#DLM313459) of this Act), and the classification given to that publication by the Classification Office, shall, for the purposes of this Act, be deemed to be cancelled.
 
-1983, No. 130, s. 33(6), (7); 1987, No. 85, s. 38(8)–(10); 1990, No. 58, s. 9; 1990, No. 59, s. 7
+1983 No 130 s 33(6), (7); 1987 No 85 s 38(8)-(10); 1990 No 58 s 9; 1990 No 59 s 7
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(da) was inserted, as from 21 May 2005, by section [20](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333285) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM313814"></a>
 
 #### 56 Reconsideration of decisions referred under section 41(3)
 
-Where, under section 41(3) of this Act, a court refers to the Board for reconsideration any decision of the Board in respect of any publication, the Board shall carry out that reconsideration as if it were a review of that publication under section 52 of this Act, and the provisions of sections 53 to 55 of this Act, so far as they are applicable and with the necessary modifications, shall apply with respect to any such reconsideration.
+Where, under section [41(3)](#DLM313484) of this Act, a court refers to the Board for reconsideration any decision of the Board in respect of any publication, the Board shall carry out that reconsideration as if it were a review of that publication under section [52](#DLM313809) of this Act, and the provisions of sections [53 to 55](#DLM313810) of this Act, so far as they are applicable and with the necessary modifications, shall apply with respect to any such reconsideration.
 
-1987, No. 85, s. 39
+1987 No 85 s 39
 
 <a id="DLM313815"></a>
 
@@ -1113,11 +1377,11 @@ Where, under section 41(3) of this Act, a court refers to the Board for reconsid
 
 The Board may, on its own motion, state a case for the opinion of the High Court on any question of law arising in any matter before the Board.
 
-1983, No. 130, s. 36; 1987, No. 85, s. 40; 1991, No. 60, s. 3(4)
+1983 No 130 s 36; 1987 No 85 s 40; [1991 No 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) s [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md)
 
 <a id="DLM313816"></a>
 
-## Part V Appeals
+## Part 5 Appeals
 
 ### Appeal to High Court
 
@@ -1125,31 +1389,31 @@ The Board may, on its own motion, state a case for the opinion of the High Court
 
 #### 58 Appeal against decision of Board on question of law
 
-(1) Where the Board makes any determination in respect of any publication referred to it under section 41(3) of this Act, or submitted to it under section 47 of this Act, any of the persons specified in subsection (2) of this section who are dissatisfied with that determination as being erroneous in point of law may appeal to the High Court on that question or law.
+(1) Where the Board makes any determination in respect of any publication referred to it under section [41(3)](#DLM313484) of this Act, or submitted to it under section [47](#DLM313496) of this Act, any of the persons specified in subsection [(2)](#DLM313818) of this section who are dissatisfied with that determination as being erroneous in point of law may appeal to the High Court on that question of law.
 
-(2) The following persons may appeal under subsection (1) of this section:
+(2) The following persons may appeal under subsection [(1)](#DLM313818) of this section:
 
 - (a) The person who sought the review, by the Board, of the publication in respect of which the determination was made:
-- (b) Where the determination was made in respect of any publication referred to the Board under section 41(3) of this Act, any party to the proceeding in respect of which that referral was made:
-- (c) Where the review by the Board was sought pursuant to paragraph (c) of section 47(2) of this Act, any party to the proceeding referred to in that paragraph:
+- (b) Where the determination was made in respect of any publication referred to the Board under section [41(3)](#DLM313484) of this Act, any party to the proceeding in respect of which that referral was made:
+- (c) Where the review by the Board was sought pursuant to paragraph [(c)](#DLM313496) of section 47(2) of this Act, any party to the proceeding referred to in that paragraph:
 - (d) The owner, maker, publisher, or authorised distributor of the publication in respect of which the determination was made.
 
 (3) Subject to this Part of this Act, every appeal under this section shall be dealt with in accordance with rules of Court.
 
-1983, No. 130, s. 37; 1987, No. 85, s. 41; 1990, No. 58, s. 8(2)(b); 1991, No. 60, s. 3(4)
+1983 No 130 s 37; 1987 No 85 s 41; 1990 No 58 s 8(2)(b); [1991 No 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) s [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md)
 
 <a id="DLM313819"></a>
 
 #### 59 Notice of appeal
 
-(1) Every appeal under section 58 of this Act shall be instituted by the appellant lodging a notice of appeal, within 20 working days after the date of the determination, with—
+(1) Every appeal under section [58](#DLM313818) of this Act shall be instituted by the appellant lodging a notice of appeal, within 20 working days after the date of the determination, with—
 
 - (a) The Registrar of the High Court at Wellington; and
 - (b) The Secretary.
 
-(2) Subject to section 60 of this Act, either before or immediately after the lodging of the notice of appeal the appellant shall serve a copy of the notice of appeal, either personally or by post, on every other person who would have been entitled to appeal under section 58 of this Act against the determination in respect of which the appeal has been brought.
+(2) Subject to section [60](#DLM313820) of this Act, either before or immediately after the lodging of the notice of appeal the appellant shall serve a copy of the notice of appeal, either personally or by post, on every other person who would have been entitled to appeal under section [58](#DLM313818) of this Act against the determination in respect of which the appeal has been brought.
 
-(3) Service under subsection (2) of this section, if by post, shall be by registered letter and shall, for the purposes of this section, be deemed in the absence of evidence to the contrary to be effected at the time when the letter would be delivered in the ordinary course of post.
+(3) Service under subsection [(2)](#DLM313819) of this section, if by post, shall be by registered letter and shall, for the purposes of this section, be deemed in the absence of evidence to the contrary to be effected at the time when the letter would be delivered in the ordinary course of post.
 
 (4) Every notice of appeal shall specify—
 
@@ -1160,76 +1424,76 @@ The Board may, on its own motion, state a case for the opinion of the High Court
 
 (5) The Secretary shall, as soon as practicable after receiving a notice of appeal, send a copy of the whole of the determination appealed against to the Registrar of the High Court at Wellington.
 
-1983, No. 130, s. 38; 1987, No. 85, s. 42; 1990, No. 58, s. 8(3)
+1983 No 130 s 38; 1987 No 85 s 42; 1990 No 58 s 8(3)
 
 <a id="DLM313820"></a>
 
 #### 60 Court may dispense with service
 
-Where any person cannot be served with a notice of appeal in accordance with section 59(2) of this Act, the High Court or a Judge of that Court may, on such terms and conditions as the Court or Judge thinks fit, dispense with service on that person.
+Where any person cannot be served with a notice of appeal in accordance with section [59(2)](#DLM313819) of this Act, the High Court or a Judge of that Court may, on such terms and conditions as the Court or Judge thinks fit, dispense with service on that person.
 
-1989, No. 24, s. 155
+[1989 No 24](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) s [155](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151069)
 
 <a id="DLM313821"></a>
 
 #### 61 Right of other parties to appear and be heard on appeal
 
-(1) If any of the persons on whom a copy of the notice of appeal is required to be served under section 59(2) of this Act wishes to appear and be heard on the hearing of the appeal, that person shall, within 10 working days after the date of the service of that copy on that person, lodge with the Registrar of the High Court at Wellington a notice of that person’s intention to appear and be heard.
+(1) If any of the persons on whom a copy of the notice of appeal is required to be served under section [59(2)](#DLM313819) of this Act wishes to appear and be heard on the hearing of the appeal, that person shall, within 10 working days after the date of the service of that copy on that person, lodge with the Registrar of the High Court at Wellington a notice of that person's intention to appear and be heard.
 
 (2) If any such person gives a notice of intention to appear and be heard, that party and the appellant shall be parties to the appeal and shall be entitled—
 
 - (a) To be served with every document that, after the giving of the notice, is filed or lodged with the Registrar relating to the appeal; and
 - (b) To receive a notice of the date set down for the hearing of the appeal.
 
-1983, No. 130, s. 39; 1987, No. 85, s. 43; 1990, No. 58, s. 8(4)
+1983 No 130 s 39; 1987 No 85 s 43; 1990 No 58 s 8(4)
 
 <a id="DLM313822"></a>
 
 #### 62 Appeal in respect of additional points of law
 
-(1) Where any party to an appeal under section 58 of this Act other than the appellant wishes to contend at the hearing of the appeal that the determination appealed from is erroneous on a point of law other than those set out in the notice of appeal, that party shall, within 20 working days after the date of the service on that party of a copy of the notice of appeal, lodge a notice to that effect with the Registrar of the High Court at Wellington.
+(1) Where any party to an appeal under section [58](#DLM313818) of this Act other than the appellant wishes to contend at the hearing of the appeal that the determination appealed from is erroneous on a point of law other than those set out in the notice of appeal, that party shall, within 20 working days after the date of the service on that party of a copy of the notice of appeal, lodge a notice to that effect with the Registrar of the High Court at Wellington.
 
-(2) The provisions of section 58, subsections (2) to (4) of section 59, section 60, and sections 63 to 66 of this Act shall apply, with any necessary modifications, to any notice lodged under this section as if it were a notice of appeal.
+(2) The provisions of section [58](#DLM313818), subsections [(2) to (4)](#DLM313822) of section 59, section [60](#DLM313820), and sections [63 to 66](#DLM313823) of this Act shall apply, with any necessary modifications, to any notice lodged under this section as if it were a notice of appeal.
 
-1983, No. 130, s. 42; 1987, No. 85, s. 46
+1983 No 130 s 42; 1987 No 85 s 46
 
 <a id="DLM313823"></a>
 
 #### 63 Orders relating to determination of appeals
 
-(1) Subject to subsections (2) and (3) of this section, the High Court may, on its own motion or on the application of any party to the appeal, make all or any of the following orders:
+(1) Subject to subsections [(2)](#DLM313823) and [(3)](#DLM313823) of this section, the High Court may, on its own motion or on the application of any party to the appeal, make all or any of the following orders:
 
 - (a) An order directing the Secretary to lodge with the Registrar of the High Court at Wellington any document or other written material or any exhibit in the possession or custody of the Secretary:
 - (b) An order directing the Secretary to lodge with the Registrar a report recording, in respect of any matter or issue that the Court may specify, any of the findings of fact of the Board that are not set out, or fully set out, in its determination:
 - (c) An order directing the Secretary to lodge with the Registrar a report setting out, in respect of any matter or issue that the Court may specify, any reasons or considerations of the Board to which the Board had regard but that are not set out in its determination.
 
-(2) An application under subsection (1) of this section shall be made,—
+(2) An application under subsection [(1)](#DLM313823) of this section shall be made,—
 
 - (a) In the case of the appellant, within 20 working days after the date of the lodging of the notice of appeal; or
 - (b) In the case of any other party to the appeal, within 20 working days after the date of the service on that party of a copy of the notice of appeal.
 
-(3) The High Court may make an order under subsection (1) of this section only if it is satisfied that a proper determination of the point of law in issue so requires; and the order may be made subject to such conditions as the High Court thinks fit.
+(3) The High Court may make an order under subsection [(1)](#DLM313823) of this section only if it is satisfied that a proper determination of the point of law in issue so requires; and the order may be made subject to such conditions as the High Court thinks fit.
 
-1983, No. 130, s. 40; 1987, No. 85, s. 44
+1983 No 130 s 40; 1987 No 85 s 44
 
 <a id="DLM313824"></a>
 
 #### 64 Dismissal of appeal
 
-The High Court may dismiss any appeal under section 58 of this Act—
+The High Court may dismiss any appeal under section [58](#DLM313818) of this Act—
 
 - (a) If the appellant does not appear at the time appointed for the hearing of the appeal; or
 - (b) If the appellant does not prosecute the appeal with all due diligence and any other party applies to the Court for the dismissal of the appeal.
 
-1983, No. 120, s. 41; 1987, No. 85, s. 45
+1983 No 120 s 41; 1987 No 85 s 45
 
 <a id="DLM313825"></a>
 
 #### 65 Extension of time
 
-The High Court or a Judge of the High Court may, in its or that Judge’s discretion, on the application of the appellant or intending appellant, or any other party, extend any time prescribed or allowed under any of the provisions of sections 59 to 64 of this Act for the lodging of any notice, application, or other document.
+The High Court or a Judge of the High Court may, in its or that Judge's discretion, on the application of the appellant or intending appellant, or any other party, extend any time prescribed or allowed under any of the provisions of sections [59 to 64](#DLM313819) of this Act for the lodging of any notice, application, or other document.
 
-1983, No. 130, s. 43; 1987, No. 85, s. 47
+1983 No 130 s 43; 1987 No 85 s 47
 
 <a id="DLM313826"></a>
 
@@ -1237,28 +1501,28 @@ The High Court or a Judge of the High Court may, in its or that Judge’s discre
 
 When any party to the appeal notifies the Registrar of the High Court at Wellington—
 
-- (a) That the notice of appeal has been served in accordance with section 59(2) of this Act (or, where service has been dispensed with under section 60 of this Act, that any terms and conditions on which that dispensation was granted have been complied with); and
+- (a) That the notice of appeal has been served in accordance with section [59(2)](#DLM313819) of this Act (or, where service has been dispensed with under section [60](#DLM313820) of this Act, that any terms and conditions on which that dispensation was granted have been complied with); and
 - (b) Either—
-  - (i) That no application has been lodged under section 63 of this Act and that no order has been made under that section; or
-  - (ii) That any application lodged under section 63 of this Act has been heard and that any order under that section has been complied with,—
+  - (i) That no application has been lodged under section [63](#DLM313823) of this Act and that no order has been made under that section; or
+  - (ii) That any application lodged under section [63](#DLM313823) of this Act has been heard and that any order under that section has been complied with,—
 
 the appeal shall be, in all respects, ready for hearing and the Registrar shall arrange a date for the hearing as soon as is practicable.
 
-1983, No. 130, s. 44; 1987, No. 85, s. 48
+1983 No 130 s 44; 1987 No 85 s 48
 
-### Interim Restrictions on Appeal
+### Interim restrictions on appeal
 
 <a id="DLM313828"></a>
 
 #### 67 Imposition of interim restrictions on appeal
 
-(1) Any party to an appeal under section 58 of this Act may apply on notice to the High Court or a Judge of that Court for an interim restriction order in respect of the publication that is the subject of the appeal, and the Court or Judge may, if satisfied that it is in the public interest to do so, make such an order accordingly.
+(1) Any party to an appeal under section [58](#DLM313818) of this Act may apply on notice to the High Court or a Judge of that Court for an interim restriction order in respect of the publication that is the subject of the appeal, and the Court or Judge may, if satisfied that it is in the public interest to do so, make such an order accordingly.
 
-(2) Every application under subsection (1) of this section shall be dealt with as soon as practicable.
+(2) Every application under subsection [(1)](#DLM313828) of this section shall be dealt with as soon as practicable.
 
-(3) While an interim restriction order is in force, no person who has knowledge of the making of that order shall do any act or thing in relation to the publication to which the order relates that would be an offence against paragraph (c) or paragraph (d) or paragraph (e) of section 123(1) of this Act or against section 127 or section 129 of this Act if that publication were an objectionable publication.
+(3) While an interim restriction order is in force, no person who has knowledge of the making of that order shall do any act or thing in relation to the publication to which the order relates that would be an offence against paragraph [(c)](#DLM314143) or paragraph [(d)](#DLM314143) or paragraph [(e)](#DLM314143) of section 123(1) of this Act or against section [127](#DLM314155) or section [129](#DLM314159) of this Act if that publication were an objectionable publication.
 
-1963, No. 22, ss. 14a, 14b; 1972, No. 136, s. 3; 1977, No. 79, s. 3; 1983, No. 130, s. 45; 1987, No. 85, s. 49
+1963 No 22 ss 14A, 14B; 1972 No 136 s 3; 1977 No 79 s 3; 1983 No 130 s 45; 1987 No 85 s 49
 
 <a id="DLM313829"></a>
 
@@ -1273,7 +1537,7 @@ the appeal shall be, in all respects, ready for hearing and the Registrar shall 
 
 (3) Every person on whom notice of the making of an interim restriction order is served shall, if that person has furnished the publication to which the order relates to any other person for distribution, exhibition, or supply, give, where practicable and as soon as reasonably practicable, a notice of the making of the order to that other person.
 
-1963, No. 22, ss. 14a(6), (7), 14b(4); 1972, No. 136, s. 3; 1977, No. 79, s. 3; 1987, No. 85, s. 49(4), (5)
+1963 No 22 ss 14A(6), (7), 14B(4); 1972 No 136 s 3; 1977 No 79 s 3; 1987 No 85 s 49(4), (5)
 
 <a id="DLM313830"></a>
 
@@ -1281,7 +1545,7 @@ the appeal shall be, in all respects, ready for hearing and the Registrar shall 
 
 (1) Every interim restriction order shall come into force on the day on which it is made and, unless sooner revoked, shall remain in force until the appeal is finally determined by the High Court.
 
-(2) The High Court or a Judge of that Court may, on the application on notice of any of the following persons, or on the Court’s or the Judge’s own motion, revoke an interim restriction order:
+(2) The High Court or a Judge of that Court may, on the application on notice of any of the following persons, or on the Court's or the Judge's own motion, revoke an interim restriction order:
 
 - (a) The applicant for the order:
 - (b) Any other party to the appeal:
@@ -1290,7 +1554,7 @@ the appeal shall be, in all respects, ready for hearing and the Registrar shall 
 
 (3) Every order under this section that revokes an interim restriction order shall be published in the *Gazette*, and shall be advertised in such manner, and notified to such persons, as the Court or a Judge directs.
 
-1963, No. 22, s. 14b(3); 1977, No. 79, s. 3; 1987, No. 85, s. 49(6)
+1963 No 22 s 14B(3); 1977 No 79 s 3; 1987 No 85 s 49(6)
 
 ### Appeal to Court of Appeal
 
@@ -1302,13 +1566,13 @@ the appeal shall be, in all respects, ready for hearing and the Registrar shall 
 
 (2) Every such appeal shall be heard and determined in accordance with rules of Court.
 
-1983, No. 130, s. 46; 1987, No. 85, s. 50
+1983 No 130 s 46; 1987 No 85 s 50
 
 <a id="DLM313833"></a>
 
-## Part VI Bodies
+## Part 6 Bodies
 
-### Labelling Body
+### Labelling body
 
 <a id="DLM313835"></a>
 
@@ -1318,22 +1582,34 @@ The functions of the labelling body are as follows:
 
 - (a) In accordance with regulations made under this Act,—
   - (i) To assign a rating to any film referred to it for the issue of a label:
-  - (ii) Where appropriate, to assign a description to any such film to indicate whether it contains antisocial behaviour, cruelty, violence, crime, horror, sex, or offensive language or behaviour:
+  - (ii) Where appropriate, to assign a description to any such film to indicate whether it contains anti-social behaviour, cruelty, violence, crime, horror, sex, or offensive language or behaviour:
 - (b) To issue in respect of any such film a label that contains the rating and description (if any) assigned to that film:
+- (ba) to issue, on an application under section [9(1)](#DLM313429) in respect of the film and in accordance with regulations made under this Act, but without a direction of the Classification Office under section [36](#DLM313473), labels (containing the classification of, and any description assigned to, the item) in respect of a film—
+  - (i) an item on which has been classified under this Act as a restricted publication; and
+  - (ii) all other material on which is material to which the labelling body would, in accordance with regulations made under this Act, be permitted to assign a rating:
+- (bb) to issue, at the direction of the Classification Office under section [36](#DLM313473) or section [36A(2)](#DLM313474), and in accordance with regulations made under this Act, labels in respect of the following publications:
+  - (i) a film to which section [36(1)](#DLM313473) or [(2)](#DLM313473) applies:
+  - (ii) a publication (other than a film) that is the subject of a condition imposed pursuant to section [27(4)(a)](#DLM313459):
 - (c) To examine, in accordance with regulations made under this Act, any film poster used or intended to be used in relation to the public supply or public exhibition of any film.
 
-1987, No. 85, s. 11
+1987 No 85 s 11
+
+<details><summary>Amendment history</summary>
+
+- Paragraphs (ba) and (bb) were inserted, as from 21 May 2005, by section [21](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333286) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM313837"></a>
 
 #### 72 Approval of labelling body
 
-(1) Subject to this section, the Minister may from time to time, on application made to the Minister in accordance with section 73 of this Act, approve any body or organisation to act as the labelling body for the purposes of this Act.
+(1) Subject to this section, the Minister may from time to time, on application made to the Minister in accordance with section [73](#DLM313838) of this Act, approve any body or organisation to act as the labelling body for the purposes of this Act.
 
 (2) An approval under this section shall—
 
 - (a) Be made by notice published in the *Gazette*, and shall take effect from the date of such notice or such later date as may be specified in the notice; and
-- (b) Continue in force until it is revoked under section 75 of this Act.
+- (b) Continue in force until it is revoked under section [75](#DLM313841) of this Act.
 
 (3) The Minister may grant an approval under this section subject to such conditions as the Minister thinks fit.
 
@@ -1351,20 +1627,20 @@ The functions of the labelling body are as follows:
 - (a) A copy of any information on which the Minister relies in proposing to decline the application; and
 - (b) A reasonable opportunity to make written submissions to the Minister in relation to that information.
 
-1987, No. 85, s. 7
+1987 No 85 s 7
 
 <a id="DLM313838"></a>
 
 #### 73 Application for approval as labelling body
 
-(1) An application for approval as the labelling body under section 72 of this Act shall specify—
+(1) An application for approval as the labelling body under section [72](#DLM313837) of this Act shall specify—
 
 - (a) The constitution and rules of the body or organisation seeking approval; and
 - (b) The procedure by which that body or organisation proposes to carry out the functions of the labelling body under this Act.
 
-(2) In addition to the particulars required under subsection (1) of this section, the Minister may, for the purposes of deciding whether or not to grant an approval under section 72 of this Act, require any body or organisation that applies for an approval to furnish to the Minister such further information as the Minister requires relating to any of the matters specified in paragraphs (a) to (c) of section 72(4) of this Act.
+(2) In addition to the particulars required under subsection [(1)](#DLM313838) of this section, the Minister may, for the purposes of deciding whether or not to grant an approval under section [72](#DLM313837) of this Act, require any body or organisation that applies for an approval to furnish to the Minister such further information as the Minister requires relating to any of the matters specified in paragraphs [(a) to (c)](#DLM313837) of section 72(4) of this Act.
 
-1987, No. 85, s. 9
+1987 No 85 s 9
 
 <a id="DLM313839"></a>
 
@@ -1372,36 +1648,42 @@ The functions of the labelling body are as follows:
 
 (1) For the purpose of ensuring that the interests of the general public are taken into account in the labelling of films under this Act, the Minister shall, by notice in the *Gazette*, appoint one or more persons to participate in the carrying out, by the labelling body, of its functions under this Act.
 
-(2) The Minister shall make an appointment under subsection (1) of this section—
+(2) The Minister must make an appointment under subsection [(1)](#DLM313839)—
 
-- (a) On approving any body or organisation as the labelling body under section 72 of this Act; and
-- (b) Whenever it becomes necessary to fill any vacancy.
+- (a) On approving any body or organisation as the labelling body under section [72](#DLM313837); and
+- (b) Whenever in the Minister's opinion an appointment is necessary to achieve the purpose stated in subsection [(1)](#DLM313839).
 
-(3) An appointment under subsection (1) of this section may be made only on the recommendation of the Minister of Consumer Affairs, which recommendation may be made only after consultation by that Minister with the Minister of Women’s Affairs.
+(3) An appointment under subsection [(1)](#DLM313839) of this section may be made only on the recommendation of the Minister of Consumer Affairs, which recommendation may be made only after consultation by that Minister with the Minister of Women's Affairs.
 
-(4) A person appointed under subsection (1) of this section shall continue to hold office under that subsection until that person dies, or resigns by notice in writing to the Minister, or that person’s appointment is revoked under subsection (5) of this section, or the approval of the body or organisation as the labelling body is revoked under section 75 of this Act.
+(4) A person appointed under subsection [(1)](#DLM313839) of this section shall continue to hold office under that subsection until that person dies, or resigns by notice in writing to the Minister, or that person's appointment is revoked under subsection [(5)](#DLM313839) of this section, or the approval of the body or organisation as the labelling body is revoked under section [75](#DLM313841) of this Act.
 
-(5) The Minister may at any time, by notice in the *Gazette*, revoke the appointment of any person under subsection (1) of this section, and that person shall, on the day of the publication of the notice, cease to hold office under that subsection.
+(5) The Minister may at any time, by notice in the *Gazette*, revoke the appointment of any person under subsection [(1)](#DLM313839) of this section, and that person shall, on the day of the publication of the notice, cease to hold office under that subsection.
 
-(6) Every appointment made under subsection (1) of this section shall, as long as that appointment continues, be reviewed by the Minister at intervals of not more than 3 years.
+(6) Every appointment made under subsection [(1)](#DLM313839) of this section shall, as long as that appointment continues, be reviewed by the Minister at intervals of not more than 3 years.
 
-(7) The powers of the labelling body under this Act shall not be affected by the fact that, at any particular time, no person holds office under subsection (1) of this section.
+(7) The powers of the labelling body under this Act shall not be affected by the fact that, at any particular time, no person holds office under subsection [(1)](#DLM313839) of this section.
 
-1987, No. 85, s. 10
+1987 No 85 s 10
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was substituted, as from 3 June 1998, by section [2](../1998/45-films-videos-and-publications-classification-amendment-act-1998.md#DLM426607) Films, Videos, and Publications Classifications Amendment Act 1998 (1998 No 45).
+
+</details>
 
 <a id="DLM313841"></a>
 
 #### 75 Revocation of approval
 
-(1) Subject to subsection (2) of this section, the Minister may at any time, by notice in writing published in the *Gazette*, revoke an approval given under section 72 of this Act if the Minister is satisfied that the labelling body—
+(1) Subject to subsection [(2)](#DLM313841) of this section, the Minister may at any time, by notice in writing published in the *Gazette*, revoke an approval given under section [72](#DLM313837) of this Act if the Minister is satisfied that the labelling body—
 
-- (a) No longer meets all of the requirements for approval specified in paragraphs (a) to (c) of section 72(4) of this Act; or
-- (b) Has failed to comply with any condition imposed by the Minister on that body’s approval; or
+- (a) No longer meets all of the requirements for approval specified in paragraphs [(a) to (c)](#DLM313837) of section 72(4) of this Act; or
+- (b) Has failed to comply with any condition imposed by the Minister on that body's approval; or
 - (c) Has failed to comply with any obligation imposed on the labelling body by or under this Act.
 
-(2) The Minister shall not revoke any approval pursuant to subsection (1) of this section unless the labelling body has first been given an opportunity to be heard.
+(2) The Minister shall not revoke any approval pursuant to subsection [(1)](#DLM313841) of this section unless the labelling body has first been given an opportunity to be heard.
 
-1987, No. 85, s. 8
+1987 No 85 s 8
 
 ### Office of Film and Literature Classification
 
@@ -1411,101 +1693,171 @@ The functions of the labelling body are as follows:
 
 (1) There shall be an office called the Office of Film and Literature Classification.
 
-(2) The Classification Office shall be a body corporate with perpetual succession and a common seal, and shall have and may exercise all the rights, powers, and privileges, and may incur all the liabilities and obligations, of a natural person of full age and capacity.
+(2) The Office of Film and Literature Classification is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(3) The Classification Office shall be a Crown entity for the purposes of the Public Finance Act 1989.
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies except to the extent that this Act expressly provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Subsections (2) and (3) were substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM313845"></a>
 
 #### 77 Functions of Classification Office
 
-The functions of the Classification Office are as follows:
+(1) The functions of the Classification Office are as follows:
 
 - (a) To determine the classification of any publication submitted to it under this Act:
-- (b) To determine any question relating to the character of a publication referred to it by a court pursuant to section 29(1) or section 41(3) of this Act in any civil or criminal proceedings (including proceedings under section 116 of this Act):
-- (c) To determine, in accordance with section 27 of this Act, whether or not, in the case of any publication classified as a restricted publication, conditions should be imposed in respect of the public display of that publication, or any advertising poster or, as the case requires, any film poster relating to the publication, or both, and if so, what conditions:
-- (d) To examine, in accordance with regulations made under this Act, any film poster used or intended to be used in relation to the public supply or public exhibition of any film submitted to the Classification Office under section 12 or section 13 of this Act:
-- (e) To determine any application made under section 44 of this Act for an exemption from the provisions of this Act in respect of any publication:
+- (b) To determine any question relating to the character of a publication referred to it by a court pursuant to section [29(1)](#DLM313463) or section [41(3)](#DLM313484) of this Act in any civil or criminal proceedings (including proceedings under section [116](#DLM314114) of this Act):
+- (c) To determine, in accordance with section [27](#DLM313459) of this Act, whether or not, in the case of any publication classified as a restricted publication, conditions should be imposed in respect of the public display of that publication, or any advertising poster or, as the case requires, any film poster relating to the publication, or both, and if so, what conditions:
+- (d) To examine, in accordance with regulations made under this Act, any film poster used or intended to be used in relation to the public supply or public exhibition of any film submitted to the Classification Office under section [12](#DLM313434) or section [13](#DLM313436) of this Act:
+- (e) To determine any application made under section [44](#DLM313491) of this Act for an exemption from the provisions of this Act in respect of any publication:
 - (f) To exercise and perform such other functions, powers, and duties as are conferred or imposed on the Classification Office by or under this Act or any other enactment.
+
+(2) Except as expressly provided otherwise in this or another Act, the Classification Office must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
+
+- (a) this Act; and
+- (b) any other Act that expressly provides for the functions, powers, or duties of the Classification Office (other than the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM313847"></a>
 
 #### 78 Powers of Classification Office
 
-The Classification Office shall have all such powers as are reasonably necessary or expedient to enable it to carry out its functions.
+<details><summary>Amendment history</summary>
+
+- Section 78 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM313849"></a>
 
 #### 79 Membership of Classification Office
 
-(1) The Classification Office shall consist of the following persons:
+(1) The Classification Office consists of the Chief Censor and the Deputy Chief Censor.
 
-- (a) A Chief Censor of Film and Literature:
-- (b) A Deputy Chief Censor of Film and Literature:
-- (c) Such other persons as are appointed under this Act as classification officers.
+(2) The Chief Censor and the Deputy Chief Censor are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(2) The powers and functions of the Classification Office shall not be affected by any vacancy in the office of Chief Censor or Deputy Chief Censor.
+(3) The Chief Censor and the Deputy Chief Censor hold office as chairperson and deputy chairperson of the board respectively, for the same term as they hold office as Chief Censor and Deputy Chief Censor, for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+(4) Subsection [(3)](#DLM313849) applies despite anything to the contrary in Schedule [5](../2004/115-crown-entities-act-2004.md#DLM331131) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 79 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM313851"></a>
 
 #### 80 Appointments to Classification Office
 
-(1) The Chief Censor and the Deputy Chief Censor shall be appointed by the Governor-General by Order in Council made on the recommendation of the Minister acting with the concurrence of the Minister of Women’s Affairs and the Minister of Justice.
+(1) The Chief Censor and the Deputy Chief Censor must be appointed under section [28(1)(b)](../2004/115-crown-entities-act-2004.md#DLM329954) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) by the Governor-General on the recommendation of the Minister acting with the concurrence of the Minister of Women's Affairs and the Minister of Justice.
 
-(2) The Chief Censor may from time to time, under clause 2 of the First Schedule to this Act, appoint as classification officers persons to assist the Chief Censor and the Deputy Chief Censor in carrying out their functions and powers under this Act.
+(2) The Chief Censor may from time to time, under clause [2](#DLM314481) of Schedule 1 to this Act, appoint as classification officers persons to assist the Chief Censor and the Deputy Chief Censor in carrying out their functions and powers under this Act.
 
-(3) In considering whether or not to recommend to the Governor-General the appointment, under subsection (1) of this section, of any person, the Minister shall have regard not only to the person’s personal attributes but also to the person’s knowledge of or experience in the different aspects of matters likely to come before the Classification Office.
+(3) In considering whether or not to recommend to the Governor-General the appointment, under subsection [(1)](#DLM313851) of this section, of any person, the Minister shall have regard not only to the person's personal attributes but also to the person's knowledge of or experience in the different aspects of matters likely to come before the Classification Office.
 
-(4) In considering the suitability of any person for appointment pursuant to subsection (2) of this section, the Chief Censor shall have regard not only to the person’s personal attributes but also to the person’s knowledge of or experience in the different aspects of matters likely to come before the Classification Office.
+(3A) Subsection [(3)](#DLM313851) does not limit section [29](../2004/115-crown-entities-act-2004.md#DLM329955) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-1983, No. 130, s. 5(1), (4); 1987, No. 85, s. 16(2)
+(4) In considering the suitability of any person for appointment pursuant to subsection [(2)](#DLM313851) of this section, the Chief Censor shall have regard not only to the person's personal attributes but also to the person's knowledge of or experience in the different aspects of matters likely to come before the Classification Office.
+
+(5) Clause [1](../2004/115-crown-entities-act-2004.md#DLM331133) of Schedule 5 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not apply.
+
+1983 No 130 s 5(1), (4); 1987 No 85 s 16(2)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (3A) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (5) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM313855"></a>
 
 #### 81 Term of office
 
-(1) Subject to section 83 of this Act, every person appointed under or pursuant to section 80 of this Act may be appointed for any period not exceeding 3 years, and may be reappointed for one further period not exceeding 3 years.
+(1) A person appointed under section [80](#DLM313851) may be appointed for any period not exceeding 3 years, and may from time to time be reappointed for any period not exceeding 3 years.
 
-(2) Nothing in subsection (1) of this section prevents the appointment under or pursuant to section 80 of this Act of any person who has previously held office under or pursuant to that section, but no such person shall be so appointed unless at least 3 years have elapsed since that person last held office under or pursuant to that section.
+(2) Subsection [(1)](#DLM313855) applies despite section [32(1)(b)](../2004/115-crown-entities-act-2004.md#DLM329959) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-1983, No. 130, s. 5(2a), (2b); 1987, No. 85, s. 16(4), (4a); 1990, No. 58, s. 2(1); 1990, No. 59, s. 3
+(3) Clause [2](../2004/115-crown-entities-act-2004.md#DLM331134) of Schedule 5 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 81 was substituted, as from 24 March 1999, by section [2](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20880) Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
+- Section 81 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM313858"></a>
 
 #### 82 Continuation in office after term expires
 
-Notwithstanding section 81(1) of this Act, every person appointed under section 80(1) of this Act whose term of office has expired shall, unless he or she sooner dies, or resigns, or is removed from office, continue to hold office, by virtue of the appointment that has expired, until—
+<details><summary>Amendment history</summary>
 
-- (a) The person is reappointed under section 80(1) of this Act; or
-- (b) The appointment of a successor; or
-- (c) The person is informed in writing by the Minister that the person is not to be reappointed and is not to hold office until a successor is appointed.
+- Section 82 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM313860"></a>
 
-#### 83 Vacation of office
+#### 83 Vacation of office as chairperson and deputy chairperson
 
-(1) Any person holding office under an appointment made under section 80(1) of this Act may at any time be removed from office by the Governor-General on the recommendation of the Minister for inability to perform the duties of office, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+Clauses [3](../2004/115-crown-entities-act-2004.md#DLM331135) and [4](../2004/115-crown-entities-act-2004.md#DLM331136) of Schedule 5 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) do not apply.
 
-(2) Any person holding office under an appointment made under section 80(1) of this Act may at any time resign his or her office by notice in writing addressed to the Minister.
+<details><summary>Amendment history</summary>
+
+- Section 83 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM313862"></a>
 
 #### 84 Holding of other offices
 
-Neither the Chief Censor nor the Deputy Chief Censor shall be capable of being a member of Parliament or of a local authority, and shall not, without the approval of the Minister in each particular case, hold any office of trust or profit or engage in any occupation for reward outside the duties of their office.
+(1) Neither the Chief Censor nor the Deputy Chief Censor may be a member of a local authority.
+
+(2) This section does not limit section [30](../2004/115-crown-entities-act-2004.md#DLM329956) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Section 84 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM313864"></a>
 
 #### 85 Administration of Classification Office
 
-(1) The Chief Censor shall be responsible for matters of administration in relation to the Classification Office, including—
+(1) The Chief Censor is responsible for matters of administration in relation to the Classification Office, including—
 
-- (a) The allocation of spheres of responsibility between the Chief Censor and the Deputy Chief Censor; and
-- (b) The allocation of duties among the classification officers.
+- (a) the allocation of spheres of responsibility between the Chief Censor and the Deputy Chief Censor; and
+- (b) the allocation of duties among the classification officers.
 
-(2) Subject to subsections (1) and (3) of this section, the Chief Censor and the Deputy Chief Censor shall be responsible for the exercise of the functions and powers of the Classification Office under this Act.
+(2) In other respects, section [25](../2004/115-crown-entities-act-2004.md#DLM329949) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies.
 
-(3) Subject to subsection (1) of this section, any classification officer may, in accordance with the directions of the Chief Censor or the Deputy Chief Censor, as the case may be, exercise the functions and powers of the Classification Office under this Act.
+(3) Subject to subsection [(1)](#DLM313864), the board may delegate the statutory functions and powers of the Classification Office only to the Chief Censor, the Deputy Chief Censor, or a classification officer.
+
+(4) In other respects, section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 85 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM313866"></a>
 
@@ -1514,6 +1866,14 @@ Neither the Chief Censor nor the Deputy Chief Censor shall be capable of being a
 (1) On the occurrence from any cause of a vacancy in the office of Chief Censor, and in the case of absence from duty of the person appointed as Chief Censor (from whatever cause arising), and for as long as any such vacancy or absence continues, the Deputy Chief Censor shall have and may exercise all the powers, duties, and functions of the Chief Censor under this Act.
 
 (2) The fact that the Deputy Chief Censor exercises any power, duty, or function of the Chief Censor shall be conclusive evidence of his or her authority to do so.
+
+(3) Clause [5(2)](../2004/115-crown-entities-act-2004.md#DLM331137) of Schedule 5 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM313868"></a>
 
@@ -1529,7 +1889,7 @@ Neither the Chief Censor nor the Deputy Chief Censor shall be capable of being a
 
 (5) Any delegation under this section may be revoked at any time, and no delegation of any power or function shall prevent the exercise of that power or function by the Chief Censor.
 
-(6) Until any such delegation is revoked, it shall continue in force according to its tenor. In the event of the Chief Censor ceasing to hold office, it shall continue to have effect as if made by the Chief Censor’s successor in office.
+(6) Until any such delegation is revoked, it shall continue in force according to its tenor. In the event of the Chief Censor ceasing to hold office, it shall continue to have effect as if made by the Chief Censor's successor in office.
 
 <a id="DLM313869"></a>
 
@@ -1549,15 +1909,19 @@ Neither the Chief Censor nor the Deputy Chief Censor shall be capable of being a
 
 #### 89 Annual report
 
-(1) The Classification Office shall in each year furnish to the Minister a report with respect to the operation of the Classification Office during that year.
+<details><summary>Amendment history</summary>
 
-(2) The Minister shall lay a copy of the report before the House of Representatives in accordance with section 44A of the Public Finance Act 1989.
+- Section 89 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM313872"></a>
 
 #### 90 Further provisions relating to Classification Office
 
-The provisions set out in the First Schedule to this Act shall have effect in relation to the Classification Office.
+The provisions set out in Schedule [1](#DLM314478) to this Act shall have effect in relation to the Classification Office.
 
 ### Film and Literature Board of Review
 
@@ -1571,9 +1935,9 @@ There is hereby established a Board called the Film and Literature Board of Revi
 
 #### 92 Function
 
-The function of the Board is to review the classification of any publication referred to it under section 41(3) of this Act or submitted to it in accordance with Part IV of this Act.
+The function of the Board is to review the classification of any publication referred to it under section [41(3)](#DLM313484) of this Act or submitted to it in accordance with Part [4](#DLM313494) of this Act.
 
-1983, No. 130, s. 27; 1987, No. 85, s. 33
+1983 No 130 s 27; 1987 No 85 s 33
 
 <a id="DLM313876"></a>
 
@@ -1581,13 +1945,13 @@ The function of the Board is to review the classification of any publication ref
 
 (1) The Board shall consist of 9 members.
 
-(2) The members of the Board shall be appointed by the Governor-General on the recommendation of the Minister acting with the concurrence of the Minister of Women’s Affairs and the Minister of Justice.
+(2) The members of the Board shall be appointed by the Governor-General on the recommendation of the Minister acting with the concurrence of the Minister of Women's Affairs and the Minister of Justice.
 
 (3) One member of the Board shall be appointed as President and another shall be appointed as Deputy President.
 
 (4) No person shall be appointed as the President of the Board unless that person has held a practising certificate as a barrister or solicitor for at least 7 years, whether or not that person holds or has held judicial office.
 
-(5) In making any recommendation to the Governor-General under subsection (2) of this section, the Minister shall have regard to the need to ensure that the membership of the Board includes persons with knowledge of, or experience in, the different aspects of matters likely to come before the Board.
+(5) In making any recommendation to the Governor-General under subsection [(2)](#DLM313876) of this section, the Minister shall have regard to the need to ensure that the membership of the Board includes persons with knowledge of, or experience in, the different aspects of matters likely to come before the Board.
 
 (6) No act or proceeding of the Board, or of any person acting as a member of the Board, shall be invalidated because there was a vacancy in the membership of the Board at the time of the act or proceeding, or because of the subsequent discovery that there was a defect in the appointment of a person so acting, or that the person was incapable of being, or had ceased to be, a member.
 
@@ -1595,19 +1959,25 @@ The function of the Board is to review the classification of any publication ref
 
 #### 94 Term of office
 
-(1) Subject to section 96 of this Act, every member of the Board may be appointed for any period not exceeding 3 years, and may be reappointed for one further period not exceeding 3 years.
+(1) Subject to section [96](#DLM313880) of this Act, every member of the Board may be appointed for any period not exceeding 3 years, and may be reappointed for one further period not exceeding 3 years.
 
-(2) Nothing in subsection (1) of this section prevents the appointment under section 93 of this Act of any person who has previously held office under that section, but no such person shall be so appointed unless at least 3 years have elapsed since that person last held office under that section.
+(2) Nothing in subsection [(1)](#DLM313877) of this section prevents the appointment under section [93](#DLM313876) of this Act of any person who has previously held office under that section, but no such person shall be so appointed unless at least 3 years have elapsed since that person last held office under that section.
 
 <a id="DLM313878"></a>
 
 #### 95 Continuation in office after term expires
 
-Notwithstanding section 94 of this Act, every member of the Board whose term of office has expired shall, unless he or she sooner dies or vacates office under section 96 of this Act, continue to hold office, by virtue of the appointment for the term that has expired, until—
+Notwithstanding section [94](#DLM313877) of this Act, every member of the Board whose term of office has expired shall, unless he or she sooner dies or vacates office under section [96](#DLM313880) of this Act, continue to hold office, by virtue of the appointment for the term that has expired, until—
 
 - (a) That member is reappointed; or
-- (b) A successor to that member is reappointed; or
+- (b) A successor to that member is appointed; or
 - (c) That member is informed in writing by the Minister that the member is not to be reappointed and is not to hold office until a successor is appointed.
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (b) was amended, as from 22 February 2005, by section [22](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333287) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the word “appointed” for the word “reappointed”.
+
+</details>
 
 <a id="DLM313880"></a>
 
@@ -1625,31 +1995,40 @@ Notwithstanding section 94 of this Act, every member of the Board whose term of 
 
 (1) If the President of the Board is unable by reason of illness, absence from New Zealand, or other sufficient cause to attend any meeting of the Board or to adjudicate on any particular matter, the Deputy President shall act as the President and shall, while so acting, have all the powers of the President at that meeting or for the purposes of adjudicating on that matter.
 
-(2) The fact that the Deputy President exercises any power, duty, or function of the President shall be conclusive evidence of the Deputy President’s authority to do so.
+(2) The fact that the Deputy President exercises any power, duty, or function of the President shall be conclusive evidence of the Deputy President's authority to do so.
 
 (3) If both the President and the Deputy President of the Board are unable by reason of illness, absence from New Zealand, or other sufficient cause to attend any meeting of the Board or to adjudicate on any particular matter, the Minister may appoint any other member of the Board to act in the place of the President at that meeting or for the purposes of adjudicating on that matter, upon and subject to such terms and conditions (if any) as the Minister may specify.
 
-(4) Any person appointed under subsection (3) of this section shall, subject to any terms and conditions specified by the Minister, have all the powers of the President at that meeting or for the purposes of adjudicating on that matter.
+(4) Any person appointed under subsection [(3)](#DLM313881) of this section shall, subject to any terms and conditions specified by the Minister, have all the powers of the President at that meeting or for the purposes of adjudicating on that matter.
 
 (5) If any member of the Board (other than the President) is unable by reason of illness, absence from New Zealand, or other sufficient cause to attend any meeting of the Board, the Minister may appoint any person to act in the place of that member at that meeting, upon and subject to such terms and conditions (if any) as the Minister may specify.
 
-(6) No appointment of any person under this section and no acts done by that person while acting as the President or any other member of the Board, and no act done by the Board while any person is acting as such, shall in any proceedings be questioned on the ground that the occasion of that person’s appointment had not arisen or had ceased.
+(6) No appointment of any person under this section and no acts done by that person while acting as the President or any other member of the Board, and no act done by the Board while any person is acting as such, shall in any proceedings be questioned on the ground that the occasion of that person's appointment had not arisen or had ceased.
 
-1983, No. 130, s. 26; 1987, No. 85, s. 32
+1983 No 130 s 26; 1987 No 85 s 32
 
 <a id="DLM313882"></a>
 
 #### 98 Application of certain Acts to members
 
-No person shall be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of that person’s appointment as a member of the Board.
+No person shall be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's appointment as a member of the Board.
 
 <a id="DLM313883"></a>
 
 #### 99 Fees and travelling allowances
 
-(1) The Board is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+(1) A member of the Board is entitled—
 
-(2) There may be paid to the members of the Board remuneration by way of fees and allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+- (a) to receive remuneration not within paragraph [(b)](#DLM313883) for services as a member at a rate and of a kind determined by the Minister in accordance with the fees framework; and
+- (b) in accordance with the fees framework, to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a member.
+
+(2) For the purposes of subsection [(1)(b)](#DLM313883), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 99 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM313885"></a>
 
@@ -1657,9 +2036,9 @@ No person shall be deemed to be employed in the service of the Crown for the pur
 
 (1) The Board of Review shall meet for the conduct of its business at such times and places as it considers necessary.
 
-(2) Subject to section 101 of this Act, every review shall be conducted by the President and at least 4 other members of the Board.
+(2) Subject to section [101](#DLM313886) of this Act, every review shall be conducted by the President and at least 4 other members of the Board.
 
-(3) Every question before a meeting of the Board as constituted under subsection (2) of this section or under section 101 of this Act shall be determined by the opinion of the majority of members at the meeting, and when the members are equally divided in their opinions, that of the person who is presiding at the meeting shall prevail.
+(3) Every question before a meeting of the Board as constituted under subsection [(2)](#DLM313885) of this section or under section [101](#DLM313886) of this Act shall be determined by the opinion of the majority of members at the meeting, and when the members are equally divided in their opinions, that of the person who is presiding at the meeting shall prevail.
 
 (4) Subject to the provisions of this Act, the Board shall determine its own procedure.
 
@@ -1675,7 +2054,7 @@ No person shall be deemed to be employed in the service of the Crown for the pur
 
 (4) A division of the Board may exercise any powers of the Board even though another division of the Board is exercising any powers of the Board at the same time.
 
-1991, No. 71, s. 125
+1991 No 71 s 125
 
 <a id="DLM313887"></a>
 
@@ -1683,44 +2062,44 @@ No person shall be deemed to be employed in the service of the Crown for the pur
 
 The Secretary shall arrange for there to be furnished to the Board such secretarial, recording, and other services as may be necessary to enable the Board to exercise its functions and powers.
 
-### Inspectors of Publications
+### Inspectors of publications
 
 <a id="DLM313889"></a>
 
 #### 103 Inspectors of Publications
 
-(1) The Secretary may from time to time appoint under the State Sector Act 1988 such number of persons to be Inspectors of Publications as are required for the purposes of this Act.
+(1) The Secretary may from time to time appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such number of persons to be Inspectors of Publications as are required for the purposes of this Act.
 
-(2) Notwithstanding subsection (1) of this section, the Secretary may from time to time appoint any suitable person to be an Inspector of Publications for the purposes of this Act.
+(2) Notwithstanding subsection [(1)](#DLM313889) of this section, the Secretary may from time to time appoint any suitable person to be an Inspector of Publications for the purposes of this Act.
 
 (3) Every member of the Police shall be deemed to be an Inspector for the purposes of this Act.
 
-1983, No. 130, s. 67; 1987, No. 85, s. 66; 1990, No. 58, s. 10
+1983 No 130 s 67; 1987 No 85 s 66; 1990 No 58 s 10
 
 <a id="DLM313890"></a>
 
 #### 104 Inspectors who are not public servants
 
-(1) Every person appointed under section 103(2) of this Act—
+(1) Every person appointed under section [103(2)](#DLM313889) of this Act—
 
 - (a) Shall be appointed on such terms and conditions as the Secretary thinks fit:
 - (b) May be paid, out of money appropriated by Parliament for the purpose, such remuneration as the Secretary from time to time determines.
 
-(2) No person appointed under section 103(2) of this Act shall by reason only of that appointment be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
+(2) No person appointed under section [103(2)](#DLM313889) of this Act shall by reason only of that appointment be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
-(3) For the purposes of the Ombudsmen Act 1975 and the Official Information Act 1982, every person who holds office under section 103(2) of this Act shall be deemed to be employed in the Department of Internal Affairs.
+(3) For the purposes of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) and the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), every person who holds office under section [103(2)](#DLM313889) of this Act shall be deemed to be employed in the Department of Internal Affairs.
 
 <a id="DLM313891"></a>
 
 #### 105 Authority to act as Inspector
 
-(1) The Secretary shall issue to every person appointed as an Inspector a warrant authorising that person to exercise the powers conferred on Inspectors under sections 106 to 108 of this Act.
+(1) The Secretary shall issue to every person appointed as an Inspector a warrant authorising that person to exercise the powers conferred on Inspectors under sections [106 to 108](#DLM313893) of this Act.
 
 (2) Every such warrant shall contain—
 
 - (a) A reference to this section; and
 - (b) The full name of the Inspector; and
-- (c) A reference to the powers set out in section 106 of this Act.
+- (c) A reference to the powers set out in section [106](#DLM313893) of this Act.
 
 (3) The production by an Inspector of—
 
@@ -1729,13 +2108,13 @@ The Secretary shall arrange for there to be furnished to the Board such secretar
 
 shall, in the absence of evidence to the contrary, be sufficient authority for any such Inspector to do anything authorised by this Act.
 
-(4) Every person (other than a member of the Police) who ceases to hold office as an Inspector shall surrender to the Secretary the warrant issued to that person under subsection (1) of this section.
+(4) Every person (other than a member of the Police) who ceases to hold office as an Inspector shall surrender to the Secretary the warrant issued to that person under subsection [(1)](#DLM313891) of this section.
 
-1983, No. 130, s. 68; 1987, No. 85, s. 67; 1990, No. 58, s. 10(2)(c)
+1983 No 130 s 68; 1987 No 85 s 67; 1990 No 58 s 10(2)(c)
 
 <a id="DLM313892"></a>
 
-## Part VII Search and Seizure
+## Part 7 Search and seizure
 
 <a id="DLM313893"></a>
 
@@ -1747,47 +2126,47 @@ shall, in the absence of evidence to the contrary, be sufficient authority for a
 - (b) Publications are publicly displayed; or
 - (c) Film is exhibited to the public or in which the Inspector has reason to believe that film is being exhibited to the public—
 
-  for the purpose of ensuring that—
+for the purpose of ensuring that—
 
 - (d) The provisions of this Act, and of any regulations made under this Act, relating to the labelling of films; and
-- (e) Any conditions imposed pursuant to section 27 of this Act—
+- (e) Any conditions imposed pursuant to section [27](#DLM313459) of this Act—
 
 are being complied with.
 
 (2) An Inspector shall not enter any such premises at any time when those premises are not open to the public, unless accompanied by, or with the knowledge of, the owner or occupier of the premises into which entry is intended, or the representative or agent or employee of that person.
 
-(3) Every Inspector shall, on entering any premises pursuant to subsection (1) of this section, and at any other time when required to do so by the owner or occupier of the premises or by that person’s representative, agent, or employee, produce the warrant issued to the Inspector under section 105 of this Act or, in the case of a member of the Police, evidence that that person is a member of the Police.
+(3) Every Inspector shall, on entering any premises pursuant to subsection [(1)](#DLM313893) of this section, and at any other time when required to do so by the owner or occupier of the premises or by that person's representative, agent, or employee, produce the warrant issued to the Inspector under section [105](#DLM313891) of this Act or, in the case of a member of the Police, evidence that that person is a member of the Police.
 
-(4) In the exercise of the powers conferred by subsection (1) of this section, an Inspector may—
+(4) In the exercise of the powers conferred by subsection [(1)](#DLM313893) of this section, an Inspector may—
 
 - (a) Require the production for inspection by that Inspector of any document that relates to the labelling or classification of any film, or the classification of any publication that is a restricted publication, and that is issued under or required by this Act, and may take copies of or extracts from any such document; and
 - (b) Demand any information that the Inspector may reasonably require for the purposes of the inspection.
 
 (5) No person shall be required to answer any question by an Inspector if the answer would or could tend to incriminate that person, and that person shall be informed of that right before an Inspector exercises the power to demand information conferred by this section.
 
-1983, No. 130, s. 69(1)–(5); 1987, No. 85, s. 68(1)–(5); 1990, No. 58, s. 10(2)(d)
+1983 No 130 s 69(1)-(5); 1987 No 85 s 68(1)-(5); 1990 No 58 s 10(2)(d)
 
 <a id="DLM313894"></a>
 
 #### 107 Inspector may seize publications
 
-(1) Without limiting section 106 of this Act, where an Inspector discovers any person offering for public supply, or exhibiting to the public, any film (not being a film that is exempted, by section 7 or section 8 of this Act, from the provisions of section 6 of this Act), and—
+(1) Without limiting section [106](#DLM313893) of this Act, where an Inspector discovers any person offering for public supply, or exhibiting to the public, any film (not being a film that is exempted, by section [7](#DLM313426) or section [8](#DLM313427) of this Act, from the provisions of section [6](#DLM313425) of this Act), and—
 
 - (a) The Inspector believes, on reasonable grounds, that no label has been issued under this Act in respect of that film; or
-- (b) The film is being offered for public supply, or exhibited to the public, in contravention of subsection (1)(b) or subsection (2)(b) or subsection (3) of section 120 of this Act,—
+- (b) The film is being offered for public supply, or exhibited to the public, in contravention of subsection [(1)(b)](#DLM314123) or subsection [(2)(b)](#DLM314123) or subsection [(3)](#DLM314123) of section 120 of this Act,—
 
 the Inspector may seize the film, and any cassette, case, or other container in or on which that film is kept or offered for public supply, and deliver them to the Secretary.
 
-(2) Without limiting section 106 of this Act, where—
+(2) Without limiting section [106](#DLM313893) of this Act, where—
 
 - (a) An Inspector discovers any person publicly displaying any publication; and
 - (b) The Inspector believes, on reasonable grounds,—
   - (i) That the publication is a restricted publication or, by virtue of a serial publication order, is to be treated as a restricted publication; and
-  - (ii) That the publication is being publicly displayed in contravention of section 130 or section 133 of this Act,—
+  - (ii) That the publication is being publicly displayed in contravention of section [130](#DLM314162) or section [133](#DLM314177) of this Act,—
 
 the Inspector may seize the publication and deliver it to the Secretary.
 
-(3) Without limiting section 106 of this Act, where—
+(3) Without limiting section [106](#DLM313893) of this Act, where—
 
 - (a) An Inspector discovers any person publicly displaying—
   - (i) Any advertising poster; or
@@ -1795,39 +2174,99 @@ the Inspector may seize the publication and deliver it to the Secretary.
 
   relating to a restricted publication or a publication that, by virtue of a serial publication order, is to be treated as a restricted publication; and
 
-- (b) The Inspector believes, on reasonable grounds, that the poster is being publicly displayed in contravention of section 130 or section 133 of this Act,—
+- (b) The Inspector believes, on reasonable grounds, that the poster is being publicly displayed in contravention of section [130](#DLM314162) or section [133](#DLM314177) of this Act,—
 
 the Inspector may seize the poster and deliver it to the Secretary.
 
-(4) Subject to subsection (5) of this section, the Secretary may retain any publication, advertising poster, or film poster delivered to him or her under subsection (1) or subsection (2) or subsection (3) of this section, and the publication, advertising poster, or film poster shall subsequently be dealt with in accordance with section 118 of this Act; and the provisions of that section, with any necessary modifications, shall apply accordingly.
+(4) Subject to subsection [(5)](#DLM313894) of this section, the Secretary may retain any publication, advertising poster, or film poster delivered to him or her under subsection [(1)](#DLM313894) or subsection [(2)](#DLM313894) or subsection [(3)](#DLM313894) of this section, and the publication, advertising poster, or film poster shall subsequently be dealt with in accordance with section [118](#DLM314116) of this Act; and the provisions of that section, with any necessary modifications, shall apply accordingly.
 
 (5) The Secretary may, at any time, return the publication, advertising poster, or film poster to the person entitled to it, subject to any such conditions relating to compliance with the provisions of this Act with respect to the publication, advertising poster, or film poster as the Secretary may specify.
 
-1983, No. 130, s. 69(6), (7); 1987, No. 85, s. 68(6)
+1983 No 130 s 69(6), (7); 1987 No 85 s 68(6)
 
 <a id="DLM313895"></a>
 
 #### 108 Seizure of objectionable publications
 
-(1) Subject to subsection (2) of this section, where an Inspector or a member of the Police, in the course of carrying out his or her lawful duties, discovers any publication that he or she believes, on reasonable grounds, to be objectionable, that person may, without further authority than this section, seize that publication.
+(1) Subject to subsection [(2)](#DLM313895) of this section, where an Inspector or a member of the Police, in the course of carrying out his or her lawful duties, discovers any publication that he or she believes, on reasonable grounds, to be objectionable, that person may, without further authority than this section, seize that publication.
 
-(2) Nothing in subsection (1) of this section applies to any publication that is in the possession of any person in circumstances in which, by virtue of subsection (4) or subsection (5) of section 131 of this Act, the possession of that publication by that person is not an offence against subsection (1) of that section.
+(2) Nothing in subsection [(1)](#DLM313895) of this section applies to any publication that is in the possession of any person in circumstances in which, by virtue of subsection [(4)](#DLM314163) or subsection [(5)](#DLM314163) of section 131 of this Act, the possession of that publication by that person is not an offence against subsection [(1)](#DLM314163) of that section.
 
 <a id="DLM313896"></a>
 
-#### 109 Search warrants
+#### 109 Search warrants for offences against specified sections (other than sections [126](#DLM314154) and [131A](#DLM314171))
 
-(1) Any District Court Judge or Justice, or any Registrar (not being a member of the Police), who, on an application in writing made on oath, is satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
+A District Court Judge, Justice, or Community Magistrate, or a Registrar (not being a member of the police) may, on an application in writing made on oath, issue a search warrant if satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
 
-- (a) Any objectionable publication that there are reasonable grounds to believe is being kept for the purpose of being so dealt with as to constitute an offence against section 123 or section 124 or section 127 or section 129 of this Act; or
-- (b) Any thing that there are reasonable grounds to believe will be evidence of the commission of such an offence; or
-- (c) Any thing that there are reasonable grounds to believe is intended to be used for the purpose of committing such an offence—
+- (a) any objectionable publication that there are reasonable grounds to believe is being kept for the purpose of being so dealt with as to constitute an offence against section [123](#DLM314143) or section [124](#DLM314148) or section [127](#DLM314155) or section [129](#DLM314159); or
+- (b) any thing that there are reasonable grounds to believe will be evidence of the commission of an offence of that kind; or
+- (c) any thing that there are reasonable grounds to believe is intended to be used for the purpose of committing an offence of that kind.
 
-may issue a search warrant.
+<details><summary>Amendment history</summary>
 
-(2) An application under subsection (1) of this section may be made by any Inspector or any member of the Police.
+- Subsection (1) was amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76) by substituting the words “, Justice, or Community Magistrate” for the words “or Justice”.
+- Section 109 was substituted, as from 22 February 2005, by section [23(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 
-1957, No. 87, s. 198(1); 1963, No. 22, s. 25(1)
+</details>
+
+<a id="DLM313899"></a>
+
+#### 109A Search warrants from District Court Judges for offences against sections [126](#DLM314154) and [131A](#DLM314171)
+
+(1) A District Court Judge may, on an application in writing made on oath, issue a search warrant if satisfied—
+
+- (a) that there are reasonable grounds for believing that there is in or on any place or thing—
+  - (i) a publication that there are reasonable grounds to believe is being so dealt with as to constitute an offence against section [126](#DLM314154) (offences involving knowledge in relation to restricted publications); or
+  - (ii) any thing that there are reasonable grounds to believe will be evidence of the commission of an offence against section [126](#DLM314154); or
+  - (iii) an objectionable publication that there are reasonable grounds to believe is being so dealt with as to constitute an offence against section [131A](#DLM314171) (offences relating to possession of objectionable publications and involving knowledge); or
+  - (iv) any thing that there are reasonable grounds to believe will be evidence of the commission of an offence against section [131A](#DLM314171); and
+- (b) that in all the circumstances it is reasonable to do so.
+
+(2) In considering whether to issue a warrant under this section, the District Court Judge must have regard to—
+
+- (a) the nature and seriousness of the alleged offending to which the application relates; and
+- (b) any information provided by the applicant about the importance, to the investigation of the offence, of the issue of a warrant; and
+- (c) any other matter the Judge considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Sections 109A to 109C were inserted, as from 22 February 2005, by section [23(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
+
+<a id="DLM314101"></a>
+
+#### 109B Search warrants from Registrars, etc, for offences against section [126](#DLM314154) or section [131A](#DLM314171)
+
+A Justice, Community Magistrate, or Registrar (not being a member of the police) may, on an application in writing made on oath, issue a search warrant if satisfied—
+
+- (a) that, in the particular case,—
+  - (i) that all reasonable efforts have been made to obtain a warrant under section [109A](#DLM313899); but
+  - (ii) that no District Court Judge is available to deal with an application under section [109A](#DLM313899); and
+  - (iii) that delaying a search until a warrant under section [109A](#DLM313899) could be obtained would create a real risk that the purpose of that search would be frustrated; and
+- (b) that there are reasonable grounds for believing that there is in or on any place or thing—
+  - (i) a publication that there are reasonable grounds to believe is being so dealt with as to constitute an offence against section [126](#DLM314154) (offences involving knowledge in relation to restricted publications); or
+  - (ii) any thing that there are reasonable grounds to believe will be evidence of the commission of an offence against section [126](#DLM314154); or
+  - (iii) an objectionable publication that there are reasonable grounds to believe is being so dealt with as to constitute an offence against section [131A](#DLM314171) (offences relating to possession of objectionable publications and involving knowledge); or
+  - (iv) any thing that there are reasonable grounds to believe will be evidence of the commission of an offence against section [131A](#DLM314171).
+
+<details><summary>Amendment history</summary>
+
+- Sections 109A to 109C were inserted, as from 22 February 2005, by section [23(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
+
+<a id="DLM314103"></a>
+
+#### 109C Who may apply for search warrants
+
+An application under section [109](#DLM313896) or section [109A](#DLM313899) or section [109B](#DLM314101) may be made by an Inspector or a member of the police.
+
+<details><summary>Amendment history</summary>
+
+- Sections 109A to 109C were inserted, as from 22 February 2005, by section [23(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM314105"></a>
 
@@ -1845,9 +2284,9 @@ may issue a search warrant.
 - (b) The offence or offences in respect of which the warrant is issued:
 - (c) A description of the kind of property that is authorised to be seized:
 - (d) The period during which the warrant may be executed, being a period not exceeding 14 days from the date of issue:
-- (e) Any conditions specified pursuant to subsection (3) of this section.
+- (e) Any conditions specified pursuant to subsection [(3)](#DLM314105) of this section.
 
-1957, No. 87, s. 198(2); 1991, No. 120, s. 31
+[1957 No 87](../1957/87-summary-proceedings-act-1957.md#DLM310742) s [198(2)](../1957/87-summary-proceedings-act-1957.md#DLM314010); [1991 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) s [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <a id="DLM314106"></a>
 
@@ -1855,18 +2294,41 @@ may issue a search warrant.
 
 (1) A search warrant may be executed by any Inspector or any member of the Police.
 
-(2) Subject to any special conditions specified in the warrant pursuant to section 110(3) of this Act, every search warrant shall authorise the person executing the warrant—
+(2) Subject to any special conditions specified in the warrant pursuant to section [110(3)](#DLM314105) of this Act, every search warrant shall authorise the person executing the warrant—
 
 - (a) To enter and search the place or thing specified in the warrant at any time by day or night during the currency of the warrant; and
 - (b) To use such assistants as may be reasonable in the circumstances for the purpose of the entry and search; and
 - (c) To use such force as is reasonable in the circumstances for the purpose of effecting entry, and for breaking open anything in or on the place searched; and
-- (d) To search for and seize any thing referred to in any of paragraphs (a) to (c) of section 109(1) of this Act.
+- (d) to search for and seize anything referred to—
+  - (i) in section [109(a) to (c)](#DLM313896), if the warrant is issued under section [109](#DLM313896); or
+  - (ii) in section [109A(1)(a)(i)](#DLM313899) or [(ii)](#DLM313899), if the warrant is issued under section [109A](#DLM313899) in respect of an offence against section [126](#DLM314154); or
+  - (iii) in section [109A(1)(a)(iii)](#DLM313899) or [(iv)](#DLM313899), if the warrant is issued under section [109A](#DLM313899) in respect of an offence against section [131A](#DLM314171); or
+  - (iv) in section [109B(b)(i)](#DLM314101) or [(ii)](#DLM314101), if the warrant is issued under section [109B](#DLM314101) in respect of an offence against section [126](#DLM314154); or
+  - (v) in section [109B(b)(iii)](#DLM314101) or [(iv)](#DLM314101), if the warrant is issued under section [109B](#DLM314101) in respect of an offence against section [131A](#DLM314171).
 
-(3) Every person called upon to assist any person executing a search warrant shall have the powers described in paragraphs (c) and (d) of subsection (2) of this section.
+(3) Every person called upon to assist any person executing a search warrant shall have the powers described in paragraphs [(c)](#DLM314106) and [(d)](#DLM314106) of subsection (2) of this section.
 
 (4) The power to enter and search any place or thing pursuant to a search warrant may be exercised on one occasion only.
 
-1957, No. 87, s. 198(2)–(5); 1991, No. 120, s. 32
+[1957 No 87](../1957/87-summary-proceedings-act-1957.md#DLM310742) s [198(2)-(5)](../1957/87-summary-proceedings-act-1957.md#DLM314010); [1991 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) s [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(d) was substituted, as from 22 February 2005, by section [23(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
+
+<a id="DLM314108"></a>
+
+#### 111A Power to stop vehicles
+
+If it is necessary for a member of the Police to stop a vehicle for the purpose of exercising a search power conferred by section [111(2)](#DLM314106), sections [314B to 314D](../1961/43-crimes-act-1961.md#DLM331223) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) apply with any necessary modifications as if references in those sections to a statutory search power are references to section [111(2)](#DLM314106).
+
+<details><summary>Amendment history</summary>
+
+- Section 111A was inserted, as from 1 January 1998, by section [25](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418033) Crimes Amendment Act (No 2) 1997 (1997 No 93).
+
+</details>
 
 <a id="DLM314110"></a>
 
@@ -1878,10 +2340,10 @@ Every person executing any search warrant—
 - (b) Shall produce it on initial entry and, if requested, at any subsequent time; and
 - (c) Shall identify himself or herself to any person in or on the place or thing to be searched; and
 - (d) If he or she is a member of the Police who is not in uniform, shall produce evidence that he or she is a member of the Police; and
-- (e) If he or she is an Inspector (not being a member of the Police), shall produce the warrant issued to that person under section 105 of this Act; and
+- (e) If he or she is an Inspector (not being a member of the Police), shall produce the warrant issued to that person under section [105](#DLM313891) of this Act; and
 - (f) Shall, if requested at the time of the execution of the warrant or at any subsequent time, provide a copy of the warrant within 7 days after the request is made.
 
-1991, No. 120, s. 33
+[1991 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) s [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <a id="DLM314111"></a>
 
@@ -1902,73 +2364,102 @@ Every person executing any search warrant—
 - (d) The place or thing from which the property was seized; and
 - (e) The place where the property is held.
 
-1991, No. 120, s. 34
+[1991 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) s [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <a id="DLM314112"></a>
 
 #### 114 Custody of property seized
 
-Where property is seized under section 108 of this Act or pursuant to a search warrant, the property shall be kept in the custody of an Inspector or a member of the Police, except while it is being used in evidence or is in the custody of any body or person for the purposes of any proceedings under this Act, until it is dealt with in accordance with sections 115 to 118 or section 136 of this Act.
+Where property is seized under section [108](#DLM313895) of this Act or pursuant to a search warrant, the property shall be kept in the custody of an Inspector or a member of the Police, except while it is being used in evidence or is in the custody of any body or person for the purposes of any proceedings under this Act, until it is dealt with in accordance with sections [115 to 118](#DLM314113) or section [136](#DLM314181) of this Act.
 
-1957, No. 85, s. 199(1); 1991, No. 120, s. 35
+1957 No 85 s 199(1); [1991 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) s [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <a id="DLM314113"></a>
 
 #### 115 Summons to be issued
 
-(1) Subject to section 136(2) of this Act, where any publication is seized under section 108 of this Act, a summons shall be issued calling on the person from whom it was seized to appear before a District Court presided over by a District Court Judge to show cause why the publication should not be destroyed.
+(1) Subject to section [136(2)](#DLM314181) of this Act, where any publication is seized under section [108](#DLM313895) of this Act, a summons shall be issued calling on the person from whom it was seized to appear before a District Court presided over by a District Court Judge to show cause why the publication should not be destroyed.
 
-(2) Subject to section 136(2) of this Act, where any publication is seized under a search warrant, a summons shall be issued calling on the owner or occupier of the place or thing searched to appear before a District Court presided over by a District Court Judge to show cause why the publication should not be destroyed.
+(2) Subject to section [136(2)](#DLM314181) of this Act, where any publication is seized under a search warrant, a summons shall be issued calling on the owner or occupier of the place or thing searched to appear before a District Court presided over by a District Court Judge to show cause why the publication should not be destroyed.
 
-(3) It shall not be necessary to issue a summons under subsection (1) or subsection (2) of this section in respect of any publication that the Classification Office or the Board has classified as an unrestricted publication or as a restricted publication.
+(3) It shall not be necessary to issue a summons under subsection [(1)](#DLM314113) or subsection [(2)](#DLM314113) of this section in respect of any publication that the Classification Office or the Board has classified as an unrestricted publication or as a restricted publication.
 
-1963, No. 22, s. 25(2); 1987, No. 85, s. 57(2), (2a); 1990, No. 59, s. 9
+1963 No 22 s 25(2); 1987 No 85 s 57(2), (2A); 1990 No 59 s 9
 
 <a id="DLM314114"></a>
 
 #### 116 Disposal of publications seized
 
-(1) Subject to subsections (2) and (3) of this section, if, on the nearing of a summons issued pursuant to section 115 of this Act in respect of a publication, the court is satisfied, after reference to the Classification Office if necessary, that the publication is objectionable, it may order the publication to be destroyed at the expiry of 10 working days from the making of the order, and the publication shall in the meantime be impounded.
+(1) Subject to subsections [(2)](#DLM314114) and [(3)](#DLM314114) of this section, if, on the hearing of a summons issued pursuant to section [115](#DLM314113) of this Act in respect of a publication, the court is satisfied, after reference to the Classification Office if necessary, that the publication is objectionable, it may order the publication to be destroyed at the expiry of 10 working days from the making of the order, and the publication shall in the meantime be impounded.
 
-(2) The court shall not make an order under subsection (1) of this section for the destruction of a publication if it considers it necessary that the publication be preserved as evidence in any further proceedings.
+(2) The court shall not make an order under subsection [(1)](#DLM314114) of this section for the destruction of a publication if it considers it necessary that the publication be preserved as evidence in any further proceedings.
 
-(3) Notwithstanding that the court is satisfied that the publication to which the summons relates is objectionable, the court may order the return of the publication to the person from whom it was seized (in the case of a publication seized under section 108 of this Act) or to the owner or occupier of the place or thing searched (in the case of a publication seized under a search warrant) if the court is satisfied that, by virtue of subsection (4) or subsection (5) of section 131 of this Act, the possession of that publication by that person is not an offence against section 131(1) of this Act.
+(3) Notwithstanding that the court is satisfied that the publication to which the summons relates is objectionable, the court may order the return of the publication to the person from whom it was seized (in the case of a publication seized under section [108](#DLM313895) of this Act) or to the owner or occupier of the place or thing searched (in the case of a publication seized under a search warrant) if the court is satisfied that, by virtue of subsection [(4)](#DLM314163) or subsection [(5)](#DLM314163) of section 131 of this Act, the possession of that publication by that person is not an offence against section [131(1)](#DLM314163) of this Act.
 
-(4) If, on the hearing of a summons issued pursuant to section 115 of this Act in respect of a publication, the court is satisfied that the publication is an unrestricted publication or a restricted publication, it shall forthwith direct it to be returned to the person from whom it was seized (in the case of a publication seized under section 108 of this Act) or to the owner or occupier of the place or thing searched (in the case of a publication seized under a search warrant).
+(4) If, on the hearing of a summons issued pursuant to section [115](#DLM314113) of this Act in respect of a publication, the court is satisfied that the publication is an unrestricted publication or a restricted publication, it shall forthwith direct it to be returned to the person from whom it was seized (in the case of a publication seized under section [108](#DLM313895) of this Act) or to the owner or occupier of the place or thing searched (in the case of a publication seized under a search warrant).
 
-1963, No. 22, s. 25(3), (4); 1987, No. 85, s. 57(3), (4)
+1963 No 22 s 25(3), (4); 1987 No 85 s 57(3), (4)
 
 <a id="DLM314115"></a>
 
 #### 117 Appeal against order for destruction
 
-(1) Any person aggrieved by an order made under section 116(1) of this Act for the destruction of any publication may (whatever the amount involved) appeal from that order in the manner provided by the Summary Proceedings Act 1957, and until such appeal is determined or abandoned the order shall be suspended and shall not be carried into effect.
+(1) Any person aggrieved by an order made under section [116(1)](#DLM314114) of this Act for the destruction of any publication may (whatever the amount involved) appeal from that order in the manner provided by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and until such appeal is determined or abandoned the order shall be suspended and shall not be carried into effect.
 
-(2) Nothing in subsection (1) of this section confers on any person any right to appeal to the High Court, other than under section 58 of this Act, against any decision of the Classification Office or the Board in respect of any publication.
+(2) Nothing in subsection [(1)](#DLM314115) of this section confers on any person any right to appeal to the High Court, other than under section [58](#DLM313818) of this Act, against any decision of the Classification Office or the Board in respect of any publication.
 
-1963, No. 22, s. 25(5); 1987, No. 85, s. 57(5), (6)
+1963 No 22 s 25(5); 1987 No 85 s 57(5), (6)
 
 <a id="DLM314116"></a>
 
 #### 118 Disposal of things seized
 
-(1) This section shall apply with respect to anything seized under a search warrant, except where that thing is dealt with in accordance with sections 115 to 117 of this Act.
+(1) This section shall apply with respect to anything seized under a search warrant, except where that thing is dealt with in accordance with sections [115 to 117](#DLM314113) of this Act.
 
 (2) In any proceedings for an offence relating to anything seized under a search warrant, the court may order, either at the trial or hearing or on an application, that the thing be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in such manner as the court thinks fit.
 
-(3) Any Inspector or any member of the Police may at any time, unless an order has been made under subsection (2) of this section, return the thing to the person from whom it was seized, or apply to a District Court Judge for an order as to its disposal. On any such application, the District Court Judge may make any order that a court may make under subsection (2) of this section.
+(3) Any Inspector or any member of the Police may at any time, unless an order has been made under subsection [(2)](#DLM314116) of this section, return the thing to the person from whom it was seized, or apply to a District Court Judge for an order as to its disposal. On any such application, the District Court Judge may make any order that a court may make under subsection [(2)](#DLM314116) of this section.
 
-(4) If proceedings for an offence relating to the thing are not brought within a period of 3 months of seizure, any person claiming to be entitled to the thing may, after the expiration of that period, apply to a District Court Judge for an order that it be delivered to him or her. On any such application, the District Court Judge may adjourn the application, on such terms as he or she thinks fit, for proceedings to be brought, or may make any order that a court may make under subsection (2) of this section.
+(4) If proceedings for an offence relating to the thing are not brought within a period of 3 months of seizure, any person claiming to be entitled to the thing may, after the expiration of that period, apply to a District Court Judge for an order that it be delivered to him or her. On any such application, the District Court Judge may adjourn the application, on such terms as he or she thinks fit, for proceedings to be brought, or may make any order that a court may make under subsection [(2)](#DLM314116) of this section.
 
-(5) Where any person is convicted in any proceedings for an offence relating to anything in respect of which a search warrant has been issued under section 109 of this Act enabling seizure, and any order is made under this section, the operation of the order shall be suspended—
+(5) Where any person is convicted in any proceedings for an offence relating to anything in respect of which a search warrant has been issued under section [109](#DLM313896) or section [109A](#DLM313899) or section [109B](#DLM314101) enabling seizure, and any order is made under this section, the operation of the order shall be suspended—
 
-- (a) In any case until the expiration of the time prescribed by the Summary Proceedings Act 1957 or, as the case may require, the time prescribed by the Crimes Act 1961 for the filing of notice of appeal or an application for leave to appeal; and
+- (a) In any case until the expiration of the time prescribed by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) or, as the case may require, the time prescribed by the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) for the filing of notice of appeal or an application for leave to appeal; and
 - (b) Where notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
 - (c) Where application for leave to appeal is filed within the time so prescribed, until the application is determined and, where leave to appeal is granted, until the determination of the appeal.
 
 (6) Where the operation of any such order is suspended until the determination of the appeal, the court determining the appeal may, by order, cancel or vary the order.
 
-1957, No. 87, s. 199(3)–(5); 1963, No. 22, s. 25(7); 1987, No. 85, s. 57(8); 1991, No. 69, s. 337
+[1957 No 87](../1957/87-summary-proceedings-act-1957.md#DLM310742) s [199(3) to (5)](../1957/87-summary-proceedings-act-1957.md#DLM314018); 1963 No 22 s 25(7); 1987 No 85 s 57(8); [1991 No 69](../1991/69-resource-management-act-1991.md#DLM230264) s [337](../1991/69-resource-management-act-1991.md#DLM239036)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (5) was amended, as from 22 February 2005, by section [23(4)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the words “or section 109A or section 109B” for the words “of this Act”.
+
+</details>
+
+<a id="DLM314118"></a>
+
+#### 118A Application of [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+(1) Sections [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [165 to 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) apply to offences against this Act concerning the importation or exportation of objectionable publications to the same extent as those sections apply to offences against section [209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) concerning the importation or exportation of objectionable publications.
+
+(2) Section [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) applies to an investigation of an offence against this Act concerning the importation or exportation of objectionable publications to the same extent as that section applies to an investigation of an offence against that Act; and section [162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act applies accordingly.
+
+(3) A Customs officer may arrest a person without warrant in accordance with section [174(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), as if the person were suspected of an offence against section [209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act, if the Customs officer has reasonable cause to suspect that the person has committed an offence against section [124(1)](#DLM314148) of this Act involving—
+
+- (a) the importation into New Zealand of an objectionable publication for the purposes of supply or distribution; or
+- (b) the supply or distribution, by way of exportation from New Zealand, of an objectionable publication.
+
+(4) Section [174(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) applies to an arrest by a Customs officer under subsection [(3)](#DLM314118).
+
+(5) Nothing in this section limits the application of any provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) that confer powers (for example, powers relating to prohibited goods).
+
+<details><summary>Amendment history</summary>
+
+- Section 118A was inserted, as from 22 February 2005, by section [24](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333293) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM314120"></a>
 
@@ -1976,13 +2467,13 @@ Where property is seized under section 108 of this Act or pursuant to a search w
 
 No action shall lie against any person for any act done in good faith in pursuance or intended pursuance of any provision of this Part of this Act or of any warrant or order issued or made in pursuance or intended pursuance of any such provision.
 
-1963, No. 22, s. 25(6); 1987, No. 85, s. 57(7)
+1963 No 22 s 25(6); 1987 No 85 s 57(7)
 
 <a id="DLM314121"></a>
 
-## Part VIII Offences
+## Part 8 Offences
 
-### Offences Relating to Labelling
+### Offences relating to labelling
 
 <a id="DLM314123"></a>
 
@@ -2002,14 +2493,14 @@ No action shall lie against any person for any act done in good faith in pursuan
 
 (3) Every person commits an offence against this Act who supplies to the public or offers for supply to the public any film at a time when that film, or the cassette, case, or other container in or on which that film is supplied to the public or offered for supply to the public, has affixed to it, otherwise than in accordance with regulations made under this Act, the label issued under this Act in respect of that film.
 
-(4) Nothing in this section shall apply in relation to the public supply or public exhibition of a film that is exempted by section 7 or section 8 of this Act from the requirements of section 6 of this Act.
+(4) Nothing in this section shall apply in relation to the public supply or public exhibition of a film that is exempted by section [7](#DLM313426) or section [8](#DLM313427) of this Act from the requirements of section [6](#DLM313425) of this Act.
 
-(5) Every person who commits an offence against subsection (1) or subsection (2) or subsection (3) of this section is liable to a line not exceeding,—
+(5) Every person who commits an offence against subsection [(1)](#DLM314123) or subsection [(2)](#DLM314123) or subsection [(3)](#DLM314123) of this section is liable to a fine not exceeding,—
 
 - (a) In the case of an individual, $3,000:
 - (b) In the case of a body corporate, $10,000.
 
-1983, No. 130, s. 24; 1987, No. 85, s. 14
+1983 No 130 s 24; 1987 No 85 s 14
 
 <a id="DLM314124"></a>
 
@@ -2022,15 +2513,69 @@ No action shall lie against any person for any act done in good faith in pursuan
 - (a) In the case of an individual, $3,000:
 - (b) In the case of a body corporate, $10,000.
 
-1987, No. 85, s. 13(4)
+1987 No 85 s 13(4)
 
-### Offences Involving Objectionable or Restricted Publications
+### Offences involving objectionable or restricted publications
 
 <a id="DLM314126"></a>
 
-#### 122 Interpretation
+#### 122 Meaning of distribute in sections [123 to 132](#DLM314143)
 
-In sections 123 to 132 of this Act, unless the context otherwise requires, the term “distribute” means to deliver, to give, or to offer.
+(1) In sections [123 to 132](#DLM314143), unless the context otherwise requires, **distribute**, in relation to a publication, means—
+
+- (a) to deliver, give, or offer the publication; or
+- (b) to provide access to the publication (for example, to provide access by means of a public data network to digital content that is or includes the publication).
+
+(2) However, a person does not distribute a publication unless the person—
+
+- (a) intends, or knows of, the act of distribution; and
+- (b) knows what, in general terms, the publication is or contains.
+
+(3) To avoid doubt, to distribute, in relation to a publication, does not include to facilitate access to the publication by providing only some or all of the means necessary for—
+
+- (a) delivery of the publication in physical form; or
+- (b) transmission (other than by broadcasting) of the contents of the publication.
+
+(4) Examples of a person facilitating access to a publication in the ways referred to in subsection [(3)](#DLM314126) are—
+
+- (a) a postal operator or courier providing only some or all of the means necessary for delivering the publication in physical form; and
+- (b) a network operator or service provider providing only a network or facility through which the contents of the publication are transmitted.
+
+<details><summary>Amendment history</summary>
+
+- Section 122 was substituted, as from 22 February 2005, by section [25](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333295) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
+
+<a id="DLM314129"></a>
+
+#### 122A Definitions for section [122](#DLM314126)
+
+In section [122](#DLM314126),—
+
+**courier** means a person carrying on business as a courier
+
+**digital content**—
+
+- (a) means information that is kept on a data storage device and accessed, or available for access, through a public data network; but
+- (b) does not include email, or information that is transmitted in the form of a broadcasting service
+
+**network operator** has the same meaning as in section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md) of the [Telecommunications (Interception Capability) Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/19-telecommunications-interception-capability-act-2004.md)
+
+**postal operator** has the same meaning as in section [2(1)](../1998/2-postal-services-act-1998.md#DLM423264) of the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257)
+
+**public data network** has the same meaning as in section [5](../2001/103-telecommunications-act-2001.md#DLM124974) of the [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960)
+
+**service provider**—
+
+- (a) means a person providing Internet access, email access, or both of those facilities, by means of a public data network; but
+- (b) does not include a network operator.
+
+<details><summary>Amendment history</summary>
+
+- Section 122A was inserted, as from 22 February 2005, by section [25](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333295) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM314143"></a>
 
@@ -2040,39 +2585,83 @@ In sections 123 to 132 of this Act, unless the context otherwise requires, the t
 
 - (a) Makes an objectionable publication; or
 - (b) Makes a copy of an objectionable publication for the purposes of supply, distribution, display, or exhibition to any other person; or
-- (c) Supplies, or has in that person’s possession for the purposes of supply, an objectionable publication; or
-- (d) For the purposes of supply to any other person, distributes, displays, advertises, or exhibits an objectionable publication; or
-- (e) In expectation of payment, or otherwise for gain, or by way of advertisement, distributes, displays, exhibits, or otherwise makes available an objectionable publication to any other person; or
-- (f) Delivers to any person an objectionable publication with intent that it should be dealt with by that person or any other person in such manner as to constitute an offence against this section or section 124 or section 127 or section 129 of this Act.
+- (c) imports into New Zealand an objectionable publication for the purposes of supply or distribution to any other person; or
+- (d) supplies or distributes (including in either case by way of exportation from New Zealand) an objectionable publication to any other person; or
+- (e) has in that person's possession, for the purposes of supply or distribution to any other person, an objectionable publication; or
+- (f) in expectation of payment or otherwise for gain, or by way of advertisement, displays or exhibits an objectionable publication to any other person.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable to a fine not exceeding,—
+(2) Every person who commits an offence against subsection [(1)](#DLM314143) is liable,—
 
-- (a) In the case of an individual, $5,000:
-- (b) In the case of a body corporate, $15,000.
+- (a) in the case of an individual, to a fine not exceeding $10,000:
+- (b) in the case of a body corporate, to a fine not exceeding $30,000.
 
-(3) It shall be no defence to a charge under subsection (1) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
+(3) It shall be no defence to a charge under subsection [(1)](#DLM314143) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
 
 (4) Without limiting the generality of this section, a publication may be—
 
-- (a) Supplied (within the meaning of that term in section 2 of this Act) for the purposes of paragraphs (b), (c), and (d) of subsection (1) of this section; or
-- (b) Made available for the purposes of paragraph (e) of that subsection—
+- (a) supplied (within the meaning of that term in section [2](#DLM313301)) for the purposes of any of paragraphs [(b) to (e)](#DLM314143) of subsection (1); or
+- (b) distributed (within the meaning of that term in section [122](#DLM314126)) for the purposes of any of paragraphs [(b) to (e)](#DLM314143) of subsection (1); or
+- (c) imported into New Zealand for the purposes of paragraph [(c)](#DLM314143) of subsection (1),—
 
 not only in a physical form but also by means of the electronic transmission (whether by way of facsimile transmission, electronic mail, or other similar means of communication, other than by broadcasting) of the contents of the publication.
 
-1963, No. 22, s. 21(1)(a)–(c), (e), (h), (i), (2); 1982, No. 27, s. 3(1); 1987, No. 85, ss. 51(1)(a)–(d), (g), (i), (2), 70(3)
+1963 No 22 s 21(1)(a)-(c), (e), (h), (i), (2); 1982 No 27 s 3(1); 1987 No 85 ss 51(1)(a)-(d), (g), (i), (2), 70(3)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(c) to (f) was substituted, as from 22 February 2005, by section [26(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333711) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsection (2) was substituted, as from 22 February 2005, by section [26(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333711) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsection (4)(a) and (b) was substituted, as from 22 February 2005, by section [26(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333711) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsection (4)(c) was inserted, as from 22 February 2005, by section [26(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333711) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM314148"></a>
 
 #### 124 Offences involving knowledge in relation to objectionable publications
 
-(1) Every person commits an offence against this Act who does any act mentioned in section 123(1) of this Act, knowing or having reasonable cause to believe that the publication is objectionable.
+(1) Every person commits an offence against this Act who does any act mentioned in section [123(1)](#DLM314143) of this Act, knowing or having reasonable cause to believe that the publication is objectionable.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable,—
+(2) Every person who commits an offence against subsection [(1)](#DLM314148) is liable,—
 
-- (a) In the case of an individual, to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000:
-- (b) In the case of a body corporate, to a fine not exceeding $50,000.
+- (a) in the case of an individual, to imprisonment for a term not exceeding 10 years:
+- (b) in the case of a body corporate, to a fine not exceeding $200,000.
 
-1963, No. 22, s. 22(1)(a), (2); 1987, No. 85, s. 52(1)(a), (2)
+1963 No 22 s 22(1)(a), (2); 1987 No 85 s 52(1)(a), (2)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was substituted, as from 22 February 2005, by section [27](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333712) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
+
+<a id="DLM314150"></a>
+
+#### 124A Where distribution, importation, etc, not an offence
+
+(1) Nothing in section [123](#DLM314143) or section [124](#DLM314148) makes it an offence for a person referred to in any of paragraphs [(a) to (l)](#DLM314163) of section 131(4) to do any or all of the following things for the purpose of, and in connection with, his or her official duties:
+
+- (a) import a publication into New Zealand (whether with the involvement of an overseas official or not):
+- (b) export a publication from New Zealand to an overseas official:
+- (c) distribute a publication to a person referred to in any of paragraphs [(a) to (l)](#DLM314163) of section 131(4) if that person takes possession of the publication for the purpose of, and in connection with, his or her official duties:
+- (d) make a copy of a publication for the purposes of distribution of the kind specified in paragraph [(c)](#DLM314150):
+- (e) be in possession of a publication for the purposes of distribution of the kind specified in paragraph [(c)](#DLM314150).
+
+(2) In subsection [(1)](#DLM314150), **overseas official** means a person in a country other than New Zealand who holds an office in that country that corresponds to an office referred to in section [131(4)](#DLM314163), and who is exercising or performing the duties, functions, or powers of that office.
+
+(3) This subsection applies to a charge under section [123](#DLM314143) or section [124](#DLM314148) that the defendant—
+
+- (a) distributed a publication; or
+- (b) made a copy of a publication for the purposes of distribution to any other person; or
+- (c) possessed a publication for the purposes of distribution to any other person.
+
+(4) It is a defence to a charge to which subsection [(3)](#DLM314150) applies if the defendant proves that the act to which that charge relates was done, in good faith, in accordance with any of paragraphs [(a) to (f)](#DLM314163) of section 131(5).
+
+<details><summary>Amendment history</summary>
+
+- Section 124A was inserted, as from 22 February 2005, by section [28](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333713) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM314153"></a>
 
@@ -2083,14 +2672,14 @@ not only in a physical form but also by means of the electronic transmission (wh
 - (a) Supplies, distributes, exhibits, displays, or otherwise deals with a restricted publication otherwise than in accordance with the classification assigned to that publication under this Act; or
 - (b) Delivers to any person any restricted publication with intent that it should be dealt with by that person or any other person in such manner as to constitute an offence against this section.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable to a fine not exceeding,—
+(2) Every person who commits an offence against subsection [(1)](#DLM314153) of this section is liable to a fine not exceeding,—
 
 - (a) In the case of an individual, $3,000:
 - (b) In the case of a body corporate, $10,000.
 
-(3) It shall be no defence to a charge under subsection (1) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was a restricted publication.
+(3) It shall be no defence to a charge under subsection [(1)](#DLM314153) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was a restricted publication.
 
-1963, No. 22, s. 21(1)(g), (h)
+1963 No 22 s 21(1)(g), (h)
 
 <a id="DLM314154"></a>
 
@@ -2098,17 +2687,17 @@ not only in a physical form but also by means of the electronic transmission (wh
 
 (1) Every person commits an offence against this Act who—
 
-- (a) Does any act mentioned in section 125(1) of this Act knowing or having reasonable cause to believe that the publication is a restricted publication; or
+- (a) Does any act mentioned in section [125(1)](#DLM314153) of this Act knowing or having reasonable cause to believe that the publication is a restricted publication; or
 - (b) Supplies, distributes, exhibits, or displays to any person under the age of 18 years any publication—
   - (i) That is objectionable if made available to a person of the age of the person to whom it is so supplied, distributed, exhibited, or displayed; and
   - (ii) That the person so supplying, distributing, exhibiting, or displaying it knows is likely to be classified under this Act as objectionable if made available to a person of the age of the other person.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable,—
+(2) Every person who commits an offence against subsection [(1)](#DLM314154) of this section is liable,—
 
 - (a) In the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $10,000:
 - (b) In the case of a body corporate, to a fine not exceeding $25,000.
 
-1963, No. 22, s. 22(1)(ab), (2); 1972, No. 136, s. 8(1); 1987, No. 85, s. 52(1)(b)
+1963 No 22 s 22(1)(ab), (2); 1972 No 136 s 8(1); 1987 No 85 s 52(1)(b)
 
 <a id="DLM314155"></a>
 
@@ -2116,25 +2705,32 @@ not only in a physical form but also by means of the electronic transmission (wh
 
 (1) Every person commits an offence against this Act who exhibits or displays an objectionable publication to any person under the age of 18 years.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable to a fine not exceeding,—
+(2) Every person who commits an offence against subsection [(1)](#DLM314155) is liable,—
 
-- (a) In the case of an individual, $5,000:
-- (b) In the case of a body corporate, $15,000.
+- (a) in the case of an individual, to a fine not exceeding $10,000:
+- (b) in the case of a body corporate, to a fine not exceeding $30,000.
 
-(3) It shall be no defence to a charge under subsection (1) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
+(3) It shall be no defence to a charge under subsection [(1)](#DLM314155) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
 
 (4) Every person commits an offence against this Act who exhibits or displays an objectionable publication to any person under the age of 18 years knowing or having reasonable cause to believe that the publication is objectionable.
 
-(5) Every person who commits an offence against subsection (4) of this section is liable,—
+(5) Every person who commits an offence against subsection [(4)](#DLM314155) is liable,—
 
-- (a) In the case of an individual, to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000:
-- (b) In the case of a body corporate, to a fine not exceeding $50,000.
+- (a) in the case of an individual, to imprisonment for a term not exceeding 10 years:
+- (b) in the case of a body corporate, to a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was substituted, as from 22 February 2005, by section [29(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333716) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsection (5) was substituted, as from 22 February 2005, by section [29(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333716) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM314158"></a>
 
 #### 128 Circumstances when exhibition or display not an offence
 
-Nothing in section 123 or section 124 of this Act applies to the exhibition or display, to any person, of any publication where the publication is exhibited or displayed to that person—
+Nothing in section [123](#DLM314143) or section [124](#DLM314148) of this Act applies to the exhibition or display, to any person, of any publication where the publication is exhibited or displayed to that person—
 
 - (a) For educational or professional purposes; and
 - (b) By or at the direction of the Chief Censor; and
@@ -2146,16 +2742,28 @@ Nothing in section 123 or section 124 of this Act applies to the exhibition or d
 
 (1) Every person commits an offence against this Act who exhibits or displays an objectionable publication in or within view of a public place.
 
-(2) It shall be no defence to a charge under subsection (1) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
+(2) It shall be no defence to a charge under subsection [(1)](#DLM314159) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
+
+(2A) Every person who commits an offence against subsection [(1)](#DLM314159) is liable,—
+
+- (a) in the case of an individual, to a fine not exceeding $10,000:
+- (b) in the case of a body corporate, to a fine not exceeding $30,000.
 
 (3) Every person commits an offence against this Act who distributes an objectionable publication to any person in a public place knowing or having reasonable cause to believe that the publication is objectionable.
 
-(4) Every person who commits an offence against subsection (1) or subsection (3) of this section is liable to a fine not exceeding,—
+(4) Every person who commits an offence against subsection [(3)](#DLM314159) is liable,—
 
-- (a) In the case of an individual, $5,000:
-- (b) In the case of a body corporate, $15,000.
+- (a) in the case of an individual, to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000:
+- (b) in the case of a body corporate, to a fine not exceeding $50,000.
 
-1963, No. 22, ss. 21(1)(i), (2), 22(1)(e), (2); 1972, No. 136, s. 7(2); 1987, No. 85, ss. 51(1)(h), (2), (3), 52(1)(d), (2)
+1963 No 22 ss 21(1)(i), (2), 22(1)(e), (2); 1972 No 136 s 7(2); 1987 No 85 ss 51(1)(h), (2), (3), 52(1)(d), (2)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2A) was inserted, as from 22 February 2005, by section [30(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333717) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Subsection (4) was substituted, as from 22 February 2005, by section [30(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333717) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM314162"></a>
 
@@ -2163,10 +2771,10 @@ Nothing in section 123 or section 124 of this Act applies to the exhibition or d
 
 (1) Every person commits an offence against this Act who—
 
-- (a) Publicly displays any restricted publication or any film poster or advertising poster otherwise than in accordance with any condition or conditions imposed pursuant to section 27 of this Act in respect of that publication or poster; or
+- (a) Publicly displays any restricted publication or any film poster or advertising poster otherwise than in accordance with any condition or conditions imposed pursuant to section [27](#DLM313459) of this Act in respect of that publication or poster; or
 - (b) Publicly displays any restricted publication or any film poster or advertising poster in contravention of any such condition.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable to a fine not exceeding,—
+(2) Every person who commits an offence against subsection [(1)](#DLM314162) of this section is liable to a fine not exceeding,—
 
 - (a) In the case of an individual, $5,000:
 - (b) In the case of a body corporate, $15,000.
@@ -2177,42 +2785,70 @@ Nothing in section 123 or section 124 of this Act applies to the exhibition or d
 
 #### 131 Offence to possess objectionable publication
 
-(1) Subject to subsections (4) and (5) of this section, every person commits an offence against this Act who, without lawful authority or excuse, has in that person’s possession an objectionable publication.
+(1) Subject to subsections [(4)](#DLM314163) and [(5)](#DLM314163) of this section, every person commits an offence against this Act who, without lawful authority or excuse, has in that person's possession an objectionable publication.
 
-(2) Every person who commits an offence against subsection of this section is liable to a fine not exceeding,—
+(2) Every person who commits an offence against subsection [(1)](#DLM314163) of this section is liable to a fine not exceeding,—
 
 - (a) In the case of an individual, $2,000:
 - (b) In the case of a body corporate, $5,000.
 
-(3) It shall be no defence to a charge under subsection (1) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
+(3) It shall be no defence to a charge under subsection [(1)](#DLM314163) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
 
-(4) Nothing in subsection (1) of this section makes it an offence for any of the following persons to be in possession of an objectionable publication, where such possession is for the purpose of and in connection with the person’s official duties:
+(4) Nothing in subsection [(1)](#DLM314163) of this section makes it an offence for any of the following persons to be in possession of an objectionable publication, where such possession is for the purpose of and in connection with the person's official duties:
 
 - (a) The Chief Censor:
 - (b) The Deputy Chief Censor:
 - (c) Any classification officer:
-- (d) Any person holding office pursuant to clause 2 of the First Schedule to this Act:
+- (d) Any person holding office pursuant to clause [2](#DLM314481) of Schedule 1 to this Act:
 - (e) Any member of the Board:
 - (f) The labelling body or any person who is carrying out the functions of the labelling body:
 - (g) Any Inspector:
 - (h) Any member of the Police:
 - (i) Any officer of the Customs:
-- (j) Any Judge of the High Court, or District Court Judge, Coroner, or Justice:
-- (k) In relation to any publication delivered to the National Librarian pursuant to section 64 of the Copyright Act 1962, the National Librarian, any other employee of the National Library Department, or any person employed in the Parliamentary Library:
+- (j) Any Judge of the High Court, or District Court Judge, Coroner, Justice, or Community Magistrate:
+- (k) In relation to any publication delivered to the National Librarian pursuant to Part [4](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192233) of the [National Library of New Zealand (Te Puna Matauranga o Aotearoa) Act 2003](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM191961), the National Librarian, any other employee of the National Library Department, or any person employed in the Parliamentary Library:
 - (l) Any other person in the service of the Crown.
 
-(5) It is a defence to a charge under subsection (1) of this section if the defendant proves that the defendant had possession of the publication to which the charge relates, in good faith,—
+(5) It is a defence to a charge under subsection [(1)](#DLM314163) of this section if the defendant proves that the defendant had possession of the publication to which the charge relates, in good faith,—
 
 - (a) For the purpose or with the intention of delivering it into the possession of a person lawfully entitled to have possession of it; or
 - (b) For the purposes of any proceedings under this Act or any other enactment in relation to the publication; or
 - (c) For the purpose of giving legal advice in relation to the publication; or
 - (d) For the purposes of giving legal advice, or making representations, in relation to any proceedings; or
-- (e) In accordance with, or for the purpose of, complying with any decision or order made in relation to the publication by the Chief Censor, the Classification Office, the Board, or any court, Judge, or Justice; or
-- (f) In connection with the delivery of the publication to the National Librarian in accordance with section 64 of the Copyright Act 1962.
+- (e) In accordance with, or for the purpose of, complying with any decision or order made in relation to the publication by the Chief Censor, the Classification Office, the Board, or any court, Judge, Justice, or Community Magistrate; or
+- (f) In connection with the delivery of the publication to the National Librarian in accordance with Part [4](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192233) of the [National Library of New Zealand (Te Puna Matauranga o Aotearoa) Act 2003](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM191961).
 
-(6) Nothing in subsection (5) of this section shall prejudice any defence that it is open to a person charged with an offence against this section to raise apart from that subsection.
+(6) Nothing in subsection [(5)](#DLM314163) of this section shall prejudice any defence that it is open to a person charged with an offence against this section to raise apart from that subsection.
 
-(7) For the avoidance of doubt, in this section the term “proceedings” includes proceedings before the Classification Office.
+(7) For the avoidance of doubt, in this section the term **proceedings** includes proceedings before the Classification Office.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4)(j) was amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by substituting the words “, Justice, or Community Magistrate” for the words “or Justice”.
+- Subsection (4)(k) was amended, as from 1 January 1995, by section [236(1)](../1994/143-copyright-act-1994.md#DLM347117) Copyright Act 1994 (1994 No 143) by substituting the words “section 30A of the National Library Act 1965” for the words “section 64 of the Copyright Act 1962”.
+- Subsections (4)(k) was amended, as from 6 May 2003, by section [46(1)](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192276) National Library of New Zealand (Te Puna Matauranga o Aotearoa) Act 2003 (2003 No 19) by substituting the words “Part 4 of the National Library of New Zealand (Te Puna Matauranga o Aotearoa) Act 2003” for the words “section 30A of the National Library Act 1965”.
+- Subsection (5)(e) was amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by substituting the words “, Justice, or Community Magistrate” for the words “or Justice”.
+- Subsection (5)(f) was amended, as from 1 January 1995, by section [236(1)](../1994/143-copyright-act-1994.md#DLM347117) Copyright Act 1994 (1994 No 143) by substituting the words “section 30A of the National Library Act 1965” for the words “section 64 of the Copyright Act 1962”.
+- Subsection (5)(f) was amended, as from 6 May 2003, by section [46(1)](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192276) National Library of New Zealand (Te Puna Matauranga o Aotearoa) Act 2003 (2003 No 19) by substituting the words “Part 4 of the National Library of New Zealand (Te Puna Matauranga o Aotearoa) Act 2003” for the words “section 30A of the National Library Act 1965”.
+
+</details>
+
+<a id="DLM314171"></a>
+
+#### 131A Offences relating to possession of objectionable publications and involving knowledge
+
+(1) Every person commits an offence who does any act that constitutes an offence against section [131(1)](#DLM314163), knowing or having reasonable cause to believe that the publication is objectionable.
+
+(2) Every person who commits an offence against subsection [(1)](#DLM314171) is liable,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 5 years or to a fine not exceeding $50,000:
+- (b) in the case of a body corporate, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 131A was inserted, as from 22 February 2005, by section [31(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333718) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM314173"></a>
 
@@ -2220,9 +2856,40 @@ Nothing in section 123 or section 124 of this Act applies to the exhibition or d
 
 A person may be convicted of exhibiting an objectionable publication if what is exhibited is in all the circumstances objectionable, notwithstanding that it is a part only of a publication that is not objectionable or is a restricted publication.
 
-1963, No. 22, s. 22a; 1972, No. 136, s. 10; 1987, No. 85, s. 53
+1963 No 22 s 22A; 1972 No 136 s 10; 1987 No 85 s 53
 
-### Miscellaneous Offences
+<a id="DLM314174"></a>
+
+#### 132A Aggravating factor to be taken into account in sentencing, etc, for certain publications offences
+
+(1) This section applies to an offence (the offence) if it is committed after the commencement of this section and it is an offence against—
+
+- (a) section [124(1)](#DLM314148); or
+- (b) section [127(4)](#DLM314155); or
+- (c) section [129(3)](#DLM314159); or
+- (d) section [131A(1)](#DLM314171); or
+- (e) section [209(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+
+(2) In sentencing or otherwise dealing with an offender for the offence, the court must take into account as an aggravating factor the extent to which any publication that was the subject of the offence is objectionable because it does any or all of the following:
+
+- (a) promotes or supports, or tends to promote or support, the exploitation of children, or young persons, or both, for sexual purposes:
+- (b) describes, depicts, or otherwise deals with sexual conduct with or by children, or young persons, or both:
+- (c) exploits the nudity of children, or young persons, or both.
+
+(3) In deciding for the purposes of subsection [(2)](#DLM314174) to what extent (if any) a publication is objectionable because it does any or all of the things specified in subsection [(2)(a) to (c)](#DLM314174), the court must have regard,—
+
+- (a) if there is a subsisting decision of the Classification Office, or of the Board, to the reasons for the decision given by the Classification Office, under section [38](#DLM313479), or by the Board, under section [55](#DLM313812); and
+- (b) if the publication has been referred to the Classification Office under section [29(1)](#DLM313463) or section [41(3)](#DLM313484), to the report provided by the Classification Office to the court under section [30](#DLM313464).
+
+(4) Nothing in this section affects the application of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) in respect of the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 132A was inserted, as from 22 February 2005, by section [32](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333720) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
+
+### Miscellaneous offences
 
 <a id="DLM314177"></a>
 
@@ -2233,9 +2900,9 @@ Every person commits an offence and is liable to a fine not exceeding,—
 - (a) In the case of a individual, $3,000; or
 - (b) In the case of a body corporate, $10,000,—
 
-who acts in contravention of, or fails to comply with, section 37(5) or section 37(6) or section 49(3) or section 67(3) of this Act.
+who acts in contravention of, or fails to comply with, section [37(5)](#DLM313477) or section [37(6)](#DLM313477) or section [49(3)](#DLM313805) or section [67(3)](#DLM313828) of this Act.
 
-1963, No. 22, s. 15a(5); 1972, No. 136, s. 5; 1986, No. 90, s. 2(3)
+1963 No 22 s 15A(5); 1972 No 136 s 5; 1986 No 90 s 2(3)
 
 <a id="DLM314178"></a>
 
@@ -2243,18 +2910,18 @@ who acts in contravention of, or fails to comply with, section 37(5) or section 
 
 Every person commits an offence and is liable to a fine not exceeding $1,000 who—
 
-- (a) Obstructs an Inspector in the performance of that Inspector’s duties under this Act; or
-- (b) Fails to comply with any requirement of an Inspector under subsection (4) of section 106 of this Act, otherwise than on the ground set out in subsection (5) of that section.
+- (a) Obstructs an Inspector in the performance of that Inspector's duties under this Act; or
+- (b) Fails to comply with any requirement of an Inspector under subsection [(4)](#DLM313893) of section 106 of this Act, otherwise than on the ground set out in subsection [(5)](#DLM313893) of that section.
 
-1983, No. 130, s. 69(8); 1987, No. 85, s. 68(7)
+1983 No 130 s 69(8); 1987 No 85 s 68(7)
 
 <a id="DLM314179"></a>
 
 #### 135 Failure to surrender warrant
 
-Every person commits an offence and is liable to a fine not exceeding $1,000 who fails to comply with section 105(4) of this Act.
+Every person commits an offence and is liable to a fine not exceeding $1,000 who fails to comply with section [105(4)](#DLM313891) of this Act.
 
-### Miscellaneous Provisions
+### Miscellaneous provisions
 
 <a id="DLM314181"></a>
 
@@ -2262,11 +2929,11 @@ Every person commits an offence and is liable to a fine not exceeding $1,000 who
 
 (1) Where any person is convicted of an offence against this Act or against any regulations made under this Act, the convicting court may, if it is satisfied, after reference to the Classification Office if necessary, that any publication the subject of the prosecution is objectionable, order that the publication be destroyed at the expiration of 10 working days from the making of the order, and the publication shall in the meantime be impounded.
 
-(2) It shall not be necessary to issue a summons under subsection (1) or subsection (2) of section 115 of this Act in respect of any publication that is the subject of an order made under subsection (1) of this section.
+(2) It shall not be necessary to issue a summons under subsection [(1)](#DLM314113) or subsection [(2)](#DLM314113) of section 115 of this Act in respect of any publication that is the subject of an order made under subsection [(1)](#DLM314181) of this section.
 
-(3) On the conviction of any person of an offence against section 123 or section 124 of this Act involving the making or copying of an objectionable publication, the convicting court may, in addition to or instead of passing any other sentence or making any other order in respect of the offence, order that any equipment, goods, or other thing used in respect of the commission of the offence be forfeited to the Crown; and anything so forfeited shall be sold, destroyed, or otherwise disposed of as the Minister directs.
+(3) On the conviction of any person of an offence against section [123](#DLM314143) or section [124](#DLM314148) of this Act involving the making or copying of an objectionable publication, the convicting court may, in addition to or instead of passing any other sentence or making any other order in respect of the offence, order that any equipment, goods, or other thing used in respect of the commission of the offence be forfeited to the Crown; and anything so forfeited shall be sold, destroyed, or otherwise disposed of as the Minister directs.
 
-(4) Before making an order under subsection (1) or subsection (3) of this section, the court shall give—
+(4) Before making an order under subsection [(1)](#DLM314181) or subsection [(3)](#DLM314181) of this section, the court shall give—
 
 - (a) The person convicted; and
 - (b) Any other person who, in the opinion of the court, would be directly affected by the making of the order—
@@ -2275,47 +2942,47 @@ an opportunity to be heard.
 
 (5) If the court is satisfied that the publication that was the subject of the prosecution should be restored to a person other than the person convicted it may so direct.
 
-(6) Section 117 of this Act shall apply for the purposes of this section with such modifications as are necessary.
+(6) Section [117](#DLM314115) of this Act shall apply for the purposes of this section with such modifications as are necessary.
 
-1963, No. 22, s. 25a; 1972, No. 136, s. 11; 1987, No. 85, s. 58; 1990, No. 59, s. 10
+1963 No 22 s 25A; 1972 No 136 s 11; 1987 No 85 s 58; 1990 No 59 s 10
 
 <a id="DLM314182"></a>
 
 #### 137 No action to lie
 
-No action shall lie against any person for any act done in good faith in pursuance or intended pursuance of section 136 of this Act or of any order made in pursuance or intended pursuance of that section.
+No action shall lie against any person for any act done in good faith in pursuance or intended pursuance of section [136](#DLM314181) of this Act or of any order made in pursuance or intended pursuance of that section.
 
-1963, No. 22, s. 25a(6); 1972, No. 136, s. 11; 1987, No. 85, s. 57(7)
+1963 No 22 s 25A(6); 1972 No 136 s 11; 1987 No 85 s 57(7)
 
 <a id="DLM314183"></a>
 
 #### 138 Liability of employers and principals
 
-(1) In this section, the term “illegal action” means the supply, distribution, display, exhibition, advertisement, or making available of an objectionable publication contrary to the provisions of this Act.
+(1) In this section, the term **illegal action** means the supply, distribution, display, exhibition, advertisement, or making available of an objectionable publication contrary to the provisions of this Act.
 
-(2) Subject to subsection (4) of this section, any illegal action done by a person as the employee of another person shall, for the purposes of this Act, be treated as done by that other person as well as by the first-mentioned person, whether or not it was done with that other person’s knowledge or approval.
+(2) Subject to subsection [(4)](#DLM314183) of this section, any illegal action done by a person as the employee of another person shall, for the purposes of this Act, be treated as done by that other person as well as by the first-mentioned person, whether or not it was done with that other person's knowledge or approval.
 
-(3) Any illegal action done by a person as the agent of another person shall, for the purposes of this Act, be treated as done by that other person as well as by the first-mentioned person, unless it is done without that other person’s express or implied authority, precedent or subsequent.
+(3) Any illegal action done by a person as the agent of another person shall, for the purposes of this Act, be treated as done by that other person as well as by the first-mentioned person, unless it is done without that other person's express or implied authority, precedent or subsequent.
 
 (4) In any proceedings (being proceedings for an offence against this Act) against any person in respect of an illegal action alleged to have been done by an employee of that person, it shall be a defence for that person to prove that he or she or it took such steps as were reasonably practicable to prevent the employee from doing that illegal action, or from doing as an employee of that person acts of a class, category, or description that includes illegal actions.
 
-1963, No. 22, s. 23; 1972, No. 136, s. 9; 1987, No. 85, s. 55; 1993, No. 28, s. 126
+1963 No 22 s 23; 1972 No 136 s 9; 1987 No 85 s 55; [1993 No 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) s [126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <a id="DLM314185"></a>
 
 #### 139 Directors and officers of bodies corporate
 
-Where any body corporate is convicted of an offence against this Act or any regulations made under this Act, every director and every officer concerned in the management of the body corporate shall be guilty of the offence where it is proved that the act that constituted the offence took place with that person’s knowledge, authority, permission, or consent.
+Where any body corporate is convicted of an offence against this Act or any regulations made under this Act, every director and every officer concerned in the management of the body corporate shall be guilty of the offence where it is proved that the act that constituted the offence took place with that person's knowledge, authority, permission, or consent.
 
-1963, No. 22, s. 28; 1987, No. 85, s. 60
+1963 No 22 s 28; 1987 No 85 s 60
 
 <a id="DLM314186"></a>
 
-#### 140 Evidence of publication, etc.
+#### 140 Evidence of publication, etc
 
 Where, in the case of any prosecution for an offence against this Act or any regulations made under this Act, the publication that is the subject of the prosecution, or any package in which the publication is kept, contains or bears a statement that the publication was supplied, distributed, published, made, or copied by any person, that statement may be received as sufficient evidence of the fact so stated unless the contrary is proved.
 
-1963, No. 22, s. 24; 1987, No. 85, s. 56
+1963 No 22 s 24; 1987 No 85 s 56
 
 <a id="DLM314187"></a>
 
@@ -2323,50 +2990,78 @@ Where, in the case of any prosecution for an offence against this Act or any reg
 
 Notwithstanding anything in any contract, whether entered into before or after the commencement of this section, no person shall be liable for breach of contract by reason only of that person rejecting any publication delivered to that person or of that person refusing to accept delivery of, or deal in, any publication in any case where—
 
-- (a) That person reasonably and in good faith believes that that person’s acceptance of delivery of, or that person’s possession of or dealing in, that publication may render that person guilty of an offence against this Act; and
-- (b) That person gives to the person from whom that person received or is to receive delivery of that publication notice in writing of that person’s rejection or refusal of the publication, and of the reason for that rejection or refusal, as soon as practicable after that person becomes aware of the nature of the publication in question.
+- (a) That person reasonably and in good faith believes that that person's acceptance of delivery of, or that person's possession of or dealing in, that publication may render that person guilty of an offence against this Act; and
+- (b) That person gives to the person from whom that person received or is to receive delivery of that publication notice in writing of that person's rejection or refusal of the publication, and of the reason for that rejection or refusal, as soon as practicable after that person becomes aware of the nature of the publication in question.
 
-1963, No. 22, s. 26; 1987, No. 85, s. 59
+1963 No 22 s 26; 1987 No 85 s 59
+
+<a id="DLM314188"></a>
+
+#### 141A Offences punishable on conviction on indictment
+
+Every offence against any of the following sections of this Act is punishable on conviction on indictment:
+
+- (a) section [124(1)](#DLM314148) (offences involving knowledge in relation to objectionable publications):
+- (b) section [127(4)](#DLM314155) (offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable):
+- (c) section [131A(1)](#DLM314171) (offences relating to possession of objectionable publications and involving knowledge).
+
+<details><summary>Amendment history</summary>
+
+- Section 141A was inserted, as from 22 February 2005, by section [33(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333722) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM314190"></a>
 
 #### 142 Offences punishable on summary conviction
 
-Every offence against this Act or any regulations made under this Act shall be punishable on summary conviction.
+Every offence against this Act or any regulations made under this Act and that is not an offence against a section specified in section [141A(a) to (c)](#DLM314188) is punishable on summary conviction.
+
+<details><summary>Amendment history</summary>
+
+- Section 142 was amended, as from 22 February 2005, by section [33(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333722) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the words “and that is not an offence against a section specified in section 141A(a) to (c) is” for the words “shall be”.
+
+</details>
 
 <a id="DLM314192"></a>
 
 #### 143 Extending time for taking prosecutions
 
-Notwithstanding anything in section 14 of the Summary Proceedings Act 1957, any information in respect of any offence against this Act may be laid at any time within 2 years after the time when the matter of the information arose.
+Notwithstanding anything in section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information in respect of any offence against this Act may be laid at any time within 2 years after the time when the matter of the information arose.
 
-1963, No. 22, s. 28a; 1972, No. 136, s. 13; 1987, No. 85, s. 61
+1963 No 22 s 28A; 1972 No 136 s 13; 1987 No 85 s 61
 
 <a id="DLM314193"></a>
 
 #### 144 Leave of Attorney-General to prosecute
 
-(1) No prosecution for an offence against any of sections 123 to 129 of this Act or against section 131 or section 133 of this Act shall be commenced except with the leave of the Attorney-General.
+(1) No prosecution for an offence against any of sections [123 to 129](#DLM314143) of this Act or against section [131](#DLM314163) or section [131A](#DLM314171) or section [133](#DLM314177) of this Act shall be commenced except with the leave of the Attorney-General.
 
-(2) The Attorney-General may delegate the powers of the Attorney-General under subsection (1) of this section to the Commissioner of Police in respect of offences concerning any particular class of publications.
+(2) The Attorney-General may delegate the powers of the Attorney-General under subsection [(1)](#DLM314193) of this section to the Commissioner of Police in respect of offences concerning any particular class of publications.
 
-(3) The Commissioner of Police, in purporting to act under any delegation under subsection (2) of this section, shall, in the absence of proof to the contrary, be presumed to be acting within the terms of the delegation.
+(3) The Commissioner of Police, in purporting to act under any delegation under subsection [(2)](#DLM314193) of this section, shall, in the absence of proof to the contrary, be presumed to be acting within the terms of the delegation.
 
 (4) Any such delegation may be at any time revoked by the Attorney-General, in whole or in part, but that revocation shall not affect in any way anything done under the delegated authority.
 
-(5) No such delegation shall prevent the exercise by the Attorney-General of any power under subsection (1) of this section.
+(5) No such delegation shall prevent the exercise by the Attorney-General of any power under subsection [(1)](#DLM314193) of this section.
 
-1963, No. 22, s. 29; 1987, No. 85, s. 62
+1963 No 22 s 29; 1987 No 85 s 62
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 22 February 2005, by section [31(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333718) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by inserting the words “or section 131A” after the expression “section 131”.
+
+</details>
 
 <a id="DLM314195"></a>
 
 #### 145 Delegation of powers by Commissioner of Police
 
-(1) The Commissioner of Police may from time to time, by writing under the Commissioner’s hand, either generally or particularly, delegate to such member or members of the Police, of a rank not less than Inspector, as the Commissioner thinks fit, all or any of the powers delegated to the Commissioner under section 144 of this Act.
+(1) The Commissioner of Police may from time to time, by writing under the Commissioner's hand, either generally or particularly, delegate to such member or members of the Police, of a rank not less than Inspector, as the Commissioner thinks fit, all or any of the powers delegated to the Commissioner under section [144](#DLM314193) of this Act.
 
 (2) Every person purporting to act pursuant to any delegation under this section shall be presumed to be acting in accordance with the terms of the delegation in the absence of proof to the contrary.
 
-(3) Subject to subsection (1) of this section, any delegation under this section may be made to a specified member of the Police or to members of the Police of a specified rank or class, or may be made to the holder or holders for the time being of a specified office or class of offices.
+(3) Subject to subsection [(1)](#DLM314195) of this section, any delegation under this section may be made to a specified member of the Police or to members of the Police of a specified rank or class, or may be made to the holder or holders for the time being of a specified office or class of offices.
 
 (4) Every delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Commissioner of Police.
 
@@ -2374,11 +3069,90 @@ Notwithstanding anything in section 14 of the Summary Proceedings Act 1957, any 
 
 (6) The revocation of any such delegation shall not affect in any way anything done under the delegated authority.
 
-1963, No. 22, s. 30; 1987, No. 85, s. 63
+1963 No 22 s 30; 1987 No 85 s 63
+
+<a id="DLM314196"></a>
+
+#### 145A Extraterritorial jurisdiction for certain offences as required by Optional Protocol
+
+(1) In this section and sections [145B](#DLM314404) and [145C](#DLM314406),—
+
+**child pornography** means—
+
+- (a) a representation, by any means, of a person who is or appears to be under 18 years of age engaged in real or simulated explicit sexual activities; or
+- (b) a representation of the sexual parts of a person of that kind for primarily sexual purposes
+
+**Optional Protocol** means the Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography, adopted by the General Assembly of the United Nations at New York on 25 May 2000
+
+**relevant offence** means an offence against—
+
+- (a) section [124(1)](#DLM314148); or
+- (b) section [127(4)](#DLM314155); or
+- (c) section [129(3)](#DLM314159); or
+- (d) section [131A(1)](#DLM314171); or
+- (e) section [209(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+
+(2) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for a relevant offence that involves child pornography if the person to be charged—
+
+- (a) has been found in New Zealand; and
+- (b) has not been extradited on the grounds that he or she is a New Zealand citizen.
+
+(3) This section does not affect the application of any section referred to in paragraphs [(a) to (e)](#DLM314196) of the definition of relevant offence in subsection [(1)](#DLM314196) in respect of—
+
+- (a) acts that occurred wholly within New Zealand; or
+- (b) an offence that, under section [7](../1961/43-crimes-act-1961.md#DLM328024) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), is deemed to be committed in New Zealand; or
+- (c) acts to which section [8](../1961/43-crimes-act-1961.md#DLM328038) of that Act applies; or
+- (d) acts that, under section [8A](../1961/43-crimes-act-1961.md#DLM328042) of that Act, are deemed to have taken place within New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Sections 145A to 145C were inserted, as from 22 February 2005, by section [34(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333724) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
+
+<a id="DLM314404"></a>
+
+#### 145B Attorney-General's consent required where jurisdiction claimed under section [145A](#DLM314196)
+
+(1) Proceedings for a relevant offence cannot be brought in a New Zealand court against a person without the Attorney-General's consent, if jurisdiction over the person is claimed by virtue of section [145A](#DLM314196).
+
+(2) A person over whom jurisdiction is claimed by virtue of section [145A](#DLM314196) may be arrested for a relevant offence, or a warrant for the person's arrest for the offence may be issued and executed, and the person may be remanded in custody or on bail, even though the Attorney-General's consent to the bringing of proceedings against the person has not been obtained.
+
+<details><summary>Amendment history</summary>
+
+- Sections 145A to 145C were inserted, as from 22 February 2005, by section [34(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333724) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
+
+<a id="DLM314406"></a>
+
+#### 145C Offences deemed to be included in extradition treaties
+
+(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under section [15](../1999/55-extradition-act-1999.md#DLM26205) or section [104](../1999/55-extradition-act-1999.md#DLM27321) of that Act, every relevant offence that involves child pornography is deemed to be an offence described in any extradition treaty—
+
+- (a) concluded before the commencement of section [34](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333724) of the [Films, Videos, and Publications Classification Amendment Act 2005](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333251); and
+- (b) for the time being in force between New Zealand and any foreign country that is a party to the Optional Protocol.
+
+(2) A person whose surrender is sought from New Zealand in respect of an act that amounts to an offence deemed by subsection [(1)](#DLM314406) to be an offence described in an extradition treaty is liable to be surrendered in accordance with the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and the applicable extradition treaty, whether the act occurred before or after the commencement referred to in subsection [(1)(a)](#DLM314406).
+
+(3) However, subsection [(2)](#DLM314406) does not apply in respect of an act that, had it occurred within the jurisdiction of New Zealand, would not, at the time that it occurred, have constituted an offence under New Zealand law.
+
+(4) A certificate given and signed by the Minister of Foreign Affairs and Trade that a foreign country is a party to the Optional Protocol is, in the absence of proof to the contrary, sufficient evidence of that fact.
+
+(5) For the purposes of this section, **child pornography**, **Optional Protocol**, and **relevant offence** have the meanings given to them by section [145A(1)](#DLM314196), and **foreign country** includes a territory—
+
+- (a) for whose international relations the Government of a foreign country is responsible; and
+- (b) to which the extradition treaty and the Optional protocol extend.
+
+<details><summary>Amendment history</summary>
+
+- Sections 145A to 145C were inserted, as from 22 February 2005, by section [34(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333724) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
 
 <a id="DLM314412"></a>
 
-## Part IX Miscellaneous Provisions
+## Part 9 Miscellaneous provisions
 
 ### General
 
@@ -2389,10 +3163,10 @@ Notwithstanding anything in section 14 of the Summary Proceedings Act 1957, any 
 (1) Where,—
 
 - (a) In respect of any film submitted to it under—
-  - (i) Section 12 of this Act; or
-  - (ii) Section 42 of this Act by the owner, maker, authorised distributor, or publisher of the film,—
+  - (i) Section [12](#DLM313434) of this Act; or
+  - (ii) Section [42](#DLM313486) of this Act by the owner, maker, authorised distributor, or publisher of the film,—
 
-  the Classification Office is required, pursuant to section 24 of this Act, to take into consideration the content of any accompanying soundtrack; and
+  the Classification Office is required, pursuant to section [24](#DLM313456) of this Act, to take into consideration the content of any accompanying soundtrack; and
 
 - (b) That soundtrack, or part of that soundtrack (other than isolated words or phrases), is not in the English language or the Maori language,—
 
@@ -2401,41 +3175,47 @@ the Classification Office may—
 - (c) Require the person who submitted that film to supply to the Classification Office an English translation, by a translator approved by the Classification Office, of that soundtrack, or part of that soundtrack; or
 - (d) With the consent of the person who submitted that film, arrange for an English translation to be made of that soundtrack, or part of that soundtrack.
 
-(2) Where the Classification Office arranges for the translation of a soundtrack, or part of a soundtrack, pursuant to subsection (1)(d) of this section, the Classification Office may require the person who submitted the film to which that soundtrack relates to meet all or part of the costs of that translation, and such costs shall be recoverable under this section as a debt due to the Classification Office.
+(2) Where the Classification Office arranges for the translation of a soundtrack, or part of a soundtrack, pursuant to subsection [(1)(d)](#DLM314414) of this section, the Classification Office may require the person who submitted the film to which that soundtrack relates to meet all or part of the costs of that translation, and such costs shall be recoverable under this section as a debt due to the Classification Office.
 
-(3) Where, in respect of any film submitted to the Classification Office under section 12 or section 42 of this Act,—
+(3) Where, in respect of any film submitted to the Classification Office under section [12](#DLM313434) or section [42](#DLM313486) of this Act,—
 
-- (a) The person who submitted that film is required, pursuant to subsection (1)(c) of this section, to supply to the Classification Office an English translation of the soundtrack, or part of the soundtrack, accompanying that film, and that person refuses or fails, within such reasonable period as the Classification Office may allow, to supply that translation; or
-- (b) The person who submitted that film is required, pursuant to subsection (2) of this section, to meet all or part of the costs of translating the soundtrack, or part of the soundtrack, accompanying that film, and that person refuses or fails, within such reasonable period as the Classification Office may allow, to comply with that requirement,—
+- (a) The person who submitted that film is required, pursuant to subsection [(1)(c)](#DLM314414) of this section, to supply to the Classification Office an English translation of the soundtrack, or part of the soundtrack, accompanying that film, and that person refuses or fails, within such reasonable period as the Classification Office may allow, to supply that translation; or
+- (b) The person who submitted that film is required, pursuant to subsection [(2)](#DLM314414) of this section, to meet all or part of the costs of translating the soundtrack, or part of the soundtrack, accompanying that film, and that person refuses or fails, within such reasonable period as the Classification Office may allow, to comply with that requirement,—
 
 the submission of that film to the Classification Office shall be deemed to have been withdrawn, and the Classification Office shall notify the person who submitted that film accordingly.
 
-1987, No. 85, s. 21a; 1990, No. 59, s. 5
+1987 No 85 s 21A; 1990 No 59 s 5
 
 <a id="DLM314415"></a>
 
 #### 147 Printed matter to be marked with name and address of publisher or wholesale distributor
 
-(1) Except as provided in subsection (4) of this section, no person shall publish any printed matter in New Zealand, unless each separate article is printed or stamped with that person’s name and address.
+(1) Except as provided in subsection [(4)](#DLM314415) of this section, no person shall publish any printed matter in New Zealand, unless each separate article is printed or stamped with that person's name and address.
 
-(2) Except as provided in subsection (3) or subsection (4) of this section, no wholesale distributor shall sell or distribute any printed matter published elsewhere than in New Zealand, unless each separate article so sold or distributed is printed or stamped with that person’s name and address.
+(2) Except as provided in subsection [(3)](#DLM314415) or subsection [(4)](#DLM314415) of this section, no wholesale distributor shall sell or distribute any printed matter published elsewhere than in New Zealand, unless each separate article so sold or distributed is printed or stamped with that person's name and address.
 
-(3) Nothing in subsection (2) of this section shall apply with respect to—
+(3) Nothing in subsection [(2)](#DLM314415) of this section shall apply with respect to—
 
 - (a) Any book bearing the name of the publisher, if the name and address of the publisher have been notified by the wholesale distributor to the Secretary for Justice as those of a publisher of books imported by the distributor:
-- (b) Any magazine or periodical the title of which has been notified by the wholesale distributor to the Secretary for Justice as the title of a magazine or periodical imported by the distributor.
+- (b) Any magazine, newspaper, or periodical the title of which has been notified by the wholesale distributor to the Secretary for Justice as the title of a magazine, newspaper, or periodical imported by the distributor.
 
-(4) The Minister of Justice may from time to time, by notice in the *Gazette*, grant exemptions from compliance with the provisions of subsection (1) or subsection (2) of this section in respect of any printed matter or class of printed matter specified or described in the notice, and may from time to time in like manner amend or revoke any such notice.
+(4) The Minister of Justice may from time to time, by notice in the *Gazette*, grant exemptions from compliance with the provisions of subsection [(1)](#DLM314415) or subsection [(2)](#DLM314415) of this section in respect of any printed matter or class of printed matter specified or described in the notice, and may from time to time in like manner amend or revoke any such notice.
 
 (5) Every person commits an offence and is liable to a fine not exceeding $500 who acts in contravention of, or fails to comply with, any provision of this section.
 
-1963, No. 22, s. 27
+1963 No 22 s 27
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3)(b) was amended, as from 27 April 1995, by section [4(4)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363) Newspapers and Printers Act Repeal Act 1995 (1995 No 13) by inserting the word “, newspaper,”.
+
+</details>
 
 <a id="DLM314417"></a>
 
 #### 148 Fees charged by Classification Office to be reasonable
 
-Any fee charged under section 15(6) or section 38(3) or section 40(4) of this Act for a copy of any document shall be no more than is reasonably required to recover the costs of making that copy.
+Any fee charged under section [15(6)](#DLM313441) or section [38(3)](#DLM313479) or section [40(4)](#DLM313483) of this Act for a copy of any document shall be no more than is reasonably required to recover the costs of making that copy.
 
 ### Regulations
 
@@ -2455,35 +3235,57 @@ The Governor-General may from time to time, by Order in Council, make regulation
   - (ii) The issue of labels in respect of films for the purposes of this Act:
 - (g) Prescribing the kinds of ratings to be assigned to films under this Act:
 - (h) Prescribing the circumstances in which the labelling body may not assign a rating to a film:
+- (ha) prescribing, as contemplated by sections [12(1A)](#DLM313434) and [71(ba)](#DLM313835), the circumstances in which, on an application under section [9(1)](#DLM313429) in respect of the film, the labelling body may, without a direction of the Classification Office under section [36](#DLM313473) in respect of the film, issue a label (containing the classification of, and any description given to, the item) in respect of a film—
+  - (i) an item on which has been classified under this Act as a restricted publication; and
+  - (ii) all other material on which is material to which the labelling body would, in accordance with regulations made under this Act, be permitted to assign a rating:
 - (i) Prescribing the form and content of labels to be used for the purposes of this Act, and regulating—
   - (i) The affixing of such labels to films that are supplied to the public or offered for supply to the public, and to the cassettes, cases, or other containers in or on which such films are kept:
   - (ii) The public display or advertising, in respect of films exhibited to the public, of the content of such labels:
   - (iii) The affixing of such labels to, or the display of such labels on, or the inclusion of the content of such labels in, any posters or other advertising material used or intended for use in relation to the advertising of any film to the public:
 - (j) Requiring the display, on premises where films are supplied to the public, offered for supply to the public, or exhibited to the public, of posters and advertising material explaining the ratings and classifications assigned to films under this Act:
+- (ja) Requiring the display, on premises where films to which regulations made under paragraph [(nd)](#DLM314419) apply are supplied to the public or offered for supply to the public, of posters and advertising material explaining the ratings and classifications under the Video Recordings Act 1987, and their equivalent ratings and classifications under this Act:
 - (k) Prescribing the procedures relating to the examination and approval of film posters by the labelling body and the Classification Office:
-- (l) Prescribing the form and content of the register to be kept pursuant to section 39 of this Act:
-- (m) Prescribing the form and content of the lists to be produced pursuant to section 40 of this Act:
+- (l) Prescribing the form and content of the register to be kept pursuant to section [39](#DLM313482) of this Act:
+- (m) Prescribing the form and content of the lists to be produced pursuant to section [40](#DLM313483) of this Act:
 - (n) Providing for the dissemination, by the labelling body, of notice of the rating and description (if any) assigned by it to any film, and for the labelling body to charge a reasonable fee for supplying to any person a copy of any such notice:
+- (na) Prescribing, in relation to—
+  - (i) Ratings and classifications under the Video Recordings Act 1987; and
+  - (ii) Classifications under the Films Act 1983,—
+
+  their equivalent ratings and classifications under this Act:
+
+- (nb) Providing for the assigning of a rating or a classification to a film in any case where, because decisions have been made in respect of that film under both the Films Act 1983 and the Video Recordings Act 1987, it is not otherwise possible to assign one equivalent rating or classification to that film:
+- (nc) Providing that film posters in respect of which an approval given pursuant to the Films Act 1983 before 1 October 1994 is subsisting at that date are deemed, for the purposes of any regulations made pursuant to paragraph [(k)](#DLM314419), to be approved under any such regulations:
+- (nd) Providing, in relation to any film in respect of which a decision has been made under the Video Recordings Act 1987, that unless a label has been issued under this Act in respect of the film, compliance with all or any of the requirements of the Video Recordings Act 1987 with respect to the labelling of a video recording is regarded as compliance with all or any of the requirements of this Act with respect to the public supply of that film:
 - (o) Prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $2,000, that may, on summary conviction, be imposed in respect of any such offences:
 - (p) Providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for their due administration.
 
-1983, No. 130, s. 75; 1987, No. 85, s. 69; 1990, No. 58, s. 11; 1990, No. 59, s. 11
+1983 No 130 s 75; 1987 No 85 s 69; 1990 No 58 s 11; 1990 No 59 s 11
 
-### Consequential Amendments, Repeals, and Revocation
+<details><summary>Amendment history</summary>
+
+- Paragraph (ha) was inserted, as from 22 February 2005, by section [35](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333734) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Paragraph (ja) was inserted, as from 24 March 1999, by section [3(1)](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20881) Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13). *See* section [7](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20885) of that Act as to the savings provisions in relation to regulations.
+- Paragraphs (na) to (nc) were inserted, as from 28 July 1997, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44). *See* section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) [Films, Videos, and Publications Classification Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) (1997 No 44) as to the savings provisions in relation to regulations.
+- Paragraph (nd) was inserted, as from 24 March 1999, by section [3(2)](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20881) Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13). *See* section [7](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20885) of that Act as to the savings provisions in relation to regulations.
+
+</details>
+
+### Consequential amendments, repeals, and revocation
 
 <a id="DLM314425"></a>
 
 #### 150 Consequential amendments, repeals, and revocation
 
-(1) The enactments specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The enactments specified in Schedule [2](#DLM314615) to this Act are hereby amended in the manner indicated in that Schedule.
 
-(2) The enactments specified in the Third Schedule to this Act are hereby repealed.
+(2) The enactments specified in Schedule [3](#DLM314621) to this Act are hereby repealed.
 
-(3) The Films Order 1986 (S.R. 1986/116) is hereby consequentially revoked.
+(3) The Films Order 1986 (SR 1986/116) is hereby consequentially revoked.
 
 <a id="DLM314426"></a>
 
-## Part X Transitional Provisions
+## Part 10 Transitional provisions
 
 ### Indecent Publications Act 1963
 
@@ -2491,11 +3293,11 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 151 Interpretation
 
-In sections 152 to 159 of this Act, unless the context otherwise requires,—
+In sections [152 to 159](#DLM314433) of this Act, unless the context otherwise requires,—
 
-“Book” has the same meaning as it has in the Indecent Publications Act 1963:
+**Book** has the same meaning as it has in the Indecent Publications Act 1963
 
-“Tribunal” means the Indecent Publications Tribunal constituted under the Indecent Publications Act 1963.
+**Tribunal** means the Indecent Publications Tribunal constituted under the Indecent Publications Act 1963.
 
 <a id="DLM314433"></a>
 
@@ -2503,58 +3305,64 @@ In sections 152 to 159 of this Act, unless the context otherwise requires,—
 
 (1) This section applies to every decision made under the Indecent Publications Act 1963 by the Tribunal or the High Court upon any book or sound recording and that, immediately before the commencement of this section, is (subject to sections 18(2) and 20 of that Act) conclusive evidence in any proceedings (other than proceedings under section 19 of that Act) of the classification or character of that book or sound recording.
 
-(2) Subject to this section and to section 155 of this Act, every decision to which this section applies shall be deemed for the purposes of sections 41 and 42 of this Act to be a decision made under section 23 of this Act by the Classification Office on the date of the making of that decision under the Indecent Publications Act 1963, and for those purposes the book or sound recording to which the decision relates shall be deemed to have the classification that corresponds as near as may be to the classification or character assigned to it by that decision under that Act.
+(2) Subject to this section and to section [155](#DLM314437) of this Act, every decision to which this section applies shall be deemed for the purposes of sections [41](#DLM313484) and [42](#DLM313486) of this Act to be a decision made under section [23](#DLM313453) of this Act by the Classification Office on the date of the making of that decision under the Indecent Publications Act 1963, and for those purposes the book or sound recording to which the decision relates shall be deemed to have the classification that corresponds as near as may be to the classification or character assigned to it by that decision under that Act.
 
-(3) For the purposes of section 39 of this Act, where notice of a decision to which this section applies has been published in the *Gazette*, that decision shall be deemed to have been entered in, and to form part of, the register.
+(3) For the purposes of section [39](#DLM313482) of this Act, where notice of a decision to which this section applies has been published in the *Gazette*, that decision shall be deemed to have been entered in, and to form part of, the register.
 
-(4) For the purposes of the application of sections 41 and 42 of this Act to any decision to which this section applies, sections 41(2), 42(1), and 42(2) of this Act shall be read as if, for the words “recorded in any list produced in accordance with section 40 of this Act” as they appear in each of those provisions, there were substituted in each case the word “made”.
+(4) For the purposes of the application of sections [41](#DLM313484) and [42](#DLM313486) of this Act to any decision to which this section applies, sections [41(2)](#DLM313484), [42(1)](#DLM313486), and [42(2)](#DLM313486) of this Act shall be read as if, for the words “in accordance with section 40(3), first made open to inspection by the public in a list produced in accordance with section 40(1)” as they appear in each of those provisions, there were substituted in each case the word “made”.
 
-(5) Subject to section 155 of this Act, where, in respect of a decision to which this section applies (being a decision of the Tribunal), the period of 28 days referred to in section 19(1) of the Indecent Publications Act 1963 within which any party to the proceedings before the Tribunal is entitled to appeal to the High Court against that decision has not, at the date of the commencement of this section, expired, and no such appeal has been lodged before that date,—
+(5) Subject to section [155](#DLM314437) of this Act, where, in respect of a decision to which this section applies (being a decision of the Tribunal), the period of 28 days referred to in section 19(1) of the Indecent Publications Act 1963 within which any party to the proceedings before the Tribunal is entitled to appeal to the High Court against that decision has not, at the date of the commencement of this section, expired, and no such appeal has been lodged before that date,—
 
 - (a) There shall be no right of appeal under that Act against that decision; but
-- (b) Any party to those proceedings may, within 30 working days after that date, apply under section 47 of this Act to have the book or sound recording to which the decision relates reviewed by the Board, and the provisions of this Act shall apply accordingly with all necessary modifications.
+- (b) Any party to those proceedings may, within 30 working days after that date, apply under section [47](#DLM313496) of this Act to have the book or sound recording to which the decision relates reviewed by the Board, and the provisions of this Act shall apply accordingly with all necessary modifications.
 
-(6) Notwithstanding that a decision to which this section applies is deemed to be a decision of the Classification Office, but subject to subsection (5) of this section, nothing in subsection (2) of this section shall be construed so as to entitle any person to make an application under section 47 of this Act in relation to the book or sound recording to which the decision relates.
+(6) Notwithstanding that a decision to which this section applies is deemed to be a decision of the Classification Office, but subject to subsection [(5)](#DLM314433) of this section, nothing in subsection [(2)](#DLM314433) of this section shall be construed so as to entitle any person to make an application under section [47](#DLM313496) of this Act in relation to the book or sound recording to which the decision relates.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was amended, as from 22 February 2005, by section [36](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333735) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the words “in accordance with section 40(3), first made open to inspection by the public in a list produced in accordance with section 40(1)” for the words “recorded in any list produced in accordance with section 40 of this Act”.
+
+</details>
 
 <a id="DLM314435"></a>
 
 #### 153 Proceedings pending or in train before Indecent Publications Tribunal
 
-(1) Subject to section 155 of this Act, this section applies where, before the commencement of this section,—
+(1) Subject to section [155](#DLM314437) of this Act, this section applies where, before the commencement of this section,—
 
 - (a) A book or sound recording has been submitted to the Tribunal under section 14 or section 20 of the Indecent Publications Act 1963; or
-- (b) Under section 19a of that Act, the High Court has referred a matter back to the Tribunal for reconsideration,—
+- (b) Under section 19A of that Act, the High Court has referred a matter back to the Tribunal for reconsideration,—
 
 and those proceedings are pending before the Tribunal at the commencement of this section.
 
 (2) Where this section applies, and the proceedings have not commenced, the following provisions shall apply:
 
 - (a) The Tribunal shall refer the matter to the Classification Office:
-- (b) The Classification Office shall deal with the matter as if the book or sound recording had been submitted to the Classification Office under section 13 of this Act, and the provisions of this Act (including Parts IV and V) shall apply accordingly with all necessary modifications.
+- (b) The Classification Office shall deal with the matter as if the book or sound recording had been submitted to the Classification Office under section [13](#DLM313436) of this Act, and the provisions of this Act (including Parts [4](#DLM313494) and [5](#DLM313816)) shall apply accordingly with all necessary modifications.
 
 (3) Where this section applies, and the proceedings have commenced, the following provisions shall apply:
 
 - (a) The proceedings shall continue as if this Act had not been passed:
-- (b) Section 152 of this Act shall apply in respect of the decision of the Tribunal as if it were a decision to which that section applied:
-- (c) Except where the decision of the Tribunal is made on a matter that has been referred back to it by the High Court under section 19A of the Indecent Publications Act 1963, section 47 of this Act shall apply in respect of the decision of the Tribunal as if it were a decision of the Classification Office, and the provisions of this Act shall apply accordingly with all necessary modifications.
+- (b) Section [152](#DLM314433) of this Act shall apply in respect of the decision of the Tribunal as if it were a decision to which that section applied:
+- (c) Except where the decision of the Tribunal is made on a matter that has been referred back to it by the High Court under section 19A of the Indecent Publications Act 1963, section [47](#DLM313496) of this Act shall apply in respect of the decision of the Tribunal as if it were a decision of the Classification Office, and the provisions of this Act shall apply accordingly with all necessary modifications.
 
 <a id="DLM314436"></a>
 
 #### 154 Proceedings pending or in train before High Court
 
-Subject to section 155 of this Act, where, at the commencement of this section, any proceedings under section 19 or section 20(2) of the Indecent Publications Act 1963 are pending before the High Court, the following provisions shall apply:
+Subject to section [155](#DLM314437) of this Act, where, at the commencement of this section, any proceedings under section 19 or section 20(2) of the Indecent Publications Act 1963 are pending before the High Court, the following provisions shall apply:
 
 - (a) The proceedings shall continue as if this Act had not been passed:
 - (b) If, in the case of an appeal under section 19 of the Indecent Publications Act 1963, the High Court decides that the matter ought to be referred back to the Tribunal pursuant to section 19A of that Act, the Court shall, instead of exercising that power, refer the matter to the Classification Office, and in any such case—
-  - (i) The Classification Office shall deal with the matter as if the book or sound recording to which the appeal relates had been submitted to the Classification Office under section 13 of this Act, and the provisions of this Act (including Parts IV and V) shall apply accordingly with all necessary modifications; and
+  - (i) The Classification Office shall deal with the matter as if the book or sound recording to which the appeal relates had been submitted to the Classification Office under section [13](#DLM313436) of this Act, and the provisions of this Act (including Parts [4](#DLM313494) and [5](#DLM313816)) shall apply accordingly with all necessary modifications; and
   - (ii) The proceedings before the High Court shall be deemed to be finally determined by virtue of this section:
-- (c) Subject to paragraph (b) of this section, section 152 of this Act shall apply in respect of the decision of the High Court as if it were a decision to which that section applied.
+- (c) Subject to paragraph [(b)](#DLM314436) of this section, section [152](#DLM314433) of this Act shall apply in respect of the decision of the High Court as if it were a decision to which that section applied.
 
 <a id="DLM314437"></a>
 
 #### 155 Question of indecency arising in court proceedings
 
-(1) Notwithstanding anything in sections 152 to 154 of this Act, this section applies in the following cases:
+(1) Notwithstanding anything in sections [152 to 154](#DLM314433) of this Act, this section applies in the following cases:
 
 - (a) Where, before the commencement of this section, a book or sound recording has been referred to the Tribunal under section 12 or section 18(2) of the Indecent Publications Act 1963, and, at the commencement of this section,—
   - (i) Those proceedings are pending before the Tribunal; or
@@ -2567,21 +3375,21 @@ Subject to section 155 of this Act, where, at the commencement of this section, 
 (2) Where this section applies, the following provisions shall apply:
 
 - (a) The provisions of the Indecent Publications Act 1963 (including those provisions that confer a right of appeal to the High Court against a decision of the Tribunal) shall continue and be in force for the purposes of dealing with the matter, as if this Act had not been passed:
-- (b) Except where a classification has been given to the book or sound recording under this Act, section 152 of this Act shall apply in respect of the decision of the Tribunal or, as the case may be, the High Court on the matter as if it were a decision to which that section applied.
+- (b) Except where a classification has been given to the book or sound recording under this Act, section [152](#DLM314433) of this Act shall apply in respect of the decision of the Tribunal or, as the case may be, the High Court on the matter as if it were a decision to which that section applied.
 
-(3) Nothing in subsection (2)(b) of this section shall apply in respect of a decision of the Tribunal in any case where that decision is superseded by a decision of the High Court on an appeal against the Tribunal’s decision.
+(3) Nothing in subsection [(2)(b)](#DLM314437) of this section shall apply in respect of a decision of the Tribunal in any case where that decision is superseded by a decision of the High Court on an appeal against the Tribunal's decision.
 
 <a id="DLM314438"></a>
 
 #### 156 Alteration of appeal period
 
-Notwithstanding anything in any of sections 152 to 155 of this Act, where, by virtue of any of those sections, any right of appeal to the High Court under section 19 of the Indecent Publications Act 1963 against a decision of the Tribunal is preserved for the benefit of, or conferred on, any person, then, for the purposes of any such appeal (other than an appeal that has been lodged before the commencement of this section), subsection (1) of that section shall be read as if the words “or within such further period as the High Court may allow” were omitted.
+Notwithstanding anything in any of sections [152 to 155](#DLM314433) of this Act, where, by virtue of any of those sections, any right of appeal to the High Court under section 19 of the Indecent Publications Act 1963 against a decision of the Tribunal is preserved for the benefit of, or conferred on, any person, then, for the purposes of any such appeal (other than an appeal that has been lodged before the commencement of this section), subsection (1) of that section shall be read as if the words “or within such further period as the High Court may allow” were omitted.
 
 <a id="DLM314439"></a>
 
 #### 157 Interim restriction orders to lapse
 
-In any case where, under section 153 or section 154 of this Act, any matter is required to be transferred to the Classification Office, any interim restriction order made under section 14A of the Indecent Publications Act 1963 by the Tribunal in respect of that matter shall, unless sooner revoked, lapse on the date of that transfer.
+In any case where, under section [153](#DLM314435) or section [154](#DLM314436) of this Act, any matter is required to be transferred to the Classification Office, any interim restriction order made under section 14A of the Indecent Publications Act 1963 by the Tribunal in respect of that matter shall, unless sooner revoked, lapse on the date of that transfer.
 
 <a id="DLM314440"></a>
 
@@ -2589,7 +3397,7 @@ In any case where, under section 153 or section 154 of this Act, any matter is r
 
 Every restriction order made under section 15A of the Indecent Publications Act 1963 that is in force immediately before the date of the commencement of this section—
 
-- (a) Shall be deemed to be a serial publication order made under section 37 of this Act on terms that correspond as near as may be to the terms of the order immediately before that date; and
+- (a) Shall be deemed to be a serial publication order made under section [37](#DLM313477) of this Act on terms that correspond as near as may be to the terms of the order immediately before that date; and
 - (b) Unless it is sooner revoked under this Act, shall expire on the date on which the order would have expired if this Act had not been passed.
 
 <a id="DLM314441"></a>
@@ -2598,7 +3406,7 @@ Every restriction order made under section 15A of the Indecent Publications Act 
 
 (1) Every exemption granted under section 31 of the Indecent Publications Act 1963 that is in force immediately before the date of the commencement of this section—
 
-- (a) Shall be deemed to be an exemption granted under section 44 of this Act on terms that correspond as near as may be to the terms of the exemption immediately before that date; and
+- (a) Shall be deemed to be an exemption granted under section [44](#DLM313491) of this Act on terms that correspond as near as may be to the terms of the exemption immediately before that date; and
 - (b) Shall expire on the date on which the exemption would have expired if this Act had not been passed.
 
 (2) Where—
@@ -2606,7 +3414,7 @@ Every restriction order made under section 15A of the Indecent Publications Act 
 - (a) Before the commencement of this section, an application has been made to the Minister of Justice for an exemption under section 31 of the Indecent Publications Act 1963 in respect of any publication; and
 - (b) At the date of the commencement of this section, that application is still subsisting and has not been finally determined,—
 
-that application shall be deemed to have lapsed on that date, but without prejudice to the right of the applicant to make an application under section 44 of this Act in respect of that publication.
+that application shall be deemed to have lapsed on that date, but without prejudice to the right of the applicant to make an application under section [44](#DLM313491) of this Act in respect of that publication.
 
 ### Video Recordings Act 1987
 
@@ -2614,11 +3422,11 @@ that application shall be deemed to have lapsed on that date, but without prejud
 
 #### 160 Interpretation
 
-In sections 161 to 166 of this Act, unless the context otherwise requires,—
+In sections [161 to 166](#DLM314448) of this Act, unless the context otherwise requires,—
 
-“Authority” means the Video Recordings Authority established by section 16 of the Video Recordings Act 1987:
+**Authority** means the Video Recordings Authority established by section 16 of the Video Recordings Act 1987
 
-“Video Recordings Board of Review” means the Video Recordings Board of Review established by section 31 of the Video Recordings Act 1987.
+**Video Recordings Board of Review** means the Video Recordings Board of Review established by section 31 of the Video Recordings Act 1987.
 
 <a id="DLM314448"></a>
 
@@ -2626,24 +3434,30 @@ In sections 161 to 166 of this Act, unless the context otherwise requires,—
 
 (1) This section applies to every decision made under the Video Recordings Act 1987 by the Authority or the Video Recordings Board of Review in respect of any video recording and that, immediately before the commencement of this section, is (subject to sections 29(2), 30, 36, and 41 of that Act) conclusive evidence in any proceedings of the classification or character of that video recording.
 
-(2) Subject to this section and to sections 164 and 171 of this Act, every decision to which this section applies shall be deemed for the purposes of sections 41 and 42 of this Act to be a decision made under section 23 of this Act by the Classification Office on the date of the making of that decision under the Video Recordings Act 1987.
+(2) Subject to this section and to sections [164](#DLM314452) and [171](#DLM314466) of this Act, every decision to which this section applies shall be deemed for the purposes of sections [41](#DLM313484) and [42](#DLM313486) of this Act to be a decision made under section [23](#DLM313453) of this Act by the Classification Office on the date of the making of that decision under the Video Recordings Act 1987.
 
-(3) For the purposes of subsection (2) of this section, a decision to which this section applies shall,—
+(3) For the purposes of subsection [(2)](#DLM314448) of this section, a decision to which this section applies shall,—
 
 - (a) If the decision is that a video recording is not indecent, be deemed to be a decision that the video recording is unrestricted:
 - (b) If the decision is that a video recording is a restricted video recording within the meaning of the Video Recordings Act 1987, be deemed to be a decision that the video recording is a restricted video recording under this Act, with such classification as is determined in accordance with regulations made under this Act:
 - (c) If the decision is that a video recording is indecent, be deemed to be a decision that the video recording is objectionable.
 
-(4) For the purposes of section 39 of this Act, every decision to which this section applies shall be deemed to have been entered in, and to form part of, the register.
+(4) For the purposes of section [39](#DLM313482) of this Act, every decision to which this section applies shall be deemed to have been entered in, and to form part of, the register.
 
-(5) For the purposes of the application of sections 41 and 42 of this Act to any decision to which this section applies, sections 41(2), 42(1), and 42(2) of this Act shall be read as if, for the words “recorded in any list produced in accordance with section 40 of this Act” as they appear in each of those provisions, there were substituted in each case the word “made”.
+(5) For the purposes of the application of sections [41](#DLM313484) and [42](#DLM313486) of this Act to any decision to which this section applies, sections [41(2)](#DLM313484), [42(1)](#DLM313486), and [42(2)](#DLM313486) of this Act shall be read as if, for the words “in accordance with section 40(3), first made open to inspection by the public in a list produced in accordance with section 40(1)” as they appear in each of those provisions, there were substituted in each case the word “made”.
 
-(6) Subject to section 164 of this Act, where, in respect of a decision to which this section applies (being a decision of the Authority), the period of 30 days prescribed by section 37(1)(b) of the Video Recordings Act 1987 within which an application may be made under section 36 of that Act to the Video Recordings Board of Review in respect of the video recording has not, at the date of the commencement of this section, expired, and no such application has been lodged before that date,—
+(6) Subject to section [164](#DLM314452) of this Act, where, in respect of a decision to which this section applies (being a decision of the Authority), the period of 30 days prescribed by section 37(1)(b) of the Video Recordings Act 1987 within which an application may be made under section 36 of that Act to the Video Recordings Board of Review in respect of the video recording has not, at the date of the commencement of this section, expired, and no such application has been lodged before that date,—
 
 - (a) There shall be no right to lodge an application under that section in respect of that video recording; but
-- (b) Any person who would have been entitled to lodge an application under that section in respect of that video recording may, within 30 working days after that date, apply under section 47 of this Act to have the video recording to which the decision relates reviewed by the Board, and the provisions of this Act shall apply accordingly with all necessary modifications.
+- (b) Any person who would have been entitled to lodge an application under that section in respect of that video recording may, within 30 working days after that date, apply under section [47](#DLM313496) of this Act to have the video recording to which the decision relates reviewed by the Board, and the provisions of this Act shall apply accordingly with all necessary modifications.
 
-(7) Notwithstanding that a decision to which this section applies is deemed to be a decision of the Classification Office, but subject to subsection (6) of this section, nothing in subsection (2) of this section shall be construed so as to entitle any person to make an application under section 47 of this Act in relation to the video recording to which the decision relates.
+(7) Notwithstanding that a decision to which this section applies is deemed to be a decision of the Classification Office, but subject to subsection [(6)](#DLM314448) of this section, nothing in subsection [(2)](#DLM314448) of this section shall be construed so as to entitle any person to make an application under section [47](#DLM313496) of this Act in relation to the video recording to which the decision relates.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (5) was amended, as from 22 February 2005, by section [37](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333736) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the words “in accordance with section 40(3), first made open to inspection by the public in a list produced in accordance with section 40(1)” for the words “recorded in any list produced in accordance with section 40 of this Act”.
+
+</details>
 
 <a id="DLM314450"></a>
 
@@ -2651,14 +3465,14 @@ In sections 161 to 166 of this Act, unless the context otherwise requires,—
 
 Where, before the commencement of this section, an application has been made under section 12 of the Video Recordings Act 1987 for the issue of a label in respect of any video recording and, at the commencement of this section, the labelling body under that Act has not issued a label under section 13 of that Act in respect of that video recording,—
 
-- (a) The application shall be determined under this Act as if it were an application made under section 9 of this Act; and
+- (a) The application shall be determined under this Act as if it were an application made under section [9](#DLM313429) of this Act; and
 - (b) The labelling body under the Video Recordings Act 1987 shall forthwith forward to the labelling body under this Act all material in its possession that relates to the application.
 
 <a id="DLM314451"></a>
 
 #### 163 Proceedings pending before Authority or Board of Review
 
-(1) Subject to section 164 of this Act, this section applies where, before the commencement of this section,—
+(1) Subject to section [164](#DLM314452) of this Act, this section applies where, before the commencement of this section,—
 
 - (a) A video recording has been submitted to the Authority under section 15 or section 19 or section 30 of the Video Recordings Act 1987; or
 - (b) An application has been made under section 36 of the Video Recordings Act 1987 for the review, by the Video Recordings Board of Review, of a video recording,—
@@ -2668,14 +3482,14 @@ and, at the commencement of this section, that submission or, as the case may be
 (2) Where this section applies, the following provisions shall apply:
 
 - (a) The Authority or, as the case requires, the Video Recordings Board of Review shall refer the matter to the Classification Office:
-- (b) The Classification Office shall deal with the matter as if the video recording had been submitted to the Classification Office under section 13 of this Act, and the provisions of this Act (including Parts IV and V) shall apply accordingly with all necessary modifications:
+- (b) The Classification Office shall deal with the matter as if the video recording had been submitted to the Classification Office under section [13](#DLM313436) of this Act, and the provisions of this Act (including Parts [4](#DLM313494) and [5](#DLM313816)) shall apply accordingly with all necessary modifications:
 - (c) The Authority or, as the case requires, the Video Recordings Board of Review shall forthwith forward to the Classification Office all material in its possession that relates to the matter.
 
 <a id="DLM314452"></a>
 
 #### 164 Question of indecency arising in court proceedings
 
-(1) Notwithstanding anything in sections 161 to 163 of this Act, this section applies in the following cases:
+(1) Notwithstanding anything in sections [161 to 163](#DLM314448) of this Act, this section applies in the following cases:
 
 - (a) Where, before the commencement of this section, a video recording has been referred to the Authority under section 20 or section 29(3) of the Video Recordings Act 1987, and, at the commencement of this section,—
   - (i) Those proceedings are pending before the Authority; or
@@ -2687,16 +3501,16 @@ and, at the commencement of this section, that submission or, as the case may be
 
 (2) Where this section applies, the following provisions shall apply:
 
-- (a) The provisions of the Video Recordings Act 1987 (including Parts III and IV) shall continue and be in force for the purposes of dealing with the matter, as if this Act had not been passed:
-- (b) Except where a classification has been given to the video recording under this Act, section 161 of this Act shall apply in respect of the decision of the Authority or, as the case may be, the Video Recordings Board of Review on the matter as if it were a decision to which that section applied.
+- (a) The provisions of the Video Recordings Act 1987 (including Parts 3 and [4](#DLM313494)) shall continue and be in force for the purposes of dealing with the matter, as if this Act had not been passed:
+- (b) Except where a classification has been given to the video recording under this Act, section [161](#DLM314448) of this Act shall apply in respect of the decision of the Authority or, as the case may be, the Video Recordings Board of Review on the matter as if it were a decision to which that section applied.
 
-(3) Nothing in subsection (2)(b) of this section shall apply in respect of a decision of the Authority in any case where that decision is superseded by a decision of the Video Recordings Board of Review in accordance with section 38(10) of the Video Recordings Act 1987.
+(3) Nothing in subsection [(2)(b)](#DLM314452) of this section shall apply in respect of a decision of the Authority in any case where that decision is superseded by a decision of the Video Recordings Board of Review in accordance with section 38(10) of the Video Recordings Act 1987.
 
 <a id="DLM314453"></a>
 
 #### 165 Proceedings before High Court or Court of Appeal
 
-For the avoidance of doubt, it is hereby declared that section 22 of the Acts Interpretation Act 1924 applies in respect of any proceedings under Part IV of the Video Recordings Act 1987 that are pending before the High Court or the Court of Appeal at the commencement of this section.
+For the avoidance of doubt, it is hereby declared that section 22 of the Acts Interpretation Act 1924 applies in respect of any proceedings under Part 4 of the Video Recordings Act 1987 that are pending before the High Court or the Court of Appeal at the commencement of this section.
 
 <a id="DLM314454"></a>
 
@@ -2704,7 +3518,7 @@ For the avoidance of doubt, it is hereby declared that section 22 of the Acts In
 
 (1) Every exemption granted under section 64 of the Video Recordings Act 1987 that is in force immediately before the date of the commencement of this section—
 
-- (a) Shall be deemed to be an exemption granted under section 44 of this Act on terms that correspond as near as may be to the terms of the exemption immediately before that date; and
+- (a) Shall be deemed to be an exemption granted under section [44](#DLM313491) of this Act on terms that correspond as near as may be to the terms of the exemption immediately before that date; and
 - (b) Shall expire on the date on which the exemption would have expired if this Act had not been passed.
 
 (2) Where,—
@@ -2712,7 +3526,7 @@ For the avoidance of doubt, it is hereby declared that section 22 of the Acts In
 - (a) Before the commencement of this section, an application has been made to the Minister for an exemption under section 64 of the Video Recordings Act 1987 in respect of any publication; and
 - (b) At the date of the commencement of this section, that application is still subsisting and has not been finally determined,—
 
-that application shall be deemed to have lapsed on that date, but without prejudice to the right of the applicant to make an application under section 44 of this Act in respect of that publication.
+that application shall be deemed to have lapsed on that date, but without prejudice to the right of the applicant to make an application under section [44](#DLM313491) of this Act in respect of that publication.
 
 ### Films Act 1983
 
@@ -2720,11 +3534,11 @@ that application shall be deemed to have lapsed on that date, but without prejud
 
 #### 167 Interpretation
 
-In sections 168 to 170 of this Act, unless the context otherwise requires,—
+In sections [168 to 170](#DLM314461) of this Act, unless the context otherwise requires,—
 
-“Chief Censor” means the Chief Censor of Films under the Films Act 1983:
+**Chief Censor** means the Chief Censor of Films under the Films Act 1983
 
-“Films Censorship Board of Review” means the Films Censorship Board of Review established by section 25 of the Films Act 1983.
+**Films Censorship Board of Review** means the Films Censorship Board of Review established by section 25 of the Films Act 1983.
 
 <a id="DLM314461"></a>
 
@@ -2732,25 +3546,31 @@ In sections 168 to 170 of this Act, unless the context otherwise requires,—
 
 (1) This section applies to every decision made under the Films Act 1983 by the Chief Censor or the Films Censorship Board of Review approving a film for exhibition or refusing to approve a film for exhibition, where that decision is subsisting immediately before the commencement of this section.
 
-(2) Subject to this section and to section 171 of this Act, every decision to which this section applies shall be deemed for the purposes of sections 41 and 42 of this Act to be a decision made under section 23 of this Act by the Classification Office on the date of the making of that decision under the Films Act 1983.
+(2) Subject to this section and to section [171](#DLM314466) of this Act, every decision to which this section applies shall be deemed for the purposes of sections [41](#DLM313484) and [42](#DLM313486) of this Act to be a decision made under section [23](#DLM313453) of this Act by the Classification Office on the date of the making of that decision under the Films Act 1983.
 
-(3) For the purposes of subsection (2) of this section, a decision to which this section applies shall,—
+(3) For the purposes of subsection [(2)](#DLM314461) of this section, a decision to which this section applies shall,—
 
 - (a) If the decision approves a film for exhibition, be deemed to be a decision according the film such classification as is determined in accordance with regulations made under this Act:
 - (b) If the decision refuses to approve a film for exhibition, be deemed to be a decision that the film is objectionable.
 
-(4) For the purposes of section 39 of this Act, every decision to which this section applies shall be deemed to have been entered in, and to form part of, the register.
+(4) For the purposes of section [39](#DLM313482) of this Act, every decision to which this section applies shall be deemed to have been entered in, and to form part of, the register.
 
-(5) For the purposes of the application of sections 41 and 42 of this Act to any decision to which this section applies, sections 41(2), 42(1), and 42(2) of this Act shall be read as if, for the words “recorded in any list produced in accordance with section 40 of this Act” as they appear in each of those provisions, there were substituted in each case the word “made”.
+(5) For the purposes of the application of sections [41](#DLM313484) and [42](#DLM313486) of this Act to any decision to which this section applies, sections [41(2)](#DLM313484), [42(1)](#DLM313486), and [42(2)](#DLM313486) of this Act shall be read as if, for the words “in accordance with section 40(3), first made open to inspection by the public in a list produced in accordance with section 40(1)” as they appear in each of those provisions, there were substituted in each case the word “made”.
 
 (6) Where, in respect of a decision to which this section applies (being a decision of the Chief Censor), the period of 30 days prescribed by section 31(1)(a) of the Films Act 1983 within which an application may be made under section 30 of that Act to the Films Censorship Board of Review in respect of the film has not, at the date of the commencement of this section, expired, and no such application has been lodged before that date,—
 
 - (a) There shall be no right to lodge an application under that section in respect of that film; but
-- (b) Any person who would have been entitled to lodge an application under that section in respect of that film may, within 30 working days after that date, apply under section 47 of this Act to have the film to which the decision relates reviewed by the Board, and the provisions of this Act shall apply accordingly with all necessary modifications.
+- (b) Any person who would have been entitled to lodge an application under that section in respect of that film may, within 30 working days after that date, apply under section [47](#DLM313496) of this Act to have the film to which the decision relates reviewed by the Board, and the provisions of this Act shall apply accordingly with all necessary modifications.
 
-(7) Notwithstanding that a decision to which this section applies is deemed to be a decision of the Classification Office, but subject to subsection (6) of this section, nothing in subsection (2) of this section shall be construed so as to entitle any person to make an application under section 47 of this Act in relation to the film to which the decision relates.
+(7) Notwithstanding that a decision to which this section applies is deemed to be a decision of the Classification Office, but subject to subsection [(6)](#DLM314461) of this section, nothing in subsection [(2)](#DLM314461) of this section shall be construed so as to entitle any person to make an application under section [47](#DLM313496) of this Act in relation to the film to which the decision relates.
 
 (8) Nothing in this section applies in respect of a decision of the Chief Censor under section 17 of the Films Act 1983.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (5) was amended, as from 22 February 2005, by section [38](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333737) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the words “in accordance with section 40(3), first made open to inspection by the public in a list produced in accordance with section 40(1)” for the words “recorded in any list produced in accordance with section 40 of this Act”.
+
+</details>
 
 <a id="DLM314463"></a>
 
@@ -2766,16 +3586,16 @@ and, at the commencement of this section, that application is pending before the
 (2) Where this section applies, the following provisions shall apply:
 
 - (a) The Chief Censor or, as the case requires, the Films Censorship Board of Review shall refer the matter to the Classification Office:
-- (b) The Classification Office shall deal with the matter as if the film had been submitted to the Classification Office under section 13 of this Act, and the provisions of this Act (including Parts IV and V) shall apply accordingly with all necessary modifications:
+- (b) The Classification Office shall deal with the matter as if the film had been submitted to the Classification Office under section [13](#DLM313436) of this Act, and the provisions of this Act (including Parts [4](#DLM313494) and [5](#DLM313816)) shall apply accordingly with all necessary modifications:
 - (c) The Chief Censor or, as the case requires, the Films Censorship Board of Review shall forthwith forward to the Classification Office all material in its possession that relates to the matter.
 
 <a id="DLM314464"></a>
 
 #### 170 Proceedings before High Court or Court of Appeal
 
-For the avoidance of doubt, it is hereby declared that section 22 of the Acts Interpretation Act 1924 applies in respect of any proceedings under Part III of the Films Act 1983 that are pending before the High Court or the Court of Appeal at the commencement of this section.
+For the avoidance of doubt, it is hereby declared that section 22 of the Acts Interpretation Act 1924 applies in respect of any proceedings under Part 3 of the Films Act 1983 that are pending before the High Court or the Court of Appeal at the commencement of this section.
 
-### Dual Censorship Decisions
+### Dual censorship decisions
 
 <a id="DLM314466"></a>
 
@@ -2792,37 +3612,37 @@ For the avoidance of doubt, it is hereby declared that section 22 of the Acts In
 - (b) By virtue of those decisions under those enactments, the film would receive the same classification or different classifications; and
 - (c) The decisions under those enactments were made on different dates,—
 
-then, notwithstanding anything to the contrary in this Part of this Act, for the purposes of section 42 of this Act, the film shall be deemed in accordance with this Part of this Act to have been classified by the Classification Office on the earlier of those dates, and the later date shall be disregarded for that purpose.
+then, notwithstanding anything to the contrary in this Part of this Act, for the purposes of section [42](#DLM313486) of this Act, the film shall be deemed in accordance with this Part of this Act to have been classified by the Classification Office on the earlier of those dates, and the later date shall be disregarded for that purpose.
 
 (3) Where this section applies, and, by virtue of those decisions under those enactments, the film would receive different classifications, the following provisions shall apply:
 
 - (a) If either decision would result in the film being deemed in accordance with this Part of this Act to have been classified by the Classification Office as objectionable, then,—
-  - (i) Notwithstanding anything in this Part of this Act, the film shall be deemed (in accordance with the relevant provision of this Part of this Act) to have been so classified, and, subject to subparagraph (ii) of this paragraph, the decision that would result in that film receiving a different classification (in this paragraph referred to as the other decision) shall be disregarded for the purposes of this Part of this Act; but
+  - (i) Notwithstanding anything in this Part of this Act, the film shall be deemed (in accordance with the relevant provision of this Part of this Act) to have been so classified, and, subject to subparagraph [(ii)](#DLM314466) of this paragraph, the decision that would result in that film receiving a different classification (in this paragraph referred to as the other decision) shall be disregarded for the purposes of this Part of this Act; but
   - (ii) Notwithstanding anything in this Act or in any other enactment, no person who, at any time before the classification of that film (as so deemed) is reconsidered in accordance with the provisions of this Act, does anything in relation to that film for any purpose related to the public exhibition of that film (in any case where the other decision is a decision under the Films Act 1983) or for any purpose related to the public supply of that film (in any case where the other decision is a decision under the Video Recordings Act 1987) commits an offence against this Act or any other enactment if what that person does is in accordance with the classification that the film would have been deemed to have had in accordance with this Part of this Act (in this subparagraph referred to as the alternative classification) if the other decision had been the only decision determining the classification of that film in accordance with this Part of this Act, and that person otherwise complies with the requirements of this Act as they relate to the alternative classification:
 - (b) If both decisions would result in the film being deemed in accordance with this Part of this Act to have been classified by the Classification Office as a restricted publication, then,—
-  - (i) Notwithstanding anything in this Part of this Act, the film shall be deemed (in accordance with the relevant provision of this Part of this Act) to have been so classified, and to have the more restrictive of the 2 classifications, and, subject to subparagraph (ii) of this paragraph, the decision that would result in that film receiving a less restrictive classification (in this paragraph referred to as the other decision) shall be disregarded for the purposes of this Part of this Act; but
+  - (i) Notwithstanding anything in this Part of this Act, the film shall be deemed (in accordance with the relevant provision of this Part of this Act) to have been so classified, and to have the more restrictive of the 2 classifications, and, subject to subparagraph [(ii)](#DLM314466) of this paragraph, the decision that would result in that film receiving a less restrictive classification (in this paragraph referred to as the other decision) shall be disregarded for the purposes of this Part of this Act; but
   - (ii) Notwithstanding anything in this Act or in any other enactment, no person who, at any time before the classification of that film (as so deemed) is reconsidered in accordance with the provisions of this Act, does anything in relation to that film for any purpose related to the public exhibition of that film (in any case where the other decision is a decision under the Films Act 1983) or for any purpose related to the public supply of that film (in any case where the other decision is a decision under the Video Recordings Act 1987) commits an offence against this Act or any other enactment if what that person does is in accordance with the classification that the film would have been deemed to have had in accordance with this Part of this Act (in this subparagraph referred to as the alternative classification) if the other decision had been the only decision determining the classification of that film in accordance with this Part of this Act, and that person otherwise complies with the requirements of this Act as they relate to the alternative classification:
 - (c) If one decision would result in the film being deemed in accordance with this Part of this Act to have been classified by the Classification Office as a restricted publication, and the other decision would result in the film being deemed to have been classified as unrestricted, then,—
-  - (i) Notwithstanding anything in this Part of this Act, the film shall be deemed (in accordance with the relevant provision of this Part of this Act) to have been classified as a restricted publication, and, subject to subparagraph (ii) of this paragraph, the decision that would result in that film receiving a different classification (in this paragraph referred to as the other decision) shall be disregarded for the purposes of this Part of this Act; but
+  - (i) Notwithstanding anything in this Part of this Act, the film shall be deemed (in accordance with the relevant provision of this Part of this Act) to have been classified as a restricted publication, and, subject to subparagraph [(ii)](#DLM314466) of this paragraph, the decision that would result in that film receiving a different classification (in this paragraph referred to as the other decision) shall be disregarded for the purposes of this Part of this Act; but
   - (ii) Notwithstanding anything in this Act or in any other enactment, no person who, at any time before the classification of that film (as so deemed) is reconsidered in accordance with the provisions of this Act, does anything in relation to that film for any purpose related to the public exhibition of that film (in any case where the other decision is a decision under the Films Act 1983) or for any purpose related to the public supply of that film (in any case where the other decision is a decision under the Video Recordings Act 1987) commits an offence against this Act or any other enactment if what that person does is in accordance with the classification that the film would have been deemed to have had in accordance with this Part of this Act (in this subparagraph referred to as the alternative classification) if the other decision had been the only decision determining the classification of that film in accordance with this Part of this Act, and that person otherwise complies with the requirements of this Act as they relate to the alternative classification:
-- (d) Notwithstanding anything in this Part of this Act, for as long as the decision classifying that film is deemed in accordance with this Part of this Act to be a decision of the Classification Office, nothing in section 41 of this Act shall apply in respect of that decision (as so deemed).
+- (d) Notwithstanding anything in this Part of this Act, for as long as the decision classifying that film is deemed in accordance with this Part of this Act to be a decision of the Classification Office, nothing in section [41](#DLM313484) of this Act shall apply in respect of that decision (as so deemed).
 
-### Miscellaneous Provisions
+### Miscellaneous provisions
 
 <a id="DLM314468"></a>
 
 #### 172 Vacation of office of existing office-holders
 
-Subject to section 173 of this Act, for the avoidance of doubt, it is hereby declared that no person who, immediately before the commencement of this section, is holding any office by virtue of any appointment made under, or pursuant to, or for the purposes of, the Indecent Publications Act 1963 or the Films Act 1983 or the Video Recordings Act 1987 shall, by virtue of the operation of any provision of the Acts Interpretation Act 1924 or any other enactment or rule of law, be taken to hold any office under this Act as a member or employee of the Classification Office or as a member of the Board.
+Subject to section [173](#DLM314469) of this Act, for the avoidance of doubt, it is hereby declared that no person who, immediately before the commencement of this section, is holding any office by virtue of any appointment made under, or pursuant to, or for the purposes of, the Indecent Publications Act 1963 or the Films Act 1983 or the Video Recordings Act 1987 shall, by virtue of the operation of any provision of the Acts Interpretation Act 1924 or any other enactment or rule of law, be taken to hold any office under this Act as a member or employee of the Classification Office or as a member of the Board.
 
 <a id="DLM314469"></a>
 
 #### 173 Existing Inspectors deemed to be Inspectors
 
-Notwithstanding section 103 of this Act, every person who, immediately before the commencement of this section, held appointment as an Inspector of Cinemas under section 67 of the Films Act 1983 or as an Inspector of Video Recording Outlets under section 66 of the Video Recordings Act 1987 shall, on the commencement of this section, be deemed to have been appointed,—
+Notwithstanding section [103](#DLM313889) of this Act, every person who, immediately before the commencement of this section, held appointment as an Inspector of Cinemas under section 67 of the Films Act 1983 or as an Inspector of Video Recording Outlets under section 66 of the Video Recordings Act 1987 shall, on the commencement of this section, be deemed to have been appointed,—
 
-- (a) Where, immediately before the commencement of this section, that person was an employee of the Department of Internal Affairs, as an Inspector of Publications under section 103(1) of this Act:
-- (b) In any other case, as an Inspector of Publications under section 103(2) of this Act.
+- (a) Where, immediately before the commencement of this section, that person was an employee of the Department of Internal Affairs, as an Inspector of Publications under section [103(1)](#DLM313889) of this Act:
+- (b) In any other case, as an Inspector of Publications under section [103(2)](#DLM313889) of this Act.
 
 <a id="DLM314470"></a>
 
@@ -2833,9 +3653,9 @@ Where—
 - (a) Any employee of the Department of Internal Affairs ceases to be employed by that department; and
 - (b) On or before the date on which that employment so ceases, that employee receives an offer of employment in the Classification Office, being an offer of employment on terms and conditions that, taken as a whole, are substantially similar to, or better than, the terms and conditions of employment applying to that person immediately before that date,—
 
-then, notwithstanding the terms of that employee’s contract of service with the Department of Internal Affairs, that employee shall not be entitled to receive any payment or other benefit from that department by reason only of that person so ceasing to be an employee of that department, whether or not that person accepts that offer of employment in the Classification Office.
+then, notwithstanding the terms of that employee's contract of service with the Department of Internal Affairs, that employee shall not be entitled to receive any payment or other benefit from that department by reason only of that person so ceasing to be an employee of that department, whether or not that person accepts that offer of employment in the Classification Office.
 
-1993, No. 23, s. 13(1)
+[1993 No 23](23-health-reforms-transitional-provisions-act-1993.md#DLM294914) s [13(1)](23-health-reforms-transitional-provisions-act-1993.md#DLM295135)
 
 <a id="DLM314471"></a>
 
@@ -2849,183 +3669,221 @@ Where, at the commencement of this section, any decision made under the Cinemato
 
 #### 176 Regulations relating to transitional matters
 
-Without limiting section 149 of this Act, regulations may be made under that section prescribing transitional and savings provisions relating to the coming into force of this Act, which may be in addition to or in place of any of the provisions of this Part of this Act; and, without limiting the generality of the foregoing, any such regulations may—
+<details><summary>Amendment history</summary>
 
-- (a) Prescribe, in relation to—
-  - (i) Ratings and classifications under the Video Recordings Act 1987; and
-  - (ii) Classifications under the Films Act 1983,—
+- Paragraphs (a), (b) and (d) of the original section 176 were repealed, as from 28 July 1997, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44). *See* section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) [Films, Videos, and Publications Classification Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/44-films-videos-and-publications-classification-amendment-act-1997.md) (1997 No 44) as to the savings provisions in relation to regulations.
+- Section 176 was substituted, as from 24 March 1999, by section [4](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20882) Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13). *See* section [7](../1999/13-films-videos-and-publications-classification-amendment-act-1999.md#DLM20885) of that Act as to the savings provisions in relation to regulations.
+- Section 176 was repealed, as from 1 April 1999, pursuant to section [177(a)](#DLM314477) of this Act.
 
-  their equivalent ratings and classifications under this Act:
+</details>
 
-- (b) Provide for the assigning of a rating or a classification to a film in any case where, because decisions have been made in respect of that film under both the Films Act 1983 and the Video Recordings Act 1987, it is not otherwise possible to assign one equivalent rating or classification to that film:
-- (c) Provide, in relation to any film in respect of which a decision has been made under the Films Act 1983 or the Video Recordings Act 1987 or both, that for a specified transitional period or until the sooner issue of a label under this Act in respect of the film,—
-  - (i) Compliance with all or any of the requirements of the Films Act 1983 with respect to the exhibition of a film shall be deemed to be compliance with all or any of the requirements of this Act with respect to the public exhibition of that film:
-  - (ii) Compliance with all or any of the requirements of the Video Recordings Act 1987 with respect to the labelling of a video recording shall be deemed to be compliance with all or any of the requirements of this Act with respect to the public supply of that film:
-- (d) Prescribe transitional and savings provisions relating to film posters in respect of which a decision made under the Films Act 1983 before the date of the commencement of section 150 of this Act is subsisting at that date.
+*\[Repealed\]*
 
 <a id="DLM314477"></a>
 
 #### 177 Expiry of section 176
 
-Section 176 of this Act shall expire with the close of the 31st day of March 1999, and on the 1st day of April 1999—
+Section [176](#DLM314473) of this Act shall expire with the close of the 31st day of March 1999, and on the 1st day of April 1999—
 
-- (a) Section 176 of this Act shall be deemed to have been repealed; and
-- (b) Any regulations made under section 149 of this Act pursuant to any power conferred by section 176 of this Act shall be deemed to have been revoked.
+- (a) Section [176](#DLM314473) of this Act shall be deemed to have been repealed; and
+- (b) Any regulations made under section [149](#DLM314419) of this Act pursuant to any power conferred by section [176](#DLM314473) of this Act shall be deemed to have been revoked.
 
-**SCHEDULES**
+<a id="DLM314478"></a>
 
-<a id="LMS1208087"></a>
+## Schedule 1 Provisions applying in respect of Classification Office
 
-## FIRST SCHEDULE Provisions Applying in Respect of Classification Office
-
-Section 90
+Section [90](#DLM313872)
 
 <a id="DLM314479"></a>
 
 #### 1 Employment of experts
 
-(1) The Chief Censor may, as and when the need arises, appoint any person who, in the opinion of the Chief Censor, possesses expert knowledge or is otherwise able to assist in connection with the exercise by the Classification Office of the functions of the Classification Office to make such inquiries or to conduct such research or to make such reports or to render such other services as may be necessary for the efficient performance by the Classification Office of the Classification Office’s functions.
+<details><summary>Amendment history</summary>
 
-(2) The Classification Office shall pay persons appointed by the Chief Censor under this clause, for services rendered by them, fees or commission or both at such rates as the Chief Censor thinks fit, and may separately reimburse them for expenses reasonably incurred in rendering services for the Classification Office.
+- Clause 1 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM314481"></a>
 
 #### 2 Staff
 
-(1) Subject to the provisions of this clause, the Chief Censor may appoint such employees as may be necessary for the efficient carrying out of the Classification Office’s functions, powers, and duties under this Act (including the functions of the Information Unit).
+(1) Subject to the provisions of this clause, the Chief Censor may appoint such employees as may be necessary for the efficient carrying out of the Classification Office's functions, powers, and duties under this Act (including the functions of the Information Unit).
 
-(2) Subject to section 80(4) of this Act, the Chief Censor, in making an appointment under this clause, shall give preference to the person who is best suited to the position.
+(2) This clause is subject to sections [116](../2004/115-crown-entities-act-2004.md#DLM330366) and [118](../2004/115-crown-entities-act-2004.md#DLM330368) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(3) Subject to subclause (4) of this clause and to section 81 of this Act, employees appointed under this clause shall be employed on such terms and conditions of employment as the Chief Censor from time to time determines.
+(3) *\[Repealed\]*
 
-(4) The Chief Censor shall—
+(4) *\[Repealed\]*
 
-- (a) Before entering into a collective employment contract in relation to all or any of the employees of the Classification Office appointed under this clause, consult with the State Services Commissioner with respect to the terms and conditions of employment to be included in the collective employment contract; and
-- (b) From time to time consult with the State Services Commissioner in relation to the terms and conditions of employment of those employees appointed under this clause who are not covered by a collective employment contract.
+<details><summary>Amendment history</summary>
+
+- Subclause (2) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subclause (3) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subclause (4) was substituted, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+- Subclause (4) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM314486"></a>
 
 #### 3 Complaints officers
 
-For the purposes of section 16 of this Act, the Chief Censor shall, from time to time, designate as complaints officers one or more of the persons appointed pursuant to clause 2 of this Schedule.
+For the purposes of section [16](#DLM313442) of this Act, the Chief Censor shall, from time to time, designate as complaints officers one or more of the persons appointed pursuant to clause [2](#DLM314481) of this Schedule.
 
 <a id="DLM314487"></a>
 
 #### 4 Salaries and allowances
 
-(1) There shall be paid to the Chief Censor and the Deputy Chief Censor—
+<details><summary>Amendment history</summary>
 
-- (a) A salary at such rate as the Higher Salaries Commission from time to time determines; and
-- (b) Such allowances as are from time to time determined by the Higher Salaries Commission.
+- Clause 4 was amended, as from 1 April 2003, by section [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words “Remuneration Authority” for the words “Higher Salaries Commission” in every place where they appear.
+- Clause 4 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) Subject to the Higher Salaries Commission Act 1977, any determination made under subclause (1) of this clause may be made so as to come into force on a date to be specified for that purpose in the determination, being the date of the making of the determination, or any other date, whether before or after the date of the making of the determination.
+</details>
 
-(3) Every determination made under subclause (1) of this clause in respect of which no date is specified as provided in subclause (2) of this clause shall come into force on the date of the making of the determination.
-
-(4) There shall also be paid to the Chief Censor and the Deputy Chief Censor, in respect of time spent in travelling in the exercise or the Chief Censor’s or, as the case may be, the Deputy Chief Censor’s functions, travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the Chief Censor and the Deputy Chief Censor were members of a statutory Board and the travelling were in the service of the statutory Board.
+*\[Repealed\]*
 
 <a id="DLM314490"></a>
 
 #### 5 Superannuation or retiring allowances
 
-(1) For the purpose of providing superannuation or retiring allowances for the Chief Censor, the Deputy Chief Censor, and for any of the employees of the Classification Office, the Classification Office may, out of the funds of the Classification Office, make payments to or subsidise any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
+(1) For the purpose of providing superannuation or retiring allowances for the Chief Censor or the Deputy Chief Censor, the Classification Office may, out of the funds of the Classification Office, make payments to or subsidise any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
 
-(2) Notwithstanding anything in this Act, any person who, immediately before being appointed as the Chief Censor or the Deputy Chief Censor or, as the case may be, becoming an employee of the Classification Office, is a contributor to the Government Superannuation Fund under Part II or Part IIA of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the Government Superannuation Fund Act 1956, employed in the Government service so long as that person continues to hold office as the Chief Censor or the Deputy Chief Censor or, as the case may be, to be an employee of the Classification Office; and that Act shall apply to that person in all respects as if that person’s service as the Chief Censor or the Deputy Chief Censor or, as the case may be, as such an employee were Government service.
+(2) Notwithstanding anything in this Act, any person who, immediately before being appointed as the Chief Censor or the Deputy Chief Censor or, as the case may be, becoming an employee of the Classification Office, is a contributor to the Government Superannuation Fund under Part [2](../1956/47-superannuation-act-1956.md#DLM446395) or Part [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) shall be deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to hold office as the Chief Censor or the Deputy Chief Censor or, as the case may be, to be an employee of the Classification Office; and that Act shall apply to that person in all respects as if that person's service as the Chief Censor or the Deputy Chief Censor or, as the case may be, as such an employee were Government service.
 
-(3) Subject to the Government Superannuation Fund Act 1956, nothing in subclause (2) of this clause entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+(3) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause [(2)](#DLM314490) of this clause entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
-(4) For the purpose of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2) of this clause, to a person who holds office as the Chief Censor or the Deputy Chief Censor or, as the case may be, is in the service of the Classification Office as an employee and (in any such case) is a contributor to the Government Superannuation Fund, the term “controlling authority”, in relation to any such person, means the Classification Office.
+(4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause [(2)](#DLM314490) of this clause, to a person who holds office as the Chief Censor or the Deputy Chief Censor or, as the case may be, is in the service of the Classification Office as an employee and (in any such case) is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person, means the Classification Office.
+
+<details><summary>Amendment history</summary>
+
+- Subclause (1) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM314493"></a>
 
 #### 6 Application of certain Acts
 
-No person shall be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of that person’s appointment as the Chief Censor, or the Deputy Chief Censor, or a person appointed under clause 1 or clause 2 of this Schedule.
+<details><summary>Amendment history</summary>
+
+- Clauses 6 to 15 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM314495"></a>
 
 #### 7 Personnel policy
 
-(1) The Classification Office shall operate a personnel policy that complies with the principle of being a good employer.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of this clause, a “good employer” is an employer that operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+- Clauses 6 to 15 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-- (a) Good and safe working conditions; and
-- (b) An equal employment opportunities programme; and
-- (c) The impartial selection of suitably qualified persons for appointment; and
-- (d) Recognition of—
-  - (i) The aims and aspirations of Maori; and
-  - (ii) The employment requirements of Maori; and
-  - (iii) The need for greater involvement of Maori as employees of the employer operating the employment policy; and
-- (e) Opportunities for the enhancement of the abilities of individual employees; and
-- (f) Recognition of the aims and aspirations, and the cultural differences, of ethnic or minority groups; and
-- (g) Recognition of the employment requirements of women; and
-- (h) Recognition of the employment requirements of persons with disabilities.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM314497"></a>
 
 #### 8 Equal employment opportunities programme
 
-(1) The Classification Office—
+<details><summary>Amendment history</summary>
 
-- (a) Shall develop and publish in each year an equal employment opportunities programme:
-- (b) Shall ensure in each year that the equal employment opportunities programme for that year is complied with.
+- Clauses 6 to 15 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) For the purposes of this clause and clause 7 of this Schedule, an equal employment opportunities programme means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
+</details>
 
-(3) The Classification Office shall include in every annual report of the Classification Office a statement of the extent to which the Classification Office’s equal employment opportunities programme for the year to which the report relates was complied with.
+*\[Repealed\]*
 
 <a id="DLM314499"></a>
 
 #### 9 Services for Classification Office
 
-The Crown, acting through any Department, may from time to time, at the request of the Classification Office, execute any work or enter into any arrangements for the execution or provision by the Department for the Classification Office of any work or service, or for the supply to the Classification Office of any goods, stores, or equipment, on and subject to such terms and conditions as may be agreed.
+<details><summary>Amendment history</summary>
+
+- Clauses 6 to 15 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM314601"></a>
 
 #### 10 Funds of Classification Office
 
-The funds of the Classification Office shall consist of—
+<details><summary>Amendment history</summary>
 
-- (a) Any money appropriated by Parliament for the purposes of the Classification Office and paid to the Classification Office for the purposes of the Classification Office:
-- (b) All other money lawfully received by the Classification Office for the purposes of the Classification Office:
-- (c) All accumulations of income derived from any such money.
+- Clauses 6 to 15 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM314603"></a>
 
-#### 11 Bank accounts
+#### 11 Bank Accounts
 
-(1) The Classification Office shall open at any bank or banks such accounts as are necessary for the exercise of the Classification Office’s functions and powers.
+<details><summary>Amendment history</summary>
 
-(2) All money received by the Chief Censor, or the Deputy Chief Censor, or by any employee of the Classification Office, shall, as soon as practicable after it has been received, be paid into such bank accounts of the Classification Office as the Chief Censor from time to time determines.
+- Clauses 6 to 15 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) The withdrawal or payment of money from any such account shall be authorised in such manner as the Chief Censor thinks fit.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM314605"></a>
 
 #### 12 Investment of money
 
-Any money that belongs to the Classification Office and that is not immediately required for expenditure by the Classification Office may be invested pursuant to section 25 of the Public Finance Act 1989.
+<details><summary>Amendment history</summary>
+
+- Clauses 6 to 15 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM314607"></a>
 
 #### 13 Classification Office not to borrow without consent of Minister of Finance
 
-Notwithstanding anything in section 76(2) or section 78 of this Act, the Classification Office shall not borrow or contract to borrow any money, or renew any loan made to the Classification Office, without the prior written consent of the Minister of Finance.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1208086"></a>
+- Clauses 6 to 15 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-#### 14 Audit Office to be auditor of Classification Office
+</details>
 
-(1) The Audit Office shall audit the annual financial statements of the Classification Office, and for that purpose the Audit Office shall have and may exercise all the powers that the Audit Office has under the Public Finance Act 1977 in respect of public money and public stores, and the audit of local authorities’ accounts.
+*\[Repealed\]*
 
-(2) The Classification Office shall pay to the Audit Office for carrying out its duties and functions under this clause fees at such rates as may be prescribed from time to time by the Minister of Finance.
+<a id="DLM314609"></a>
+
+#### 14 Auditor-General to be auditor of Classification Office
+
+<details><summary>Amendment history</summary>
+
+- Clause 14 was substituted, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
+- Clauses 6 to 15 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM314612"></a>
 
 #### 15 Seal
 
-The Classification Office’s seal of office shall be judicially noticed in all courts and for all purposes.
+<details><summary>Amendment history</summary>
+
+- Clauses 6 to 15 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM314614"></a>
 
@@ -3033,70 +3891,56 @@ The Classification Office’s seal of office shall be judicially noticed in all 
 
 The income of the Classification Office shall be exempt from income tax.
 
-<a id="LMS1208089"></a>
+<a id="DLM314615"></a>
 
-## SECOND SCHEDULE Enactments Amended
+## Schedule 2 Enactments amended
 
-Section 150(1)
+Section [150(1)](#DLM314425)
 
 | Enactment | Amendment |
 | --- | --- |
-| 1961, No. 43—The Crimes Act 1961 (R.S. Vol. 1, p. 635) | By repealing subsections (6) and (7) of section 124, and substituting the following subsection:<br>(“(6) Nothing in this section shall apply to any publication within the meaning of the Films, Videos, and Publications Classification Act 1993, whether the publication is objectionable within the meaning of that Act or not". |
-| 1966, No. 19—The Customs Act 1966 (R.S. Vol. 2, p.57) | By omitting from the First Schedule the item relating to indecent documents within the meaning of the Indecent Publications Act 1963 and the item relating to video recordings within the meaning of the Video Recordings Act 1987, and substituting the following item:<br>“All publications within the meaning of the Films, Videos, and Publications Classification Act 1993 that are objectionable within the meaning of that Act in the hands of all persons and for all purposes; and all other indecent or obscene articles.” |
-| 1975, No. 9—The Ombudsmen Act 1975 (R.S. Vol. 21, p. 657) | By inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:<br>“The Office of Film and Literature Classification.” |
-| 1977, No. 110—The Higher Salaries Commission Act 1977 (R.S. Vol. 19, p. 623) | By inserting in the Fourth Schedule (as substituted by section 14 of the Higher Salaries Commission Amendment Act 1988), after the item relating to the Privacy Commissioner, the following item:<br>“The Chief Censor of Film and Literature and the Deputy Chief Censor of Film and Literature.” |
-| 1981, No. 113—The Summary Offences Act 1981 (R.S. Vol. 28, p. 887) | By adding to section 4, as subsection (5), the following subsection:<br>(“(5) Nothing in this section shall apply with respect to any publication within the meaning of the Films, Videos, and Publications Classification Act 1993, whether the publication is objectionable within the meaning of that Act or not.” |
-| 1989, No. 25—The Broadcasting Act 1989 | By repealing subsection (2) of section 4, and substituting the following subsection:<br>(“(2) Where, in respect of any film within the meaning of the Films, Videos, and Publications Classification Act 1993,—<br>- (“(a) There is in force under that Act a decision classifying that film as objectionable; or<br>- (“(b) There is in force under that Act a decision classifying that film as if certain excisions had been made,—<br>no broadcaster,—<br>- (“(c) In the case of a film to which paragraph (a) of this subsection applies, shall broadcast that film or any part of that film; or<br>- (“(d) In the case of a film to which paragraph (b) of this subsection applies, shall broadcast the film, or any part of the film, if the film or, as the case may be, that part includes any part of the film required to be excised,—<br>except with the consent of the Chief Censor of Film and Literature and subject to any conditions subject to which the Chief Censor has given the consent.” |
-| 1989, No. 44—The Public Finance Act 1989 | By inserting in the Fourth, Fifth, and Seventh Schedules (as added by section 41 of the Public Finance Amendment Act 1992), in each case in its appropriate alphabetical order, the following item:<br>“The Office of Film and Literature Classification”. |
+| 1961, No 43-The [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (RS Vol 1, p 635) | By repealing subsections [(6)](../1961/43-crimes-act-1961.md#DLM329038) and [(7)](../1961/43-crimes-act-1961.md#DLM329038) of section 124, and substituting the following subsection:<br>(6) Nothing in this section shall apply to any publication within the meaning of the Films, Videos, and Publications Classification Act 1993, whether the publication is objectionable within the meaning of that Act or not. |
+|  |  |
+| 1975, No 9-The [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (RS Vol 21, p 657) |  |
+| 1977, No 110-The [Higher Salaries Commission Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636) (RS Vol 19, p 623) |  |
+| 1981, No 113-The [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347) (RS Vol 28, p 887) | By adding to section [4](../1981/113-summary-offences-act-1981.md#DLM53500), as subsection [(5)](../1981/113-summary-offences-act-1981.md#DLM53500), the following subsection:<br>(5) Nothing in this section shall apply with respect to any publication within the meaning of the Films, Videos, and Publications Classification Act 1993, whether the publication is objectionable within the meaning of that Act or not. |
+| 1989, No 25-The [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) | By repealing subsection [(2)](../1989/25-broadcasting-act-1989.md#DLM157413) of section 4, and substituting the following subsection:<br>(2) Where, in respect of any film within the meaning of the Films, Videos, and Publications Classification Act 1993,—<br>- (a) There is in force under that Act a decision classifying that film as objectionable; or<br>- (b) There is in force under that Act a decision classifying that film as if certain excisions had been made,—<br>no broadcaster,—<br>- (c) In the case of a film to which paragraph (a) of this subsection applies, shall broadcast that film or any part of that film; or<br>- (d) In the case of a film to which paragraph (b) of this subsection applies, shall broadcast the film, or any part of that film, if the film or, as the case may be, that part includes any part of the film required to be excised,—<br>except with the consent of the Chief Censor of Film and Literature and subject to any conditions subject to which the Chief Censor has given the consent. |
+| 1989, No 44-The [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) |  |
 
-<a id="LMS1208090"></a>
+<details><summary>Amendment history</summary>
 
-## THIRD SCHEDULE Enactments Repealed
+- Schedule 2 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the item relating to the Ombudsmen Act 1975.
+- Schedule 2 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the item relating to the Higher Salaries Commission Act 1977.
+- Schedule 2 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the item relating to the Public Finance Act 1989.
+- Schedule 2 was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by omitting the item relating to the Customs Act 1966.
 
-Section 150(2)
+</details>
 
-1963, No. 22—The Indecent Publications Act 1963. (R.S. Vol. 16, p. 179.)
+<a id="DLM314621"></a>
 
-1972, No. 136—The Indecent Publications Amendment Act 1972. (R.S. Vol. 16, p. 203.)
+## Schedule 3 Enactments repealed
 
-1977, No. 79—The Indecent Publications Amendment Act 1977. (R.S. Vol. 16, p. 204.)
+Section [150(2)](#DLM314425)
 
-1982, No. 136—The Indecent Publications Amendment Act 1982. (R.S. Vol. 16, p. 205.)
-
-1983, No. 136—The Indecent Publications Amendment Act 1983. (R.S. Vol. 16, p. 205.)
-
-1983, No. 130—The Films Act 1983.
-
-1985, No. 175—The Films Amendment Act 1985.
-
-1986, No. 48—The Taxation Acts Repeal Act 1986: So much of the First Schedule as relates to the Films Act 1983.
-
-1986, No. 90—The Indecent Publications Amendment Act 1986.
-
-1987, No. 85—The Video Recordings Act 1987.
-
-1987, No. 140—The Films Amendment Act 1987.
-
-1989, No. 142—The Acts and Regulations Publication Act 1989: Section 25, and the heading above that section.
-
-1990, No. 58—The Films Amendment Act 1990.
-
-1990, No. 59—The Video Recordings Amendment Act 1990.
-
-1990, No. 108—The Smoke-free Environments Act 1990: Section 65.
-
-1991, No. 60—The Judicature Amendment Act 1991: So much of the Schedule as relates to the Films Act 1983, and so much of the Schedule as relates to the Video Recordings Act 1987.
-
-1992, No. 13—The Accident Rehabilitation and Compensation Insurance Act 1992: Section 171.
-
-1992, No. 19—The Museum of New Zealand Te Papa Tongarewa Act 1992: So much of the Third Schedule as relates to the Films Act 1983.
-
-1992, No. 47—The Crown Research Institutes Act 1992: So much of the First Schedule as relates to the Films Act 1983.
-
-1993, No. 28—The Privacy Act 1993: So much of the Sixth Schedule as relates to the Films Act 1983.
-
-1993, No. 48—The Foreign Affairs Amendment Act 1993: So much of the First Schedule as relates to the Films Act 1983.
-
-1993, No. 82—The Human Rights Act 1993: So much of the Second Schedule as relates to the Films Act 1983.
-
-This Act is administered in the Department of Justice.
+- 1963, No 22-The Indecent Publications Act 1963 (RS Vol 16, p 179).
+- 1972, No 136-The Indecent Publications Amendment Act 1972 (RS Vol 16, p 203).
+- 1977, No 79-The Indecent Publications Amendment Act 1977 (RS Vol 16, p 204).
+- 1982, No 136—The Indecent Publications Amendment Act 1982 (RS Vol 16, p 205).
+- 1983, No 136-The Indecent Publications Amendment Act 1983 (RS Vol 16, p 205).
+- 1983, No 130-The Films Act 1983.
+- 1985, No 175-The Films Amendment Act 1985.
+- 1986, No 48-The [Taxation Acts Repeal Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/48-taxation-acts-repeal-act-1986.md): So much of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/48-taxation-acts-repeal-act-1986.md) as relates to the Films Act 1983.
+- 1986, No 90-The Indecent Publications Amendment Act 1986.
+- 1987, No 85-The Video Recordings Act 1987.
+- 1987, No 140-The Films Amendment Act 1987.
+- 1989, No 142-The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md): Section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md), and the heading above that section.
+- 1990, No 58-The Films Amendment Act 1990.
+- 1990, No 59-The Video Recordings Amendment Act 1990.
+- 1990, No 108-The [Smoke-free Environment Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190): Section [65](../1990/108-smoke-free-environments-act-1990.md#DLM224789).
+- 1991, No 60-The [Judicature Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md): So much of the Schedule as relates to the Films Act 1983, and so much of the Schedule as relates to the Video Recordings Act 1987.
+- 1992, No 13-The Accident Rehabilitation and Compensation Insurance Act 1992: Section 171.
+- 1992, No 19-The [Museum of New Zealand Te Papa Tongarewa Act 1992](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260203): So much of Schedule [3](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260621) as relates to the Films Act 1983.
+- 1992, No 47-The [Crown Research Institutes Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291): So much of Schedule [1](../1992/47-crown-research-institutes-act-1992.md#DLM265672) as relates to the Films Act 1983.
+- 1993, No 28-The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): So much of Schedule [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) as relates to the Films Act 1983.
+- 1993, No 48-The [Foreign Affairs Amendment Act 1993](48-foreign-affairs-amendment-act-1993.md#DLM302515): So much of Schedule [1](48-foreign-affairs-amendment-act-1993.md#DLM302529) as relates to the Films Act 1983.
+- 1993, No 82-The [Human Rights Act 1993](82-human-rights-act-1993.md#DLM304211): So much of Schedule [2](82-human-rights-act-1993.md#DLM305904) as relates to the Films Act 1983.
