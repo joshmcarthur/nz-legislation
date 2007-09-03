@@ -9,11 +9,17 @@ assent: "1952-10-24"
 
 # Property Law Act 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/51-property-law-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/51-property-law-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/51/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/51-property-law-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/51-property-law-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/51/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2007
 
 **Assent:** 24 October 1952
 
-This Act is administered in the Department of Justice
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Justice
 
 An Act to consolidate and amend certain enactments relating to property
 
@@ -2066,7 +2072,7 @@ A person to whom a report must be sent in accordance with section [104LL](#DLM26
 (2) A mortgagee to which this section applies must apply accounts receivable and inventory that are subject to the security interest or their proceeds—
 
 - (a) First, to reimburse the mortgagee for the reasonable expenses of the mortgagee in entering into possession of the mortgaged property or receiving income from the mortgaged property, as the case may be, or of doing anything that the mortgagee is required or entitled to do; and
-- (b) Secondly, to pay preferential claims to the extent and in the order of priority specified in Schedule [7](../1993/105-companies-act-1993.md#DLM323545) (except clauses [1](../1993/105-companies-act-1993.md#DLM323546) and [9(b)](../1993/105-companies-act-1993.md#DLM323571)) to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)—
+- (b) Secondly, to pay preferential claims to the extent and in the order of priority specified in Schedule [7](../1993/105-companies-act-1993.md#DLM323545) (except [clauses 1(1)](../1993/105-companies-act-1993.md#DLM323546) and [2(1)(b)](../1993/105-companies-act-1993.md#DLM323547)) to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)—
 
 before paying from those assets any claim of the mortgagee.
 
@@ -2087,6 +2093,7 @@ before paying from those assets any claim of the mortgagee.
 - Section 104PPA was inserted, as from 1 July 1994, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/13-property-law-amendment-act-1994.md) Property Law Amendment Act 1994 (1994 No 13).
 - Subsection (1) was substituted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
 - Subsection (2) was amended, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126) by substituting the words “accounts receivable and inventory that are subject to the security interest or their proceeds” for the words “property that is subject to the charge”. It was further amended by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of that Act by inserting, before the words “any claim”, the words “from those assets”. *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Section 104PPA(2)(b): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsections (5) and (6) were inserted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
 
 </details>
@@ -4239,3 +4246,17 @@ The following rights of the occupiers of the land for the benefit of which, and 
 - (c) The right to a reasonable contribution from other occupiers towards the cost of establishment, maintenance, upkeep, and repair of the driveway to an appropriate standard:
 - (d) The right to recover from the other occupiers the cost of repairs to the driveway occasioned by any wilful or negligent act, and all such costs occasioned by them, their agents, servants, contractors, permitted occupants, residents, or invitees arising out of the use of the driveway:
 - (e) Where work is carried out by one occupier on the land of an adjoining owner pursuant to paragraph [(b)](#DLM269030) of this clause or to any order of a Court, the right of the latter owner or occupier to have the land restored as far as possible to its former condition after the completion of the work, subject to the right of contribution described in paragraph [(c)](#DLM269030) of this clause.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Property Law Act 1952. It incorporates all the amendments to the Property Law Act 1952 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
