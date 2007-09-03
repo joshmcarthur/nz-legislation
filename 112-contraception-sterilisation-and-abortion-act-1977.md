@@ -9,9 +9,11 @@ assent: "1977-12-16"
 
 # Contraception, Sterilisation, and Abortion Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/112/en/1977-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/112/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 16 December 1977
+
+This Act is administered in the Ministry of Justice.
 
 An Act to specify the circumstances in which contraceptives and information relating to contraception may be supplied and given to young persons, to define the circumstances under which sterilisations may be undertaken, and to provide for the circumstances and procedures under which abortions may be authorised after having full regard to the rights of the unborn child
 
@@ -23,11 +25,11 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Contraception, Sterilisation, and Abortion Act 1977.
 
-(2) Sections 11 to 17, 19 to 28, 30, 31, and 38 to 43 of this Act shall come into force on the 1st day of January 1978.
+(2) Sections [11 to 17](#DLM18171), [19 to 28](#DLM18190), [30](#DLM18510), [31](#DLM18512), and [38 to 43](#DLM18528) of this Act shall come into force on the 1st day of January 1978.
 
-(3) Sections 18, 29, and 32 to 37 of this Act shall come into force on the 1st day of April 1978.
+(3) Sections [18](#DLM18189), [29](#DLM18509), and [32 to 37](#DLM18513) of this Act shall come into force on the 1st day of April 1978.
 
-(4) Except as provided in subsection (2) or subsection (3) of this section, this Act shall come into force on the date on which it receives the Governor-General’s assent.
+(4) Except as provided in subsection [(2)](#DLM17684) or subsection [(3)](#DLM17684) of this section, this Act shall come into force on the date on which it receives the Governor-General's assent.
 
 <a id="DLM17685"></a>
 
@@ -35,127 +37,195 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 In this Act, unless the context otherwise requires,—
 
-“Abortion” means a medical or surgical procedure carried out or to be carried out for the purpose of procuring—
+**Abortion** means a medical or surgical procedure carried out or to be carried out for the purpose of procuring—
 
 - (a) The destruction or death of an embryo or fetus after implantation; or
 - (b) The premature expulsion or removal of an embryo or fetus after implantation, otherwise than for the purpose of inducing the birth of a fetus believed to be viable or removing a fetus that has died:
 
-“Abortion law” means every provision of—
+**Abortion law** means every provision of—
 
-- (a) Sections 10 to 46 of this Act; and
-- (b) Sections 182 to 187A of the Crimes Act 1961:
+- (a) Sections [10 to 46](#DLM18169) of this Act; and
+- (b) Sections [182 to 187A](../1961/43-crimes-act-1961.md#DLM329352) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
 
-“Approved counselling service” means any person or agency appointed or approved by the Supervisory Committee under section 31 of this Act:
+**Approved counselling service** means any person or agency appointed or approved by the Supervisory Committee under section [31](#DLM18512) of this Act
 
-“Contraceptive” means a substance or device or technique intended to prevent conception or implantation:
+**Area health board** or **board**
 
-“Family planning clinic” means any clinic established by or affiliated to—
+<details><summary>Amendment history</summary>
 
-- (a) The New Zealand Association of Natural Family Planning Centres:
-- (b) The New Zealand Family Planning Association:
-- (c) A Hospital Board:
-- (d) Any other association or agency approved for the purposes of this Act by the Minister of Health by notice in the *Gazette:*
+- Area health board or board: this definition was inserted, as from 16 December 1983.
+- Area health board or board: this definition was repealed, as from 1 July 1993, by section [32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 
-“Holder”, in relation to a licence issued under this Act, means—
+</details>
 
-- (a) In the case of a hospital under the control of a Hospital Board, the person who is for the time being the Superintendent of the hospital, whether or not he held that office when the licence was issued:
-- (b) In the case of a private hospital, the person who is for the time being the licensee (within the meaning of section 118 of the Hospitals Act 1957) of the hospital, whether or not he held that office when the licence was issued (under this Act):
-- (c) In the case of any other institution, the person who is for the time being in charge of the institution, whether or not he was in charge of it when the licence was issued:
+**Contraceptive** means a substance or device or technique intended to prevent conception or implantation
 
-“Hospital Board” means a Hospital Board constituted under the Hospitals Act 1957:
+**Family planning clinic**
 
-“Institution” means any hospital, clinic, or other premises in which it is proposed to perform abortions:
+<details><summary>Amendment history</summary>
 
-“Licence” means a licence issued under this Act:
+- Family Planning Clinic: this definition was repealed, as from 7 September 1990, by section 2(2) Contraception, Sterilisation, and Abortion Amendment Act 1990 (1990 No 128).
 
-“Licensed institution” means an institution in respect of which a licence is for the time being in force under this Act:
+</details>
 
-“Operating surgeon”, in relation to a woman proposing to have an abortion, means a registered medical practitioner who—
+**Holder**, in relation to a licence issued under this Act, means,—
 
-- (a) Is permitted to perform abortions in any licensed institution; and
-- (b) Is willing to perform an abortion on the woman:
+- (a) In the case of a hospital, the person who is for the time being in charge of the hospital, whether or not that person was in charge of it when the licence was issued:
+- (b) In the case of any other institution, the person who is for the time being in charge of the institution, whether or not that person was in charge of it when the licence was issued:
 
-“Private hospital” means a hospital in respect of which a licence is for the time being in force under Part V of the Hospitals Act 1957:
+<details><summary>Amendment history</summary>
 
-“Practising obstetrician or gynaecologist” means a registered medical practitioner who is registered as a specialist in obstetrics or gynaecology or obstetrics and gynaecology or, in the opinion of the Supervisory Committee, is experienced in one or both of those branches of medicine:
+- Holder: this definition was substituted, as from 1 July 1993, by section [32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Holder: paragraph (a) of this definition was amended, as from 1 October 2002, by section [58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) Health and Disability Services (Safety) Act 2001 (2001 No 93) by substituting the word “hospital” for the words “licensed hospital within the meaning of the Hospitals Act 1957”. *See* section [11](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120540) of that Act for transitional provisions.
 
-“Secretary”, in relation to the Supervisory Committee, means the officer of the Department of Justice for the time being acting as Secretary of the Committee:
+</details>
 
-“Supervisory Committee” means the Abortion Supervisory Committee constituted under section 10 of this Act:
+**hospital** means a hospital care institution within the meaning of section [58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)
 
-“Woman’s own doctor”, in relation to any woman seeking an abortion, means the registered medical practitioner consulted by her about her pregnancy or an abortion, or, where she has consulted more than one practitioner, the practitioner nominated by her for the purposes of section 32 of this Act.
+<details><summary>Amendment history</summary>
 
-### Contraception
+- hospital: this definition was inserted, as from 1 October 2002 by section 58(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section [11](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120540) of that Act for transitional provisions.
+
+</details>
+
+**Hospital Board**
+
+<details><summary>Amendment history</summary>
+
+- Hospital Board: this definition was repealed, as from 1 July 1993, by section [32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+
+</details>
+
+**Institution** means any hospital, clinic, or other premises in which it is proposed to perform abortions
+
+**Licence** means a licence issued under this Act
+
+**Licensed institution** means an institution in respect of which a licence is for the time being in force under this Act
+
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of medicine.
+
+<details><summary>Amendment history</summary>
+
+- medical practitioner: this definition was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+**Operating surgeon**
+
+<details><summary>Amendment history</summary>
+
+- Operating surgeon: this definition was repealed, as from 10 July 1978, by section 2(2) Contraception, Sterilisation, and Abortion Amendment Act 1978 (1978 No 5).
+
+</details>
+
+**practising obstetrician** or **gynaecologist** means a medical practitioner—
+
+- (a) whose scope of practice includes obstetrics or gynaecology; or
+- (b) who, in the opinion of the Supervisory Committee, is experienced in 1 or both of those branches of medicine
+
+<details><summary>Amendment history</summary>
+
+- Practising obstetrician or gynaecologist: this definition was substituted, as from 1 July 1996, by section 143(1) Medical Practitioners Act 1995 (1995 No 95). *See* clause 2 Medical Practitioners Act Commencement Order 1996 (SR 1996/162).
+- Practising obstetrician or gynaecologist: this definition was substituted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+**Private hospital**
+
+<details><summary>Amendment history</summary>
+
+- Private hospital: this definition was repealed, as from 1 July 1993, by section [32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+
+</details>
+
+**scope of practice** has the same meaning as in section [5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311).
+
+<details><summary>Amendment history</summary>
+
+- scope of practice: this definition was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
+**Secretary**, in relation to the Supervisory Committee, means the officer of the Ministry of Justice for the time being acting as Secretary of the Committee
+
+<details><summary>Amendment history</summary>
+
+- Secretary: this definition was amended, as from 1 July 1995, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Department for Courts” for the words “Department of Justice”.
+- Secretary: this definition was amended, as from 1 October 2003, pursuant to section [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) State Sector Amendment Act 2003 (2003 No 41) by substituting the words “Ministry of Justice” for the words “Department for Courts”.
+
+</details>
+
+**Supervisory Committee** means the Abortion Supervisory Committee constituted under section [10](#DLM18169) of this Act
+
+**Woman's own doctor**
+
+<details><summary>Amendment history</summary>
+
+- Woman's own doctor: this definition was repealed, as from 10 July 1978, by section 2(2) Contraception, Sterilisation, and Abortion Amendment Act 1978 (1978 No 5).
+
+</details>
+
+<a id="DLM18144"></a>
+
+## Part Contraception
 
 <a id="DLM18145"></a>
 
-#### 3 Sale or disposal, etc., of contraceptives to children
+#### 3 Sale or disposal, etc, of contraceptives to children
 
-(1) Every person commits an offence who sells or gives or otherwise disposes of any contraceptive to any child under the age of 16 years, or offers to sell or give or otherwise dispose of any contraceptive to any child under that age, unless that person is—
+<details><summary>Amendment history</summary>
 
-- (a) The parent or guardian of that child, or is acting in the place of a parent of that child; or
-- (b) A registered medical practitioner or a person acting under his supervision and with his authority; or
-- (c) An authorised representative of any family planning clinic, or of any agency or association from time to time approved for the purpose by the Minister of Justice by notice in the *Gazette;* or
-- (d) A registered pharmacist, or a person acting under his supervision and with his authority, and he sells or gives or otherwise disposes of, or offers to sell or give or otherwise dispose of, the contraceptive in accordance with—
-  - (i) The written prescription of a medical practitioner; or
-  - (ii) What he believes to be the written authority of any person referred to in paragraph (a) or paragraph (c) of this subsection.
+- Section 3 was repealed, as from 7 September 1990, by section 2(1) Contraception, Sterilisation, and Abortion Amendment Act 1990 (1990 No 128).
 
-(2) Every person commits an offence who directs or persuades or attempts to direct or persuade any child under the age of 16 years to use any contraceptive unless that person is—
+</details>
 
-- (a) The parent or guardian of that child, or is acting in the place of a parent of that child; or
-- (b) A registered medical practitioner or a person acting under his supervision and with his authority; or
-- (c) An authorised representative of any family planning clinic, or of any agency or association from time to time approved for the purpose by the Minister of Justice by notice in the *Gazette*.
-
-(3) Every person commits an offence who sells or gives or otherwise supplies instruction in the use of any contraceptive to any child under the age of 16 years, or offers to sell or give or otherwise supply any such instruction to any child under that age, unless that person—
-
-- (a) Is the parent or guardian of that child, or is acting in the place of a parent of that child; or
-- (b) Is a registered medical practitioner or a person acting under his supervision and with his authority; or
-- (c) Is an authorised representative of any family planning clinic, or of any agency (including any agency of the Crown) or association from time to time approved for the purpose by the Minister of Justice by notice in the *Gazette*; or
-- (d) Is a registered pharmacist, or a person acting under his supervision and with his authority; or
-- (e) A social worker, pastoral worker, or other counsellor professionally concerned with the child; or
-- (f) Does so to any pupils of a school with the prior approval of the principal or head teacher of that school given after agreement with the School Committee or Board of Governors, or (in the case of an integrated school) the School Committee or Board of Governors and the Proprietor.
-
-(4) Notwithstanding anything in subsection (2) of this section, every person referred to in paragraph (a) or paragraph (b) or paragraph (c) of that subsection commits an offence who, in any school, directs or persuades or attempts to direct or persuade any child under the age of 16 years to use any contraceptive.
-
-(5) Every person who commits an offence against subsection (1) or subsection (2) or subsection (3) or subsection (4) of this section is liable on summary conviction—
-
-- (a) In the case of a first offence, to a fine not exceeding $200:
-- (b) In the case of a second or subsequent offence, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $400.
-
-(6) Every child under the age of 16 years who, knowing its purpose, procures or attempts to procure any contraceptive from any person other than a person who is authorised under this section to supply the contraceptive to that child commits an offence and is liable on summary conviction—
-
-- (a) In the case of a first offence, to have a conviction recorded against him; or
-- (b) In the case of a second or subsequent offence, to a fine not exceeding $4.
-
-(7) The following enactments are hereby consequentially repealed:
-
-- (a) Section 2 of the Police Offences Amendment Act 1954:
-- (b) Section 2(2) of the Police Offences Amendment Act 1967.
+*\[Repealed\]*
 
 <a id="DLM18147"></a>
 
 #### 4 Administering of contraceptives to mentally subnormal females
 
-(1) Subject to subsection (3) of this section, a parent or guardian of any female, or any person who is acting in the place of a parent of any female, or any person otherwise having the custody or care of any female, or any registered medical practitioner in the course of treatment of any female, may, if that female is mentally subnormal and it is considered in the best interest of the female to do so, administer any contraceptive to that female.
+(1) Subject to subsection [(3)](#DLM18147) of this section, a parent or guardian of any female, or any person who is acting in the place of a parent of any female, or any person otherwise having the custody or care of any female, or any medical practitioner in the course of treatment of any female, may, if that female is mentally subnormal and it is considered in the best interest of the female to do so, administer any contraceptive to that female.
 
-(2) For the purposes of subsection (1) of this section, a female is mentally subnormal if she is suffering from subnormality of intelligence as a result of arrested or incomplete development of mind to the extent that she is incapable of living an independent life or of guarding herself against serious exploitation or common physical dangers or to the extent that she is incapable of understanding the effective use of contraceptives or the desirability or need for their use.
+(2) For the purposes of subsection [(1)](#DLM18147) of this section, a female is mentally subnormal if she is suffering from subnormality of intelligence as a result of arrested or incomplete development of mind to the extent that she is incapable of living an independent life or of guarding herself against serious exploitation or common physical dangers or to the extent that she is incapable of understanding the effective use of contraceptives or the desirability or need for their use.
 
-(3) Nothing in subsection (1) of this section shall authorise any person who is not a registered medical practitioner to fit any intra-uterine device or to administer any contraceptive by injection.
+(3) Nothing in subsection [(1)](#DLM18147) of this section shall authorise any person who is not a medical practitioner to fit any intra-uterine device or to administer any contraceptive by injection.
 
 (4) Every person who, with reasonable care and skill, administers any contraceptive in accordance with this section is protected from criminal and civil responsibility in respect thereof.
 
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (3) were amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
+
 <a id="DLM18149"></a>
 
-#### 5 Supply of contraceptives to rape complainants
+#### 5 Supply of contraceptives to sexual violation complainants
 
-(1) Where any person makes a complaint of rape to any member of the Police and that member, or any other member of the Police, calls a registered medical practitioner to examine the complainant, it shall be the duty of that medical practitioner (unless the complainant expresses a contrary wish)—
+(1) Where any person makes a complaint of sexual violation to any member of the Police and that member, or any other member of the Police, calls a medical practitioner to examine the complainant, it shall be the duty of that medical practitioner (unless the complainant expresses a contrary wish or unless the medical practitioner is satisfied that the sexual violation did not involve the penetration of the complainant's genitalia by a penis)—
 
 - (a) To advise the complainant of a contraceptive precaution she may take in order to avoid the risk of pregnancy, and to supply to her or authorise the supply to her of any contraceptive for that purpose; or
-- (b) To advise her of her right to obtain such service from another registered medical practitioner or a family planning clinic.
+- (b) To advise her of her right to obtain such service from another medical practitioner or a family planning clinic.
 
-(2) Without limiting subsection (1) of this section, where any patient complains of rape to any registered medical practitioner (whether or not she also lays a complaint of rape with the Police), it shall be the duty of that medical practitioner to comply with the terms of that subsection.
+(2) Without limiting subsection [(1)](#DLM18149) of this section, where any patient complains of sexual violation to any medical practitioner (whether or not she also lays a complaint of sexual violation with the Police), it shall be the duty of that medical practitioner to comply with the terms of that subsection.
 
-(3) Without limiting section 43 of the Medical Practitioners Act 1968, every registered medical practitioner who fails to comply with subsection (1) or subsection (2) of this section is guilty of professional misconduct and shall be dealt with under subsection (2) of that section accordingly.
+(3) Without limiting anything in Part [4](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203865) of the [Health Practitioners Competence Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311), every medical practitioner who fails to comply with subsection [(1)](#DLM18149) or subsection [(2)](#DLM18149) is guilty of professional misconduct, and must be dealt with under that Act accordingly.
+
+(4) In this section **sexual violation** has the same meaning as it has in section [128](../1961/43-crimes-act-1961.md#DLM329051) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 February 1986, by section [7(3)](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87395) Crimes Amendment Act (No 3) 1985 (1985 No 160) by substituting the words “sexual violation” for the word “rape”, and by inserting the words “or unless the medical practitioner is satisfied that the sexual violation did not involve the penetration of the complainant's vagina by a penis”.
+- Subsection (1) was amended, as from 1 July 1994, by section 3 Crimes Amendment Act 1994 (1994 No 27) by substituting the word “genitalia” for the word “vagina”.
+- Subsection (1) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” in both places they occurred. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (2) was amended, as from 1 February 1986, by section [7(3)](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87395) Crimes Amendment Act (No 3) 1985 (1985 No 160) by substituting the words “sexual violation” for the word “rape”.
+- Subsection (2) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (3) was substituted, as from 1 July 1996, by section 143(1) Medical Practitioners Act 1995 (1995 No 95). *See* clause 2 Medical Practitioners Act Commencement Order 1996 (SR 1996/162).
+- Subsection (3) was substituted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (4) was inserted, as from 1 February 1986, by section [7(3)](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87395) Crimes Amendment Act (No 3) 1985 (1985 No 160).
+
+</details>
 
 <a id="DLM18159"></a>
 
@@ -163,11 +233,13 @@ In this Act, unless the context otherwise requires,—
 
 (1) No person shall manufacture for sale or sell any condom or other contraceptive device that does not comply with a standard for the time being approved for the purposes of this section by the Minister of Health by notice in the *Gazette*.
 
-(2) Every person who manufactures for sale or sells any condom or other contraceptive device in contravention of subsection (1) of this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+(2) Every person who manufactures for sale or sells any condom or other contraceptive device in contravention of subsection [(1)](#DLM18159) of this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 
-(3) For the purposes of this section the term “condom” includes a prophylactic sheath.
+(3) For the purposes of this section the term **condom** includes a prophylactic sheath.
 
-### Sterilisation
+<a id="DLM18161"></a>
+
+## Part Sterilisation
 
 <a id="DLM18162"></a>
 
@@ -179,16 +251,23 @@ Notwithstanding anything in any enactment or rule of law to the contrary, no per
 
 #### 8 Reports on sterilisations
 
-(1) Every registered medical practitioner who performs an operation of sterilisation shall, within 1 month thereafter, forward to the Director-General of Health a report of the operation giving the following particulars:
+(1) Every medical practitioner who performs an operation of sterilisation shall, within one month thereafter, forward to the Director-General of Health a report of the operation giving the following particulars:
 
 - (a) The reasons for the operation:
-- (b) The age, sex, marital status, race, and number of children of the patient:
-- (c) Whether the patient stayed in hospital for 1 or more nights:
+- (b) The age, sex, relationship status, race, and number of children of the patient:
+- (c) Whether the patient stayed in hospital for one or more nights:
 - (d) Whether the operation was performed post-partum.
 
 (2) No such report shall give the name or address of the patient.
 
-(3) Every registered medical practitioner who fails to comply with subsection (1) of this section, or contravenes subsection (2) of this section, commits an offence and is liable on summary conviction to a fine not exceeding $100.
+(3) Every medical practitioner who fails to comply with subsection [(1)](#DLM18163) of this section, or contravenes subsection [(2)](#DLM18163) of this section, commits an offence and is liable on summary conviction to a fine not exceeding $100.
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (3) were amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (1)(b) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “relationship status” for the words “marital status”.
+
+</details>
 
 <a id="DLM18166"></a>
 
@@ -196,17 +275,25 @@ Notwithstanding anything in any enactment or rule of law to the contrary, no per
 
 (1) It shall be unlawful for any person (in this subsection referred to as the lender), or any person acting or purporting to act on behalf of the lender,—
 
-- (a) To require any other person (in this subsection referred to as the borrower), or the borrower’s spouse, as a condition of granting any loan, to undertake to become sterile; or
-- (b) To refuse to grant any loan to the borrower merely because the borrower or the borrower’s spouse is not sterile.
+- (a) To require any other person (in this subsection referred to as the borrower), or the borrower's spouse, civil union partner, or de facto partner, as a condition of granting any loan, to undertake to become sterile; or
+- (b) To refuse to grant any loan to the borrower merely because the borrower or the borrower's spouse, civil union partner, or de facto partner is not sterile.
 
 (2) It shall be unlawful for any person (in this subsection referred to as the employer), or any person acting or purporting to act on behalf of the employer,—
 
-- (a) To require any other person (in this subsection referred to as the employee), or the employee’s spouse, to undertake to become sterile as a condition of granting employment of any kind, or any conditions of work, or fringe benefits, or opportunities for training or promotion or transfer; or
-- (b) To refuse to grant any such employment, conditions, benefits, or opportunities merely because the employee or the employee’s spouse is not sterile.
+- (a) To require any other person (in this subsection referred to as the employee), or the employee's spouse, civil union partner, or de facto partner, to undertake to become sterile as a condition of granting employment of any kind, or any conditions of work, or fringe benefits, or opportunities for training or promotion or transfer; or
+- (b) To refuse to grant any such employment, conditions, benefits, or opportunities merely because the employee or the employee's spouse, civil union partner, or de facto partner is not sterile.
 
-(3) Every person who suffers any loss by reason of any act or omission rendered unlawful by subsection (1) or subsection (2) of this section shall be entitled to recover damages from the person responsible for the act or omission.
+(3) Every person who suffers any loss by reason of any act or omission rendered unlawful by subsection [(1)](#DLM18166) or subsection [(2)](#DLM18166) of this section shall be entitled to recover damages from the person responsible for the act or omission.
 
-### Abortion
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (2) were amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, civil union partner, or de facto partner” after the word “spouse” wherever it appears.
+
+</details>
+
+<a id="DLM18168"></a>
+
+## Part Abortion
 
 <a id="DLM18169"></a>
 
@@ -214,11 +301,17 @@ Notwithstanding anything in any enactment or rule of law to the contrary, no per
 
 (1) For the purposes of this Act there shall be a committee, to be known as the Abortion Supervisory Committee.
 
-(2) The Supervisory Committee shall consist of 3 members, of whom 2 shall be registered medical practitioners.
+(2) The Supervisory Committee shall consist of 3 members, of whom 2 shall be medical practitioners.
 
-(3) Subject to section 12 of this Act, every member shall be appointed by the Governor-General on the recommendation of the House of Representatives, and one member shall be so appointed as Chairman of the Supervisory Committee.
+(3) Subject to section [12](#DLM18173) of this Act, every member shall be appointed by the Governor-General on the recommendation of the House of Representatives, and one member shall be so appointed as Chairman of the Supervisory Committee.
 
 (4) The powers of the Supervisory Committee shall not be affected by any vacancy in its membership.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM18171"></a>
 
@@ -228,11 +321,17 @@ Notwithstanding anything in any enactment or rule of law to the contrary, no per
 
 (2) Any member of the Supervisory Committee may resign his office at any time by written notice given to the Speaker of the House of Representatives, or to the Prime Minister if there is no Speaker or the Speaker is absent from New Zealand.
 
-(3) Any member of the Supervisory Committee may be removed from office at any time by the Governor-General upon an address from the House of Representatives for disability, bankruptcy, neglect of duty, or misconduct.
+(3) Any member of the Supervisory Committee may be removed from office at any time by the Governor-General upon an address from the House of Representatives for inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct.
 
 (4) If any member of the Supervisory Committee dies, resigns, or is removed from office, the vacancy so created shall be filled in the manner in which the appointment to the vacant office was originally made, and every person appointed under this subsection shall hold office for the remainder of the term for which his predecessor was appointed.
 
-(5) Every member of the Supervisory Committee, unless he sooner vacates his office under subsection (2) or subsection (3) of this section, shall continue in office until his successor comes into office.
+(5) Every member of the Supervisory Committee, unless he sooner vacates his office under subsection [(2)](#DLM18171) or subsection [(3)](#DLM18171) of this section, shall continue in office until his successor comes into office.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 1 January 2002, by section [70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “inability to perform the functions of the office” for the word “disability”.
+
+</details>
 
 <a id="DLM18173"></a>
 
@@ -242,7 +341,7 @@ Notwithstanding anything in any enactment or rule of law to the contrary, no per
 
 (2) If any such vacancy occurs at any time while Parliament is in session, it shall be filled by appointment by the Governor-General on the recommendation of the House of Representatives:
 
-Provided that if the vacancy occurs less than 2 months before the close of that session and no such recommendation is made in that session, the provisions of subsection (3) of this section shall apply as if the vacancy had occurred while Parliament was not in session.
+Provided that if the vacancy occurs less than 2 months before the close of that session and no such recommendation is made in that session, the provisions of subsection [(3)](#DLM18173) of this section shall apply as if the vacancy had occurred while Parliament was not in session.
 
 (3) If any such vacancy occurs at any time while Parliament is not in session, the following provisions shall apply:
 
@@ -255,9 +354,9 @@ Provided that if the vacancy occurs less than 2 months before the close of that 
 
 (1) In any case where any member of the Supervisory Committee is incapacitated by illness, absence, or other sufficient cause from performing the duties of his office, the Governor-General may appoint a person to act in the place of that member during his incapacity.
 
-(2) The power conferred by subsection (1) of this section shall be exercised only on a certificate signed by the Chairman of the Supervisory Committee to the effect that, in his opinion, the temporary appointment is necessary for the due conduct of the business of the Committee.
+(2) The power conferred by subsection [(1)](#DLM18174) of this section shall be exercised only on a certificate signed by the Chairman of the Supervisory Committee to the effect that, in his opinion, the temporary appointment is necessary for the due conduct of the business of the Committee.
 
-(3) The provisions of section 12 of this Act shall apply, with any necessary modifications, to the temporary appointment of a member under this section as if the member were being appointed under that section to fill a vacancy.
+(3) The provisions of section [12](#DLM18173) of this Act shall apply, with any necessary modifications, to the temporary appointment of a member under this section as if the member were being appointed under that section to fill a vacancy.
 
 (4) Any person appointed under this section shall, while he acts as such, be deemed to be a member of the Supervisory Committee, and any person appointed in the place of the Chairman shall have all the powers of the Chairman.
 
@@ -269,7 +368,7 @@ Provided that if the vacancy occurs less than 2 months before the close of that 
 
 (1) The Supervisory Committee shall have the following functions:
 
-- (a) To keep under review all the provisions of the abortion law, and the operation and effect, of those provisions in practice:
+- (a) To keep under review all the provisions of the abortion law, and the operation and effect of those provisions in practice:
 - (b) To receive, consider, grant, and refuse applications for licences or for the renewal of licences under this Act, and to revoke any such licence:
 - (c) To prescribe standards in respect of facilities to be provided in licensed institutions for the performance of abortions:
 - (d) To take all reasonable and practicable steps to ensure—
@@ -278,12 +377,21 @@ Provided that if the vacancy occurs less than 2 months before the close of that 
 - (e) To take all reasonable and practicable steps to ensure that sufficient and adequate facilities are available throughout New Zealand for counselling women who may seek advice in relation to abortion:
 - (f) To recommend maximum fees that may be charged by any person in respect of the performance of an abortion in any licensed institution or class of licensed institutions, and maximum fees that may be charged by any licensed institution or class of licensed institutions for the performance of any services or the provision of any facilities in relation to any abortion:
 - (g) To obtain, monitor, analyse, collate, and disseminate information relating to the performance of abortions in New Zealand:
-- (h) To keep under review the procedure, prescribed by sections 32 and 33 of this Act, whereby it is to be determined in any case whether the performance of an abortion would be justified:
+- (h) To keep under review the procedure, prescribed by sections [32](#DLM18513) and [33](#DLM18516) of this Act, whereby it is to be determined in any case whether the performance of an abortion would be justified:
 - (i) To take all reasonable and practicable steps to ensure that the administration of the abortion law is consistent throughout New Zealand, and to ensure the effective operation of this Act and the procedures thereunder:
-- (j) From time to time to report to and advise the Minister of Health and Hospital Boards on the establishment of clinics and centres, and the provision of related facilities and services, in respect of contraception and sterilisation:
+- (j) from time to time to report to and advise the Minister of Health and any district health board established by or under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) on the establishment of clinics and centres, and the provision of related facilities and services, in respect of contraception and sterilisation:
 - (k) To report annually to Parliament on the operation of the abortion law.
 
 (2) The Supervisory Committee shall have all such reasonable powers, rights, and authorities as may be necessary to enable it to carry out its functions.
+
+<details><summary>Amendment history</summary>
+
+- The original subsection (1)(j) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by inserting the words “, area health boards,”.
+- The original subsection (1)(j) was further amended, as from 1 July 1993, by section [32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23) by substituting the words “regional health authorities established under the Health and Disability Services Act 1993” for the words “, area health boards, and Hospital Boards”.
+- Subsection (1)(j) was substituted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
+- Subsection (1)(j) was further substituted, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+
+</details>
 
 <a id="DLM18180"></a>
 
@@ -313,9 +421,22 @@ Provided that if the vacancy occurs less than 2 months before the close of that 
 
 (1) The Crown, acting through any department of State, may from time to time, at the request of the Supervisory Committee, execute any work or enter into arrangements for the execution or provision by the department for the Supervisory Committee of any work or service, or for the supply to the Supervisory Committee of any goods, stores, or equipment, on and subject to such terms and conditions as may be agreed.
 
-(2) Without limiting subsection (1) of this section, the Secretary for Justice shall from time to time, at the request of the Supervisory Committee, provide the Supervisory Committee with all such secretarial and clerical services as may be necessary or desirable to enable the Supervisory Committee to perform its functions efficiently.
+(2) Without limiting subsection [(1)](#DLM18182) of this section, the chief executive of the Ministry of Justice shall from time to time, at the request of the Supervisory Committee, provide the Supervisory Committee with all such secretarial and clerical services as may be necessary or desirable to enable the Supervisory Committee to perform its functions efficiently.
 
-(3) Notwithstanding anything in the Hospitals Act 1957, any Hospital Board may from time to time, at the request of the Supervisory Committee, execute any work or enter into arrangements for the execution or provision by the Board for the Supervisory Committee of any work or service, or for the supply to the Supervisory Committee of any goods, stores, or equipment, on and subject to such terms and conditions as may be agreed.
+(2A) *\[Repealed\]*
+
+(3) Any hospital care operator (within the meaning of section 58(4) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)) may from time to time, at the request of the Supervisory Committee, execute any work or enter into any arrangements for the execution or provision by that operator for the Supervisory Committee of any work or service, or for the supply to the Supervisory Committee of any goods, stores, or equipment, on and subject to such terms and conditions as may be agreed.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 1 July 1995, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “chief executive of the Department for Courts” for the words “Secretary for Justice”.
+- Subsection (2) was amended, as from 1 October 2003, pursuant to section [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) State Sector Amendment Act 2003 (2003 No 41) by substituting the words “chief executive of the Ministry of Justice” for the words “chief executive of the Department for Courts”.
+- Subsection (2A) was inserted, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134).
+- Subsection (2A) was repealed, as from 1 July 1993, by section [32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Subsection (3) was substituted, as from 1 July 1993, by section [32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Subsection (3) was substituted, as from 1 October 2002, by section [58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section [11](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120540) of that Act for transitional provisions.
+
+</details>
 
 <a id="DLM18189"></a>
 
@@ -344,8 +465,8 @@ Provided that if the vacancy occurs less than 2 months before the close of that 
 
 (1) An application for a licence may be made by—
 
-- (a) In the case of a hospital under the control of a Hospital Board, the Superintendent of the hospital; or
-- (b) In the case of a private hospital, the licensee; or
+- (a) in the case of a hospital, the person for the time being in charge of it; or
+- (b) *\[Repealed\]*
 - (c) In the case of any other institution, the person for the time being in charge of the institution.
 
 (2) Every application shall—
@@ -354,6 +475,15 @@ Provided that if the vacancy occurs less than 2 months before the close of that 
 - (b) Be in the prescribed form; and
 - (c) State which type of licence is desired; and
 - (d) Be accompanied by the prescribed fee.
+
+<details><summary>Amendment history</summary>
+
+- The original subsection (1)(a) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by inserting the words “an area health board or”.
+- Subsection (1)(a) was substituted, as from 1 July 1993, by section [32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Subsection (1)(a) was substituted, as from 1 October 2002, by section [58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section [11](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120540) of that Act for transitional provisions.
+- Subsection (1)(b) was repealed, as from 1 July 1993, by section [32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+
+</details>
 
 <a id="DLM18196"></a>
 
@@ -375,9 +505,9 @@ Provided that if the vacancy occurs less than 2 months before the close of that 
 - (d) That the person who will be the holder of the licence if the application is granted is a fit and proper person to hold such a licence; and
 - (e) That adequate counselling services are available to women considering having an abortion in the institution, and are offered to such women whether or not they ultimately have an abortion.
 
-(3) Notwithstanding anything in subsection (1) or subsection (2) of this section, on considering an application for a full licence, the Supervisory Committee may, with the consent of the applicant, grant a limited licence if it is satisfied in respect of the matters specified in subsection (2) of this section but is not satisfied in respect of the matters specified in subsection (1) of this section.
+(3) Notwithstanding anything in subsection [(1)](#DLM18196) or subsection [(2)](#DLM18196) of this section, on considering an application for a full licence, the Supervisory Committee may, with the consent of the applicant, grant a limited licence if it is satisfied in respect of the matters specified in subsection [(2)](#DLM18196) of this section but is not satisfied in respect of the matters specified in subsection [(1)](#DLM18196) of this section.
 
-(4) Subject to the provisions of sections 26 and 27 of this Act, the decision of the Supervisory Committee in respect of every application for a licence shall be final.
+(4) Subject to the provisions of sections [26](#DLM18501) and [27](#DLM18505) of this Act, the decision of the Supervisory Committee in respect of every application for a licence shall be final.
 
 (5) Where the Supervisory Committee refuses to grant an application for a licence, it shall, if requested to do so by the applicant, give to the applicant a written statement of its reasons for refusing the application.
 
@@ -391,26 +521,26 @@ Where the Supervisory Committee grants an application for a licence, it shall, o
 
 #### 23 Duration of licences
 
-Subject to the provisions of section 24 of this Act, every licence shall, unless sooner cancelled under this Act, continue in force for 1 year commencing with the date of its issue, and shall then expire.
+Subject to the provisions of section [24](#DLM18199) of this Act, every licence shall, unless sooner cancelled under this Act, continue in force for one year commencing with the date of its issue, and shall then expire.
 
 <a id="DLM18199"></a>
 
 #### 24 Renewal of licences
 
-(1) Every holder of a licence may from time to time apply to the Supervisory Committee for the renewal of the licence for a further period of 1 year.
+(1) Every holder of a licence may from time to time apply to the Supervisory Committee for the renewal of the licence for a further period of one year.
 
-(2) Every such application shall be made not earlier than 3 months and not later than 1 month before the date of expiry of the licence, and shall be accompanied by the prescribed fee.
+(2) Every such application shall be made not earlier than 3 months and not later than one month before the date of expiry of the licence, and shall be accompanied by the prescribed fee.
 
 (3) On receiving an application for the renewal of a licence, the Supervisory Committee shall grant the application unless it is satisfied—
 
-- (a) That the institution no longer complies with the requirements of subsection (1) or (as the case may require) subsection (2) of section 21 of this Act; and
+- (a) That the institution no longer complies with the requirements of subsection [(1)](#DLM18196) or (as the case may require) subsection [(2)](#DLM18196) of section 21 of this Act; and
 - (b) That the holder of the licence has not, during the currency of the licence, taken all reasonable and practicable steps to ensure that the provisions of the abortion law were complied with in the institution.
 
-(4) Subject to the provisions of sections 26 and 27 of this Act, the decision of the Supervisory Committee in respect of every application for the renewal of a licence shall be final.
+(4) Subject to the provisions of sections [26](#DLM18501) and [27](#DLM18505) of this Act, the decision of the Supervisory Committee in respect of every application for the renewal of a licence shall be final.
 
 (5) Where the Supervisory Committee refuses to grant an application for the renewal of a licence, it shall notify the applicant of its decision, and shall, if requested to do so by the applicant, give to the applicant a written statement of its reasons for refusing to renew the licence.
 
-(6) Where an application for the renewal of a licence is made in accordance with subsection (2) of this section but is not determined before the date on which the licence is due to expire, the licence shall continue in force until the application is determined.
+(6) Where an application for the renewal of a licence is made in accordance with subsection [(2)](#DLM18199) of this section but is not determined before the date on which the licence is due to expire, the licence shall continue in force until the application is determined.
 
 <a id="DLM18500"></a>
 
@@ -418,27 +548,27 @@ Subject to the provisions of section 24 of this Act, every licence shall, unless
 
 (1) In any case where the Supervisory Committee believes, in respect of any licensed institution,—
 
-- (a) That it no longer meets the requirements of subsection (1) or (as the case may require) subsection (2) of section 21 of this Act; or
+- (a) That it no longer meets the requirements of subsection [(1)](#DLM18196) or (as the case may require) subsection [(2)](#DLM18196) of section 21 of this Act; or
 - (b) That the holder of the licence has failed to take all reasonable and practicable steps to ensure that the provisions of the abortion law were complied with in the institution,—
 
 it may, by notice in writing addressed to the holder, call upon him to show cause why the licence should not be cancelled.
 
-(2) If, after considering any representations made to it and evidence put before it by the holder of the licence, and all such other matters as it considers relevant, the Supervisory Committee is satisfied of either of the matters specified in subsection (1) of this section, it may cancel the licence.
+(2) If, after considering any representations made to it and evidence put before it by the holder of the licence, and all such other matters as it considers relevant, the Supervisory Committee is satisfied of either of the matters specified in subsection [(1)](#DLM18500) of this section, it may cancel the licence.
 
 (3) Where the Supervisory Committee cancels any licence, it shall notify the holder accordingly, and shall, if requested to do so by the holder, give to the holder a written statement of its reasons for cancelling the licence.
 
 <a id="DLM18501"></a>
 
-#### 26 Appeals on questions of law to Supreme Court
+#### 26 Appeals on questions of law to High Court
 
 (1) A person who is dissatisfied with a decision of the Supervisory Committee—
 
 - (a) Refusing an application for the issue or renewal of a licence; or
 - (b) Cancelling a licence,—
 
-as being erroneous in law, may appeal to the Supreme Court by way of case stated for the opinion of the Court on a question of law only.
+as being erroneous in law, may appeal to the High Court by way of case stated for the opinion of the Court on a question of law only.
 
-(2) Every such appeal shall be heard and determined by the Administrative Division of the Supreme Court.
+(2) *\[Repealed\]*
 
 (3) Within 28 days after the date of the determination or decision, the appellant shall lodge a notice of appeal with the Secretary.
 
@@ -448,19 +578,27 @@ as being erroneous in law, may appeal to the Supreme Court by way of case stated
 
 (6) The Chairman shall, as soon as practicable, and after hearing the applicant if he considers it necessary to do so, settle the case, sign it, and cause it to be sent to the Secretary. The settling and signing of the case shall be deemed to be the statement of the case by the Supervisory Committee.
 
-(7) The Secretary shall send the signed case to the Registrar of the Supreme Court at Wellington, and shall make a copy available to the appellant.
+(7) The Secretary shall send the signed case to the proper office of the High Court, and shall make a copy available to the appellant.
 
-(8) If, within 14 days after the filing of the notice of appeal, or within such further time as may be allowed, the appellant does not lodge a case pursuant to subsection (4) of this section, the Chairman of the Supervisory Committee may certify that the appeal has not been prosecuted.
+(8) If, within 14 days after the filing of the notice of appeal, or within such further time as may be allowed, the appellant does not lodge a case pursuant to subsection [(4)](#DLM18501) of this section, the Chairman of the Supervisory Committee may certify that the appeal has not been prosecuted.
 
 (9) The Court or a Judge thereof may in its or his discretion, on the application of the appellant or the intending appellant, extend any time prescribed or allowed under this section for the filing of a notice of appeal or the stating of any case.
 
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was repealed, as from 15 August 1991, by section [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60).
+- Subsection (7) was substituted, as from 15 August 1991, by section [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60).
+- The words “High Court” were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+
+</details>
+
 <a id="DLM18505"></a>
 
-#### 27 Appeals against decisions of Supreme Court
+#### 27 Appeals against decisions of High Court
 
-(1) If the appellant before the Supreme Court is dissatisfied with any final determination of the Court in respect of the appeal as being erroneous in law, he may appeal to the Court of Appeal by way of case stated for the opinion of that Court on a question of law.
+(1) If the appellant before the High Court is dissatisfied with any final determination of the Court in respect of the appeal as being erroneous in law, he may appeal to the Court of Appeal by way of case stated for the opinion of that Court on a question of law.
 
-(2) Within 14 days after the date of the determination or decision, the appellant shall file a notice of appeal with the Registrar of the Supreme Court at Wellington. The appellant shall forthwith deliver or post a copy of the notice to the Secretary.
+(2) Within 14 days after the date of the determination or decision, the appellant shall file a notice of appeal with the Registrar of the High Court at Wellington. The appellant shall forthwith deliver or post a copy of the notice to the Secretary.
 
 (3) Within 14 days after the filing of the notice of appeal, or within such further time as the Judge before whom the proceedings were heard may in his discretion allow, the appellant shall state in writing and file with the Registrar a case setting out the facts and the grounds of the determination or decision and specifying the question of law on which the appeal is made. The appellant shall forthwith deliver or post a copy of the case to the Secretary.
 
@@ -468,23 +606,35 @@ as being erroneous in law, may appeal to the Supreme Court by way of case stated
 
 (5) The Judge shall, as soon as practicable, and after hearing the parties if he considers it necessary to do so, settle the case, sign it, and cause it to be sent to the Registrar. The settling and signing of the case shall be deemed to be the statement of the case by the Court.
 
-(6) Where, since the date of the determination or decision, the Judge before whom the proceedings were heard has ceased to hold office as such or died or left New Zealand, or is incapable by reason of sickness or otherwise from acting as such, the case may be submitted to any Judge of the Supreme Court and may be settled and signed by him.
+(6) Where, since the date of the determination or decision, the Judge before whom the proceedings were heard has ceased to hold office as such or died or left New Zealand, or is incapable by reason of sickness or otherwise from acting as such, the case may be submitted to any Judge of the High Court and may be settled and signed by him.
 
 (7) The Registrar shall send the signed case to the Registrar of the Court of Appeal, and shall make a copy available to the appellant.
 
-(8) If within 14 days after the filing of the notice of appeal, or within such further time as may be allowed, the appellant does not file a case pursuant to subsection (3) of this section, the Judge may certify that the appeal has not been prosecuted.
+(8) If within 14 days after the filing of the notice of appeal, or within such further time as may be allowed, the appellant does not file a case pursuant to subsection [(3)](#DLM18505) of this section, the Judge may certify that the appeal has not been prosecuted.
 
-(9) The Supreme Court or a Judge of that Court may in its or his discretion, on the application of the appellant or intending appellant, extend any time prescribed or allowed under this section for the filing of a notice of appeal or the stating of any case.
+(9) The High Court or a Judge of that Court may in its or his discretion, on the application of the appellant or intending appellant, extend any time prescribed or allowed under this section for the filing of a notice of appeal or the stating of any case.
 
 (10) Subject to the foregoing provisions of this section, appeals under this section shall be heard in accordance with the rules of Court.
 
+<details><summary>Amendment history</summary>
+
+- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+
+</details>
+
 <a id="DLM18507"></a>
 
-#### 28 Supervisory Committee may state case for Supreme Court
+#### 28 Supervisory Committee may state case for High Court
 
-(1) The Supervisory Committee may, of its own motion or on the application of any interested party, state a case for the opinion of the Supreme Court on any question of law arising in any matter before the Supervisory Committee.
+(1) The Supervisory Committee may, of its own motion or on the application of any interested party, state a case for the opinion of the High Court on any question of law arising in any matter before the Supervisory Committee.
 
-(2) Every such case stated shall be heard and determined by the Administrative Division of the Supreme Court.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was repealed, as from 15 August 1991, by section [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60).
+
+</details>
 
 <a id="DLM18509"></a>
 
@@ -496,7 +646,7 @@ Subject to the provisions of this Act, no abortion shall be performed unless and
 
 #### 30 Supervisory Committee to set up and maintain list of certifying consultants
 
-(1) The Supervisory Committee shall set up and maintain a list of registered medical practitioners (in this Act termed certifying consultants) who may be called upon to consider cases referred to them by any registered medical practitioner and determine, in accordance with section 33 of this Act, whether to authorise an abortion.
+(1) The Supervisory Committee shall set up and maintain a list of medical practitioners (in this Act termed certifying consultants) who may be called upon to consider cases referred to them by any medical practitioner and determine, in accordance with section [33](#DLM18516) of this Act, whether to authorise an abortion.
 
 (2) Before drawing up the list, the Supervisory Committee shall determine the minimum number of certifying consultants required to ensure, so far as possible, that every woman seeking an abortion has her case considered expeditiously, and shall make that number of appointments in accordance with this section. Thereafter, the Committee shall keep that number under review, and shall from time to time make such further appointments, or revoke such number of appointments, as it considers necessary to meet any change in the circumstances.
 
@@ -512,9 +662,15 @@ Subject to the provisions of this Act, no abortion shall be performed unless and
 - (a) That an abortion should not be performed in any circumstances:
 - (b) That the question of whether an abortion should or should not be performed in any case is entirely a matter for the woman and a doctor to decide.
 
-(6) Every appointment to the list of certifying consultants shall be for a term of 1 year, but the Supervisory Committee may reappoint any practitioner on the expiry of his term.
+(6) Every appointment to the list of certifying consultants shall be for a term of one year, but the Supervisory Committee may reappoint any practitioner on the expiry of his term.
 
 (7) The Supervisory Committee may at any time, at its discretion, revoke the appointment of any certifying consultant.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” in both places it occurred. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM18512"></a>
 
@@ -533,54 +689,95 @@ Subject to the provisions of this Act, no abortion shall be performed unless and
 
 <a id="DLM18513"></a>
 
-#### 32 Procedure
+#### 32 Procedure where woman seeks abortion
 
-(1) Every registered medical practitioner who—
+(1) Every medical practitioner (in this section referred to as the woman's own doctor) who is consulted by or in respect of a female who wishes to have an abortion shall, if requested to do so by or on behalf of that female, arrange for the case to be considered and dealt with in accordance with the succeeding provisions of this section and of section [33](#DLM18516) of this Act.
 
-- (a) Is consulted by a woman who wishes to have an abortion; or
-- (b) Proposes to perform an abortion on any woman if the abortion is authorised under this Act—
+(2) If, after considering the case, the woman's own doctor considers that it may be one to which any of paragraphs [(a) to (d)](../1961/43-crimes-act-1961.md#DLM329364) of subsection (1), or (as the case may require) subsection [(3)](../1961/43-crimes-act-1961.md#DLM329364), of section 187A of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) applies, he shall comply with whichever of the following provisions is applicable, namely:
 
-shall, if requested to do so by the woman, refer the case, in accordance with the procedure for the time being prescribed by the Supervisory Committee, to 2 certifying consultants (of whom at least 1 shall be a practising obstetrician or gynaecologist) with a request that they determine, in accordance with section 33 of this Act, whether or not to authorise the performance of an abortion.
+- (a) Where he does not propose to perform the abortion himself, he shall refer the case to another medical practitioner (in this section referred to as the operating surgeon) who may be willing to perform an abortion (in the event of it being authorised in accordance with this Act); or
+- (b) Where he proposes to perform the abortion himself (in the event of it being authorised in accordance with this Act), he shall—
+  - (i) If he is himself a certifying consultant, refer the case to one other certifying consultant (who shall be a practising obstetrician or gynaecologist if the woman's own doctor is not) with a request that he, together with the woman's own doctor, determine, in accordance with section [33](#DLM18516) of this Act, whether or not to authorise the performance of an abortion; or
+  - (ii) If he is not himself a certifying consultant, refer the case to 2 certifying consultants (of whom at least one shall be a practising obstetrician or gynaecologist) with a request that they determine, in accordance with section [33](#DLM18516) of this Act, whether or not to authorise the performance of an abortion.
 
-(2) On referring a case to any certifying consultant, the practitioner shall submit to him, in writing,—
+(3) Where an operating surgeon to whom a case is referred under subsection [(2)(a)](#DLM18513) of this section is satisfied, after considering the case, that it is one to which any of paragraphs [(a) to (d)](../1961/43-crimes-act-1961.md#DLM329364) of subsection (1), or (as the case may require) subsection [(3)](../1961/43-crimes-act-1961.md#DLM329364), of section 187A of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) applies, he shall, if he is willing to perform the abortion, either—
 
-- (a) A statement that the woman is pregnant and seeks an abortion; and
-- (b) A statement of the ground or grounds on which she seeks an abortion; and
-- (c) Such other information as may be prescribed from time to time by the Supervisory Committee.
+- (a) If he is himself a certifying consultant, refer the case to one other certifying consultant (who shall be a practising obstetrician or gynaecologist if the operating surgeon is not, and who shall not be the woman's own doctor) with a request that he, together with the operating surgeon, determine, in accordance with section [33](#DLM18516) of this Act, whether or not to authorise an abortion; or
+- (b) If he is not himself a certifying consultant, refer the case to 2 certifying consultants (of whom at least one shall be a practising obstetrician or gynaecologist, and of whom one may be the woman's own doctor) with a request that they determine, in accordance with section [33](#DLM18516) of this Act, whether or not to authorise the performance of an abortion.
 
-(3) As soon as practicable after a case is referred to him under subsection (1) of this section, each certifying consultant shall consider the case and shall, if requested to do so by the patient, interview her; and at any such interview she shall be entitled to be accompanied by her own doctor (if he agrees).
+(4) Where any medical practitioner is required to refer any case to any other practitioner under this section, he shall refer it in accordance with the procedure for the time being prescribed by the Supervisory Committee.
 
-(4) The woman’s own doctor and the proposed operating surgeon shall be entitled (with the woman’s consent) to make such representations and to adduce such medical or other reports concerning the case as he thinks fit to each certifying consultant.
+(5) As soon as practicable after a case is referred to him, each certifying consultant shall consider the case and shall, if requested to do so by the patient, interview her; and at any such interview she shall be entitled to be accompanied by her own doctor (if he agrees).
 
-(5) Every certifying consultant may, in considering any case, with the consent of the woman, consult with any other person (whether or not a registered medical practitioner) as he thinks fit in order to assist him in his consideration of the case, but he shall not disclose the woman’s identity to any such person without her consent.
+(6) The woman's own doctor and the proposed operating surgeon shall be entitled (with the patient's consent) to make such representations and to adduce such medical or other reports concerning the case as he thinks fit to each certifying consultant.
+
+(7) Every certifying consultant may, in considering any case, with the consent of the patient, consult with any other person (whether or not a medical practitioner) as he thinks fit in order to assist him in his consideration of the case, but he shall not disclose the patient's identity without her consent.
+
+(8) Notwithstanding anything in this section, or in section [33](#DLM18516) of this Act, no certifying consultant shall be obliged to determine any case without first interviewing and examining the patient.
+
+<details><summary>Amendment history</summary>
+
+- Section 32 was substituted, as from 10 July 1978, by section 2(1) Contraception, Sterilisation, and Abortion Amendment Act 1978 (1978 No 5).
+- Subsections (1), (2)(a), (4), and (7) were amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM18516"></a>
 
 #### 33 Determination of case
 
-(1) If, after considering the case, the certifying consultants are of the opinion that the case is one to which any of paragraphs (a) to (d) of subsection (1), or (as the case may require) subsection (3), of section 187A of the Crimes Act 1961 applies, they shall forthwith issue in accordance with subsection (5) of this section, a certificate in the prescribed form authorising the performance of an abortion.
+(1) If, after considering the case, the certifying consultants are of the opinion that the case is one to which any of paragraphs [(a) to (d)](../1961/43-crimes-act-1961.md#DLM329364) of subsection (1), or (as the case may require) subsection [(3)](../1961/43-crimes-act-1961.md#DLM329364), of section 187A of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) applies, they shall forthwith issue in accordance with subsection [(5)](#DLM18516) of this section, a certificate in the prescribed form authorising the performance of an abortion.
 
 (2) If the certifying consultants are of the contrary opinion, they shall refuse to authorise the performance of an abortion.
 
-(3) If one of the certifying consultants is of the opinion that the case is one to which any of the said provisions applies and the other consultant is of the contrary opinion, they shall refer the case to another registered medical practitioner for his opinion, being a registered medical practioner who is on the list of certifying consultants maintained under section 30(1) of this Act.
+(3) If one of the certifying consultants is of the opinion that the case is one to which any of the said provisions applies and the other consultant is of the contrary opinion, they shall refer the case to another medical practitioner for his opinion, being a medical practitioner who is on the list of certifying consultants maintained under section [30(1)](#DLM18510) of this Act.
 
-(4) If that other registered medical practitioner is of the opinion that the case is one to which any of the said provisions applies, the certifying consultant who is of the same opinion shall issue, in accordance with subsection (5) of this section, a certificate in the prescribed form authorising the performance of an abortion.
+(4) If that other medical practitioner is of the opinion that the case is one to which any of the said provisions applies, the certifying consultant who is of the same opinion shall issue, in accordance with subsection [(5)](#DLM18516) of this section, a certificate in the prescribed form authorising the performance of an abortion.
 
-(5) Where 2 certifying consultants determine that they should authorise an abortion, they shall satisfy themselves that an operating surgeon is available to the woman, and shall forward the said certificate to the holder of the licence in respect of the licensed institution in which the abortion is to be performed.
+(5) Where 2 certifying consultants determine that they should authorise an abortion, they shall forward the said certificate to the holder of the licence in respect of the licensed institution in which the abortion is to be performed.
+
+(5A) Where the operating surgeon is not one of the certifying consultants issuing the certificate, he shall endorse on the certificate a statement that he is willing to perform an abortion on the patient to whom the certificate relates, but a failure to comply with this requirement shall not invalidate the certificate for the purposes of section [37(1)(b)](#DLM18527) of this Act or section [187A(4)](../1961/43-crimes-act-1961.md#DLM329364) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
 (6) If, in respect of any case, any certifying consultant has not reached a decision within 14 days after it was referred to him, he shall advise the Supervisory Committee in writing of the matter, and of the reasons for the delay.
+
+<details><summary>Amendment history</summary>
+
+- Subsections (3) and (4) were amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” wherever it occurred. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (5) was amended, as from 10 July 1978, by section (3)(1) Contraception, Sterilisation, and Abortion Amendment Act 1978 (1978 No 5) by repealing the words “satisfy themselves that an operating surgeon is available to the woman, and shall”.
+- Subsection (5A) was inserted, as from 10 July 1978, by section (3)(2) Contraception, Sterilisation, and Abortion Amendment Act 1978 (1978 No 5).
+
+</details>
+
+<a id="DLM18520"></a>
+
+#### 33A Performance of abortion by other practitioner
+
+Nothing in section [32](#DLM18513) or section [33](#DLM18516) of this Act shall prohibit the performance of an abortion duly authorised in accordance with those sections by any medical practitioner who is not the operating surgeon within the meaning of section [32](#DLM18513) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 33A was inserted, as from 10 July 1978, by section 4 Contraception, Sterilisation, and Abortion Amendment Act 1978 (1978 No 5).
+- Section 33A was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM18523"></a>
 
 #### 34 Special provisions where patient mentally subnormal
 
-In any case where the patient lacks the capacity to consent, by reason of any mental incapacity, to an abortion, the persons charged, under section 33 of this Act, with determining whether to authorise the abortion shall, before determining the case, consult with a registered medical practitioner or other person believed by them to be qualified and experienced in the field and able to make an assessment of the patient’s condition and the likely effect on it of the continuance of the pregnancy or an abortion.
+In any case where the patient lacks the capacity to consent, by reason of any mental incapacity, to an abortion, the persons charged, under section [33](#DLM18516) of this Act, with determining whether to authorise the abortion shall, before determining the case, consult with a medical practitioner or other person believed by them to be qualified and experienced in the field and able to make an assessment of the patient's condition and the likely effect on it of the continuance of the pregnancy or an abortion.
+
+<details><summary>Amendment history</summary>
+
+- Section 34 was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered”. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM18525"></a>
 
 #### 35 Counselling
 
-When the certifying consultants have made a decision in any case (whether they have decided to authorise or to refuse to authorise the performance of an abortion), they shall (in consultation, where practicable, with the woman’s own doctor) advise her of her right to seek counselling from any appropriate person or agency.
+When the certifying consultants have made a decision in any case (whether they have decided to authorise or to refuse to authorise the performance of an abortion), they shall (in consultation, where practicable, with the woman's own doctor) advise her of her right to seek counselling from any appropriate person or agency.
 
 <a id="DLM18526"></a>
 
@@ -597,19 +794,19 @@ When the certifying consultants have made a decision in any case (whether they h
 (1) Every person who—
 
 - (a) Performs an abortion elsewhere than in a licensed institution; or
-- (b) Performs an abortion otherwise than in pursuance of a certificate issued by 2 certifying consultants under section 33 of this Act,—
+- (b) Performs an abortion otherwise than in pursuance of a certificate issued by 2 certifying consultants under section [33](#DLM18516) of this Act,—
 
 commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 6 months or a fine not exceeding $1,000.
 
-(2) Nothing in subsection (1) of this section shall apply to the performance of an abortion by a medical practitioner who believes that abortion is immediately necessary to save the life of the patient or to prevent serious permanent injury to her physical or mental health.
+(2) Nothing in subsection [(1)](#DLM18527) of this section shall apply to the performance of an abortion by a medical practitioner who believes that abortion is immediately necessary to save the life of the patient or to prevent serious permanent injury to her physical or mental health.
 
-(3) It shall be a defence to a charge brought under subsection (1)(b) of this section if the defendant shows that he believed that a certificate had been issued in respect of the patient.
+(3) It shall be a defence to a charge brought under subsection [(1)(b)](#DLM18527) of this section if the defendant shows that he believed that a certificate had been issued in respect of the patient.
 
 <a id="DLM18528"></a>
 
-#### 38 Crimes Act 1961 not affected
+#### 38 [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) not affected
 
-Nothing in sections 11 to 37 of this Act shall limit or affect any of the provisions of the Crimes Act 1961.
+Nothing in sections [11 to 37](#DLM18171) of this Act shall limit or affect any of the provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
 <a id="DLM18529"></a>
 
@@ -627,9 +824,9 @@ No member of the Supervisory Committee, and no certifying consultant, shall be p
 
 #### 41 Fees and travelling allowances
 
-(1) The Supervisory Committee is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+(1) The Supervisory Committee is hereby declared to be a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(2) There shall be paid to the members of the Supervisory Committee, and of every committee appointed by it, and to every person co-opted under section 16 of this Act by the Supervisory Committee or any committee appointed by it, and to every certifying consultant, out of money from time to time appropriated by Parliament for the purpose, remuneration by way of salary, fees, and allowances and travelling allowances and expenses, in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if, in the case of each such committee, the committee were a statutory Board within the meaning of that Act, and as if, in the case of every certifying consultant, he were a member of such a Board.
+(2) There shall be paid to the members of the Supervisory Committee, and of every committee appointed by it, and to every person co-opted under section [16](#DLM18181) of this Act by the Supervisory Committee or any committee appointed by it, and to every certifying consultant, out of money from time to time appropriated by Parliament for the purpose, remuneration by way of salary, fees, and allowances and travelling allowances and expenses, in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if, in the case of each such committee, the committee were a statutory Board within the meaning of that Act, and as if, in the case of every certifying consultant, he were a member of such a Board.
 
 <a id="DLM18532"></a>
 
@@ -637,7 +834,13 @@ No member of the Supervisory Committee, and no certifying consultant, shall be p
 
 (1) The costs of and incidental to the administration and operation of this Act shall be met out of money from time to time appropriated by Parliament for the purpose.
 
-(2) All fees from time to time payable under this Act shall be paid into the Public Account.
+(2) All fees from time to time payable under this Act shall be paid into a Departmental Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 1 July 1989, by section [86](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the words “a Departmental Bank Account” for the words “the Public Account”.
+
+</details>
 
 <a id="DLM18534"></a>
 
@@ -660,20 +863,20 @@ The Governor-General may from time to time by Order in Council make regulations 
 - (b) Unlawfully uses on herself, or permits to be used on her, any instrument; or
 - (c) Unlawfully uses on herself, or permits to be used on her, any other means whatsoever.
 
-(2) For the purposes of subsection (1) of this section the term “miscarriage” means—
+(2) For the purposes of subsection [(1)](#DLM18535) of this section the term **miscarriage** means—
 
 - (a) The destruction or death of an embryo or fetus after implantation; or
 - (b) The premature expulsion or removal of an embryo or fetus after implantation, otherwise than for the purpose of inducing the birth of a fetus believed to be viable or removing a fetus that has died.
 
-(3) For the purpose of determining whether any act referred to in subsection (1) of this section is or is not done unlawfully the provisions of section 187a of the Crimes Act 1961, so far as they are applicable and with the necessary modifications, shall apply.
+(3) For the purpose of determining whether any act referred to in subsection [(1)](#DLM18535) of this section is or is not done unlawfully the provisions of section [187A](../1961/43-crimes-act-1961.md#DLM329364) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), so far as they are applicable and with the necessary modifications, shall apply.
 
-(4) The provisions of subsection (1) of this section shall apply whether or not the poison, drug, thing, instrument, or means administered or used was in fact capable of procuring miscarriage.
+(4) The provisions of subsection [(1)](#DLM18535) of this section shall apply whether or not the poison, drug, thing, instrument, or means administered or used was in fact capable of procuring miscarriage.
 
 <a id="DLM18537"></a>
 
 #### 45 Records of abortions to be forwarded to Supervisory Committee
 
-(1) Without limiting anything in section 36 of this Act, every medical practitioner who performs an abortion, or any other medical or surgical procedure that could-lead to or effect a subsequent unnatural miscarriage, shall make a record thereof and of the reasons therefor, and shall, within 1 month after performing the abortion or other procedure, forward a copy of the record to the Supervisory Committee.
+(1) Without limiting anything in section [36](#DLM18526) of this Act, every medical practitioner who performs an abortion, or any other medical or surgical procedure that could lead to or effect a subsequent unnatural miscarriage, shall make a record thereof and of the reasons therefor, and shall, within one month after performing the abortion or other procedure, forward a copy of the record to the Supervisory Committee.
 
 (2) No such record shall give the name or address of the patient.
 
@@ -683,7 +886,7 @@ The Governor-General may from time to time by Order in Council make regulations 
 
 #### 46 Conscientious objection
 
-(1) Notwithstanding anything in any other enactment, or any rule of law, or the terms of any oath or of any contract (whether of employment or otherwise), no registered medical practitioner, registered nurse, or other person shall be under any obligation—
+(1) Notwithstanding anything in any other enactment, or any rule of law, or the terms of any oath or of any contract (whether of employment or otherwise), no medical practitioner, nurse, or other person shall be under any obligation—
 
 - (a) To perform or assist in the performance of an abortion or any operation undertaken or to be undertaken for the purpose of rendering the patient sterile:
 - (b) To fit or assist in the fitting, or supply or administer or assist in the supply or administering, of any contraceptive, or to offer or give any advice relating to contraception,—
@@ -692,11 +895,17 @@ if he objects to doing so on grounds of conscience.
 
 (2) It shall be unlawful for any employer—
 
-- (a) To deny to any employee or prospective employee any employment, accommodation, goods, service, right, title, privilege, or benefit merely because that grounds of conscience to do any act referred to in subsection (1) of this section; or employee or prospective employee objects on
+- (a) To deny to any employee or prospective employee any employment, accommodation, goods, service, right, title, privilege, or benefit merely because that employee or prospective employee objects on grounds of conscience to do any act referred to in subsection [(1)](#DLM18538) of this section; or
 - (b) To make the provision or grant to any employee or prospective employee of any employment, accommodation, goods, service, right, title, privilege, or benefit conditional upon that other person doing or agreeing to do any thing referred to in that subsection.
 
-(3) Every person who suffers any loss by reason of any act or omission rendered unlawful by subsection (2) of this section shall be entitled to recover damages from the person responsible for the act or omission.
+(3) Every person who suffers any loss by reason of any act or omission rendered unlawful by subsection [(2)](#DLM18538) of this section shall be entitled to recover damages from the person responsible for the act or omission.
 
-(4) Nothing in this section shall limit or affect the provisions of section 5 of this Act or section 43a of the Medical Practitioners Act 1968 (as inserted by section 2 of the Medical Practitioners Amendment Act 1977).
+(4) Nothing in this section limits or affects the provisions of section [5](#DLM18149).
 
-This Act is administered in the Department of Justice.
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” in both places it occurred. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Subsection (4) was substituted, as from 1 July 1996, by section 143(1) Medical Practitioners Act 1995 (1995 No 95). *See* clause 2 Medical Practitioners Act Commencement Order 1996 (SR 1996/162).
+- Subsection (4) was substituted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
