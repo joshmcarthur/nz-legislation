@@ -9,11 +9,11 @@ assent: "2000-11-14"
 
 # Fair Trading Amendment Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/64-fair-trading-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/64-fair-trading-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/64-fair-trading-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/64/en/2000-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/64-fair-trading-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/64-fair-trading-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/64-fair-trading-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/64/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 14 November 2000
 
-**Commencement:** see section 2
+This Act is administered in the Ministry of Economic Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +23,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Fair Trading Amendment Act 2000.
 
-(2) In this Act, the Fair Trading Act 1986 is called “the principal Act”.
+(2) In this Act, the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) is called “the principal Act”.
 
 <a id="DLM76808"></a>
 
@@ -35,15 +35,13 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 False representations
 
-Section 13 of the principal Act is amended by—
+Section [13](../1986/121-fair-trading-act-1986.md#DLM96908) of the principal Act is amended by—
 
 - (a) omitting the words “Falsely represent” in each place where they occur, and substituting in each case the words “make a false or misleading representation”; and
-- (b) inserting in the heading, after the word **“False”**, the words **“or misleading”**.
+- (b) inserting in the heading, after the word **False**, the words **or misleading**.
 
 **Legislative history**
 
-9 November 2000 Divided from the Statutes Amendment Bill (No 7) as reported from the Justice and Electoral Committee (Bill 334–A2), third reading
+9 November 2000 Divided from the Statutes Amendment Bill (No 7) as reported from the Justice and Electoral Committee (Bill 334-A2), third reading
 
 14 November 2000 Royal assent
-
-This Act is administered in the Ministry of Economic Development.
