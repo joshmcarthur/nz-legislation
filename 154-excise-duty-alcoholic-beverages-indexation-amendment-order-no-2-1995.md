@@ -1,0 +1,147 @@
+---
+title: "Excise Duty (Alcoholic Beverages Indexation) Amendment Order (No 2) 1995"
+work: "secondary-legislation/pco-drafted/1995/154"
+number: "SR 1995/154"
+gazetted: "1995-07-27"
+---
+
+<a id="DLM202209"></a>
+
+# Excise Duty (Alcoholic Beverages Indexation) Amendment Order (No 2) 1995
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/154-excise-duty-alcoholic-beverages-indexation-amendment-order-no-2-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/154-excise-duty-alcoholic-beverages-indexation-amendment-order-no-2-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/154-excise-duty-alcoholic-beverages-indexation-amendment-order-no-2-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/154/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+This order is administered in New Zealand Customs.
+
+<a id="DLM202212"></a>
+
+## Preamble
+
+At Wellington this 24th day of July 1995
+
+PURSUANT to section 118CB of the Customs Act 1966, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
+
+<a id="DLM202215"></a>
+
+#### 1 Title and commencement
+
+(1) This order may be cited as the Excise Duty (Alcoholic Beverages Indexation) Amendment Order (No 2) 1995.
+
+(2) This order shall come into force on the 1st day of September 1995.
+
+<a id="DLM202216"></a>
+
+#### 2 Tariff Schedule
+
+Schedule 3 to the Customs Act 1966 is hereby amended by revoking so much as relates to Excise item numbers 99.10.25F, 99.10.50G, 99.20.10C, 99.20.20L, 99.25.10E, 99.25.20B, 99.30.15K, 99.30.25G, 99.30.35D, 99.30.45A, 99.30.50H, 99.30.60E, 99.30.70B, 99.30.75C, 99.30.85L, 99.30.95H, 99.35.20H, 99.35.40B, 99.35.50K, 99.40.20A, 99.40.30J, 99.40.40F, 99.40.45G, 99.40.55D, 99.40.65A, 99.45.10F, 99.45.15G, 99.45.20G, 99.45.25D, 99.45.30L, 99.45.35A, 99.45.40H, 99.45.45J, 99.45.72F, 99.45.76J, 99.45.78E, 99.45.80G, 99.45.85H, 99.45.90D, 99.50.11H, 99.50.14B, 99.50.40A, 99.50.50J, 99.50.60F, 99.50.65G, 99.50.75D, and 99.50.85A, and substituting the items and rates of duty set out in the [Schedule](#DLM202218) to this order.
+
+<a id="DLM202217"></a>
+
+#### 3 Revocation
+
+The Excise Duty (Alcoholic Beverages Indexation) Amendment Order 1995 (S.R. 1995/16) is hereby revoked.
+
+<a id="DLM202218"></a>
+
+## Schedule Excise Duties
+
+<a id="DLM202219"></a>
+
+###### Goods Prescribed by the Third Schedule to the Customs Act 1966
+
+NOTES—
+
+- (1.) Subject to these Notes, interpretation of this Schedule shall be governed by the same General Rules of Interpretation applicable to the [First](../../../act/public/1988/155-tariff-act-1988.md#DLM137538) Schedule to the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767).
+- (2.) For the purpose of the description of goods in this Schedule, the terms **Tariff item** and **Tariff heading** have the same meaning as in section [2](../../../act/public/1988/155-tariff-act-1988.md#DLM136773) of the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767).
+- (3.) The term **Excise item number** means excise items identified by six digits and one alphabetical check letter and includes the heading thereto so identified.
+
+| Excise Item Number | Goods | Unit | Rates of Duty |
+| --- | --- | --- | --- |
+| **99.10** | **Beer made from malt which, if imported, would be classified within Tariff item 2203.00.12, 2203.00.22, 2203.00.31 or 2203.00.39:** |  |  |
+|  | . |  |  |
+|  |  |  |  |
+| **99.20** | **Wine of fresh grapes, and grape must with fermentation prevented or arrested by the addition of alcohol, including sparkling, fortified and table wine which, if imported, would be classified within Tariff item 2204.10.01, 2204.10.18, 2204.21.12, 2204.21.18, 2204.29.12 or 2204.29.18:** |  |  |
+|  |  |  |  |
+|  |  |  |  |
+| **99.25** | **Vermouth and other wine of fresh grapes flavoured with plants or aromatic substances which, if imported, would be classified within Tariff item 2205.10.11, 2205.10.19, 2205.10.32, 2205.10.38, 2205.90.11, 2205.90.19, 2205.90.32 or 2205.90.38:** |  |  |
+|  |  |  |  |
+|  |  |  |  |
+| **99.30** | **Other fermented beverages (for example, cider, perry, mead) which, if imported, would be classified within Tariff item 2206.00.08, 2206.00.18, 2206.00.28, 2206.00.32, 2206.00.37, 2206.00.47, 2206.00.57, 2206.00.68, 2206.00.79 or 2206.00.89:** |  |  |
+|  | – Fruit wine and vegetable wine: |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  | – Other: |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+| **99.35** | **Undenatured ethyl alcohol of an alcoholic strength by volume of 80% vol or higher, and ethyl alcohol and other spirits, denatured of any strength which, if imported, would be classified within Tariff item 2207.10.19, 2207.10.29, 2207.20.01 or 2207.20.39:** |  |  |
+|  | – Undenatured ethyl alcohol of an alcoholic strength by volume of 80% vol or higher: |  |  |
+|  | – – Rectified spirits of wine: |  |  |
+|  |  |  |  |
+|  | – – Other kinds: |  |  |
+|  |  |  |  |
+|  | – Ethyl alcohol and other spirits, denatured, of any strength: |  |  |
+|  |  |  |  |
+| **99.40** | **Undenatured ethyl alcohol of an alcoholic strength by volume of less than 80% vol; spirits, liqueurs and other spirituous beverages of a kind used for the manufacture of beverages:** |  |  |
+|  | – Compound alcoholic preparations of a kind used for the manufacture of beverages which, if imported, would be classified within Tariff item 2208.10.07, 2208.10.17, 2208.10.28, 2208.10.39, 2208.10.49 or 2208.10.59: |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+| **99.45** | **– Spirits and spirituous beverages which, if imported, would be classified within Tariff item 2208.20.04, 2208.20.08, 2208.20.19, 2208.20.29, 2208.30.04, 2208.30.08, 2208.30.19, 2208.40.04, 2208.40.08, 2208.40.19, 2208.50.04, 2208 50.08, 2208.50.19, 2208.90.35, 2208.90.37, 2208.90.48, 2208.90.56, 2208.90.60, 2208.90.67, 2208.90.79, 2208.90.89 or 2208.90.99:** |  |  |
+|  | – – Spirits and spirituous beverages the strength of which can be ascertained by OIML hydrometer: |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  | – – Other: |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+| **99.50** | **– Cordials, liqueurs and bitters which, if imported, would be classified within Tariff item 2208.90.05, 2208.90.08, 2208.90.14, 2208.90.16, 2208.90.17, 2208.90.22, 2208.90.25 or 2208.90.28:** |  |  |
+|  | – – Bitters: |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  | – – Other: |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- The Schedule was amended, as from 1 January 1996, by clause 4 Excise Duty (Alcoholic Beverages Indexation) Amendment Order 1995 (SR 1995/302) by revoking those parts of the Schedule relating to Excise numbers 99.40.20A, 99.40.30J, 99.40.40F, 99.40.45G, 99.40.55D, and 99.40.65A.
+- The Schedule was amended, as from 1 July 1996, by clause 3(2) Excise Duty (Alcoholic Beverages Indexation) Amendment Order 1996 (SR 1996/156) by revoking those parts of the Schedule relating to Excise numbers 99.10.25F, 99.10.50G, 99.20.10C, 99.20.20L, 99.25.10E, 99.25.20B, 99.30.15K, 99.30.25G, 99.30.35D, 99.30.50H, 99.30.60E, 99.30.70B, 99.30.75C, 99.30.85L, 99.30.95H, 99.35.20H, 99.35.40B, 99.35.50K, 99.45.10F, 99.45.15G, 99.45.20C, 99.45.25D, 99.45.30L., 99.45.35A, 99.45.40H, 99.45.45J, 99.45.72F, 99.45.76J, 99.45.78E, 99.45.80G, 99.45.85H, 99.45.90D, 99.50.11H, 99.50.14B, 99.50.40A, 99.50.50J, 99.50.60F, 99.50.65G, 99.50.75D, and 99.50.85A..
+
+</details>
+
+Marie Shroff,
+
+Clerk of the Executive Council.
+
+<a id="DLM202227"></a>
+
+## Explanatory note
+
+*This note is not part of the order, but is intended to indicate its general effect.*
+
+This order, which comes into effect on 1 September 1995, adjusts the excise duties on alcoholic beverages to reflect the movement in the Consumers Price Index over the 2 quarters ending 31 March 1995 and 30 June 1995.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 27 July 1995.
