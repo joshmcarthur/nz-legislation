@@ -9,13 +9,17 @@ assent: "1992-03-23"
 
 # Southland Flood Relief Committee Empowering Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1992/1-southland-flood-relief-committee-empowering-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1992/1-southland-flood-relief-committee-empowering-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1992/1-southland-flood-relief-committee-empowering-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/private/1992/1/en/1992-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1992/1-southland-flood-relief-committee-empowering-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1992/1-southland-flood-relief-committee-empowering-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1992/1-southland-flood-relief-committee-empowering-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/private/1992/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 23 March 1992
 
 An Act to discharge the Southland Flood Relief Committee from the administration of certain moneys held in trust for the charitable purpose of providing relief or assistance to persons suffering financial hardship due to loss or damage from floods occurring in Southland in January 1984, and to appoint trustees to administer the unexpended balance of the fund for the relief of those persons who have suffered financial hardship due to loss or damage from any subsequent flooding, or other natural disaster
 
-Whereas—
+<a id="DLM115334"></a>
+
+## Preamble
+
+WHEREAS—
 
 - (a) Extensive flooding occurred in Southland in January 1984:
 - (b) The Government appointed a committee to administer funds provided for the relief of persons suffering financial hardship due to loss or damage as a result of that flooding:
@@ -29,7 +33,7 @@ Whereas—
 - (j) It is desirable for this purpose to release the committee from the administration of the fund, and to vest its administration in the trustees hereinafter named:
 - (k) Owing to the difficulty in identifying the very large number of contributors throughout New Zealand and the impracticality of calling a meeting of such contributors, the objects of this Act cannot be achieved readily otherwise than by legislation:
 
-Be it therefore enacted by the Parliament of New Zealand as follows:
+BE IT THEREFORE ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM115337"></a>
 
@@ -43,11 +47,11 @@ This Act may be cited as the Southland Flood Relief Committee Empowering Act 199
 
 In this Act, unless the context otherwise requires,—
 
-“Committee” means the Southland Flood Relief Committee, comprising the persons who held office in January 1984 as the Mayor of the City of Invercargill, the Chairman of the County of Southland, and the Chairman of the County of Wallace:
+**Committee** means the Southland Flood Relief Committee, comprising the persons who held office in January 1984 as the Mayor of the City of Invercargill, the Chairman of the County of Southland, and the Chairman of the County of Wallace
 
-“Fund” means the money accumulated from subscriptions, donations, subsidy, interest, or however otherwise received, and held for the relief of persons suffering financial hardship due to loss or damage from flooding occurring in Southland in January 1984:
+**Fund** means the money accumulated from subscriptions, donations, subsidy, interest, or however otherwise received, and held for the relief of persons suffering financial hardship due to loss or damage from flooding occurring in Southland in January 1984
 
-“Trustees” means the persons vested with the administration of the unexpended balance of the fund under section 5 of this Act, being those persons from time to time holding office as the Mayor of the City of Invercargill, the Mayor of the Southland District, and the Mayor of the Gore District.
+**Trustees** means the persons vested with the administration of the unexpended balance of the fund under section [5](#DLM115347) of this Act, being those persons from time to time holding office as the Mayor of the City of Invercargill, the Mayor of the Southland District, and the Mayor of the Gore District.
 
 <a id="DLM115345"></a>
 
@@ -65,7 +69,7 @@ On payment or making over to the trustees of the unexpended balance of the fund,
 
 #### 5 Fund to vest in trustees
 
-The unexpended balance remaining in the fund, together with any interest on it, is hereby vested in the trustees, as if the same were funds held in a charitable trust pursuant to the Charitable Trusts Act 1957.
+The unexpended balance remaining in the fund, together with any interest on it, is hereby vested in the trustees, as if the same were funds held in a charitable trust pursuant to The [Charitable Trusts Act 1957](../../public/1957/18-charitable-trusts-act-1957.md#DLM308795).
 
 <a id="DLM115348"></a>
 
@@ -85,11 +89,18 @@ The trustees shall administer the fund in their absolute discretion to meet from
 
 #### 8 Time limit of 20 years
 
-If, on the expiry of the period of 20 years after the date of commencement of this Act, there is any unapplied money remaining in the fund, the trustees shall wind up the fund and apply the unexpended balance of the fund towards such charitable purpose or purposes (within the meaning of the Income Tax Act 1976) in Southland as the trustees in their absolute discretion think fit.
+If, on the expiry of the period of 20 years after the date of commencement of this Act, there is any unapplied money remaining in the fund, the trustees shall wind up the fund and apply the unexpended balance of the fund towards such charitable purpose or purposes (within the meaning of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) in Southland as the trustees in their absolute discretion think fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 8 was amended by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976” with application as from the 1995-96 income year.
+- Section 8 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+
+</details>
 
 <a id="DLM115353"></a>
 
-#### 9 Costs of promotion, etc.
+#### 9 Costs of promotion, etc
 
 The trustees shall charge against and pay out of the unexpended balance of the fund all costs, charges, disbursements, and expenses incurred by the committee or the trustees in the preparation, promotion, and passing of this Act.
 
