@@ -9,11 +9,9 @@ assent: "2000-12-12"
 
 # Tauranga District Council (Route K Toll) Empowering Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/local/2000/1/en/2000-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/local/2000/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 12 December 2000
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -39,19 +37,19 @@ In this Act, unless the context otherwise requires,—
 
 **Council** means the Tauranga District Council
 
-**PJK Junction** means the junction that
+**PJK Junction** means the junction that—
 
-- (a) is shown on the plan in Schedule 1; and
+- (a) is shown on the plan in Schedule [1](#DLM85353); and
 - (b) is the junction between Route K, the Waikareao Expressway (Route P), and Route J; and
 - (c) is to be constructed on a piece of land containing 49.9236 hectares, more or less, situated in the Tauranga Survey District, and being part of Allotment 523, Te Papa Parish (which Allotment is shown on SO Plan 1826A)
 
-**Route K** means the road (approximately 4.5 kilometres in length) between State Highway 29 and the beginning of the PJK Junction to be constructed on the land described in Schedule 2; and includes all necessary approaches, links, buildings, erections, structures, and other works
+**Route K** means the road (approximately 4.5 kilometres in length) between State Highway 29 and the beginning of the PJK Junction to be constructed on the land described in Schedule [2](#DLM85355); and includes all necessary approaches, links, buildings, erections, structures, and other works
 
-**special consultative procedure** means, in relation to a proposal, the procedure prescribed by section 716A of the Local Government Act 1974
+**special consultative procedure** means, in relation to a proposal, the procedure prescribed by section [716A](../../public/1974/66-local-government-act-1974.md#DLM425273) of the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531)
 
 **working day** means any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 <a id="DLM85337"></a>
@@ -66,7 +64,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Application of tolls payable under this Act
 
-The Council may use the tolls levied and collected under this Act only for the purposes of paying costs, charges, and expenses incurred by the Council—
+The Council may use the tolls levied and collected under this Act only for the purposes of paying costs, charges, and expenses incurred by the Council-
 
 - (a) in constructing and maintaining Route K, the interchange between Route K and State Highway 29, and the PJK Junction; and
 - (b) in constructing and maintaining toll barriers, toll houses, and other works on Route K; and
@@ -78,16 +76,16 @@ The Council may use the tolls levied and collected under this Act only for the p
 
 (1) The Council must, in accordance with the special consultative procedure, prepare and adopt, for the financial year beginning on 1 July 2001 and for each subsequent financial year, a report setting out a set of estimates in relation to the tolls to be collected and applied under this Act.
 
-(2) The report prepared and adopted under subsection (1) (which must be prepared and adopted by the Council at the same time as it prepares and adopts its annual plan under section 223D of the Local Government Act 1974) must be separate from that annual plan.
+(2) The report prepared and adopted under subsection [(1)](#DLM85339) (which must be prepared and adopted by the Council at the same time as it prepares and adopts its annual plan under section [223D](../../public/1974/66-local-government-act-1974.md#DLM419605) of the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531)) must be separate from that annual plan.
 
-(3) The estimates to be set out in the report required by subsection (1) are the Council’s estimates of—
+(3) The estimates to be set out in the report required by subsection [(1)](#DLM85339) are the Council's estimates of—
 
 - (a) the total amount that, in the financial year to which the report relates, the Council expects to receive by way of tolls levied and collected under this Act; and
 - (b) the date on which tolls in respect of the use of Route K will cease to be levied and collected and the use of Route K will become toll-free to the public.
 
-(4) The Council must, not later than 5 working days after giving public notice under section 716A(1)(b) of the Local Government Act 1974 of a proposal to adopt a report under subsection (1) of this section, send a copy of the proposal to the Secretary (within the meaning of the Land Transport Act 1998).
+(4) The Council must, not later than 5 working days after giving public notice under section [716A(1)(b)](../../public/1974/66-local-government-act-1974.md#DLM425273) of the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531) of a proposal to adopt a report under subsection [(1)](#DLM85339) of this section, send a copy of the proposal to the Secretary (within the meaning of the [Land Transport Act 1998](../../public/1998/110-land-transport-act-1998.md#DLM433612)).
 
-(5) A report under subsection (1) of this section must be adopted, before the end of the third month of the financial year to which the report relates, at a meeting of the Council.
+(5) A report under subsection [(1)](#DLM85339) of this section must be adopted, before the end of the third month of the financial year to which the report relates, at a meeting of the Council.
 
 (6) Where the Council adopts a report under this section, it—
 
@@ -97,14 +95,14 @@ The Council may use the tolls levied and collected under this Act only for the p
   - (i) free of charge; or
   - (ii) at a reasonable charge; and
 - (d) must, within 20 working days after its adoption, send copies of that report to—
-  - (i) the Secretary (within the meaning of the Land Transport Act 1998); and
+  - (i) the Secretary (within the meaning of the [Land Transport Act 1998](../../public/1998/110-land-transport-act-1998.md#DLM433612)); and
   - (ii) the Controller and Auditor-General; and
   - (iii) the Parliamentary Library.
 
 (7) Nothing in this section—
 
-- (a) limits the Council’s obligations in respect of its annual plan; or
-- (b) prevents the Council including the estimates referred to in subsection (3) of this section both in its annual plan and in the separate report required by subsection (1) of this section.
+- (a) limits the Council's obligations in respect of its annual plan; or
+- (b) prevents the Council including the estimates referred to in subsection [(3)](#DLM85339) of this section both in its annual plan and in the separate report required by subsection [(1)](#DLM85339) of this section.
 
 <a id="DLM85340"></a>
 
@@ -115,7 +113,7 @@ The Council may use the tolls levied and collected under this Act only for the p
 - (a) a statement setting out the rates of the tolls payable under this Act at any time in that financial year:
 - (b) a statement of the total amount collected by way of tolls under this Act in that financial year, which statement must include the total amount collected in that financial year in respect of each type of vehicle in respect of which a toll was payable:
 - (c) a statement of the total amount of any money (other than tolls) paid to the Council under this Act in that financial year:
-- (d) a statement of the way in which the total amount col-lected by way of tolls under this Act in that financial year has been applied, which statement must specify, in relation to that financial year,—
+- (d) a statement of the way in which the total amount collected by way of tolls under this Act in that financial year has been applied, which statement must specify, in relation to that financial year,—
   - (i) the amount used in meeting costs, charges, and expenses of constructing Route K:
   - (ii) the amount used in meeting costs, charges, and expenses of maintaining Route K:
   - (iii) the amount used in meeting costs, charges, and expenses of constructing the interchange between Route K and State Highway 29:
@@ -126,11 +124,11 @@ The Council may use the tolls levied and collected under this Act only for the p
   - (viii) the amount used in meeting costs, charges, and expenses of maintaining toll barriers, toll houses, and other works on Route K:
   - (ix) the amount used in meeting costs, charges, and expenses of operating toll facilities that are located on Route K and relate to the levying and collection of the tolls:
   - (x) particulars of the manner in which the balance of that total amount has been applied, which particulars must include, where any part of that balance has been paid into an account, the name of that account and the amount paid into it in that financial year:
-  - (xi) any amounts, being tolls collected under this Act in earlier financial years or amounts derived from tolls collected under this Act in earlier financial years, that have been used in that financial year to meet costs, charges, and expenses of the kind listed in subparagraphs (i) to (ix).
+  - (xi) any amounts, being tolls collected under this Act in earlier financial years or amounts derived from tolls collected under this Act in earlier financial years, that have been used in that financial year to meet costs, charges, and expenses of the kind listed in subparagraphs [(i) to (ix)](#DLM85340).
 
-(2) The report prepared and adopted under subsection (1) of this section (which must be prepared and adopted by the Council at the same time as it prepares and adopts its annual report under section 223E of the Local Government Act 1974) must be separate from that annual report.
+(2) The report prepared and adopted under subsection [(1)](#DLM85340) of this section (which must be prepared and adopted by the Council at the same time as it prepares and adopts its annual report under section [223E](../../public/1974/66-local-government-act-1974.md#DLM419610) of the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531)) must be separate from that annual report.
 
-(3) The report adopted under subsection (1) of this section must be adopted before the end of the fifth month after the close of the financial year to which the report relates.
+(3) The report adopted under subsection [(1)](#DLM85340) of this section must be adopted before the end of the fifth month after the close of the financial year to which the report relates.
 
 (4) Where the Council adopts a report under this section, it—
 
@@ -140,14 +138,14 @@ The Council may use the tolls levied and collected under this Act only for the p
   - (i) free of charge; or
   - (ii) at a reasonable charge; and
 - (d) must, within 20 working days after its adoption, send copies of that report to—
-  - (i) the Secretary (within the meaning of the Land Transport Act 1998); and
+  - (i) the Secretary (within the meaning of the [Land Transport Act 1998](../../public/1998/110-land-transport-act-1998.md#DLM433612)); and
   - (ii) the Controller and Auditor-General; and
   - (iii) the Parliamentary Library.
 
 (5) Nothing in this section—
 
-- (a) limits the Council’s obligations in respect of its annual report; or
-- (b) prevents the Council including the audited statements referred to in subsection (1) of this section both in its annual report and in the separate report required by that subsection.
+- (a) limits the Council's obligations in respect of its annual report; or
+- (b) prevents the Council including the audited statements referred to in subsection [(1)](#DLM85340) of this section both in its annual report and in the separate report required by that subsection.
 
 <a id="DLM85341"></a>
 
@@ -166,7 +164,7 @@ The Council may use the tolls levied and collected under this Act only for the p
 
 (1) The Council must publish in at least 2 daily newspapers circulating in the City of Tauranga every bylaw prescribing or amending the rate of any toll payable under this Act.
 
-(2) Publication under subsection (1) must take place at least 28 days before the toll or the amended toll, as the case may require, becomes payable.
+(2) Publication under subsection [(1)](#DLM85342) must take place at least 28 days before the toll or the amended toll, as the case may require, becomes payable.
 
 <a id="DLM85343"></a>
 
@@ -184,11 +182,11 @@ For the purpose of collecting tolls payable under this Act, the Council may cons
 
 #### 12 Liability for payment of tolls
 
-(1) Subject to subsections (2) and (3), the person who is in charge or control of any vehicle in respect of which a toll is payable under this Act is liable for the payment of that toll.
+(1) Subject to subsections [(2)](#DLM85345) and [(3)](#DLM85345), the person who is in charge or control of any vehicle in respect of which a toll is payable under this Act is liable for the payment of that toll.
 
-(2) If the registered owner of a vehicle has paid, or has undertaken to pay, to the Council the amount of any toll payable under this Act in respect of that vehicle, any other person in charge or control of that vehicle who, in accordance with section 13(c), delivers to an authorised officer at the toll barrier a voucher to that effect is not liable for the payment of the toll.
+(2) If the registered owner of a vehicle has paid, or has undertaken to pay, to the Council the amount of any toll payable under this Act in respect of that vehicle, any other person in charge or control of that vehicle who, in accordance with section [13(c)](#DLM85346), delivers to an authorised officer at the toll barrier a voucher to that effect is not liable for the payment of the toll.
 
-(3) If the registered owner of a vehicle has, under section 18, entered into a contract with the Council for the payment of any toll payable under this Act in respect of that vehicle, that registered owner is liable for the payment of the toll.
+(3) If the registered owner of a vehicle has, under section [18](#DLM85351), entered into a contract with the Council for the payment of any toll payable under this Act in respect of that vehicle, that registered owner is liable for the payment of the toll.
 
 <a id="DLM85346"></a>
 
@@ -218,14 +216,14 @@ If any toll payable under this Act remains unpaid after it has become due for pa
 (1) No toll under this Act is payable in respect of any vehicle engaged in carrying any of the following persons:
 
 - (a) the Governor-General and every person in attendance on the Governor-General:
-- (b) every member of any of the armed forces of Her Majesty when on duty or going to or returning from duty and in the uniform of that member’s corps:
+- (b) every member of any of the armed forces of Her Majesty when on duty or going to or returning from duty and in the uniform of that member's corps:
 - (c) every constable on duty, and every prisoner in the custody of a constable:
 - (d) any Minister of the Crown or any employee of the Crown or any employee or member of Transit New Zealand whilst engaged on business connected with Route K or with the administration of this Act:
 - (e) such other persons or vehicles or classes of persons or vehicles as may be prescribed in bylaws made under this Act.
 
 (2) Tolls are not payable in respect of fire engines and vehicles used for extinguishing fires, or in respect of ambulances.
 
-(3) Tolls are not payable in respect of licensed public passenger service vehicles on defined and scheduled runs, not being small passenger service vehicles as defined by the Transport Services Licensing Act 1989.
+(3) Tolls are not payable in respect of licensed public passenger service vehicles on defined and scheduled runs, not being small passenger service vehicles as defined by the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
 
 <a id="DLM85349"></a>
 
@@ -243,10 +241,10 @@ The Council may make such bylaws not inconsistent with this Act or with any othe
 
 (1) The Council must adopt the special consultative procedure in relation to any proposal to make bylaws under this Act.
 
-(2) Subsection (1)—
+(2) Subsection [(1)](#DLM85350)—
 
 - (a) does not apply in respect of the confirmation of a resolution to make bylaws under this Act; or
-- (b) limit the provisions of sections 681 and 716B of the Local Government Act 1974 that relate to the confirmation of a special order making bylaws.
+- (b) limit the provisions of sections [681](../../public/1974/66-local-government-act-1974.md#DLM423695) and [716B](../../public/1974/66-local-government-act-1974.md#DLM425277) of the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531) that relate to the confirmation of a special order making bylaws.
 
 <a id="DLM85351"></a>
 
@@ -268,42 +266,42 @@ A person commits an offence and is liable on summary conviction to a fine not ex
 
 ## Schedule 1 PJK Junction
 
-s 3
+s [3](#DLM85324)
 
-![Image](1-tauranga-district-council-route-k-toll-empowering-act-2000/2000_no_1_tauranga_district_council_%28route_k_toll%29_empowering_act_2000_fig1.jpg)
-
-NOTE: COORDINATES ARE TO NZG ORGIN
+![Image](1-tauranga-district-council-route-k-toll-empowering-act-2000/act_nzl_loc.2000_001_end_sch.1_gph.7_v1.jpg)
 
 <a id="DLM85355"></a>
 
 ## Schedule 2 Land on which Route K is to be constructed
 
-s 3
+s [3](#DLM85324)
 
-| Lot No | Plan No | Description | Area |
+All those pieces of land situated in the City of Tauranga and being—
+
+| **Lot No** | **Plan No** | **Description** | **Area** |
 | --- | --- | --- | --- |
 | Lot 32 | DPS 71310 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 No 3.3 | 58 232 m<sup>2</sup> |
-| Lot 2 | DP 24262 | Part Allotment 528, Te Papa Parish, City of Tauranga | 8 801 <sup>2</sup> |
-| Lot 3 | DPS 60348 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 No 3.3 | 16 875 <sup>2</sup> |
-| Lot 5 | DPS 47965 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 No 3.3 | 22 105 <sup>2</sup> |
-| Lot 6 | DPS 47965 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 No 3.3 | 18 782 <sup>2</sup> |
-| Lot 2 | DPS 81539 | Block XIII, Tauranga Survey District | 76 568 <sup>2</sup> |
-| Area A on SO 60907, being part Lot 4 | DPS 13011 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 No 3.3 | 4 391 <sup>2</sup> |
-| Area A on SO 60865, being part Lot 7 | DPS 53732 | Blocks XIII and XIV, Tauranga Survey District, NZMS 261 series, Sheet U14 Nos 3.3 and 4.3 | 15 169 <sup>2</sup> |
-| Part Lot 16 | DPS 53732 | Blocks XIII and XIV, Tauranga Survey District, NZMS 261 series, Sheet U14 Nos 3.3 and 4.3 | 58 397 <sup>2</sup> |
-| Lot 32 | DPS 58592 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 Nos 3.3 and 4.3 | 10 703 <sup>2</sup> |
-| Lot 33 | DPS 58592 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 Nos 3.3 and 4.3 | 13 467 <sup>2</sup> |
-| Lot 2 | DPS 80270 | Blocks IX, X, XIII, and XIV, Tauranga Survey District | 120 040 <sup>2</sup> |
-| Lot 1 | DPS 30422 | Blocks IX, X, XIII, and XIV, Tauranga Survey District | 37 697 <sup>2</sup> |
-| Part Allotment 524, Te Papa Parish | SO 1826 | Tauranga Survey District | 44 231 <sup>2</sup> |
-| Part Lot 2 | DPS 100 | Blocks IX, X, and XIV, Tauranga Survey District | 2 812 <sup>2</sup> |
-| Lot 1 | DP 15388 | Allotment 525, Te Papa Parish, City of Tauranga | 186 708 <sup>2</sup> |
+| Lot 2 | DP 24262 | Part Allotment 528, Te Papa Parish, City of Tauranga | 8 801 m<sup>2</sup> |
+| Lot 3 | DPS 60348 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 No 3.3 | 16 875 m<sup>2</sup> |
+| Lot 5 | DPS 47965 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 No 3.3 | 22 105 m<sup>2</sup> |
+| Lot 6 | DPS 47965 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 No 3.3 | 18 782 m<sup>2</sup> |
+| Lot 2 | DPS 81539 | Block XIII, Tauranga Survey District | 76 568 m<sup>2</sup> |
+| Area A on SO 60907, being part Lot 4 | DPS 13011 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 No 3.3 | 4 391 m<sup>2</sup> |
+| Area A on SO 60865, being part Lot 7 | DPS 53732 | Blocks XIII and XIV, Tauranga Survey District, NZMS 261 series, Sheet U14 Nos 3.3 and 4.3 | 15 169 m<sup>2</sup> |
+| Part Lot 16 | DPS 53732 | Blocks XIII and XIV, Tauranga Survey District, NZMS 261 series, Sheet U14 Nos 3.3 and 4.3 | 58 397 m<sup>2</sup> |
+| Lot 32 | DPS 58592 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 Nos 3.3 and 4.3 | 10 703 m<sup>2</sup> |
+| Lot 33 | DPS 58592 | Block XIII, Tauranga Survey District, NZMS 261 series, Sheet U14 Nos 3.3 and 4.3 | 13 467 m<sup>2</sup> |
+| Lot 2 | DPS 80270 | Blocks IX, X, XIII, and XIV, Tauranga Survey District | 120 040 m<sup>2</sup> |
+| Lot 1 | DPS 30422 | Blocks IX, X, XIII, and XIV, Tauranga Survey District | 37 697 m<sup>2</sup> |
+| Part Allotment 524, Te Papa Parish | SO 1826 | Tauranga Survey District | 44 231 m<sup>2</sup> |
+| Part Lot 2 | DPS 100 | Blocks IX, X, and XIV, Tauranga Survey District | 2 812 m<sup>2</sup> |
+| Lot 1 | DP 15388 | Allotment 525, Te Papa Parish, City of Tauranga | 186 708 m<sup>2</sup> |
 
 **Legislative history**
 
-7 July 2000 Introduction, first reading and referral to the Local Government and Environment Committee (Bill 43–1)
+7 July 2000 Introduction, first reading and referral to the Local Government and Environment Committee (Bill 43-1)
 
-29 November 2000 Reported from Local Government and Environment Committee (Bill 43–2)
+29 November 2000 Reported from Local Government and Environment Committee (Bill 43-2)
 
 6 December 2000 Second reading, third reading
 
