@@ -9,13 +9,15 @@ assent: "1996-06-24"
 
 # Institute of Chartered Accountants of New Zealand Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/1996-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 June 1996
 
+This Act is administered in the Treasury
+
 An Act to—
 
-- (a) Continue the New Zealand Society of Accountants under the name “Institute of Chartered Accountants of New Zealand”; and
+- (a) Continue the New Zealand Society of Accountants under the name **Institute of Chartered Accountants of New Zealand**; and
 - (b) Require the Institute to have rules governing membership, discipline, and other matters and a code of ethics governing the professional conduct of its members; and
 - (c) Prohibit the use of terms implying membership of the Institute by persons who are not members; and
 - (d) Provide for related matters; and
@@ -29,9 +31,9 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Institute of Chartered Accountants of New Zealand Act 1996.
 
-(2) Except as provided in subsection (3) of this section, this Act shall come into force on the 1st day of October 1996.
+(2) Except as provided in subsection [(3)](#DLM391368) of this section, this Act shall come into force on the 1st day of October 1996.
 
-(3) Subsections (3) and (4) of section 21 of this Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
+(3) Subsections [(3)](#DLM391424) and [(4)](#DLM391424) of section 21 of this Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
 <a id="DLM391369"></a>
 
@@ -39,35 +41,35 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Appeals Council” means the Appeals Council referred to in section 6(1)(h) of this Act:
+**Appeals Council** means the Appeals Council referred to in section [6(1)(h)](#DLM391405) of this Act
 
-“Certificate of public practice” means a certificate of public practice issued in accordance with the rules:
+**Certificate of public practice** means a certificate of public practice issued in accordance with the rules
 
-“Chartered accountant” means a member of the Institute who, under the rules of the Institute, is entitled to use the designation “chartered accountant”:
+**Chartered accountant** means a member of the Institute who, under the rules of the Institute, is entitled to use the designation **chartered accountant**
 
-“Code” means the code of ethics of the Institute referred to in section 7 of this Act:
+**Code** means the code of ethics of the Institute referred to in section [7](#DLM391406) of this Act
 
-“Council” means the Council of the Institute referred to in section 6(1)(a) of this Act:
+**Council** means the Council of the Institute referred to in section [6(1)(a)](#DLM391405) of this Act
 
-“Disciplinary body” or “body” means the Disciplinary Tribunal or the Appeals Council:
+**Disciplinary body** or **body** means the Disciplinary Tribunal or the Appeals Council
 
-“Disciplinary Tribunal means the Disciplinary Tribunal referred to in section 6(1)(g) of this Act:
+**Disciplinary Tribunal** means the Disciplinary Tribunal referred to in section [6(1)(g)](#DLM391405) of this Act
 
-“Document” includes any book or paper:
+**Document** includes any book or paper
 
-“Institute” means the Institute of Chartered Accountants of New Zealand constituted under this Act:
+**Institute** means the Institute of Chartered Accountants of New Zealand constituted under this Act
 
-“Member” means a person who, under the rules of the Institute, is a full member or provisional member of the Institute:
+**Member** means a person who, under the rules of the Institute, is a full member or provisional member of the Institute
 
-“Professional Conduct Committee” means the Professional Conduct Committee referred to in section 6(1)(f) of this Act:
+**Professional Conduct Committee** means the Professional Conduct Committee referred to in section [6(1)(f)](#DLM391405) of this Act
 
-“Registrar” means the Registrar of Companies at Wellington:
+**Registrar** means the Registrar of Companies at Wellington
 
-“Registration” means registration by the Registrar on a public file:
+**Registration** means registration by the Registrar on a public file
 
-“Rules” means the rules of the Institute delivered to the Registrar under section 6 of this Act:
+**Rules** means the rules of the Institute delivered to the Registrar under section [6](#DLM391405) of this Act
 
-“Society” means the New Zealand Society of Accountants constituted under the New Zealand Society of Accountants Act 1958.
+**Society** means the New Zealand Society of Accountants constituted under the New Zealand Society of Accountants Act 1958.
 
 <a id="DLM391401"></a>
 
@@ -75,13 +77,15 @@ In this Act, unless the context otherwise requires,—
 
 This Act binds the Crown.
 
-### Institute of Chartered Accountants of New Zealand
+<a id="DLM391402"></a>
+
+## Part Institute of Chartered Accountants of New Zealand
 
 <a id="DLM391403"></a>
 
 #### 4 Continuation of Society as Institute
 
-(1) The body corporate existing under the name of the New Zealand Society of Accountants immediately before the day on which this section comes into force continues on and after that day under the name “Institute of Chartered Accountants of New Zealand”.
+(1) The body corporate existing under the name of the New Zealand Society of Accountants immediately before the day on which this section comes into force continues on and after that day under the name **Institute of Chartered Accountants of New Zealand**.
 
 (2) The Institute is a body corporate with perpetual succession and a common seal, and has and may exercise all the rights, powers, and privileges, and may incur all the liabilities and obligations, of a natural person of full age and capacity.
 
@@ -119,7 +123,7 @@ The functions of the Institute are—
 - (j) The actions that may be taken in respect of, and the penalties that may be imposed on, a member or former member by the Professional Conduct Committee or a disciplinary body for such conduct; and
 - (k) The amendment and replacement of the rules.
 
-(2) In addition to the provisions required by subsection (1) of this section, the rules may contain any other provisions that are not inconsistent with this Act or any other Act or any rule of law.
+(2) In addition to the provisions required by subsection [(1)](#DLM391405) of this section, the rules may contain any other provisions that are not inconsistent with this Act or any other Act or any rule of law.
 
 (3) The Council must, no later than 14 days after the day on which this Act comes into force, deliver to the Registrar for registration a document described as, and which shall constitute, the rules of the Institute.
 
@@ -143,15 +147,17 @@ The functions of the Institute are—
 
 #### 8 Application of Regulations (Disallowance) Act 1989 to certain rules and code of ethics
 
-The Regulations (Disallowance) Act 1989 applies to—
+The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) applies to—
 
-- (a) The rules that relate to the matters referred to in sections 5(d), 6(1)(a), (b), and (f) to (j), and 19 of this Act; and
-- (b) Rules that relate to the entitlement of members to use the designation “chartered accountant”; and
-- (c) The code of ethics required by section 7 of this Act—
+- (a) The rules that relate to the matters referred to in sections [5(d)](#DLM391404), [6(1)(a)](#DLM391405), [(b)](#DLM391405), and [(f) to (j)](#DLM391405), and [19](#DLM391422) of this Act; and
+- (b) Rules that relate to the entitlement of members to use the designation **chartered accountant**; and
+- (c) The code of ethics required by section [7](#DLM391406) of this Act—
 
 as if they were regulations within the meaning of that Act.
 
-### Matters Relating to Disciplining of Members
+<a id="DLM391408"></a>
+
+## Part Matters relating to disciplining of members
 
 <a id="DLM391409"></a>
 
@@ -168,7 +174,7 @@ In the exercise of their functions and powers, the Professional Conduct Committe
 - (a) Receive evidence on oath (and for that purpose an officer or employee of the Institute, or a member of the disciplinary body, may administer an oath); and
 - (b) Permit a person appearing as a witness before it to give evidence by tendering a written statement and verifying that statement by oath.
 
-(2) A hearing before a disciplinary body is a judicial proceeding for the purposes of section 109 of the Crimes Act 1961.
+(2) A hearing before a disciplinary body is a judicial proceeding for the purposes of section [109](../1961/43-crimes-act-1961.md#DLM328796) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
 <a id="DLM391411"></a>
 
@@ -176,12 +182,12 @@ In the exercise of their functions and powers, the Professional Conduct Committe
 
 (1) A District Court Judge may, on the application of a party to proceedings before a disciplinary body, give a certificate authorising the disciplinary body to issue a summons under this section.
 
-(2) A District Court Judge shall not give a certificate under subsection (1) of this section unless satisfied that—
+(2) A District Court Judge shall not give a certificate under subsection [(1)](#DLM391411) of this section unless satisfied that—
 
 - (a) The evidence of the witness is or may be material to the hearing of a matter by the disciplinary body; and
 - (b) It is necessary or desirable that the summons be issued to compel the attendance of the witness at the hearing.
 
-(3) A disciplinary body shall, on production of a certificate referred to in subsection (1) of this section, issue a summons in writing, signed by a member of the disciplinary body, requiring a person specified in the summons to attend a hearing of the disciplinary body at the time and place specified in the summons and do all or any of the following at the hearing:
+(3) A disciplinary body shall, on production of a certificate referred to in subsection [(1)](#DLM391411) of this section, issue a summons in writing, signed by a member of the disciplinary body, requiring a person specified in the summons to attend a hearing of the disciplinary body at the time and place specified in the summons and do all or any of the following at the hearing:
 
 - (a) Give evidence:
 - (b) Give evidence under oath:
@@ -197,16 +203,16 @@ In the exercise of their functions and powers, the Professional Conduct Committe
 (6) A summons may be served—
 
 - (a) By delivering it to the person summoned; or
-- (b) By posting it to the person summoned at that person’s usual place of residence.
+- (b) By posting it to the person summoned at that person's usual place of residence.
 
 (7) A summons must,—
 
-- (a) If it is to be served under subsection (6)(a) of this section, be served at least 24 hours before the attendance of the witness is required:
-- (b) If it is to be served under subsection (6)(b) of this section, be served at least 10 days before the attendance of the witness is required.
+- (a) If it is to be served under subsection [(6)(a)](#DLM391411) of this section, be served at least 24 hours before the attendance of the witness is required:
+- (b) If it is to be served under subsection [(6)(b)](#DLM391411) of this section, be served at least 10 days before the attendance of the witness is required.
 
 (8) A summons that is posted shall be treated as having been served when it would have been served in the ordinary course of post.
 
-(9) There shall be paid or tendered to the witness by the person requiring the attendance of the witness at the time the summons is served, or at some other reasonable time before the hearing, the sum estimated to be payable to that witness for fees, allowances, and expenses in accordance with the scales for the time being prescribed by regulations under the Summary Proceedings Act 1957.
+(9) There shall be paid or tendered to the witness by the person requiring the attendance of the witness at the time the summons is served, or at some other reasonable time before the hearing, the sum estimated to be payable to that witness for fees, allowances, and expenses in accordance with the scales for the time being prescribed by regulations under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
 <a id="DLM391412"></a>
 
@@ -232,7 +238,9 @@ has the same privileges as witnesses have in a Court.
 
 (2) Where the Professional Conduct Committee or a disciplinary body, acting in accordance with this Act or the rules, orders any person who is or was a member of the Institute to pay a penalty, expenses, or other monetary amount to the Institute, that amount is recoverable by the Institute from that person as a debt due to the Institute, whether or not that person remains a member of the Institute.
 
-### Offences
+<a id="DLM391414"></a>
+
+## Part Offences
 
 <a id="DLM391415"></a>
 
@@ -243,15 +251,15 @@ has the same privileges as witnesses have in a Court.
 - (a) Not being a member of the Institute, uses in connection with his or her business, employment, or profession any written words, initials, or abbreviations of words intended to cause or which may reasonably cause any other person to believe that the person is a member of the Institute; or
 - (b) Not being entitled to do so under the rules, describes himself or herself in writing as a chartered accountant or a chartered accountant in public practice or an associate chartered accountant or an associate chartered accountant in public practice or an accounting technician; or
 - (c) Not being a member of the Institute, describes himself or herself in writing as a registered accountant, unless it is proved that the manner and circumstances in which the description was given were such as to raise no reasonable inference that it was referring to membership of the Institute; or
-- (d) Not being entitled to do so under the rules, uses in connection with his or her name, or with the name under which he or she carries on business, the initials “C.A.”, “A.C.A.”, “F.C.A.”, “F.A.C.A.”, “C.A. (P.P.)”, “A.C.A. (P.P.)”, or “A.T.” or an abbreviation of the words “chartered accountant”, “associate chartered accountant”, “registered accountant”, or “accounting technician”, or any combination of any such initials or abbreviations, unless it is proved that the manner and circumstances in which the initials or abbreviations were used were such as to raise no reasonable inference that they were referring to membership of the Institute.
+- (d) Not being entitled to do so under the rules, uses in connection with his or her name, or with the name under which he or she carries on business, the initials “CA”, “ACA”, “FCA”, “FACA”, “CA (PP)”, “ACA (PP)”, or “AT” or an abbreviation of the words “chartered accountant”, “associate chartered accountant”, “registered accountant”, or “accounting technician”, or any combination of any such initials or abbreviations, unless it is proved that the manner and circumstances in which the initials or abbreviations were used were such as to raise no reasonable inference that they were referring to membership of the Institute.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable on summary conviction to a fine not exceeding $5,000.
+(2) Every person who commits an offence against subsection [(1)](#DLM391415) of this section is liable on summary conviction to a fine not exceeding $5,000.
 
 <a id="DLM391416"></a>
 
 #### 15 Accountants and auditors must be qualified
 
-(1) Subject to subsection (3) of this section, every person commits an offence who describes himself or herself or holds himself or herself out publicly as an accountant or auditor unless that person is suitably qualified in accordance with subsection (2) of this section to offer accounting or auditing services to the public.
+(1) Subject to subsection [(3)](#DLM391416) of this section, every person commits an offence who describes himself or herself or holds himself or herself out publicly as an accountant or auditor unless that person is suitably qualified in accordance with subsection [(2)](#DLM391416) of this section to offer accounting or auditing services to the public.
 
 (2) For the purposes of this section, a person is suitably qualified if that person holds a certificate, degree, diploma, registration, or similar qualification, whether obtained in New Zealand or elsewhere, that is relevant to the practices of accounting and auditing.
 
@@ -268,7 +276,7 @@ has the same privileges as witnesses have in a Court.
 
 #### 16 Failure to comply with summons of disciplinary body
 
-(1) Every person summoned under section 11 of this Act to attend a hearing of a disciplinary body commits an offence if he or she, without sufficient cause, does any or all of the following:
+(1) Every person summoned under section [11](#DLM391411) of this Act to attend a hearing of a disciplinary body commits an offence if he or she, without sufficient cause, does any or all of the following:
 
 - (a) Fails to attend in accordance with the summons:
 - (b) Does not give evidence when required to do so:
@@ -276,21 +284,25 @@ has the same privileges as witnesses have in a Court.
 - (d) Does not answer any question that is lawfully asked by the disciplinary body:
 - (e) Does not provide any documents, things, or information the summons requires that person to provide.
 
-(2) A person summoned to attend a hearing of a disciplinary body shall not be convicted of an offence against subsection (1) of this section unless witnesses expenses are paid or tendered to that person in accordance with section 11(9) of this Act.
+(2) A person summoned to attend a hearing of a disciplinary body shall not be convicted of an offence against subsection [(1)](#DLM391417) of this section unless witnesses expenses are paid or tendered to that person in accordance with section [11(9)](#DLM391411) of this Act.
 
 (3) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $1,000.
 
-### Appointment of Agent to Conduct Practice of Sole Practitioner
+<a id="DLM391418"></a>
+
+## Part Appointment of agent to conduct practice of sole practitioner
 
 <a id="DLM391419"></a>
 
-#### 17 Agent may be appointed to conduct sole practitioner’s practice
+#### 17 Agent may be appointed to conduct sole practitioner's practice
 
-(1) Notwithstanding any other enactment or rule of law, an agent may be appointed, in accordance with the provisions of the First Schedule to this Act, to conduct the practice of a chartered accountant in public practice who is a sole practitioner.
+(1) Notwithstanding any other enactment or rule of law, an agent may be appointed, in accordance with the provisions of Schedule [1](#DLM391429) to this Act, to conduct the practice of a chartered accountant in public practice who is a sole practitioner.
 
-(2) Every power of attorney given in accordance with the provisions of the New Zealand Society of Accountants Amendment Act 1968 and in force immediately before the day on which subsection (1) of this section comes into force shall be deemed to have been given in accordance with that subsection and the First Schedule to this Act.
+(2) Every power of attorney given in accordance with the provisions of the New Zealand Society of Accountants Amendment Act 1968 and in force immediately before the day on which subsection [(1)](#DLM391419) of this section comes into force shall be deemed to have been given in accordance with that subsection and Schedule [1](#DLM391429) to this Act.
 
-### Miscellaneous Provisions
+<a id="DLM391420"></a>
+
+## Part Miscellaneous provisions
 
 <a id="DLM391421"></a>
 
@@ -308,7 +320,7 @@ Every reference in any enactment to a—
 - (b) Chartered accountant in public practice; or
 - (c) Chartered accountant who holds a certificate of public practice,—
 
-in relation to the holding of any office (including the office of auditor), the performance of any function, the exercise of any power, or acting in any particular capacity, shall, unless the context otherwise requires, be read as a reference to a chartered accountant (within the meaning of section 2 of this Act) who, under the rules, is entitled to hold that office, perform that function, exercise that power, or act in that capacity.
+in relation to the holding of any office (including the office of auditor), the performance of any function, the exercise of any power, or acting in any particular capacity, shall, unless the context otherwise requires, be read as a reference to a chartered accountant (within the meaning of section [2](#DLM391369) of this Act) who, under the rules, is entitled to hold that office, perform that function, exercise that power, or act in that capacity.
 
 <a id="DLM391423"></a>
 
@@ -320,39 +332,43 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 21 Fidelity fund
 
-(1) Part I of the New Zealand Society of Accountants Amendment Act 1963 is hereby amended in the manner indicated in the Second Schedule to this Act.
+(1) *\[Repealed\]*
 
-(2) It is hereby declared that the Fidelity Fund Board of Trustees as constituted immediately before the commencement of this section, and any delegation of powers by the Council of the Society to the Board, shall, on and after the commencement of this Act, continue on the same terms and conditions as applied immediately before the commencement of this Act as if the Board had been appointed, or the powers had been delegated, by the Council of the Institute.
+(2) *\[Repealed\]*
 
-(3) Subsections (1) and (2) of this section are hereby repealed.
+(3) Subsections [(1)](#DLM391424) and [(2)](#DLM391424) of this section are hereby repealed.
 
-(4) The Second Schedule to this Act and the enactments specified in the Third Schedule to this Act are hereby repealed.
+(4) Schedule [2](#DLM391456) to this Act and the enactments specified in Schedule [3](#DLM391458) to this Act are hereby repealed.
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (2) were revoked, as from 5 April 2002, by subsection [(3)](#DLM391424) of this section. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/51-institute-of-chartered-accountants-of-new-zealand-act-commencement-order-2002.md#DLM114750) [Institute of Chartered Accountants of New Zealand Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/51-institute-of-chartered-accountants-of-new-zealand-act-commencement-order-2002.md#DLM114745) (SR 2002/51).
+
+</details>
 
 <a id="DLM391426"></a>
 
 #### 22 Transitional provision relating to disciplinary proceedings
 
-The New Zealand Society of Accountants Act 1958 shall, notwithstanding its repeal by section 24 of this Act, continue to apply in respect of any complaint made, and any disciplinary proceedings commenced, under that Act before the commencement of this Act.
+The New Zealand Society of Accountants Act 1958 shall, notwithstanding its repeal by section [24](#DLM391428) of this Act, continue to apply in respect of any complaint made, and any disciplinary proceedings commenced, under that Act before the commencement of this Act.
 
 <a id="DLM391427"></a>
 
 #### 23 Amendments to other Acts
 
-The enactments specified in the Fourth Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments specified in Schedule [4](#DLM391459) to this Act are hereby amended in the manner indicated in that Schedule.
 
 <a id="DLM391428"></a>
 
 #### 24 Repeals
 
-The enactments specified in the Fifth Schedule to this Act are hereby repealed.
+The enactments specified in Schedule [5](#DLM391467) to this Act are hereby repealed.
 
-**SCHEDULES**
+<a id="DLM391429"></a>
 
-<a id="LMS1481212"></a>
+## Schedule 1 Appointment of agent to conduct sole practitioner's practice
 
-## FIRST SCHEDULE Appointment of Agent to Conduct Sole Practitioner’s Practice
-
-Section 17(1)
+Section [17(1)](#DLM391419)
 
 <a id="DLM391430"></a>
 
@@ -360,22 +376,22 @@ Section 17(1)
 
 (1) In this Schedule,—
 
-“Administrator” has the meaning given to it by section 4 of the Administration Act 1969:
+**Administrator** has the meaning given to it by section [4](../1969/52-administration-act-1969.md#DLM392687) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629)
 
-“Agent” means a chartered accountant in public practice appointed under clause 2 of this Schedule to conduct the practice of a sole practitioner; and includes a substitute appointed under clause 4 of this Schedule:
+**Agent** means a chartered accountant in public practice appointed under clause [2](#DLM391445) of this Schedule to conduct the practice of a sole practitioner; and includes a substitute appointed under clause [4](#DLM391447) of this Schedule
 
-“Appointor” means a person who has given a power of attorney under this Schedule:
+**Appointor** means a person who has given a power of attorney under this Schedule
 
-“Chartered accountant in public practice” means a chartered accountant who for the time being holds a certificate of public practice issued under the rules:
+**Chartered accountant in public practice** means a chartered accountant who for the time being holds a certificate of public practice issued under the rules
 
-“Manager” has the meaning given to it by section 2 of the Protection of Personal and Property Rights Act 1988:
+**Manager** has the meaning given to it by section [2](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126533) of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-“Representative of a sole practitioner” means—
+**Representative of a sole practitioner** means—
 
 - (a) An administrator of the estate of a sole practitioner; or
 - (b) A manager of the practice of a sole practitioner:
 
-“Sole practitioner” means a chartered accountant in public practice without a partner or partners.
+**Sole practitioner** means a chartered accountant in public practice without a partner or partners.
 
 (2) In this Schedule, a reference to conducting the practice of a chartered accountant includes operating the bank account or accounts relating to that practice.
 
@@ -383,12 +399,12 @@ Section 17(1)
 
 #### 2 Appointment of agent
 
-(1) Subject to the provisions of this Schedule, a sole practitioner or the representative of a sole practitioner may appoint one or more chartered accountants in public practice to conduct the sole practitioner’s practice in the sole practitioner’s name.
+(1) Subject to the provisions of this Schedule, a sole practitioner or the representative of a sole practitioner may appoint one or more chartered accountants in public practice to conduct the sole practitioner's practice in the sole practitioner's name.
 
 (2) A sole practitioner or representative of a sole practitioner must not appoint an agent to conduct the practice of the sole practitioner if—
 
 - (a) An agent has already been appointed in respect of that practice; and
-- (b) The powers of that agent have been suspended under clause 7 of this
+- (b) The powers of that agent have been suspended under clause [7](#DLM391450) of this Schedule.
 
 <a id="DLM391446"></a>
 
@@ -406,13 +422,13 @@ The appointment of an agent may be made only with the consent of the agent and, 
 - (b) If 2 or more persons are appointed agents, must state whether they are appointed jointly and severally or otherwise; and
 - (c) May authorise the agent to appoint one or more chartered accountants in public practice as a substitute for that agent.
 
-(2) All the provisions of this Schedule apply to a substitute appointed by an agent under this clause as if that substitute had been the agent originally appointed under clause 2 of this Schedule.
+(2) All the provisions of this Schedule apply to a substitute appointed by an agent under this clause as if that substitute had been the agent originally appointed under clause [2](#DLM391445) of this Schedule.
 
 <a id="DLM391448"></a>
 
 #### 5 Term of appointment
 
-(1) The appointment of any agent by a sole practitioner, or by a manager of a sole practitioner’s practice, must be for one or more of the following periods:
+(1) The appointment of any agent by a sole practitioner, or by a manager of a sole practitioner's practice, must be for one or more of the following periods:
 
 - (a) Any period during which the sole practitioner is incapacitated and unable to conduct his or her practice:
 - (b) Any period during which the sole practitioner is absent from New Zealand:
@@ -424,7 +440,7 @@ The appointment of an agent may be made only with the consent of the agent and, 
 
 <a id="DLM391449"></a>
 
-#### 6 Cessation of agent’s powers
+#### 6 Cessation of agent's powers
 
 (1) The powers of an agent cease on the earlier of the following:
 
@@ -440,7 +456,7 @@ The appointment of an agent may be made only with the consent of the agent and, 
 
 (1) The manager of the practice of a sole practitioner may, at any time, suspend the powers of an agent to conduct the practice of the sole practitioner.
 
-(2) A manager may revoke any suspension by him or her under subclause (1) of this clause.
+(2) A manager may revoke any suspension by him or her under subclause [(1)](#DLM391450) of this clause.
 
 (3) A manager shall, as soon as practicable, give the agent notice in writing of the suspension or revocation.
 
@@ -457,9 +473,9 @@ The appointment of an agent may be made only with the consent of the agent and, 
 
 (3) Notice to the Institute under this clause may be given to an officer or employee of the Institute authorised to accept notice for this purpose.
 
-<a id="LMS1481211"></a>
+<a id="DLM391452"></a>
 
-#### 9 Fees, etc.
+#### 9 Fees, etc
 
 (1) Every agent acting under a power of attorney given under this Act must pay all fees payable in accordance with the rules of the Institute, all contributions and levies to the fidelity fund, and all other amounts for which the sole practitioner would have been liable if he or she had continued to practise as a chartered accountant in public practice.
 
@@ -469,13 +485,19 @@ The appointment of an agent may be made only with the consent of the agent and, 
 
 #### 10 Notice to Commissioner of Inland Revenue in certain cases
 
-An agent must give notice to the Commissioner of Inland Revenue, within the time and in the manner provided by section 45 of the Estate and Gift Duties Act 1968, of any payment made by the agent out of the account of a deceased sole practitioner of money that belonged to the practitioner in the practitioner’s own right.
+<details><summary>Amendment history</summary>
+
+- Clause 10 was repealed, as from 24 May 1999, by section [17](../1999/64-estate-duty-repeal-act-1999.md#DLM30507) Estate Duty Repeal Act 1999 (1999 No 64).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM391455"></a>
 
 #### 11 Miscellaneous provisions
 
-(1) The provisions of this Schedule apply notwithstanding the provisions of the Property Law Act 1952 or any other enactment or rule of law.
+(1) The provisions of this Schedule apply notwithstanding the provisions of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) or any other enactment or rule of law.
 
 (2) Every enactment and rule of law applies to any agent or any agency under this Schedule, except to the extent that the enactment or rule of law has been modified by this Schedule.
 
@@ -484,114 +506,94 @@ An agent must give notice to the Commissioner of Inland Revenue, within the time
 - (a) The lawful disposal of the practice of a sole practitioner; or
 - (b) A chartered accountant granting a power of attorney otherwise than under this Schedule.
 
-<a id="LMS1481226"></a>
+<a id="DLM391456"></a>
 
-## SECOND SCHEDULE Amendments to New Zealand Society of Accountants Amendment Act 1963
+## Schedule 2 Amendments to New Zealand Society of Accountants Amendment Act 1963
 
-Section 21
+Section [21](#DLM391424)
 
-| Provision | Amendment |
+<details><summary>Amendment history</summary>
+
+- Schedule 2 was revoked, as from 5 April 2002, by section [21(4)](#DLM391424) of this Act. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/51-institute-of-chartered-accountants-of-new-zealand-act-commencement-order-2002.md#DLM114750) [Institute of Chartered Accountants of New Zealand Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/51-institute-of-chartered-accountants-of-new-zealand-act-commencement-order-2002.md#DLM114745) (SR 2002/51).
+
+</details>
+
+<a id="DLM391458"></a>
+
+## Schedule 3 Enactments relating to Fidelity Fund repealed
+
+Section [21(4)](#DLM391424)
+
+1963, No 139—The New Zealand Society of Accountants Amendment Act 1963. (RS Vol 5, p 902.)
+
+1968, No 137—The New Zealand Society of Accountants Amendment Act 1968. (RS Vol 5, p 914.)
+
+1993, No 21—The New Zealand Society of Accountants Amendment Act 1993.
+
+<a id="DLM391459"></a>
+
+## Schedule 4 Enactments amended
+
+Section [23](#DLM391427)
+
+| Enactment | Amendment |
 | --- | --- |
-| Sections 2 and 3 | By repealing these sections, and substituting the following section:<br>#### “2. Interpretation<br>(1) In this Part of this Act, unless the context otherwise requires,—<br>“‘Board’ or ‘Board of Trustees’ means the Board to which the powers of the Council in relation to the fund may be delegated under section 9 of this Act:<br>“‘Certificate of public practice’ means a certificate of public practice issued under the rules of the Institute:<br>“‘Committee’ means any committee established under the rules of the Society:<br>“‘Contributor’ means any person who holds a certificate of public practice:<br>“‘Council’ means the Council of the Institute:<br>“‘Fund’ means the New Zealand Society of Accountants Fidelity Fund established under this Part of this Act:<br>“‘Institute’ means the Institute of Chartered Accountants of New Zealand constituted under the Institute of Chartered Accountants of New Zealand Act 1996, formerly called the New Zealand Society of Accountants:<br>“‘New Zealand Society of Accountants’ means the New Zealand Society of Accountants constituted under the New Zealand Society of Accountants Act 1958.<br>(“(2) In this Part of this Act,—<br>- (“(a) The term ‘chartered accountant’ means a person to whom this Part of this Act applied immediately before the commencement of the Institute of Chartered Accountants of New Zealand Act 1996; and<br>- (“(b) A reference to a firm of chartered accountants includes a firm of chartered accountants (within the meaning of section 2 of the Institute of Chartered Accountants of New Zealand Act 1996) of which such a person is a partner.<br>(“(3) Every reference in this Part of this Act to the Society shall, unless the context otherwise requires, be read as a reference to the Institute.” |
-| Section 4 | By omitting from subsection (2) the words “New Zealand Society of Accountants”, and substituting the word “Society”. |
-| Section 5 | By repealing paragraph (a), and substituting the following paragraphs:<br>- (“(aa) All sums standing to the credit of the fund on the commencement of the Institute of Chartered Accountants of New Zealand Act 1996:<br>- (“(a) All sums paid to or on account of the fund by contributors, either as annual contributions or as levies in accordance with the provisions of this Part of this Act in that behalf:”. |
-| Section 10 | By repealing this section (as amended by section 20(2) of the New Zealand Society of Accountants Amendment Act 1968, section 5(1) of the New Zealand Society of Accountants Amendment Act 1977, and section 2(1) of the New Zealand Society of Accountants Amendment Act 1992), and substituting the following section:<br>#### “10 Prescribed fees to be paid into fidelity fund<br>(“(1) Every contributor shall pay, for every period specified in subsection (2) of this section, and in addition to any annual fee and other fees then payable by the contributor, such fee as may from time to time be prescribed by resolution of the Council for the purposes of this Part of this Act.<br>(“(2) The period to which subsection (1) of this section refers shall be the period of 12 months ending with the 80th day of June in each year or with such other day in each year as the Society in general meeting may from time to time determine.<br>(“(3) If any person who is not the holder of a certificate of public practice wishes to obtain such a certificate, he or she shall, on making application for the issue to him or her of a certificate of public practice and on being issued by the Council with such a certificate, become liable to pay to the fund the amount of the prescribed fee for the purposes of this Part of this Act for the financial year in which the certificate is issued.<br>(“(4) Notwithstanding subsection (3) of this section, every person who applies for and is issued with a certificate of public practice in the second half of any financial year of the Society shall pay half the prescribed fee for the purposes of this Part of this Act for that financial year.<br>(“(5) All fees payable under this section shall become due and payable in the same manner as other fees to the Society become due and payable; and shall be recoverable as debts due to the Society (whether or not the persons liable remain contributors).” |
-| Section 11 | By repealing this section (as substituted by section 3(1) of the New Zealand Society of Accountants Amendment Act 1992), and substituting the following section:<br>#### “11 Contributors may be required to pay levy<br>(“(1) If at any time the fund is not sufficient, or, in the opinion of the Council having regard to any prospective claims or liabilities likely to be received or incurred, may not be sufficient to satisfy the liabilities of the Society in relation to the fund, the Council may by resolution impose on every contributor for payment into the fund, a levy of such amount as the Council thinks fit.<br>(“(2) The amount of every such levy shall become payable on a date or dates, and in a manner, to be fixed by the Council; and shall be recoverable as a debt due to the Society (whether or not the persons liable remain contributors).” |
-| Section 14 (as amended by section 21 of the New Zealand Society of Accountants Amendment Act 1968) | By omitting the words “within the meaning of subsection (3) of section 3 of this Act”. |
-| By omitting the words “chartered accountant to whom this Part of this Act does not apply”, and substituting the words “person who is not a chartered accountant”. |  |
-| Section 15B | By inserting, after section 15a (as inserted by section 4 of the New Zealand Society of Accountants Amendment Act 1993), the following section:<br>#### “15B Winding up of fund<br>At any time after all claims against the fund have been received and fully dealt with under this Part of this Act, the Council may, by notice in the *Gazette*, specify a date (not being less than one month after the date of the *Gazette*) on which the fund shall be deemed to be wound up; and—<br>- (“(a) On and from that date any remaining assets of the fund shall cease to be held by the Society in trust for the purposes appearing in this Part of this Act and may be used by the Society for any lawful purpose determined by it; and<br>- (“(b) The Council shall, as soon as practicable after that date, prepare final accounts for the fund audited by a member of the Society appointed for the purpose by the Council.” |
-| Section 23 | By omitting from subsection (2) the words “the Secretary for the Society or”.<br>By omitting from subsection (5) the words “Investigation Committee, Disciplinary Committee, or Committee of Appeal”, and substituting the words “Professional Conduct Committee or any disciplinary body within the meaning of section 2 of the Institute of Chartered Accountants of New Zealand Act 1996”. |
+| 1908, No 81—The [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) (RS Vol 7, p 407) | By omitting from section [19(2)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144646) (as substituted by section [20(1)](../1948/77-statutes-amendment-act-1948.md#DLM255069) of the [Statutes Amendment Act 1948](../1948/77-statutes-amendment-act-1948.md#DLM255043)) the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
+| 1952, No 55—The Dairy Industry Act 1952 (RS Vol 26, p 113) | By omitting from section 22(1) (as amended by section 2(2) of the Dairy Industry Amendment Act 1975) the words “an accountant registered under the New Zealand Society of Accountants Act 1958”, and substituting the words “a chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
+| 1955, No 63—The Companies Act 1955 (RS Vol 15, p 89) | By repealing paragraph (a) of section 165(4), and substituting the following paragraph:<br>- (a) The person is a chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996); or<br>.<br>By omitting from section 286(1)(f) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |
+| 1956, No 61—The [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) (RS Vol 15, p 615) | By omitting from section [83B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) (as inserted by section 10(1) of the Trustee Amendment Act 1957) the words, “member of the New Zealand Society of Accountants” in each place where they appear and substituting in each case the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
+| 1957, No 100—The Vegetables Levy Act 1957 (RS Vol 11, p 749) | By omitting from section 3(3c)(b) the words “in public practice”, and substituting the words “(within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
+| 1962, No 133—The [Maori Community Development Act 1962](../1962/133-maori-welfare-act-1962.md#DLM341044) (RS Vol 8, p 361) | By omitting from section [28(e)](../1962/133-maori-welfare-act-1962.md#DLM341138) (as amended by section [9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the [Ministry of Maori Development Act 1991](../1991/145-ministry-of-maori-development-act-1991.md#DLM257769)) the words “registered public accountant”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
+| 1965, No 22—The [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) (RS Vol 17, p 41) | By repealing paragraph [(a)](../1965/22-building-societies-act-1965.md#DLM372072) of section 100(1), and substituting the following paragraph:<br>- (a) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996): |
+| 1967, No 47—The Berryfruit Levy Act 1967 (RS Vol 18, p 11) | By omitting from section 14(1) the words “member or members of the New Zealand Society of Accountants”, and substituting the words “chartered accountant or chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
+| 1968, No 35—The [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) (RS Vol 28, p 341) | By repealing section [35B(1)](../1968/35-estate-and-gift-duties-act-1968.md#DLM386653) (as inserted by section 5 of the Estate and Gift Duties Amendment Act 1970), and substituting the following subsection:<br>(1) In this section, the term **accountant** means a chartered accountant or chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)<br>. |
+| 1969, No 23—The [Building Research Levy Act 1969](../1969/23-building-research-levy-act-1969.md#DLM391230) (RS Vol 21, p 195) | By omitting from section [12(1)](../1969/23-building-research-levy-act-1969.md#DLM391294) the words “member or members of the New Zealand Society of Accountants”, and substituting the words “chartered accountant or chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
+| 1971, No 28—The [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) (RS Vol 21, p 831) | By repealing paragraph [(j)](../1971/28-unclaimed-money-act-1971.md#DLM398449) of section 5(1), and substituting the following paragraph:<br>- (j) Any chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) in respect of money held on behalf of clients:<br>. |
+| 1971, No 155—The Racing Act 1971 (RS Vol 7, p 731) | By omitting from section 21(3) the words “in public practice”, and substituting the words “(within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
+| 1974, No 48—The [Private Investigators and Security Guards Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) (RS Vol 24, p 633) | By repealing the definition of the term **chartered accountant in public practice** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md).<br>By omitting from section [50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) the words “in public practice”, and substituting the words “(within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
+| 1975, No 127—The Motor Vehicle Dealers Act 1975 (RS Vol 5, p 749) | By omitting from section 32 the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”.<br>By omitting from section 50(1) the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”.<br>By omitting from section 50(5) the words “New Zealand Society of Accountants” and substituting the words “Institute of Chartered Accountants of New Zealand”. |
+| 1976, No 9—The [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) | By omitting from section [72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”.<br>By omitting from section [91(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”.<br>By omitting from section [91(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |
+| 1976, No 137—The Wine Makers Levy Act 1976 | By omitting from section 13(1) the words “member or members of the New Zealand Society of Accountants”, and substituting the words “chartered accountant or chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
+| 1977, No 84—The Gaming and Lotteries Act 1977 (RS Vol 33, p 17) | By omitting from section 56(1) the words “in public practice”, and substituting the words “(within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
+| 1978, No 103—The [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (RS Vol 33, p 587) | By omitting from the definition of the term **qualified auditor** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) the words “member of the New Zealand Society of Accountants who holds a certificate of public practice”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”.<br>By omitting clause [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of Schedule 2, and substituting the following clause:<br>#### 5<br>A qualification entitling the holder to practise the profession of accountancy in New Zealand (which qualification may consist of membership of the Institute of Chartered Accountants of New Zealand and require the holder to comply with the applicable rules of the Institute). |
+| 1982, No 118—The [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) | By repealing paragraph [(a)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60211) of section 63(1), and substituting the following paragraph:<br>- (a) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996); or<br>.<br>By repealing paragraph [(a)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60841) of section 123(1), and substituting the following paragraph:<br>- (a) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996); or<br>. |
+| 1982, No 123—The [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) | By repealing paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of section 85(6), and substituting the following paragraph:<br>- (c) In evidence in proceedings before a District Council or committee or a Tribunal under Part VII of this Act, or before the Disciplinary Tribunal of the Institute of Chartered Accountants of New Zealand; or<br>.<br>By repealing paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of section 85(8), and substituting the following paragraph:<br>- (d) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996:<br>.<br>By repealing section [85(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), and substituting the following subsection:<br>(10) Where the contents, or any part of the contents, of any report are disclosed to the Council of the Institute of Chartered Accountants of New Zealand under subsection (8) of this section, that Council shall consider the information given in committee and not otherwise; and it shall not be lawful for any member of that Council or any of its officers to publish to any person any information so disclosed except in evidence in disciplinary proceedings under the Institute of Chartered Accountants of New Zealand Act 1996.<br>By omitting from section [88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”.<br>By repealing paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of section 88(2), and substituting the following paragraph:<br>- (b) Not more than 3 shall be chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) appointed by the Council of the Institute of Chartered Accountants of New Zealand.<br>By omitting from section [88(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”.<br>By repealing section [91(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) (as substituted by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/44-law-practitioners-amendment-act-1994.md) of the [Law Practitioners Amendment Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/44-law-practitioners-amendment-act-1994.md)), and substituting the following subsection:<br>(4) Regulations made under this section shall not limit or derogate from the disciplinary powers of a Tribunal under this Act or of the Appeals Council under the Institute of Chartered Accountants of New Zealand Act 1996. |
+| 1989, No 10—The [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) | By repealing the definition of the term **auditor** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), and substituting the following definition:<br>**Auditor** means a chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) |
+| 1989, No 80—The [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | By repealing paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of section 81B (as inserted by section [42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the [Public Finance Amendment Act 1992](../1992/142-public-finance-amendment-act-1992.md#DLM288888)), and substituting the following paragraph:<br>- (a) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) of the Board's choice; or<br>. |
+| 1990, No 127—The [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) | By omitting from section [15(3)](../1990/127-commodity-levies-act-1990.md#DLM227341) the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996”. |
+| 1991, No 119—The [Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) | By repealing paragraph (c) of the definition of the term **authorised transaction** in section 2, and substituting the following paragraph:<br>- (c) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996); or<br>. |
+| 1993, No 4—[Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) | By omitting from section [277(4)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292515) the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
+| 1993, No 105—The [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) | By repealing paragraph [(a)](../1993/105-companies-act-1993.md#DLM320887) of section 199(1), and substituting the following paragraph:<br>- (a) The person is a chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996); or<br>.<br>By omitting from section [286(1)(f)](../1993/105-companies-act-1993.md#DLM321964) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |
+| 1993, No 106—The [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) | By omitting from section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”.<br>By omitting from section [26(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”.<br>By omitting from section [26(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) the word “Society” in each place where it appears and substituting in each case the word “Institute”.<br>By omitting from section [26(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”.<br>By omitting from section [26(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) the word “Society” in each place where it appears, and substituting in each case the word “Institute”. |
+| 1993, No 122—The [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) | By omitting from section [37(1)(i)](../1993/122-receiverships-act-1993.md#DLM327767) the words “New Zealand Society of Accountants” and substituting the words “Institute of Chartered Accountants of New Zealand”. |
 
-<a id="LMS1481227"></a>
+<details><summary>Amendment history</summary>
 
-## THIRD SCHEDULE Enactments Relating to Fidelity Fund Repealed
+- The item relating to section 165(4) Companies Act 1955 was substituted, as from 1 October 1996, by section 2(2) Companies Act 1955 Amendment Act 1996 (1996 No 114).
+- The item relating to section 199(1)(a) Companies Act 1993 was amended, as from 1 October 1996, by section 4(3) Companies Act 1993 Amendment Act 1996 (1996 No 115) by substituting the words “The person is a” for the word “A”.
 
-Section 21(4)
+</details>
 
-1963, No. 139—The New Zealand Society of Accountants Amendment Act 1963. (R.S. Vol. 5, p. 902.)
+<a id="DLM391467"></a>
 
-1968, No. 137—The New Zealand Society of Accountants Amendment Act 1968. (R.S. Vol. 5, p. 914.)
+## Schedule 5 Enactments repealed
 
-1993, No. 21—The New Zealand Society of Accountants Amendment Act 1993.
+Section [24](#DLM391428)
 
-<a id="LMS1481230"></a>
+1958, No 42—The New Zealand Society of Accountants Act 1958. (RS Vol 5, p 869.)
 
-## FOURTH SCHEDULE Enactments Amended
+1963, No 139—The New Zealand Society of Accountants Amendment Act 1963: Part 2. (RS Vol 5, p 902.)
 
-Section 23
+1968, No 137—The New Zealand Society of Accountants Amendment Act 1968: Sections 2 to 20. (RS Vol 5, p 914.)
 
-| Enactments | Amendment |
-| --- | --- |
-| 1908, No. 81—The Industrial and Provident Societies Act 1908 (R.S. Vol. 7, p. 407) | By omitting from section 19(2) (as substituted by section 20(1) of the Statutes Amendment Act 1948) the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| 1952, No. 55—The Dairy Industry Act 1952 (R.S. Vol. 26, p. 118) | By omitting from section 22(1) (as amended by section 2(2) of the Dairy Industry Amendment Act 1975) the words “an accountant registered under the New Zealand Society of Accountants Act 1958”, and substituting the words “a chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| 1955, No. 63—The Companies Act 1955 (R.S. Vol. 15, p. 89) | By omitting from section 165(4) the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| By omitting from section 260(1)(f) (as inserted by section 41 of the Companies Amendment Act 1993) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |  |
-| 1956, No. 61—The Trustee Act 1956 (R.S. Vol. 15, p. 615) | By omitting from section 88B(1) (as inserted by section 10(1) of the Trustee Amendment Act 1957) the words, “member of the New Zealand Society of Accountants” in each place where they appear, and substituting in each case the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| 1957, No. 100—The Vegetables Levy Act 1957 (R.S. Vol. 11, p. 749) | By omitting from section 3(3C)(b) the words “in public practice”, and substituting the words “(within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| 1962, No. 133—The Maori Community Development Act 1962 (R.S. Vol. 8, p. 361) | By omitting from section 28(e) (as amended by section 9(1) of the Ministry of Maori Development Act 1991) the words “registered public accountant”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| 1965, No. 22—The Building Societies Act 1965 (R.S. Vol. 17, p. 41) | By repealing paragraph (a) of section 100(1), and substituting the following paragraph:<br>- (“(a) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996):”. |
-| 1967, No. 47—The Berryfruit Levy Act 1967 (R.S. Vol. 18, p. 11) | By omitting from section 14(1) the words “member or members of the New Zealand Society of Accountants”, and substituting the words “chartered accountant or chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| 1968, No. 35—The Estate and Gift Duties Act 1968 (R.S. Vol. 28, p. 341) | By repealing section 35B(1) (as inserted by section 5 of the Estate and Gift Duties Amendment Act 1970), and substituting the following subsection:<br>(“(1) In this section, the term ‘accountant’ means a chartered accountant or chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| 1969, No. 23—The Building Research Levy Act 1969 (R.S. Vol. 21, p. 195) | By omitting from section 12(1) the words “member or members of the New Zealand Society of Accountants”, and substituting the words “chartered accountant or chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| 1971, No. 23—The Unclaimed Money Act 1971 (R.S. Vol. 21, p. 881) | By repealing paragraph (j) of section 5(1), and substituting the following paragraph:<br>- (“(j) Any chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) in respect of money held on behalf of clients:”. |
-| 1971, No. 155—The Racing Act 1971 (R.S. Vol. 7, p. 731) | By omitting from section 21(3) the words “in public practice”, and substituting the words “(within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| 1974, No. 48—The Private Investigators and Security Guards Act 1974 (R.S. Vol. 24, p. 633) | By repealing the definition of the term “chartered accountant in public practice” in section 2(1). |
-| By omitting from section 50(1) the words “in public practice”, and substituting the words “(within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |  |
-| 1975, No. 127—The Motor Vehicle Dealers Act 1975 (R.S. Vol. 5, p. 749) | By omitting from section 32 the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| By omitting from section 50(1) the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |  |
-| By omitting from section 50(5) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |  |
-| 1976, No. 9—The Real Estate Agents Act 1976 | By omitting from section 72 the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| By omitting from section 91(1) the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |  |
-| By omitting from section 91(5) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |  |
-| 1976, No. 137—The Wine Makers Levy Act 1976 | By omitting from section 13(1) the words “member or members of the New Zealand Society of Accountants”, and substituting the words “chartered accountant or chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| 1977, No. 84—The Gaming and Lotteries Act 1977 (R.S. Vol. 33, p. 17) | By omitting from section 56(1) the words “in public practice”, and substituting the words “(within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| 1978, No. 103—The Securities Act 1978 (R.S. Vol 33, p. 587) | By omitting from the definition of the term “qualified auditor” in section 2(1) the words “member of the New Zealand Society of Accountants who holds a certificate of public practice”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| By omitting clause 5 of the Second Schedule, and substituting the following clause:<br>(“5.) A qualification entitling the holder to practise the profession of accountancy in New Zealand (which qualification may consist of membership of the Institute of Chartered Accountants of New Zealand and require the holder to comply with the applicable rules of the Institute).” |  |
-| 1982, No. 118—The Friendly Societies and Credit Unions Act 1982 | By repealing paragraph (a) of section 63(1), and substituting the following paragraph:<br>- (“(a) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996); or”. |
-| By repealing paragraph (a) of section 123(1), and substituting the following paragraph:<br>- (“(a) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996); or” |  |
-| 1982, No. 123—The Law Practitioners Act 1982 | By repealing paragraph (c) of section 85(6), and substituting the following paragraph:<br>- (“(c) In evidence in proceedings before a District Council or committee or a Tribunal under Part VII of this Act, or before the Disciplinary Tribunal of the Institute of Chartered Accountants of New Zealand; or”. |
-| By repealing paragraph (d) of section 85(8), and substituting the following paragraph:<br>- (“(d) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996:”. |  |
-| By repealing section 85(10), and substituting the following subsection:<br>(“(10) Where the contents, or any part of the contents, of any report are disclosed to the Council of the Institute of Chartered Accountants of New Zealand under subsection (8) of this section, that Council shall consider the information given in committee and not otherwise; and it shall not be lawful for any member of that Council or any of its officers to publish to any person any information so disclosed except in evidence in disciplinary proceedings under the Institute of Chartered Accountants of New Zealand Act 1996.” |  |
-| By omitting from section 88(1) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |  |
-| By repealing paragraph (b) of section 88(2), and substituting the following paragraph:<br>- (“(b) Not more than 3 shall be chartered accountants (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) appointed by the Council of the Institute of Chartered Accountants of New Zealand.” |  |
-| By omitting from section 88(10) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |  |
-| By repealing section 91(4) (as substituted by section 4 of the Law Practitioners Amendment Act 1994), and substituting the following subsection:<br>(“(4) Regulations made under this section shall not limit or derogate from the disciplinary powers of a Tribunal under this Act or of the Appeals Council under the Institute of Chartered Accountants of New Zealand Act 1996.” |  |
-| 1989, No. 10—The Superannuation Schemes Act 1989 | By repealing the definition of the term “auditor” in section 2(1), and substituting the following definition:<br>“‘Auditor’ means a chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996):”. |
-| 1989, No. 80—The Education Act 1989 | By repealing paragraph (a) of section 81b (as inserted by section 42 of the Public Finance Amendment Act 1992), and substituting the following paragraph:<br>- (“(a) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) of the Board’s choice; or”. |
-| 1990, No. 127—The Commodity Levies Act 1990 | By omitting from section 15(3) the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996”. |
-| 1991, No. 119—The Securities Transfer Act 1991 | By repealing paragraph (c) of the definition of the term “authorised transaction” in section 2, and substituting the following paragraph:<br>- (“(c) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996); or”. |
-| 1998, No. 4—Te Ture Whenua Maori Act 1993 | By omitting from section 277(4) the words “member of the New Zealand Society of Accountants”, and substituting the words “chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996)”. |
-| 1993, No. 105—The Companies Act 1993 | By repealing paragraph (a) of section 199(1), and substituting the following paragraph:<br>- (“(a) A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996); or”. |
-| By omitting from section 286(1)(f) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |  |
-| 1993, No. 106—The Financial Reporting Act 1993 | By omitting from section 25 the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |
-| By omitting from section 26(1)(a) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |  |
-| By omitting from section 26(1)(a) the word “Society” in each place where it appears, and substituting in each case the word “Institute”. |  |
-| By omitting from section 26(1)(b) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |  |
-| By omitting from section 26(1)(b) the word “Society” in each place where it appears, and substituting in each case the word “Institute”. |  |
-| 1993, No. 122—The Receiverships Act 1993 | By omitting from section 37(1)(i) the words “New Zealand Society of Accountants”, and substituting the words “Institute of Chartered Accountants of New Zealand”. |
+1971, No 118—The New Zealand Society of Accountants Amendment Act 1971. (RS Vol 5, p 921.)
 
-<a id="LMS1481231"></a>
+1977, No 69—The New Zealand Society of Accountants Amendment Act 1977: Sections 2 to 4, 7, and 8. (RS Vol 5, p 922.)
 
-## FIFTH SCHEDULE Enactments Repealed
+1978, No 115—The New Zealand Society of Accountants Amendment Act 1978. (RS Vol 5, p 924.)
 
-Section 24
+1982, No 172—The New Zealand Society of Accountants Amendment Act 1982.
 
-1958, No. 42—The New Zealand Society of Accountants Act 1958. (R.S. Vol. 5, p. 869.)
+1992, No 37—The New Zealand Society of Accountants Amendment Act 1992.
 
-1963, No. 139—The New Zealand Society of Accountants Amendment Act 1963: Part II. (R.S. Vol. 5, p. 902.)
-
-1968, No. 137—The New Zealand Society of Accountants Amendment Act 1968: Sections 2 to 20. (R.S. Vol. 5, p. 914.)
-
-1971, No. 118—The New Zealand Society of Accountants Amendment Act 1971. (R.S. Vol. 5, p. 921.)
-
-1977, No. 69—The New Zealand Society of Accountants Amendment Act 1977: Sections 2 to 4, 7, and 8. (R.S. Vol. 5, p. 922.)
-
-1978, No. 115—The New Zealand Society of Accountants Amendment Act 1978. (R.S. Vol. 5, p. 924.)
-
-1982, No. 172—The New Zealand Society of Accountants Amendment Act 1982.
-
-1992, No. 37—The New Zealand Society of Accountants Amendment Act 1992.
-
-1993, No. 21—The New Zealand Society of Accountants Amendment Act 1993: Sections 2 and 3.
-
-This Act is administered in the Treasury.
+1993, No 21—The New Zealand Society of Accountants Amendment Act 1993: Sections 2 and 3.
