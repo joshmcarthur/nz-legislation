@@ -9,11 +9,11 @@ assent: "2000-04-03"
 
 # Protected Disclosures Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/7/en/2000-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/7/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 3 April 2000
 
-**Commencement:** see section 2
+The Protected Disclosures Act 2000 is administered in the State Services Commission
 
 The Parliament of New Zealand enacts as follows:
 
@@ -21,7 +21,7 @@ The Parliament of New Zealand enacts as follows:
 
 #### 1 Title
 
-(1) This Act is the Protected Disclosures Act 2000.
+This Act is the Protected Disclosures Act 2000.
 
 <a id="DLM53470"></a>
 
@@ -35,7 +35,7 @@ This Act comes into force on 1 January 2001.
 
 In this Act, unless the context otherwise requires,—
 
-**appropriate authority,** without limiting the meaning of that term,—
+**appropriate authority**, without limiting the meaning of that term,—
 
 - (a) includes—
   - (i) the Commissioner of Police:
@@ -54,61 +54,66 @@ In this Act, unless the context otherwise requires,—
   - (i) a Minister of the Crown; or
   - (ii) a member of Parliament
 
-**employee,** in relation to an organisation, includes—
+**employee**, in relation to an organisation, includes—
 
 - (a) a former employee:
-- (b) a homeworker within the meaning of section 2 of the Employment Contracts Act 1991:
+- (b) a homeworker within the meaning of section [5](24-employment-relations-act-2000.md#DLM58337) of the [Employment Relations Act 2000](24-employment-relations-act-2000.md#DLM58316):
 - (c) a person seconded to the organisation:
 - (d) an individual who is engaged or contracted under a contract for services to do work for the organisation:
 - (e) a person concerned in the management of the organisation:
 - (f) in relation to the New Zealand Defence Force, a member of the Armed Forces
 
-**environment** has the meaning given to it by section 2 of the Environment Act 1986
+<details><summary>Amendment history</summary>
 
-**intelligence and security agency** has the meaning given to it by section 2(1) of the Inspector-General of Intelligence and Security Act 1996
+- employee: paragraph (b) of this definition was substituted, as from 2 October 2000, by section [240](24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
 
-**Ombudsman** means an Ombudsman holding office under the Ombudsmen Act 1975; and includes for the purposes of this Act except section 13—
+</details>
 
-- (a) any person holding office under an Ombudsman to whom any of the powers of an Ombudsman have been delegated under section 28 of that Act; and
-- (b) any person whom an Ombudsman has appointed to perform an Ombudsman’s functions under this Act
+**environment** has the meaning given to it by section [2](../1986/127-environment-act-1986.md#DLM98980) of the [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974)
 
-**organization** means a body of persons, whether corporate or unincorporate, and whether in the public sector or in the private sector; and includes a body of persons comprising 1 employer and 1 or more employees
+**intelligence and security agency** has the meaning given to it by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
 
-**protected disclosure of information** has the meaning given to it by section 6(2)
+**Ombudsman** means an Ombudsman holding office under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983); and includes for the purposes of this Act except section [13](#DLM53911)—
 
-**public funds or public resources** includes—
+- (a) any person holding office under an Ombudsman to whom any of the powers of an Ombudsman have been delegated under section [28](../1975/9-ombudsmen-act-1975.md#DLM431185) of that Act; and
+- (b) any person whom an Ombudsman has appointed to perform an Ombudsman's functions under this Act
 
-- (a) public money and public stores within the meaning of the Public Finance Act 1977:
-- (b) money and stores of a Government agency, or of a local authority, within the meaning of the Public Finance Act 1977:
-- (c) money and stores of—
-  - (i) a Crown entity within the meaning of the Public Finance Act 1989:
-  - (ii) a State enterprise within the meaning of the State-Owned Enterprises Act 1986:
-  - (iii) a local authority trading enterprise within the meaning of section 594B(1) of the Local Government Act 1974:
-  - (iv) an airport company within the meaning of the Airport Authorities Act 1966:
-  - (v) a port company within the meaning of the Port Companies Act 1988:
-  - (vi) any energy company within the meaning of the Energy Companies Act 1992, including any company or other entity that is deemed, by section 78 or section 81 of that Act, to be an energy company for the purposes of sections 36, 37, 39 to 46, 85, 87, and 88 of that Act:
-  - (vii) any energy supply operation to which section OC 2 of the Income Tax Act 1994 applies:
-  - (viii) the New Zealand Local Government Association Limited:
-  - (ix) any company or any other organisation (as defined in section 594B(2) of the Local Government Act 1974) of which the New Zealand Local Government Association Limited has control directly or indirectly by any means whatsoever **public official** means a person who—
+**organisation** means a body of persons, whether corporate or unincorporate, and whether in the public sector or in the private sector; and includes a body of persons comprising 1 employer and 1 or more employees
 
-**public official**means a person who-
+**protected disclosure of information** has the meaning given to it by section [6(2)](#DLM53903)
+
+**public funds or public resources**
+
+<details><summary>Amendment history</summary>
+
+- Public funds or public resources: this definition was repealed, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
+
+</details>
+
+**public official** means a person who—
 
 - (a) is an employee of a public sector organisation; or
 - (b) is concerned in the management of a public sector organisation
 
-**public sector organization** means—
+**public sector organisation** means—
 
-- (a) an organisation named or specified in the First Schedule of the Ombudsmen Act 1975:
-- (b) an organisation named in the First Schedule of the Official Information Act 1982:
-- (c) a local authority or public body named or specified in the First Schedule of the Local Government Official Information and Meetings Act 1987:
+- (a) an organisation named or specified in Schedule [1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983):
+- (b) an organisation named in Schedule [1](../1982/156-official-information-act-1982.md#DLM65921) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784):
+- (c) a local authority or public body named or specified in Schedule [1](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123616) of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241):
 - (d) the Office of the Clerk of the House of Representatives:
 - (e) the Parliamentary Service:
 - (f) an intelligence and security agency:
-- (g) a local authority trading enterprise within the meaning of section 594B(1) of the Local Government Act 1974
+- (g) a council-controlled organisation within the meaning of section [6](../2002/84-local-government-act-2002.md#DLM171482) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**serious wrongdoing** includes any serious wrongdoing of any of the following types:
+<details><summary>Amendment history</summary>
 
-- (a) an unlawful, corrupt, or irregular use of public funds or public resources; or
+- public sector organisation: paragraph (g) of this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
+
+**serious wrongdoing** includes any serious wrongdoing of any of the following types
+
+- (a) an unlawful, corrupt, or irregular use of funds or resources of a public sector organisation; or
 - (b) an act, omission, or course of conduct that constitutes a serious risk to public health or public safety or the environment; or
 - (c) an act, omission, or course of conduct that constitutes a serious risk to the maintenance of law, including the prevention, investigation, and detection of offences and the right to a fair trial; or
 - (d) an act, omission, or course of conduct that constitutes an offence; or
@@ -116,16 +121,22 @@ In this Act, unless the context otherwise requires,—
 
 whether the wrongdoing occurs before or after the commencement of this Act
 
+<details><summary>Amendment history</summary>
+
+- Serious wrongdoing: paragraph (a) of this definition was amended, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10) by substituting the words “funds or resources of a public sector organisation” for the words “public funds or public resources”.
+
+</details>
+
 **working day** means any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (b) a day in the period beginning on 25 December in any year and ending on 15 January (both dates inclusive) in the following year.
 
 <a id="DLM53900"></a>
 
 #### 4 Act binds the Crown
 
-This Act binds the Crown.
+This Act binds the Crown
 
 <a id="DLM53901"></a>
 
@@ -136,7 +147,9 @@ The purpose of this Act is to promote the public interest—
 - (a) by facilitating the disclosure and investigation of matters of serious wrongdoing in or by an organisation; and
 - (b) by protecting employees who, in accordance with this Act, make disclosures of information about serious wrongdoing in or by an organisation.
 
-### Protected disclosures
+<a id="DLM53902"></a>
+
+## Part Protected disclosures
 
 <a id="DLM53903"></a>
 
@@ -149,7 +162,7 @@ The purpose of this Act is to promote the public interest—
 - (c) the employee wishes to disclose the information so that the serious wrongdoing can be investigated; and
 - (d) the employee wishes the disclosure to be protected.
 
-(2) Any disclosure made in accordance with subsection (1) is a protected disclosure of information for the purposes of this Act.
+(2) Any disclosure made in accordance with subsection [(1)](#DLM53903) is a protected disclosure of information for the purposes of this Act.
 
 <a id="DLM53904"></a>
 
@@ -157,7 +170,7 @@ The purpose of this Act is to promote the public interest—
 
 (1) An employee must disclose information in the manner provided by internal procedures established by and published in the organisation, or the relevant part of the organisation, for receiving and dealing with information about serious wrongdoing.
 
-(2) This section is subject to sections 12 to 14.
+(2) This section is subject to sections [12 to 14](#DLM53910).
 
 <a id="DLM53905"></a>
 
@@ -169,7 +182,7 @@ The purpose of this Act is to promote the public interest—
 - (b) the employee making the disclosure believes on reasonable grounds that the person to whom the wrongdoing should be reported in accordance with the internal procedures is or may be involved in the serious wrongdoing alleged in the disclosure; or
 - (c) the employee making the disclosure believes on reasonable grounds that the person to whom the wrongdoing should be reported in accordance with the internal procedures is, by reason of any relationship or association with a person who is or may be involved in the serious wrongdoing alleged in the disclosure, not a person to whom it is appropriate to make the disclosure.
 
-(2) This section is subject to sections 12 to 14.
+(2) This section is subject to sections [12 to 14](#DLM53910).
 
 <a id="DLM53906"></a>
 
@@ -181,7 +194,7 @@ The purpose of this Act is to promote the public interest—
 - (b) that immediate reference to an appropriate authority is justified by reason of the urgency of the matter to which the disclosure relates, or some other exceptional circumstances; or
 - (c) that there has been no action or recommended action on the matter to which the disclosure relates within 20 working days after the date on which the disclosure was made.
 
-(2) This section is subject to sections 12 to 14.
+(2) This section is subject to sections [12 to 14](#DLM53910).
 
 <a id="DLM53907"></a>
 
@@ -189,7 +202,7 @@ The purpose of this Act is to promote the public interest—
 
 (1) A disclosure of information may be made to a Minister of the Crown or an Ombudsman if the employee making the disclosure—
 
-- (a) has already made substantially the same disclosure in accordance with section 7 or section 8 or section 9; and
+- (a) has already made substantially the same disclosure in accordance with section [7](#DLM53904) or section [8](#DLM53905) or section [9](#DLM53906); and
 - (b) believes on reasonable grounds that the person or appropriate authority to whom the disclosure was made—
   - (i) has decided not to investigate the matter; or
   - (ii) has decided to investigate the matter but has not made progress with the investigation within a reasonable time after the date on which the disclosure was made to the person or appropriate authority; or
@@ -199,9 +212,9 @@ The purpose of this Act is to promote the public interest—
 (2) A disclosure under this section may be made to an Ombudsman only if—
 
 - (a) it is in respect of a public sector organisation; and
-- (b) it has not already been made to an Ombudsman under section 9.
+- (b) it has not already been made to an Ombudsman under section [9](#DLM53906).
 
-(3) This section is subject to sections 12 to 14.
+(3) This section is subject to sections [12 to 14](#DLM53910).
 
 <a id="DLM53908"></a>
 
@@ -213,11 +226,13 @@ The purpose of this Act is to promote the public interest—
 
 - (a) comply with the principles of natural justice; and
 - (b) identify the persons in the organisation to whom a disclosure may be made; and
-- (c) include reference to the effect of sections 8 to 10.
+- (c) include reference to the effect of sections [8 to 10](#DLM53905).
 
 (3) Information about the existence of the internal procedures, and adequate information on how to use the procedures, must be published widely in the organisation and must be republished at regular intervals.
 
-### Intelligence and security and international relations
+<a id="DLM53909"></a>
+
+## Part Intelligence and security and international relations
 
 <a id="DLM53910"></a>
 
@@ -256,9 +271,11 @@ must, insofar as they relate to the disclosure of information concerning the int
 
 #### 14 Further protection of information relating to intelligence and security and international relations
 
-Neither the Inspector-General of Intelligence and Security nor an Ombudsman may disclose information referred to in section 12 or section 13 except in accordance with the provisions of the Inspector-General of Intelligence and Security Act 1996 or the Ombudsmen Act 1975, as the case may be.
+Neither the Inspector-General of Intelligence and Security nor an Ombudsman may disclose information referred to in section [12](#DLM53910) or section [13](#DLM53911) except in accordance with the provisions of the [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) or the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), as the case may be.
 
-### Further provisions related to making disclosures
+<a id="DLM53913"></a>
+
+## Part Further provisions related to making disclosures
 
 <a id="DLM53914"></a>
 
@@ -268,8 +285,8 @@ Where an employee notifies the Office of the Ombudsmen, orally or in writing, th
 
 - (a) the kinds of disclosures that are protected under this Act:
 - (b) the manner in which, and the persons to whom, information may be disclosed under this Act:
-- (c) the broad role of each authority referred to in subparagraphs (i) to (x) of paragraph (a) of the definition of **appropriate authority** in section 3:
-- (d) the protections and remedies available under this Act and the Human Rights Act 1993 if the disclosure of information in accordance with this Act leads to victimisation of the person making the disclosure:
+- (c) the broad role of each authority referred to in subparagraphs (i) to (x) of paragraph (a) of the definition of appropriate authority in section 3:
+- (d) the protections and remedies available under this Act and the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) if the disclosure of information in accordance with this Act leads to victimisation of the person making the disclosure:
 - (e) how particular information disclosed to an appropriate authority may be referred to another appropriate authority under this Act.
 
 <a id="DLM53915"></a>
@@ -278,13 +295,15 @@ Where an employee notifies the Office of the Ombudsmen, orally or in writing, th
 
 (1) Where an appropriate authority to whom a protected disclosure of information is made considers, after consultation with another appropriate authority, that the information disclosed can be more suitably and conveniently investigated by that other appropriate authority, the appropriate authority to whom the information is disclosed may refer that information to that other appropriate authority.
 
-(2) Where, under subsection (1), information is referred from one appropriate authority to another, the appropriate authority to whom the information has been referred must promptly notify the person by whom the protected disclosure of information was made that the information disclosed has been so referred.
+(2) Where, under subsection [(1)](#DLM53915), information is referred from one appropriate authority to another, the appropriate authority to whom the information has been referred must promptly notify the person by whom the protected disclosure of information was made that the information disclosed has been so referred.
 
-(3) A protected disclosure of information does not, by reason of the information being referred under subsection (1), cease to be a protected disclosure of information.
+(3) A protected disclosure of information does not, by reason of the information being referred under subsection [(1)](#DLM53915), cease to be a protected disclosure of information.
 
 (4) Nothing in this section prevents a protected disclosure of information being transferred from one appropriate authority to another on more than 1 occasion.
 
-### Protections
+<a id="DLM53916"></a>
+
+## Part Protections
 
 <a id="DLM53917"></a>
 
@@ -292,10 +311,16 @@ Where an employee notifies the Office of the Ombudsmen, orally or in writing, th
 
 (1) Where an employee who makes a protected disclosure of information under this Act claims to have suffered retaliatory action from his or her employer or former employer, that employee,—
 
-- (a) if that retaliatory action consists of or includes dismissal, may have a personal grievance, for the purposes of section 27(1)(a) of the Employment Contracts Act 1991, because of a claim of unjustifiable dismissal, and Part III of that Act applies accordingly; and
-- (b) if that retaliatory action consists of action other than dismissal or includes an action in addition to dismissal, may have a personal grievance, for the purposes of section 27(1)(b) of the Employment Contracts Act 1991, because of a claim described in that section of that Act, and Part III of that Act applies accordingly.
+- (a) if that retaliatory action consists of or includes dismissal, may have a personal grievance, for the purposes of paragraph [(a)](24-employment-relations-act-2000.md#DLM60322) of section 103(1) of the [Employment Relations Act 2000](24-employment-relations-act-2000.md#DLM58316), because of a claim of unjustifiable dismissal, and Part [9](24-employment-relations-act-2000.md#DLM60316) of that Act applies accordingly; and
+- (b) if that retaliatory action consists of action other than dismissal or includes an action in addition to dismissal, may have a personal grievance, for the purposes of paragraph [(b)](24-employment-relations-act-2000.md#DLM60322) of section 103(1) of the [Employment Relations Act 2000](24-employment-relations-act-2000.md#DLM58316), because of a claim described in that paragraph, and Part [9](24-employment-relations-act-2000.md#DLM60316) of that Act applies accordingly.
 
-(2) This section applies only to employees within the meaning of the Employment Contracts Act 1991.
+(2) This section applies only to employees within the meaning of the [Employment Relations Act 2000](24-employment-relations-act-2000.md#DLM58316).
+
+<details><summary>Amendment history</summary>
+
+- Section 17 was substituted, as from 2 October 2000, by section [240](24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+
+</details>
 
 <a id="DLM53919"></a>
 
@@ -308,7 +333,7 @@ Where an employee notifies the Office of the Ombudsmen, orally or in writing, th
 
 is liable to any civil or criminal proceeding or to a disciplinary proceeding by reason of having made or referred that disclosure of information.
 
-(2) Subsection (1) applies despite any prohibition of or restriction on the disclosure of information under any enactment, rule of law, contract, oath, or practice.
+(2) Subsection [(1)](#DLM53919) applies despite any prohibition of or restriction on the disclosure of information under any enactment, rule of law, contract, oath, or practice.
 
 <a id="DLM53920"></a>
 
@@ -322,15 +347,17 @@ is liable to any civil or criminal proceeding or to a disciplinary proceeding by
   - (ii) is essential to prevent serious risk to public health or public safety or the environment; or
   - (iii) is essential having regard to the principles of natural justice.
 
-(2) A request for information under the Official Information Act 1982 (other than one made by a member of the police for the purpose of investigating an offence) may be refused, as contrary to this Act, if it might identify a person who has made a protected disclosure.
+(2) A request for information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (other than one made by a member of the police for the purpose of investigating an offence) may be refused, as contrary to this Act, if it might identify a person who has made a protected disclosure.
 
-### Miscellaneous provisions
+<a id="DLM53921"></a>
+
+## Part Miscellaneous provisions
 
 <a id="DLM53922"></a>
 
 #### 20 False allegations
 
-The protections conferred by this Act and by section 66(1)(a) of the Human Rights Act 1993 do not apply where the person who makes a disclosure of information makes an allegation known to that person to be false or otherwise acts in bad faith.
+The protections conferred by this Act and by section [66(1)(a)](../1993/82-human-rights-act-1993.md#DLM304658) of the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) do not apply where the person who makes a disclosure of information makes an allegation known to that person to be false or otherwise acts in bad faith.
 
 <a id="DLM53923"></a>
 
@@ -350,9 +377,9 @@ This Act does not limit any protection, privilege, immunity, or defence, whether
 
 #### 23 Provisions relating to Ombudsmen
 
-(1) The functions and powers of Ombudsmen under the Ombudsmen Act 1975, including the function of each Ombudsman to make an investigation into a matter of his or her own motion under section 13(3) of that Act, are not limited by this Act.
+(1) The functions and powers of Ombudsmen under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), including the function of each Ombudsman to make an investigation into a matter of his or her own motion under section [13(3)](../1975/9-ombudsmen-act-1975.md#DLM431123) of that Act, are not limited by this Act.
 
-(2) The Ombudsmen have the same powers in relation to investigating a disclosure of information made under this Act as Ombudsmen have in relation to a complaint under the Ombudsmen Act 1975, but are not bound to investigate the disclosure of information.
+(2) The Ombudsmen have the same powers in relation to investigating a disclosure of information made under this Act as Ombudsmen have in relation to a complaint under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), but are not bound to investigate the disclosure of information.
 
 <a id="DLM53926"></a>
 
@@ -367,35 +394,35 @@ This Act does not limit any protection, privilege, immunity, or defence, whether
 
 (3) The Minister of State Services must, not later than 3 years after the commencement of this Act, present a copy of the report to the House of Representatives.
 
-### Amendment to Human Rights Act 1993
+<a id="DLM53927"></a>
+
+## Part Amendment to [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211)
 
 <a id="DLM53928"></a>
 
 #### 25 Victimisation
 
-Section 66(1) of the Human Rights Act 1993 is amended by repealing paragraph (a), and substituting the following paragraph:
+Section [66(1)](../1993/82-human-rights-act-1993.md#DLM304658) of the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) is amended by repealing paragraph [(a)](../1993/82-human-rights-act-1993.md#DLM304658), and substituting the following paragraph:
 
-> - (“(a) on the ground that that person, or any relative or associate of that person,—
->   - (“(i) intends to make use of his or her rights under this Act or to make a disclosure under the Protected Disclosures Act 2000; or
->   - (“(ii) has made use of his or her rights, or promoted the rights of some other person, under this Act, or has made a disclosure, or has encouraged disclosure by some other person, under the Protected Disclosures Act 2000; or
->   - (“(iii) has given information or evidence in relation to any complaint, investigation, or proceeding under this Act or arising out of a disclosure under the Protected Disclosures Act 2000; or
->   - (“(iv) has declined to do an act that would contravene this Act; or
->   - (“(v) has otherwise done anything under or by reference to this Act; or”.
+> - (a) on the ground that that person, or any relative or associate of that person,—
+>   - (i) intends to make use of his or her rights under this Act or to make a disclosure under the Protected Disclosures Act 2000; or
+>   - (ii) has made use of his or her rights, or promoted the rights of some other person, under this Act, or has made a disclosure, or has encouraged disclosure by some other person, under the Protected Disclosures Act 2000; or
+>   - (iii) has given information or evidence in relation to any complaint, investigation, or proceeding under this Act or arising out of a disclosure under the Protected Disclosures Act 2000; or
+>   - (iv) has declined to do an act that would contravene this Act; or
+>   - (v) has otherwise done anything under or by reference to this Act; or
+
+.
 
 **Legislative history**
 
-1 August 1996 Introduction and first reading (Bill 208–1)
+1 August 1996 Introduction and first reading (Bill 208-1)
 
 27 August 1996 Second reading and referral to Government Administration Committee
 
-30 September 1997 Reported from Government Administration Committee (Bill 208–2)
+30 September 1997 Reported from Government Administration Committee (Bill 208-2)
 
 16 October 1997 Consideration of report
 
-28 March 2000 Committee of the whole House (Bill 208–3)
+28 March 2000 Committee of the whole House (Bill 208-3)
 
 29 March 2000 Third reading
-
-3 April 2000 Royal assent
-
-This Act is administered in the State Services Commission.
