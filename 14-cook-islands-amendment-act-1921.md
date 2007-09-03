@@ -9,128 +9,177 @@ assent: "1921-12-05"
 
 # Cook Islands Amendment Act 1921
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1921/14-cook-islands-amendment-act-1921.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1921/14-cook-islands-amendment-act-1921.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1921/14-cook-islands-amendment-act-1921.md) · [Official version](https://www.legislation.govt.nz/act/public/1921/14/en/1921-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1921/14-cook-islands-amendment-act-1921.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1921/14-cook-islands-amendment-act-1921.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1921/14-cook-islands-amendment-act-1921.md) · [Official version](https://www.legislation.govt.nz/act/public/1921/14/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 5 December 1921
 
-An Act to amend the Cook Islands Act, 1915.
+This Act is administered in the Ministry of Foreign Affairs and Trade.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+An Act to amend the [Cook Islands Act 1915](../1915/40-cook-islands-act-1915.md#DLM181593)
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
 
 <a id="DLM193483"></a>
 
 #### 1 Short Title
 
-This Act may be cited as the Cook Islands Amendment Act, 1921, and shall be read together with and deemed part of the Cook Islands Act, 1915 (hereinafter referred to as the principal Act).
+This Act may be cited as the Cook Islands Amendment Act 1921, and shall be read together with and deemed part of the [Cook Islands Act 1915](../1915/40-cook-islands-act-1915.md#DLM181593) (hereinafter referred to as the principal Act).
 
 <a id="DLM193484"></a>
 
-#### 2 Definition of “public place,” in section 2 of principal Act, amended.
-
-Section two of the principal Act is hereby amended by inserting, after the word “jetty” in the definition of the term “public place,” the words “any vessel at a wharf or jetty or within one mile of the shore.”
+#### 2
 
 <a id="DLM193485"></a>
 
-#### 3 European representation on Island Councils.
+#### 3
 
-The power to make regulations with respect to the elective membership of an Island Council conferred on the Governor-General by section sixty-four of the principal Act shall be deemed to include the power to provide by regulations for the election of one or more European members of an Island Council as representatives of the European population.
+<details><summary>Amendment history</summary>
+
+- Section 2 was repealed, as from 1 April 1959, by section [96(1)](../1957/103-cook-islands-amendment-act-1957.md#DLM317308) Cook Islands Amendment Act 1957 (1957 No 103). *See* regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/62-cook-islands-amendment-act-commencement-order-1959.md) [Cook Islands Amendment Act Commencement Order 1959](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/62-cook-islands-amendment-act-commencement-order-1959.md) (SR 1959/62).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM193487"></a>
 
-#### 4 Abduction.
+#### 4
 
-(1.) Every one is liable to two years’ imprisonment who, without the consent of the father, or mother, or other person having lawful charge of an unmarried girl under the age of eighteen years, or without other lawful authority (the proof whereof shall He on him), takes that girl or causes her to be taken out of the possession of her father, or mother, or such other person as aforesaid.
+<details><summary>Amendment history</summary>
 
-(2.) It shall be no defence in a prosecution for an offence against this section that the girl was taken with her own consent, or at her own suggestion, or that the offender believed the girl to be of or over the age of eighteen years.
+- Section 4 was repealed, as from 27 November 1970, by section 2(1)(b) Cook Islands Amendment Act 1970 (1970 No 56).
 
-(3.) No proceedings for an offence against this section shall be taken in the event of the subsequent intermarriage of the offender and the girl in respect of whom the offence has been committed.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM193489"></a>
 
-#### 5 Resisting constable in execution of his duty.
+#### 5
 
-Every one is liable to imprisonment for six months or to a fine of twenty pounds who resists, or assaults, or wilfully obstructs, or incites or encourages any person to resist, assault, or obstruct, any constable in the execution of his duty, or any person acting in aid of any constable.
+<details><summary>Amendment history</summary>
+
+- Section 5 was repealed, as from 27 November 1970, by section 2(1)(b) Cook Islands Amendment Act 1970 (1970 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM193491"></a>
 
-#### 6 Profane, indecent, or obscene language.
+#### 6
 
-Every one is liable to six months’ imprisonment or to a fine of twenty pounds who uses any profane, indecent, or obscene language in any public place or within the hearing of any person in a public place.
+<details><summary>Amendment history</summary>
+
+- Section 6 was repealed, as from 27 November 1970, by section 2(1)(b) Cook Islands Amendment Act 1970 (1970 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM193493"></a>
 
-#### 7 Amendment of provisions as to laying informations.
+#### 7
 
-(1.) Section two hundred and eighty-four of the principal Act is hereby amended by inserting, after the word “Judge,” the words “or Registrar.”
+<details><summary>Amendment history</summary>
 
-(2.) Section two hundred and eighty-five of the principal Act is hereby amended by omitting the words “the Judge before whom the information is laid, or any other Judge,” and substituting the words “any Judge.”
+- Section 7 was repealed, as from 27 November 1970, by section 2(2)(a) Cook Islands Amendment Act 1970 (1970 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM193495"></a>
 
-#### 8 Special provisions as to adoption by Native custom in certain cases prior to coming into operation of principal Act.
+#### 8 Adoption by Native custom before 1 April 1916 by parent dying before 5 December 1921
 
 In any case where, prior to the date of the coming into operation of the principal Act, any child was adopted by Native custom and since that date and before the passing of this Act the adopting parent has died, such adoption shall, notwithstanding anything to the contrary in the principal Act, for all purposes have the same operation and effect as that which is attributed by Native custom to adoption by Native custom.
 
 <a id="DLM193496"></a>
 
-#### 9 Modifying in certain cases provisions of principal Act with respect to adoption of children by Natives.
+#### 9 Order of adoption where child already adopted by Native custom before 5 December 1921
 
-(1.) Notwithstanding anything in Part XV of the principal Act, the Native Land Court, on application made to it by the adopting parent at any time within two years from the passing of this Act, may, if it thinks fit, make an order for the adoption of a child by a Native in any case where the Court is satisfied that such child was adopted by Native custom at any time prior to the passing of this Act.
+(1) Notwithstanding anything in Part [15](../1915/40-cook-islands-act-1915.md#DLM184778) of the principal Act, the Land Court, on application made to it by the adopting parent at any time within 2 years from the passing of this Act, may, if it thinks fit, make an order for the adoption of a child by a Native in any case where the Court is satisfied that such child was adopted by Native custom at any time prior to the passing of this Act.
 
-(2.) Nothing in paragraphs (*a*) and (*b*) of section four hundred and sixty-one of the principal Act shall apply in the case of an application for an order under this section.
+(2) Nothing in paragraphs [(a)](../1915/40-cook-islands-act-1915.md#DLM184785) and [(b)](../1915/40-cook-islands-act-1915.md#DLM184785) of section 461 of the principal Act shall apply in the case of an application for an order under this section.
 
-(3.) An order of adoption may be made under this section notwithstanding that the person in respect of whom it is made is then over the age of twenty-one years.
+(3) An order of adoption may be made under this section notwithstanding that the person in respect of whom it is made is then over the age of 21 years.
 
-(4.) Every order duly made under this section shall for all purposes have the same force and effect as an order of adoption lawfully made under Part XV of the principal Act, and the person named therein as the adopted child shall be deemed to have been lawfully adopted as from the date of his adoption by Native custom, or, where that date has not been proved to the satisfaction of the Court, from such date as may be specified in the order.
+(4) Every order duly made under this section shall for all purposes have the same force and effect as an order of adoption lawfully made under Part [15](../1915/40-cook-islands-act-1915.md#DLM184778) of the principal Act, and the person named therein as the adopted child shall be deemed to have been lawfully adopted as from the date of his adoption by Native custom, or, where that date has not been proved to the satisfaction of the Court, from such date as may be specified in the order.
 
-(5.) Section four hundred and sixty-four of the principal Act shall apply to every adoption under this section.
+(5) Section [464](../1915/40-cook-islands-act-1915.md#DLM184789) of the principal Act shall apply to every adoption under this section.
+
+<details><summary>Amendment history</summary>
+
+- In subsection (1) the words “the Land Court” were substituted, as from 4 August 1965, for the words “the Native Land Court” pursuant to section [57(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/70-cook-islands-amendment-act-1964.md) Cook Islands Amendment Act 1964 (1964 No 70).See regulation 2 Cook Islands Constitution Act Commencement Order 1965 (SR 1965/128).
+
+</details>
 
 <a id="DLM193498"></a>
 
-#### 10 Grounds of divorce and jurisdiction of High Court.
+#### 10 Grounds of divorce and jurisdiction of High Court
 
-(1.) Any married person (hereinafter called the petitioner) who, at the time of the institution of the suit, has been domiciled in the Cook Islands for not less than two years may take proceedings in the High Court for the dissolution of his or her marriage with the other party to the marriage (hereinafter called the respondent) on any ground that is for the time being a ground for the dissolution of a marriage in New Zealand.
+(1) Any married person (hereinafter called the petitioner) who, at the time of the institution of the suit, has been domiciled in the Cook Islands for not less than 2 years may take proceedings in the High Court for the dissolution of his or her marriage with the other party to the marriage (hereinafter called the respondent) on any ground that is for the time being a ground for the dissolution of a marriage in New Zealand.
 
-**Consequential repeals.**
+(1A) For the purposes of subsection [(1)](#DLM193498) of this section, a domicile in Niue at any time before the commencement of the [Niue Act 1966](../1966/38-niue-act-1966.md#DLM374780) shall be deemed to be a domicile in the Cook Islands.
 
-(2.) Section five hundred and twenty-seven and section five hundred and thirty of the principal Act are hereby repealed.
+(2) Section [527](../1915/40-cook-islands-act-1915.md#DLM185222) and section [530](../1915/40-cook-islands-act-1915.md#DLM185226) of the principal Act are hereby repealed.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1A) was inserted, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39).
+
+</details>
 
 <a id="DLM193900"></a>
 
-#### 11 Repeal.
-
-Section six hundred and one of the principal Act is hereby repealed.
+#### 11
 
 <a id="DLM193901"></a>
 
-#### 12 Section 602 of principal Act (as to sale of liquor) amended.
+#### 12
 
-Section six hundred and two of the principal Act is hereby amended by repealing subsections four, five, six, and seven thereof, and substituting the following subsection:
+<details><summary>Amendment history</summary>
 
-> (“(4.) Any liquor so imported may, in accordance with regulations, be sold for medicinal, sacramental, or industrial purposes, but for no other purpose.”
+- Section 11 was repealed by section [16(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/15-cook-islands-amendment-act-1961.md) Cook Islands Amendment Act 1961 (1961 No 15). *See* regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/24-cook-islands-amendment-act-commencement-order-1964.md) [Cook Islands Amendment Act Commencement Order 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/24-cook-islands-amendment-act-commencement-order-1964.md) (SR 1964/24) as to that Act coming into force in the Cook Islands as from 1 March 1964.
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM193903"></a>
 
-#### 13 Banking.
+#### 13
 
-(1.) It shall not be lawful for any person, firm, or company to carry on the business of banking in the Cook Islands, except under the authority of an Order in Council and in accordance with the terms and conditions prescribed by that Order.
+<details><summary>Amendment history</summary>
 
-(2.) It shall not be lawful for any bank to issue bank-notes in the Cook Islands.
+- Section 13 was repealed, as from 27 November 1970, by section 2(1)(b) Cook Islands Amendment Act 1970 (1970 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM193905"></a>
 
-#### 14 Section 32 of Board of Trade Act, 1919, to be in force in Cook Islands.
+#### 14
 
-(1.) Section thirty-two of the Board of Trade Act, 1919, shall extend to and be in force in the Cook Islands.
+<details><summary>Amendment history</summary>
 
-(2.) In the application of that section to the Cook Islands
+- Section 14 was repealed, as from 26 October 1967, by section [6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/23-cook-islands-amendment-act-1967.md) Cook Islands Amendment Act 1967 (1967 No 23).
 
-- (a.) Offences punishable on summary conviction under that section shall, if committed in the Cook Islands, be punishable by the High Court in the course of its ordinary jurisdiction;
-- (b.) The reference to the Board of Trade in subsection six of that section shall be read as a reference to the Minister for the Cook Islands; and
-- (c.) An appeal shall he to the Supreme Court of New Zealand from any final judgment of the High Court under this section.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM193907"></a>
 
-#### 15 Sale of island products by Resident Commissioner on behalf of planters.
+#### 15 Sale of island products on behalf of planters
 
-The Governor-General may make regulations providing for the making of agreements between a Resident Commissioner and any planters in the islands under his administration for the sale by the Resident Commissioner on behalf of such planters of copra and other products of the Cook Islands, and for the carrying-out and enforcing of such agreements.
+Provision may be made by enactment for the making of agreements between the Minister responsible for agriculture and any planters in the Cook Islands for sale by that Minister on behalf of those planters of copra and other products of the Cook Islands, and for the carrying out and enforcing of such agreements.
+
+<details><summary>Amendment history</summary>
+
+- The original section was substituted, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1).
+- This section was further substituted, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39).
+
+</details>
