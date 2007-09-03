@@ -1,5 +1,5 @@
 ---
-title: "Crimes (Internationally Protected Persons and Hostages) Act 1980"
+title: "Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980"
 work: "act/public/1980/44"
 number: "1980 No 44"
 assent: "1980-12-02"
@@ -7,13 +7,33 @@ assent: "1980-12-02"
 
 <a id="DLM36281"></a>
 
-# Crimes (Internationally Protected Persons and Hostages) Act 1980
+# Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/44/en/1980-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/44/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 2 December 1980
 
-An Act to give effect to the Convention on the Prevention and Punishment of Crimes Against Internationally Protected Persons, including Diplomatic Agents, 1973, and the Convention Against the Taking of Hostages 1979, and for matters incidental to the implementation of those Conventions
+This Act is administered in the Department of Justice.
+
+<details><summary>Amendment history</summary>
+
+- The title of this Act was amended, as from 1 March 1999, by section [2(1)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426425) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36) by substituting the words “Internationally Protected Persons, United Nations and Associated Personnel, and Hostages” for the words “Internationally Protected Persons and Hostages”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+
+</details>
+
+An Act to give effect to—
+
+- (a) The Convention on the Prevention and Punishment of Crimes Against Internationally Protected Persons, including Diplomatic Agents, 1973; and
+- (b) The Convention Against the Taking of Hostages 1979; and
+- (c) The Convention on the Safety of United Nations and Associated Personnel 1994;—
+
+and for matters incidental to the implementation of those Conventions.
+
+<details><summary>Amendment history</summary>
+
+- The Long Title was substituted, as from 1 March 1999, by section [2(2)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426425) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36).
+
+</details>
 
 BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
@@ -21,9 +41,16 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Crimes (Internationally Protected Persons and Hostages) Act 1980.
+(1) This Act may be cited as the Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980.
 
 (2) This Act shall come into force on a date to be appointed by the Governor-General by Order in Council, and different dates may be so appointed for the commencement of this Act in respect of the 1973 Convention and the 1979 Convention.
+
+<details><summary>Amendment history</summary>
+
+- This Act was brought into force on 12 December 1985 pursuant to the Crimes (Internationally Protected Persons and Hostages) Act Commencement Order 1985 (SR 1985/313).
+- The Short Title was amended, as from 1 March 1999, by section [2(3)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426425) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36) by substituting the words “Internationally Protected Persons, United Nations and Associated Personnel, and Hostages” for the words “Internationally Protected Persons and Hostages”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+
+</details>
 
 <a id="DLM36291"></a>
 
@@ -31,11 +58,31 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Conviction on indictment” has the same meaning as in section 3 of the Crimes Act 1961:
+**Associated person**, in relation to an alleged act or omission that constitutes a crime by virtue of or against any of sections [3 to 6](#DLM36721), means—
 
-“Fugitive Offenders Act 1881” means the Fugitive Offenders Act 1881 of the Parliament of the United Kingdom (as amended by the Fugitive Offenders Amendment Act 1976):
+- (a) A person assigned by a Government or an intergovernmental organisation with the agreement of the competent organ of the United Nations; or
+- (b) A person engaged by—
+  - (i) The Secretary-General of the United Nations; or
+  - (ii) A specialised agency of the United Nations; or
+  - (iii) The International Atomic Energy Agency; or
+- (c) A person deployed by a humanitarian non-governmental organisation or agency under an agreement with—
+  - (i) The Secretary-General of the United Nations; or
+  - (ii) A specialised agency of the United Nations; or
+  - (iii) The International Atomic Energy Agency—
 
-“Internationally protected person”, in relation to an alleged act or omission that constitutes a crime by virtue of or against any of sections 3 to 6 of this Act, means—
+  to carry out activities in support of the fulfilment of the mandate of a United Nations operation:
+
+**Conviction on indictment** has the same meaning as in section [3](../1961/43-crimes-act-1961.md#DLM328016) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
+
+**Fugitive Offenders Act 1881**
+
+<details><summary>Amendment history</summary>
+
+- Fugitive Offenders Act 1881: this definition was repealed, as from 1 September 1999, by section [111](../1999/55-extradition-act-1999.md#DLM27330) Extradition Act 1999 (1999 No 55).
+
+</details>
+
+**Internationally protected person**, in relation to an alleged act or omission that constitutes a crime by virtue of or against any of sections [3 to 6](#DLM36721), means—
 
 - (a) A person who, at the time of the alleged act or omission, is—
   - (i) A Head of State; or
@@ -43,112 +90,227 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
   - (iii) A Head of Government; or
   - (iv) A Minister of Foreign Affairs—
 
-  and is outside the territory of the State in which he holds office:
+  and is outside the territory of the State in which he or she holds office:
 
-- (b) A member of the family of any person referred to in paragraph (a) of this definition who is accompanying that person:
+- (b) A member of the family of a person referred to in paragraph (a) who is accompanying that person:
 - (c) A person who, at the time of the alleged act or omission, is—
   - (i) A representative or an official of a State; or
   - (ii) An official or agent of an international organisation of an intergovernmental character—
 
-  and is entitled under international law to special protection from attack on his person, freedom, or dignity:
+  and is entitled under international law to special protection from attack on his or her person, freedom, or dignity:
 
-- (d) A member of the family of any person referred to in paragraph (c) of this definition who is a member of that person’s household:
+- (d) A member of the family of a person referred to in paragraph (c) who is a member of that person's household:
 
-“New Zealand” includes all waters within the outer limits of the territorial sea of New Zealand (as defined by section 3 of the Territorial Sea and Exclusive Economic Zone Act 1977):
+**New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand (as defined by section [3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578))
 
-“The 1973 Convention” means the Convention on the Prevention and Punishment of Crimes Against Internationally Protected Persons, including Diplomatic Agents, opened for signature at New York on the 14th day of December 1973:
+**Person protected by a convention** means—
 
-“The 1979 Convention” means the Convention Against the Taking of Hostages, opened for signature at New York on the 18th day of December 1979:
+- (a) An associated person; or
+- (b) An internationally protected person; or
+- (c) A United Nations person:
 
-“Vehicle” includes any means of conveyance.
+**The 1973 Convention** means the Convention on the Prevention and Punishment of Crimes Against Internationally Protected Persons, including Diplomatic Agents, opened for signature at New York on 14 December 1973
 
-(2) In paragraph (a)(i) of the definition of the term “internationally protected person” in subsection (1) of this section, the term “Head of State” includes, in relation to any Commonwealth country (other than the United Kingdom) of which Her Majesty the Queen is Head of State, the Governor-General or other person who performs the functions of the Head of State as Her Majesty’s representative.
+**The 1979 Convention** means the Convention Against the Taking of Hostages, opened for signature at New York on 18 December 1979
 
-1972, No. 137, s. 2; Internationally Protected Persons Act 1978, s. 1(5) (U.K.)
+**The 1994 Convention** means the Convention on the Safety of United Nations and Associated Personnel, opened for signature at New York on 9 December 1994
 
-### Internationally Protected Persons
+**United Nations operation** means an operation established by the competent organ of the United Nations in accordance with the Charter of the United Nations and conducted under United Nations authority and control—
+
+- (a) If the operation is for the purpose of maintaining or restoring international peace and security; or
+- (b) If the Security Council of the United Nations, or the General Assembly of the United Nations, has declared, for the purposes of the 1994 Convention, that there exists an exceptional risk to the safety of the personnel participating in the operation:
+
+**United Nations person**, in relation to an alleged act or omission that constitutes a crime by virtue of or against any of sections [3 to 6](#DLM36721), means—
+
+- (a) A person engaged or deployed by the Secretary-General of the United Nations as a member of the military, police, or civilian components of a United Nations operation; or
+- (b) An official or expert on mission of—
+  - (i) The United Nations; or
+  - (ii) A specialised agency of the United Nations; or
+  - (iii) The International Atomic Energy Agency—
+
+  who is present in an official capacity in the area where a United Nations operation is being conducted:
+
+**Vehicle** includes any means of conveyance.
+
+(2) In paragraph (a)(i) of the definition of the term **internationally protected person** in subsection [(1)](#DLM36291) of this section, the term **Head of State** includes, in relation to any Commonwealth country (other than the United Kingdom) of which Her Majesty the Queen is Head of State, the Governor-General or other person who performs the functions of the Head of State as Her Majesty's representative.
+
+[1972 No 137](../1972/137-aviation-crimes-act-1972.md#DLM409116) s [2](../1972/137-aviation-crimes-act-1972.md#DLM409123); Internationally Protected Persons Act 1978, s 1(5) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 1 March 1999, by section [3](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426426) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+
+</details>
+
+<a id="DLM36719"></a>
+
+## Part Internationally protected persons and United Nations and associated personnel
+
+<details><summary>Amendment history</summary>
+
+- This heading was substituted for the heading “Internationally protected persons”, as from 1 March 1999, by section [4](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426427) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+
+</details>
 
 <a id="DLM36721"></a>
 
 #### 3 Crimes against persons
 
-(1) Without limiting anything in the Crimes Act 1961, every one commits a crime who, whether in or outside New Zealand, does or omits to do any act to, or in relation to, any person whom he knows to be an internationally protected person, if that act or omission constitutes, or would, if done or omitted to be done in New Zealand, constitute,—
+(1) Without limiting anything in the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), every one commits a crime who does an act or omits to do an act, if—
 
-- (a) A crime referred to or described in any of the provisions of the Crimes Act 1961 specified in the First Schedule to this Act; or
-- (b) An attempt to commit any such crime (where the crime is not itself constituted by a mere attempt).
+- (a) He or she does the act, or omits to do the act, in New Zealand or outside New Zealand; and
+- (b) He or she does the act, or omits to do the act, to or in relation to a person whom he or she knows to be a person protected by a convention; and
+- (c) The act or omission is one that constitutes, or would, if done or made in New Zealand, constitute,—
+  - (i) A crime referred to or described in a provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) specified in Schedule [1](#DLM36764); or
+  - (ii) An attempt to commit such a crime, if the crime is not itself constituted by a mere attempt.
 
-(2) Every one who commits a crime against this section is liable on conviction on indictment to the same penalty to which he would have been liable had he been charged with a crime against the relevant provision of the Crimes Act 1961.
+(2) Every one who commits a crime against this section is liable on conviction on indictment to the same penalty to which he or she would have been liable had he or she been charged with a crime against the relevant provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
-Internationally Protected Persons Act 1978, s. 1(1)(a), (2)(a), (4) (U.K.)
+Internationally Protected Persons Act 1978, s 1(1)(a), (2)(a), (4) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 3 was substituted, as from 1 March 1999, by section [4](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426427) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+
+</details>
 
 <a id="DLM36723"></a>
 
 #### 4 Crimes against premises or vehicles
 
-(1) Without limiting anything in the Crimes Act 1961, every one commits a crime who, whether in or outside New Zealand, does or omits to do any act—
+(1) Without limiting anything in the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), every one commits a crime who does an act or omits to do an act, if—
 
-- (a) To, or in relation to,—
-  - (i) Any premises that he knows to be the official premises or private residence of any internationally protected person; or
-  - (ii) Any vehicle that he knows is used by any internationally protected person,— while an internationally protected person is present in those premises or that residence or vehicle; and
-- (b) Which constitutes, or would, if done or omitted to be done in New Zealand, constitute,—
-  - (i) A crime referred to or described in any of the provisions of the Crimes Act 1961 specified in the Second Schedule to this Act; or
-  - (ii) An attempt to commit any such crime (where the crime is not itself constituted by a mere attempt).
+- (a) He or she does the act, or omits to do the act, in New Zealand or outside New Zealand; and
+- (b) He or she does the act, or omits to do the act, to or in relation to—
+  - (i) Premises that he or she knows to be the official premises or private residence of a person protected by a convention; or
+  - (ii) A vehicle that he or she knows is used by a person protected by a convention; and
+- (c) He or she does the act, or omits to do the act, while such a person is present in those premises or that residence or vehicle; and
+- (d) The act or omission is one that constitutes, or would, if done or made in New Zealand, constitute,—
+  - (i) A crime referred to or described in a provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) specified in Schedule [2](#DLM36768); or
+  - (ii) An attempt to commit such a crime, if the crime is not itself constituted by a mere attempt.
 
-(2) Every one who commits a crime against this section is liable on conviction on indictment to the same penalty to which he would have been liable had he been charged with a crime against the relevant provision of the Crimes Act 1961.
+(2) Every one who commits a crime against this section is liable on conviction on indictment to the same penalty to which he would have been liable had he been charged with a crime against the relevant provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
-Internationally Protected Persons Act 1978, s. 1(1)(b), (2)(a), (4) (U.K.)
+Internationally Protected Persons Act 1978, s 1(1)(b), (2)(a), (4) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 1 March 1999, by section [5](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426428) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+
+</details>
 
 <a id="DLM36725"></a>
 
 #### 5 Threats against persons
 
-(1) Every one commits a crime who, whether in or outside New Zealand, threatens to do any act—
+(1) Every one commits a crime who threatens to do an act, if—
 
-- (a) To, or in relation to, any person whom he knows to be an internationally protected person; and
-- (b) Which constitutes a crime against section 3 of this Act.
+- (a) The act constitutes a crime against section [3](#DLM36721); and
+- (b) He or she makes the threat in New Zealand or outside New Zealand; and
+- (c) He or she makes the threat to or in relation to a person whom he or she knows to be an internationally protected person.
+
+(1A) Every one commits a crime who threatens to do an act, if—
+
+- (a) The act constitutes a crime against section [3](#DLM36721); and
+- (b) He or she makes the threat in New Zealand or outside New Zealand; and
+- (c) He or she makes the threat to or in relation to a person whom he or she knows to be a United Nations person or an associated person; and
+- (d) He or she makes the threat with the intention of compelling the person, or any other person, to do or refrain from doing an act.
 
 (2) Every one who commits a crime against this section is liable on conviction on indictment to imprisonment for a term not exceeding—
 
 - (a) Seven years; or
-- (b) The term of years prescribed by the relevant provision of the Crimes Act 1961 in respect of the crime that he would have committed had he carried out his threat in New Zealand,—
+- (b) The term of years prescribed by the relevant provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) in respect of the crime that he would have committed had he carried out his threat in New Zealand,—
 
 whichever is the lesser.
 
-Internationally Protected Persons Act 1978, s. 1(3), (4) (U.K.)
+Internationally Protected Persons Act 1978, s 1(3), (4) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 1 March 1999, by section [6](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426429) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36).
+- Subsection (1A) was inserted, as from 1 March 1999, by section [6](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426429) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+
+</details>
 
 <a id="DLM36728"></a>
 
 #### 6 Threats against premises or vehicles
 
-(1) Every one commits a crime who, whether in or outside New Zealand, threatens to do any act—
+(1) Every one commits a crime who threatens to do an act, if—
 
-- (a) To, or in relation to,—
-  - (i) Any premises that he knows to be the official premises or private residence of any internationally protected person; or
-  - (ii) Any vehicle that he knows is used by any internationally protected person; and
-- (b) Which constitutes a crime against section 4 of this Act.
+- (a) The act constitutes a crime against section [4](#DLM36723); and
+- (b) He or she makes the threat in New Zealand or outside New Zealand; and
+- (c) He or she makes the threat to or in relation to—
+  - (i) Premises that he or she knows to be the official premises or private residence of an internationally protected person; or
+  - (ii) A vehicle that he or she knows is used by an internationally protected person.
+
+(1A) Every one commits a crime who threatens to do an act, if—
+
+- (a) The act constitutes a crime against section [4](#DLM36723); and
+- (b) He or she makes the threat in New Zealand or outside New Zealand; and
+- (c) He or she makes the threat to or in relation to—
+  - (i) Premises that he or she knows to be the official premises or private residence of a United Nations person or an associated person; or
+  - (ii) A vehicle that he or she knows is used by a United Nations person or an associated person; and
+- (d) He or she makes the threat with the intention of compelling the person, or any other person, to do or refrain from doing an act.
 
 (2) Every one who commits a crime against this section is liable on conviction on indictment to imprisonment for a term not exceeding 3 years.
 
-Internationally Protected Persons Act 1978, s. 1(3), (4) (U.K.)
+Internationally Protected Persons Act 1978, s 1(3), (4) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 1 March 1999, by section [7](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426430) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36).
+- Subsection (1A) was inserted, as from 1 March 1999, by section [7](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426430) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+
+</details>
+
+<a id="DLM36731"></a>
+
+#### 6A Sections [3 to 6](#DLM36721) not to apply to certain United Nations operations
+
+Sections [3 to 6](#DLM36721) do not apply, in relation to United Nations personnel and associated personnel, to a United Nations operation—
+
+- (a) Authorised by the Security Council of the United Nations as an enforcement action under Chapter VII of the Charter of the United Nations; and
+- (b) In which United Nations personnel or associated personnel are engaged as combatants against organised armed forces; and
+- (c) To which the law of international armed conflict applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A was inserted, as from 1 March 1999, by section [8](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426431) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+
+</details>
 
 <a id="DLM36733"></a>
 
 #### 7 Prosecution need not prove certain matters
 
-Notwithstanding anything in sections 3 to 6 of this Act, in any proceedings brought under any of those sections, it shall not be necessary for the prosecution to prove the following matters:
+Notwithstanding anything in sections [3 to 6](#DLM36721) of this Act, in any proceedings brought under any of those sections, it shall not be necessary for the prosecution to prove the following matters:
 
-- (a) In respect of any internationally protected person to whom paragraph (a) or paragraph (c) of the definition of that term in section 2(1) of this Act applies, that the defendant knew, at the time of the alleged crime, the identity of that person or the capacity in which he was an internationally protected person:
+- (a) In respect of—
+  - (i) An internationally protected person to whom paragraph (a) or paragraph (c) of the definition of that term in section [2(1)](#DLM36291) applies; or
+  - (ii) A United Nations person or an associated person,—
+
+  that the defendant knew, at the time of the alleged crime, the identity of that person or the capacity in which that person was an internationally protected person, a United Nations person, or an associated person:
+
 - (b) In respect of any internationally protected person to whom paragraph (b) of that definition applies, that the defendant knew, at the time of the alleged crime, that the internationally protected person was accompanying any other person to whom paragraph (a) of that definition applies:
 - (c) In respect of any internationally protected person to whom paragraph (c) of that definition applies, that the defendant knew, at the time of the alleged crime, that the internationally protected person was entitled under international law to special protection from attack on his person, freedom, or dignity:
 - (d) In respect of any internationally protected person to whom paragraph (d) of that definition applies, that the defendant knew, at the time of the alleged crime, that the internationally protected person was a member of the household of any other person referred to in paragraph (c) of that definition.
 
-### Hostages
+<details><summary>Amendment history</summary>
+
+- Paragraph (a) was substituted, as from 1 March 1999, by section [9](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426432) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+
+</details>
+
+<a id="DLM36735"></a>
+
+## Part Hostages
 
 <a id="DLM36736"></a>
 
 #### 8 Hostage-taking
 
-(1) Subject to subsection (2) of this section, every one commits the crime of hostage-taking who, whether in or outside New Zealand, unlawfully seizes or detains any person (in this section called the hostage) without his consent, or with his consent obtained by fraud or duress, with intent to compel the Government of any country or any international intergovernmental organisation or any other person to do or abstain from doing any act as a condition, whether express or implied, for the release of the hostage.
+(1) Subject to subsection [(2)](#DLM36736) of this section, every one commits the crime of hostage-taking who, whether in or outside New Zealand, unlawfully seizes or detains any person (in this section called the hostage) without his consent, or with his consent obtained by fraud or duress, with intent to compel the Government of any country or any international intergovernmental organisation or any other person to do or abstain from doing any act as a condition, whether express or implied, for the release of the hostage.
 
 (2) No one shall be convicted of the crime of hostage-taking if—
 
@@ -158,139 +320,186 @@ Notwithstanding anything in sections 3 to 6 of this Act, in any proceedings brou
 
 (3) Every one who commits the crime of hostage-taking is liable on conviction on indictment to imprisonment for a term not exceeding 14 years.
 
-### General Provisions
+<a id="DLM36737"></a>
+
+## Part General provisions
 
 <a id="DLM36738"></a>
 
 #### 9 Extradition Act amended
 
-The First Schedule to the Extradition Act 1965 is hereby amended by adding to Part II (as substituted by section 4(2) of the Extradition Amendment Act 1969 and amended by section 6 of the Aviation Crimes Act 1972 and section 10(6) of the Misuse of Drugs Act 1975), in their appropriate columns, the following words:
+<details><summary>Amendment history</summary>
 
-> |  |  |  |
-> | --- | --- | --- |
-> | “The Crimes (Internationally Protected Persons and Hostages) Act 1980 | 3 | Crimes against persons. |
-> | 4 | Crimes against premises or vehicles. |  |
-> | 5 | Threats against persons. |  |
-> | 6 | Threats against property or vehicles. |  |
-> | 8 | Hostage-taking.” |  |
+- Section 9 was repealed, as from 1 September 1999, by section [111](../1999/55-extradition-act-1999.md#DLM27330) Extradition Act 1999 (1999 No 55).
 
-1972, No. 137, s. 6; Internationally Protected Persons Act 1978, s. 3(1) (U.K.)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM36740"></a>
 
 #### 10 Crimes deemed to be included in extradition treaties
 
-(1) For the purposes of the Extradition Act 1965 and any Order in Council made under section 3 of that Act or referred to in section 21 of that Act,—
+(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under section [15](../1999/55-extradition-act-1999.md#DLM26205) or section [104](../1999/55-extradition-act-1999.md#DLM27321) of that Act,—
 
-- (a) Each crime described in section 3 or section 4 or section 8 of this Act, including attempting to commit that crime (where it is not itself constituted by a mere attempt), aiding, abetting, inciting, counselling, or procuring any person to commit any such crime, inciting, counselling, or attempting to procure any person to commit any such crime when it is not in fact committed, and being an accessory after the fact to that crime; and
-- (b) Each crime described in section 5 or section 6 of this Act,—
+- (a) Each crime described in section [3](#DLM36721) or section [4](#DLM36723) or section [8](#DLM36736), including—
+  - (i) Attempting to commit that crime (where it is not itself constituted by a mere attempt); or
+  - (ii) Aiding, abetting, inciting, counselling, or procuring any person to commit that crime; or
+  - (iii) Inciting, counselling, or attempting to procure any person to commit that crime when it is not in fact committed; or
+  - (iv) Being an accessory after the fact to that crime; and
+- (b) Each crime described in section [5](#DLM36725) or section [6](#DLM36728),—
 
-shall, if not already described in the treaty, be deemed to be an offence described in any extradition treaty concluded before the commencement of this section and for the time being in force between New Zealand and any foreign country that is a party to the 1973 Convention or, as the case may require, the 1979 Convention.
+is, if not already described in the treaty, deemed to be an offence described in any extradition treaty concluded before 12 December 1985 and for the time being in force between New Zealand and any country that is a party to the 1973 Convention or, as the case may require, the 1979 Convention.
 
-(2) Notwithstanding subsection (1) of this section, no person shall be liable to be surrendered under the Extradition Act 1965 in respect of an act or omission that amounts to a crime to which that subsection applies if that act or omission occurred before the date on which the crime was deemed by that subsection to be an offence described in the relevant extradition treaty.
+(2) It under subsection [(1)](#DLM36740) a crime is deemed to be an offence described in an extradition treaty, no person may be surrendered for that crime in accordance with the provisions of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) if the alleged act or omission occurred before 12 December 1985.
 
-(3) For the purposes of this section, the expression “foreign country” includes any territory for whose international relations the Government of a foreign country is responsible and to which the extradition treaty and the 1973 Convention or, as the case may require, the 1979 Convention, extends.
+(3) For the purposes of this section, **country** includes any territory for whose international relations the government of a country is responsible and to which the extradition treaty and the 1973 Convention or, as the case may require, the 1979 Convention, extends.
 
-1972, No. 137, s. 7; Internationally Protected Persons Act 1978, s. 3(2) (U.K.)
+[1972 No 137](../1972/137-aviation-crimes-act-1972.md#DLM409116) s [7](../1972/137-aviation-crimes-act-1972.md#DLM409180); Internationally Protected Persons Act 1978, s 3(2) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 March 1999, by section [10(1)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426433) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36) by substituting the words “, the 1979 Convention, or the 1994 Convention” for the words “or, as the case may require, the 1979 Convention”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+- Subsection (3) was amended, as from 1 March 1999, by section [10(2)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426433) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36) by substituting the words “, the 1979 Convention, or the 1994 Convention” for the words “or, as the case may require, the 1979 Convention,”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+- Section 10 was substituted, as from 1 September 1999, by section [111](../1999/55-extradition-act-1999.md#DLM27330) Extradition Act 1999 (1999 No 55).
+
+</details>
+
+<a id="DLM36745"></a>
+
+#### 10A Further provision on crimes deemed to be included in extradition treaties
+
+(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under section [15](../1999/55-extradition-act-1999.md#DLM26205) or section [104](../1999/55-extradition-act-1999.md#DLM27321) of that Act,
+
+- (a) Each crime described in section [3](#DLM36721) or section [4](#DLM36723) or section [8](#DLM36736), including—
+  - (i) Attempting to commit that crime (where it is not itself constituted by a mere attempt); or
+  - (ii) Aiding, abetting, inciting, counselling, or procuring any person to commit that crime; or
+  - (iii) Inciting, counselling, or attempting to procure any person to commit that crime when it is not in fact committed; or
+  - (iv) Being an accessory after the fact to that crime; and
+- (b) Each crime described in section [5](#DLM36725) or section [6](#DLM36728),—
+
+is, if not already described in the treaty, deemed to be an offence described in any extradition treaty concluded before the commencement of the [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426419) and for the time being in force between New Zealand and any country that is a party to the 1994 Convention.
+
+(2) If under subsection [(1)](#DLM36745) a crime is deemed to be an offence described in an extradition treaty, no person may be surrendered for that crime in accordance with the provisions of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) if the alleged act or omission occurred before the commencement of the [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426419).
+
+(3) For the purposes of this section, **country** includes any territory for whose international relations the government of a country is responsible and to which the extradition treaty and the 1994 Convention extends.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A was inserted, as from 1 September 1999, by section [111](../1999/55-extradition-act-1999.md#DLM27330) Extradition Act 1999 (1999 No 55).
+
+</details>
 
 <a id="DLM36748"></a>
 
 #### 11 Surrender of offenders
 
-(1) Where the surrender of a person is sought under either the Extradition Act 1965 or the Fugitive Offenders Act 1881 in respect of any act or omission—
+[1972 No 137](../1972/137-aviation-crimes-act-1972.md#DLM409116) s [8](../1972/137-aviation-crimes-act-1972.md#DLM409192); Internationally Protected Persons Act 1978, s 3(3) (UK)
 
-- (a) That amounts to—
-  - (i) Any crime described in section 3 or section 4 or section 8 of this Act, including attempting to commit any such crime (where it is not itself constituted by a mere attempt), aiding, abetting, inciting, counselling, or procuring any person to commit any such crime, inciting, counselling, or attempting to procure any person to commit any such crime when it is not in fact committed, and being an accessory after the fact to any such crime; or
-  - (ii) Any crime described in section 5 or section 6 of this Act; and
-- (b) For which the person whose surrender is sought could be tried and punished in the country seeking surrender, being a country that is a party to the 1973 Convention or, as the case may require, the 1979 Convention,—
+<details><summary>Amendment history</summary>
 
-that act or omission shall be deemed to have been committed within the jurisdiction of that country notwithstanding that it was committed outside the territory of that country.
+- Subsection (1)(b) was amended, as from 1 March 1999, by section [11(1)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426435) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36) by substituting the words “, the 1979 Convention, or the 1994 Convention” for the words “or, as the case may require, the 1979 Convention”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+- Subsection (2) was amended, as from 1 March 1999, by section [11(2)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426435) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36) by substituting the words “, the 1979 Convention, or the 1994 Convention” for the words “or, as the case may be, the 1979 Convention,”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+- Section 11 was repealed, as from 1 September 1999, by section [111](../1999/55-extradition-act-1999.md#DLM27330) Extradition Act 1999 (1999 No 55).
 
-(1A) Without limiting subsection (1) of this section, where any act or omission to which that subsection applies occurred in New Zealand, the Extradition Act 1965 and the relevant extradition treaty, or (as the case may require) the Fugitive Offenders Act 1881, shall apply with any necessary modifications as if the act or omission had occurred outside New Zealand.
-
-(2) In this section, the term “country” includes any territory for whose international relations the Government of a country is responsible and to which the extradition treaty (if any) and the 1973 Convention or, as the case may be, the 1979 Convention, extends.
-
-1972, No. 137, s. 8; Internationally Protected Persons Act 1978, s. 3(3) (U.K.)
+</details>
 
 <a id="DLM36752"></a>
 
-#### 12 Restrictions on surrender of offenders
+#### 12 Restrictions on surrender
 
-(1) Notwithstanding sections 9 to 11 of this Act, or the Extradition Act 1965 or the Fugitive Offenders Act 1881, a person whose surrender is sought in respect of any act or omission that amounts to a crime under section 8 of this Act shall not be surrendered from New Zealand to another country if it appears to the Minister of Justice, or to the Court before which that person is brought, or to any Court or Judge on an application for a writ of habeas corpus, that—
+(1) Without limiting the grounds on which surrender must or may be refused under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627), a Court in New Zealand must not order the surrender, or the detention for the purposes of surrender, of a person to another country in respect of an act or omission that amounts to a crime against any of sections [3 to 8](#DLM36721) if the Attorney-General certifies that the case is being or is about to be considered to determine whether or not proceedings should be brought in New Zealand against that person in respect of the act or omission.
 
-- (a) The surrender of the accused person, although purporting to have been sought in respect of such a crime, was sought for the purpose of prosecuting or punishing him on account of his race, ethnic origin, religion, nationality, or political opinions; or
-- (b) If the accused person is surrendered,—
-  - (i) He may be prejudiced at his trial, or punished, detained, or restricted in his personal liberty, by reason of his race, ethnic origin, religion, nationality, or political opinions; or
-  - (ii) His position may be prejudiced because communication with him by the appropriate authorities of the country that is entitled in international law to exercise rights of protection in respect to the accused person cannot be effected.
+(2) If, in any case to which subsection [(1)](#DLM36752) applies, it is subsequently determined that proceedings should not be brought in New Zealand against the person in respect of the act or omission, the Attorney-General must advise the Court accordingly, and the Court must proceed with the matter as if the Attorney-General's certificate had never been given.
 
-(2) Notwithstanding sections 9 to 11 of this Act, but without limiting section 6 of the Fugitive Offenders Act 1881, the Minister of Justice may decline under the said section 6 to order the surrender of a person from New Zealand to another Commonwealth country in respect of any act or omission that amounts to a crime against any of sections 3 to 8 of this Act if it appears to the Minister that, in respect of the act or omission, the person has been sentenced to death or is liable to be so sentenced by the appropriate authority in the country to which his surrender is sought.
+(3) Without limiting the grounds on which surrender must or may be refused under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627), a person must not be surrendered to another country if it appears that the person's position may be prejudiced because communication with the person by the appropriate authorities of the country that is entitled in international law to exercise rights of protection in respect to the person cannot be effected.
 
-(3) Notwithstanding sections 9 to 11 of this Act or section 14 of the Fugitive Offenders Act 1881, no Judge shall, without the consent of the Minister of Justice, order the surrender under the said section 14 of a person from New Zealand to another Commonwealth country in respect of any act or omission that amounts to a crime against any of sections 3 to 8 of this Act if it appears to the Judge that, in respect of the act or omission, the person has been sentenced to death or is liable to be so sentenced by the appropriate authority in the country to which his surrender is sought.
+1976 No 2 s 7
 
-1976, No. 2, s. 7
+<details><summary>Amendment history</summary>
+
+- Section 12 was substituted, as from 1 September 1999, by section [111](../1999/55-extradition-act-1999.md#DLM27330) Extradition Act 1999 (1999 No 55).
+
+</details>
 
 <a id="DLM36754"></a>
 
 #### 13 Further restrictions on surrender of offenders
 
-(1) Notwithstanding sections 9 to 11 of this Act or the Extradition Act 1965 or the Fugitive Offenders Act 1881, no person shall be surrendered from New Zealand to another country in respect of any act or omission that amounts to a crime against any of sections 3 to 8 of this Act if proceedings have been brought in New Zealand against that person in respect of the act or omission.
+<details><summary>Amendment history</summary>
 
-(2) Notwithstanding sections 9 to 11 of this Act or the Extradition Act 1965 or the Fugitive Offenders Act 1881, but subject to subsection (3) of this section, no Court in New Zealand shall order the surrender, or the committal for the purposes of surrender, of a person to another country in respect of an act or omission that amounts to a crime against any of sections 3 to 8 of this Act if the Attorney-General certifies that the case is being or is about to be considered to determine whether or not proceedings should be brought in New Zealand against that person in respect of the act or omission.
+- Section 13 was repealed, as from 1 September 1999, by section [111](../1999/55-extradition-act-1999.md#DLM27330) Extradition Act 1999 (1999 No 55).
 
-(3) If, in any case to which subsection (2) of this section applies, it is subsequently determined that proceedings should not be brought in New Zealand against the person in respect of the act or omission, the Attorney-General shall advise the Court accordingly, and the Court shall proceed with the matter as if the Attorney-General’s certificate had never been given.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM36756"></a>
 
-#### 14 Attorney-General’s consent required to prosecutions
+#### 14 Attorney-General's consent required to prosecutions
 
-(1) Subject to subsection (2) of this section, no proceedings for the trial and punishment of any person charged with a crime against any of sections 3 to 8 of this Act shall be instituted in any Court except with the consent of the Attorney-General.
+(1) Subject to subsection [(2)](#DLM36756) of this section, no proceedings for the trial and punishment of any person charged with a crime against any of sections [3 to 8](#DLM36721) of this Act shall be instituted in any Court except with the consent of the Attorney-General.
 
 (2) A person charged with a crime against any of those provisions may be arrested, or a warrant for his arrest may be issued and executed, and he may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the institution of a prosecution for the crime has not been obtained, but no further proceedings shall be taken until that consent has been obtained.
 
-1972, No. 137, s. 18
+[1972 No 137](../1972/137-aviation-crimes-act-1972.md#DLM409116) s [18](../1972/137-aviation-crimes-act-1972.md#DLM409217)
 
 <a id="DLM36757"></a>
 
 #### 15 Evidence
 
-For any purpose in connection with this Act, a certificate, given by the Secretary of Foreign Affairs or any Deputy Secretary of Foreign Affairs, certifying—
+For any purpose in connection with this Act, a certificate, given by the Secretary of Foreign Affairs and Trade, certifying—
 
-- (a) Any fact relevant to the question of whether a person was or was not an internationally protected person at any material time; or
-- (b) That any country is or is not, or was or was not at any material time, a party to the 1973 Convention or to the 1979 Convention; or
+- (a) Any fact relevant to the question of whether a person was or was not, at any material time, a person protected by a convention; or
+- (b) Any fact relevant to the question of whether an operation was or was not, at any material time, a United Nations operation of a kind described in section [6A](#DLM36731); or
+- (ba) That any country is or is not, or was or was not at any material time, a party to the 1973 Convention, the 1979 Convention, or the 1994 Convention; or
 - (c) That the Government of any country is or is not, or was or was not at any material time, responsible for the international relations of any territory,—
 
 shall be sufficient evidence of that fact.
 
-Internationally Protected Persons Act 1978, s. 1(1), (5) (U.K.)
+Internationally Protected Persons Act 1978, s 1(1), (5) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 15 was amended, as from 1 December 1988, by section [14(1)](../1988/159-external-relations-act-1988.md#DLM138741) External Relations Act 1988 (1988 No 159) by substituting the words “Secretary of External Relations and Trade” for the words “Secretary of Foreign Affairs”.
+- Section 15 was amended, as from 1 July 1993, by section [6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525) Foreign Affairs Amendment Act 1993 (1993 No 48) by substituting the words “Secretary of Foreign Affairs and Trade” for the words “Secretary of External Relations and Trade”.
+- Paragraphs (a) and (b) were substituted, and paragraph (ba) was inserted, as from 1 March 1999, by section [12](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426437) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+
+</details>
 
 <a id="DLM36761"></a>
 
 #### 16 Application of certain provisions of Crimes Act
 
-Nothing in section 8 of the Crimes Act 1961 (which relates to jurisdiction in respect of crimes on ships or aircraft beyond New Zealand) or in section 400 of that Act (which requires the consent of the Attorney-General to proceedings in certain cases for offences on ships or aircraft) shall apply with respect to any proceedings brought under any of sections 3 to 8 of this Act.
+Nothing in section [8](../1961/43-crimes-act-1961.md#DLM328038) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (which relates to jurisdiction in respect of crimes on ships or aircraft beyond New Zealand) or in section [400](../1961/43-crimes-act-1961.md#DLM332165) of that Act (which requires the consent of the Attorney-General to proceedings in certain cases for offences on ships or aircraft) shall apply with respect to any proceedings brought under any of sections [3 to 8](#DLM36721) of this Act.
 
-1972, No. 137, s. 10
+[1972 No 137](../1972/137-aviation-crimes-act-1972.md#DLM409116) s [10](../1972/137-aviation-crimes-act-1972.md#DLM409199)
 
 <a id="DLM36762"></a>
 
 #### 17 Other Acts not affected
 
-Nothing in this Act shall limit or affect the Immigration Act 1964, the Aviation Crimes Act 1972, nor, except as expressly provided in this Act, the Crimes Act 1961.
+Nothing in this Act shall limit or affect the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116), nor, except as expressly provided in this Act, the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
-1972, No. 137, s. 21
+[1972 No 137](../1972/137-aviation-crimes-act-1972.md#DLM409116) s [21](../1972/137-aviation-crimes-act-1972.md#DLM409221)
 
-**SCHEDULES**
+<details><summary>Amendment history</summary>
 
-<a id="LMS1478388"></a>
+- The reference to the Immigration Act 1987 replaces an earlier reference to the repealed Immigration Act 1964.
 
-## FIRST SCHEDULE Crimes Against Internationally Protected Persons
+</details>
 
-Section 3(1)(a)
+<a id="DLM36764"></a>
 
-| Section of Crimes Act 1961 | Subject-matter |
+## Schedule 1 Crimes against persons protected by a convention
+
+Section [3(1)(a)](#DLM36721)
+
+| Section of [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) | Subject-matter |
 | --- | --- |
-| 128 | Rape |
-| 129 | Attempt to commit rape |
+| 128 | Sexual violation |
+| 129 | Attempt to commit sexual violation |
+| 142A | Compelling indecent act with animal |
 | 167, 168 | Murder |
 | 171 | Manslaughter |
 | 173 | Attempt to murder |
@@ -307,19 +516,29 @@ Section 3(1)(a)
 | 201 | Infecting with disease |
 | 209 | Kidnapping |
 
-<a id="LMS1478389"></a>
+<details><summary>Amendment history</summary>
 
-## SECOND SCHEDULE Crimes Against Premises or Vehicles of Internationally Protected Persons
+- Schedule 1 was amended, as from 1 February 1986, by section [7(3)](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87395) Crimes Amendment Act (No 3) 1985 (1985 No 160) by omitting the references to sections 128 and 129 of the Crimes Act 1961 and substituting the references to “128 Sexual violation”, “129 Attempt to commit sexual violation”, and “142A Compelling indecent act with animal”:—
+- Schedule 1 was amended, as from 1 March 1999, by section [13(1)(a)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426438) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36) by substituting the expression “Schedule 1” for the words “Schedule 1”. It was further amended by section [13(1)(b)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426438) of that Act by substituting the heading “CRIMES AGAINST PERSONS PROTECTED BY A CONVENTION” for the heading “CRIMES AGAINST INTERNATIONALLY PROTECTED PERSONS”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
 
-Section 4(b)(i)
+</details>
 
-| Section of Crimes Act 1961 | Subject-matter |
+<a id="DLM36768"></a>
+
+## Schedule 2 Crimes against premises or vehicles of persons protected by a convention
+
+Section [4(b)(i)](#DLM36723)
+
+| Section of [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) | Subject-matter |
 | --- | --- |
-| 294 | Arson |
-| 295 | Attempted arson |
-| 296 | Damage to other property by fire or explosive |
-| 297 | Attempt to damage property by fire or explosive |
-| 298 | Wilful damage |
-| 300 | Interfering with means of transport |
+| 267 | Arson |
+| 268 | Attempted arson |
+| 269 | Intentional damage |
+| 270 | Endangering transport |
 
-This Act is administered in the Department of Justice.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 was amended, as from 1 March 1999, by section [13(2)(a)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426438) Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 (1998 No 36) by substituting the expression “Schedule 2” for the words “Second Schedule”. It was further amended by section [13(2)(b)](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426438) of that Act by substituting the heading “CRIMES AGAINST PREMISES OR VEHICLES OF PERSONS PROTECTED BY A CONVENTION” for the heading “CRIMES AGAINST PREMISES OR VEHICLES OF INTERNATIONALLY PROTECTED PERSONS”. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273243) [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM273238) (SR 1999/9).
+- Schedule 2 was amended, as from 1 October 2003, by section [34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39) by substituting all the items under the headings “Section of Crimes Act 1961” and “Subject-matter”.
+
+</details>
