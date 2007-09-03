@@ -1,5 +1,5 @@
 ---
-title: "Telecommunications Act 1987"
+title: "Telecommunications (Residual Provisions) Act 1987"
 work: "act/public/1987/116"
 number: "1987 No 116"
 assent: "1987-07-01"
@@ -7,13 +7,23 @@ assent: "1987-07-01"
 
 <a id="DLM119011"></a>
 
-# Telecommunications Act 1987
+# Telecommunications (Residual Provisions) Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/116-telecommunications-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/116-telecommunications-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/116/en/1987-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/116-telecommunications-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/116-telecommunications-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/116/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 July 1987
 
-An Act to regulate the supply of telecommunication services and equipment and to provide for the licensing and regulation of radio apparatus
+<details><summary>Amendment history</summary>
+
+- The short title of this Act was amended, as from 20 December 2001, by section [159(3)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103) by inserting, after the word “Telecommunications” the word “(Residual Provisions)”.
+
+</details>
+
+<details><summary>Amendment history</summary>
+
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,13 +31,31 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Telecommunications Act 1987.
+(1) This Act may be cited as the Telecommunications (Residual Provisions) Act 1987.
 
-(2) Except as provided in sections 2(3) and 7(2) of this Act, this Act shall come into force on the 1st day of January 1988.
+(2) Except as provided in sections [2(3)](#DLM119023) and [7(2)](#DLM119437) of this Act, this Act shall come into force on the 1st day of January 1988.
+
+<details><summary>Amendment history</summary>
+
+- Section 1 was amended, as from 20 December 2001, by section [159(4)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103) by inserting, after the word “Telecommunications” the word “(Residual Provisions)”.
+
+</details>
+
+<a id="DLM119020"></a>
+
+#### 1A Act to bind Crown
+
+This Act shall bind the Crown.
+
+<details><summary>Amendment history</summary>
+
+- This section was inserted, as from 1 April 1989, by section 2(1) Telecommunications Amendment Act 1988 (1988 No 164).
+
+</details>
 
 <a id="DLM119022"></a>
 
-## Part I Telecommunications
+## Part 1 Telecommunications
 
 <a id="DLM119023"></a>
 
@@ -35,452 +63,1158 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) In this Part of this Act, unless the context otherwise requires,—
 
-“Corporation” means Telecom Corporation of New Zealand Limited, a company incorporated under the Companies Act 1955 pursuant to the State-Owned Enterprises Act 1986:
+**Broadcasting**
 
-“Demarcation point” means a connecting device at which a network terminates within any premises:
+**Call associated data**, in relation to a telecommunication,—
 
-“Existing works” means any works relating to the provision of telecommunications under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or work on the construction, erection, or laying of which commenced before the 1st day of January 1988; but does not include any such works that, after that date, have been altered or moved or added to in such a way as to substantially alter their character or location, as the case may be:
+- (a) Means dialling or signalling information—
+  - (i) That is generated as a result of the making of the telecommunication (whether or not the telecommunication is sent or received successfully); and
+  - (ii) That identifies the origin, direction, destination, or termination of the telecommunication; and
+- (b) Without limiting the generality of paragraph (a), includes any of the following information:
+  - (i) The number from which the telecommunication originates:
+  - (ii) The number to which the telecommunication is sent:
+  - (iii) If the telecommunication is diverted from one number to another number, those numbers:
+  - (iv) The time at which the telecommunication is sent:
+  - (v) The duration of the telecommunication:
+  - (vi) If the telecommunication is generated from a mobile telephone, the point at which the telecommunication first enters a network; but
+- (c) Does not include the content of the telecommunication:
 
-“Line” means a wire or wires or a conductor of any other kind (including a fibre optic cable) used or intended to be used for the transmission or reception of signs, signals, impulses, writing, images, sounds, or intelligence of any nature by means of any electromagnetic system; and includes any pole, insulator, casing, fixture, tunnel, or other equipment or material used or intended to be used for supporting, enclosing, surrounding, or protecting any such wire or conductor; and also includes any part of a line:
+<details><summary>Amendment history</summary>
 
-“Local authority” means a local authority within the meaning of section 2 of the Local Authorities Loans Act 1956, whether by virtue of that section or of any Order in Council under that Act:
+- Call associated data: this definition was inserted, as from 1 February 1998, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
 
-“Network” means a system comprising telecommunication links to permit telecommunication, other than any system used only for broadcasting (as defined in section 2 of the Broadcasting Act 1976):
+</details>
 
-“Network operator” means the Corporation:
+**Call data warrant** means a warrant issued under section [10B](#DLM119458)
 
-“PABX” means apparatus capable of making switching connections between telephone stations without such connections passing through a network of a network operator:
+<details><summary>Amendment history</summary>
 
-“Person”, in relation to any body corporate, includes an interconnected body corporate for the purpose of section 4(a) of this Act:
+- Call data warrant: this definition was inserted, as from 1 February 1998, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
 
-“Radio frequency” means electromagnetic waves of frequencies between 9 kilohertz and 3000 gigahertz, propagated in space without artificial guide:
+</details>
 
-“Road” includes a street and any other place to which the public have access, whether as of right or not, and also includes all bridges, culverts, ferries, and fords forming part of any road, street, or other such place:
+**Content**
 
-“Telecommunication” means the conveyance from one device to another of any sign, signal, impulse, writing, image, sound, instruction, information, or intelligence of any nature, whether for the information of any person using the device or not:
+**Corporation**
 
-“Telecommunication link” means any line, radio frequency, or other medium used for telecommunication:
+**Demarcation point**
 
-“Telephone station” means any terminal device capable of being used for transmitting or receiving any communications over a network designed for the transmission of voice communications; but does not include any apparatus capable of being used to switch any communication to any other apparatus:
+**Existing works**
 
-“Telex station” means any terminal device capable of being used for transmitting or receiving textual messages by the individual transmission of alphabetical letters over a network designed for such transmissions; but does not include any apparatus capable of being used to switch any communication to any other apparatus:
+**Fixed radio station**
 
-“Works” includes a line and any instrument, furniture, plant, office, building, machinery, engine, excavation, or work, of whatever description, used in relation to, or in any way connected with, a line.
+**Line** means a wire or wires or a conductor of any other kind (including a fibre optic cable) used or intended to be used for the transmission or reception of signs, signals, impulses, writing, images, sounds, or intelligence of any nature by means of any electromagnetic system; and includes any pole, insulator, casing, fixture, tunnel, or other equipment or material used or intended to be used for supporting, enclosing, surrounding, or protecting any such wire or conductor; and also includes any part of a line
 
-(2) For the purposes of this Part of this Act, any 2 bodies corporate are treated as interconnected if one of them is a body corporate of which the other is a subsidiary (within the meaning of section 158 of the Companies Act 1955) or if both of them are subsidiaries (within the meaning of that section) of one and the same body corporate.
+**Local authority**
 
-(3) This section shall come into force on the 1st day of October 1987.
+**Minister**
+
+**Network** means a system comprising telecommunication links to permit telecommunication
+
+<details><summary>Amendment history</summary>
+
+- Network: this definition was amended, as from 1 April 1989, by section 3(3) Telecommunications Amendment Act 1988 (1988 No 164) by omitting the words “, other than any system used only for broadcasting (as defined in section 2 of the Broadcasting Act 1976)”.
+
+</details>
+
+**Network operator** means the Corporation and any person declared by the Governor-General by Order in Council under section [2A](#DLM119401) of this Act to be a network operator for the purposes of this Act or any provision or provisions of this Act
+
+<details><summary>Amendment history</summary>
+
+- Network operator: this definition was substituted, as from 1 April 1989, by section 3(4) Telecommunications Amendment Act 1988 (1988 No 164).
+
+</details>
+
+**PABX**
+
+**Person**
+
+**Price**
+
+**Radio apparatus**
+
+**Radiocommunication**
+
+**Radio frequency**
+
+**Registered operator**
+
+**Road**
+
+**Telecommunication**
+
+**Telecommunication link**
+
+**Telephone analyser** means any device—
+
+- (a) That can be connected to any part of a network, or to any line, apparatus, or equipment connected to any part of a network; and
+- (b) That is designed to record or enable the recording of call associated data, but cannot record or monitor, or enable the recording or monitoring of, the content of any telecommunication:
+
+<details><summary>Amendment history</summary>
+
+- Telephone analyser: this definition was inserted, as from 1 February 1998, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+**Telephone station**
+
+**Telex station**
+
+**Works** includes—
+
+- (a) A line and any instrument, furniture, plant, office, building, machinery, engine, excavation, or work, of whatever description, used in relation to, or in any way connected with, a line; and
+- (b) A fixed radio station:
+
+(1A) *\[Repealed\]*
+
+(2) *\[Repealed\]*
+
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Broadcasting: this definition was inserted, as from 1 July 1989, by section [86(1)](../1989/25-broadcasting-act-1989.md#DLM158926) Broadcasting Act 1989 (1989 No 25).
+- Content: this definition was inserted, as from 1 February 1998, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+- Corporation: this definition was substituted, as from 28 March 1990, by section 2(1) Telecommunications Amendment Act 1990 (1990 No 21).
+- Demarcation point: this definition was repealed, as from 1 April 1989, by section 3(1) Telecommunications Amendment Act 1988 (1988 No 164).
+- Minister: this definition was inserted, as from 28 March 1990, by section 2(2) Telecommunications Amendment Act 1990 (1990 No 21).
+- PABX: this definition was repealed, as from 1 April 1989, by section 3(1) Telecommunications Amendment Act 1988 (1988 No 164).
+- Person: this definition was repealed, as from 1 April 1989, by section 3(1) Telecommunications Amendment Act 1988 (1988 No 164).
+- Price: this definition was inserted, as from 28 March 1990, by section 2(3) Telecommunications Amendment Act 1990 (1990 No 21).
+- Radio apparatus: this definition was inserted, as from 1 April 1989, by section 3(7) Telecommunications Amendment Act 1988 (1988 No 164).
+- Radiocommunication: this definition was inserted, as from 1 April 1989, by section 3(7) Telecommunications Amendment Act 1988 (1988 No 164).
+- Registered operator: this definition was inserted, as from 1 April 1989, by section 3(7) Telecommunications Amendment Act 1988 (1988 No 164).
+- Telephone station: this definition was substituted, as from 1 April 1989, by section 3(5) and (6) Telecommunications Amendment Act 1988 (1988 No 164).
+- Telex station: this definition was repealed, as from 1 April 1989, by section 3(1) Telecommunications Amendment Act 1988 (1988 No 164).
+- Works: this definition was substituted, as from 1 April 1989, by section 3(5) and (6) Telecommunications Amendment Act 1988 (1988 No 164).
+- Subsection (1A) was inserted, as from 1 April 1989, by section 3(8) Telecommunications Amendment Act 1988 (1988 No 164).
+- Subsection (2) was substituted, as from 1 April 1989, by section 3(9) Telecommunications Amendment Act 1988 (1988 No 164).
+- Subsection (2) was further substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) 1994 (1994 No 16).
+- Section 2 was repealed, (except any definitions that apply to any of sections 10A to 10S of this Act) as from 20 December 2001, by section [159(2)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+<a id="DLM119401"></a>
+
+#### 2A Order in Council declaring person to be network operator
+
+<details><summary>Amendment history</summary>
+
+- The original section 2A was inserted, as from 1 April 1989, by section 4 Telecommunications Amendment Act 1988 (1988 No 164).
+- The original subsection (2) was substituted, as from 1 July 1989, by section [86(2)](../1989/25-broadcasting-act-1989.md#DLM158926) Broadcasting Act 1989 (1989 No 25).
+- Section 2A was substituted, as from 27 September 2001, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/80-telecommunications-amendment-act-2001.md) Telecommunications Amendment Act 2001 (2001 No 80). *See* section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/80-telecommunications-amendment-act-2001.md) of that Act for transitional provisions relating to Orders in Council made under the previous section [2A](#DLM119401)
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103). *See* section [160](../2001/103-telecommunications-act-2001.md#DLM127742) of that Act for transistional provisions for declarations made under section [2A](#DLM119401).
+
+</details>
+
+*\[Repealed\]*
 
 ### Network
 
 <a id="DLM119407"></a>
 
-#### 3 Protection of network
+#### 3
 
-(1) No person other than a network operator shall erect, construct, establish, operate, or maintain any network.
+<details><summary>Amendment history</summary>
 
-(2) Every person who contravenes this section commits an offence, and shall be liable on summary conviction to a fine not exceeding $ 1,000 for each day during which the offence continues.
+- Section 3 was repealed, as from 1 April 1989, by section 5 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
 
-(3) A Court may order that any revenue earned by a person in the course of committing an offence against this section be forfeited to the Crown. Every such order shall specify the amount to be so forfeited.
+</details>
 
-(4) Nothing in this section shall prohibit the operation of any telecommunication links by a person other than the network operator who owns the links, where the operation is in accordance with an agreement with that network operator.
+*\[Repealed\]*
 
 <a id="DLM119410"></a>
 
-#### 4 Telecommunication links
+#### 4
 
-Section 3 of this Act shall not apply to—
+<details><summary>Amendment history</summary>
 
-- (a) Any line that is situated entirely on land for the time being wholly owned or occupied by the same person or persons, so long as the fine does not run along, across, or over any public thoroughfare and is not, or would not normally be, connected with the network of a network operator; or
-- (b) Any radio frequency produced by radio apparatus licensed pursuant to Part II of this Act; or
-- (c) Any telecommunication link that has been licensed pursuant to regulations made under section 5 of this Act.
+- Section 4 was repealed, as from 1 April 1989, by section 6 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119413"></a>
 
 #### 5 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+<details><summary>Amendment history</summary>
 
-- (a) Providing for the licensing of telecommunication links for the purposes of section 4 of this Act:
-- (b) Prescribing the terms and conditions subject to which any such licences may be issued, transferred, or revoked, and the fees payable in respect thereof:
-- (c) Providing for the removal of any line erected or maintained in breach of section 4 of this Act, or for the removal of any line in respect of which a licence has been revoked:
-- (d) Prescribing conditions which, notwithstanding anything in the Commerce Act 1986, may be contained in any agreement with a network operator for the operation of telecommunication links by a person other than the network operator:
-- (e) Prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Part of this Act or the terms of any licence issued under any such regulations, and the amount of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $ 1,000.
+- Section 5 was substituted and sections 5A and 5B were inserted, as from 1 April 1989, by section 7 Telecommunications Amendment Act 1988 (1988 No 164).
+- Paragraph (d) was amended, as from 7 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the word “Secretary of Commerce”. It was further amended by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) by substituting the words “chief executive” for the word “Secretary”.
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119417"></a>
+
+#### 5A Offences in relation to regulations made under section 5
+
+<details><summary>Amendment history</summary>
+
+- Section 5 was substituted and sections 5A and 5B were inserted, as from 1 April 1989, by section 7 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119420"></a>
+
+#### 5B Registered operators providing international telecommunication services
+
+<details><summary>Amendment history</summary>
+
+- Section 5 was substituted and sections 5A and 5B were inserted, as from 1 April 1989, by section 7 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119423"></a>
+
+#### 5C Regulations
+
+<details><summary>Amendment history</summary>
+
+- Sections 5C, 5D and 5E were inserted, as from 28 March 1990, by section 3 Telecommunications Amendment Act 1990 (1990 No 21).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103). *See* section [161](../2001/103-telecommunications-act-2001.md#DLM127743) of that Act for transistional provisions relating to section [5C](#DLM119423).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119426"></a>
+
+#### 5D Information to chief executive of the Ministry of Economic Development
+
+<details><summary>Amendment history</summary>
+
+- Sections 5C, 5D and 5E were inserted, as from 28 March 1990, by section 3 Telecommunications Amendment Act 1990 (1990 No 21).
+- Section 5D was amended, as from 7 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the word “Secretary of Commerce”.
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed as from 20 December 2001 by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119430"></a>
+
+#### 5E Offences
+
+<details><summary>Amendment history</summary>
+
+- Sections 5C, 5D and 5E were inserted, as from 28 March 1990, by section 3 Telecommunications Amendment Act 1990 (1990 No 21).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119433"></a>
 
 #### 6 Interference with network
 
-(1) No person shall, without the agreement of the network operator, connect any additional line, apparatus, or equipment to any part of a network or to any line, apparatus, or equipment connected to any part of a network owned by that operator.
+<details><summary>Amendment history</summary>
 
-(2) Nothing in subsection (1) of this section shall limit the Commerce Act 1986.
+- Subsections (2A) and (2B) were inserted, as from 1 February 1998, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+- Subsections (3) and (4) were repealed, as from 1 April 1989, by section 8 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
 
-(3) Every person who contravenes subsection (1) of this section commits an offence and shall be liable, on summary conviction, to a fine not exceeding $ 1,000 for each day during which the offence continues.
+</details>
 
-(4) A Court may order that any revenue earned by a person in the course of committing an offence against this section be forfeited to the Crown. Every such order shall specify the amount to be so forfeited.
+*\[Repealed\]*
 
 <a id="DLM119437"></a>
 
-#### 7 Transitional provisions relating to customer equipment
+#### 7
 
-(1) Nothing in the Commerce Act 1986 or any rule of law shall oblige a network operator to agree to the connection to a network owned by that network operator of the following equipment before the following dates:
+<details><summary>Amendment history</summary>
 
-- (a) In respect of any line within any residential premises beyond the demarcation point in those premises, the 1st day of October 1987:
-- (b) In respect of any line within any other premises beyond the demarcation point in those premises, the 1st day of May 1988:
-- (c) In respect of any telex station, the 1st day of October 1987:
-- (d) In respect of any telephone station, the 1st day of May 1988:
-- (e) In respect of any PABX, the 1st day of April 1989,—
+- Section 7 was repealed, as from 1 April 1989, by section 9 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
 
-and nothing in the Post Office Act 1959 or in any regulations made thereunder shall, on or after the 1st day of October 1987, prevent any person, with the consent of the network operator, from making any connection to a network owned by that network operator in respect of the equipment referred to in paragraphs (a) and (c) of this subsection.
+</details>
 
-(2) This section shall come into force on the 1st day of October 1987.
+*\[Repealed\]*
 
 <a id="DLM119440"></a>
 
 #### 8 Offensive language and disturbing use of telephone
 
-(1) Every person commits an offence against this Act who, in using a telephone station, uses profane, indecent, or obscene language, or makes a suggestion of a profane, indecent, or obscene nature, with the intention of offending the recipient.
+<details><summary>Amendment history</summary>
 
-(2) Every person commits an offence against this Act who uses, or causes or suffers to be used, any telephone station for the purpose of disturbing, annoying, or irritating any person, whether by calling up without speech or by wantonly or maliciously transmitting communications or sounds, with the intention of offending the recipient.
+- Subsection (2) was substituted, as from 10 December 1988, by section 10(1) Telecommunications Amendment Act 1988 (1988 No 164).
+- Subsection (3) was amended, as from 10 December 1988, by section 10(2) Telecommunications Amendment Act 1988 (1988 No 164) by substituting the words “3 months or a fine not exceeding $2,000” for the expression “1 year”.
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
 
-(3) Every person who commits an offence against subsection (1) or subsection (2) of this section shall be liable on summary conviction to imprisonment for a term not exceeding 1 year.
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119444"></a>
+
+#### 8A Indecent or obscene telephone calls for pecuniary gain
+
+<details><summary>Amendment history</summary>
+
+- This section was inserted, as from 10 December 1988, by section 11 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119447"></a>
 
 #### 9 Evidence
 
-(1) A telegram purporting to have been stamped and initialled by an employee of a network operator shall be admissible in every Court and in every judicial examination or proceeding as prima facie evidence that the matter therein contained is the same as that stated in the telegram as received for transmission, and that the telegram was delivered for transmission by or on behalf of the person by whom the telegram purports to have been sent.
+<details><summary>Amendment history</summary>
 
-(2) A document certified by an employee of a network operator to be a computer record of a telex or toll call and to have been produced in the usual and ordinary course of producing such computer records, shall in all legal proceedings be received as prima facie evidence of the making of the call, the originating number, the number called, the date and time of the call, and the duration and cost of the call, to the extent that these items are recorded therein.
+- Subsection (2) was amended, as from 1 July 1994, by section 2 Telecommunications Amendment Act 1994 (1994 No 63) by substituting the word “telephone” for the word “toll”.
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
 
-(3) For the purposes of this section the expression “computer record” includes a microfiche, a microfiche printout, a computer printout, or any other document produced by a device by means of which information is recorded or stored.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119450"></a>
 
 #### 10 Monitoring of telecommunications
 
-(1) Any employee of a network operator may, when acting in the course of, and for the purposes of, his or her duty, intercept any telecommunications by means of a listening device or any other device for the purposes of monitoring telecommunications.
+<details><summary>Amendment history</summary>
 
-(2) Section 216b(2)(b) of the Crimes Act 1961 (as inserted by section 2 of the Crimes Amendment Act 1979) is hereby amended by repealing subparagraph (i), and substituting the following subparagraph:
+- Subsection (1) was substituted, as from 10 December 1988, by section 12 Telecommunications Amendment Act 1988 (1988 No 164).
+- Subsection (2) was repealed, as from 1 February 1998, by section [4(3)(a)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418010) Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
 
-> - (“(i) Part I of the Telecommunications Act 1987; or”.
+</details>
 
-### Powers of Network Operators
+*\[Repealed\]*
+
+### Call data warrants
+
+<a id="DLM119455"></a>
+
+#### 10A Application for call data warrant
+
+(1) Any member of the police or any Customs officer may apply to a District Court Judge for the issue of a call data warrant.
+
+(2) Any member of the police may apply to a Judge of the High Court for the issue of a call data warrant if the application is made together with an application to a Judge of the High Court for the issue of an interception warrant under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) or the [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069).
+
+(3) An application under this section must be made in writing and on oath.
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+- Section 10A was substituted, as from 27 September 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/80-telecommunications-amendment-act-2001.md) Telecommunications Amendment Act 2001 (2001 No 80).
+
+</details>
+
+<a id="DLM119458"></a>
+
+#### 10B Issue of call data warrant
+
+(1) On an application made under section [10A](#DLM119455), a Judge may issue a warrant under this section if he or she is satisfied that there is reasonable ground for believing—
+
+- (a) That an offence punishable by imprisonment has been, or is being, or is likely to be committed; and
+- (b) That evidence relevant to the investigation of the offence will be obtained—
+  - (i) By the use of a telephone analyser; or
+  - (ii) From call associated data provided by a network operator.
+
+(2) A Judge may issue a warrant under this section—
+
+- (a) In respect of a person who is suspected of having committed, or of committing, or of being likely to commit, the offence to which the warrant relates; or
+- (b) In respect of someone other than the suspected offender, in any case where obtaining call associated data in respect of that person may lead to the identification of the suspected offender.
+
+(3) A warrant issued under this section must comply with the requirements of section [10I](#DLM119472).
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119460"></a>
+
+#### 10C Effect of warrant
+
+(1) A call data warrant authorises any member of the Police or (as the case requires) any Customs officer to do the following things:
+
+- (a) To connect a telephone analyser, or to have a telephone analyser connected, to any part of a network, or to any line, apparatus, or equipment connected to any part of a network, that is used, or (where applicable) is suspected of being used, by the person named in the warrant:
+- (b) To monitor the telephone analyser, or to have the telephone analyser monitored:
+- (c) To require the network operator whose network is subject to the warrant to supply, to a member of the Police or (as the case requires) a Customs officer, call associated data in respect of the person named in the warrant.
+
+(2) Where subsection [(1)(c)](#DLM119460) applies, and for as long as the warrant remains in force, the network operator must supply the call associated data—
+
+- (a) At such intervals, or at such times; and
+- (b) In such manner, or in such form, or both,—
+
+as the member of the Police or (as the case requires) the Customs officer requires.
+
+(3) Before requiring a network operator to supply call associated data under subsection [(1)(c)](#DLM119460), the member of the Police or (as the case requires) the Customs officer must consult with the network operator to ensure that compliance with the terms of the requirement will not unreasonably interfere with the normal operation of the operator's network.
+
+(4) Except as provided in section [10D](#DLM119462), a call data warrant does not authorise any person to enter any premises or place without the consent of the owner or occupier of those premises or that place.
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119462"></a>
+
+#### 10D Network operator required to assist in execution of warrant
+
+A network operator that owns or operates a network that is subject to a call data warrant must provide such assistance as is necessary to enable any person who is authorised by the warrant to connect a telephone analyser—
+
+- (a) To locate the part of the network to which the analyser is to be connected (including, where necessary, any relevant line, apparatus, or equipment); and
+- (b) To connect the analyser in accordance with the warrant.
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119464"></a>
+
+#### 10E Failure to comply with call data warrant
+
+Every network operator commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who,—
+
+- (a) Fails, without reasonable excuse, to comply with the requirements of section [10D](#DLM119462); or
+- (b) Having been required under a call data warrant to supply call associated data,—
+  - (i) Fails, without reasonable excuse, to comply with that requirement (including any requirement imposed under section [10C(2)](#DLM119460)); or
+  - (ii) Knowingly supplies information that is false or misleading in purported compliance with that requirement.
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119466"></a>
+
+#### 10F Telephone analysers must comply with technical requirements
+
+(1) A telephone analyser must not be connected under a call data warrant to any part of a network unless—
+
+- (a) The analyser is approved (or is of a kind approved) for connection to that network by the network operator that owns or operates the network; and
+- (b) The analyser is connected to the network in the manner (if any) approved by that network operator.
+
+(2) A network operator may—
+
+- (a) Refuse to approve a telephone analyser or a kind of telephone analyser for the purposes of subsection [(1)(a)](#DLM119466); or
+- (b) Determine the manner in which telephone analysers are connected to the operator's network for the purposes of subsection [(1)(b)](#DLM119466)—
+
+only if it is necessary, and only to the extent necessary, to prevent interference with or damage to the network.
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119468"></a>
+
+#### 10G Existence of call data warrant not to be disclosed
+
+(1) A network operator whose network is, or has been, subject to a call data warrant must not disclose the existence or operation of the warrant to any person except—
+
+- (a) The Commissioner of Police or a member of the Police who is authorised by the Commissioner to receive the information; or
+- (b) The Comptroller of Customs or a Customs officer who is authorised by the Comptroller to receive the information; or
+- (c) An employee or agent of the network operator, for the purpose of ensuring compliance with the warrant; or
+- (d) A lawyer, for the purpose of obtaining legal advice or representation in relation to the warrant.
+
+(2) A person referred to in paragraph [(a)](#DLM119468) or paragraph [(b)](#DLM119468) of subsection (1) to whom disclosure of the existence or operation of a call data warrant has been made must not disclose the existence or operation of the warrant except to another person of the kind referred to in that subsection, for the purpose of the performance of the first-mentioned person's duties.
+
+(3) A person referred to in paragraph [(c)](#DLM119468) of subsection (1) to whom disclosure of the existence or operation of a call data warrant has been made must not disclose the existence or operation of the warrant except to another person of the kind referred to in that subsection, for the purpose of ensuring that the warrant is complied with or obtaining legal advice or representation in relation to the warrant.
+
+(4) A person referred to in paragraph [(d)](#DLM119468) of subsection (1) to whom disclosure of the existence or operation of a call data warrant has been made must not disclose the existence or operation of the warrant except to a person of the kind referred to in that subsection, for the purpose of giving legal advice or making representations in relation to the warrant.
+
+(5) Nothing in subsections [(1) to (4)](#DLM119468) prevents the disclosure of the existence or operation of a call data warrant—
+
+- (a) In connection with, or in the course of, proceedings before a court; or
+- (b) Under section [10R](#DLM119495); or
+- (c) By the Police or the New Zealand Customs Service, where disclosure is made in response to a request made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+[1991 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) s [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119470"></a>
+
+#### 10H Offences
+
+(1) Every person commits an offence who knowingly contravenes any of subsections [(1) to (4)](#DLM119468) of Section 10G.
+
+(2) Every person who commits an offence against subsection [(1)](#DLM119470) is liable on summary conviction,—
+
+- (a) In the case of an individual, to a fine not exceeding $2,000:
+- (b) In the case of a body corporate, to a fine not exceeding $5,000.
+
+(3) Every person commits an offence who discloses any information in contravention of any of subsections [(1) to (4)](#DLM119468) of section 10G, in any case where that person—
+
+- (a) Knows that the person is not legally authorised to disclose the information; and
+- (b) Discloses the information either—
+  - (i) For the purpose of obtaining, directly or indirectly, an advantage or a pecuniary gain for that person or any other person; or
+  - (ii) With intent to prejudice any investigation into the commission or possible commission of any offence.
+
+(4) Every person who commits an offence against subsection [(3)](#DLM119470) is liable on summary conviction,—
+
+- (a) In the case of an individual, to imprisonment for a term not exceeding 6 months or a fine not exceeding $5,000:
+- (b) In the case of a body corporate, to a fine not exceeding $10,000.
+
+[1991 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) s [81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md); [1996 No 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) s [22(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md), [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119472"></a>
+
+#### 10I Form and content of warrant
+
+(1) A call data warrant must be in the prescribed form.
+
+(2) A call data warrant must be directed—
+
+- (a) To members of the Police generally; or
+- (b) To Customs officers generally.
+
+(3) A call data warrant must contain the following particulars:
+
+- (a) The offence or offences in respect of which the warrant is issued:
+- (b) The kind of telecommunication in respect of which call associated data is authorised to be obtained:
+- (c) The name and address of the person in respect of whom call associated data is authorised to be obtained:
+- (d) If known, the telephone number to which the warrant relates:
+- (e) If that telephone number is not known, the premises or place in respect of which a telephone analyser may be used, being premises or a place used or suspected of being used, by the person to whom the warrant relates, for the purposes of, or for any purpose relating to, an offence in respect of which the warrant is issued:
+- (f) The period for which the warrant is to be in force.
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119474"></a>
+
+#### 10J Duration of warrant
+
+Unless renewed under section [10K](#DLM119476), a call data warrant expires at the end of the period (not exceeding 30 days) specified in the warrant.
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119476"></a>
+
+#### 10K Renewal of warrant
+
+(1) Any member of the Police or any Customs officer may apply to a District Court Judge for the renewal of a call data warrant that has not expired.
+
+(2) An application for the renewal of a call data warrant must be in writing and on oath.
+
+(3) On an application made under this section, a District Court Judge may renew a call data warrant if he or she is satisfied that the circumstances specified in section [10B(1)](#DLM119458) still apply.
+
+(4) A call data warrant may be renewed under this section for a period of not more than 30 days.
+
+(5) The period for which a call data warrant is renewed must be endorsed on the warrant, and (unless renewed again) the warrant expires at the end of that period.
+
+(6) A call data warrant may be renewed 1 or more times under this section.
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119478"></a>
+
+#### 10L Security of applications for warrants
+
+(1) As soon as a Judge has determined an application for a call data warrant or for the renewal of a call data warrant, all documents relating to the application (except the warrant itself) must be dealt with in accordance with subsection [(2)](#DLM119478).
+
+(2) Where this section applies, the Registrar of the relevant Court must—
+
+- (a) Place the documents in a packet; and
+- (b) Seal the packet; and
+- (c) Keep the packet in safe custody, subject to sections [10M to 10Q](#DLM119480).
+
+[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [312H(1)](../1961/43-crimes-act-1961.md#DLM330979); 1987 No 167 s 4
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119480"></a>
+
+#### 10M Restriction on production of documents relating to application
+
+(1) Regardless of any enactment or rule of law or any rules of court entitling any party to any proceedings to demand the production of any documents, no such party is entitled to demand the production of any documents held in safe custody under section [10L](#DLM119478).
+
+(2) Subsection [(1)](#DLM119480) is subject to sections [10N to 10Q](#DLM119482).
+
+[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [312H(2)](../1961/43-crimes-act-1961.md#DLM330979); 1987 No 167 s 4
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119482"></a>
+
+#### 10N Application for production of documents
+
+(1) Any party to any proceedings who requires the production of any document held in safe custody under section [10L](#DLM119478) must (except in a case to which section [10P](#DLM119489) applies) apply in writing to the Registrar who holds the document.
+
+(2) On receiving notification under subsection [(1)](#DLM119482), the Registrar must, without delay, notify—
+
+- (a) The senior Police officer in the district, in any case where the document is or relates to an application for a call data warrant sought by a member of the Police:
+- (b) The senior Customs officer in the district, in any case where the document is or relates to an application for a call data warrant sought by a Customs officer.
+
+(3) If, within 3 days after notice is given under subsection [(2)](#DLM119482), the officer to whom the notice is given notifies the Registrar in writing that the officer intends to oppose the production of the document, the Registrar must refer the application for production to a Judge of that Court.
+
+(4) Where the officer does not notify his or her opposition to the Registrar within the period specified in subsection [(3)](#DLM119482), the Registrar must produce the document to the party applying for production.
+
+[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [312H(3)-(5)](../1961/43-crimes-act-1961.md#DLM330979); 1987 No 167 s 4
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+- Subsection (3) was amended, as from 27 September 2001, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/80-telecommunications-amendment-act-2001.md) Telecommunications Amendment Act 2001 (2001 No 80) by substituting the words “Judge of that Court” for the words “District Court Judge”.
+
+</details>
+
+<a id="DLM119485"></a>
+
+#### 10O Application referred to Judge
+
+(1) If, under section [10N(3)](#DLM119482), a Registrar refers an application for production, the application must be dealt with in accordance with this section.
+
+(2) Both the person applying for production of the document and the member of the Police or Customs officer opposing production must be given an opportunity to be heard.
+
+(3) If the Judge is satisfied that information in any document whose production is sought identifies, or is likely to lead to the identification of,—
+
+- (a) A person who gave information to the Police, or to the New Zealand Customs Service; or
+- (b) Any member of the Police, or any Customs officer, whose identity was concealed for the purpose of any relevant investigation and has not been subsequently revealed,—
+
+the Judge may, if the Judge believes it in the public interest to do so, order that the whole or any specified part of the document not be produced.
+
+(4) If the Judge does not make an order under subsection [(3)](#DLM119485), the Judge must order the production of the document to the party requesting it.
+
+[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [312H(6)-(8)](../1961/43-crimes-act-1961.md#DLM330979); 1987 No 167 s 4
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+- Subsection (1) was amended, as from 27 September 2001, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/80-telecommunications-amendment-act-2001.md) Telecommunications Amendment Act 2001 (2001 No 80) by omitting the words “to a District Court Judge”.
+- Subsection (3) was amended, as from 27 September 2001, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/80-telecommunications-amendment-act-2001.md) Telecommunications Amendment Act 2001 (2001 No 80) by omitting the words “District Court”.
+
+</details>
+
+<a id="DLM119489"></a>
+
+#### 10P Request for production made in course of proceedings
+
+(1) If—
+
+- (a) A request for the production of any document kept in safe custody under section [10L](#DLM119478) is made in the course of any proceedings presided over by a District Court Judge or a Judge of the High Court; and
+- (b) The request is opposed,—
+
+that Judge must adjudicate on the matter as if it had been referred under section [10N(3)](#DLM119482) to a Judge, and section [10O](#DLM119485) applies accordingly with any necessary modifications.
+
+(2) If—
+
+- (a) A request for the production of any document kept in safe custody under section [10L](#DLM119478) is made in the course of any other proceedings; and
+- (b) The request is opposed,—
+
+the presiding judicial officer must, without delay, refer the matter to a Judge for adjudication under section [10O](#DLM119485).
+
+(3) The Judge to whom the judicial officer must refer a matter under subsection [(2)](#DLM119489) is—
+
+- (a) A District Court Judge if the document relates to a call data warrant that was issued by a District Court Judge; and
+- (b) A Judge of the High Court if the document relates to a call data warrant that was issued by a Judge of the High Court.
+
+[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [312H(9)-(10)](../1961/43-crimes-act-1961.md#DLM330979); 1987 No 167 s 4
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+- Subsection (2) was amended, as from 27 September 2001, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/80-telecommunications-amendment-act-2001.md) Telecommunications Amendment Act 2001 (2001 No 80) by omitting the words “District Court”.
+- Subsection (3) was inserted, as from 27 September 2001, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/80-telecommunications-amendment-act-2001.md) Telecommunications Amendment Act 2001 (2001 No 80).
+
+</details>
+
+<a id="DLM119493"></a>
+
+#### 10Q Judge entitled to inspect any relevant document
+
+Regardless of anything in any of sections [10L to 10P](#DLM119478), any Judge who is presiding over any proceedings in which the issue of a call data warrant is in issue is entitled to inspect any relevant document held under section [10L](#DLM119478).
+
+[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [312H(11)](../1961/43-crimes-act-1961.md#DLM330979); 1987 No 167 s 4
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+<a id="DLM119495"></a>
+
+#### 10R Reports to Parliament on call data warrants
+
+(1) The Commissioner of Police must include in every annual report prepared by the Commissioner for the purposes of section [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) the following information in respect of the period under review:
+
+- (a) The number of applications made by members of the Police for call data warrants:
+- (b) The number of applications made under section [10K](#DLM119476) by members of the Police for renewals of call data warrants:
+- (c) The number of applications referred to in each of paragraphs [(a)](#DLM119495) and [(b)](#DLM119495) that were granted, and the number that were refused:
+- (d) The average duration of call data warrants (including renewals) issued to members of the Police.
+
+(2) The Comptroller of Customs must include in his or her annual report under section [43](../1989/44-public-finance-act-1989.md#DLM162464) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) the following information in respect of the period under review:
+
+- (a) The number of applications made by Customs officers for call data warrants:
+- (b) The number of applications made under section [10K](#DLM119476) by Customs officers for renewals of call data warrants:
+- (c) The number of applications referred to in each of paragraphs [(a)](#DLM119495) and [(b)](#DLM119495) that were granted, and the number that were refused:
+- (d) The average duration of call data warrants (including renewals) issued to Customs officers.
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+- Subsection (2) was amended, as from 25 January 2005, by section [37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words “section 43 of the Public Finance Act 1989” for the words “section 30 of the State Sector Act 1988”.
+
+</details>
+
+<a id="DLM119498"></a>
+
+#### 10S Regulations
+
+The Governor-General may from time to time, by Order in Council, make regulations prescribing the form of call data warrants.
+
+<details><summary>Amendment history</summary>
+
+- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/98-telecommunications-amendment-act-1997.md) Telecommunications Amendment Act 1997 (1997 No 98).
+
+</details>
+
+### Powers of network operators
 
 <a id="DLM119701"></a>
 
 #### 11 Rights of entry in respect of lines
 
-(1) Subject to this section, a network operator may enter upon any land for the purpose of constructing, maintaining, repairing, or altering any line.
+<details><summary>Amendment history</summary>
 
-(2) The power to enter upon land conferred by subsection (1) of this section shall be subject to the following conditions:
+- This section was substituted, as from 1 April 1989, by section 13 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
 
-- (a) Entry to the land shall only be made by an officer, employee, or agent of the network operator authorised by the network operator in writing:
-- (b) Reasonable notice of the intention to enter shall be given:
-- (c) Entry shall be made at reasonable times:
-- (d) The person entering shall carry with him or her, and shall produce on initial entry and if required to do so, evidence of his or her authority and identity.
+</details>
 
-These conditions shall not apply where the entry is necessary in circumstances of probable danger to life or property.
-
-(3) Where any line constructed by a network operator is fixed to or under any land which is not owned by the network operator, no person other than the network operator shall have an interest in that line by reason only of having an interest in the land.
-
-(4) In this section the term “line” means a wire or wires or a conductor of any other kind (including a fibre optic cable) used or intended to be used for telecommunication; and includes any pole, insulator, casing, minor fixture, tunnel, or other equipment or material used or intended to be used for supporting, enclosing, surrounding, or protecting any such wire or conductor; and also includes any part of a line.
+*\[Repealed\]*
 
 <a id="DLM119704"></a>
 
 #### 12 Rights of entry in respect of existing works
 
-(1) Subject to subsection (3) of this section, a network operator may enter upon land for the purpose of gaining access to any existing works owned by the operator and may perform any act or operation necessary for the purpose of inspecting, maintaining, or repairing any such works.
+<details><summary>Amendment history</summary>
 
-(2) A certificate under the seal of a network operator containing a statement that a specified instrument, machinery, engine, or structure was erected or constructed before the 1st day of January 1988 under the authority of the Post Office Act 1959 (or any Act repealed by that Act), shall be admissible in evidence in any proceedings and shall, in the absence of proof to the contrary, constitute proof of that statement.
+- Subsection (1) was substituted, as from 1 April 1989, by section 14(1) Telecommunications Amendment Act 1988 (1988 No 164).
+- Subsection (2) was amended, as from 1 April 1989, by section 14(2) Telecommunications Amendment Act 1988 (1988 No 164) by substituting the words “structure, or other work” for the words “or structure”, and by inserting the words “or that a line was constructed before the 1st day of April 1989 under the authority of this Act”.
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
 
-(3) The power to enter upon land conferred by subsection (1) of this section shall be subject to the following conditions:
+</details>
 
-- (a) Entry to the land shall only be made by an officer, employee, or agent of the network operator authorised by it in writing:
-- (b) Reasonable notice of the intention to enter shall be given:
-- (c) Entry shall be made at reasonable times:
-- (d) The person entering shall carry with him or her and shall produce on initial entry and if required to do so, evidence of his or her authority and identity.
-
-These conditions shall not apply where the entry is necessary in circumstances of probable danger to life or property.
+*\[Repealed\]*
 
 <a id="DLM119708"></a>
 
-#### 13 Removal of trees
+#### 13 Removal of trees, etc
 
-(1) Where any tree, shrub, or plant on any land or road injures, prejudices, or obstructs any line, or interferes with or is likely to interfere with any line, the network operator utilising the line may request the owner or occupier of the land or local authority having control of the land or road, to remove or trim any such tree, shrub, or plant.
+<details><summary>Amendment history</summary>
 
-(2) Where the owner, occupier, or local authority fails to comply with any request made under subsection (1) of this section, the network operator utilising the line may apply to the District Court for an order authorising the network operator to remove or trim the tree, shrub, or plant in respect of which the request was made, and the Court, on being satisfied that subsection (1) of this section applies to the tree, shrub, or plant, may make such an order on such terms and conditions (including those relating to notice and time of removal or trimming) as the Court thinks fit.
+- Sections 13 and 14 were substituted, as from 10 December 1988, by section 15 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
 
-(3) Where a network operator removes or trims a tree, shrub, or plant on any land or road under the authority of an order made under subsection (2) of this section, the owner, occupier, or local authority on whom the application under that subsection was served, shall be liable for the cost of the work of the network operator.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119711"></a>
 
-#### 14 Removal of trees in emergency
+#### 14 Removal of trees, etc, in emergency
 
-(1) Where there is imminent danger to or serious interference with any lines arising from any tree, shrub, or other plant, the network operator may upon giving such oral notice to the occupier as may be possible in the circumstances, enter upon the land where the tree is rooted or overhangs and there do such work in respect of the tree as is necessary and sufficient to remove the imminent danger of serious interference.
+<details><summary>Amendment history</summary>
 
-(2) Every officer, employee, or agent of a network operator entering under subsection (1) of this section shall carry evidence of his or her authority and identity, or be working under the immediate control of a person holding evidence of that person’s authority and identity, which shall be produced if requested.
+- Sections 13 and 14 were substituted, as from 10 December 1988, by section 15 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
 
-(3) Where a network operator removes or trims a tree, shrub, or plant on any land or road, under the authority of subsection (1) of this section, the occupier of the land shall be liable for the cost of the work of the network operator.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119714"></a>
 
 #### 15 Construction or repairing of lines on roads
 
-A network operator may from time to time construct, place, and maintain lines in, on, along, over, across, or under any road; and for any of those purposes may open or break up any road, and alter the position thereunder of any pipe (not being a main) for the supply of water or gas; and may alter, repair, or remove any such lines or any part thereof.
+<details><summary>Amendment history</summary>
+
+- Section 15 was substituted and sections 15A to 15D inserted, as from 1 April 1989, by section 16 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119717"></a>
+
+#### 15A Notice to be given before alteration to lines or works on road
+
+<details><summary>Amendment history</summary>
+
+- Section 15 was substituted and sections 15A to 15D inserted, as from 1 April 1989, by section 16 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119720"></a>
+
+#### 15B Offence for failure to comply with section [15](#DLM119714) or section [15A](#DLM119717)
+
+<details><summary>Amendment history</summary>
+
+- Section 15 was substituted and sections 15A to 15D inserted, as from 1 April 1989, by section 16 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119723"></a>
+
+#### 15C Appeals in relation to conditions imposed
+
+<details><summary>Amendment history</summary>
+
+- Section 15 was substituted and sections 15A to 15D inserted, as from 1 April 1989, by section 16 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119726"></a>
+
+#### 15D Determination of appeals
+
+<details><summary>Amendment history</summary>
+
+- Section 15 was substituted and sections 15A to 15D inserted, as from 1 April 1989, by section 16 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119729"></a>
 
 #### 16 Alteration to line on road
 
-Where an alteration to a line or work on a road, so as to afford access to land or the reasonable use of land, is desired by the owner of the land or some other person, the network operator may require the person making the request to pay the cost of the alteration.
+<details><summary>Amendment history</summary>
+
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119731"></a>
 
 #### 17 Lines not to interfere with public traffic
 
-(1) Where a network operator places any line across or along any road, it shall not place the wires of the line so low as to interfere with the lawful traffic along the road:
+<details><summary>Amendment history</summary>
 
-Provided that no interference shall be deemed to be caused if the wires are placed at a height of not less than 5.5 metres above the surface of the road where the wires cross a public road, or at a height of not less than 4.25 metres elsewhere.
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
 
-(2) Where a network operator places any line over or under any navigable waters, it shall not so place it as to interfere with the navigation of the waters.
+</details>
 
-(3) A network operator, in maintaining, repairing, altering, or removing any line of a kind referred to in subsection (1) or subsection (2) of this section, shall cause no unnecessary or avoidable interference to the traffic along, or to the lawful use of, any road or navigable waters.
+*\[Repealed\]*
 
 <a id="DLM119733"></a>
 
 #### 18 Telephone cabinets, etc
 
-A network operator may from time to time construct, place, and maintain public telephone cabinets, distribution cabinets, and any appliances of a like nature on any road:
+<details><summary>Amendment history</summary>
 
-Provided that no such cabinet or appliance shall be so placed as to interfere with the ordinary traffic, and that not less than 1 week’s notice of the intention to place the cabinet or appliance shall be given to the local authority having control of the road.
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119735"></a>
 
 #### 19 Compensation for injurious affection
 
-In the exercise of the powers conferred on it under this Act, a network operator shall do as little damage as reasonably possible; and every person having any estate or interest in land entered upon for the purposes of this Part, or injuriously affected thereby, or suffering any damage from the exercise of any of the said powers, shall be entitled to full compensation, the amount of the compensation to be as agreed upon between the network operator and the person concerned or failing agreement, to be determined in the manner provided for by the Public Works Act 1981.
+<details><summary>Amendment history</summary>
+
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119737"></a>
 
 #### 20 Protection of existing works
 
-Any existing works, fixed to or installed over or under any land that is not owned by the network operator which owns the works, shall be deemed to be lawfully fixed or installed and shall continue to be fixed or installed until the network operator otherwise decides and no person other than the network operator shall have any interest in any such works by reason only of having an interest in the land.
+<details><summary>Amendment history</summary>
+
+- This section was amended, as from 1 April 1989, by section 17(a) and (b) Telecommunications Amendment Act 1988 (1988 No 164) by inserting the words “or existing lines” and, in two places, the words “or lines”.
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119740"></a>
+
+## Part 1A Enforcement and remedies
+
+<details><summary>Amendment history</summary>
+
+- Part 1A, comprising sections 20A to 20D, was inserted, as from 1 April 1989, by section 18 Telecommunications Amendment Act 1988 (1988 No 164).
+
+</details>
+
+<a id="DLM119742"></a>
+
+#### 20A Jurisdiction of High Court
+
+<details><summary>Amendment history</summary>
+
+- Part 1A, comprising sections 20A to 20D, was inserted, as from 1 April 1989, by section 18 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119745"></a>
+
+#### 20B Jurisdiction of District Courts
+
+<details><summary>Amendment history</summary>
+
+- Part 1A, comprising sections 20A to 20D, was inserted, as from 1 April 1989, by section 18 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119748"></a>
+
+#### 20C Injunctions may be granted by Court for contravention of section [6](#DLM119433)
+
+<details><summary>Amendment history</summary>
+
+- Part 1A, comprising sections 20A to 20D, was inserted, as from 1 April 1989, by section 18 Telecommunications Amendment Act 1988 (1988 No 164).
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM119751"></a>
+
+#### 20D Actions for damages for contravention of section [6](#DLM119433)
+
+<details><summary>Amendment history</summary>
+
+- Part 1A, comprising sections 20A to 20D, was inserted, as from 1 April 1989, by section 18 Telecommunications Amendment Act 1988 (1988 No 164).
+- Subsection (2) was amended, as from 1 July 1992, by section [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) District Courts Amendment Act 1991 (1991 No 61) by substituting the expression “$200,000” for the expression “$50,000”.
+- The Long Title and sections 2A to 10 and 11 to 20D were repealed, as from 20 December 2001, by section [159(1)](../2001/103-telecommunications-act-2001.md#DLM127741) Telecommunications Act 2001 (2001 No 103).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119755"></a>
 
-## Part II Licensing and Regulation of Radio Apparatus
+## Part 2
 
 <a id="DLM119756"></a>
 
-#### 21 Interpretation
+#### 21
 
-In this Part of this Act, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-“Court” means a District Court:
+- Interfering equipment was inserted, as from 10 December 1988, by section 20 Telecommunications Amendment Act 1988 (1988 No 164).
+- Registrar was inserted, as from 10 December 1988, by section 20 Telecommunications Amendment Act 1988 (1988 No 164).
+- Secretary was substituted, as from 1 December 1988, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) Trade and Industry Act Repeal Act 1988 (1988 No 156).
+- Section 21 was repealed, as from 19 December 1989, by section [139(1)](../1989/148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148). *See* section [140](../1989/148-radiocommunications-act-1989.md#DLM197932) et seq of that Act for the transitional provisions.
 
-“Radio-communication” means any transmission, emission, or reception of signs, signals, writing, images, sounds, or intelligence of any nature by electromagnetic waves of frequencies between 9 kilohertz and 3000 gigahertz, propagated in space without artificial guide:
+</details>
 
-“Radio apparatus” means any apparatus intended for the purpose of effecting radio-communication, whether by transmission or reception, or both:
-
-“Secretary” means the Secretary of Trade and Industry:
-
-“Supply” means supply in the course of business and includes supply (or resupply) by way of sale, exchange, lease, hire, or hire purchase.
-
-1959, No. 30, s. 163
+*\[Repealed\]*
 
 <a id="DLM119761"></a>
 
-#### 22 Part to bind Crown
+#### 22
 
-This Part of this Act shall bind the Crown.
+<details><summary>Amendment history</summary>
+
+- Section 22 was repealed, as from 19 December 1989, by section [139(1)](../1989/148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148). *See* section [140](../1989/148-radiocommunications-act-1989.md#DLM197932) et seq of that Act for the transitional provisions.
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119763"></a>
 
-#### 23 Licensing of radio apparatus
+#### 23
 
-(1) For the purposes of this section, the term “New Zealand ship” includes—
+<details><summary>Amendment history</summary>
 
-- (a) Any New Zealand ship within the meaning of the Crimes Act 1961; and
-- (b) Any vessel for the time being registered in New Zealand as a ship under the Shipping and Seamen Act 1952.
+- Section 23 was repealed, as from 19 December 1989, by section [139(1)](../1989/148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148). *See* section [140](../1989/148-radiocommunications-act-1989.md#DLM197932) et seq of that Act for the transitional provisions.
 
-(2) The Secretary may, in accordance with regulations made under this Part of this Act, grant licences for the installation, operation, or use of radio apparatus within the territorial limits of New Zealand, or on any New Zealand ship, or on any aircraft registered in New Zealand.
+</details>
 
-(3) Subject to any such regulations, every such licence shall be in such form and for such period, and shall contain such terms, conditions, and restrictions as the Secretary thinks fit.
-
-(4) Where, pursuant to regulations made under this Part of this Act, the installation, operation, or use of radio apparatus of any class or classes is prohibited, except pursuant to a licence or licences granted under this Part of this Act, any person who erects, constructs, establishes, maintains, uses, or is in possession of any radio apparatus of that class or those classes capable of transmitting radiocommunications otherwise than pursuant to, or in conformity with, the terms and conditions of a licence issued under this section, commits an offence against this Part of this Act.
-
-(5) Where, pursuant to regulations made under this Part of this Act, the installation, operation or use of radio apparatus of any class or classes is prohibited, except pursuant to a licence or licences granted under this Part of this Act, any person who is in possession of any radio apparatus of that class or those classes capable of receiving radiocommunications otherwise than pursuant to, and in conformity with, the terms and conditions of a licence issued under this section, commits an offence against this Part of this Act.
-
-(6) The occupier of any premises on which is situated any radio apparatus capable of transmitting radiocommunications shall be presumed to have erected, constructed, established, maintained, used, and to be in possession of the radio apparatus unless and until the contrary is proved.
-
-(7) The occupier of any premises on which is situated any radio apparatus capable of receiving radiocommunications shall be presumed to be in possession of the apparatus unless and until the contrary is proved.
-
-(8) Any radio apparatus shall for the purposes of this section be deemed to be, and to remain, capable of transmitting or, as the case may be, receiving radiocommunications, notwithstanding that, without having been completely dismantled, or rendered inoperative to the satisfaction of the Secretary, it may be temporarily incapable of doing so.
-
-1959, No. 30, s. 164
+*\[Repealed\]*
 
 <a id="DLM119765"></a>
 
-#### 24 Licensing of supply of radio apparatus
+#### 24
 
-(1) The Secretary may, in accordance with regulations made under this Part of this Act, grant licences for the supply of radio apparatus.
+<details><summary>Amendment history</summary>
 
-(2) Subject to any such regulations, every such licence shall be in such form and for such period, and shall contain such terms, conditions, and restrictions, as the Secretary thinks fit.
+- Section 24 was repealed, as from 19 December 1989, by section [139(1)](../1989/148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148). *See* section [140](../1989/148-radiocommunications-act-1989.md#DLM197932) et seq of that Act for the transitional provisions.
 
-(3) Where, pursuant to regulations made under this Part of this Act, the supply of radio apparatus of any class or classes is prohibited, except pursuant to a licence or licences granted under this Part of this Act, every person commits an offence against this Part of this Act who, not being the holder of a licence under this section authorising that person to do so, supplies, offers to supply, or possesses for supply any radio apparatus to which those regulations apply.
+</details>
 
-1959, No. 30, s. 165
+*\[Repealed\]*
 
 <a id="DLM119767"></a>
 
-#### 25 Radiocommunication within territorial limits
+#### 25
 
-(1) The Governor-General may from time to time, by Order in Council, make regulations governing or prohibiting the use of radio apparatus on merchant ships, or on aircraft, of whatever nationality or registration, or on foreign ships of war or foreign military aircraft, while within the territorial limits of New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) Any such regulations may prescribe fines, not exceeding $ 20,000 in any case, for any breach of the regulations and provide for the detention of any merchant ship or civil aircraft on which a breach of the regulations has been made, pending the institution and determination of proceedings in respect of the breach and pending the recovery of any fine imposed in respect thereof.
+- Section 25 was repealed, as from 19 December 1989, by section [139(1)](../1989/148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148). *See* section [140](../1989/148-radiocommunications-act-1989.md#DLM197932) et seq of that Act for the transitional provisions.
 
-1959, No. 30, s. 166
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119769"></a>
 
-#### 26 Powers to obtain documents and radio apparatus
+#### 26
 
-(1) Subject to this section, any officer or employee of the Public Service authorised in writing by the Secretary for the purpose, or a constable, may, for the purpose of ascertaining or establishing whether any person has committed or is committing an offence against this Part of this Act or against any regulations made thereunder, at any time in the day or night, enter upon and search any premises and—
+<details><summary>Amendment history</summary>
 
-- (a) Inspect, remove, and take copies of any documents or extracts therefrom, in the possession of, or under the control of, any person; and
-- (b) Inspect and remove any radio apparatus in the possession of, or under the control of, any person.
+- Section 26 was amended, as from 10 December 1988, by section 21(1) and (2) Telecommunications Amendment Act 1988 (1988 No 164), by inserting the words “aircraft, ship, carriage, vehicle, box, receptacle, or place”, and the words “or interfering equipment”.
+- Subsection (3) was amended, as from 10 December 1988, by section 21(3) Telecommunications Amendment Act 1988 (1988 No 164), by inserting the words “or any Registrar (not being a constable)”.
+- Subsection (4) was amended, as from 10 December 1988, by section 21(4) Telecommunications Amendment Act 1988 (1988 No 164), by substituting the words “or any constable” for the words “, within such period as shall be specified in the warrant,”.
+- Subsections (4A)-(4C) were inserted, as from 10 December 1988, by section 21(5) Telecommunications Amendment Act 1988 (1988 No 164).
+- Section 26 was repealed, as from 19 December 1989, by section [139(1)](../1989/148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148). *See* section [140](../1989/148-radiocommunications-act-1989.md#DLM197932) et seq of that Act for the transitional provisions.
 
-(2) No person shall exercise the powers conferred by subsection (1) of this section unless the person obtains a warrant authorising that person to exercise those powers in accordance with subsection (3) of this section.
+</details>
 
-(3) Where any District Court Judge or Justice of the Peace is satisfied, on application in writing made on oath, that there is reasonable ground for believing that it is necessary for the purpose of ascertaining or establishing whether any person has committed or is committing an offence against this Part of this Act for an officer or employee of the Public Service authorised for the purpose, or a constable, to exercise the powers conferred by subsection (1) of this section, that District Court Judge or Justice of the Peace may, by warrant, authorise that officer or employee or constable, as the case may be, to exercise those powers in relation to any premises specified in the warrant.
-
-(4) Every warrant issued under subsection (3) of this section shall authorise the person named in the warrant, within such period as shall be specified in the warrant, to enter upon and search the premises specified in the warrant and—
-
-- (a) Inspect, remove, and take copies of any documents or extracts therefrom in the possession of, or under the control of, any person:
-- (b) Inspect and remove any radio apparatus in the possession of, or under the control of, any person.
-
-(5) The power to enter and search any premises pursuant to a warrant issued under this section may be exercised on one occasion only.
-
-(6) Every person authorised to enter upon and search any premises pursuant to subsection (3) of this section shall, on first entering those premises, and, if requested, at any subsequent time, produce—
-
-- (a) Evidence of that person’s authority to enter the premises; and
-- (b) Evidence of that person’s identity.
-
-(7) Every person who executes a warrant under this section shall prepare a schedule specifying—
-
-- (a) Any documents that have been removed from the premises or of which any copies or extracts have been taken:
-- (b) Any radio apparatus that has been removed from the premises:
-- (c) The place from which any such documents or extracts or radio apparatus have been removed:
-- (d) The place where any such documents or extracts or radio apparatus are held.
-
-(8) A copy of every schedule prepared under subsection (7) of this section shall be given to the occupier or person in charge of the premises as soon as practicable.
-
-(9) The occupier or person in charge of any premises that an authorised person enters pursuant to subsection (3) of this section shall provide the authorised person with all reasonable facilities and assistance for the effective exercise of the authorised person’s powers.
-
-(10) The Secretary, or any person authorised by the Secretary for the purpose, or any constable, may—
-
-- (a) Inspect and take copies of any documents or extracts therefrom obtained under this section; or
-- (b) Inspect any radio apparatus obtained under this section.
-
-(11) Every person commits an offence against this Part of this Act who obstructs any authorised person acting pursuant to a warrant issued under subsection (3) of this section.
+*\[Repealed\]*
 
 <a id="DLM119775"></a>
 
-#### 27 Penalties
+#### 27
 
-(1) Every person who commits an offence against this Part of this Act is liable on summary conviction,—
+<details><summary>Amendment history</summary>
 
-- (a) In the case of a person other than a body corporate, to a fine not exceeding $ 20,000; and
-- (b) In the case of a body corporate, to a fine not exceeding $ 100,000.
+- Subsection (1) was amended, as from 10 December 1988, by section 22(1) Telecommunications Amendment Act 1988 (1988 No 164), by inserting the words “or against any regulations made under this Part of this Act”.
+- Subsections (2) to (4) were amended, as from 10 December 1988, by section 22(2) Telecommunications Amendment Act 1988 (1988 No 164), by inserting the words “or interfering equipment”.
+- Section 27 was repealed, as from 19 December 1989, by section [139(1)](../1989/148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148). *See* section [140](../1989/148-radiocommunications-act-1989.md#DLM197932) et seq of that Act for the transitional provisions.
 
-(2) Where, in any proceedings under this section, the Court finds that a person has committed an offence against this Part of this Act, the Court may order any radio apparatus (being the property of a person convicted under subsection (1) of this section) in relation to which the offence has been committed to be forfeited.
+</details>
 
-(3) Subject to subsection (4) of this section and to any directions of the Court that orders the forfeiture, any such radio apparatus that is forfeited under subsection (2) of this section may be sold, destroyed, or otherwise disposed of as the Secretary may direct.
-
-(4) Where any radio apparatus that is forfeited under subsection (2) of this section is sold, the proceeds of the sale shall be applied as if the proceeds were a fine incurred under subsection (1) of this section.
+*\[Repealed\]*
 
 <a id="DLM119779"></a>
 
-#### 28 Delegation of powers by Secretary
+#### 28
 
-(1) The Secretary may from time to time, by writing under the Secretary’s hand, either generally or particularly, delegate to such officer or officers or employee or employees of the Public Service as the Secretary thinks fit all or any of the powers exercisable by the Secretary under this Part of this Act or any regulations made thereunder, but not including this power of delegation.
+<details><summary>Amendment history</summary>
 
-(2) Subject to any general or special directions given or conditions attached by the Secretary, the officer or employee to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on the officer or employee directly by this section and not by delegation.
+- Section 28 was repealed, as from 19 December 1989, by section [139(1)](../1989/148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148). *See* section [140](../1989/148-radiocommunications-act-1989.md#DLM197932) et seq of that Act for the transitional provisions.
 
-(3) Every person purporting to act pursuant to any delegation under this section shall be presumed to be acting in accordance with the terms of the delegation in the absence of proof to the contrary.
+</details>
 
-(4) Any delegation under this section may be made to a specified officer or employee or to officers or employees of a specified class, or may be made to the holder or holders for the time being of a specified office or class of offices.
-
-(5) Every delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Secretary.
-
-(6) Any such delegation shall, until revoked, continue in force according to its tenor, notwithstanding the fact that the Secretary by whom it was made may have ceased to hold office, and shall continue to have effect as if made by the successor in office of that Secretary.
+*\[Repealed\]*
 
 <a id="DLM119781"></a>
 
-#### 29 Proceedings privileged
+#### 29
 
-(1) This section applies to—
+<details><summary>Amendment history</summary>
 
-- (a) The Secretary:
-- (b) Every person authorised to enter and search any premises pursuant to a warrant issued under section 26 of this Act:
-- (c) Any person to whom powers under this Part of this Act have been delegated pursuant to section 28 of this Act.
+- Section 29 was repealed, as from 19 December 1989, by section [139(1)](../1989/148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148). *See* section [140](../1989/148-radiocommunications-act-1989.md#DLM197932) et seq of that Act for the transitional provisions.
 
-(2) No proceedings, civil or criminal, shall lie against any person to whom this section applies for anything that person may do or fail to do in the course of the exercise or intended exercise of the person’s functions under this Part of this Act, unless it is shown that the person acted in bad faith.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119783"></a>
 
-#### 30 Regulations
+#### 30
 
-(1) The Governor-General may from time to time, by Order in Council, make regulations in regard to any matter or for any purpose for which regulations are prescribed or contemplated by this Part of this Act, and may make all such other regulations as may be necessary or expedient for giving full effect to the provisions of this Part, and for the due administration thereof.
+<details><summary>Amendment history</summary>
 
-(2) Without limiting the general power to make regulations conferred by this section, regulations may be made under this section—
+- Subsection (2)(aa) and (ab) were inserted, as from 10 December 1988, by section 24(1) Telecommunications Amendment Act 1988 (1988 No 164).
+- Subsection (2)(ea) was inserted, as from 10 December 1988, by section 24(2) Telecommunications Amendment Act 1988 (1988 No 164).
+- Subsection (2A) was inserted, as from 10 December 1988, by section 24(3) Telecommunications Amendment Act 1988 (1988 No 164).
+- Section 30 was repealed, as from 19 December 1989, by section [139(1)](../1989/148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148). *See* section [140](../1989/148-radiocommunications-act-1989.md#DLM197932) et seq of that Act for the transitional provisions.
 
-- (a) Prohibiting—
-  - (i) The installation, operation, or use of radio apparatus of any class or classes; or
-  - (ii) The supply of radio apparatus of any class or classes—
+</details>
 
-    except pursuant to a licence or licences granted under this Part of this Act:
-
-- (b) Providing for the granting of licences for the installation, operation, use, and supply of radio apparatus to which regulations made under paragraph (a) of this subsection apply and for the terms and conditions subject to which any such licences may be granted, refused, transferred, suspended, or revoked:
-- (c) Restricting or prohibiting, for the purpose of protecting the privacy of radio communications, in such manner as the Governor-General thinks fit, the use, publication, or repetition of information received as the result of the use of radio apparatus:
-- (d) Prescribing examinations to determine the competence of persons wishing to operate radio apparatus and providing for the issue, revocation, or suspension of certificates of competency in respect of any such operations and prescribing fees in respect of any such examinations:
-- (e) Providing for the prohibition or control of the installation, use, sale, or manufacture of apparatus or equipment of any kind (whether radio apparatus or equipment or not) that may generate electric waves likely to interfere with radiocommunications:
-- (f) Prescribing fees payable in respect of any application made or licence or certificate issued under the regulations, or in respect of any other matter relating to the supply or use of radio apparatus for which, in the opinion of the Governor-General, fees should be payable.
-
-(3) The regulations set out in the Schedule to this Act are hereby deemed to have been made pursuant to subsection (1) of this section, and may be amended and revoked accordingly.
+*\[Repealed\]*
 
 <a id="DLM119788"></a>
 
-#### 31 Repeal
+#### 31
 
-Part XI of the Post Office Act 1959 is hereby repealed.
+<details><summary>Amendment history</summary>
+
+- Section 31 was repealed, as from 19 December 1989, by section [139(1)](../1989/148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148). *See* section [140](../1989/148-radiocommunications-act-1989.md#DLM197932) et seq of that Act for the transitional provisions.
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM119790"></a>
 
-## Schedule Regulations Deemed to Have Been Made Pursuant to Section 30(1) of this Act
+## Schedule Regulations deemed to have been made pursuant to section [30(1)](#DLM119783) of this Act
 
-Section 30(3)
+Section [30(3)](#DLM119783)
 
-|  |  |
-| --- | --- |
-| Title | Statutory Regulations Serial Number |
-| The Radio Interference Regulations 1958 | 1958/108 |
-| The Radio Interference Regulations 1958, Amendment No. 1 | 1961/23 |
-| The Radio Regulations 1970 | 1970/40 |
-| The Radio Regulations 1970, Amendment No. 1 | 1971/204 |
-| The Radio Regulations 1970, Amendment No. 2 | 1971/240 |
-| The Radio Regulations 1970, Amendment No. 4 | 1973/246 |
-| The Radio Regulations 1970, Amendment No. 5 | 1974/320 |
-| The Radio Regulations 1970, Amendment No. 6 | 1976/21 |
-| The Radio Regulations 1970, Amendment No. 7 | 1977/79 |
-| The Radio Regulations 1970, Amendment No. 9 | 1979/197 |
-| The Radio Regulations 1970, Amendment No. 10 | 1979/209 |
-| The Radio Regulations 1970, Amendment No. 11 | 1982/7 |
-| The Radio Regulations 1970, Amendment No. 12 | 1982/115 |
-| The Radio Regulations 1970, Amendment No. 13 | 1984/203 |
-| The Radio Regulations 1970, Amendment No. 15 | 1986/35 |
-| The Radio Regulations 1970, Amendment No. 16 | 1986/114 |
-| The Radio Regulations 1970, Amendment No. 18 | 1987/75 |
+<details><summary>Amendment history</summary>
 
-This Act is administered in the Department of Trade and Industry.
+- This Schedule was repealed, as from 19 December 1989, by section [139(1)](../1989/148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148). *See* section [140](../1989/148-radiocommunications-act-1989.md#DLM197932) et seq of that Act for the transitional provisions.
+
+</details>
