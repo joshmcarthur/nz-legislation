@@ -9,15 +9,19 @@ assent: "1967-11-24"
 
 # Auckland Harbour Board (Tamaki Port Industrial Estate) Vesting and Empowering Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/17-auckland-harbour-board-tamaki-port-industrial-estate-vesting-and-empowering-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/17-auckland-harbour-board-tamaki-port-industrial-estate-vesting-and-empowering-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/17-auckland-harbour-board-tamaki-port-industrial-estate-vesting-and-empowering-act.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/17/en/1967-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/17-auckland-harbour-board-tamaki-port-industrial-estate-vesting-and-empowering-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/17-auckland-harbour-board-tamaki-port-industrial-estate-vesting-and-empowering-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/17-auckland-harbour-board-tamaki-port-industrial-estate-vesting-and-empowering-act.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/17/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 November 1967
 
 An Act to vest in the Auckland Harbour Board certain tidal land in the Tamaki River in the Waitemata Harbour; to authorise the Board to reclaim such land and to develop the reclaimed land for the purposes of a Port Industrial Estate and the provision of berthage and port facilities
 
-WHEREAS the Auckland Harbour Board Loan and Empowering Act 1963 (as amended by section 7(1) of the Decimal Currency Act 1964 and section 8(2) of the Auckland Harbour Board Loan and Empowering Act 1967) authorised *inter alia* the Board to borrow and apply the sum of one million two hundred thousand dollars for the development of a port industrial estate on the foreshore of, and on land adjacent to, the Tamaki River, including land acquisition and the provision of berthage and port facilities: And whereas the Board desires that an area of three acres three roods fourteen perches of tidal land in the Tamaki River be vested in it as an estate in fee simple: And whereas the Board desires to reclaim and develop such land for the purpose of the said port industrial estate: And whereas it is desirable to make provision accordingly:
+<a id="DLM66110"></a>
 
-Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+## Preamble
+
+WHEREAS the Auckland Harbour Board Loan and Empowering Act 1963 (as amended by section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) of the [Decimal Currency Act 1964](../../public/1964/27-decimal-currency-act-1964.md#DLM351232) and section 8(2) of the Auckland Harbour Board Loan and Empowering Act 1967) authorised *inter alia* the Board to borrow and apply the sum of one million two hundred thousand dollars for the development of a port industrial estate on the foreshore of, and on land adjacent to, the Tamaki River, including land acquisition and the provision of berthage and port facilities: And whereas the Board desires that an area of three acres three roods fourteen perches of tidal land in the Tamaki River be vested in it as an estate in fee simple: And whereas the Board desires to reclaim and develop such land for the purpose of the said port industrial estate: And whereas it is desirable to make provision accordingly:
+
+BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
 <a id="DLM66113"></a>
 
@@ -31,9 +35,9 @@ This Act may be cited as the Auckland Harbour Board (Tamaki Port Industrial Esta
 
 In this Act, unless the context otherwise requires,—
 
-“Board” means the Auckland Harbour Board:
+**Board** means the Auckland Harbour Board
 
-“Council” means the Mount Wellington Borough Council.
+**Council** means the Mount Wellington Borough Council.
 
 <a id="DLM66119"></a>
 
@@ -69,7 +73,7 @@ The land described in the Schedule to this Act is hereby vested in the Board as 
 
 (2) The Board may either carry out and construct all or any of the said works with its own plant and equipment or may enter into any contract or contracts with any person or persons or local or public authority in respect of all or any such works.
 
-(3) The reclamation and development of the said land under the authority of this Act shall be deemed to be part of the work described as the “development of a port industrial estate on the foreshore of, and on land adjacent to, the Tamaki River, including land acquisition and the provision of berthage and port facilities” in the First Schedule to the Auckland Harbour Board Loan and Empowering Act 1963 (as amended by section 7(1) of the Decimal Currency Act 1964 and section 8(2) of the Auckland Harbour Board Loan and Empowering Act 1967).
+(3) The reclamation and development of the said land under the authority of this Act shall be deemed to be part of the work described as the “development of a port industrial estate on the foreshore of, and on land adjacent to, the Tamaki River, including land acquisition and the provision of berthage and port facilities” in Schedule 1 to the Auckland Harbour Board Loan and Empowering Act 1963 (as amended by section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) of the [Decimal Currency Act 1964](../../public/1964/27-decimal-currency-act-1964.md#DLM351232) and section 8(2) of the Auckland Harbour Board Loan and Empowering Act 1967).
 
 <a id="DLM66123"></a>
 
@@ -81,7 +85,7 @@ Sections 8, 9, and 10 of the Public Bodies Leases Act 1908 shall not apply to th
 
 #### 8 Application of the provisions of the Town and Country Planning Act 1953
 
-Nothing in this Act shall be construed as limiting the application of the provisions of the Town and Country Planning Act 1953 or of Part XXV of the Municipal Corporations Act 1954.
+Nothing in this Act shall be construed as limiting the application of the provisions of the Town and Country Planning Act 1953 or of Part 25 of the Municipal Corporations Act 1954.
 
 <a id="DLM66125"></a>
 
@@ -89,16 +93,16 @@ Nothing in this Act shall be construed as limiting the application of the provis
 
 (1) Upon the completion of the reclamation of any land under the authority of this Act, such reclaimed land shall without further or other authority than this section be included within the district of the Mount Wellington Borough and any such alteration of the boundary or boundaries of the Borough shall be deemed to have been effected pursuant to the Municipal Corporations Act 1954.
 
-(2) Without in any way limiting the effect of subsection (1) of this section such altered boundary or boundaries shall from time to time on written application on behalf of the Council and without further authority or procedure be formally recorded by notice in the *Gazette* under the hand of the Secretary for Internal Affairs.
+(2) Without in any way limiting the effect of subsection [(1)](#DLM66125) of this section such altered boundary or boundaries shall from time to time on written application on behalf of the Council and without further authority or procedure be formally recorded by notice in the *Gazette* under the hand of the Secretary for Internal Affairs.
 
 <a id="DLM66126"></a>
 
 #### 10 Powers of the District Land Registrar
 
-The District Land Registrar for the North Auckland Land Registration District is hereby authorised and directed, on the deposit with him of such plans and documents as he may require, to issue in the name of the Board a certificate or certificates of title of the land vested in the Board pursuant to section 4 of this Act and to make such entries in the register books and do all such other things as may be necessary to give effect to the provisions of this Act.
+The District Land Registrar for the North Auckland Land Registration District is hereby authorised and directed, on the deposit with him of such plans and documents as he may require, to issue in the name of the Board a certificate or certificates of title of the land vested in the Board pursuant to section [4](#DLM66120) of this Act and to make such entries in the register books and do all such other things as may be necessary to give effect to the provisions of this Act.
 
 <a id="DLM66127"></a>
 
-## Schedule Land to be Vested and Reclaimed
+## Schedule Land to be vested and reclaimed
 
-All that area of land containing by admeasurement 3 acres 3 roods 14 perches being land below mean high-water mark and being part of the bed of the Tamaki River bounded by a line commencing on mean high-water mark located at a point on a bearing of 78° 00′ 30″ from the southernmost corner of Lot 2, Deposited Plan 44553; thence along a right line to a point bearing 78° 00′ 30″ and distant 468.0 links more or less from the said southernmost corner; thence proceeding on a bearing of 329° 55′ 50″ to a point where it intersects the line of the northern boundary of Land Transfer Plan 57993 produced; thence proceeding on a bearing of 258° 12′ 40″ to a point on mean high-water mark; thence proceeding in a southerly direction on mean high-water mark to the point of commencement; and being part of the land below mean high-water mark in the Tamaki River as shown edged red on a plan marked and numbered M.D. 12446 and deposited in the office of the Marine Department, Wellington.
+ALL that area of land containing by admeasurement 3 acres 3 roods 14 perches being land below mean high-water mark and being part of the bed of the Tamaki River bounded by a line commencing on mean high-water mark located at a point on a bearing of 78° 00′ 30″ from the southernmost corner of Lot 2, Deposited Plan 44553; thence along a right line to a point bearing 78° 00′ 30″ and distant 468.0 links more or less from the said southernmost corner; thence proceeding on a bearing of 329° 55′ 50″ to a point where it intersects the line of the northern boundary of Land Transfer Plan 57993 produced; thence proceeding on a bearing of 258° 12′ 40″ to a point on mean high-water mark; thence proceeding in a southerly direction on mean high-water mark to the point of commencement; and being part of the land below mean high-water mark in the Tamaki River as shown edged red on a plan marked and numbered MD 12446 and deposited in the office of the Marine Department, Wellington.
