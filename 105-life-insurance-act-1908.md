@@ -9,1443 +9,2381 @@ assent: "1908-08-04"
 
 # Life Insurance Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/1908-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 4 August 1908
 
-An Act to consolidate certain Enactments of the General Assembly relating to Life Insurance.
+This Act is administered in the Department of Justice
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+An Act to consolidate certain enactments of the General Assembly relating to life insurance
 
 <a id="DLM169547"></a>
 
-#### 1 Short Title.
+#### 1 Short Title, etc
 
-(1.) The Short Title of this Act is “The Life Insurance Act, 1908.”
+(1) The Short Title of this Act is the Life Insurance Act 1908.
 
-**Enactments consolidated.**
+(2) This Act is a consolidation of the enactments mentioned in Schedule [1](#DLM170721) hereto, and with respect to those enactments the following provisions shall apply:
 
-(2.) This Act is a consolidation of the enactments mentioned in the First Schedule hereto, and with respect to those enactments the following provisions shall apply:—
+- (a) All deposits, offices, appointments, regulations, registers, registrations, records, instruments, and generally all acts of authority which originated under any of the said enactments or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated:
+- (b) All matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
 
-**Savings.**
+(3) This Act is divided into Parts, as follows:
 
-- (a.) All deposits, offices, appointments, regulations, registers, registrations, records, instruments, and generally all acts of authority which originated under any of the said enactments or any enactment thereby repealed, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
-- (b.) All matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
-
-(3.) This Act is divided into Parts, as follows:—
-
-Part I.—Life Insurance Companies. (Sections 2 to 40.)
-
-Part II.—Life Insurance Policies. (Sections 41 to 80.)
+|  |  |
+| --- | --- |
+| PART [1](#DLM169549)— | Life Insurance Companies. (Sections [2 to 40](#DLM169550).) |
+| PART [2](#DLM170082)— | Life Insurance Policies. (Sections [41 to 80](#DLM170083).) |
 
 <a id="DLM169549"></a>
 
-## Part I Life Insurance Companies
+## Part 1 Life insurance companies
 
 <a id="DLM169550"></a>
 
-#### 2 Interpretation.
+#### 2 Interpretation
 
-**1873, No. 18, sec. 3**
+In Parts [1](#DLM169549) and [1A](#DLM170036) of this Act, if not inconsistent with the context,—
 
-In this Part of this Act, if not inconsistent with the context,—
+**Chairman** means the person for the time being presiding over the board of directors of the company
 
-“Chairman” means the person for the time being presiding over the board of directors of the company:
+**Company** means any person or association, corporate or unincorporate, not being established under any Act relating to friendly societies, which issues or is liable under policies of insurance upon human life in New Zealand, or which grants annuities upon human life in New Zealand, or which is liable under any contract of reinsurance in respect of the issue in New Zealand of policies of insurance upon human life, or of the granting in New Zealand of annuities upon human life: and includes companies established out of New Zealand as well as those established in New Zealand, and includes mutual associations as well as proprietary
 
-“Company” means any person or association, corporate or un-incorporate, not being established under any Act relating to friendly societies, which issues or is liable under policies of insurance upon human life in New Zealand, or which grants annuities upon human life in New Zealand; and includes companies established out of New Zealand as well as those established in New Zealand, and includes mutual associations as well as proprietary:
+<details><summary>Amendment history</summary>
 
-“Court” means the Supreme Court:
+- Company: amended, as from 8 November 1974, by section 2 Life Insurance Amendment Act 1974 (1974 No 146) by inserting the words “, or which is liable under any contract of reinsurance in respect of the issue in New Zealand of policies of insurance upon human life, or of the granting in New Zealand of annuities upon human life”.
 
-“Financial year” means each period of twelve months at the end of which the balance of the accounts of the company is struck, or, if no such balance is struck, then each period of twelve months ending with the thirty-first day of December:
+</details>
 
-“Foreign company” means a company established out of New Zealand:
+**Court** means the High Court
 
-“Local company” means a company established in New Zealand:
+<details><summary>Amendment history</summary>
 
-“Minister” means the Minister of Finance:
+- Court: the words “High Court” were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
-“Policy” includes a contract for a policy for securing a life insurance, endowment, or annuity:
+</details>
 
-“Policyholder” means the person who for the time being is the legal holder of a policy for securing the life insurance, endowment, annuity, or other contract with the company.
+**Financial year** means each period of 12 months at the end of which the balance of the accounts of the company is struck, or, if no such balance is struck, then each period of 12 months ending with the 31st day of December
 
-### Deposits by Local Companies
+**Foreign company** means a company established out of New Zealand
+
+**Local company** means a company established in New Zealand
+
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+<details><summary>Amendment history</summary>
+
+- Minister: amended, as from 20 October 1972, by section 2(1) Life Insurance Amendment Act 1972 (1972 No 78) by substituting the words “Minister of Justice” for the words “Minister of Finance”.
+- Minister: substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+
+</details>
+
+**Policy** includes a contract for a policy for securing a life insurance, endowment, or annuity
+
+**Policyholder** means the person who for the time being is the legal holder of a policy for securing the life insurance, endowment, annuity, or other contract with the company.
+
+1873 No 18 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 2 was amended, as from 6 December 1983, by section [2](../1983/50-life-insurance-amendment-act-1983.md#DLM73384) Life Insurance Amendment Act 1983 (1983 No 50) by substituting the words “In Parts 1 and 1A of this Act” for the words “In this Part of this Act”.
+
+</details>
 
 <a id="DLM169574"></a>
 
-#### 3 Deposit by local companies.
+#### 3 Companies to make deposits
 
-**Ibid, sec. 4**
+(1) Every company that is, on the 26th day of July 1974, carrying on in New Zealand the business of insurance upon human life or the grant of annuities, or of reinsurance in respect of policies of insurance upon human life or the grant of annuities, shall, unless the company sooner ceases to carry on that business, deposit with Public Trust, by the respective dates shown in the first column of the table set out in Schedule [24](#DLM170777) to this Act, approved securities of an aggregate value equal to a sum which, when added to the aggregate value of any money and approved securities previously deposited by that company and not withdrawn, totals not less than the amount shown in the second column of that table:
 
-(1.) Every local company which, after the coming into operation of this Act, begins to carry on the business of life insurance in New Zealand shall deposit with the Public Trustee securities to the value of five thousand pounds.
+Provided that in any case where the Minister is satisfied that, having regard to the financial position of the company, and to the interests of the policyholders, he would be justified in doing so, he may, by notice in writing to the company, defer for any period not exceeding 5 years the date by which any sum specified in the table, or any part of any such sum, is to be deposited.
 
-(2.) Such securities shall be mortgages of real estate in New Zealand, on which the money advanced does not exceed one-half the value of the land; or bonds, debentures, or other securities issued by the Government of New Zealand or of the Commonwealth of Australia or of any State thereof; or bonds, debentures, or other securities issued by the Superintendent of any province under the authority of any Act or Ordinance of the Legislature thereof; securities issued or authorised by the Imperial Government; and bonds, debentures, or other securities issued by any Harbour Board or Municipal Corporation under powers given by any Act of the General Assembly.
+(2) Every company that proposes to commence, after the 26th day of July 1974, to carry on in New Zealand the business of insurance upon human life or the grant of annuities, or of reinsurance in respect of policies of insurance upon human life or the grant of annuities, shall, before commencing to carry on that business, deposit with Public Trust approved securities of an aggregate value of not less than $500,000.
 
-(3.) All deposits made by any company before the coming into operation of this Act shall be deemed to be deposits under this Act.
+(3) For the purposes of this section, the term **approved securities** means—
 
-(4.) Every local company, whether established before or after the coming into operation of this Act, and whether it has commenced to carry on such business as aforesaid before or after the coming into operation of this Act, shall, whenever and so long as the deposit of such company (whether made before or after the coming into operation of this Act) is less than twenty thousand pounds, send in yearly to the Minister, within one month after the first day of January of each year, returns under the oath of the agent of the company of the amount of premiums received by the company on account of such policies issued, granted, or entered into in New Zealand by the company, before or after the coming into operation of this Act, as are for the time being registered; and the company shall, after deducting twenty-five per centum therefrom, and the net amount of losses or claims actually paid in respect of such policies, deposit with the Public Trustee securities of such kinds as aforesaid, to the value of such balance of premiums, until the deposit equals twenty thousand pounds.
+- (a) Any debentures, stock, bonds, or other securities issued by the Government of New Zealand:
+- (b) any debentures, stock, bonds, or other securities issued by—
+  - (i) a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); or
+  - (ii) any body that, immediately before the repeal of the Local Authorities Loans Act 1956 on 1 July 1998, was a local authority within the meaning of Part 6 of that Act, whether by virtue of section 2 of that Act, or any Order in Council under that Act, or by virtue of any other Act:
+- (c) Any debentures, stock, bonds, or other securities issued by any body or person, if payment of all money secured by the debentures, stock, bonds, or securities is, in case of default, guaranteed by the Government of New Zealand or is to be made out of the Crown Bank Account without further appropriation:
+- (d) Any deposit receipt given in the name of the Public Trustee by any bank approved for that purpose by him.
 
-(5.) The whole or any part of such deposit, on account of balance of premiums or otherwise, may be a deposit receipt given by any bank in New Zealand incorporated or regulated by or under any Act of the Legislature of New Zealand or approved by the Public Trustee, in the name of the Public Trustee; and such deposit shall be deemed a security deposited with the Public Trustee.
+(4) All deposits lawfully made by any company before the commencement of this subsection shall be deemed to be approved securities, and to have been lawfully made under this section.
 
-(6.) If any securities deposited under this Act with the Public Trustee are, while so deposited, lost, stolen, destroyed, or damaged, the injury sustained by the persons making such deposit, or by any other person interested therein, shall be made good out of moneys to be appropriated for the purpose by Parliament.
+<details><summary>Amendment history</summary>
+
+- Subsection (2) and (3) were amended, as from 2 October 1958, by section 2 Life Insurance Amendment Act 1958 (1958 No 77).
+- Subsection (2A) was inserted, as from 2 October 1958, by section 2 Life Insurance Amendment Act 1958 (1958 No 77).
+- Subsection (2A)(b), (2A)(c), (2A)(d) and (2A)(e) were amended, as from 8 December 1971, by section 2 Life Insurance Amendment Act 1971 (1971 No 108).
+- Subsection (2) and (2A) were amended, as from 19 October 1965, by section [45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) State Advances Corporation Act 1965 (1965 No 47).
+- Section 3 was amended, as from 14 October 1974, by section [50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) Housing Corporation Act 1974 (1974 No 19) by substituting the words “Housing Corporation” for the words “State Advances Corporation”
+- Section 3 was substituted, as from 26 July 1974, by section 3(1) Life Insurance Amendment Act 1974 (1974 No 146).
+- Subsection (1) was amended, as from 26 July 1974, by section 2(3) Life Insurance Amendment Act 1975 (1975 No 85) by substituting the words “Schedule 24” for the words “Schedule 21”.
+- Section 3 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsection (3)(b) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- The words “Consolidated Account” in subsection (3)(c) were substituted, as from 1 April 1978, for the words “Consolidated Revenue Account” pursuant to section 114(6) Public Finance Act 1977 (1977 No 65). These words were in turn substituted by the words “Crown Bank Account”, as from 1 July 1989, pursuant to section [83(7)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
+- Subsection (3)(c) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the word “any” for the words “the Auckland Harbour Bridge Authority or by the Christchurch-Lyttelton Road Tunnel Authority or by any other”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
+
+<a id="DLM169587"></a>
+
+#### 3A Deposits by holding companies or subsidiaries in certain cases
+
+(1) Where any company has ceased to carry on in New Zealand the business of life insurance; and
+
+- (a) Another company, being its subsidiary or its holding company or another subsidiary of its holding company, proposes to carry on the same business as was previously carried on by the company that has so ceased; and
+- (b) The Minister approves for the time being of such arrangements as are entered into for the purpose of protecting the interests of the policyholders of the company that has so ceased,—
+
+then, until such time as the company that has so ceased, pursuant to section [12](#DLM169733) of this Act, withdraws its approved securities deposited with Public Trust under section [3](#DLM169574) of this Act, those approved securities shall for the purposes of sections [3(2)](#DLM169574), [6A](#DLM169707), and [10](#DLM169723) of this Act be deemed to have been made by the said other company.
+
+(2) So long as the deposits of the company that has so ceased are deemed by this section to have been made by the said other company, the company that has so ceased shall not recommence to carry on the business of life insurance in New Zealand unless the company that has so ceased deposits with Public Trust approved securities equal in value to the deposits required under section [3](#DLM169574) of this Act.
+
+(3) For the purposes of subsections [(1)](#DLM169587) and [(2)](#DLM169587) of this section, a company shall not be regarded as carrying on the business of life insurance by reason only that it receives premiums or other money or does other acts in respect of policies that have already been issued.
+
+(4) For the purposes of section [8](#DLM169713) of this Act, the deposits deemed by this section to have been made by the other company referred to in subsection [(1)](#DLM169587) of this section and any further deposits made by that other company under section [3](#DLM169574) of this Act shall be held by Public Trust in trust for the policyholders of both that other company and the company that has ceased to carry on in New Zealand the business of life insurance until such time as the deposits deemed to have been made by that other company are withdrawn by the company that has so ceased under section [12](#DLM169733) of this Act.
+
+(5) In this section—
+
+- (a) The **business of life insurance** means the carrying on of the business of insurance upon human life, or the grant of annuities, or of reinsurance in respect of policies of insurance upon human life or the grant of annuities; and
+- (b) **Holding company** and **subsidiary** have the same meaning as they have in sections 158 and 158A of the Companies Act 1955 or sections [5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, and references in those sections to a company shall be deemed to include an overseas company as defined in section 2(1) of the Companies Act 1955 or section [2(1)](../1993/105-companies-act-1993.md#DLM319576) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+
+<details><summary>Amendment history</summary>
+
+- Section 3A was inserted, as from 23 December 1977, by section 2 Life Insurance Amendment Act 1977 (1977 No 158).
+- Section 3A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”, or the words “The Public Trustee”, wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsection (5)(b) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+
+</details>
 
 <a id="DLM169594"></a>
 
-#### 4 Voluntary deposits.
+#### 4 Voluntary deposits
 
-**1873, No. 18, sec. 5**
+Any company may from time to time, as it thinks fit, deposit with Public Trust securities of such kinds as aforesaid, or any other securities, to any amount the company thinks fit, besides and beyond securities to the value of the said sums hereby required to be deposited.
 
-Any local company may from time to time, as it thinks fit, deposit with the Public Trustee securities of such kinds as aforesaid, or any other securities, to any amount the company thinks fit, besides and beyond securities to the value of the said sums hereby required to be deposited.
+1873 No 18 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 4 was amended, as from 30 January 1922, by section 2(1)(c) Life Insurance Amendment Act 1921-22 (1921-22 No 41) by omitting the word “local”.
+- Section 4 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
+
+<a id="DLM169597"></a>
+
+#### 4A Compensation for lost deposits
+
+If any securities deposited under this Act with Public Trust are, while so deposited, lost, stolen, destroyed, or damaged, any loss suffered by the company making the deposit, or by any other person, shall be made good out of money to be appropriated for the purpose by Parliament.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A was inserted, as from 8 November 1974, by section 4 Life Insurance Amendment Act 1974 (1974 No 146).
+- Section 4A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
 
 <a id="DLM169700"></a>
 
-#### 5 Income from deposits.
-
-**Ibid, sec. 6**
+#### 5 Income from deposits
 
 Whether such deposit as aforesaid is compulsory or voluntary, the company shall be entitled to receive the income therefrom.
 
+1873 No 18 s 6
+
+<a id="DLM169701"></a>
+
+#### 5A Securities may be disclosed in statement of financial position of company making deposit
+
+(1) The value of securities deposited under this Act may be shown in the statement of financial position of the company by which the deposit of such securities was made as an asset of the company.
+
+(2) Nothing in subsection [(1)](#DLM169701) of this section limits or affects section [8](#DLM169713) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A was inserted, as from 6 December 1983, by section [3](../1983/50-life-insurance-amendment-act-1983.md#DLM73385) Life Insurance Amendment Act 1983 (1983 No 50).
+- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to section [6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+
+</details>
+
 <a id="DLM169704"></a>
 
-#### 6 Deposits may be withdrawn and others substituted.
+#### 6 Deposits may be withdrawn and others substituted
 
-**Ibid, sec. 7**
+Any company may, on giving due notice to Public Trust, withdraw from his custody any securities so deposited, on depositing with him securities of an equal value; and, in the case of compulsory deposit of such kinds as aforesaid, and any substituted securities, they shall for all purposes be treated as securities originally deposited.
 
-Any local company may, on giving due notice to the Public Trustee, withdraw from his custody any securities so deposited, on depositing with him securities of an equal value; and, in the case of compulsory deposit of such kinds as aforesaid, and any substituted securities, they shall for all purposes be treated as securities originally deposited.
+1873 No 18 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 6 was amended, as from 30 January 1922, by section 2(1)(c) Life Insurance Amendment Act 1921-22 (1921-22 No 41) by omitting the word “local”.
+- Section 6 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
+
+<a id="DLM169707"></a>
+
+#### 6A Increase of deposits where securities have depreciated
+
+(1) If Public Trust is satisfied that by reason of depreciation in the value of securities or other cause the value of the approved securities together with the money (if any) deposited by any company under this Act falls short of the amount required by this Act, it may by notice in writing served on the company require the company to deposit with Public Trust, within such time as it may specify in the notice, approved securities to a value deemed by Public Trust to be sufficient to bring the amount of the deposit to the value required by this Act.
+
+(2) Public Trust shall not issue a notice under this section until it has given an opportunity to the company to be heard in connection with the matter.
+
+(3) If any company fails to deposit with Public Trust approved securities as required by Public Trust in any notice served under this section, that failure shall be deemed—
+
+- (a) For the purposes of section [28](#DLM169788) of this Act, to be a default in complying with a requirement of Part [1](#DLM169549) of this Act; and
+- (b) For the purposes of section [38](#DLM170026) of this Act, to be a default in complying with the provisions of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A was inserted, as from as from 8 November 1974, by section 5 Life Insurance Amendment Act 1974 (1974 No 146).
+- Section 6A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”, or the words “The Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsections (1) and (2) were amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the word “it” for the word “he”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
 
 <a id="DLM169711"></a>
 
-#### 7 Decision as to value.
+#### 7 Value of approved securities
 
-**Ibid, sec. 8**
+Public Trust (as constituted under the [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998)) is the sole judge of the value of approved securities for the purposes of this Act, and its decision is final and conclusive.
 
-The Board appointed under “The Public Trust Office Act, 1908,” shall in any case, whether of original or substituted deposit, be the sole judge of the value of such securities for the purposes of such deposit, and its decision shall be final and conclusive on the company.
+1873 No 18 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 7 was substituted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
 
 <a id="DLM169713"></a>
 
-#### 8 Securities to be held in trust for policyholders in New Zealand.
+#### 8 Securities to be held in trust for policyholders in New Zealand
 
-**Ibid, sec. 9**
+Subject to the provisions of this Act, all securities so deposited by a company shall be held by Public Trust in trust for policyholders, being such in respect of policies or other contracts issued, granted, or entered into in New Zealand by the company and for the time being in force.
 
-(1.) Subject to the provisions of this Act, all securities so deposited by a local company shall be held by the Public Trustee in trust for policyholders, being such in respect of policies or other contracts issued, granted, or entered into in New Zealand by the company, and duly registered in the manner prescribed by “The Life Assurance Companies Act, 1873,” and within the period prescribed by that Act in the case of contracts made before the coming into operation of this Act, and within six months after the making thereof in all other cases:
+<details><summary>Amendment history</summary>
 
-Provided that in all cases the contracts are upon the register when it is sought to have the benefit of the said trust in respect thereof.
+- Section 8 was substituted, as from 13 December 1979, by section 2 Life Insurance Amendment Act 1979 (1979 No 96).
+- Section 8 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
 
-(2.) Upon any such policy or contract being liquidated or being cancelled or annulled otherwise than by the bankruptcy or winding-up of the company, or being taken off the register at the request of the policyholder, such securities shall stand discharged from any trust in respect thereof; but until all obligations of the company in respect of such registered policies or contracts are cancelled or annulled, except as aforesaid, or liquidated, such securities shall not be liable to be attached, levied upon, or be otherwise subject to any debts of or claims against the company.
+</details>
+
+<a id="DLM169716"></a>
+
+#### 8A Application of Securities by Public Trust
+
+(1) Where a company is in liquidation in New Zealand, Public Trust shall either—
+
+- (a) Convert all the securities deposited by the company and held by Public Trust into money, and pay the aggregate amount of such money, together with any money previously deposited by the company and held by Public Trust, to the liquidator of the company; or
+- (b) Transfer to the liquidator of the company or any nominee of the liquidator all securities and any money deposited by the company and held by Public Trust.
+
+(2) Any money paid to the liquidator under subsection [(1)(a)](#DLM169716) of this section, or any securities (including the proceeds of conversion) and any money transferred to the liquidator under subsection [(1)(b)](#DLM169716) of this section, or the proceeds arising from any transfer of the securities to a nominee of the liquidator (as the case may be), shall, in the hands of the liquidator, be subject to the same trusts as the securities held by Public Trust were subject to under this Act.
+
+(3) The payment of any money to the liquidator of the company under subsection [(1)(a)](#DLM169716) of this section, or the transfer of any securities and any money to the liquidator of the company or any nominee of the liquidator under subsection [(1)(b)](#DLM169716) of this section (as the case may be), shall discharge Public Trust from the trusts respecting the securities and any money deposited by the company.
+
+(4) Nothing in this section shall authorise the payment of any money, or the transfer of any securities to any person outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A was inserted, as from 6 December 1983, by section [4](../1983/50-life-insurance-amendment-act-1983.md#DLM73386) Life Insurance Amendment Act 1983 (1983 No 50).
+- The heading to section 8A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 8A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsection (1) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “in liquidation” for the words “being wound up”.
+
+</details>
 
 <a id="DLM169721"></a>
 
-#### 9 Public Trustee to make periodical report, showing as to each company the value of securities deposited, and the present value of policies charged thereon.
+#### 9 Public Trustee to make periodical report, showing as to each company the value of the securities deposited, and the present value of policies charged thereon
 
-**1873. No. 18, sec. 15**
+<details><summary>Amendment history</summary>
 
-The Public Trustee shall annually, half-yearly, or at shorter periods as are prescribed prepare a report of each company which has made any deposit of securities, whether voluntarily or compulsorily, showing the nature and value of the securities deposited, and the particulars hereafter mentioned of each policy or other contract for which such securities are for the time being held, in trust—that is to say, the distinctive number of the policy, the amount insured, the age of the person whose life is insured, and the amount of the payment or payments as premium, whether periodical or otherwise, if not annual, showing what number of payments have been and are to be made, and such other particulars as in the opinion of the Public Trustee will enable the present value of each policy or contract to be computed.
+- Section 9 was repealed, as from 16 September 1938, by section [34(2)](../1938/20-statutes-amendment-act-1938.md#DLM226372) Statutes Amendment Act 1938 (1938 No 20).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM169723"></a>
 
-#### 10 Certificate of incorporation not to be given to local companies till deposit made.
+#### 10 Certificate of incorporation not to be given to companies till deposit made
 
-**Ibid, sec. 16**
+(1) The Registrar under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall not issue a certificate of incorporation to a company unless such compulsory deposit as aforesaid has been made.
 
-(1.) The Registrar under “The Companies Act, 1908,” shall not issue a certificate of incorporation to a local company unless such compulsory deposit as aforesaid has been made to the extent of five thousand pounds.
+(2) Such deposit may be made by the person or persons named in the application for registration as a shareholder or shareholders of the company, or any of them in the name of the proposed company, and such deposit upon the incorporation of the company shall be deemed to have been made by and to be part of the assets of the company.
 
-(2.) Such deposit may be made by the subscribers of the memorandum of association of the company, or any of them, in the name of the proposed company, and such deposit upon the incorporation of the company shall be deemed to have been made by and to be part of the assets of the company.
+1873 No 18 s 16
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 30 January 1922, by section 2(1)(c) Life Insurance Amendment Act 1921-22 (1921-22 No 41) by omitting the word “local”.
+- Subsection (1) was amended, as from 8 November 1974, by section 6 Life Insurance Amendment Act 1974 (1974 No 146) by omitting the words “to the extent of five thousand pounds”.
+- Subsection (1) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “Companies Act 1993” for the words “Companies Act 1955”.
+- Subsection (2) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “person or persons named in the application for registration as a shareholder or shareholders” for the words “subscribers of the memorandum of association”.
+
+</details>
 
 <a id="DLM169728"></a>
 
-#### 11 Withdrawal of voluntary deposits.
+#### 11 Withdrawal of voluntary deposits
 
-**Ibid, sec. 17**
+(1) Any company which has made a voluntary deposit of securities under this Act may, on the following conditions being complied with, withdraw from such deposit any or all of the securities so deposited:
 
-(1.) Any company which has made a voluntary deposit of securities under this Act may, on the following conditions being complied with, withdraw from such deposit any or all of the securities so deposited:—
+- (a) On the expiration of a notice in writing which shall be given to Public Trust by the company at least 6 months before the intended withdrawal; and
+- (b) On satisfying Public Trust that, after the proposed withdrawal has been made, the remainder of the securities left on deposit would be equal in value, as estimated by Public Trust, to the amount of the money insured or contracted to be paid by the company in or by the policies and other contracts issued, granted, or entered into in New Zealand by the company and still in force at the time when such withdrawal is intended to be made.
 
-- (a.) On the expiration of a notice in writing which shall be given to the Public Trustee by the company at least six months before the intended withdrawal; and
-- (b.) On satisfying the Public Trustee that, after the proposed withdrawal has been made, the remainder of the securities left on deposit would be equal in value, as estimated by the Public Trustee, to the amount of the moneys insured or contracted to be paid by the company in or by the policies on the register at the time when such withdrawal is intended to be made.
+(2) Public Trust shall cause every notice given as aforesaid, and also its decision with regard to every proposed withdrawal, to be published at the cost of the company, in such manner as it thinks fit.
 
-(2.) The Public Trustee shall cause every notice given as aforesaid, and also his decision with regard to every proposed withdrawal, to be published at the cost of the company, in such manner as he thinks fit.
+1873 No 18 s 17
+
+<details><summary>Amendment history</summary>
+
+- Section 11 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” (or “The Public Trustee”), wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- The original subsection (1)(b) was amended, as from 16 September 1938, by section [34(3)](../1938/20-statutes-amendment-act-1938.md#DLM226372) Statutes Amendment Act 1938 (1938 No 20) by substituting the words “policies and other contracts issued, granted, or entered into in New Zealand by the company and still in force” for the words “policies on the register”.
+- Subsection (1)(b) was substituted, as from 13 December 1979, by section 3(1) Life Insurance Amendment Act 1979 (1979 No 96).
+- Subsection (2) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “its” and “it” for the words “his” and “he” respectively. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
 
 <a id="DLM169733"></a>
 
-#### 12 Withdrawal of compulsory deposits.
+#### 12 Withdrawal of compulsory deposits
 
-**Ibid, sec. 18**
+(1) Any company which has made a compulsory deposit of securities under this Act may, on ceasing to carry on the business of life insurance in New Zealand, and on the following conditions being complied with or performed, withdraw from such deposit any or all of the securities so deposited:
 
-(1.) Any company which has made a compulsory deposit of securities under this Act may, on ceasing to carry on the business of life insurance in New Zealand, and on the following conditions being complied with or performed, withdraw from such deposit any or all of the securities so deposited:—
+- (a) On the expiration of a notice in writing which shall be given to Public Trust by the company at least 6 months before the intended withdrawal; and
+- (b) On satisfying Public Trust that, from the time of giving such notice until the date of the intended withdrawal, the company has not, except as to policies or contracts made before the giving of such notice, carried on the business of life insurance in New Zealand; and
+- (c) On satisfying Public Trust that, after the proposed withdrawal has been made, the remainder of the securities left on deposit would be equal in value, as estimated by Public Trust, to the amount of the money insured or contracted to be paid by the company in or by the policies and other contracts issued, granted, or entered into in New Zealand by the company and still in force at the time when such withdrawal is intended to be made.
 
-- (a.) On the expiration of a notice in writing which shall be given to the Public Trustee by the company at least six months before the intended withdrawal; and
-- (b.) On satisfying the Public Trustee that, from the time of giving such notice until the date of the intended withdrawal, the company has not, except as to policies or contracts made before the giving of such notice, carried on the business of life insurance in New Zealand; and
-- (c.) On satisfying the Public Trustee that, after the proposed withdrawal has been made, the remainder of the securities left on deposit would be equal in value, as estimated by the Public Trustee, to the amount of the moneys insured or contracted to be paid by the company in or by the policies on the register at the time when such withdrawal is intended to be made.
+(2) Public Trust shall cause every notice given as provided in this section, and also its decision with regard to every such proposed withdrawal, to be published at the cost of the company, as it thinks fit.
 
-(2.) The Public Trustee shall cause every notice given as provided in this section, and also his decision with regard to every such proposed withdrawal, to be published at the cost of the company, as he thinks fit.
+1873 No 18 s 18
+
+<details><summary>Amendment history</summary>
+
+- The original subsection (1)(c) was amended, as from 16 September 1938, by section [34(3)](../1938/20-statutes-amendment-act-1938.md#DLM226372) Statutes Amendment Act 1938 (1938 No 20) by substituting the words “policies and other contracts issued, granted, or entered into in New Zealand by the company and still in force” for the words “policies on the register”.
+- Section 12 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” (or “The Public Trustee”), wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsection (1)(c) was substituted, as from 13 December 1979, by section 3(1) Life Insurance Amendment Act 1979 (1979 No 96).
+- Subsection (2) was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “its” and “it” for the words “his” and “he” respectively. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
 
 <a id="DLM169738"></a>
 
-#### 13 After notice given of withdrawal of compulsory deposit, company not to carry on business.
+#### 13 After notice given of withdrawal of compulsory deposit, company not to carry on business
 
-**1873, No. 18, sec. 19**
+A company having given any such notice as provided in the last preceding section shall not thereafter recommence to carry on the business of life insurance in New Zealand unless it first makes the compulsory deposit provided for in section 3 hereof as in the case of a company beginning to carry on such business; but such new deposit shall be treated as a separate deposit from any securities remaining deposited under the 2 last preceding sections:
 
-A company having given any such notice as provided in the last preceding section shall not thereafter recommence to carry on the business of life insurance in New Zealand unless it first makes the compulsory deposit provided for in section three hereof as in the case of a company beginning to carry on such business; but such new deposit shall be treated as a separate deposit from any securities remaining deposited under the two last preceding sections:
+Provided that the receipt of premiums or other money in respect of policies made before such notice, and the discharge of liabilities thereon, and the doing of other acts relating to such policies shall not be deemed to be a carrying on of business within the meaning of this section.
 
-Provided that the receipt of premiums or other moneys in respect of policies made before such notice, and the discharge of liabilities thereon, and the doing of other acts relating to such policies shall not be deemed to be a carrying-on of business within the meaning of this section.
+1873 No 18 s 19
 
-### Deposits by Foreign Companies.
+<a id="DLM169739"></a>
+
+#### 13A Remuneration of Public Trust
+
+Public Trust shall be entitled to such reasonable remuneration from any depositor as Public Trust may determine, or (if the depositor does not accept Public Trust's determination) as the Minister of Finance may determine, for Public Trust's services in respect of any approved securities deposited by any person (whether before or after the passing of this Act) under any of the provisions of this Act or of any enactment consolidated by this Act:
+
+Provided that Public Trust shall not be entitled under this section to remuneration for any services performed by him before the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 13A was inserted, as from 8 November 1974, by section 7 Life Insurance Amendment Act 1974 (1974 No 146).
+- The heading to section 13A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 13A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust” for the words “the Public Trustee” (or “The Public Trustee”) wherever they occur.
+- Section 13A was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100) by substituting the words “Public Trust's” for the words “the Public Trustee's”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
 
 <a id="DLM169744"></a>
 
-#### 14 Deposits by foreign companies.
+#### 14 Deposits by foreign companies
 
-**1894, No. 29, sec. 3(4) 1895, No. 37, sec. 4**
+<details><summary>Amendment history</summary>
 
-In the case of foreign companies the deposits required to be made by Part I of “The Foreign Insurance Companies’ Deposits Act, 1908,” shall, in the case of foreign companies under this Act, be deemed to be compulsory deposits under this Act.
+- Section 14 was repealed, as from 30 January 1922 by section 2(1)(e) Life Insurance Amendment Act 1921-22 (1921-22 No 41).
 
-### Accounts, &c., by Local and Foreign Companies.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM169746"></a>
 
-#### 15 Life funds separate.
+#### 15 Life funds separate
 
-**1873, No. 18, sec. 20**
+(1) In the case of a company established before or after the coming into operation of this Act transacting other business besides that of life insurance, a separate account shall be kept of all receipts in respect of the life insurance and annuity contracts of the company, and the said receipts shall be carried to and form a separate fund (to be called the Life Insurance Fund of the company); and such fund shall be as absolutely the security of the life policy and annuity holders as though it belonged to a company carrying on no other business than that of life insurance, and shall not be liable for any contracts of the company for which it would not have been liable had the business of the company been only that of life insurance.
 
-(1.) In the case of a company established before or after the coming into operation of this Act transacting other business besides that of life insurance, a separate account shall be kept of all receipts in respect of the life insurance and annuity contracts of the company, and the said receipts shall be carried to and form a separate fund (to be called the Life Insurance Fund of the company); and such fund shall be as absolutely the security of the life-policy and annuity holders as though it belonged to a company carrying on no other business than that of life insurance, and shall not be liable for any contracts of the company for which it would not have been liable had the business of the company been only that of life insurance.
+(2) In respect to all existing companies, the exemption of the Life Insurance Fund from liability for other obligations than those to its life policy holders shall have reference only to the contracts entered into on or after the date of the coming into operation of the Life Assurance Companies Act 1873, unless by the constitution of the company such exemption then already existed; but this Act shall not diminish the liability of any Life Insurance Fund for any contracts of a company entered into before that date:
 
-(2.) In respect to all existing companies, the exemption of the Life Insurance Fund from liability for other obligations than those to its life-policy holders shall have reference only to the contracts entered into on or after the date of the coming into operation of “The Life Assurance Companies Act, 1873,” unless by the constitution of the company such exemption then already existed; but this Act shall not diminish the liability of any Life Insurance Fund for any contracts of a company entered into before that date:
+Provided that this section shall not apply to any contracts made by a company existing at that date by the terms of whose deed of settlement the whole of the profits of all the business are paid exclusively to the life policyholders, and on the face of which contracts the liability of the assured distinctly appears.
 
-Provided that this section shall not apply to any contracts made by a company existing at that date by the terms of whose deed of settlement the whole of the profits of all the business are paid exclusively to the life-policy holders, and on the face of which contracts the liability of the assured distinctly appears.
+1873 No 18 s 20
+
+<details><summary>Amendment history</summary>
+
+- The subheading originally preceding this section—“Accounts, etc, by Local and Foreign Companies”—was omitted, as from 30 January 1922, by section 2(1)(a) Life Insurance Amendment Act 1921-22 (1921-22 No 41).
+
+</details>
 
 <a id="DLM169748"></a>
 
-#### 16 Statements to be made by companies.
+#### 16 Statements to be made by companies
 
-**1873, No. 18, sec. 21**
+Every company shall, at the expiration of each financial year of such company, prepare a statement of its Revenue Account for such year, and of its statement of financial position at the close of such year, in the forms respectively contained in Schedules [2](#DLM170722) and [3](#DLM170724) hereto.
 
-Every company shall, at the expiration of each financial year of such company, prepare a statement of its Revenue Account for such year, and of its balance-sheet at the close of such year, in the forms respectively contained in the Second and Third Schedules hereto.
+1873 No 18 s 21
+
+<details><summary>Amendment history</summary>
+
+- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to section [6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+
+</details>
 
 <a id="DLM169750"></a>
 
-#### 17 Statements by company doing other than life business.
+#### 17 Statements by company doing other than life business
 
-**Ibid, sec. 22**
+Every company which, concurrently with the granting of policies of insurance or annuities on human life, transacts any other kind of insurance or other business shall, at the expiration of each such financial year as aforesaid, prepare statements of its Revenue Account for such year, and of its statement of financial position at the close of such year, in the forms respectively contained in Schedules [4](#DLM170726) and [5](#DLM170730) hereto.
 
-Every company which, concurrently with the granting of policies of insurance or annuities on human life, transacts any other kind of insurance or other business shall, at the expiration of each such financial year as aforesaid, prepare statements of its Revenue Account for such year, and of its balance-sheet at the close of such year, in the forms respectively contained in the Fourth and Fifth Schedules hereto.
+1873 No 18 s 22
+
+<details><summary>Amendment history</summary>
+
+- The words “statement of financial position” were substituted, as from 1 October 1997, for the words “balance sheet” pursuant to [6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) Financial Reporting Amendment Act 1997 (1997 No 17).
+
+</details>
+
+<a id="DLM169752"></a>
+
+#### 17A Statements to be audited
+
+(1) Every statement prepared pursuant to sections [16](#DLM169748) and [17](#DLM169750) of this Act shall be accompanied by a written report prepared by an auditor who is qualified,—
+
+- (a) In the case of a company registered under the Companies Act 1955, in accordance with section 165 of that Act; or
+- (b) In the case of any other company, in accordance with section [199](../1993/105-companies-act-1993.md#DLM320887) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+
+(2) For the purposes of this section, sections 163 to 166 of the Companies Act 1955 and sections [196 to 207](../1993/105-companies-act-1993.md#DLM320877) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, shall apply with such modifications as may be necessary.
+
+<details><summary>Amendment history</summary>
+
+- The original section 17A was inserted, as from 6 December 1983, by section [5](../1983/50-life-insurance-amendment-act-1983.md#DLM73387) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 17A was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+
+</details>
 
 <a id="DLM169755"></a>
 
-#### 18 Actuarial report and abstract.
+#### 18 Actuarial report and abstract
 
-**Ibid, sec. 23**
+(1) Every company shall, once in every year, cause an investigation to be made into its financial condition by an actuary, and shall cause an abstract of the actuary's report to be made in the form prescribed in Schedule [6](#DLM170732) hereto.
 
-Every company shall, once in every five years if established on or after the date of the coming into operation of “The Life Assurance Companies Act, 1873,” and once every ten years if established before that date, or at such shorter intervals as may be prescribed by the instrument constituting the company, or by its regulations or by-laws, cause an investigation to be made into its financial condition by an actuary, and shall cause an abstract of the report of such actuary to be made in the form prescribed in the Sixth Schedule hereto.
+(2) Notwithstanding anything in subsection [(1)](#DLM169755) of this section, in any case where the Minister is satisfied that, having regard to the financial position of the company, and to the interests of the company's policyholders, it is not necessary to require a company to comply with the requirements of that subsection, he may, by notice in the *Gazette*, exempt that company from those requirements:
+
+Provided that an exemption granted to a company under this subsection shall not release the company from, or in any way limit or affect, any obligation imposed on it by the instrument constituting the company, or by its regulations or bylaws.
+
+(3) A company that is, for the time being, exempt from the requirements of subsection [(1)](#DLM169755) of this section shall, notwithstanding that it is so exempt, once in every 5 years, or at such shorter intervals (being of not less than 12 months) as the Minister may from time to time require, cause an investigation to be made into its financial condition by an actuary, and shall cause an abstract of the actuary's report to be made in the form prescribed in Schedule [6](#DLM170732) hereto.
+
+(4) Where the Minister has exempted any company under subsection [(2)](#DLM169755) of this section, he may at any time thereafter, by notice in the *Gazette*, revoke that exemption if, having regard to the matters referred to in that subsection, he is of the opinion that he should do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 18 was substituted, as from 8 November 1974, by section 8 Life Insurance Amendment Act 1974 (1974 No 146).
+
+</details>
 
 <a id="DLM169757"></a>
 
-#### 19 Statement of life and annuity business.
+#### 19 Statement of life and annuity business
 
-**Ibid, sec. 24**
+(1) Every company shall, within 9 months after the date of each such investigation as aforesaid into its financial condition, prepare a statement of its life insurance and annuity business, in the form contained in Schedule [7](#DLM170736) hereto.
 
-(1.) Every company shall, within nine months after the date of each such investigation as aforesaid into its financial condition, prepare a statement of its life insurance and annuity business, in the form contained in the Seventh Schedule hereto.
+(2) Each of such statements shall be made up as at the date of the last investigation, whether such investigation was made before or after the coming into operation of this Act:
 
-(2.) Each of such statements shall be made up as at the date of the last investigation, whether such investigation was made before or after the coming into operation of this Act:
+Provided that if such investigation is made annually by any company, such company may prepare such statement at any time so that it is made at least once in every 3 years.
 
-Provided that if such investigation is made annually by any company, such company may prepare such statement at any time so that it is made at least once in every three years.
+(3) The expression **date of each such investigation** in this section means the date to which the accounts of each company are made up for the purposes of each such investigation.
 
-(3.) The expression “date of each such investigation” in this section means the date to which the accounts of each company are made up for the purposes of each such investigation.
+1873 No 18 s 24
 
 <a id="DLM169759"></a>
 
-#### 20 Forms may be altered.
+#### 20 Forms may be altered
 
-**Ibid, sec. 25**
+(1) The Minister, on the application of or with the consent of a company, may alter the forms in Schedules [2 to 7](#DLM170722) to this Act, for the purpose of adapting them to the circumstances of such company, or of better carrying into effect the object of this Part of this Act.
 
-The Minister, on the application of or with the consent of a company, may alter the forms in the Second to Seventh Schedules hereto, for the purpose of adapting them to the circumstances of such company, or of better carrying into effect the object of this Part of this Act.
+(2) Notwithstanding subsection [(1)](#DLM169759) of this section, the Governor-General may from time to time, by Order in Council, alter, add to, or substitute a new form for all or any of the forms in Schedules [2 to 5](#DLM170722) to this Act.
+
+(3) Notwithstanding subsection [(2)](#DLM169759) of this section, a company may in respect of any financial year commencing before the commencement of an Order in Council made under that subsection, deposit any statement required to be deposited under this Act in the form contained in any of Schedules [2](#DLM170722), [3](#DLM170724), [4](#DLM170726), or [5](#DLM170730) to this Act (as the case may be) immediately before the commencement of that Order.
+
+1873 No 18 s 25
+
+<details><summary>Amendment history</summary>
+
+- Section 20 was substituted, as from 6 December 1983, by section [6](../1983/50-life-insurance-amendment-act-1983.md#DLM73388) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
 
 <a id="DLM169761"></a>
 
-#### 21 Statements, &c., to be signed, printed, and deposited with the Minister.
+#### 21 Requirements as to statements and abstracts
 
-**Ibid, sec. 26**
+(1) Each statement or abstract required under any of the foregoing provisions of this Act shall be made in writing and signed by the principal officer of the company managing the life insurance business in New Zealand. Such statement or abstract and the report of an auditor accompanying such statement shall be deposited, together with 2 copies thereof, with the chief executive of the Ministry of Economic Development within 9 months after the date prescribed by this Act as the date at which it is to be prepared.
 
-(1.) Every statement or abstract hereinbefore required to be made shall be signed by the principal officer of the company managing the life insurance business in New Zealand, and shall be printed; and the original, so signed as aforesaid, together with three printed copies thereof, shall be deposited with the Minister within nine months of the dates respectively hereinbefore prescribed as the dates at which the same are to be prepared.
+(2) On receiving any such statement, or abstract, or report, the chief executive of the Ministry of Economic Development may, by notice in writing served on the company depositing the statement, or abstract, or report, require that company, within such period (being not less than 14 days after the date of service) or extended period as he may allow, to supply him with such explanation of, or such further information relating to, the subject-matter of the statement or abstract or report as he may consider necessary for the purposes of this Act.
 
-(2.) Every annual statement so deposited shall be accompanied by three printed copies of the abstract required to be made by section eighteen hereof.
+<details><summary>Amendment history</summary>
+
+- Section 21 was substituted, as from 8 November 1974, by section 9(i) Life Insurance Amendment Act 1974 (1974 No 146).
+- Section 21 was substituted, as from 6 December 1983, by section [7](../1983/50-life-insurance-amendment-act-1983.md#DLM73389) Life Insurance Amendment Act 1983 (1983 No 50).
+- Subsections (1) and (2) were amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
+- Section 21 was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+
+</details>
 
 <a id="DLM169766"></a>
 
-#### 22 Statements and abstracts to be examined by Public Trustee, and his report to be published.
+#### 22 Statements and abstracts to be examined by Government Actuary
 
-**1873, No. 18, sec. 27**
+(1) One of each of the printed copies of every statement or abstract or report so deposited shall be sent by the chief executive of the Ministry of Economic Development to the Government Actuary who shall make such report to the Minister on such statement or abstract or report as he thinks fit, and the Minister may publish every such report in the *Gazette*.
 
-One of each of the printed copies of every statement or abstract so deposited as aforesaid shall be transmitted by the Minister to the Public Trustee for examination and report by him, either alone or together with an actuary from time to time appointed by the Minister for the purpose; and the Public Trustee, or if an actuary is appointed, then the Public Trustee and such actuary, shall make such report to the Minister on such statement or abstract as he or they think fit, and the Minister may publish every such report in the *Gazette*.
+(2) The chief executive of the Ministry of Economic Development may, if he thinks fit, send to the Government Actuary details of any explanation or information supplied under section [21(2)](#DLM169761) of this Act and the Government Actuary may report thereon to the Minister either in a report made under subsection [(1)](#DLM169766) of this section or in a separate report.
+
+<details><summary>Amendment history</summary>
+
+- Section 22 was substituted, as from 20 October 1972, by section 3 Life Insurance Amendment Act 1972 (1972 No 78).
+- Section 22 was substituted, as from 6 December 1983, by section [8](../1983/50-life-insurance-amendment-act-1983.md#DLM73390) Life Insurance Amendment Act 1983 (1983 No 50).
+- Subsections (1) and (2) were amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
+- Section 22 was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+
+</details>
 
 <a id="DLM169771"></a>
 
-#### 23 Copy of statement to be given to shareholders, &c.
+#### 23 Copy of statement to be given to shareholders, etc
 
-**Ibid, sec. 28**
+A printed copy of the last-deposited statement, abstract, or report of an auditor accompanying such statement or other document required by this Part of this Act to be printed shall be forwarded by the company, by post or otherwise, on application, to every shareholder and policyholder of the company.
 
-A printed copy of the last-deposited statement, abstract, or other document required by this Part of this Act to be printed shall be forwarded by the company, by post or otherwise, on application, to every shareholder and policyholder of the company.
+1873 No 18 s 28
+
+<details><summary>Amendment history</summary>
+
+- Section 23 was substituted, as from 6 December 1983, by section [9](../1983/50-life-insurance-amendment-act-1983.md#DLM73391) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
 
 <a id="DLM169773"></a>
 
-#### 24 List of shareholders.
+#### 24 List of shareholders
 
-**Ibid, sec. 29**
+Every company not registered under the Companies Act 1955or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, shall keep a register of shareholders in like form and containing like particulars in the manner provided by the Companies Act 1955or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and shall furnish, on application, to every shareholder and policyholder of the company a copy of such book, on payment of a sum not exceeding 10 cents for every 100 words required to be copied for that purpose.
 
-Every company not registered under “The Companies Act, 1908,” shall keep a register of shareholders in like form and containing like particulars in the manner provided by “The Companies Act, 1908”; and shall furnish, on application, to every shareholder and policyholder of the company a copy of such book, on payment of a sum not exceeding one shilling for every hundred words required to be copied for that purpose.
+1873 No 18 s 29
+
+<details><summary>Amendment history</summary>
+
+- References to the Companies Act 1933 were substituted, as from 1 April 1934, for a reference to the Companies Act 1908 by section 384(1) Companies Act 1933 (1933 No 29). Those references were in turn substituted, as from 1 January 1957, by a reference to the Companies Act 1955 by section 474(1) Companies Act 1955 (1955 No 63).
+- Section 24 was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words “or the Companies Act 1993, as the case may be”, and the words “or the Companies Act 1993”.
+
+</details>
 
 <a id="DLM169776"></a>
 
-#### 25 Deed of settlement to be printed.
+#### 25 Deed of settlement to be printed
 
-**Ibid, sec. 30**
+Every company not registered as aforesaid shall cause a sufficient number of copies of its deed of settlement, or other the Act, charter, or instrument constituting and regulating the mode of business of such company, to be printed; and shall furnish, on application, to every shareholder and policyholder of the company a copy of such deed of settlement, Act, charter, or instrument, on payment of a sum not exceeding 25 cents.
 
-Every company not registered as aforesaid shall cause a sufficient number of copies of its deed of settlement, or other the Act, charter, or instrument constituting and regulating the mode of business of such company, to be printed; and shall furnish, on application, to every shareholder and policyholder of the company a copy of such deed of settlement, Act, charter, or instrument, on payment of a sum not exceeding two shillings and sixpence.
+1873 No 18 s 30
+
+<details><summary>Amendment history</summary>
+
+- The expression “25 cents” was substituted, as from 10 July 1967, for the expression “two shillings and sixpence” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+
+</details>
 
 <a id="DLM169778"></a>
 
-#### 26 Documents may be inspected.
+#### 26 Documents may be inspected
 
-**Ibid, sec. 31**
+Any printed or other documents required by this Part of this Act to be deposited with the chief executive of the Ministry of Economic Development, and any statements deposited with the chief executive of the Ministry of Economic Development under section [79](#DLM170708) of this Act, may, on payment of such fees as the Minister directs, be inspected by any person, who may also on payment of such fees as are directed, obtain copies thereof.
 
-Any printed or other documents required by this Part of this Act to be kept by the Minister may, on payment of such fees as the Minister directs, be inspected by any person, who may also, on payment of such fees as are directed, obtain copies thereof.
+1873 No 18 s 31
+
+<details><summary>Amendment history</summary>
+
+- The words “Secretary of Justice” were substituted in 3 places for the word “Minister”, as from 20 October 1972, by section 2(1) of the Life Insurance Amendment Act 1972 (1972 No 78).
+- Section 26 was substituted, as from 6 December 1983, by section [10](../1983/50-life-insurance-amendment-act-1983.md#DLM73392) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 26 was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
+- Section 26 was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+
+</details>
 
 <a id="DLM169783"></a>
 
-#### 27 Documents to be received in evidence.
+#### 27 Documents to be received in evidence
 
-**Ibid, sec. 32**
+Every statement, and any report of an auditor accompanying such statement and every abstract, or other document deposited with the Secretary of Commerce shall be receivable in evidence, and every document purporting to be certified by the Secretary of Commerce to be such deposited document, and every document purporting to be similarly certified to be a copy of such deposited document, shall, if produced out of the custody of the Secretary of Commerce, be deemed to be such deposited document as aforesaid or a copy thereof, and shall be received in evidence as if it were the original document, unless some variation between it and the original document is proved.
 
-Every statement, abstract, or other document deposited with the Minister shall be receivable in evidence, and every document purporting to be certified by the Minister to be such deposited document, and every document purporting to be similarly certified to be a copy of such deposited document, shall, if produced out of the custody of the Minister, be deemed to be such deposited document as aforesaid or a copy thereof, and shall be received in evidence as if it were the original document, unless some variation between it and the original document is proved.
+1873 No 18 s 32
+
+<details><summary>Amendment history</summary>
+
+- Section 27 was amended, as from 20 October 1972, by section 2(1) Life Insurance Amendment Act 1972 (1972 No 78) by substituting the words “Secretary for Justice” for the word “Minister”.
+- Section 27 was amended, as from 6 December 1983, by section [10](../1983/50-life-insurance-amendment-act-1983.md#DLM73392) Life Insurance Amendment Act 1983 (1983 No 50) by inserting the words “and any report of an auditor accompanying such statement and every”.
+- Section 27 was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
+- Section 27 was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+
+</details>
 
 <a id="DLM169788"></a>
 
-#### 28 Non-compliance with this Partof Act.
+#### 28 Non-compliance with this Part of Act
 
-**Ibid, sec. 33**
+(1) Every company which makes default in complying with any of the requirements of this Part of this Act, where no other penalties are expressly provided, is liable to a fine not exceeding $100 for every day during which the default continues; and in the case of a foreign company that has a general agent the general agent shall be liable to such fine as well as the company.
 
-(1.) Every company which makes default in complying with any of the requirements of this Part of this Act, where no other penalties are expressly provided, is liable to a fine not exceeding fifty pounds for every day during which the default continues; and in the case of a foreign company the general agent shall be liable to such fine as well as the company.
+(2) *\[Repealed\]*
 
-(2.) If default continues for a period of three months after notice of default by the Minister, which notice shall be published in one or more newspapers as the Minister directs, and after such publication, the Court may order the winding-up of such company in accordance with “The Companies Act, 1908,” on the application of one or more policyholders or shareholders.
+1873 No 18 s 33
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 15 April 2004, by section [3](../2004/29-life-insurance-amendment-act-2004.md#DLM244524) Life Insurance Amendment Act 2004 (2004 No 29) by inserting the words “that has a general agent” after the words “foreign company”.
+- Subsection (1) was amended, as from 10 July 1967, pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27) by substituting the expression “$100” for the expression “fifty pounds”.
+- In subsection (2) the Companies Act 1955 was substituted for the repealed Companies Act 1908.
+- Subsection (2) was repealed, as from 6 December 1983, by section [12](../1993/50-housing-assets-transfer-act-1993.md#DLM302577) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
 
 <a id="DLM169793"></a>
 
-#### 29 Falsifying statements, &c.
+#### 29 Falsifying statements, etc
 
-**1873, No. 18, sec. 34**
+If any statement, abstract, or other document required by this Part of this Act is false in any particular to the knowledge of any person who signs or deposits the same, such person shall be liable, on conviction thereof on indictment, to fine and imprisonment, or, on summary conviction thereof, to a fine not exceeding $100.
 
-If any statement, abstract, or other document required by this Part of this Act is false in any particular to the knowledge of any person who signs or deposits the same, such person shall be liable, on conviction thereof on indictment, to fine and imprisonment, or, on summary conviction thereof, to a fine not exceeding fifty pounds.
+1873 No 18 s 34
 
 <a id="DLM169794"></a>
 
-#### 30 Other circumstances under which company may be wound up by the Court.
+#### 30 Liquidation
 
-**Ibid, sec. 35**
+(1) A company may be put into liquidation by the Court in accordance with the Companies Act 1955, in the case of a company registered under that Act, or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), in the case of any other company.
 
-(1.) A company registered as aforesaid may be wound up by the Court in accordance with “The Companies Act, 1908,” on the application of one or more policyholders or shareholders, on its being proved to the satisfaction of the Court that the actual funds of the company are not of a net cash value equal to its liabilities, counting (as such) the net value of its policies according to the “combined experience” or “actuaries” rate of mortality, with interest at four per centum per annum; but the Court shall not give a hearing to the petition until security for costs, for such amount as the Judge thinks reasonable, is given, and until a *prima facie* case is established to the satisfaction of the Judge.
+(2) No company which is liable under any policy shall be put into liquidation by—
 
-(2.) In the case of a proprietary company having an uncalled capital of an amount sufficient, with the future premiums receivable by the company, to make up the actual invested assets equal to the amount of the estimated liabilities, the Court shall suspend further proceedings on the petition for a reasonable time (in the discretion of the Court) to enable the uncalled capital or a sufficient part thereof to be called up; and if, at the end of the original or any extended time for which the proceedings have been suspended, such amount has not been realised by means of calls as with the already invested assets is equal to the liabilities, an order shall be made on the petition as if the company had been proved insolvent.
+- (a) Special resolution of those members or shareholders entitled to vote and voting on the question; or
+- (b) The board of the company on the occurrence of an event specified in the—
+  - (i) Memorandum of association, or articles of association, in the case of a company incorporated under the Companies Act 1955; or
+  - (ii) Constitution or equivalent document, in the case of any other company.
+
+<details><summary>Amendment history</summary>
+
+- Section 30 was substituted, as from 6 December 1983, by section [13](../1983/50-life-insurance-amendment-act-1983.md#DLM73395) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 30 was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+
+</details>
+
+<a id="DLM169797"></a>
+
+#### 30AA Transitional provisions applying to winding up of companies
+
+(1) Nothing in section [30](#DLM169794) of this Act shall apply to or affect the winding up of a company commenced before the commencement of the [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) or anything done by or in relation to a company under Part 6 of the Companies Act 1955 before the commencement of that Act, and section [30](#DLM169794) of this Act and Part 6 of the Companies Act 1955, as in force before the commencement of that Act, shall continue in force in relation thereto as if that Act had not been passed.
+
+(2) In the liquidation of a company under Part 6 of the Companies Act 1955, nothing in any of sections 266 to 273 of that Act, and in the liquidation of a company under Part [16](../1993/105-companies-act-1993.md#DLM321666) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), nothing in any of sections [292 to 299](../1993/105-companies-act-1993.md#DLM321975) of that Act, as the case may be, shall apply in relation to any transaction entered into by a company, or any matter that arose, before the commencement of the [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md), but sections 309, 310, 311, 311A, 311B, and 311C of the Companies Act 1955, as in force before the commencement of that Act, shall continue to apply in respect of that transaction or matter as if that Act had not been passed.
+
+(3) For the purposes of this section, **company** has the same meaning as in section [2](#DLM169550) of this Act, except that it does not include companies registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+
+<details><summary>Amendment history</summary>
+
+- Section 30AA was inserted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+
+</details>
+
+<a id="DLM170000"></a>
+
+#### 30A Liquidator to value policies in liquidation
+
+(1) In the liquidation of a company the liquidator shall determine the amount of the liability of the company to each policyholder under each policy of insurance issued, granted, or entered into in New Zealand by the company in such manner and upon such basis as the liquidator decides.
+
+(2) Notice in writing of the amount of such liability under each policy of insurance determined under subsection [(1)](#DLM170000) of this section shall be given by the liquidator to each policyholder by:
+
+- (a) Giving it personally to that person; or
+- (b) Sending it to that person by post addressed to that person either by name or office at that person's last known place of abode or business, or at any address given by that person.
+
+(3) Notice given under subsection [(2)](#DLM170000) of this section if by post, shall be deemed, in the absence of proof to the contrary, to be effected at the time when the notice would have been delivered in the ordinary course of post.
+
+(4) The amount of the liability of the company as determined by the liquidator under subsection [(1)](#DLM170000) of this section, shall be binding upon each policyholder to whom notice is given under subsection [(2)](#DLM170000) of this section, unless, within 2 months after the date such notice was given, that person appeals to the High Court against the liquidator's determination.
+
+(5) On an appeal to the High Court against the liquidator's determination, the High Court may confirm, reverse, or modify the determination appealed against and may make such other order as it thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Sections 30A and 30B were inserted, as from 6 December 1983, by section [13](../1993/50-housing-assets-transfer-act-1993.md#DLM302578) Life Insurance Amendment Act 1983 (1983 No 50).
+- Subsection (1) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the word “liquidation” for the words “winding up”.
+
+</details>
+
+<a id="DLM170003"></a>
+
+#### 30B Liquidator to make distribution to policyholders
+
+(1) The liquidator shall, in accordance with this section, distribute to each policyholder entitled thereto—
+
+- (a) The sum paid to the liquidator by Public Trust under section [8A(1)(a)](#DLM169716) of this Act; or
+- (b) The sum representing the proceeds of conversion into cash of any securities transferred by Public Trust to the liquidator together with any money so transferred or the proceeds arising from any transfer to a nominee of the liquidator (as the case may be).
+
+(2) The amount of such sum to which each policyholder is entitled on a distribution under this section shall be—
+
+- (a) An amount equal to the proportion that the liability of the company in respect of that policyholder determined under section [30A](#DLM170000) of this Act bears to the liability of the company to all policyholders so determined; or
+- (b) An amount equal to the value of the policy—
+
+whichever is the lesser.
+
+(3) Distributions under this section shall be made as soon as possible after—
+
+- (a) Payment to the liquidator by Public Trust under section [8A(1)(a)](#DLM169716) of this Act; or
+- (b) The conversion into cash of any of the securities referred to in subsection [(1)(b)](#DLM170003) of this section; or
+- (c) The receipt of the proceeds arising from any transfer to a nominee of the liquidator; or
+- (d) The determination of any appeal under section [30A](#DLM170000) of this Act, or if there is more than one such appeal, the determination of all such appeals,—
+
+whichever is later in time.
+
+(4) Every policyholder shall be entitled to prove in the liquidation of a company for any amount which remains owing by the company to that policyholder under a contract of insurance following a distribution under this section.
+
+<details><summary>Amendment history</summary>
+
+- Sections 30A and 30B were inserted, as from 6 December 1983, by section [13](../1983/50-life-insurance-amendment-act-1983.md#DLM73395) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 30B was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
 
 <a id="DLM170006"></a>
 
-#### 31 Power of Court to reduce contracts.
+#### 31 Power of Court to reduce contracts
 
-**Ibid, sec. 36**
+The Court, in the case of a company registered as aforesaid which has been proved to be insolvent as aforesaid, may, if it thinks fit, reduce the amount of the contracts of the company upon such terms and subject to such conditions as the Court thinks just, in place of putting the company into liquidation.
 
-The Court, in the case of a company registered as aforesaid which has been proved to be insolvent as aforesaid, may, if it thinks fit, reduce the amount of the contracts of the company upon such terms and subject to such conditions as the Court thinks just, in place of making a winding-up order.
+1873 No 18 s 36
 
-<a id="DLM3524512"></a>
+<details><summary>Amendment history</summary>
 
-#### 32 Notices to policyholders.
+- Section 31 was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “putting the company into liquidation” for the words “making a winding-up order”.
 
-**Ibid, sec. 37**
+</details>
+
+<a id="DLM170008"></a>
+
+#### 32 Notices to policyholders
 
 Any notice which is required by this Part of this Act to be sent to any policyholder may be addressed and sent to the person to whom notices respecting such policy are usually sent; and any notice so addressed and sent shall be deemed and taken to be notice to the holder of such policy.
 
-<a id="DLM3524513"></a>
+1873 No 18 s 37
 
-#### 33 Statements, &c., to be laid before Parliament.
+<a id="DLM170009"></a>
 
-**Ibid, sec. 38**
+#### 33 Statements, etc, to be laid before Parliament
 
 The Minister shall lay annually before Parliament the statements and abstracts of reports deposited with him under this Part of this Act during the preceding year, although the Minister may be of opinion that they are not such statements or abstracts as are required to be prepared by this Act.
 
-### General Agents of Foreign Companies.
+1873 No 18 s 38
 
-<a id="DLM3524514"></a>
+<a id="DLM170010"></a>
 
-#### 34 General agent to be appointed.
+#### 34 General agent to be appointed
 
-**Ibid, sec. 40**
+(1) Every foreign company shall, before doing business in New Zealand, appoint in writing a person resident therein as general agent, on whom all lawful processes against the company may be served with like effect as if the company existed in New Zealand; and the said writing or power of attorney shall stipulate and agree, on the part of the company making the same, that any lawful process against the company which is served on the said general agent shall be of the same legal force and validity as if served on the company.
 
-(1.) Every foreign company shall, before doing business in New Zealand, appoint in writing a person resident therein as general agent, on whom all lawful processes against the company may be served with like effect as if the company existed in New Zealand; and the said writing or power of attorney shall stipulate and agree, on the part of the company making the same, that any lawful process against the company which is served on the said general agent shall be of the same legal force and validity as if served on the company.
+(2) A copy of the writing, duly certified and authenticated, shall be filed with the chief executive of the Ministry of Economic Development, and copies certified by him shall be sufficient evidence.
 
-(2.) A copy of the writing, duly certified and authenticated, shall be filed in the office of the Minister, and copies certified by him shall be sufficient evidence.
+(3) The said agency shall be continued while any liability remains outstanding against the company in New Zealand, and the power shall not be revoked until the same power is given to another and a like copy filed as aforesaid.
 
-(3.) The said agency shall be continued while any liability remains outstanding against the company in New Zealand, and the power shall not be revoked until the same power is given to another and a like copy filed as aforesaid.
+(4) Service of any process, notice, or otherwise on the said agent shall be deemed sufficient service on the principal.
 
-(4.) Service of any process, notice, or otherwise on the said agent shall be deemed sufficient service on the principal.
+(5) This section is subject to section [34A](#DLM170016).
 
-<a id="DLM3524515"></a>
+1873 No 18 s 40
 
-#### 35 Policy to contain certain statements.
+<details><summary>Amendment history</summary>
 
-**1873, No. 18, sec. 41**
+- The heading “General Agents of Foreign Companies” preceding section 34 was omitted, as from 30 January 1922, by section 2(1)(a) Life Insurance Amendment Act 1921-22 (1922 No 41).
+- Subsection (2) was amended, as from 20 October 1972, by section 2(1) Life Insurance Amendment Act 1972 (1972 No 78) by substituting the words “with the Secretary for Justice” for the words “in the office of the Minister”.
+- Subsection (2) was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
+- Subsection (2) was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+- Subsection (5) was inserted, as from 15 April 2004, by section [4](../2004/29-life-insurance-amendment-act-2004.md#DLM244525) Life Insurance Amendment Act 2004 (2004 No 29).
+
+</details>
+
+<a id="DLM170016"></a>
+
+#### 34A Persons authorised to accept service on behalf of overseas companies
+
+(1) Section [34](#DLM170010) does not apply if the foreign company is an over-seas company that is registered, or deemed to be registered, under Part [18](../1993/105-companies-act-1993.md#DLM322860) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+
+(2) However, in that case, that foreign company must immediately appoint, or ensure that it has appointed, in writing a person resident in New Zealand as general agent, on whom all lawful processes against the company may be served with like effect as if the company existed in New Zealand, if there is any liability remaining outstanding against the company in New Zealand and either or both of the following apply:
+
+- (a) the company fails to comply with section [339(1)(d)](../1993/105-companies-act-1993.md#DLM322872) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (b) the company is removed from the overseas register under section [341](../1993/105-companies-act-1993.md#DLM322877) of that Act.
+
+(3) For the purposes of subsection [(2)](#DLM170016),—
+
+- (a) the writing or power of attorney must stipulate and agree, on the part of the overseas company making the writing or power of attorney, that any lawful process against the company which is served on the general agent is of the same legal force and validity as if served on the company; and
+- (b) section [34(2) to (4)](#DLM170010) applies to the agency; and
+- (c) the agency may be discontinued,—
+  - (i) in the case of a failure to comply with section [339(1)(d)](../1993/105-companies-act-1993.md#DLM322872) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), after the overseas company remedies the failure to comply (to the extent that it can be remedied); or
+  - (ii) in the case of the overseas company being removed from the overseas register under section [341](../1993/105-companies-act-1993.md#DLM322877) of that Act, if the overseas company is reregistered under Part [18](../1993/105-companies-act-1993.md#DLM322860) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+
+(4) Subsection [(3)(b)](#DLM170016) is subject to subsection [(3)(c)](#DLM170016).
+
+<details><summary>Amendment history</summary>
+
+- Section 34A was inserted, as from 15 April 2004, by section [5](../2004/29-life-insurance-amendment-act-2004.md#DLM244526) Life Insurance Amendment Act 2004 (2004 No 29).
+
+</details>
+
+<a id="DLM170018"></a>
+
+#### 35 Policy to contain certain statements
 
 In every policy or other contract issued by any foreign company to persons resident in New Zealand, it shall be expressly stated that the company will abide by the decision of the Court.
 
-<a id="DLM3524516"></a>
+1873 No 18 s 41
 
-#### 36 Penalty for non-compliance.
+<a id="DLM170019"></a>
 
-**Ibid, sec. 42**
+#### 36 Penalty for non-compliance
 
-No person shall act either as general or other agent of a foreign company until he has complied with all the requirements of this Act; and every person who so acts without such compliance, or who knowingly procures payments or any obligation for the payment of any premium for insurance or endowment, or for sale of an annuity, by fraudulent representations is liable to a fine not exceeding two hundred and fifty pounds for each offence.
+No person shall act either as general or other agent of a foreign company until that company has complied with all the requirements of this Act; and every person who so acts without such compliance, or who knowingly procures payments or any obligation for the payment of any premium for insurance or endowment, or for sale of an annuity, by fraudulent representations is liable to a fine not exceeding $500 for each offence.
+
+1873 No 18 s 42
+
+<details><summary>Amendment history</summary>
+
+- Section 36 was amended, as from 10 July 1967, by section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27) by substituting the expression “$500” for the words “two hundred and fifty pounds”.
+- Section 36 was amended, as from 6 December 1983, by section [15](../1983/50-life-insurance-amendment-act-1983.md#DLM73397) Life Insurance Amendment Act 1983 (1983 No 50) by substituting the words “that company” for the word “he”.
+
+</details>
+
+<a id="DLM170022"></a>
+
+#### 36A Overseas business
+
+Sections [22A to 22I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) and [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) of the [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) apply to certain business in New Zealand and overseas.
+
+<details><summary>Amendment history</summary>
+
+- Section 36A was inserted, as from 22 November 2006, by section [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/66-insurance-companies-deposits-amendment-act-2006.md) Insurance Companies' Deposits Amendment Act 2006 (2006 No 66).
+
+</details>
 
 <a id="DLM170024"></a>
 
-#### 37 When contracts valid.
+#### 37 When contracts valid
 
-**Ibid, sec. 43**
+Every contract of insurance or for an endowment or annuity made by a foreign company without complying with the provisions of sections [34 to 36](#DLM170010) hereof shall be valid and binding on the company, but the agent making the contract shall be liable to the fine provided in section [36](#DLM170019) hereof; and any such company that fails to comply with section [34](#DLM170010) or section [34A](#DLM170016) must not, during the period of non-compliance, recover any premium or other payment on any contract of insurance or for endowment or an annuity with a person resident in New Zealand.
 
-Every contract of insurance or for an endowment or annuity made by a foreign company without complying with the provisions of sections thirty-four to thirty-six hereof shall be valid and binding on the company, but the agent making the contract shall be liable to the fine provided in section thirty-six hereof; and any such company which neglects to appoint and keep appointed a general agent, agreeably to the provisions of this Act, shall not recover any premium or other payment on any contract of insurance or for endowment or an annuity with a person resident in New Zealand.
+1873 No 18 s 43
 
-### Miscellaneous Provisions.
+<details><summary>Amendment history</summary>
+
+- Section 37 was amended, as from 15 April 2004, by section [6](../2004/29-life-insurance-amendment-act-2004.md#DLM244528) Life Insurance Amendment Act 2004 (2004 No 29) by substituting the words “that fails to comply with section 34 or section 34A must not, during the period of non-compliance,” for the words “which neglects to appoint and keep appointed a general agent, agreeably to the provisions of this Act, shall not”.
+
+</details>
 
 <a id="DLM170026"></a>
 
-#### 38 Companies may be prohibited from transacting business in certain cases.
+#### 38 Companies may be prohibited from transacting business in certain cases
 
-**Ibid, sec. 44**
+(1) Every company which makes default in complying with the provisions of sections [3 to 32](#DLM169574) hereof shall not only be liable to the penalties set forth in section [28](#DLM169788) hereof, but may also, if it appears to the Minister that such default has continued for a period of 3 months, be prohibited by the Minister from transacting business in New Zealand, either absolutely or for a time, as the Minister thinks fit.
 
-(1.) Every local company which makes default in complying with the provisions of sections three to thirty-two hereof, and every foreign company which makes default in complying with the provisions of sections fifteen to thirty-two hereof, shall not only be liable to the penalties set forth in section twenty-eight hereof, but may also, if it appears to the Minister that such default has continued for a period of three months, be prohibited by the Minister from transacting business in New Zealand, either absolutely or for a time, as the Minister thinks fit.
+(2) Such absolute or temporary prohibition shall be published in one or more newspapers, as the Minister directs; and if any such company, or any person as agent for any such company, or otherwise for or on behalf of any such company, after such absolute prohibition, or during any such temporary prohibition, and where there has been no publication of such temporary prohibition, with knowledge of the prohibition (as the case may be) receives any applications for any life insurance, or accepts any premium for any life insurance or endowment, or any money for the sale of an annuity, or otherwise carries on the business of life insurance in New Zealand, such company and person shall respectively be liable to a fine of $500 for each and every act done in breach of this provision.
 
-(2.) Such absolute or temporary prohibition shall be published in one or more newspapers, as the Minister directs; and if any such company, or any person as agent for any such company, or otherwise for or on behalf of any such company, after such absolute prohibition, or during any such temporary prohibition, receives any applications for any life insurance, or accepts any premium for any life insurance or endowment, or any money for the sale of an annuity, or otherwise carries on the business of life insurance in New Zealand, such company and person shall respectively be liable to a fine of two hundred and fifty pounds for each and every act done in breach of this provision.
+(3) Notwithstanding subsection [(2)](#DLM170026) of this section, notice of a temporary prohibition under this section shall not be published if the period during which the company is prohibited from transacting business does not exceed 3 months and the Minister considers publication to be unwarranted.
+
+(4) For the purposes of this section, a company shall not be regarded as transacting business in New Zealand by reason only that it receives premiums or other money or does any other acts in respect of policies that have already been issued.
+
+1873 No 18 s 44
+
+<details><summary>Amendment history</summary>
+
+- The subheading originally preceding this section—“Miscellaneous Provisions”—was omitted, as from 30 January 1922, by section 2(1)(a) Life Insurance Amendment Act 1921-22 (1921-22 No 41).
+- Subsection (1) was amended, as from 30 January 1922, by section 2(1)(a) Life Insurance Amendment Act 1921-22 (1921-22 No 41) by omitting the words “local” and “and every foreign company which makes default in complying with the provisions of sections fifteen to thirty-two hereof”.
+- Subsection (2) was amended, as from 6 December 1983, by section [16(1)](../1983/50-life-insurance-amendment-act-1983.md#DLM73398) Life Insurance Amendment Act 1983 (1983 No 50) by inserting the words “and where there has been no publication of such temporary prohibition, with knowledge of the prohibition (as the case may be)”.
+- Subsections (3) and (4) were inserted, as from 6 December 1983, by section [16(2)](../1983/50-life-insurance-amendment-act-1983.md#DLM73398) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
 
 <a id="DLM170031"></a>
 
-#### 39 Fines, how to be recovered.
+#### 39 Fines, how to be recovered
 
-**1873, No. 18, sec. 45**
+Every fine imposed by this Part of this Act shall, unless otherwise provided, be recovered only in a summary way, in the manner prescribed by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
-Every fine imposed by this Part of this Act shall, unless otherwise provided, be recovered only in a summary way, in the manner prescribed by “The Justices of the Peace Act, 1908.”
+1873 No 18 s 45
+
+<details><summary>Amendment history</summary>
+
+- A reference to the Justices of the Peace Act 1927 was substituted, as from 1 January 1928, by section 390 Justices of the Peace Act 1927 (1927 No 37). In turn that reference was substituted, as from 1 April 1958, by a reference to the Summary Proceedings Act 1957 by section [214(1)](../1957/87-summary-proceedings-act-1957.md#DLM314306) Summary Proceedings Act 1957 (1957 No 87).
+
+</details>
 
 <a id="DLM170033"></a>
 
-#### 40 Exception.
+#### 40 Exception
 
-**Ibid, sec. 51**
+<details><summary>Amendment history</summary>
 
-Nothing in this Part of this Act shall be construed to affect “The Government Life Insurance Act, 1908,” or the Commissioner or any other person acting under the authorities vested in him by that Act.
+- The Government Life Insurance Act 1953 was substituted, as from 1 January 1954, for the repealed Government Life Insurance Act 1908.
+- Section 40 was repealed, as from 1 October 1983, by section 33(1) Government Life Insurance Corporation Act 1983 (1983 No 15).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM170036"></a>
+
+## Part 1A Judicial management of companies
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
+
+<a id="DLM170038"></a>
+
+#### 40A Court may appoint judicial manager
+
+(1) The Court may on an application made under this section make an order appointing a judicial manager of a company.
+
+(2) An order under subsection [(1)](#DLM170038) of this section may be made where it appears that there is a likelihood that the company is, or will be unable to meet any of its liabilities to policyholders.
+
+(3) In determining whether there is a likelihood that the company is, or will be unable to meet any such liability, the Court may have regard to—
+
+- (a) Any statement, or the report of any auditor accompanying such statement or abstract deposited with the chief executive of the Ministry of Economic Development under section [21](#DLM169761) of this Act:
+- (b) Any report made by the Government Actuary under section [22](#DLM169766) of this Act:
+- (c) Any report made by an inspector appointed under section 422 of the Companies Act 1955:
+- (d) Any other evidence.
+
+(4) An application under this section may be made by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Subsection (3)(a) was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
+- Subsection (3)(a) was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+
+</details>
+
+<a id="DLM170042"></a>
+
+#### 40B Moratorium
+
+(1) This section applies to—
+
+- (a) A company in respect of which an application has been made to the Court under section [40A](#DLM170038) of this Act for the appointment of a judicial manager:
+- (b) A company in respect of which a judicial manager has been appointed under section [40A](#DLM170038) of this Act.
+
+(2) After an application has been made to the Court under section [40A](#DLM170038) of this Act for the appointment of a judicial manager and until that application has been dismissed, or, in the case of a company in respect of which a judicial manager has been appointed under section [40A](#DLM170038) of this Act, until the company ceases to be subject to judicial management under this Act (as the case may be) no person shall, without the leave of the Court,—
+
+- (a) Commence or continue any action or other proceedings against any company to which this section applies:
+- (b) Issue any execution, attach any debt, or otherwise enforce or seek to enforce any judgment or order obtained in respect of any company to which this section applies:
+- (c) Petition for the winding up of any company to which this section applies:
+- (d) Foreclose, enter into possession, sell, appoint a receiver, or take or continue any power or rights whatsoever under or in pursuance of any mortgage, charge, debenture, instrument, or other security over the property of any company to which this section applies:
+- (e) Determine or forfeit any tenancy, distrain for rent, re-take, or re-enter any premises or take or continue any power or rights whatsoever under or in pursuance of any lease, tenancy, or agreement to let or lease, against any company to which this section applies.
+
+(3) Notwithstanding the provisions of subsection [(2)](#DLM170042) of this section, an action or any proceedings may be brought against any company to which this section applies for the purpose of determining whether any right or liability exists if the leave of the judicial manager of that company or of the Court has first been obtained.
+
+(4) Notwithstanding the provisions of subsection [(2)](#DLM170042) of this section, the judicial manager of any company to which this Act applies may waive the application of subsection [(2)](#DLM170042) of this section (except paragraph [(c)](#DLM170042) of that subsection) to both any secured creditor of that company and his security.
+
+(5) Subject to the provisions of this Act, nothing in subsection [(2)](#DLM170042) of this section shall affect the existence of any security over the property of any company to which this section applies or its priority in relation to other debts.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
+
+<a id="DLM170044"></a>
+
+#### 40C Prohibition against removal of assets
+
+(1) After an application has been made to the Court for the appointment of a judicial manager under section [40A](#DLM170038) of this Act, no person shall transfer or remove from New Zealand any property or assets of the company in respect of which that application is made otherwise than in the ordinary course of carrying on the business of the company.
+
+(2) Any person who, after an application has been made to the Court for the appointment of a judicial manager under section [40A](#DLM170038) of this Act, transfers or removes from New Zealand any property or assets of the company in respect of which that application is made otherwise than in the ordinary course of carrying on the business of the company, commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+(3) Nothing in subsection [(2)](#DLM170044) of this section shall prevent the issue of an injunction or the making of any order to prevent such property or assets being removed from New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
+
+<a id="DLM170046"></a>
+
+#### 40D Management of company to vest in judicial manager
+
+(1) Subject to this Part of this Act, where an order has been made under section [40A](#DLM170038) of this Act appointing a judicial manager in respect of the company named in the order, the management of the company shall, on and after the date specified in the order, vest in the judicial manager.
+
+(2) While any company to which this Part of this Act applies remains under the management of a judicial manager appointed under section [40A](#DLM170038) of this Act, it shall not be lawful or competent for any director, manager, or other person to be engaged in the management or conduct of the business of that company, or to act as an officer of or as the agent or servant of the company, except with the permission of the judicial manager and so far as that permission extends.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
+
+<a id="DLM170048"></a>
+
+#### 40E Revocation of order appointing judicial manager
+
+(1) The Court may, on the application of the Minister, or the judicial manager or a director of the company in respect of which a judicial manager has been appointed, or any other person interested, revoke an order appointing a judicial manager and the appointment of the judicial manager shall thereupon terminate.
+
+(2) Where the Court revokes an order appointing a judicial manager under subsection [(1)](#DLM170048) of this section, the Court shall make an order appointing any other person as a judicial manager and all the provisions of this Part of this Act shall apply with all necessary modifications as if the judicial manager so appointed had been appointed under section [40A](#DLM170038) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
+
+<a id="DLM170050"></a>
+
+#### 40F Functions of judicial manager
+
+The functions of a judicial manager, which shall be exercised in relation to the company in respect of which that judicial manager has been appointed, shall be—
+
+- (a) To carry on the business of the company, in order to preserve and keep intact so far as practicable, the property and assets of the company:
+- (b) To make a report to the Court as to the state of the business and affairs of the company and to recommend therein as to—
+  - (i) The carrying on by the company of the business of the company:
+  - (ii) The transfer of the business of the company, or any part thereof to any other company pursuant to a scheme of transfer accompanying the report:
+  - (iii) The liquidation of the company:
+  - (iv) Any other course of action, matter, or thing in respect of the business of the company.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Paragraphs (b) to (d) were substituted, as from 17 December 1985, by section 2 Life Insurance Amendment Act 1985 (1985 No 184).
+- Paragraph (b)(iii) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the word “liquidation” for the words “winding up”.
+
+</details>
+
+<a id="DLM170054"></a>
+
+#### 40G Powers of judicial manager
+
+(1) Subject to subsection [(2)](#DLM170054) of this section, a judicial manager shall have, and may exercise in relation to the company in respect of which he is appointed, all such powers, rights and authorities as may be necessary to carry out his functions under this Act.
+
+(2) A judicial manager shall not, without the approval of the Court given in respect of any policy or class of policies, issue or grant policies of insurance.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
+
+<a id="DLM170056"></a>
+
+#### 40H Report of judicial manager to be filed
+
+(1) The report of a judicial manager under section [40F](#DLM170050) of this Act shall be filed with the Court within 12 months after the appointment of the judicial manager, or within such longer period as the Court may allow, on application made to it by the judicial manager.
+
+(2) A copy of the report or a summary of it shall be sent to the Minister, the chief executive of the Ministry of Economic Development, the Government Actuary, every policyholder of and shareholder in the company, and to every creditor and director of the company and to such other persons as the judicial manager considers it appropriate or desirable should receive such copy or summary.
+
+(3) Every person to whom a copy of the report or a summary of it is sent shall be entitled to make submissions in writing on the matters contained in the report to the judicial manager within such period not exceeding 3 months as may be specified.
+
+(4) The judicial manager shall forthwith make a supplementary report to the Court on any such submissions.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Subsection (2) was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
+- Subsection (2) was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+
+</details>
+
+<a id="DLM170060"></a>
+
+#### 40I Transfer of business pursuant to scheme of transfer
+
+(1) If the report of the judicial manager contains a recommendation that the business of the company, or any part thereof, be transferred, the report shall be accompanied by a scheme of transfer which shall set out the terms of the scheme including:
+
+- (a) The policies in respect of which liability is to be assumed by the company to which it is proposed to transfer the business or any part thereof, and the amount of such liability in respect of each policy:
+- (b) The assets and the net value thereof to be transferred in consideration for the assumption of such liability:
+- (c) The terms of any agreement under which it is proposed to transfer the business or any part thereof.
+
+(2) The scheme of transfer shall be accompanied by a report thereon by an independent actuary.
+
+(3) The Government Actuary may report to the Court on any scheme of transfer, and shall do so if the Court directs.
+
+(4) The judicial manager may, at any time after the expiration of the time for the making of submissions under section [40H(3)](#DLM170056) of this Act, apply to the Court for an order approving the scheme of transfer.
+
+(5) Notice of the application shall be given to the persons entitled to receive copies or summaries of the report of the judicial manager under section [40H](#DLM170056) of this Act and may be given to such other persons as the judicial manager considers it desirable should receive it.
+
+(6) The following persons shall be entitled to appear and be represented at the hearing of an application under this section:
+
+- (a) Every person to whom notice of the application has been sent:
+- (b) A company to which it is proposed to transfer the business or any part thereof of any company pursuant to the scheme of transfer:
+- (c) Any policyholder, shareholder, or creditor (as the case may be) appointed to represent the policyholders, shareholders, or creditors of the company (as the case may be) or any class thereof:
+- (d) With the leave of the Court, any other person who appears to the Court to have a sufficient interest in the application.
+
+(7) On an application under this section for approval of a scheme of transfer, the Court may by order approve the scheme of transfer and, subject to the agreement of the judicial manager and the company to which it is proposed to transfer the business or part thereof, may approve any modification to the scheme of transfer.
+
+(8) An order approving a scheme of transfer shall be binding upon all persons and for all purposes notwithstanding anything contained in the—
+
+- (a) Memorandum or articles of association of any company registered under the Companies Act 1955; or
+- (b) Constitution of, or any other document constituting, any other company.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Subsection (8) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16)
+
+</details>
+
+<a id="DLM170063"></a>
+
+#### 40J Scheme of transfer may provide for reduction of policies
+
+Subject to this Part of this Act, a scheme of transfer may make provision for the reduction of policies of insurance proposed to be transferred pursuant to the scheme.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
+
+<a id="DLM170065"></a>
+
+#### 40K Public Trust to transfer securities on approval of scheme
+
+(1) Where the value of the Life Insurance Fund of the company whose business, or part thereof, is to be transferred pursuant to a scheme of transfer, is less than the aggregate amount of the liabilities under policies of insurance to be transferred pursuant to the scheme, the scheme of transfer may provide that Public Trust shall transfer to the company to which the policies are to be transferred, securities deposited by the company with and held by Public Trust equal in value to the amount by which the aggregate amount of the liabilities under the policies to be transferred pursuant to the scheme exceeds the value of the Life Insurance Fund (excluding the value of securities deposited by the company under this Act) or if the amount of that excess is greater than the value of the securities deposited by the company with and held by Public Trust, then those securities.
+
+(2) The transfer of securities by Public Trust under this section shall discharge Public Trust from the trusts respecting the securities transferred.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- The heading to section 40K was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 40K was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
+
+<a id="DLM170069"></a>
+
+#### 40L Judicial manager may apply to have company put into liquidation
+
+(1) The judicial manager may, with the leave of the Court, apply to have the company in respect of which the judicial manager has been appointed, put into liquidation under the Companies Act 1955, in the case of a company registered under that Act, or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), in the case of any other company, where—
+
+- (a) The report of the judicial manager under section [40F](#DLM170050) of this Act contains a recommendation that the company be put into liquidation; or
+- (b) A scheme of transfer is not approved by the Court under section [40I](#DLM170060) of this Act; or
+- (c) A recommendation made by the judicial manager is not approved by the Court under section [40M](#DLM170072) of this Act.
+
+(2) The provisions of section [30AA](#DLM169797) of this Act shall apply with such modifications as may be necessary in relation to the liquidation of any such company.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40L was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) 1994 (1994 No 16).
+
+</details>
+
+<a id="DLM170072"></a>
+
+#### 40M Provisions applying to recommendation by judicial manager that business of company be continued
+
+(1) Where the report of a judicial manager under section [40F](#DLM170050) of this Act contains a recommendation:
+
+- (a) That the business, or any part thereof, of the company in respect of which that judicial manager has been appointed continue to be carried on in a form different to the form in which that business, or part thereof, was being carried on when the judicial manager was appointed; or
+- (b) As to any other course of action, matter, or thing in respect of the business or any part thereof of the company (not being a recommendation either that the business of the company be transferred pursuant to a scheme of transfer, or that the company be wound up),—
+
+the judicial manager may, at any time after the expiration of the time for the making of submissions under section [40H(3)](#DLM170056) of this Act, apply to the Court for an order approving the recommendation.
+
+(2) On an application under this section for an order approving the recommendation the Court may by order approve the recommendation on such terms and conditions as it thinks fit.
+
+(3) An order approving a recommendation shall be binding on all persons and for all purposes notwithstanding anything contained in the memorandum or articles of the company or in any other document constituting the company.
+
+(4) Subsections [(3)](#DLM170060), [(5)](#DLM170060), and [(6)](#DLM170060) (except paragraph [(b)](#DLM170060) of subsection (6)) of section 40I of this Act shall apply to an application by a judicial manager under this section as if it were an application by a judicial manager for an order approving a scheme of transfer.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
+
+<a id="DLM170074"></a>
+
+#### 40N Judicial manager may apply to Court for directions
+
+(1) A judicial manager may apply to the Court for directions concerning the business or property of any company, or the management or administration of any such business or property, or the exercise of any functions or powers under this Act.
+
+(2) Every such application shall be served upon, and the hearing may be attended by, all persons interested in the application or such of them as the Court thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
+
+<a id="DLM170076"></a>
+
+#### 40O Indemnity
+
+A judicial manager shall not be under any criminal or civil liability as a result of any act or omission in pursuance or intended pursuance of any of his functions or powers under this Act whether on the ground of mistake of law or fact, or any other ground, unless the act was done or omitted in bad faith.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
+
+<a id="DLM170078"></a>
+
+#### 40P Expenses of judicial management
+
+All costs, charges, and expenses properly incurred by a judicial manager in the exercise of his functions and powers under this Act (including such remuneration as may be approved by the Court) shall be payable out of the property of the company in respect of which the judicial manager is appointed in priority to all other claims.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
+
+<a id="DLM170080"></a>
+
+#### 40Q Termination of judicial management
+
+(1) The Minister, or any creditor, shareholder, or director of a company in respect of which an order has been made appointing a judicial manager, or the judicial manager of the company, may apply to the Court for an order revoking the appointment of the judicial manager.
+
+(2) The Court may, on the application of any person specified in subsection [(1)](#DLM170080) of this section, revoke the order appointing a judicial manager, where the Court is satisfied that for any reason the order should not continue in force.
+
+(3) Where the Court revokes an order appointing a judicial manager, the appointment of the judicial manager shall thereupon terminate and the company in respect of which the appointment was made shall cease to be subject to judicial management under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+
+</details>
 
 <a id="DLM170082"></a>
 
-## Part II Life Insurance Policies.
+## Part 2 Life insurance policies
 
 <a id="DLM170083"></a>
 
-#### 41 Interpretation.
-
-**1884, No. 31, sec. 2 1899, No. 25, sec. 6**
+#### 41 Interpretation
 
 In this Part of this Act, if not inconsistent with the context,—
 
-“Assignment” means an assignment of a policy made in accordance with the provisions of this Part of this Act otherwise than by way of mortgage as herein defined, and includes a surrender to the company issuing it:
+**Assignment** means an assignment of a policy made in accordance with the provisions of this Part of this Act otherwise than by way of mortgage as herein defined, and includes a surrender to the company issuing it
 
-“Company” means any person or association, whether incorporated or otherwise, not being established under any Act relating to friendly societies, which issues or is liable under policies as herein defined; and includes companies now or hereafter established out of New Zealand as well as those now or hereafter established in New Zealand, and mutual associations as well as proprietary; and also includes the Government Insurance Commissioner under “The Government Life Insurance Act, 1908”:
+**Company** means any person or association, whether incorporated or otherwise, not being established under any Act relating to friendly societies, which issues or is liable under policies as herein defined; and includes companies now or hereafter established out of New Zealand as well as those now or hereafter established in New Zealand, and mutual associations as well as proprietary; and also includes the Tower Corporation under the [Tower Corporation Act 1990](../../private/1990/2-tower-corporation-act-1990.md#DLM114132) (P)
 
-“Mortgage” means an instrument made in accordance with the provisions of this Act, and given as security over a policy for the payment, either certainly or contingently, of a sum of money, with or without interest thereon, or for the performance of any condition or agreement:
+<details><summary>Amendment history</summary>
 
-“Policy” means any contract, so long as such contract remains in force, heretofore or hereafter lawfully entered into by a company, the terms of which are dependent upon the contingencies of human life:
+- Company: the reference to the Tower Corporation was substituted, as from 26 July 1990, for a reference to the Government Insurance Commissioner by section [31(5)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (1990 No 2(P)).
 
-“Policyholder,” “holder of a policy,” and “holder” mean respectively the person for the time being legally entitled to a policy:
+</details>
 
-“Secretary” means the principal officer for the time being in New Zealand of a company, or any other officer whom the company appoints to act as secretary within the meaning of this Act; and, in respect of all matters under “The Government Life Insurance Act, 1908,” means the Government Insurance Commissioner and any officer to whom the Commissioner delegates any of his powers, functions, or duties under this Act.
+**Mortgage** means an instrument made in accordance with the provisions of this Act, and given as security over a policy for the payment, either certainly or contingently, of a sum of money, with or without interest thereon, or for the performance of any condition or agreement
 
-### Assignments and Mortgages of Policies.
+**Policy** means any contract, so long as such contract remains in force, heretofore or hereafter lawfully entered into by a company, the terms of which are dependent upon the contingencies of human life
+
+**Policyholder**, **holder of a policy**, and **holder** mean respectively the person for the time being legally entitled to a policy
+
+**Secretary** means the principal officer for the time being in New Zealand of a company, or any other officer whom the company appoints to act as secretary within the meaning of this Act; and, in respect of all matters under the [Tower Corporation Act 1990](../../private/1990/2-tower-corporation-act-1990.md#DLM114132) (P), means the Tower Corporation and any officer to whom the Commissioner delegates any of his powers, functions, or duties under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Secretary: the reference to the Tower Corporation was substituted, as from 26 July 1990, for a reference to the Government Insurance Commissioner by section [31(5)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (1990 No 2(P)).
+
+</details>
+
+1884 No 31 s 2
+
+<details><summary>Amendment history</summary>
+
+- Company and secretary: references to the Government Life Insurance Act 1953 were substituted, as from 1 January 1954, for references to the Government Life Insurance Act 1908 by section 41(1) Government Life Insurance Act 1953 (1953 No 58). That reference was in turn substituted, as from 1 October 1983, by a reference to the Government Life Insurance Corporation Act 1983 by section 33(1) Government Life Insurance Corporation Act 1983 (1983 No 15). That reference was in turn substituted, as from 1 April 1987, by a reference to the Government Life Insurance Corporation Act 1987 (the name of which was altered to the “Tower Corporation Act 1987”, as from 1 October 1989, by 2(1) Tower Corporation Amendment Act 1989 (1989 No 60)) by section 34(1) Government Life Insurance Corporation Act 1987 (1987 No 70). That reference was in turn substituted, as from 20 August 1990, by section [31(1)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) Tower Corporation Act 1990 (1990 No 2(P)). *See* clause [2](../../../secondary-legislation/pco-drafted/1990/195-tower-corporation-act-commencement-order-1990.md#DLM139471) [Tower Corporation Act Commencement Order 1990](../../../secondary-legislation/pco-drafted/1990/195-tower-corporation-act-commencement-order-1990.md#DLM139466) (SR 1990/195).
+
+</details>
+
+<a id="DLM170301"></a>
+
+#### 41A Interest payable from 91st day after date of death
+
+(1) Where—
+
+- (a) Any money becomes payable by a company under a policy as a result of the death, on or after the 1st day of April 1986, of the person on whose life the policy was effected; and
+- (b) That money is not paid, within 90 days after the date of death, to the person entitled to that money,—
+
+the company shall, in addition to that money and at the same time as that money is paid to that person, pay to that person interest on that money in respect of the period beginning on the 91st day after the date of death and ending with the close of the day on which that money is paid to that person.
+
+(2) Notwithstanding anything in subsection [(1)](#DLM170301) of this section, where—
+
+- (a) Any money becomes payable by a company under a policy as a result of the death, on or after the 1st day of April 1986, of the person on whose life the policy was effected; and
+- (b) The whole or part of the money that so becomes payable—
+  - (i) Is related to the value of identifiable assets of a fund named in the policy; and
+  - (ii) Is required by the policy to be calculated as at a date later than the date of death,—
+
+nothing in that subsection shall require the company to pay interest on the money so related and so required to be calculated (in this section called the **assets related money**) but if, after the claim requirements have been satisfied, the assets related money is not paid, within 14 days after the earliest possible date on which it could have been paid, to the person entitled to the assets related money, the company shall, in addition to the assets related money and at the same time as the assets related money is paid to that person, pay to that person interest on the assets related money in respect of the period beginning on the 15th day after that earliest possible date and ending with the close of the day on which the assets related money is paid to that person.
+
+(3) The interest payable pursuant to subsection [(1)](#DLM170301) or subsection [(2)](#DLM170301) of this section shall be paid at the rate specified in the policy or at the rate from time to time prescribed for the purposes of section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), whichever is the greater.
+
+(4) The provisions of this section shall have effect notwithstanding any provision to the contrary in any agreement or in any contract of insurance.
+
+<details><summary>Amendment history</summary>
+
+- Section 41A was inserted, as from 1 April 1986, by section [3](../1985/117-insurance-law-reform-act-1985.md#DLM75984) Insurance Law Reform Act 1985 (1985 No 117).
+
+</details>
+
+### Assignments and mortgages of policies
 
 <a id="DLM170305"></a>
 
-#### 42 Company not affected by notice of trust.
-
-**1884, No. 31, sec. 3**
+#### 42 Company not affected by notice of trust
 
 No company shall be bound to receive, or be liable in any way to be affected by, express, implied, or constructive notice, however given, of any trust hereafter created affecting any policy.
 
+1884 No 31 s 3
+
 <a id="DLM170306"></a>
 
-#### 43 Registration of ordinary transfer of policy.
+#### 43 Registration of transfer of policy
 
-**1884, No. 31, sec. 8 1885, No. 20, sec. 3**
+(1) Every assignment of a policy by way of ordinary transfer shall be by transfer endorsed upon the policy, in the form or to the effect set forth in Schedule [8](#DLM170738) hereto, and signed, or, in the case of a corporation, sealed, by the transferor and transferee; and shall be registered in a book to be provided by the secretary for that purpose, and the date of such registration shall be inserted in the form of transfer, which shall also be signed by the secretary, and thereafter such assignment shall have the effect of vesting the policy absolutely in the assignee, who shall thereupon become the holder of the policy and may thereafter sue in his own name on the policy assigned, and the receipt of such assignee shall be a valid discharge both at law and in equity for all money payable under the policy:
 
-(1.) Every assignment of a policy by way of ordinary transfer shall be by transfer indorsed upon the policy, in the form or to the effect set forth in the Eighth Schedule hereto, and signed, or, in the case of a corporation, sealed, by the transferor and transferee; and shall be registered in a book to be provided by the secretary for that purpose, and the date of such registration shall be inserted in the form of transfer, which shall also be signed by the secretary, and thereafter such assignment shall have the effect of vesting the policy absolutely in the assignee, who shall thereupon become the holder of the policy and may thereafter sue in his own name on the policy assigned, and the receipt of such assignee shall be a valid discharge both at law and in equity for all moneys payable under the policy:
+Provided that every transfer or assignment of a policy made before the 1st day of September 1885 (being the date of the coming into operation of the Life Assurance Policies Act 1884 Amendment Act 1885), by separate deed or assignment shall be deemed to be valid.
 
-Provided that every transfer or assignment of a policy made before the first day of September, one thousand eight hundred and eighty-five (being the date of the coming into operation of “The Life Assurance Policies Act 1884 Amendment Act, 1885”), by separate deed or assignment shall be deemed to be valid.
+(2) Except in the case of assignments by way of ordinary transfer, an assignment shall be registered by leaving the same with the policy at the office of the company, whereupon the secretary shall, if in his opinion the assignment is in due form and properly executed, endorse on the policy a memorandum in the form or to the effect set forth in Schedule [9](#DLM170740) hereto, and shall retain the assignment in the office of the company, and return the policy, with the said endorsement thereon, signed by himself, to the person leaving the same, unless the assignment is by way of surrender to the company liable under the policy, in which case he shall retain the policy.
 
-**Registration in other cases. 1884, No. 31, sec. 7**
+(3) No assignment shall be of any validity until registered as herein provided, but this requirement shall not apply to assignments to the company issuing the policy.
 
-(2.) Except in the case of assignments by way of ordinary transfer, an assignment shall be registered by leaving the same with the policy at the office of the company, whereupon the secretary shall, if in his opinion the assignment is in due form and properly executed, indorse on the policy a memorandum in the form or to the effect set forth in the Ninth Schedule hereto, and shall retain the assignment in the office of the company, and return the policy, with the said indorsement thereon, signed by himself, to the person leaving the same, unless the assignment is by way of surrender to the company liable under the policy, in which case he shall retain the policy.
+(4) If any assignment is upon any trust, such trust shall be effected by way of declaration of trust by some separate instrument, and no notice of any such trust shall be inserted in the assignment or endorsed upon the policy.
 
-**Assignments not to be valid unless registered. Ibid, sec. 6 1903, No. 63, sec. 3(3)**
+(5) If the assignment is by way of surrender to the company liable under the policy assigned, it shall be in the form or to the effect set forth in Schedule [10](#DLM170742) hereto.
 
-(3.) No assignment shall be of any validity until registered as herein provided, but this requirement shall not apply to assignments to the company issuing the policy.
+(6) An assignment of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand need not be registered, but, subject to the provisions of subsection [(7)](#DLM170306) of this section, shall take effect from the date thereof in the same manner as if it were registered.
 
-**How trusts may be declared. 1884, No. 31, sec. 9**
+(7) No assignment otherwise than by way of ordinary transfer of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand shall be of any validity unless there is endorsed on the policy a memorandum in the form or to the effect set forth in Schedule [21](#DLM170768) hereto, and signed, or, in the case of a corporation, sealed, by the assignor and assignee.
 
-(4.) If any assignment is upon any trust, such trust shall be effected by way of declaration of trust by some separate instrument, and no notice of any such trust shall be inserted in the assignment or indorsed upon the policy.
+1884 No 31 ss 4, 6-9; 1885 No 20 s 3; 1903 No 63 s 3(3)
 
-**Form of assignment. Ibid, sec. 4**
+<details><summary>Amendment history</summary>
 
-(5.) If the assignment is by way of surrender to the company liable under the policy assigned, it shall be in the form or to the effect set forth in the Tenth Schedule hereto.
+- Subsections (6) and (7) were inserted, as from 6 December 1962, by section 2(1) Life Insurance Amendment Act 1962 (1962 No 79).
+
+</details>
 
 <a id="DLM170308"></a>
 
-#### 44 Form of mortgages.
+#### 44 Form and registration of mortgages
 
-**Ibid, sec. 5**
+(1) Every mortgage made shall be in the form or to the effect set forth in Schedule [11](#DLM170744) hereto and executed by the mortgagor.
 
-(1.) Every mortgage made shall be in the form or to the effect set forth in the Eleventh Schedule hereto and executed by the mortgagor and by the mortgagee, unless the mortgage is to the company liable under the policy, in which case it shall be executed by the mortgagor only.
+(2) A mortgage, if not to the company liable under the policy, shall be registered by leaving the same, executed as aforesaid, with the policy and a certified copy of the mortgage, at the office of the company, whereupon the secretary shall, if the mortgage is in his opinion in due form and properly executed, endorse on such policy a memorandum, in the form or to the effect set forth in Schedule [12](#DLM170746) hereto; and also shall endorse on the mortgage a memorandum of the same having been registered, in the form or to the effect set forth in Schedule [13](#DLM170748) hereto; and shall retain the certified copy of the mortgage in the office of the company, and shall return the policy and the original mortgage, with the respective endorsements thereon signed by himself, to the person leaving the same.
 
-**How mortgages registered. Ibid, sec. 13 1903, No. 63, sec. 3(4)**
+(3) No such mortgage shall be of any validity until registered as herein provided.
 
-(2.) A mortgage, if not to the company liable under the policy, shall be registered by leaving the same, executed as aforesaid, with the policy and a certified copy of the mortgage, at the office of the company, whereupon the secretary shall, if the mortgage is in his opinion in due form and properly executed, indorse on such policy a memorandum, in the form or to the effect set forth in the Twelfth Schedule hereto; and also shall indorse on the mortgage a memorandum of the same having been registered, in the form or to the effect set forth in the Thirteenth Schedule hereto; and shall retain the certified copy of the mortgage in the office of the company, and shall return the policy and the original mortgage, with the respective indorsements thereon signed by himself, to the person leaving the same.
+(4) A mortgage of a policy to the company issuing the policy and a mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand need not be registered, but shall take effect from the date thereof in the same manner as if it were registered.
 
-**1884, No. 31, sec. 6**
+(5) Notwithstanding anything in subsection [(4)](#DLM170308) of this section, no mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand shall be of any validity unless there is endorsed on the policy a memorandum in the form or to the effect set forth in Schedule [22](#DLM170771) hereto, and signed, or, in the case of a corporation, sealed, by the mortgagor and the mortgagee.
 
-(3.) No such mortgage shall be of any validity until registered as herein provided.
+1884 No 31 ss 5, 6, 13; 1903 No 63 s 3(1), (3), (4)
 
-**1903, No. 63. sec. 3(1), (3)**
+<details><summary>Amendment history</summary>
 
-(4.) A mortgage of a policy to the company issuing the policy need not be registered, but shall take effect from the date thereof in the same manner as if it were registered.
+- Subsection (1) was amended, as from 23 November 1953, by section 2 Life Insurance Amendment Act 1953 (1953 No 60) by omitting the words “and by the mortgagee, unless the mortgage is to the company liable under the policy, in which case it shall be executed by the mortgagor only”.
+- Subsection (4) was amended, as from 6 December 1962, by section 3(1) Life Insurance Amendment Act 1962 (1962 No 79) by inserting the words “and a mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand”.
+- Subsection (5) was inserted, as from 6 December 1962, by section 3(2) Life Insurance Amendment Act 1962 (1962 No 79).
+
+</details>
 
 <a id="DLM170312"></a>
 
-#### 45 Covenants, &c., implied in mortgages.
+#### 45 Covenants, etc, implied in mortgages
 
-**1884, No. 31, sec. 10**
+(1) There shall be implied in every mortgage, not being a mortgage to the company liable under the policy mortgaged, the covenants, powers, conditions, and agreements set forth in Schedule [14](#DLM170750) hereto, and such implied provisions shall have the like effect as if the same had respectively been set forth in such mortgage at length.
 
-(1.) There shall be implied in every mortgage, not being a mortgage to the company liable under the policy mortgaged, the covenants, powers, conditions, and agreements set forth in the Fourteenth Schedule hereto, and such implied provisions shall have the like effect as if the same had respectively been set forth in such mortgage at length.
+(2) There shall be implied in every mortgage to the company liable under the policy mortgaged the covenants, powers, conditions, and agreements set forth in Schedule [15](#DLM170751) hereto, and such implied provisions shall have the like effect as if the same had respectively been set forth in such mortgage at length.
 
-**Ibid, sec. 11**
+(3) All or any of the covenants, powers, provisos, conditions, and agreements set forth in Schedules [14](#DLM170750) or [15](#DLM170751) may, if so expressed in the mortgage, be negatived, modified, or altered, or others may be added to the same, in any way not inconsistent with the provisions of this Act.
 
-(2.) There shall be implied in every mortgage to the company liable under the policy mortgaged the covenants, powers, conditions, and agreements set forth in the Fifteenth Schedule hereto, and such implied provisions shall have the like effect as if the same had respectively been set forth in such mortgage at length.
-
-**Implied covenants, &c., may be negatived or altered. Ibid, sec. 12**
-
-(3.) All or any of the covenants, powers, provisoes, conditions, and agreements set forth in the Fourteenth or Fifteenth Schedules may, if so expressed in the mortgage, be negatived, modified, or altered, or others may be added to the same, in any way not inconsistent with the provisions of this Act.
+1884 No 31 ss 10, 11, 12
 
 <a id="DLM170313"></a>
 
-#### 46 Several mortgages may be registered.
-
-**Ibid, sec. 14**
+#### 46 Several mortgages may be registered
 
 In the case of mortgages which require registration in order to be valid, any number of mortgages may be registered against the same policy, but they shall take effect and have priority according to priority of the date of registration.
 
+1884 No 31 s 14
+
 <a id="DLM170314"></a>
 
-#### 47 Registration of mortgage after advances by the company.
+#### 47 Registration of mortgage after advances by the company
 
-**1903, No. 63, sec. 3(2)**
+Where the company issuing any policy has advanced money on the security of the policy, or has taken a mortgage thereover, and afterwards an instrument affecting such policy made to or in favour of any person other than the company is presented for registration, the secretary of the company shall be entitled to require as a condition precedent to registration that all persons claiming any interest under the instrument shall execute an acknowledgment, to be endorsed on such instrument, of the existence of such advance or mortgage by or to the company, and of the amount due to the company in respect thereof at the time of such acknowledgment.
 
-Where the company issuing any policy has advanced money on the security of the policy, or has taken a mortgage thereover, and afterwards an instrument affecting such policy made to or in favour of any person other than the company is presented for registration, the secretary of the company shall be entitled to require as a condition precedent to registration that all persons claiming any interest under the instrument shall execute an acknowledgment, to be indorsed on such instrument, of the existence of such advance or mortgage by or to the company, and of the amount due to the company in respect thereof at the time of such acknowledgment.
+1903 No 63 s 3(2)
 
 <a id="DLM170315"></a>
 
-#### 48 Mortgagee when selling may execute assignment.
-
-**1884, No. 31, sec. 15**
+#### 48 Mortgagee when selling may execute assignment
 
 A mortgagee, when he has sold a policy under the power of sale implied in his mortgage, may execute an assignment of the mortgaged policy, adding words in the assignment purporting that he has sold it in exercise of his power of sale as aforesaid; and thereupon all the provisions of this Act relating to the registration and effect of assignments shall apply to such assignment.
 
+1884 No 31 s 15
+
 <a id="DLM170316"></a>
 
-#### 49 Company or purchaser not, affected by notice of improper sale, &c.
-
-**Ibid, sec. 16**
+#### 49 Company or purchaser not affected by notice of improper sale, etc
 
 No company whose secretary is required to register an assignment by a mortgagee, nor any purchaser from a mortgagee, shall be bound to inquire into the propriety or regularity of the sale, or be affected in any way by notice (express, implied, or constructive) that the same is in any way improper or irregular, or be bound or concerned to see to the application of the proceeds of a sale by a mortgagee.
 
+1884 No 31 s 16
+
 <a id="DLM170317"></a>
 
-#### 50 How mortgages discharged.
+#### 50 How mortgages discharged
 
-**Ibid, sec. 17**
+(1) Where the sum secured by a mortgage has been paid off either wholly or in part, or where for any other reason the mortgagee has become bound to discharge the mortgage either wholly or partially he shall endorse on the mortgage held by him a memorandum of discharge in the form or to the effect set forth in Schedule [16](#DLM170754) hereto, and the same, when registered, shall effectually release and discharge the policy from the mortgage to the extent specified in the memorandum of discharge.
 
-(1.) Where the sum secured by a mortgage has been paid off either wholly or in part, or where for any other reason the mortgagee has become bound to discharge the mortgage either wholly or partially, he shall indorse on the mortgage held by him a memorandum of discharge in the form or to the effect set forth in the Sixteenth Schedule hereto, and the same, when registered, shall effectually release and discharge the policy from the mortgage to the extent specified in the memorandum of discharge.
+(2) If any one or more of such discharges are only partial, further discharges, as often as the case may require, may be executed in the like form and registered in the like manner as specified in the preceding subsection.
 
-**If discharges partial, several may be given. 1884, No, 31, sec. 18**
+(3) A memorandum of discharge or of partial discharge of a mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand need not be registered, but, subject to the provisions of subsection [(4)](#DLM170317) of this section, shall take effect from the date thereof in the same manner as if it were registered.
 
-(2.) If any one or more of such discharges are only partial, further discharges, as often as the case may require, may be executed in the like form and registered in the like manner as specified in the preceding subsection.
+(4) No memorandum of discharge or of partial discharge of a mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand shall be of any validity unless there is endorsed on the policy a memorandum in the form or to the effect set forth in Schedule [23](#DLM170773) hereto, and signed, or, in the case of a corporation, sealed, by the mortgagee.
+
+1884 No 31 ss 17, 18
+
+<details><summary>Amendment history</summary>
+
+- Subsections (3) and (4) were inserted, as from 6 December 1962, by section 3(3) Life Insurance Amendment Act 1962 (1962 No 79).
+
+</details>
 
 <a id="DLM170319"></a>
 
-#### 51 How discharges registered.
+#### 51 How discharges registered
 
-**Ibid, sec. 19**
+A memorandum of discharge shall be registered by leaving the mortgage, with such memorandum endorsed thereon, together with the policy, at the office of the company, whereupon the secretary shall, if the same is in his opinion in due form and properly executed, endorse on such policy a memorandum in the form or to the effect set forth in Schedule [17](#DLM170756) hereto; and shall also endorse on the mortgage a memorandum of the same having been registered, in the form or to the effect set forth in Schedule [18](#DLM170758) hereto; and shall return the mortgage and policy so endorsed to the person leaving the same, unless the mortgage is to the company, in which case the mortgage and policy shall be retained by the secretary.
 
-A memorandum of discharge shall be registered by leaving the mortgage, with such memorandum indorsed thereon, together with the policy, at the office of the company, whereupon the secretary shall, if the same is in his opinion in due form and properly executed, indorse on such policy a memorandum in the form or to the effect set forth in the Seventeenth Schedule hereto; and shall also indorse on the mortgage a memorandum of the same having been registered, in the form or to the effect set forth in the Eighteenth Schedule hereto; and shall return the mortgage and policy so indorsed to the person leaving the same, unless the mortgage is to the company, in which case the mortgage and policy shall be retained by the secretary.
+1884 No 31 s 19
 
 <a id="DLM170320"></a>
 
-#### 52 How title to policy acquired by bankruptcy, &c., registered.
+#### 52 How title to policy acquired by bankruptcy, etc, registered
 
-**Ibid, sec. 20**
+Where the right to a policy is acquired by bankruptcy, or under a will or intestacy, or under a writ of execution issued out of any Court whatsoever, the person so acquiring such right and desiring to have his title to the policy registered shall produce the policy to the secretary, with the evidence necessary to establish such right; and the secretary, if satisfied with the said evidence, or with such further evidence as he may call for, shall endorse on the policy a memorandum in the form or to the effect set forth in Schedule [19](#DLM170760) hereto, signed by himself, and return the policy to the person so acquiring title thereto, and such endorsement shall vest the policy in such person as fully and effectually as if it had been assigned to him under the provisions hereof.
 
-Where the right to a policy is acquired by bankruptcy, or under a will or intestacy, or under a writ of execution issued out of any Court whatsoever, the person so acquiring such right and desiring to have his title to the policy registered shall produce the policy to the secretary, with the evidence necessary to establish such light; and the secretary, if satisfied with the said evidence, or with such further evidence as he may call for, shall indorse on the policy a memorandum in the form or to the effect set forth in the Nineteenth Schedule hereto, signed by himself, and return the policy to the person so acquiring title thereto, and such indorsement shall vest the policy in such person as fully and effectually as if it had been assigned to him under the provisions hereof.
+1884 No 31 s 20
 
 <a id="DLM170321"></a>
 
-#### 53 Provisions as to registration, &c., of assignment of policies to apply to mortgages.
-
-**Ibid, sec. 21**
+#### 53 Registration, etc, of assignment of mortgages
 
 All the provisions of this Act as to assignment of policies, registration thereof, or otherwise registering title to a policy shall, *mutatis mutandis*, be read and construed as applicable to assignments of mortgages, registration thereof, and otherwise registering title to mortgages.
 
+1884 No 31 s 21
+
 <a id="DLM170322"></a>
 
-#### 54 Secretary before registering may require proof of signatures.
-
-**Ibid, sec. 22**
+#### 54 Secretary before registering may require proof of signatures
 
 Before being required to effect any registration hereunder the secretary may require such reasonable evidence as he thinks fit as to the authenticity of the signatures thereto, or as to any other matters which might in his opinion affect the validity of such document.
 
+1884 No 31 s 22
+
 <a id="DLM170323"></a>
 
-#### 55 Registration may be ordered by Court.
+#### 55 Registration may be ordered by Court
 
-**Ibid, sec. 23**
+(1) If the secretary refuses for any reason whatsoever to register any document or matter the registration whereof by him is hereby provided for, the person desiring to have such registration effected may call upon such secretary, by summons before a Judge of the High Court in Chambers, to show cause why such registration should not be effected, and, after hearing such evidence as is brought before him, either *viva voce* or upon affidavit, the Judge may make an order compelling such registration to be effected or otherwise as he thinks fit, and may make such order either with or without costs.
 
-(1.) If the secretary refuses for any reason whatsoever to register any document or matter the registration whereof by him is hereby provided for, the person desiring to have such registration effected may call upon such secretary, by summons before a Judge of the Supreme Court in Chambers, to show cause why such registration should not be effected, and, after hearing such evidence as is brought before him, either *viva voce* or upon affidavit, the Judge may make an order compelling such registration to be effected or otherwise as he thinks fit, and may make such order either with or without costs.
+(2) If the Judge orders such registration to be effected, the secretary shall forthwith effect the same, and any registration effected in pursuance of and in conformity with a Judge's order shall absolutely discharge the secretary and his company of and from any responsibility or liability whatsoever for the consequences of such registration.
 
-**Registration effected by order of Court shall discharge secretary from liability. Ibid, sec. 24**
+1884 No 31 ss 23, 24
 
-(2.) If the Judge orders such registration to be effected, the secretary shall forthwith effect the same, and any registration effected in pursuance of and in conformity with a Judge’s order shall absolutely discharge the secretary and his company of and from any responsibility or liability whatsoever for the consequences of such registration.
+<details><summary>Amendment history</summary>
+
+- The words “High Court” were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+
+</details>
 
 <a id="DLM170325"></a>
 
-#### 56 What is date of registration.
-
-**1884, No. 31, sec. 25**
+#### 56 Date of registration
 
 The date of registration to be placed by the secretary on any policy or instrument shall in all cases, and for all purposes of this Act, be deemed to be as nearly as possible the hour and day when such registration was first capable of being effected by the secretary.
 
+1884 No 31 s 25
+
 <a id="DLM170326"></a>
 
-#### 57 Secretary to keep record of registrations.
-
-**Ibid, sec. 26**
+#### 57 Secretary to keep record of registrations
 
 The secretary shall keep a record of each registration effected by him, by entries in the books of the company, in such manner as he thinks fit.
 
+1884 No 31 s 26
+
 <a id="DLM170327"></a>
 
-#### 58 Notice of unregistered dealings not to affect company or purchasers.
+#### 58 Notice of unregistered dealings not to affect company or purchasers
 
-**Ibid, sec. 27**
+The secretary, the company, and all other persons whomsoever, in all transactions and dealings of any kind whatsoever about or in connection with any policy, shall not, except in the case of fraud, be affected by notice of any interest whatsoever in any policy which interest is not registered on the policy; and no registered dealings with the duly registered assignee or mortgagee of a policy shall, except in the case of fraud, be capable of being set aside or affected in any manner whatsoever by any such notice as aforesaid.
 
-The secretary, the. company, and all other persons whomsoever, in all transactions and dealings of any kind whatsoever about or in connection with any policy, shall not, except in the case of fraud, be affected by notice of any interest whatsoever in any policy which interest is not registered on the policy; and no registered dealings with the duly registered assignee or mortgagee of a policy shall, except in the case of fraud, be capable of being set aside or affected in any manner whatsoever by any such notice as aforesaid.
+1884 No 31 s 27
 
 <a id="DLM170328"></a>
 
-#### 59 Provision for lost or destroyed policies or instruments.
+#### 59 Provision for lost or destroyed policies or instruments
 
-**Ibid, sec. 28 1903, No. 63, sec. 4**
+(1) Where a policy is lost or destroyed, or where an instrument required to be registered or the production of which is in any way essential to any registration required to be effected hereunder is lost or destroyed, the secretary may, on such evidence and subject to such terms and conditions as he in his own discretion thinks fit, issue a certified copy of such policy, which shall thereafter for all the purposes of this Act take the place of the policy lost or destroyed, and thereafter be the sole evidence of the contract made by the policy; or he may effect any registration on any such terms and conditions as he thinks fit, notwithstanding the loss or destruction of any such instrument as aforesaid.
 
-(1.) Where a policy is lost or destroyed, or where an instrument required to be registered or the production of which is in any way essential to any registration required to be effected hereunder is lost or destroyed, the secretary may, on such evidence and subject to such terms and conditions as he in his own discretion thinks fit, issue a certified copy of such policy, which shall thereafter for all the purposes of this Act take the place of the policy lost or destroyed, and thereafter be the sole evidence of the contract made by the policy; or he may effect any registration on any such terms and conditions as he thinks fit, notwithstanding the loss or destruction of any such instrument as aforesaid.
+(2) Where a certified copy of any policy has been issued under this section and is afterwards lost or destroyed, then another certified copy may in like manner be issued to take the place of the original policy, and so on as often as may be necessary.
 
-(2.) Where a certified copy of any policy has been issued under this section and is afterwards lost or destroyed, then another certified copy may in like manner be issued to take the place of the original policy, and so on as often as may be necessary.
+1884 No 31 s 28; 1903 No 63 s 4
 
 <a id="DLM170329"></a>
 
-#### 60 Courts may enforce equities.
+#### 60 Courts may enforce equities
 
-**1884, No. 31, sec. 29**
+Notwithstanding the provisions of this Act as to registration, nothing herein shall operate to prevent any Court of competent jurisdiction from enforcing any equities which may exist as between the parties to any transaction or matter relating to any policy or any interest therein, or in any money payable thereunder.
 
-Notwithstanding the provisions of this Act as to registration, nothing herein shall operate to prevent any Court of competent jurisdiction from enforcing any equities which may exist as between the parties to any transaction or matter relating to any policy or any interest therein, or in any moneys payable thereunder.
+1884 No 31 s 29
 
 <a id="DLM170330"></a>
 
-#### 61 Fee for registration.
+#### 61 Fee for registration
 
-**Ibid, sec. 30**
+A company may charge any fee not exceeding 50 cents for effecting any registration hereunder.
 
-A company may charge any fee not exceeding five shillings for effecting any registration hereunder.
+1884 No 31 s 30
+
+<details><summary>Amendment history</summary>
+
+- The expression “50 cents” was substituted, as from 10 July 1967, for the expression “two shillings and sixpence” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+
+</details>
 
 <a id="DLM170332"></a>
 
-#### 62 Reversion of assigned policy in certain case.
+#### 62 Reversion of assigned policy in certain case
 
-**1903, No. 63, sec. 7**
+<details><summary>Amendment history</summary>
 
-Where a policy assuring a sum not exceeding two hundred pounds has been assigned by the person assured to his wife, and the wife predeceases him without having disposed of such policy by will, such policy, together with any bonus additions thereto, shall, subject to all outstanding interests therein, revert by force of this Act to the person assured.
+- Section 62 was repealed, as from 1 April 1921, by section [2(3)](../1920/84-life-insurance-amendment-act-1920.md#DLM193412) Life Insurance Amendment Act 1920 (1920 No 84).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM170334"></a>
 
-#### 63 Company not prevented from applying surrender value to keep policy in force.
+#### 63 Applying surrender value to keep policy in force
 
-**1884, No. 31, sec. 31**
+A company may, subject to any bylaws or regulations made by it or affecting it, and subject also to the terms and conditions of the policy, apply the surrender value of any policy, or any part of such surrender value, in payment of overdue premiums and interest thereon; and any money so applied, with accrued interest thereon, shall be a first charge on the money payable under such policy and on the surrender value thereof, and may be deducted therefrom as against any mortgagee or assignee whomsoever.
 
-A company may, subject to any by-laws or regulations made by it or affecting it, and subject also to the terms and conditions of the policy, apply the surrender value of any policy, or any part of such surrender value, in payment of overdue premiums and interest thereon; and any moneys so applied, with accrued interest thereon, shall be a first charge on the money payable under such policy and on the surrender value thereof, and may be deducted therefrom as against any mortgagee or assignee whomsoever.
+1884 No 31 s 31
 
-### Protection of Policies.
+### Protection of policies
 
 <a id="DLM170336"></a>
 
-#### 64 Policies to be kept in force by surrender value.
+#### 64 Policies to be kept in force by surrender value
 
-**1884, No. 31, sec. 32**
+No policy shall become void by non-payment of premiums so long as the premiums and interest in arrear are not in excess of the surrender value as declared by the company issuing the same in the answer of such company given to the tenth question of Schedule [7](#DLM170736) hereto.
 
-No policy shall become void by non-payment of premium so long as the premiums and interest in arrear are not in excess of the surrender value as declared by the company issuing the same in the answer of such company given to the tenth question of the Seventh Schedule hereto.
+1884 No 31 s 32
 
 <a id="DLM170337"></a>
 
-#### 65 Certain policies absolutely protected from bankruptcy, &c.
+#### 65 Policies protected from bankruptcy, etc. Policy money not liable for debts or legacies
 
-**Ibid, sec. 33**
+<details><summary>Amendment history</summary>
 
-(1.) Subject to the provisions of this Act, no policy now issued or hereafter to be issued, the holder of which becomes bankrupt under any law for the time being in force relating to bankruptcy, nor any interest in such policy or in any moneys payable thereunder, shall pass to the trustee in such bankruptcy, or in any way become part of such bankrupt’s estate available for distribution among his creditors; nor shall such policy, or any interest therein, or in any moneys payable thereunder, be capable of being seized or levied upon or taken in execution by or under the process of any Court whatever, or pass under a general assignment of the policyholder’s property, or become available for the payment of debts under an intestacy.
+- Sections 65 and 66 were repealed, as from 1 April 1986, by section [4(1)(a)](../1985/117-insurance-law-reform-act-1985.md#DLM75987) Insurance Law Reform Act 1985 (1985 No 117).
 
-**Policy-moneys not liable for debts or legacies. 1903, No. 63, sec. 5**
+</details>
 
-(2.) Where a policyholder dies leaving a will, the policy-moneys shall not be applied in payment of his debts or of any legacies payable under his will unless in and by his will he has by express words specially referring to such moneys declared that the same shall be so applied.
-
-(3.) Neither a general bequest of a policyholder’s personal estate upon trust for payment of debts or legacies, nor a general direction for the payment of debts or legacies out of any fund of which under any such will the policy-moneys are made to form part, shall be deemed to render any such moneys available for payment of debts or legacies.
+*\[Repealed\]*
 
 <a id="DLM170339"></a>
 
-#### 66 Policies protected.
+#### 66 Policies protected
 
-**1885, No. 20, sec. 2**
+<details><summary>Amendment history</summary>
 
-(1.) The following policies only shall be protected under the last preceding section, that is to say:—
+- Subsection (1) was substituted for the original subsections (1) and (2), as from 29 September 1925, by section [4](../1925/25-life-insurance-amendment-act-1925.md#DLM200604) Life Insurance Amendment Act 1925 (1925 No 25).
+- Sections 65 and 66 were repealed, as from 1 April 1986, by section [4(1)(a)](../1985/117-insurance-law-reform-act-1985.md#DLM75987) Insurance Law Reform Act 1985 (1985 No 117).
 
-Policies the terms of which are dependent on the contingencies of the life of the policyholder himself, and the payments for which to the company issuing the same are by the policy provided to be made during the lifetime of the insured or during seven years at least, and to be payable by equal instalments at intervals of not more than a year.
+</details>
 
-(2.) No other policies which are dependent on the contingencies of the life of the policyholder himself, or of his children, shall be protected under the aforesaid section until the same have been in existence for seven years at the least.
+*\[Repealed\]*
 
-**Limit of amount protected. 1903, No. 63, sec. 6**
+### Insurance of minors
 
-(3.) The protection granted by the last preceding section shall extend only to an amount of insurance of two thousand pounds, together with the accrued or allotted profits thereon, and, in the case of annuities, to the sum of one hundred and four pounds per annum.
+<details><summary>Amendment history</summary>
 
-**Assured may elect priority in protection of policies. 1884, No. 31, sec. 34**
+- Section 67 and the preceding heading were substituted, and sections 66A to 66D and sections 67A to 67E were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117). The previous heading read as follows: “Insurances by Parents on Lives of Children”.
 
-(4.) If any policyholder entitled to protection under the last preceding section is the holder of a policy or policies assuring a greater amount on the whole than the limits specified in subsection three hereof, he shall be entitled, after the happening of the event by reason of which the necessity for the protection arises, on being requested so to do by the person who would be entitled to such policy or policies but for the said protection, by notice in writing served on him personally, or left at or posted to his last known place of abode or residence in New Zealand, to elect which of such policy or policies, or any part thereof up to the limits specified in the said subsection three, shall be protected as aforesaid.
+</details>
 
-**In default, assignee may register his title.**
+<a id="DLM170344"></a>
 
-(5.) If such person fails so to elect by notice in writing left at the office of the company liable under the policy within the time aforesaid, then the person otherwise entitled as aforesaid may elect in the like manner, and may thereupon proceed to have his title registered to such policy or policies as he thereby becomes entitled to.
+#### 66A Insurance by minor who is under the age of 10 years
 
-**Protection lapses in case of fraud.**
+A minor who is under the age of 10 years may effect a policy on the minor's own life only if the effecting of the policy is in accordance with a contract approved under section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) by a District Court.
 
-(6.) Such protection shall not avail to protect any policy from passing to a trustee in bankruptcy, if it is proved to the satisfaction of a Judge of the Supreme Court, on a summons taken out by the said trustee to compel the registration of his title to the policy as such trustee, that such policy was taken out by the bankrupt with intent to defraud his creditors.
+<details><summary>Amendment history</summary>
 
-**Protected policy inalienable for three years after bankruptcy.**
+- Sections 66A to 66D were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 
-(7.) No holder of a policy whose policy has been protected from bankruptcy by virtue of the last preceding section shall be capable, for a period of three years after his bankruptcy, of selling or assigning such policy, or of surrendering the same, except in consideration of a paid-up policy for the amount which may be purchased by such surrender value, or of mortgaging the same, except for the purpose of keeping the said policy in force; and no such mortgage shall operate to secure the payment of the moneys advanced on the security thereof, unless the said moneys so advanced are at the time of advancing the same wholly applied in making the payments necessary to keep the said policy in force.
+</details>
 
-**Assignment of policy not void if registered without notice of previous bankruptcy.**
+<a id="DLM170346"></a>
 
-(8.) No secretary, in registering an assignment or mortgage, and no person taking an assignment or mortgage of a policy, shall be bound to inquire whether the holder of such policy has been bankrupt within three years; and, except in the case of fraud, no assignment, or mortgage, or registration shall be capable, as against the person acquiring title thereunder or the secretary effecting registration thereof or his company, of being set aside on the ground that it was such a policy as referred to in the last preceding subsection, and that the holder thereof had so assigned or mortgaged it in contravention of the terms of such subsection.
+#### 66B Insurance by minor who is of or over the age of 10 years
 
-**Saving as to existing policies.**
+(1) A minor of or over the age of 10 years may do, execute, suffer, and perform all acts, deeds, matters, and things necessary or proper for the purpose of effecting a policy on the minor's own life.
 
-(9.) Nothing herein shall be deemed to limit or abridge, as regards policies in existence on the first day of January, one thousand eight hundred and eighty-five (being the date of the coming into operation of “The Life Assurance Policies Act, 1884”), the protection to which they or the moneys payable thereunder were then entitled under the portions of the Acts repealed by that Act.
+(2) Subsection [(1)](#DLM170346) of this section is,—
 
-### Insurances by Parents on Lives of Children.
+- (a) In the case of a minor who has not attained the age of 16 years, subject to section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
+- (b) In the case of a minor who has attained the age of 16 years, subject to section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).
+
+(3) Subsection [(1)](#DLM170346) of this section is subject to sections [67A](#DLM170357), [67C](#DLM170363), [67D](#DLM170365), and [67E](#DLM170367) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Sections 66A to 66D were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+
+</details>
+
+<a id="DLM170348"></a>
+
+#### 66C Dealings by minors with policies
+
+(1) Where any policy effected on the life of a minor is owned by the minor, the minor,—
+
+- (a) If of or over the age of 16 years, may—
+  - (i) Surrender the policy:
+  - (ii) Give discharges for the money payable under the policy:
+  - (iii) Dispose of the policy by will in accordance with the provisions of section [6](../1955/94-wills-amendment-act-1955.md#DLM293388) of the [Wills Amendment Act 1955](../1955/94-wills-amendment-act-1955.md#DLM293352) or section [2](../1969/40-wills-amendment-act-1969.md#DLM392342) of the [Wills Amendment Act 1969](../1969/40-wills-amendment-act-1969.md#DLM392336):
+  - (iv) Dispose of the policy or interest therein or deal with the same in any manner authorised by this Act:
+- (b) If under the age of 16 years, may, with the approval of a District Court, do, in relation to the policy, any of the things mentioned in subparagraphs [(i)](#DLM170348), [(ii)](#DLM170348), and [(iv)](#DLM170348) of paragraph (a) of this subsection.
+
+(2) Subsection [(1)](#DLM170348) of this section shall apply whether or not the policy was effected in the first place by the minor.
+
+(3) Subsection [(1)(a)](#DLM170348) of this section shall apply whether the policy has been effected before or after the minor attained the age of 16 years.
+
+(4) Where a minor of or over the age of 16 years—
+
+- (a) Exercises the power conferred on the minor by subsection [(1)(a)(i)](#DLM170348) or subsection [(1)(a)(ii)](#DLM170348) of this section; or
+- (b) Enters into a contract in relation to any policy to which subsection [(1)](#DLM170348) of this section applies—
+
+section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) shall apply to the surrender or discharge and to every contract so entered into.
+
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Sections 66A to 66D were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Subsection (5) was repealed, as from 26 April 2005, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) Minors' Contracts Amendment Act 2005.
+
+</details>
+
+<a id="DLM170351"></a>
+
+#### 66D Presumption in respect of policies issued and dispositions made
+
+(1) So far as concerns the company issuing any policy, and so far as concerns any person claiming under any disposition of a policy made bona fide and for valuable consideration, it shall be conclusively presumed, subject to subsection [(2)](#DLM170351) of this section,—
+
+- (a) That the person who effected the policy was, at the time when that person effected the policy, of or over the age of 10 years; and
+- (b) That the person who disposed of the policy was, at the time when that person disposed of the policy, of or over the age of 16 years.
+
+(2) The presumption set out in subsection [(1)](#DLM170351) of this section shall not apply where the company issuing the policy, or the person claiming under any disposition of the policy made bona fide and for valuable consideration, had, at the time of the issue, actual knowledge that the person purporting to effect the policy was under the age of 10 years or had, at the time of the disposition, actual knowledge that the person purporting to dispose of the policy was under the age of 16 years.
+
+(3) Nothing in this section applies in respect of any policy effected in accordance with a contract approved under section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).
+
+<details><summary>Amendment history</summary>
+
+- Sections 66A to 66D were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+
+</details>
 
 <a id="DLM170353"></a>
 
-#### 67 Conditions on which parents may insure lives of children.
+#### 67 Insurance on life of minor who is under the age of 16 years
 
-**1884, No. 31, see. 35**
+(1) A policy on the life of a minor who is under the age of 16 years may be effected by any of the following persons:
 
-It shall be lawful for any parent to insure the lives of all or any of his children who are under the age of ten years at the date of effecting the insurance, and for any company to effect such insurance, subject to the following conditions:—
+- (a) The parents or guardians of the minor, or one of them:
+- (b) A parent or guardian of the minor and the spouse of that parent or guardian, jointly:
+- (c) Any person who has obtained the consent of a District Court to do so.
 
-**Limitation of sum assured.**
+(2) Except as provided in subsection [(1)](#DLM170353) of this section or in section [66A](#DLM170344) or section [66B](#DLM170346) or section [67A](#DLM170357) of this Act or in section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), no person may effect a policy on the life of a minor who is under the age of 16 years.
 
-- (a.) No company shall insure or pay on the death of a child under five years of age any sum of money which, added to any sum of money payable by any other company, or by any society registered under any Act relating to friendly societies, on the death of such child, exceeds six pounds; or on the death of a child under ten years of age any sum of money which, added to any sum of money payable by any other company, or by any society registered under any Act relating to friendly societies, on the death of such child, exceeds ten pounds.
+(3) Subsection [(1)](#DLM170353) of this section is subject to sections [67B to 67E](#DLM170361) of this Act.
 
-**Money to be paid only to parent of child.**
+<details><summary>Amendment history</summary>
 
-- (b.) No company shall pay any sum on the death of a child under ten years of age except to the parent of the child or to the executor or administrator of such parent, and then only upon the production by such parent, or executor or administrator, of a certificate of death, in the form mentioned in the next succeeding paragraph, issued by the Registrar of Births and Deaths or other person having the care of the register of deaths, containing the particulars hereinafter mentioned.
+- In paragraph (b) the words “or to any person to whom payment may be made under the provisions of subsection (2) of section 43B of the Administration Act 1952” were inserted, as from 1 January 1971, by section [4(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) of the Administration Amendment Act 1964, and the words “or such person” were inserted by section [4(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) of that Act. The reference to section 65 of the Administration Act 1969 was impliedly substituted, as from 3 November 1964, for section 43B of the Administration Act 1952 by the Administration Amendment Act 1964 (1964 No 24).
+- Paragraph (c) was amended, as from 23 November 1967, by section 2 Life Insurance Amendment Act 1967 (1967 No 90) by omitting the words “and the sum charged by the Registrar of Births and Deaths for each such certificate shall not exceed one shilling”.
+- Section 67 was substituted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 
-**Special certificate of death required.**
+</details>
 
-- (c.) Whenever a certificate of the death of a child is applied for, for the purpose of obtaining a sum of money from a company, the name of such company and the sum sought to be obtained therefrom shall be stated to the Registrar of Births and Deaths, who shall write on or at the foot of such certificate the words “To be produced to the  \_\_\_\_  (*Naming the company*), said to be liable for payment of the sum of *£*  \_\_\_\_  (*Stating the sum*)”; and all certificates of the same death shall be numbered in consecutive order, and the sum charged by the Registrar of Births and Deaths for each such certificate shall not exceed one shilling.
+<a id="DLM170357"></a>
 
-**Condition as to issue of certificate.**
+#### 67A Endowment insurances on lives of minors
 
-- (d.) No Registrar of Births and Deaths shall give any one or more certificates of death for the payment in the whole of any sum of money exceeding six pounds on the death of a child under five years, or for the payment in the whole of a sum exceeding ten pounds on the death of a child under ten years; and no such certificate shall be granted unless the cause of death has been previously entered in the register of deaths on the certificate of a Coroner, or of a registered medical practitioner who attended such deceased child during its last illness, or except on the production of a certificate of the probable cause of death under the hand of a registered medical practitioner, or of other satisfactory evidence of the same.
+It shall be lawful for any company to issue, on the life of a minor of any age, a policy that provides for the payment of money—
 
-**Inquiries to be made by company.**
+- (a) On the expiration of a certain period; or
+- (b) On the attainment of a specified age by the minor in respect of whom the policy is issued.
 
-- (e.) The company to which is produced a certificate of the death of a child which does not purport to be the first certificate shall, before paying any money thereon, be bound to inquire whether any and what sums of money have been paid on the same death by any other company or by any society registered under any Act relating to friendly societies.
+<details><summary>Amendment history</summary>
 
-**Penalty on company for contravention.**
+- Sections 67A to 67E were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 
-- (f.) If any company pays money on the death of a child under ten years of age otherwise than is provided by this Act, it shall be liable to a fine not exceeding one hundred pounds.
+</details>
 
-**Penalty for producing false certificate.**
+### Limitations on payments in respect of death of minors
 
-- (g.) If any parent, or executor or administrator of a parent, claiming money on the death of a child produces any certificate of such death other than is herein provided to the company from which the money is claimed, or produces a false certificate, or one fraudulently obtained, or in any way attempts to defeat the provisions of this Act with respect to payments upon the death of children, the person so offending shall be liable to a fine not exceeding one hundred pounds.
+<details><summary>Amendment history</summary>
+
+- This heading was substituted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+
+</details>
+
+<a id="DLM170361"></a>
+
+#### 67B Limitation on total amount of payments where deceased minor under the age of 10 years
+
+(1) No company shall knowingly pay, on the death of a minor who is under the age of 10 years, any sum that is more than the total of the following amounts:
+
+- (a) The total amount of premiums paid under the policy issued by the company on the life of the minor, together with interest thereon (compounded annually) at the rate prescribed for the purposes of section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) at the date of the death of the minor; and
+- (b) The amount that, when added to any other sum permitted by this paragraph to be paid by any other company or by any friendly society, equals $2,000 or such larger sum as may from time to time be specified by Order in Council for the purposes of this paragraph.
+
+(2) Nothing in subsection [(1)](#DLM170361) of this section limits section [41A](#DLM170301) of this Act and interests under that section may be paid in addition to the amounts required to be aggregated for the purposes of subsection [(1)](#DLM170361) of this section and irrespective to the limit imposed by that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Sections 67A to 67E were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+
+</details>
+
+<a id="DLM170363"></a>
+
+#### 67C Limitation on persons to whom payments may be made where deceased minor under the age of 16 years
+
+No company shall pay, on the death of a minor who is under the age of 16 years, any sum under any policy issued on or after the 1st day of April 1986 to any person other than—
+
+- (a) A person specified in section [67(1)](#DLM170353) of this Act; or
+- (b) An executor or administrator of a person specified in section [67(1)](#DLM170353) of this Act; or
+- (c) A person to whom payment may be made under section [65(2)](../1969/52-administration-act-1969.md#DLM393030) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629); or
+- (d) Any person who is entitled to that sum by virtue of an assignment approved under section [66C(1)(b)](#DLM170348) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Sections 67A to 67E were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+
+</details>
+
+<a id="DLM170365"></a>
+
+#### 67D Company to supply statement in respect of limitations
+
+(1) No company shall issue a policy on the life of a minor who is under the age of 16 years unless—
+
+- (a) A statement explaining the effect of sections [67B](#DLM170361) and [67C](#DLM170363) of this Act is set out in the proposal for the policy; and
+- (b) The person effecting the policy has signed a separate acknowledgment that that person is aware of the limitations imposed by those sections.
+
+(2) The issue of a policy in contravention of subsection [(1)](#DLM170365) of this section shall not make the policy illegal, unenforceable, or of no effect.
+
+<details><summary>Amendment history</summary>
+
+- Sections 67A to 67E were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+
+</details>
+
+<a id="DLM170367"></a>
+
+#### 67E Offences
+
+Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who,—
+
+- (a) Being a company, contravenes section [67B](#DLM170361) or section [67C](#DLM170363) or section [67D(1)](#DLM170365) of this Act; or
+- (b) Being a person claiming money on the death of a minor under the age of 16 years,—
+  - (i) Produces to the company from which the money is claimed a false certificate of death or one fraudulently obtained; or
+  - (ii) In any way attempts to defeat the provisions of this Act with respect to payments upon the death of minors.
+
+<details><summary>Amendment history</summary>
+
+- Sections 67A to 67E were inserted, as from 1 April 1986, by section [9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+
+</details>
 
 <a id="DLM170369"></a>
 
-#### 68 Certain policies excluded from the operation of last preceding section.
+#### 68 Certain policies excluded from the operation of last preceding section
 
-**1884, No. 31, sec. 35**
+<details><summary>Amendment history</summary>
 
-The provisions of the last preceding section shall not be deemed to apply to policies on the lives of children by the terms of which money is payable on the expiration of a certain period or the attaining of a specified age, or by the terms of which the whole or any part of the moneys paid to the company in respect of such policy are returnable on the death of the child.
+- Section 68 was repealed, as from 30 January 1922, by section 3(4) Life Insurance Amendment Act 1921-22 (1921-22 No 41).
 
-### Moneys payable under a Policy for Benefit of Minors, &c.
+</details>
+
+*\[Repealed\]*
+
+### Money payable under a policy for benefit of minors, etc
 
 <a id="DLM170372"></a>
 
-#### 69 Moneys payable to minors or persons incapable of giving discharges may be made to Public Trustee.
+#### 69 Money payable to Public Trust
 
-**Ibid, sec. 36**
+(1) Where any money becomes payable under a policy to or for the benefit of a minor, or to or for any person otherwise incapable of exercising his rights, and if there is no trustee or other person capable in law of giving a valid discharge for such money on behalf of such minor or other person so incapable as aforesaid, the money becoming payable to or for such minor or person otherwise incapable of exercising his rights may be paid to Public Trust, unless another trustee or other person as aforesaid is appointed in due course of law.
 
-(1.) Where any moneys become payable under a policy to or for the benefit of a minor, or to or for any person otherwise incapable of exercising his rights, and if there is no trustee or other person capable in law of giving a valid discharge for such moneys on behalf of such minor or other person so incapable as aforesaid, the moneys becoming payable to or for such minor or person otherwise incapable of exercising his rights may be paid to the Public Trustee, unless another trustee or other person as aforesaid is appointed in due course of law.
+(2) In any such case the High Court or a Judge thereof, on application being made on behalf of the person beneficially interested, may appoint Public Trust or any other person trustee of such money on such terms as such Court or Judge orders.
 
-**Court may appoint trustee. Ibid, sec. 37**
+1884 No 31 ss 36, 37
 
-(2.) In any such case the Supreme Court or a Judge thereof, on application being made on behalf of the person beneficially interested, may appoint the Public Trustee or any other person trustee of such moneys on such terms as such Court or Judge orders.
+<details><summary>Amendment history</summary>
+
+- The words “High Court” were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The heading to section 69 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 69 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee” wherever they occur. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
 
 <a id="DLM170376"></a>
 
-#### 70 Powers of Public Trustee receiving moneys.
+#### 70 Powers of Public Trust receiving money
 
-**Ibid, sec. 38**
+If any money is paid to Public Trust under subsection [(1)](#DLM170372) of the last preceding section, it may, unless and until another trustee is appointed, act as trustee of such money as effectually and with all the like powers as if it had been duly appointed trustee of the same either under subsection [(2)](#DLM170372) of the last preceding section or by any person entitled to appoint a trustee.
 
-If any moneys are paid to the Public Trustee under subsection one of the last preceding section, he may, unless and until another trustee is appointed, act as trustee of such moneys as effectually and with all the like powers as if he had been duly appointed trustee of the same either under subsection two of the last preceding section or by any person entitled to appoint a trustee.
+1884 No 31 s 38
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 70 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 70 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”. It is further amended by substituting the word “it” for the word “he”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
 
 <a id="DLM170379"></a>
 
-#### 71 Trustee may apply moneys of minors, &c., for their maintenance, &c.
+#### 71 Trustee may apply money of minors, etc, for their maintenance, etc
 
-**Ibid, sec. 39**
+Public Trust (whether acting under section [69(1)](#DLM170372) or by special appointment), or any other trustee of money payable under a policy to or for the benefit of a minor or other person incapable of exercising his or her rights, unless directed otherwise by the appointing instrument, may apply all or part of the corpus or the interest of the money, in such mode as Public Trust or the trustee in their discretion think fit, for the maintenance, education, protection, or advancement in life of any minor or of any other person on whose behalf Public Trust or the trustee holds the money.
 
-The Public Trustee, whether acting under subsection one of Section sixty-nine hereof, or by special appointment, or any other trustee of moneys payable under a policy to or for the benefit of a minor or other person incapable as aforesaid, howsoever such trustee may be appointed, unless otherwise directed by the instrument appointing him trustee, may apply either the corpus or the interest of such moneys, in such mode as he in his own absolute discretion thinks fit, for the maintenance, education, protection, or advancement in life of any minor or of any other person on whose behalf he holds the same.
+<details><summary>Amendment history</summary>
+
+- Section 71 was substituted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
 
 <a id="DLM170381"></a>
 
-#### 72 Payment to trustee a valid discharge to company.
+#### 72 Payment to trustee a valid discharge to company
 
-**Ibid, sec. 40**
+The payment made to Public Trust, or to any other trustee under this Act, shall be a valid and sufficient discharge to the company for the insurance money so paid: and the company shall not be bound to see to the application of such money, or be liable for the subsequent misapplication or non-application thereof by any such trustee.
 
-The payment made to the Public Trustee, or to any other trustee under this Act, shall be a valid and sufficient discharge to the company for the insurance-money so paid; and the company shall not be bound to see to the application of such money, or be liable for the subsequent misapplication or non-application thereof by any such trustee.
+1884 No 31 s 40
+
+<details><summary>Amendment history</summary>
+
+- Section 72 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
 
 <a id="DLM170383"></a>
 
-#### 73 How insurancemoneys received by trustee may be invested.
+#### 73 How insurance money received by trustee may be invested
 
-**Ibid, sec. 41**
+(1) The money received by Public Trust, acting under subsection [(2)](#DLM170372) of section 69 hereof, or by any trustee hereunder, unless otherwise directed by the instrument of appointment in the case of one specially appointed, may be invested by such trustee in New Zealand Government securities, or in the securities of any territorial authority or regional council within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-(1.) The money received by the Public Trustee, acting under subsection two of section sixty-nine hereof, or by any trustee hereunder, unless otherwise directed by the instrument of appointment in the case of one specially appointed, may be invested by such trustee in New Zealand Government securities, or in the stock or debentures of any county, Road Board, or Municipal Corporation, if secured on a special rate on property.
+(2) Such money may also be invested on first mortgage of freehold land in New Zealand, but so that not more than two-thirds of the value of the same, as valued under the [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) or by a registered valuer specially appointed by such trustee to value the same, shall be so advanced, with full power, however, to such trustee from time to time to alter, vary, and transpose the investments held.
 
-(2.) Such money may also be invested on first mortgage of freehold land in New Zealand, but so that not more than two-thirds of the value of the same, as valued under “The Valuation of Land Act, 1908,” or by a valuator specially appointed by such trustee to value the same, shall be so advanced, with full power, however, to such trustee from time to time to alter, vary, and transpose the investments held.
+1884 No 31 s 41
+
+<details><summary>Amendment history</summary>
+
+- Section 73 was amended, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100), by substituting the words “Public Trust” for the words “the Public Trustee”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Subsection (1) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority, regional council, or united council within the meaning of the Local Government Act 1974” for the words “County, Road Board, or Municipal Corporation, if secured on a special rate on property”.
+- Subsection (1) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “securities of any territorial authority or regional council within the meaning of the Local Government Act 2002” for the words “stock or debentures of any territorial authority, regional council, or united council within the meaning of the Local Government Act 1974”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (2) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “the Rating Valuations Act 1998 or by a registered valuer” for the words “the Rating Valuations Act 1998 or by a valuator”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
 
 <a id="DLM170388"></a>
 
-#### 74 Income of minor, &c., not required for maintenance, &c., shall be capitalised.
+#### 74 Income not required for maintenance, etc, to be capitalised
 
-**1884, No. 31, sec. 42**
+All or any part of the annual income arising from the investment of the insurance money not required for the maintenance, education, or protection of such minor or other person shall be capitalised, and invested in the same manner as the money from which such income is derived.
 
-All or any part of the annual income arising from the investment of the insurance-money not required for the maintenance, education, or protection of such minor or other person shall be capitalised, and invested in the same manner as the money from which such income is derived.
+1884 No 31 s 42
 
-### Insurances by Minors.
+### Insurances by minors
 
 <a id="DLM170390"></a>
 
-#### 75 Minor of fifteen may effect and deal with policy.
+#### 75 Insurances by minors and dealings by minors with policies
 
-**1903, No. 63, sec. 2**
+<details><summary>Amendment history</summary>
 
-(1.) A minor of or over the age of fifteen years may do, execute, suffer, and perform all acts, deeds, matters, and things necessary or proper for the purpose of effecting a policy on his own life; and may, subject to the approval of the Public Trustee, surrender such policy, give discharges for the policy-moneys, and dispose by will or otherwise of such policy or any interest therein, or deal with the same in any manner authorised by this Act, as fully and effectually as if he were of full age.
+- Section 75 was substituted, as from 1 January 1970, by section [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors Contracts Act 1969 (1969 No 41).
+- Section 75 was repealed, as from 1 April 1986, by section [11(a)](../1985/117-insurance-law-reform-act-1985.md#DLM76607) Insurance Law Reform Act 1985 (1985 No 117).
 
-(2.) So far as concerns the company issuing any policy, and so far as concerns any person claiming under any disposition of a policy made *bona fide* and for valuable consideration, it shall be conclusively presumed that the person who effected or disposed of the same was, at the time when he so effected the same or so disposed thereof, of or over the age of fifteen years:
+</details>
 
-Provided that this presumption shall not apply where the company issuing the policy, or the person claiming as aforesaid, had at the time of such issue or disposition as aforesaid actual personal knowledge that the person purporting to effect or dispose of the policy was under the age above mentioned.
+*\[Repealed\]*
 
-### Payments without Probate.
+### Insurances by married women
+
+<a id="DLM170394"></a>
+
+#### 75A Wife may insure her own or her husband's life for her own benefit
+
+(1) *\[Repealed\]*
+
+(2) A policy of insurance effected by any person on his or her own life, and expressed to be for the benefit of his or her spouse, de facto partner (whether of the same or different sex), or his or her children, or his or her spouse or de facto partner (whether of the same or different sex) and his or her children, or any of them, shall create a trust in favour of the objects therein named; and the money payable under any such policy shall not, so long as any object of the trust remains unperformed, form part of the estate of the insured or be subject to his or her debts:
+
+Provided that if it is proved that the policy was effected and the premiums paid with intent to defraud the creditors of the insured, they shall be entitled to receive, out of the money payable under the policy, a sum equal to the premiums so paid.
+
+(3) The insured may by the policy, or by any memorandum under his or her hand, appoint a trustee or trustees of the money payable under the policy, and from time to time appoint a new trustee or new trustees thereof; and may make provision for the appointment of a new trustee or new trustees thereof, and for the investment of the money payable under any such policy.
+
+(4) In any default of any such appointment of a trustee, the policy, immediately on its being effected, shall vest in the insured and his or her legal personal representatives in trust for the purposes aforesaid.
+
+(5) If at the time of the death of the insured, or at any time afterwards, there is no trustee, or it is expedient to appoint a new trustee or new trustees, a trustee or trustees or a new trustee or new trustees may be appointed by any Court having jurisdiction under the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+
+(6) The receipt of a trustee or trustees duly appointed, or, in default of any such appointment or in default of notice to the insurance office, the receipt of the legal personal representative of the insured, shall be a discharge to the office for the sum secured by the policy, or for the value thereof, in whole or in part.
+
+1952 No 53 s 17
+
+<details><summary>Amendment history</summary>
+
+- Section 75A was inserted, as from 1 February 1977, by section [56](../1976/166-matrimonial-property-act-1976.md#DLM441948) Matrimonial Property Act 1976 (1976 No 166).
+- Subsection (1) was repealed, as from 1 April 1986, by section [11(a)](../1985/117-insurance-law-reform-act-1985.md#DLM76607) Insurance Law Reform Act 1985 (1985 No 117).
+- Subsection (2) was amended, as from 1 January 2002, by section [58](../2001/96-human-rights-amendment-act-2001.md#DLM122548) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “person on his or her own life, and expressed to be for the benefit of his or her spouse, de facto partner (whether of the same or different sex), or his or her children, or his or her spouse or de facto partner (whether of the same or different sex) and his or her children, or any of them” for the words “man on his own life, and expressed to be for the benefit of his wife or of his children, or of his wife and children, or any of them, or by any woman on her own life, and expressed to be for the benefit of her husband or of her children, or of her husband and children, or any of them”.
+
+</details>
 
 <a id="DLM170398"></a>
 
-#### 76 Conditions on which payments may be made without requiring probate or administration.
+#### 76 Conditions on which payments may be made without requiring probate or administration
 
-**1884, No. 31, sec. 43**
+<details><summary>Amendment history</summary>
 
-(1.) In any case in which the moneys payable under any policy insuring a sum not exceeding two hundred pounds, exclusive of profits, are payable to the executor or administrator of any deceased person, including payments made under section sixty-seven hereof, the company, without requiring probate or letters of administration, may pay such moneys, together with any profits which may have been added to such policy, to any person being either the husband, wife, father, mother, child, brother, sister, nephew, or niece of such deceased person, or to any person who can prove to the satisfaction of the company that he is entitled to the effects of the deceased person under his will (if any), or under the statutes for the distribution of the effects of intestates, or is entitled to obtain probate of the will of such deceased person, or to take out letters of administration of his property; and the company shall in every such case as aforesaid be thereby discharged from further liability in respect of the claim so paid:
+- Section 76 was repealed, as from 3 November 1964, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) Administration Amendment Act 1964 (1964 No 24).
 
-Provided that the company may in any such case as aforesaid, if it thinks fit, require probate or letters of administration to be taken out, and thereupon pay such moneys to the executor or administrator of the deceased.
+</details>
 
-(2.) All persons to whom such moneys as aforesaid are paid shall apply the same in due course of administration; and if the company thinks fit it may require such persons to give sufficient security by bond or otherwise that the moneys so paid will be so applied, but the company shall not be bound to see to the application of any such moneys.
+*\[Repealed\]*
 
-### Provisions as to Settlement Policies under Repealed Acts.
+### Provisions as to settlement policies under repealed Acts
 
 <a id="DLM170701"></a>
 
-#### 77 Provisions as to settlement policies.
+#### 77 Provisions as to settlement policies
 
-**1884, No. 31, sec. 44**
+The following provisions shall have effect as regards all policies issued under section 8 of the New Zealand Government Insurance and Annuities Act 1870, or section 16 of the Government Insurance and Annuities Act 1874, or under section 48 of the Life Assurance Companies Act 1873, or under any enactment passed or to be passed in substitution thereof respectively:
 
-The following provisions shall have effect as regards all policies issued under section eight of “The New Zealand Government Insurance and Annuities Act, 1870,” or section sixteen of “The Government Insurance and Annuities Act, 1874,” or under section forty-eight of “The Life Assurance Companies Act, 1873,” or under any enactment passed or to be passed in substitution thereof respectively:—
+- (a) The amount secured by such policy, where the insurance is effected for the benefit of more than one, may, if not apportioned in the policy, be apportioned by the husband by any deed or instrument in writing under his hand, or by his last will and testament, as he deems proper:
+- (b) Where no apportionment is made in any policy as aforesaid, or by deed, instrument in writing, or will as aforesaid, all parties interested in the said insurance shall be held to share equally in the same:
+- (c) When it is stated in such policy that the insurance is for the benefit of the wife, or wife and any one or more of the children, of the insured, or of his wife or of the children generally, without specifying her or their names, then the word **wife** shall mean the wife living at the time when the policy becomes payable; and **children** shall, unless otherwise defined in the policy, mean the children of the insured, whether or not of the same marriage, living at the time when the policy becomes payable, and shall include a child or children *en ventre sa mere* at such time:
+- (d) Where a wife's name is not stated in any policy, the husband, by a written application signed by him and attested by a witness, may apply to the company to have such name inserted in the policy, and the company may thereupon direct the secretary to insert the wife's name accordingly in the policy in such manner as it thinks best:
+- (e) In a similar manner and by a like procedure the husband, on remarriage, may require the name of his then wife to be substituted for that of any former wife inserted in such policy:
+- (f) Where such a policy is effected for the benefit of more persons than one, and the sum assured has been apportioned by the person whose life is assured, such apportionment shall be valid notwithstanding that all the persons mentioned as beneficiaries in the policy may not be included in such apportionment; and the payment made by the company in terms of such apportionment shall be deemed to release the company from all claims under the policy:
+- (g) Any person having taken out such a policy with right to participate in the profits may, subject to the regulations or bylaws of the company issuing the policy, from time to time either direct the application of such profits in payment or reduction of premiums, or direct the same, when converted into a reversionary bonus, to be added to the insurance money; and the share of each person, when more than one are benefited, shall, in the case of such additions, be proportionately increased. If no direction is given, then the profits shall be converted into a reversionary bonus:
+- (h) The benefit of any such policy shall revert to the insured when the child for whose benefit it was effected, or the surviving child for whose benefit it exists, dies without issue before the insured, or when the wife for whose benefit solely it exists predeceases her husband with or without issue; and the benefit of any share in an apportionment shall likewise revert to the insured when the child to whom it was apportioned dies without issue before the insured, or when the wife to whom it was apportioned predeceases her husband with or without issue:
+- (i) Where the insured and all the persons beneficially interested under such a policy are *sui juris*, they may jointly assign, mortgage, discharge, or otherwise deal with the policy as fully and effectually as the assured could have done if he held it for his own use and benefit only:
+- (j) Where a policy reverts to the insured in whole or for a share or shares, the insured may deal with such policy or share or shares as if the insurance had been effected and been always held for his own benefit:
+- (k) Any person who has taken out such a policy, and who finds himself unable to continue to pay the premiums, may from time to time borrow on the security of the policy, from the company who issued the same, or from any person, such sum as may be necessary to keep the policy in force, such loans to be secured by mortgage on the policy:
 
-**Policy may be apportioned by deed or will.**
+  Provided that no such mortgage shall operate to secure the payment of the money advanced on the security thereof unless the money so advanced is at the time of advancing the same wholly applied in making the payments necessary to keep the policy in force:
 
-- (a.) The amount secured by such policy, where the insurance is effected for the benefit of more than one, may, if not apportioned in the policy, be apportioned by the husband by any deed or instrument in writing under his hand, or by his last will and testament, as he deems proper.
+- (l) Notwithstanding anything in any law or statute, or in any rule of law or equity to the contrary, the holder of any such policy may from time to time, with the consent of his wife living at the time, borrow on the security of the policy such sums as he thinks fit, and grant a mortgage on the policy as a security for any such loan.
 
-**If not apportioned, parties interested to share alike.**
+1884 No 31 s 44
 
-- (b.) Where no apportionment is made in any policy as aforesaid, or by deed, instrument in writing, or will as aforesaid, all parties interested in the said insurance shall be held to share equally in the same.
-
-**Definition of the words “wife” and “children.”**
-
-- (c.) When it is stated in such policy that the insurance is for the benefit of the wife, or wife and any one or more of the children, of the insured, or of his wife or of the children generally, without specifying her or their names, then the word “wife” shall mean the wife living at the time when the policy becomes payable; and “children” shall, unless otherwise defined in the policy, mean the children of the insured, whether or not of the same marriage, living at the time when the policy becomes payable, and shall include a child or children *en ventre sa mere* at such time.
-
-**Wife’s name may be inserted in policy where not named, and changed on remarriage.**
-
-- (d.) Where a wife’s name is not stated in any policy, the husband, by a written application signed by him and attested by a witness, may apply to the company to have such name inserted in the policy, and the company may thereupon direct the secretary to insert the wife’s name accordingly in the policy in such manner as it thinks best.
-- (e.) In a similar manner and by a like procedure the husband, on remarriage, may require the name of his then wife to be substituted for that of any former wife inserted in such policy.
-
-**Apportionment valid although beneficiaries not all included.**
-
-- (f.) Where such a policy is effected for the benefit of more persons than one, and the sum assured has been apportioned by the person whose life is assured, such apportionment shall be valid notwithstanding that all the persons mentioned as beneficiaries in the policy may not be included in such apportionment; and the payment made by the company in terms of such apportionment shall be deemed to release the company from all claims under the policy.
-
-**Assured may direct application of bonuses.**
-
-- (g.) Any person having taken out such a policy with right to participate in the profits may, subject to the regulations or bylaws of the company issuing the policy, from time to time either direct the application of such profits in payment or reduction of premiums, or direct the same, when converted into a reversionary bonus, to be added to the insurance-money; and the share of each person, when more than one are benefited, shall, in the case of such additions, be proportionately increased. If no direction is given, then the profits shall be converted into a reversionary bonus.
-
-**Reversion on death of beneficiaries.**
-
-- (h.) The benefit of any such policy shall revert to the insured when the child for whose benefit it was effected, or the surviving child for whose benefit it exists, dies without issue before the insured, or when the wife for whose benefit solely it exists predeceases her husband with or without issue; and the benefit of any share in an apportionment shall likewise revert to the insured when the child to whom it was apportioned dies without issue before the insured, or when the wife to whom it was apportioned predeceases her husband with or without issue.
-
-**Beneficiaries may join in assignment of policy.**
-
-- (i.) Where the insured and all the persons beneficially interested under such a policy are *sui juris*, they may jointly assign, mortgage, discharge, or otherwise deal with the policy as fully and effectually as the assured could have done if he held it for his own use and benefit only.
-
-**On reversion insured may deal with policy as his own.**
-
-- (j.) Where a policy reverts to the insured in whole or for a share or shares, the insured may deal with such policy or share or shares as if the insurance had been effected and been always held for his own benefit.
-
-**Assured may borrow on policy for maintaining same.**
-
-- (k.) Any person who has taken out such a policy, and who finds himself unable to continue to pay the premiums, may from time to time borrow on the security of the policy, from the company who issued the same, or from any person, such sum as may be necessary to keep the policy in force, such loans to be secured by mortgage on the policy:
-
-  Provided that no such mortgage shall operate to secure the payment of the moneys advanced on the security thereof unless the moneys so advanced are at the time of advancing the same wholly applied in making the payments necessary to keep the policy in force.
-
-**Insured, with wife’s consent, may mortgage settlement policy.**
-
-- (l.) Notwithstanding anything in any law or statute, or in any rule of law or equity to the contrary, the holder of any such policy may from time to time, with the consent of his wife living at the time, borrow on the security of the policy such sums as he thinks fit, and grant a mortgage on the policy as a security for any such loan.
-
-### Annual Statement, &c., by Company.
+### Annual statement, etc, by company
 
 <a id="DLM170705"></a>
 
-#### 78 Company to furnish annual statements of all its policies.
+#### 78 Company to furnish annual statements of all its policies
 
-**1884, No. 31, sec. 45**
+Every company shall, at the expiration of each financial year of such company, prepare and deposit in like manner, and in addition to other statements required by Part [1](#DLM169549) of this Act, a statement of all its policies at the close of such year, in the form contained in Schedule [20](#DLM170762) hereto.
 
-Every company shall, at the expiration of each financial year of such company, prepare and deposit in like manner, and in addition to other statements required by Part I of this Act, a statement of all its policies at the close of such year, in the form contained in the Twentieth Schedule hereto.
+1884 No 31 s 45
+
+<a id="DLM170706"></a>
+
+#### 78A Minister may alter form
+
+The Minister, on application by or with the consent of a company, may alter the form in Schedule [20](#DLM170762) to this Act for the purposes of adapting it to the circumstances of the company, or for the better carrying into effect of the objects of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 78A was inserted, as from 8 November 1974, by section 10 Life Insurance Amendment Act 1974 (1974 No 146).
+
+</details>
 
 <a id="DLM170708"></a>
 
-#### 79 Company to furnish separate statements of New Zealand business.
+#### 79 Separate statements of New Zealand business
 
-**Ibid, sec. 46**
+(1) Every company shall keep a separate account of all its life insurance business transacted in New Zealand, and of the entire assets of the company in New Zealand; and shall, in addition to the annual statements of its whole business required under sections [16](#DLM169748), [17](#DLM169750), [21](#DLM169761), and [78](#DLM170705) hereof, prepare separate statements of its business transacted in New Zealand, in the forms in Schedules [2](#DLM170722), [3](#DLM170724), [4](#DLM170726), [5](#DLM170730), and [20](#DLM170762) hereto; and such statements shall be deposited with the chief executive of the Ministry of Economic Development within 9 months of the expiration of the financial year of the company.
 
-Every company shall keep a separate account of all its life insurance business transacted in New Zealand, and of the entire assets of the company in New Zealand; and shall, in addition to the annual statements of its whole business required under sections sixteen, seventeen, twenty-one, and seventy-eight hereof, prepare separate statements of its business transacted in New Zealand, in the forms in the Second, Third, Fourth, Fifth, and Twentieth Schedules hereto; and such statements shall be deposited with the Minister of Finance within five months of the expiration of the financial year of the company.
+(2) Every statement deposited under subsection [(1)](#DLM170708) of this section (except a statement in the form set out in Schedule [20](#DLM170762) to this Act) shall be accompanied by a written report prepared by an auditor who is qualified,—
+
+- (a) In the case of a company registered under the Companies Act 1955, in accordance with section 165 of that Act; or
+- (b) In the case of any other company, in accordance with section [199](../1993/105-companies-act-1993.md#DLM320887) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+
+(3) For the purposes of this section, sections 163 to 166 of the Companies Act 1955 and sections [196 to 207](../1993/105-companies-act-1993.md#DLM320877) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, shall apply with such modifications as may be necessary.
+
+1884 No 31 s 46
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 20 October 1972, by section 2(1) Life Insurance Amendment Act 1972 (1972 No 78) by substituting the words “Secretary for Justice” for the words “Minister of Finance”.
+- Subsection (1) was amended, as from 6 December 1983, by section 17 Life Insurance Amendment Act 1983 (1983 No 50) by substituting the words “within 9 months of” for the words “within 5 months of”.
+- Subsection (1) was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
+- Subsection (1) was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+- The original subsections (2) and (3) were inserted, as from 8 November 1974, by section 11 Life Insurance Amendment Act 1974 (1974 No 146).
+- Subsections (2) and (3) were substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+
+</details>
+
+<a id="DLM170715"></a>
+
+#### 79A Secretary of Commerce may require further information
+
+On receiving any statement required by section [78](#DLM170705) or section [79](#DLM170708) of this Act the chief executive of the Ministry of Economic Development may, by notice in writing served on the company depositing the statement, require that company, within such period (being not less than 14 days after the date of service) or extended period as he may allow, to supply him with such explanation of, or such further information relating to, the subject-matter of the statement as he may consider necessary for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 79A was inserted, as from 8 November 1974, by section 12 Life Insurance Amendment Act 1974 (1974 No 146).
+- Section 79A was amended, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Secretary of Commerce” for the words “Secretary for Justice”.
+- Section 79A was amended, as from 6 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
+
+</details>
 
 <a id="DLM170719"></a>
 
-#### 80 Penalty for non-compliance with Act.
+#### 80 Penalty for non-compliance with Act
 
-**1884, No. 31, sec. 47**
+Every company which makes default in complying with the requirements of this Part of this Act, and continues in such default for 7 days after notice by the said Minister or any person interested in the matter of such default, is liable to a fine not exceeding $100 for every day during which the default continues.
 
-Every company which makes default in complying with the requirements of this Part of this Act, and continues in such default for seven days after notice by the said Minister or any person interested in the matter of such default, is liable to a fine not exceeding fifty pounds for every day during which the default continues.
+1884 No 31 s 47
 
-**SCHEDULES.**
+<details><summary>Amendment history</summary>
 
-<a id="LMS1472225"></a>
+- The expression “$100” was substituted, as from 10 July 1967, for the expression “fifty pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
-## FIRST SCHEDULE. Enactments consolidated.
+</details>
 
-1873, No. 18.—“The Life Assurance Companies Act, 1873.”
+<a id="DLM170721"></a>
 
-1884, No. 31.—“The Life Assurance Policies Act, 1884.”
+## Schedule 1 Enactments consolidated
 
-1885, No. 20.—“The Life Assurance Policies Act 1884 Amendment Act, 1885.”
+Section [1(2)](#DLM169547)
 
-1903, No. 63.—“The Life Assurance Policies Act Amendment Act, 1903.”
+1873, No 18—The Life Assurance Companies Act 1873.
 
-<a id="LMS1472227"></a>
+1884, No 31—The Life Assurance Policies Act 1884.
 
-## SECOND SCHEDULE
+1885, No 20—The Life Assurance Policies Act 1884 Amendment Act 1885.
 
-Section 16. 1873, No. 18, First Schedule.
+1903, No 63—The Life Assurance Policies Act 1884 Amendment Act 1903.
 
-<a id="LMS1472226"></a>
+<a id="DLM170722"></a>
 
-### Revenue Account of the \_\_\_\_ , for the Year ending \_\_\_\_
+## Schedule 2
 
-|  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 19. (*Date*,) |  | £ | s. | d. | 19. (*Date*,) |  | £ | s. | d. |
-|  | Amount of funds at the beginning of the year |  |  |  |  | Claims under policies and additions thereto, after deduction of sums reassured |  |  |  |
-|  | Premiums received on new policies, assuring £  \_\_\_\_ , during the year, after deduction of reassurance premiums |  |  |  |  | Surrenders |  |  |  |
-|  | Renewal premiums received during the year on policies, assuring £  \_\_\_\_ , after deduction of reassurance premiums |  |  |  |  | Annuities |  |  |  |
-|  | Consideration received for annuities granted during the year |  |  |  |  | Dividends to policyholders |  |  |  |
-|  | All other premiums received during the year, after deduction of reassurance premium |  |  |  |  | Other payments to policyholders (*Items to be given*) |  |  |  |
-|  | Interest and dividends Other receipts (*Accounts to be specified*) |  |  |  |  | Commission on first premiums |  |  |  |
-|  |  |  |  |  |  | Commission on renewal premiums |  |  |  |
-|  |  |  |  |  |  | Agents’ travelling - expenses and salaries |  |  |  |
-|  |  |  |  |  |  | Medical fees and salaries |  |  |  |
-|  |  |  |  |  |  | Salaries of other officers and employees |  |  |  |
-|  |  |  |  |  |  | Advertising |  |  |  |
-|  |  |  |  |  |  | Other expenses of management (Accounts to be specified) |  |  |  |
-|  |  |  |  |  |  | Dividends and bonuses to shareholders (if any) |  |  |  |
-|  |  |  |  |  |  | Other payments (*Accounts to be specified*) |  |  |  |
-|  |  |  |  |  |  | Amount of funds at the end of the year, as per Third Schedule |  |  |  |
-|  | £ |  |  |  |  | £ |  |  |  |
+Sections [16](#DLM169748), [79](#DLM170708)
 
-Note 1.—Companies having separate accounts for annuities to return the particulars of their annuity business in a separate statement.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.second_gph.135_v1.jpg)
 
-Note 2.—Items in this and in the accounts in the Fourth and Sixth Schedules should be the net amounts, after deduction of the amounts paid and received in respect of reassurances.
+<a id="DLM170724"></a>
 
-<a id="LMS1472229"></a>
+## Schedule 3
 
-## THIRD SCHEDULE.
+Sections [16](#DLM169748), [79](#DLM170708)
 
-Section 16. 1873, No. 18, Second Schedule.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.third_gph.136_v1.jpg)
 
-<a id="LMS1472228"></a>
+<a id="DLM170726"></a>
 
-### Balance-sheet of the \_\_\_\_ , on the \_\_\_\_ ,19 \_\_\_\_
+## Schedule 4
 
-| Liabilities. |  |  |  | £ | s. | d. | Assets. | £ | s. | d. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Shareholders’ capital paid up (if any) Assurance Fund |  |  |  |  |  |  | Mortgages on property within the United Kingdom |  |  |  |
-| Assurance Fund |  |  |  |  |  |  | Mortgages on property out of the United Kingdom |  |  |  |
-| Annuity Fund (if any) |  |  |  |  |  |  | Loans on the company’s policies Investments— |  |  |  |
-| Other funds (if any) (*To be specified*) |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  | In New Zealand Government securities |  |  |  |
-|  | £ | s. | d. |  |  |  | In British Government securities |  |  |  |
-| Total funds, as per Second Schedule |  |  |  |  |  |  | In Indian and Colonial Government securitie |  |  |  |
-| Claims admitted but not paid\* |  |  |  |  |  |  | In foreign Government securities |  |  |  |
-| Claims in process of adjustment, or adjusted and not due |  |  |  |  |  |  | In railway and other debentures and debenture stocks |  |  |  |
-| Annuities due and unpaid |  |  |  |  |  |  | In railway shares (preference and ordinary |  |  |  |
-| Other sums owing by the company\* (*Accounts to be specified*) |  |  |  |  |  |  | In house property |  |  |  |
-|  |  |  |  |  |  |  | In other investments (*To be specified*) |  |  |  |
-|  |  |  |  |  |  |  | Loans upon personal security |  |  |  |
-|  |  |  |  |  |  |  | Agents’ balances |  |  |  |
-|  |  |  |  |  |  |  | Outstanding premiums on policies in force on above date |  |  |  |
-|  |  |  |  |  |  |  | Outstanding interest |  |  |  |
-|  |  |  |  |  |  |  | Cash— |  |  |  |
-|  |  |  |  |  |  |  | On deposit £ |  |  |  |
-|  |  |  |  |  |  |  | In hand and on current account |  |  |  |
-|  |  |  |  |  |  |  | Other assets (*To be specified*) |  |  |  |
-| £ |  |  |  |  |  |  | £ |  |  |  |
-
-\* These items are included in the corresponding items in the Second Schedule.
-
-<a id="LMS1472231"></a>
+Sections [17](#DLM169750), [79](#DLM170708)
 
-## FOURTH SCHEDULE.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.fourth_gph.137_v1.jpg)
 
-Section 17. Ibid, Third Schedule.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.fourth_gph.138_v1.jpg)
 
-<a id="LMS1472230"></a>
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.fourth_gph.139_v1.jpg)
 
-### Revenue Accounts of the \_\_\_\_ , for the Year ending \_\_\_\_ , 19 \_\_\_\_
+<a id="DLM170730"></a>
 
-###### (No. 1.) Life Assurance Account
-
-|  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| (*Date*.) | Amount of Life Assurance Fund at the beginning of the year | £ | s. | d. | (*Date*.) | Claims under life policies, and additions thereto, after deduction of sumsreassured | £ | s. | d. |
-| Premiums received on new policies, assuring £  \_\_\_\_ , during the year, after deduction of reassurance premiums |  |  |  |  |  | Surrender |  |  |  |
-| Renewal premiums received during the year on policies, assuring £  \_\_\_\_ , after deduction of reassurance premiums |  |  |  |  |  | Annuitie |  |  |  |
-| Consideration received for annuities granted during the year |  |  |  |  |  | Dividends to policyholders |  |  |  |
-| All other premiums received during the year,; after deduction of reassurance premiums |  |  |  |  |  | Other payments to policyholders (*Items to be give*) |  |  |  |
-| Interest and dividends |  |  |  |  |  | Commission on first premiums |  |  |  |
-| Other receipts (*Accounts to be specified*) |  |  |  |  |  | Commission on renewal premium |  |  |  |
-|  |  |  |  |  |  | Agents’ travelling-expenses and salaries |  |  |  |
-|  |  |  |  |  |  | Medical fees and salaries |  |  |  |
-|  |  |  |  |  |  | Salaries of other officers and employees |  |  |  |
-|  |  |  |  |  |  | Advertising |  |  |  |
-|  |  |  |  |  |  | Other expenses of management (*Accounts to be specified*) |  |  |  |
-|  |  |  |  |  |  | Dividends and bonuses to shareholders (if any) |  |  |  |
-|  |  |  |  |  |  | Other payments (*Accounts to be specified*) |  |  |  |
-|  |  |  |  |  |  | Amount of Lite Assurance Fund at the end of the year, as per Fifth Schedule |  |  |  |
-|  |  | £ |  |  |  | £ |  |  |  |
-
-Note.—Companies having separate accounts for annuities to return the particulars of their annuity business in a separate statement.
-
-###### (No. 2.) Fire Account
-
-|  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| (Date.) | Amount of Fire Assurance Fund at the beginning of the year | £ | s. | d. | (Date.) | Losses by fire, after deduction of reassurance | £ | s. | d. |
-|  | Premiums received, after dededuction of reassurances |  |  |  |  | Expenses of managemen |  |  |  |
-|  | Other receipts (*To be specified*) |  |  |  |  | Commission |  |  |  |
-|  |  |  |  |  |  | Other payments (*To be specified*) |  |  |  |
-|  |  |  |  |  |  | Amount of Fire Assurance Fund at the end of the year, Assurance per Fifth Schedul |  |  |  |
-|  | £ |  |  |  |  | £ |  |  |  |
-
-Note.—When Marine or any other branch of business is carried on, the income and expenditure thereof to be in like manner stated in a separate account.
-
-###### (No. 3.) Profit and Loss Account
-
-|  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| (Date.) | Balance of last year’s account | £ | s. | d. | (Date.) | Dividends and bonuses to shareholde | £ | s. | d. |
-|  | Interest and dividends not carried to other account |  |  |  |  | Expenses not charged to other accounts |  |  |  |
-|  | Profit realised (*Accounts to be specified*) |  |  |  |  | Loss realised (*Accounts to be specified*) |  |  |  |
-|  | Other receipts |  |  |  |  | Other payments |  |  |  |
-|  |  |  |  |  |  | Balance, as per Fifth Schedule |  |  |  |
-|  | £ |  |  |  |  | £ |  |  |  |
-
-Note.—This account is not required if the items have been incorporated in the other accounts of this Schedule.
-
-<a id="LMS1472233"></a>
-
-## FIFTH SCHEDULE.
-
-Section 17. 1873, No. 18, Fourth Schedule.
-
-<a id="LMS1472232"></a>
-
-### Balance-sheet of the \_\_\_\_ , on the \_\_\_\_ , 19 \_\_\_\_
-
-| Liabilities. |  |  |  | £ | s. | d. | Assets. | £ | s. | d. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Shareholders’ capital |  |  |  |  |  |  | Mortgages on property within the United Kingdom |  |  |  |
-| General Reserve Fund (if any) |  |  |  |  |  |  | Mortgages on property out of the United Kingdom |  |  |  |
-| Life Assurance Fund\* |  |  |  |  |  |  | Loans on the company’s policies |  |  |  |
-| Annuity Fund (if any)\* |  |  |  |  |  |  | Investments— |  |  |  |
-| Fite Fund |  |  |  |  |  |  | In New Zealand Government securities |  |  |  |
-| Marine Fund |  |  |  |  |  |  | In British Government securities |  |  |  |
-| Profit and loss (if any) |  |  |  |  |  |  | In Indian and Colonial Government securities |  |  |  |
-| Other funds (if any) (*To be specified*) |  |  |  |  |  |  |  |  |  |  |
-|  | £ | s. | d. |  |  |  | In foreign Government securities |  |  |  |
-| Claims under life policies admitted but not yet paid |  |  |  |  |  |  | In railway and other debentures and debenture stocks |  |  |  |
-| Claims in process of adjustment, or adjusted and not due |  |  |  |  |  |  | In railway shares (preference and ordinary) |  |  |  |
-| Claims resisted by the company Annuities due and unpaid |  |  |  |  |  |  | In house property |  |  |  |
-| Outstanding marine losses |  |  |  |  |  |  | In other investments (*To be specified*) |  |  |  |
-| Other sums owing by the company (*Accounts to be specified*) |  |  |  |  |  |  | Loans upon personal security |  |  |  |
-|  |  |  |  |  |  |  | Agents’ balances |  |  |  |
-|  |  |  |  |  |  |  | Outstanding premiums on policies in force on the above date |  |  |  |
-|  |  |  |  |  |  |  | Outstanding interest |  |  |  |
-|  |  |  |  |  |  |  | Cash— |  |  |  |
-|  |  |  |  |  |  |  | On deposit £ |  |  |  |
-|  |  |  |  |  |  |  | In hand and on current account |  |  |  |
-|  |  |  |  |  |  |  | Other assets (*To be specified*) |  |  |  |
-| £ |  |  |  |  |  |  | £ |  |  |  |
-
-\* If the Life Assurance Fund is, in accordance with section 3 of this Act, a separate trust fund for the sole security of the life-policy holders, a separate balance-sheet for the life branch may be given in the form contained in the Third Schedule. In other respects the company is to observe the above form. (See also note to Third Schedule.)
-
-<a id="LMS1472235"></a>
-
-## SIXTH SCHEDULE.
-
-Section 18. 1873, No. 18, Fifth Schedule.
-
-<a id="LMS1472234"></a>
-
-### Statement respecting the Valuation of the Liabilities under Life Policies \_\_\_\_ and Annuities of the \_\_\_\_ , to be made by the Actuary
-
-###### (*The answers should be numbered to accord with the numbers of the corresponding questions*.)
-
-- (1.) The date up to which the valuation is made.
-- (2.) The principles upon which the valuation and distribution of profits among the policyholders are made, and whether these principles were determined by the instrument constituting the company, or by its regulations or by-laws, or otherwise.
-- (3.) The table or tables of mortality used in the valuation.
-- (4.) The rate or rates of interest assumed in the calculations.
-- (5.) The proportion of the annual premium income (if any) reserved as a provision for future expenses and profits. (If *none, state how this provision is made*.)
-- (6.) The Consolidated Revenue Account since the last valuation, or, in case of a company which has made no valuation, since the commencement of the business. (*This return should be made in the form annexed*.)
-- (7.) The liabilities of the company under life policies and annuities at the date of the valuation, showing the number of policies, the amount assured, and the amount of premiums payable annually under each class of policies, both with and without participation in profits, and also the net liabilities and assets of the company, with the amount of surplus or deficiency. (*These returns should be made in the forms annexed*.)
-- (8.) The time during which a policy must be in force in order to entitle it to share in the profits.
-- (9.) The results of the valuation, showing—
-  - (1.) The total amount of profit made by the company.
-  - (2.) The amount of profit divided among the policyholders, and the number and amount of the policies which participated.
-  - (3.) Specimens of bonuses allotted to policies for £100 effected at the respective ages of twenty, thirty, forty, and fifty, and having been respectively in force for five years, ten years, and upwards, at intervals of five years respectively, together with the amounts apportioned under the various modes in which the bonus might be received.
-
-###### (Form referred to under heading No. 6 in the Sixth Schedule.) *Consolidated Revenue Account of the for years, commencing, and ending*
-
-|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Amounts of funds on  \_\_\_\_ , 19  \_\_\_\_ , the beginning of | £ | s. | d. | Claims under policies, and additions thereto, after deduction of sums reassured | £ | s. | d. |
-| Premiums received on new policies, assuring £  \_\_\_\_ , after deduction of reassurance premiums |  |  |  | Surrenders |  |  |  |
-| Renewal premiums received on policies, assuring £  \_\_\_\_ , after deduction of reassurance premium |  |  |  | Annuities |  |  |  |
-| Consideration received for annuities grante |  |  |  | Dividends to policyholders |  |  |  |
-| All other premiums received, after deduction of reassurance premiums |  |  |  | Other payments to policyholders (*Items to be given*) |  |  |  |
-| Interest and dividends |  |  |  | Commission on first premiums |  |  |  |
-| Other receipts (*Accounts to be specified*) |  |  |  | Commission on renewal premium |  |  |  |
-|  |  |  |  | Agents’ travelling-expenses and salaries |  |  |  |
-|  |  |  |  | Medical fees and salaries |  |  |  |
-|  |  |  |  | Salaries of other officers and employees |  |  |  |
-|  |  |  |  | Advertising |  |  |  |
-|  |  |  |  | Other expenses of management (*Accounts to be specified*) |  |  |  |
-|  |  |  |  | Dividends and bonuses to shareholders (if any) |  |  |  |
-|  |  |  |  | Other payments (*Accounts to be specified*) |  |  |  |
-|  |  |  |  | Amount of funds on  \_\_\_\_ , 19  \_\_\_\_ , the end of the period, as per Second (or Fourth) Schedule |  |  |  |
-| £ |  |  |  | £ |  |  |  |
-
-###### (Form referred to under heading No. 7 in Sixth Schedule.) *Summary and Valuation of the Policies of the \_\_\_\_ , as at* \_\_\_\_ ,19 \_\_\_\_
-
-| Description of Transactions.<br>Number of Policies. | Particulars of the Policies, for Valuation.<br>Sums Assured, and Bonuses. | Office Yearly Premiums. | Net Yearly Premiums, if ascertained. | Sums Assured, and Bonuses. | Valuation.<br>Value by the Interest.<br>Office Yearly Premiums. | Net Yearly Premiums, if computed. | Table. per Cent.<br>Net Liability. |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| ASSURANCES. |  |  |  |  |  |  |  |
-| I. *With Participation in Profits*. |  |  |  |  |  |  |  |
-| For whole term of life |  |  |  |  |  |  |  |
-| Other classes (*To be specified*) |  |  |  |  |  |  |  |
-| Extra premiums payable |  |  |  |  |  |  |  |
-| Total assurances without profits |  |  |  |  |  |  |  |
-| II. *Without Participation in Profits*. |  |  |  |  |  |  |  |
-| For whole term of life |  |  |  |  |  |  |  |
-| Other classes (*To be specified*) |  |  |  |  |  |  |  |
-| Extra premiums payable |  |  |  |  |  |  |  |
-| Total assurances without profits |  |  |  |  |  |  |  |
-| Total assurances |  |  |  |  |  |  |  |
-| Deduct reassurances |  |  |  |  |  |  |  |
-| Net amount of assurances |  |  |  |  |  |  |  |
-| Adjustments (if any) |  |  |  |  |  |  |  |
-| ANNUITIES. |  |  |  |  |  |  |  |
-| Immediate |  |  |  |  |  |  |  |
-| Other classes (*To be specified*) |  |  |  |  |  |  |  |
-| Total of the results |  |  |  |  |  |  |  |
+## Schedule 5
 
-The term “extra premium” in this Act shall be taken to mean the charge for any risk not provided for in the minimum contract premium. If policies are issued in or for any country at rates of premium deduced from tables other than the European mortality tables adopted by the company, separate Schedules similar in form to the above must be furnished.
+Sections [17](#DLM169750), [79](#DLM170708)
 
-###### (Form referred to under heading No. 7 in Sixth Schedule.) *Valuation Balance-sheet of \_\_\_\_ , as at* \_\_\_\_ ,19 \_\_\_\_
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.fifth_gph.140_v1.jpg)
 
-| Dr. |  | £ | Cr. |  | £ |
-| --- | --- | --- | --- | --- | --- |
-|  | To net liability under assurance and annuity transactions (as per summary statement provided in Sixth Schedule) |  |  | By life assurance and annuity funds (as per balance-sheet under Third or Fifth Schedule |  |
-|  | To surplus (if any) |  |  | By deficiency (if any) |  |
-|  | £ |  | £ |  |  |
+<a id="DLM170732"></a>
 
-<a id="LMS1472237"></a>
+## Schedule 6 Statement respecting the valuation of the liabilities under life policies and annuities of the \_\_\_\_ , to be made by the actuary
 
-## SEVENTH SCHEDULE.
+Section [18](#DLM169755)
 
-Sections 19, 64. 1873, No. 18, Sixth Schedule.
+|  |
+| --- |
+| (*The answers should be numbered to accord with the numbers of the corresponding questions*) |
 
-<a id="LMS1472236"></a>
+- (1) The date up to which the valuation is made.
+- (2) The principles upon which the valuation and distribution of profits among the policyholders are made, and whether these principles were determined by the instrument constituting the company, or by its regulations or bylaws, or otherwise.
+- (3) The table or tables of mortality used in the valuation.
+- (4) The rate or rates of interest assumed in the calculations.
+- (5) The proportion of the annual premium income (if any) reserved as a provision for future expenses and profits. (If none, state how this provision is made.)
+- (6) The Consolidated Revenue Account since the last valuation, or, in case of a company which has made no valuation, since the commencement of the business. (This return should be made in the form annexed.)
+- (7) The liabilities of the company under life policies and annuities at the date of the valuation, showing the number of policies, the amount assured, and the amount of premiums payable annually under each class of policies, both with and without participation in profits, and also the net liabilities and assets of the company, with the amount of surplus or deficiency. (These returns should be made in the forms annexed.)
+- (8) The time during which a policy must be in force in order to entitle it to share in the profits.
+- (9) The results of the valuation, showing—
+  - (1) The total amount of profit made by the company.
+  - (2) The amount of profit divided among the policyholders, and the number and amount of the policies which participated.
+  - (3) Specimens of bonuses allotted to policies for $200 effected at the respective ages of 20, 30, 40, and 50, and having been respectively in force for 5 years, 10 years, and upwards, at intervals of 5 years respectively, together with the amounts apportioned under the various modes in which the bonus might be received.
 
-### Statement of the Life Assurance and Annuity Business of the \_\_\_\_ , on \_\_\_\_ the \_\_\_\_ , 19
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.6_frm.179_gph.181_v1.jpg)
 
-(*The answers should be numbered to accord with the numbers of the corresponding questions. Statements of reassurances, corresponding to the statements in respect of assurances under headings* 2, 3, 4, 5, *and* 6, *are to be given*.)
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.6_frm.179_gph.182_v2.jpg) (Form referred to under heading No. 7 in Sixth Schedule) Summary and Valuation of the Policies of the, as at 19
 
-- (1.) The published table or tables of premiums for assurances for the whole term of life which are in use at the date above mentioned.
-- (2.) The total amount assured on lives for the whole term of life which are in existence at the date above mentioned, distinguishing the portions assured with and without profits, stating separately the total reversionary bonuses, and specifying the sums assured for each year of life from the youngest to the oldest ages.
-- (3.) The amount of premiums receivable annually for each year of life, after deducting the abatements made by the application of bonuses in respect of the respective assurances mentioned under heading No. 2, distinguishing ordinary from extra premiums.
-- (4.) The total amount assured under classes of assurance business other than for the whole term of life, distinguishing the sums assured under each class, and stating separately the amount assured with and without profits, and the total amount of reversionary bonuses.
-- (5.) The amount of premiums receivable annually in respect of each such special class of assurances mentioned under heading No. 4, distinguishing ordinary from extra premiums.
-- (6.) The total amount of premiums which has been received from the commencement upon all policies under each special class mentioned under heading No. 4, which are in force at the date above mentioned.
-- (7.) The total amount of immediate annuities on lives, distinguishing the amounts for each year of life.
-- (8.) The amount of all annuities other than those specified under heading No. 7, distinguishing the amount of annuities payable under each class, the amount of premiums annually receivable, and the amount of consideration-money receivable in respect of each such class, and the total amount of premiums received from the commencement upon all deferred annuities.
-- (9.) The average rate of interest at which the Life Assurance Fund of the company was invested at the close of each year during the period since the last investigation.
-- (10.) A table of minimum values (if any) allowed for the surrender of policies for the whole term of life, and for endowments and endowment assurances, or a statement of the method pursued in calculating such surrender values, with instances of its application to policies of different standing and taken out at various interval ages, from the youngest to the oldest.
+<a id="DLM170736"></a>
 
-  Separate statements to be furnished for business at other than European rates, together with a statement as to the manner in which policies on unhealthy lives are dealt with.
+## Schedule 7 Statement of the life assurance and annuity business of the \_\_\_\_ , on the \_\_\_\_ , 19 \_\_\_\_
 
-<a id="LMS1472238"></a>
+Sections [19](#DLM169757), [64](#DLM170336)
 
-## EIGHTH SCHEDULE. Ordinary Transfer.\*
+|  |
+| --- |
+| (*The answers should be numbered to accord with the numbers of the corresponding questions. Statements of reassurances, corresponding to the statements in respect of assurances under headings 2, 3, 4, 5, and 6, are to be given*) |
 
-Section 43(1). 1884, No. 31, First Schedule.
+- (1) The published table or tables of premiums for assurances for the whole term of life which are in use at the date above-mentioned.
+- (2) The total amount assured on lives for the whole term of life which are in existence at the date above-mentioned, distinguishing the portions assured with and without profits, stating separately the total reversionary bonuses, and specifying the sums assured for each year of life from the youngest to the oldest ages.
+- (3) The amount of premiums receivable annually for each year of life, after deducting the abatements made by the application of bonuses in respect of the respective assurances mentioned under heading No 2, distinguishing ordinary from extra premiums.
+- (4) The total amount assured under classes of assurance business other than for the whole term of life, distinguishing the sums assured under each class, and stating separately the amount assured with and without profits, and the total amount of reversionary bonuses.
+- (5) The amount of premiums receivable annually in respect of each such special class of assurances mentioned under heading No 4, distinguishing ordinary from extra premiums.
+- (6) The total amount of premiums which has been received from the commencement upon all policies under each special class mentioned under heading No 4, which are in force at the date above-mentioned.
+- (7) The total amount of immediate annuities on lives, distinguishing the amounts for each year of life.
+- (8) The amount of all annuities other than those specified under heading No 7, distinguishing the amount of annuities payable under each class, the amount of premiums annually receivable, and the amount of consideration money receivable in respect of each such class, and the total amount of premiums received from the commencement upon all deferred annuities.
+- (9) The average rate of interest at which the Life Assurance Fund of the company was invested at the close of each year during the period since the last investigation.
+- (10) A table of minimum values (if any) allowed for the surrender of policies for the whole term of life, and for endowments and endowment assurances, or a statement of the method pursued in calculating such surrender values, with instances of its application to policies of different standing and taken out at various interval ages, from the youngest to the oldest.
 
-| Date of Transfer.<br>Name in full. | Signature of Transferor.<br>Address. | Witness.<br>Occupation. | Transferee. | Signature of Transferee. | Witness. | Date of Registration of Transfer. | Signature of Secretary |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |
+Separate statements to be furnished for business at other than European rates, together with a statement as to the manner in which policies on unhealthy lives are dealt with.
 
-\* By this form of transfer an absolute assignment of the policy is effected.
+<a id="DLM170738"></a>
 
-<a id="LMS1472240"></a>
+## Schedule 8 Ordinary transfer\*
 
-## NINTH SCHEDULE. Memorandum of Registration of Assignment.
+Section [43(1)](#DLM170306)
 
-Section 43(2), 1884, No. 31, Third Schedule.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.eighth_gph.147_v1.jpg)
 
-Assignment of within policy to  \_\_\_\_ , of  \_\_\_\_ , registered this  \_\_\_\_  day of  \_\_\_\_ , 19  \_\_\_\_ , at  \_\_\_\_  o’clock in the  \_\_\_\_  noon.
+<a id="DLM170740"></a>
 
-, Secretary.
+## Schedule 9 Memorandum of registration of assignment
 
-<a id="LMS1472242"></a>
+Section [43(2)](#DLM170306)
 
-## TENTH SCHEDULE. Assignment by Way of a Surrender to the Company liable under the Policy.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.ninth_gph.148_v1.jpg)
 
-Section 43(5). Ibid, Second Schedule.
+<a id="DLM170742"></a>
 
-I, A. B,, being the holder of policy numbered  \_\_\_\_  in the books of the \[*Here set out name of company*\], insuring £  \_\_\_\_  on the life of  \_\_\_\_ , in consideration of the sum of £  \_\_\_\_  paid to me by the said  \_\_\_\_ , the receipt of which sum I do hereby acknowledge, do hereby surrender and yield up the said policy to the said  \_\_\_\_ , and do hereby for ever discharge, acquit, and release the said  \_\_\_\_ , its successors and assigns, of and from the said policy, and all moneys payable thereunder, and all actions, suits, claims, and demands on account thereof or in relation thereto.
+## Schedule 10 Assignment by way of a surrender to the company liable under the policy
 
-In witness whereof I have hereunto subscribed my name this  \_\_\_\_  day of  \_\_\_\_ , 19.
+Section [43(5)](#DLM170306)
 
-A. B.,<br>Assignor.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.tenth_gph.149_v1.jpg)
 
-Signed by the above-named A. B.<br>in the presence of—
+<a id="DLM170744"></a>
 
-G. H.,<br>\[*Occupation and address*\].
+## Schedule 11 Mortgage
 
-<a id="LMS1472244"></a>
+Section [44(1)](#DLM170308)
 
-## ELEVENTH SCHEDULE. Mortgage.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.eleventh_gph.150_v1.jpg)
 
-Section 44(1). Ibid, Fourth Schedule.
+<a id="DLM170746"></a>
 
-A. B., being the holder of policy numbered  \_\_\_\_  in the books of the \[*Here set out name of company*\], (subject, however, to \[*Here state prior mortgages, if any*\]), insuring £  \_\_\_\_  on the life of  \_\_\_\_ , in consideration of the sum of £  \_\_\_\_  this day lent and advanced to him by E. F., of  \_\_\_\_  \[*Or*, *if consideration not an advance of money, here state the consideration for which mortgage given*\], doth hereby, for himself, his executors, administrators, and assigns, all hereinafter, and also in the covenants, powers, and agreements implied herein by “The Life Insurance Act, 1908,” referred to as and included in the term “mortgagor,” covenant with the said E. F., his executors, administrators, and assigns, all hereinafter, and also in the said implied covenants, powers, and agreements, referred to as “the mortgagee,” that he will repay the said principal sum of £  \_\_\_\_  on the  \_\_\_\_  day of  \_\_\_\_ ,19  \_\_\_\_ , together with interest thereon or on so much thereof as for the time being remains unpaid, in the meantime and until repaid, at the rate of £  \_\_\_\_  per centum per annum, payable by  \_\_\_\_  payments on the  \_\_\_\_  day of the  \_\_\_\_  months of  \_\_\_\_  in each year \[*or, if mortgage not given to secure a loan, strike out previous covenants, and here set out covenant to perform the obligation for the securing of which mortgage is given*\].\[*Here set out special covenants, if any*\]; and, for the better securing to the mortgagee the performance of the covenants herein set forth, the mortgagor hereby mortgages to the mortgagee all his right, title, and interest in the said policy above described.
+## Schedule 12 Memorandum of registration of mortgage on policy
 
-In witness whereof the mortgagor has hereunto subscribed his name this  \_\_\_\_  day of  \_\_\_\_ , 19.
+Section [44(2)](#DLM170308)
 
-A. B.,<br>Mortgager.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twelfth_gph.151_v1.jpg)
 
-Signed by the above-named A. B., as<br>mortgagor, in the presence of—
+<a id="DLM170748"></a>
 
-G. H.,<br>\[*Occupation and address*\].
+## Schedule 13 Memorandum of registration of mortgage on mortgage
 
-<a id="LMS1472246"></a>
+Section [44(2)](#DLM170308)
 
-## TWELFTH SCHEDULE. Memorandum of Registration of Mortgage on Policy.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.thirteenth_gph.152_v1.jpg)
 
-Section 44(2). 1884, No. 31, Seventh Schedule.
+<a id="DLM170750"></a>
 
-Mortgage of the within policy to  \_\_\_\_ , of  \_\_\_\_ , registered this  \_\_\_\_  day of  \_\_\_\_ , 19, at  \_\_\_\_  o’clock in the noon.
+## Schedule 14 Covenants, powers conditions, and agreements to be implied in mortgages not being mortgages to the company liable under the policy mortgaged
 
-, Secretary.
+Section [45(1)](#DLM170312)
 
-<a id="LMS1472248"></a>
+ON the part of the mortgagor,—
 
-## THIRTEENTH SCHEDULE. Memorandum of Registration of Mortgage on Mortgage.
-
-Section 44(2). Ibid, Eighth Schedule.
-
-This mortgage registered this  \_\_\_\_  day of  \_\_\_\_ , 19, at  \_\_\_\_  o’clock in the  \_\_\_\_  noon.
-
-, Secretary.
-
-<a id="LMS1472249"></a>
-
-## FOURTEENTH SCHEDULE. Covenants, Powers, Conditions, and Agreements to be implied in Mortgages not being Mortgages to the Company liable under the Policy mortgaged.
-
-Section 45(1). Ibid, Fifth Schedule
-
-On the part of the mortgagor,—
-
-- (a.) That during the continuance of this mortgage the mortgagor will duly and punctually, at the proper times for so doing, make all payments and do all such acts, deeds, matters, and things as are necessary to keep the policy hereby mortgaged in full force, and after making any such payment will produce to the mortgagee the receipt for the same, and will not do, or permit or suffer to be done, any act, deed, matter, or thing whereby or by means whereof the policy hereby mortgaged may lapse or become void, or become liable to lapse or become void in any manner whatsoever:
-- (b.) That if from any cause whatever the mortgagor fails or neglects to make all or any part of the payments necessary to keep the said policy in force, it shall be lawful for but not imperative on the mortgagee to make such payments on behalf of the mortgagor, and the same, with interest thereon at eight pounds per centum per annum from the date of payment by the mortgagee until repayment to him, shall be repayable by the mortgagor to the mortgagee immediately upon demand, and, until repayment, shall be a charge upon the hereby mortgaged policy, and the same shall not be redeemable until such moneys are repaid:
-- (c.) That, subject as is hereinafter mentioned, the mortgagee shall be entitled to the custody of the policy hereby mortgaged during the continuance of this mortgage:
-- (d.) That if the amount assured by the policy hereby mortgaged becomes a claim or becomes payable prior to the day mentioned in this mortgage for the payment of the principal moneys intended to be hereby secured, then and in such case the said principal moneys and interest thereon up to date shall be deemed to be due and payable to the mortgagee on the day on which the said amount became payable, in lieu of the day so mentioned in this mortgage for payment; and the mortgagee’s receipt and discharge for the payment of the said amount shall be deemed to be, to the extent thereof, a receipt and discharge of the moneys assured by the policy hereby mortgaged.
+- (a) That during the continuance of this mortgage the mortgagor will duly and punctually, at the proper times for so doing, make all payments and do all such acts, deeds, matters, and things as are necessary to keep the policy hereby mortgaged in full force, and after making any such payment will produce to the mortgagee the receipt for the same, and will not do, or permit or suffer to be done, any act, deed, matter, or thing whereby or by means whereof the policy hereby mortgaged may lapse or become void, or become liable to lapse or become void in any manner whatsoever:
+- (b) That if from any cause whatever the mortgagor fails or neglects to make all or any part of the payments necessary to keep the said policy in force, it shall be lawful for but not imperative on the mortgagee to make such payments on behalf of the mortgagor, and the same, with interest thereon at $8 percent per annum from the date of payment by the mortgagee until repayment to him shall be repayable by the mortgagor to the mortgagee immediately upon demand, and, until repayment, shall be a charge upon the hereby mortgaged policy, and the same shall not be redeemable until such money is repaid:
+- (c) That, subject as is hereinafter mentioned, the mortgagee shall be entitled to the custody of the policy hereby mortgaged during the continuance of this mortgage:
+- (d) That if the amount assured by the policy hereby mortgaged becomes a claim or becomes payable prior to the day mentioned in this mortgage for the payment of the principal money intended to be hereby secured, then and in such case the said principal money and interest thereon up to date shall be deemed to be due and payable to the mortgagee on the day on which the said amount became payable, in lieu of the day so mentioned in this mortgage for payment; and the mortgagee's receipt and discharge for the payment of the said amount shall be deemed to be, to the extent thereof, a receipt and discharge of the money assured by the policy hereby mortgaged.
 
 And, on the part of the mortgagee,—
 
-- (e.) That upon repayment of all the principal money and interest secured by this mortgage at the time herein specified for payment of the same, and upon performance and observance of such other obligations or agreements as are by this mortgage provided, he, the mortgagee, will execute a discharge of such mortgage in accordance with the provisions of “The Life Insurance Act, 1908,” and will thereupon deliver this mortgage, with such discharge indorsed thereon, and the policy hereby mortgaged, to the mortgagor:
-- (f.) That if at any time, or from time to time, during the continuance of this mortgage, the mortgagor desires to assign the policy hereby mortgaged, or to mortgage the same subject to such mortgage, he, the mortgagee, will, on reasonable notice being given to him of the mortgagor’s said desire, produce the said policy, as often and for so long as may be reasonably required, at the office of the company, and permit the said assignment or mortgage to be registered on the same.
+- (e) That upon repayment of all the principal money and interest secured by this mortgage at the time herein specified for payment of the same, and upon performance and observance of such other obligations or agreements as are by this mortgage provided, he, the mortgagee, will execute a discharge of such mortgage in accordance with the provisions of the Life Insurance Act 1908, and will thereupon deliver this mortgage, with such discharge endorsed thereon, and the policy hereby mortgaged to the mortgagor:
+- (f) That if at any time, or from time to time, during the continuance of this mortgage, the mortgagor desires to assign the policy hereby mortgaged, or to mortgage the same subject to such mortgage, he, the mortgagee, will, on reasonable notice being given to him of the mortgagor's said desire, produce the said policy, as often and for so long as may be reasonably required, at the office of the company, and permit the said assignment or mortgage to be registered on the same.
 
 And it is declared and agreed, by and between the mortgagor and mortgagee,—
 
-That if the mortgagor makes default in payment of the principal or interest moneys secured by this mortgage, or any part thereof, on the days or times in this mortgage fixed for the payment of the same, or otherwise makes default in the observance or performance of the conditions or agreement to secure the observance or performance of which this mortgage is made, or if the mortgagor makes default in the observance or performance of any one or more of the covenants contained or implied in this mortgage, then in any of such cases it shall be lawful for the mortgagee forthwith, or at any time thereafter, to sell the hereby-mortgaged policy, or such interest therein as is mortgaged by this mortgage, in such mode and on such terms and conditions in all respects as he, in his own absolute discretion, thinks fit, with full power to buy in the same at any sale, and again offer the same for sale as often as occasion may require, or to surrender the same to the company issuing it on receiving the surrender value for the same, and to apply the proceeds of such sale, or the amount of such surrender value, first in payment of all costs, charges, and expenses to which the mortgagee has been put in connection with such sale or surrender or otherwise in connection with this mortgage, and next in payment of all the principal, interest, or other moneys secured by the mortgage; and the surplus (if any) shall be paid to the mortgagor.
+That if the mortgagor makes default in payment of the principal or interest money secured by this mortgage, or any part thereof, on the days or times in this mortgage fixed for the payment of the same, or otherwise makes default in the observance or performance of the conditions or agreement to secure the observance or performance of which this mortgage is made, or if the mortgagor makes default in the observance or performance of any one or more of the covenants contained or implied in this mortgage, then in any of such cases it shall be lawful for the mortgagee forthwith, or at any time thereafter, to sell the hereby mortgaged policy, or such interest therein as is mortgaged by this mortgage, in such mode and on such terms and conditions in all respects as he, in his own absolute discretion, thinks fit, with full power to buy in the same at any sale, and again offer the same for sale as often as occasion may require, or to surrender the same to the company issuing it on receiving the surrender value for the same, and to apply the proceeds of such sale, or the amount of such surrender value, first in payment of all costs, charges, and expenses to which the mortgagee has been put in connection with such sale or surrender or otherwise in connection with this mortgage and next in payment of all the principal, interest, or other money secured by the mortgage; and the surplus (if any) shall be paid to the mortgagor.
 
-<a id="LMS1472250"></a>
+<a id="DLM170751"></a>
 
-## FIFTEENTH SCHEDULE. Covenants, Powers, Conditions, and Agreements to be implied in Mortgages to the Company liable under the Policy mortgaged.
+## Schedule 15 Covenants, powers, conditions, and agreements to be implied in mortgages to the company liable under the policy mortgaged
 
-Section 45(2). 1884, No. 31. Sixth Schedule.
+Section [45(2)](#DLM170312)
 
-On the part of the mortgagor,—
+ON the part of the mortgagor,—
 
-- (a.) That interest at the rate mentioned in this mortgage, on the principal amount received under this mortgage, shall be payable by the mortgagor to the mortgagee by equal half-yearly payments on the days mentioned in this mortgage for the purpose:
-- (b.) That if the moneys insured by the policy hereby mortgaged become payable during the continuance of this mortgage, the mortgagee may deduct all principal moneys hereby secured, and all interest then due thereon, from the amount assured by the policy when paying over the same; and thereafter no further interest shall be payable to the mortgagee on the said principal moneys:
-- (c.) That if at any time during the continuance of this mortgage the total amount of principal and interest due under this mortgage, together with overdue premiums on the policy hereby mortgaged (if any), exceeds the then surrender value of such policy, or if the said policy is allowed to lapse, then and in any such case the policy hereby mortgaged shall thereupon become absolutely void.
+- (a) That interest at the rate mentioned in this mortgage, on the principal amount received under this mortgage, shall be payable by the mortgagor to the mortgagee by equal half-yearly payments on the days mentioned in this mortgage for the purpose:
+- (b) That if the money insured by the policy hereby mortgaged becomes payable during the continuance of this mortgage, the mortgagee may deduct all principal money hereby secured, and all interest then due thereon, including interest accrued to the date of the death of the assured or the maturity of the policy, as the case may be, and all other charges on the policy, from the amount assured by the policy when paying over the same; and thereafter no further interest shall be payable to the mortgagee on the said principal money:
+- (c) That if at any time during the continuance of this mortgage the total amount of principal and interest due, including interest accrued but not due, under this mortgage, together with overdue premiums on the policy hereby mortgaged (if any), interest on overdue premiums, and all other charges on the policy, exceeds the then surrender value of such policy, or if the said policy is allowed to lapse, then and in any such case the policy hereby mortgaged shall thereupon become absolutely void.
 
 And, on the part of the mortgagee,—
 
-- (d.) That if all the principal and interest moneys hereby secured are duly paid off and satisfied according to the terms and provisions of this mortgage, then and in such case, if the policy hereby mortgaged is then in full force, and has not lapsed or become void, or become liable to lapse or to be declared void, the mortgagee shall duly execute and procure to be registered, in accordance with the provisions of “The Life Insurance Act, 1908,” a discharge of this mortgage, and then shall return the said policy to the mortgagee:
-- (e.) That if and so soon as the policy hereby mortgaged has become void as above provided, such avoidance shall be held to be in full satisfaction and discharge of the principal and interest moneys due on this mortgage, and shall be deemed to acquit, release, and discharge the mortgagor of and from the same, and from all actions, suits, claims, and demands on account thereof or in relation thereto.
+- (d) That if all the principal and interest money hereby secured is duly paid off and satisfied according to the terms and provisions of this mortgage, then and in such case, if the policy hereby mortgaged is then in full force, and has not lapsed or become void, or become liable to lapse or to be declared void, the mortgagee shall duly execute and procure to be registered, in accordance with the provisions of the Life Insurance Act 1908, a discharge of this mortgage, and then shall return the said policy to the mortgagor:
+- (e) That if and so soon as the policy hereby mortgaged has become void as above provided, such avoidance shall be held to be in full satisfaction and discharge of the principal and interest money due on this mortgage, and shall be deemed to acquit, release, and discharge the mortgagor of and from the same, and from all actions, suits, claims, and demands on account thereof or in relation thereto.
 
-<a id="LMS1472252"></a>
+<details><summary>Amendment history</summary>
 
-## SIXTEENTH SCHEDULE. Memorandum of Discharge of Mortgage.
+- Paragraph (b) was amended, as from 1 April 1921, by section [6(a)](../1920/84-life-insurance-amendment-act-1920.md#DLM193424) Life Insurance Amendment Act 1920 (1920 No 84) by inserting the words “including interest accrued to the date of the death of the assured or the maturity of the policy, as the case may be, and all other charges on the policy”.
+- Paragraph (c) was amended, as from 1 April 1921, by section [6(b)](../1920/84-life-insurance-amendment-act-1920.md#DLM193424) Life Insurance Amendment Act 1920 (1920 No 84) by inserting the words “including interest accrued but not due” and the words “interest on overdue premiums and all other charges on the policy”.
 
-Section 50(1). 1884, No. 31, Ninth Schedule.
+</details>
 
-This mortgage is hereby discharged \[*If discharge be only partial, add words showing how far discharge is intended to operate*\] this  \_\_\_\_  day of  \_\_\_\_ , 19.
+<a id="DLM170754"></a>
 
-A. B.,<br>Mortgagee.
+## Schedule 16 Memorandum of discharge of mortgage
 
-Signed by the above-named A. B., as<br>mortgagee, in the presence of—
+Section [50(1)](#DLM170317)
 
-C.D.,<br>\[*Occupation and address*\].
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.sixteenth_gph.154_v1.jpg)
 
-<a id="LMS1472254"></a>
+<a id="DLM170756"></a>
 
-## SEVENTEENTH SCHEDULE. Memorandum of Registration of Discharge of Mortgage on a Policy.
+## Schedule 17 Memorandum of registration of discharge of mortgage on a policy
 
-Section 51. Ibid, Tenth Schedule.
+Section [51](#DLM170319)
 
-Discharge of mortgage to \[*If discharge is only partial, add words showing how far discharge operates*\]  \_\_\_\_ , registered this  \_\_\_\_  day of  \_\_\_\_ , 19  \_\_\_\_ , at  \_\_\_\_  o’clock in the  \_\_\_\_  noon.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.seventeenth_gph.155_v1.jpg)
 
-, Secretary.
+<a id="DLM170758"></a>
 
-<a id="LMS1472256"></a>
+## Schedule 18 Memorandum of registration of discharge of mortgage on mortgage
 
-## EIGHTEENTH SCHEDULE. Memorandum of Registration of Discharge of Mortgage on Mortgage.
+Section [51](#DLM170319)
 
-Section 51. Ibid, Eleventh Schedule.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.eighteenth_gph.156_v1.jpg)
 
-Discharge of within mortgage \[*If discharge only partial, add words showing how far discharge operates*\] registered this  \_\_\_\_  day of  \_\_\_\_ , 19  \_\_\_\_ , at  \_\_\_\_  o’clock in  \_\_\_\_  the noon.
+<a id="DLM170760"></a>
 
-, Secretary.
+## Schedule 19 Memorandum of registration on policy of title otherwise than by way of assignment
 
-<a id="LMS1472258"></a>
+Section [52](#DLM170320)
 
-## NINETEENTH SCHEDULE. Memorandum of Registration on Policy of Title otherwise than by way of Assignment.
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.nineteenth_gph.157_v1.jpg)
 
-Section 52. Ibid, Twelfth Schedule.
+<a id="DLM170762"></a>
 
-The within policy has become vested in A. B., of  \_\_\_\_ , by virtue of \[*Here state how title to policy has been acquired*\], this  \_\_\_\_  day of  \_\_\_\_ , 19  \_\_\_\_ , at  \_\_\_\_  o’clock in the  \_\_\_\_  noon.
+## Schedule 20 Statement of policies of \[*Name of company*\] as at year ended 19 \_\_\_\_
 
-, Secretary.
+Sections [78](#DLM170705), [79](#DLM170708)
 
-<a id="LMS1472264"></a>
+<details><summary>Amendment history</summary>
 
-## TWENTIETH SCHEDULE.
+- Schedule 20 was substituted, as from 6 December 1983, by section [19(1)](../1983/50-life-insurance-amendment-act-1983.md#DLM74001) Life Insurance Amendment Act 1983 (1983 No 50).
 
-Sections 78, 79. Ibid, Thirteenth Schedule.
+</details>
 
-###### Statement of Policies issued, discontinued, and existing in the \[*Name of compan**y*\] during the Year ended \_\_\_\_ , 19
+<a id="DLM170764"></a>
 
-|  | Assurance.<br>Number of Policies. | Sum assured. | Single Premium. | Annual Premium. | Endowment.<br>Number of Policies. | Sum assured. | Single Premium. | Annual Premium. | Annuity.<br>Number of Policies. | Amount of Annuity per Annum. | Consideration received. | Annual Premium. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total p licies in force at beginning of year |  |  |  |  |  |  |  |  |  |  |  |  |
-| Policies issued during the year |  |  |  |  |  |  |  |  |  |  |  |  |
-| Totals |  |  |  |  |  |  |  |  |  |  |  |  |
-| Policies discontinued during the year |  |  |  |  |  |  |  |  |  |  |  |  |
-| Total policies existing at end of year |  |  |  |  |  |  |  |  |  |  |  |  |
+### 1
 
-<a id="LMS1472260"></a>
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twentieth_pt.i_gph.159_v1.jpg)
 
-###### Particulars of Policies discontinued
+<a id="DLM170766"></a>
 
-| How discontinued.<br>Number of Policies. | Assurance.<br>Sum assured. |  | Annual Premiums. |  |  | Endowment.<br>Number of Policies. | Sum assured. | Annual Premiums. |  |  | Annuity.<br>Number of Policies. | Amount of Annuity per Annum. |  |  | Annual Premiums. |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | £ | £ | s. | d. |  | £ | £ | s. | d. |  | £ | s. | d. | £ | s. | d. |
-| By death |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| By maturity |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| By surrender |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| By lapse |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| By change |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Other causes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Totals |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+### 2 Particulars of policies issued during year ended 19 \_\_\_\_
 
-<a id="LMS1472262"></a>
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twentieth_pt.ii_gph.160_v1.jpg)
 
-###### Progress of the Business of the \[*Name of company*\]since its Establishment to
+<a id="DLM170768"></a>
 
-|  | Number of Policies. | Sums assured. |  |  | Annuity per Annum. |  |  | Annual Premiums. |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | £ | s. | d. | £ | s. | d. | £ | s. | d. |
-| Total issued |  |  |  |  |  |  |  |  |  |  |
-| Total discontinued |  |  |  |  |  |  |  |  |  |  |
-| Total existing |  |  |  |  |  |  |  |  |  |  |
+## Schedule 21 Memorandum of assignment of policy otherwise than by way of ordinary transfer to be endorsed on policy
 
-\_\_\_\_ Annual income from interest  \_\_\_\_
+Section [43(7)](#DLM170306)
 
-\_\_\_\_ Total annual income  \_\_\_\_
+<details><summary>Amendment history</summary>
+
+- This Schedule was inserted, as from 6 December 1962, by section 2(2) Life Insurance Amendment Act 1962 (1962 No 79).
+
+</details>
+
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_first_gph.162_v1.jpg)
+
+<a id="DLM170771"></a>
+
+## Schedule 22 Memorandum of mortgage of policy to be endorsed on policy
+
+Section [44(5)](#DLM170308)
+
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_second_gph.164_v1.jpg)
+
+<a id="DLM170773"></a>
+
+## Schedule 23 Memorandum of discharge of mortgage or policy to be endorsed on policy
+
+Section [50(4)](#DLM170317)
+
+<details><summary>Amendment history</summary>
+
+- This Schedule was inserted, as from 6 December 1962, by section 3(4) Life Insurance Amendment Act 1962 (1962 No 79).
+- This Schedule was amended, as from 18 November 1964, by section 2 Life Insurance Amendment Act 1964 (1964 No 98) by inserting the words “of mortgage” in the heading.
+
+</details>
+
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_third_gph.165_v1.jpg)
+
+<a id="DLM170777"></a>
+
+## Schedule 24 Table of deposits required of companies carrying on business in New Zealand on 26 July 1974
+
+Section [3](#DLM169574)
+
+<details><summary>Amendment history</summary>
+
+- The original Schedule 24 was inserted, as from 8 November 1974, by section 13 Life Insurance Amendment Act 1974 (1974 No 146).
+- This Schedule was substituted, as from 9 October 1975, by section 2(2) Life Insurance Amendment Act 1975 (1975 No 85).
+
+</details>
+
+![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_fourth_gph.167_v1.jpg)
