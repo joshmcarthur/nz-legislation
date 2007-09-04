@@ -2,6 +2,7 @@
 title: "Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/21"
 number: "SR 2006/21"
+made: "2006-02-20"
 gazetted: "2006-02-23"
 ---
 
@@ -9,13 +10,13 @@ gazetted: "2006-02-23"
 
 # Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/21-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/21-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/21-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/21/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/21-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/21-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/21-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/21/en/2007-09-04B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 These regulations are administered in the Department of Labour.
 
 <details><summary>Amendment history</summary>
 
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
+- Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2006: revoked, on 1 April 2007, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) of the Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
 
 </details>
 
@@ -33,23 +34,11 @@ Pursuant to sections [244](../../../act/public/2001/49-injury-prevention-rehabil
 
 These regulations are the Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2006.
 
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
-
 <a id="DLM367983"></a>
 
 #### 2 Commencement
 
 These regulations come into force on 1 April 2006.
-
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
 
 <a id="DLM367985"></a>
 
@@ -60,12 +49,6 @@ In these regulations,—
 **Act** means the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
 
 **residual claims levy** means the levy payable to fund the outstanding claims liability for the Residual Claims Account under section [193(1)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102454) of the Act.
-
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
 
 <a id="DLM367991"></a>
 
@@ -79,12 +62,6 @@ In these regulations,—
 
 (2) Rates of levy are expressed as dollars per $100 of earnings.
 
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
-
 <a id="DLM367993"></a>
 
 #### 5 Period to which levies relate
@@ -96,12 +73,6 @@ In these regulations,—
 
 (2) The residual claims levy relates to the periods prescribed by subclause [(1)](#DLM367993).
 
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
-
 <a id="DLM367995"></a>
 
 #### 6 Calculation of rate of levy
@@ -109,12 +80,6 @@ In these regulations,—
 (1) For the purposes of determining the rate of levy payable under regulation [7](#DLM367997), the Corporation must classify each employer and self-employed person in the classification unit that most accurately describes their activity.
 
 (2) The rate of levy payable for each $100 of earnings is the rate specified in the Schedule opposite the classification unit in which the employer or self-employed person has been classified.
-
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
 
 <a id="DLM367997"></a>
 
@@ -130,12 +95,6 @@ In these regulations,—
 - (a) the 2005/06 tax year, in respect of levies payable for the period referred to in regulation [5(1)(a)](#DLM367993); and
 - (b) the tax year ending immediately before the commencement of any period referred to in regulation [5(1)(b)](#DLM367993).
 
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
-
 <a id="DLM367999"></a>
 
 #### 8 Maximum earnings on which residual claims levy payable
@@ -145,12 +104,6 @@ In these regulations,—
 (2) The maximum amount of earnings on which an employer must pay a levy refers to the earnings paid to each employee.
 
 (3) Subclause [(2)](#DLM367997) is for the avoidance of doubt.
-
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
 
 <a id="DLM368401"></a>
 
@@ -173,23 +126,11 @@ where—
 - (b) is the earnings received by the person, as an employee, during the year
 - (c) is the levy rate (calculated for each $100 of earnings) for the classification unit in which the self-employed person has been classified.
 
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
-
 <a id="DLM368405"></a>
 
 #### 10 Levies exclusive of GST
 
 The levies calculated in accordance with these regulations are exclusive of goods and services tax.
-
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
 
 <a id="DLM368407"></a>
 
@@ -200,12 +141,6 @@ For the purposes of section [244](../../../act/public/2001/49-injury-prevention-
 - (a) in the case of an employer, at $20; and
 - (b) in the case of a self-employed person, at $50.
 
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
-
 <a id="DLM368409"></a>
 
 #### 12 Revocation and saving
@@ -214,23 +149,11 @@ For the purposes of section [244](../../../act/public/2001/49-injury-prevention-
 
 (2) Despite subclause [(1)](#DLM368409), the Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2005 continue to apply in respect of the period commencing on 1 April 2005 and ending with the close of 31 March 2006 as if they had not been revoked.
 
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
-
 <a id="DLM368411"></a>
 
 ## Schedule Classifications and Levies
 
 rr 4, 6
-
-<details><summary>Amendment history</summary>
-
-- These Regulations were revoked, as from 1 April 2007, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md)Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007 (SR 2007/72).
-
-</details>
 
 | **Classification unit number** | **Classification unit** | **Levy rate per $100 of earnings** |
 | --- | --- | --- |
