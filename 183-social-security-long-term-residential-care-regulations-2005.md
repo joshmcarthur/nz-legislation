@@ -1,0 +1,414 @@
+---
+title: "Social Security (Long-term Residential Care) Regulations 2005"
+work: "secondary-legislation/pco-drafted/2005/183"
+number: "SR 2005/183"
+gazetted: "2005-06-30"
+---
+
+<a id="DLM336034"></a>
+
+# Social Security (Long-term Residential Care) Regulations 2005
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+These regulations are administered in the Ministry of Social Development and the Ministry of Health.
+
+Pursuant to section [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+<a id="DLM336038"></a>
+
+#### 1 Title
+
+These regulations are the Social Security (Long-term Residential Care) Regulations 2005.
+
+<a id="DLM336039"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 July 2005.
+
+<a id="DLM336040"></a>
+
+#### 3 Interpretation
+
+(1) In these regulations, unless the context otherwise requires,—
+
+**Accident Compensation Corporation** means the corporation of that name continued by section [259](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103134) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
+
+**Act** means the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+**compulsory care order** has the meaning given to it by section [5](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577)
+
+**restricted patient** has the meaning given to it by section [2](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
+
+**special patient** has the meaning given to it by section [2](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
+
+**veteran's pension** has the meaning given to it by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
+
+(2) Terms used in these regulations that are defined in section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act have the meanings given to them by that section.
+
+<a id="DLM336053"></a>
+
+#### 3A Status of examples
+
+(1) Every example used in these regulations is part of these regulations.
+
+(2) An example used in these regulations is only illustrative of the provision to which it relates. It does not limit the provision.
+
+(3) If an example and the provision to which it relates are inconsistent, the provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A was inserted, as from 19 September 2005, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/265-social-security-long-term-residential-care-amendment-regulations-2005.md) Social Security (Long-term Residential Care) Amendment Regulations 2005 (SR 2005/265).
+
+</details>
+
+<a id="DLM336055"></a>
+
+#### 4 Entitlement of spouse or partner to veteran's pension
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 was revoked, as from 1 July 2006, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/32-war-pensions-amendment-act-2006.md) War Pensions Amendment Act 2006 (2006 No 32). *See* section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/32-war-pensions-amendment-act-2006.md) of that Act as to the savings provision.
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM336057"></a>
+
+#### 5 Classes of exempt persons
+
+For the purposes of Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, a resident assessed as requiring care is an exempt person if that resident is a person who—
+
+- (a) received long-stay geriatric care in a geriatric hospital before 1 July 1993; or
+- (b) was receiving long-stay care in one of the following hospitals prior to the closure of the hospital:
+  - (i) Kimberley Hospital (Levin):
+  - (ii) Templeton Hospital (Christchurch):
+  - (iii) Mangere Hospital (Manukau City):
+  - (iv) Braemar Hospital (Nelson); or
+- (c) has intellectual disabilities and was receiving long-stay care in a psychiatric hospital (not being a hospital specified in paragraph [(b)](#DLM336057)) prior to the closure of the hospital; or
+- (d) is subject to a compulsory treatment order made under section [30](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263057) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (e) is declared a restricted patient under section [55](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263442) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (f) is a special patient, whether or not that person has been granted leave of absence from a hospital—
+  - (i) under section [50](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263431) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+  - (ii) under section [52](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263435) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (g) is subject to a compulsory care order; or
+- (h) is removed to any hospital or rest home under section [79](../../../act/public/1956/65-health-act-1956.md#DLM307246) of the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839); or—
+- (i) is committed to any hospital or rest home under section [126](../../../act/public/1956/65-health-act-1956.md#DLM308473) of the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839); or
+- (j) was receiving continuing hospital care in a rest home or hospital before 1 July 1993.
+
+<a id="DLM336058"></a>
+
+#### 6 Elderly victim of crime
+
+(1) For the purposes of Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, a person is an elderly victim of crime if that person—
+
+- (a) is a victim of an offence under the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) that—
+  - (i) is specified in the Schedule; and
+  - (ii) was committed after 1 May 1997; and
+- (b) has suffered personal injury as a result of the commission of that offence; and
+- (c) has had a claim in respect of the personal injury accepted by the Accident Compensation Corporation; and
+- (d) has within 12 months of the date of the personal injury been needs assessed as having an injury-related need for long-term residential care; and
+- (e) continues to have an injury-related need for long-term residential care.
+
+(2) For the purposes of Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, every person who immediately before 1 July 2005 had been notified as being, or had been treated as having been, an elderly victim of crime, must, on and after the commencement date, be treated as a person assessed in accordance with subclause [(1)](#DLM336058) as an elderly victim of crime.
+
+(3) For the purposes of Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act,—
+
+- (a) a person who is assessed as an elderly victim of crime under subclause [(1)](#DLM336058) is no longer an elderly victim of crime on the date on which the person is needs assessed as having no injury-related need for long-term residential care; and
+- (b) a person who is treated as an elderly victim of crime under subclause [(2)](#DLM336058) is no longer an elderly victim of crime on the date on which the person is needs assessed as having no injury-related need for long-term residential care.
+
+<a id="DLM336059"></a>
+
+#### 7 Clothing allowance
+
+(1) A clothing allowance is payable on, or as soon as is practicable after, 1 April each year to both classes of persons specified in section [154(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
+
+(2) The clothing allowance is $231.48.
+
+<details><summary>Amendment history</summary>
+
+- Subclause (2) was amended, as from 1 April 2006, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/47-social-security-long-term-residential-care-amendment-regulations-2006.md) Social Security (Long-term Residential Care) Amendment Regulations 2006 (SR 2006/47) by substituting “$225.55” for “$218.64”.
+- Subclause (2) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/56-social-security-long-term-residential-care-amendment-regulations-2007.md) Social Security (Long-term Residential Care) Amendment Regulations 2007 (SR 2007/56) by substituting “$231.48” for “$225.55”.
+
+</details>
+
+<a id="DLM336062"></a>
+
+#### 8 Gifting period
+
+For the purpose of paragraph (b) of the definition of assets in clause 4 of Part 2 of Schedule 27 of the Act, the gifting period is the period that commences 5 years before the date of means assessment.
+
+<a id="DLM336063"></a>
+
+#### 9 Allowable gifts
+
+(1) For the purpose of paragraph (b) of the definition of assets in clause 4 of Part 2 of Schedule 27 of the Act, allowable gifts are gifts of real or personal property (for example, money) gifted during the gifting period that—
+
+- (a) are gifted by any of the following persons:
+  - (i) the person being means assessed:
+  - (ii) the spouse or partner of the person being means assessed:
+  - (iii) the person being means assessed and that person's spouse or partner jointly; and
+- (b) have a total value—
+  - (i) not exceeding $5,000 each year (the gifting amount); or
+  - (ii) exceeding the gifting amount but which may be offset as prescribed in subclause [(2)](#DLM336063).
+
+(2) If during any year of the gifting period the person being means assessed makes gifts of real or personal property that have a total value exceeding the gifting amount, then the difference in value between the total value of the gifts gifted in that year and the gifting amount may be offset against the balance of the gifting amount in each of the remaining subsequent years of the gifting period, if any.
+
+(3) For the purpose of subclause [(2)](#DLM336063) balance of the gifting amount in each of the remaining subsequent years of the gifting period is the total of the gifting amounts for each of those years less the total value of allowable gifts gifted in those years.
+
+(4) If the person being means assessed and that person's spouse or partner are both in long-term residential care, then the value of any gift made jointly by that person and that person's spouse or partner is to be apportioned equally between that person and that person's spouse or partner.
+
+<a id="DLM336064"></a>
+
+#### 9A Gift in recognition of care
+
+(1) If all allowable gifts gifted during the gifting period have a total value less than $25,000, a gift in recognition of care that meets the criteria in subclause [(2)](#DLM336064) is to be treated as an allowable gift.
+
+(2) The criteria for a gift in recognition of care are that the gift—
+
+- (a) is a gift of real or personal property (for example, money) gifted by any of the following persons:
+  - (i) the person being means assessed:
+  - (ii) the spouse or partner of the person being means assessed:
+  - (iii) the person being means assessed and the person's spouse or partner jointly; and
+- (b) is gifted within the period of 12 months immediately preceding the date of means assessment; and
+- (c) is gifted to a person who—
+  - (i) for a continuous period of at least 12 months during the gifting period—
+    - (A) lived in the same household as the person being means assessed; and
+    - (B) provided to the person being means assessed a high level of care that enabled the person being means assessed to remain in the community without receipt of home-based disability support services (as defined in section [69FA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act); and
+  - (ii) is not the spouse, partner, or dependent child of the person being means assessed; and
+- (d) is of an amount up to $5,000 for each 12-month period of care provided; and
+- (e) is not of an amount that, together with the amounts of any other gifts in recognition of care, exceeds the difference between $25,000 and the total value of all gifts allowable under regulation [9](#DLM336063).
+
+(3) If the person being means assessed and that person's spouse or partner are both in long-term residential care, then the value of any gift in recognition of care gifted jointly by that person and that person's spouse or partner in respect of the care they both received from the same person may be apportioned equally between the person being means assessed and that person's spouse or partner.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 9A and 9B were inserted, as from 19 September 2005, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/265-social-security-long-term-residential-care-amendment-regulations-2005.md) Social Security (Long-term Residential Care) Amendment Regulations 2005 (SR 2005/265).
+
+</details>
+
+<a id="DLM336066"></a>
+
+#### 9B Deprivation of property and income
+
+For the purposes of section [147A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, instances of deprivation of property or income include, but are not limited to, the following::
+
+- (a) gifts that are gifted in the 12-month period prior to the commencement of the gifting period, or in any 12-month period preceding that period, to the extent that the total value of the gifts in each such period exceeds $27,000:
+
+  **Example**
+
+  **Example**
+
+  In the year before the commencement of the gifting period the person being means assessed and that person's spouse jointly make gifts having a total value of $100,000.
+
+  The person being means assessed and his or her spouse may be treated as having deprived themselves of $73.000 in respect of the gifts.
+
+- (b) a disposition of property at any time before the commencement of the gifting period for no consideration, or for a consideration less than the market value of the property at the time of disposition, may be treated as a gift for the purposes of paragraph [(a)](#DLM336066):
+
+  **Example**
+
+  **Example**
+
+  Two years before the commencement of the gifting period the person being means assessed and that person's partner transfer the $300,000 house that they jointly own to a family member for $100,000. One year before the commencement of the gifting period the person being means assessed and that person's partner gift $50,000 to another family member.
+
+  The person being means assessed and his or her partner may be treated as having deprived themselves of $196,000 in respect of the disposition and the gift (being the sum of $200,000 less $27,000 for the disposition of the house and $50,000 less $27,000 for the monetary gift).
+
+- (c) a disposition of property during the gifting period for no consideration, or for a consideration less than the market value of the property at the time of disposition:
+
+  **Example**
+
+  **Example**
+
+  During the gifting period the person being means assessed sells his or her car for $10,000. The market value of the car at the time of sale was $20,000.
+
+  The person being means assessed may be treated as having deprived himself or herself of property to the extent of $10,000 in respect of the car sale.
+
+- (d) a failure at any time to exercise any right or entitlement to demand a payment:
+
+  **Example**
+
+  **Example**
+
+  The spouse of the person being means assessed makes a loan to another person with interest on the loan being payable on demand. The spouse of the person being means assessed never makes a demand for the interest.
+
+  The spouse of the person being means assessed may be treated as having deprived himself or herself of interest to the extent of the amount of interest that is payable on demand.
+
+- (e) a waiver of a right at any time to receive any entitlement or payment:
+
+  **Example**
+
+  **Example**
+
+  The person being means assessed and that person's partner jointly own a rental property. The tenants of that property fail to pay the rent payable under the tenancy agreement. The person being means assessed and that person's partner take no action to recover the unpaid rent.
+
+  The person being means assessed and his or her partner may be treated as having deprived themselves of income to the extent of the unpaid rent.
+
+- (f) an investment at any time in non-income-earning assets:
+
+  **Example**
+
+  **Example**
+
+  The person being means assessed deposits savings in a non-interest-bearing bank account.
+
+  The person being means assessed may be treated as having deprived himself or herself of income to the extent of income that could have been earned on the savings if the savings had been invested in an interest-bearing bank account.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 9A and 9B were inserted, as from 19 September 2005, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/265-social-security-long-term-residential-care-amendment-regulations-2005.md) Social Security (Long-term Residential Care) Amendment Regulations 2005 (SR 2005/265).
+- Regulation 9B was amended, as from 22 November 2006, by section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67) by substituting the words “For the purposes of section 147A of the Act, instances of deprivation of property or income include, but are not limited to, the following:” for the words “For the purposes of paragraph (c) of the definition of assets in clause 4 of Part 2 of Schedule 27 of the Act and paragraph (e) of the definition of income in clause 5 of Part 3 of Schedule 27 of the Act, the following may be treated as deprivation of property or income:”
+
+</details>
+
+<a id="DLM336069"></a>
+
+#### 10 Assets exempt from means assessment
+
+(1) For the purpose of paragraph (f) of the definition of exempt assets in clause 4 of Part 2 of Schedule 27 of the Act, the following assets are exempt assets:
+
+- (a) household furniture and effects:
+- (b) personal belongings such as clothing and jewellery:
+- (c) personal collectables or family treasures or taonga such as artworks, books, stamps, and antiques:
+- (d) any interest in one car or similar vehicle that is for the personal use of the person's dependent child; but this exemption does not apply—
+  - (i) where an election has been made under clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Part 1 of Schedule 27 of the Act; or
+  - (ii) where the exemption in paragraph (b) of the definition of exempt assets in clause 4 of Part 2 of Schedule 27 of the Act applies:
+- (e) the value of any compensation or ex gratia payment made by the Government of any country to the person or his or her spouse or partner because the person or his or her spouse or partner—
+  - (i) was a prisoner of war, civilian internee, or victim of persecution of any country during the Second World War; or
+  - (ii) was a dependant child of a person who was a prisoner of war, civilian internee, or victim of persecution of any country during the Second World War:
+- (f) any ex gratia payment made to the person, on or after 15 December 2006, by or on behalf of the Crown, and made because the person suffered a personal injury that is, or was caused by, hepatitis C infection contracted through the New Zealand blood supply.
+- (g) any ex gratia payment—
+  - (i) made to the person, on or after 27 April 2007, by the Crown; and
+  - (ii) made in accordance with the MoU on measures related to veterans.
+
+(1A) The exemption in subclause [(1)(f)](#DLM336069) applies only in respect of the first 12 months after the payment concerned is made.
+
+(1B) In subclause [(1)(f)](#DLM336069), **Crown, New Zealand blood supply**, and **personal injury** have the meanings given to them by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/377-social-security-income-and-cash-assets-exemptions-personal-injury-from.md) of the [Social Security (Income and Cash Assets Exemptions: Personal Injury from Hepatitis C Infection Contracted Through New Zealand Blood Supply) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/377-social-security-income-and-cash-assets-exemptions-personal-injury-from.md)
+
+(1C) In subclause [(1)(g)](#DLM336069), **MoU on measures related to veterans** means the memorandum of understanding—
+
+- (a) signed on 6 December 2006 for and on behalf of the following (the **parties**):
+  - (i) the Ex-Vietnam Services Association; and
+  - (ii) the Royal New Zealand Returned and Services Association; and
+  - (iii) the Crown; and
+- (b) not intended to be legally binding on the parties, but recording their intentions on a package of measures related to Vietnam veterans and other veterans.
+
+(2) For the purpose of paragraph (f) of the definition of exempt assets in clause 4 of Part 2 of Schedule 27 of the Act, exempt assets include an amount of assets that represents the total increase in value of the non-exempt assets since the date of the last means assessment.
+
+(3) For the purpose of subclause [(2)](#DLM336069), non-exempt assets means the **non-exempt assets** that have earlier been determined, by a means assessment as to assets, to be equal to or less than the applicable asset threshold.
+
+(4) Subclause [(2)](#DLM336069) does not apply in respect of a review of a means assessment under section [150(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or section [150(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Subclause (1)(e) was inserted, as from 24 November 2006, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/349-social-security-long-term-residential-care-amendment-regulations-no-2-2006.md) Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2006 (SR 2006/349). *See* regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/349-social-security-long-term-residential-care-amendment-regulations-no-2-2006.md) of those Regulations which notes that paragraph (c) of the definition of exempt assets in clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Part 2 of Schedule 27 of the Social Security Act 1964 is not affected by this amendment.
+- Subclause (1)(f) was inserted, as from 15 December 2006, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/378-social-security-long-term-residential-care-amendment-regulations-no-3-2006.md) Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2006 (SR 2006/378).
+- Subclause (1)(g) was inserted, as from 27 April 2007, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/97-social-security-long-term-residential-care-amendment-regulations-no-2-2007.md) Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2007 (SR 2007/97).
+- Subclauses (1A) and (1B) were inserted, as from 15 December 2006, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/378-social-security-long-term-residential-care-amendment-regulations-no-3-2006.md) Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2006 (SR 2006/378).
+- Subclause (1C) was inserted, as from 27 April 2007, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/97-social-security-long-term-residential-care-amendment-regulations-no-2-2007.md) Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2007 (SR 2007/97).
+
+</details>
+
+<a id="DLM336079"></a>
+
+#### 11 Income exempt from means assessment
+
+For the purpose of paragraph (k) of the definition of income in clause 5 of Part 3 of Schedule 27 of the Act, the following types of income are not to be included in a means assessment as to income:
+
+- (a) any compensation or ex gratia payment made by the Government of any country to the person or his or her spouse or partner because the person or his or her spouse or partner—
+  - (i) was a prisoner of war, civilian internee, or victim of persecution of any country during the Second World War; or
+  - (ii) was a dependant child of a person who was a prisoner of war, civilian internee, or victim of persecution of any country during the Second World War:
+- (b) any interest derived from compensation or an ex gratia payment referred to in paragraph [(a)](#DLM336079):
+- (c) any interest derived from any pre-paid funeral of the person or of the person's spouse or partner that is referred to in paragraph (d) of the definition of exempt assets in clause 4 of Part 2 of Schedule 27 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (a) was substituted, as from 24 November 2006, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/349-social-security-long-term-residential-care-amendment-regulations-no-2-2006.md) Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2006 (SR 2006/349).
+- Paragraph (b) was amended, as from 24 November 2006, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/349-social-security-long-term-residential-care-amendment-regulations-no-2-2006.md) Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2006 (SR 2006/349) by inserting the words “compensation or” after the word “from”.
+
+</details>
+
+<a id="DLM336082"></a>
+
+#### 12 Personal allowance
+
+The personal allowance defined in section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is $32.69 per week
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12 was amended, as from 1 April 2006, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/47-social-security-long-term-residential-care-amendment-regulations-2006.md) Social Security (Long-term Residential Care) Amendment Regulations 2006 (SR 2006/47) by substituting “$31.85” for “$30.87”.
+- Regulation 12 was substituted, as from 1 April 2007, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/56-social-security-long-term-residential-care-amendment-regulations-2007.md) Social Security (Long-term Residential Care) Amendment Regulations 2007 (SR 2007/56).
+
+</details>
+
+<a id="DLM336085"></a>
+
+## Schedule Offences under Crimes Act 1961
+
+r [6(1)](#DLM336058)
+
+|  |  |
+| --- | --- |
+| **Sections of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381)** | **Offences** |
+| 87 | Riot |
+| 128B | Sexual violation |
+| 129 | Attempted sexual violation and assault with intent to commit sexual violation |
+| 129A | Sexual conduct with consent induced by certain threats |
+| 135 | Indecent assault |
+| 138 | Sexual exploitation of person with significant impairment |
+| 141 | Indecent assault on man or boy |
+| 142 | Anal intercourse |
+| 142A | Compelling indecent act with animal |
+| 145 | Criminal nuisance |
+| 156 | Duty of persons in charge of dangerous things |
+| 157 | Duty to avoid omissions dangerous to life |
+| 173 | Attempt to murder |
+| 188 | Wounding with intent |
+| 189 | Injuring with intent |
+| 190 | Injuring by unlawful act |
+| 191 | Aggravating wounding or injury |
+| 192 | Aggravated assault |
+| 193 | Assault with intent to injure |
+| 196 | Common assault |
+| 197 | Disabling |
+| 198 | Discharging firearm or doing dangerous act with intent |
+| 199 | Acid throwing |
+| 200 | Poisoning with intent |
+| 201 | Infecting with disease |
+| 202C | Assault with weapon |
+| 204A | Female genital mutilation |
+| 208 | Abduction for purposes of marriage or sexual connection |
+| 209 | Kidnapping |
+| 232 | Aggravated burglary |
+| 234 | Robbery |
+| 235 | Aggravated robbery |
+| 236 | Assault with intent to rob |
+| 267 | Arson |
+| 269 | Intentional damage |
+
+Diane Morcom,
+
+Clerk of the Executive Council.
+
+<a id="DLM336088"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations, which come into force on 1 July 2005, prescribe—
+
+- • the entitlement to a veteran's pension, and the rate of pension, payable to the spouse or partner of a person in long-term residential care:
+- • the classes of persons who are exempt from the operation of the income and asset-testing regime:
+- • how a person is to be assessed as being, or no longer being, an elderly victim of crime:
+- • the classes of persons entitled to payment of a clothing allowance, and the amount of that allowance:
+- • the gifting period during which the value of assets gifted is included in a means assessment as to assets:
+- • the value of allowable gifts excluded from a means assessment as to assets:
+- • additional categories of assets declared exempt from a means assessment as to assets:
+- • additional categories of income that are exempt from a means assessment relating to income:
+- • the amount of the weekly personal allowance that a person is not required to contribute toward his or her care in a hospital or rest home.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 30 June 2005.
