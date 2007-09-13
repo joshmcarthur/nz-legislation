@@ -2,6 +2,7 @@
 title: "Fisheries (Cost Recovery) Rules 2001"
 work: "secondary-legislation/pco-drafted/2001/229"
 number: "SR 2001/229"
+made: "2001-09-10"
 gazetted: "2001-09-13"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2001-09-13"
 
 # Fisheries (Cost Recovery) Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/229/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/229/en/2007-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Ministry of Fisheries.
 
@@ -35,7 +42,7 @@ These rules come into force on the day after the date of their notification in t
 
 **Act** means the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)
 
-**bottom trawling**
+**bottom trawling** means trawling or dredging for aquatic life using a trawl net or dredge that is designed to come into contact with, and be dragged along, the seabed
 
 **coastal permit** means a coastal permit under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
 
@@ -47,7 +54,10 @@ These rules come into force on the day after the date of their notification in t
 
 **costs** includes both direct and indirect costs
 
-**deepwater benthic research**
+**deepwater benthic research** means research, in the exclusive economic zone, relating to—
+
+- (a) avoiding, remedying, or mitigating the adverse effects of bottom trawling on the benthic environment and its biological diversity; or
+- (b) the benthic environment and its biological diversity when there is a general public interest in that research
 
 **fisheries resources stock assessment research**, in relation to any stock, species, or class of fish or fish resource, means research projects that aim to produce information on the stock structure, productivity, distribution, ecology, biomass, or sustainable yields of that stock, species, class, or resource
 
@@ -90,6 +100,13 @@ These rules come into force on the day after the date of their notification in t
 **TACC** means total allowable commercial catch.
 
 (2) In these rules, references to **stocks** includes, where appropriate, references to fishing activities undertaken for the purpose of harvesting those stocks and to the persons carrying out those activities.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3(1) **bottom trawling**: inserted, on 13 September 2007, by [rule 4](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445187) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
+- Rule 3(1) **deepwater benthic research**: inserted, on 13 September 2007, by [rule 4](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445187) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
+
+</details>
 
 <a id="DLM69521"></a>
 
@@ -159,10 +176,16 @@ where—
   - (a) multiplying the total TACC, ICE, or estimated catch for each stock by its relevant port price; and
   - (b) adding all the results.
 
-(3) If, in the case of the services specified in items 2, 3, and 4 of the [Schedule](#DLM69547), the chief executive identifies particular stocks as risk exacerbators in all or any areas to which the services relate, then—
+(3) If, in the case of the services specified in items 2, 3, 4, and 4A of the [Schedule](#DLM69547), the chief executive identifies particular stocks as risk exacerbators in all or any areas to which the services relate, then—
 
 - (a) the costs of those services in these areas are not to be recovered from other stocks; and
 - (b) the costs to be recovered in those areas from the identified stocks are to be determined in accordance with the formula in subclause [(2)](#DLM69529) as if item b related only to the total value of those stocks identified as exacerbators.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7(3): amended, on 13 September 2007, by [rule 5](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445192) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
+
+</details>
 
 <a id="DLM69532"></a>
 
@@ -268,9 +291,10 @@ rr 6, 8
 |  |  | a is the risk to the populations posed by commercial fishing in New Zealand fisheries waters: |  |
 |  |  | b is the total risk of human interventions on the populations |  |
 | 3 | Research relating to protected species populations where risk to those populations by human intervention has not been estimated | 50% | As in rule [7(2)](#DLM69529) or [(3)](#DLM69529) |
-| 4 | Services (including research) provided to avoid, remedy, or mitigate that portion of the risk to, or adverse effect on, the aquatic environment or biological diversity of the aquatic environment caused by commercial fishing | 100% | As in rule [7(2)](#DLM69529) or [(3)](#DLM69529) |
+| 4 | Services (including research, other than deepwater benthic research) provided to avoid, remedy, or mitigate that portion of the risk to, or adverse effect on, the aquatic environment or biological diversity of the aquatic environment caused by commercial fishing | 100% | As in rule [7(2)](#DLM69529) or [(3)](#DLM69529) |
 |  |  | a is the TACC for the stock |  |
 |  |  | b is the TACC for the stock |  |
+| 4A | Deepwater benthic research | 33.33% | As in [rule 7(2)](#DLM69529) or (3) |
 | 6 | Stock assessment research for stock for which a TACC or a TAC has not been set | The following percentage, as appropriate, for the stock being researched: | As in rule [9(1)(a)](#DLM69535) |
 |  |  | (a) blue cod—40%: |  |
 |  |  | (b) freshwater eels—50%: |  |
@@ -291,6 +315,8 @@ rr 6, 8
 
 <details><summary>Amendment history</summary>
 
+- Schedule item 4 column 1: amended, on 13 September 2007, by [rule 6(1)](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445193) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
+- Schedule item 4A: inserted, on 13 September 2007, by [rule 6(2)](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445193) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
 - Item 2 was amended, as from 1 October 2004, by rule [3](../2004/290-fisheries-cost-recovery-amendment-rules-2004.md#DLM285342) Fisheries (Cost Recovery) Amendment Rules 2004 (SR 2004/290) by substituting in the second column the words “New Zealand fisheries waters” for the words “the EEZ of New Zealand”.
 - Item 6, paragraph (g) was substituted, as from 26 July 2002, by rule [4](../2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137196) Fisheries (Cost Recovery) Amendment Rules 2002 (SR 2002/212).
 - Item 6, paragraphs (ga) and (gb) were inserted, as from 26 July 2002, by rule [4](../2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137196) Fisheries (Cost Recovery) Amendment Rules 2002 (SR 2002/212).
@@ -316,3 +342,17 @@ The rules also indicate the basis on which levies are to be allocated to particu
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 13 September 2001.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Cost Recovery) Rules 2001. It incorporates all the amendments to the Fisheries (Cost Recovery) Rules 2001 as at 13 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223)](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445178)
