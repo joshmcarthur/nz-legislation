@@ -2,6 +2,7 @@
 title: "Commodity Levies (Farmed Deer Products) Order 2001"
 work: "secondary-legislation/pco-drafted/2001/249"
 number: "SR 2001/249"
+made: "2001-09-17"
 gazetted: "2001-09-20"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2001-09-20"
 
 # Commodity Levies (Farmed Deer Products) Order 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/249-commodity-levies-farmed-deer-products-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/249-commodity-levies-farmed-deer-products-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/249-commodity-levies-farmed-deer-products-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/249/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/249-commodity-levies-farmed-deer-products-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/249-commodity-levies-farmed-deer-products-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/249-commodity-levies-farmed-deer-products-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/249/en/2007-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered in the Ministry of Agriculture and Forestry.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Farmed Deer Products) Order 2001: revoked, on 17 September 2007, by [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
+
+</details>
 
 <a id="DLM73696"></a>
 
@@ -32,6 +45,12 @@ This order is the Commodity Levies (Farmed Deer Products) Order 2001.
 #### 2 Commencement
 
 This order comes into force on 30 October 2001.
+
+2007-09-17
+
+[Commodity Levies (Farmed Deer Products) Order 2001](#DLM73693)
+
+Expiry
 
 <a id="DLM75801"></a>
 
@@ -455,3 +474,17 @@ This order revokes and replaces the Commodity Levies (Farmed Deer Products) Orde
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 September 2001.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Commodity Levies (Farmed Deer Products) Order 2001. It incorporates all the amendments to the Commodity Levies (Farmed Deer Products) Order 2001 as at 17 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Commodity Levies Act 1990 (1990 No 127): [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
