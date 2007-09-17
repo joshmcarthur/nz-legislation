@@ -2,6 +2,7 @@
 title: "Education (2006 Special School Staffing) Order 2005"
 work: "secondary-legislation/pco-drafted/2005/246"
 number: "SR 2005/246"
+made: "2005-08-15"
 gazetted: "2005-08-18"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2005-08-18"
 
 # Education (2006 Special School Staffing) Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/246-education-2006-special-school-staffing-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/246-education-2006-special-school-staffing-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/246-education-2006-special-school-staffing-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/246/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/246-education-2006-special-school-staffing-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/246-education-2006-special-school-staffing-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/246-education-2006-special-school-staffing-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/246/en/2007-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered in the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (2006 Special School Staffing) Order 2005: revoked, on 17 September 2007, by [clause 79(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) of the Education (2008 School Staffing) Order 2007 (SR 2007/228).
+
+</details>
 
 Pursuant to section [91H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -773,3 +784,17 @@ This order, which comes into force on 15 September 2005, prescribes limitations 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 August 2005.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Education (2006 Special School Staffing) Order 2005. It incorporates all the amendments to the Education (2006 Special School Staffing) Order 2005 as at 17 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Education (2008 School Staffing) Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) (SR 2007/228).
