@@ -9,9 +9,15 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2007-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 September 2007
 
 **Assent:** 20 October 1994
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Health
 
@@ -349,7 +355,7 @@ In exercising or performing any power or function under this Act, every person m
 
 (2) A Deputy Commissioner has any powers, duties, and functions that—
 
-- (a) the Commissioner delegates to the Deputy Commissioner under section 68(3A); and
+- (a) the Commissioner delegates to the Deputy Commissioner under [section 68(3A)](#DLM334150); and
 - (b) the Deputy Commissioner may exercise and perform under subsection (3).
 
 (3) During the absence of the Commissioner from duty (for any reason) or a vacancy in the office of the Commissioner (for any reason), the powers, duties, and functions of the Commissioner may be exercised and performed by—
@@ -1666,7 +1672,7 @@ The Commissioner shall not, in any report or recommendation made or published un
 
 (3) Subject to any general or special directions given or conditions imposed by the person by whom the delegation is made, the person to whom any functions or powers are delegated under  section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act may exercise any functions or powers so delegated to that person in the same manner and with the same effect as if they had been conferred on that person directly by this section and not by delegation.
 
-(4) Every person purporting to act pursuant to any delegation under  or section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+(4) Every person purporting to act pursuant to any delegation under  section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
 (5) Any delegation under section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act may be made—
 
@@ -1706,7 +1712,7 @@ Any person purporting to exercise any power of the Commissioner or, as the case 
 
 #### 71 Revocation of delegations
 
-(1) Every delegation under  section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act shall be revocable in writing at will.
+(1) Every delegation under section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act shall be revocable in writing at will.
 
 (2) Any such delegation, until it is revoked, shall continue in force according to its tenor, notwithstanding that the person by whom the delegation was made may have ceased to hold office, and shall continue to have effect as if made by the successor in office of the person by whom the delegation was made.
 
