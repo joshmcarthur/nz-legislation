@@ -9,9 +9,15 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 20 December 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Reserve Bank of New Zealand
 
@@ -3964,7 +3970,7 @@ the Court may, if it thinks fit, make an order—
 
 #### 139 Application of certain provisions of [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
-(1) Sections [292](../1993/105-companies-act-1993.md#DLM321975) to [301](../1993/105-companies-act-1993.md#DLM322323), [310G](../1993/105-companies-act-1993.md#DLM322379), [310I](../1993/105-companies-act-1993.md#DLM322384), and [312](../1993/105-companies-act-1993.md#DLM322807) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply to a registered bank that is subject to statutory management under this Act in all respects, and with such modifications as may be necessary, as if—
+(1) Sections [275](../1993/105-companies-act-1993.md#DLM321943), [292](../1993/105-companies-act-1993.md#DLM321975) to [301](../1993/105-companies-act-1993.md#DLM322323), [310G](../1993/105-companies-act-1993.md#DLM322379), [310I](../1993/105-companies-act-1993.md#DLM322384), and [312](../1993/105-companies-act-1993.md#DLM322807) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply to a registered bank that is subject to statutory management under this Act in all respects, and with such modifications as may be necessary, as if—
 
 - (a) The registered bank was a company in liquidation under that Act; and
 - (b) The statutory manager of the registered bank was the liquidator of the company; and
@@ -3972,13 +3978,17 @@ the Court may, if it thinks fit, make an order—
 
 (2) Nothing in section [263](../1993/105-companies-act-1993.md#DLM321926) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply to a registered bank by virtue of the application of section [312](../1993/105-companies-act-1993.md#DLM322807) of that Act.
 
+(3) To avoid doubt, the reference in section [275(4)](../1993/105-companies-act-1993.md#DLM321943) of the Companies Act 1993 to [clause 1(a)](../1993/105-companies-act-1993.md#DLM323546) of Schedule 7 of the Companies Act 1993 must be read as a reference to [section 148(1)](#DLM201532) of this Act.
+
 [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [55](11-corporations-investigation-and-management-act-1989.md#DLM144986)
 
 <details><summary>Amendment history</summary>
 
 - Section 139 was substituted, as from 1 July 1994, by section [4](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327476) Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118). *See* section [5](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327477) of [that Act](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327468) for the transitional provisions.
+- Section 139(1): amended, on 20 September 2007, by [section 4(1)](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968501) of the Reserve Bank of New Zealand Amendment Act 2007 (2007 No 76).
 - Subsection (1) was amended, as from 26 April 1999, by section [6(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23519) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the expression “, 310G, 310I,”.
 - Subsection (1)(c) was substituted, as from 26 April 1999, by section [6(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23519) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 139(3): added, on 20 September 2007, by [section 4(2)](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968501) of the Reserve Bank of New Zealand Amendment Act 2007 (2007 No 76).
 
 </details>
 
@@ -5911,3 +5921,17 @@ Section [186(1)](#DLM202446)
 | Proclamation | Statutory Regulations Serial Number |
 | --- | --- |
 | The [Decimal Currency (End of Transitional Period) Proclamation 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1968/86-decimal-currency-end-of-transitional-period-proclamation-1968.md) | 1968/86 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Reserve Bank of New Zealand Act 1989. It incorporates all the amendments to the Reserve Bank of New Zealand Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Reserve Bank of New Zealand Amendment Act 2007](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968494) (2007 No 76)
