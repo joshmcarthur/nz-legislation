@@ -9,9 +9,15 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 8 December 1998
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Transport.
 
@@ -1383,7 +1389,7 @@ Despite section [28(1)(g)](#DLM434559) and [(4)](#DLM434559), the date of issue 
 (3) Despite subsection [(1)](#DLM434566), a person may hold a passenger endorsement if—
 
 - (a) the person has not, with respect to a conviction for a specified serious offence, been sentenced to imprisonment for a term exceeding 12 months; and
-- (b) the Director is, having regard to the criteria in section [29B(2)(a)](#DLM434576), satisfied that allowing the person to hold a passenger endorsement would not—
+- (b) the Director is, having regard to the criteria in section [29B(2)(b)](#DLM434576), satisfied that allowing the person to hold a passenger endorsement would not—
   - (i) be contrary to the public interest; and
   - (ii) pose an undue risk to public safety or security.
 
@@ -1425,6 +1431,7 @@ Despite section [28(1)(g)](#DLM434559) and [(4)](#DLM434559), the date of issue 
 - The heading was amended, as from 21 March 2006, by section [4(1)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) Land Transport Amendment Act 2006 (2006 No 2) by omitting the words “or applying for”..
 - Subsection (1) was amended, as from 21 March 2006, by section [4(2)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) Land Transport Amendment Act 2006 (2006 No 2) by omitting the words “or apply for”.
 - Subsection (3) was substituted, as from 21 March 2006, by section [4(3)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) Land Transport Amendment Act 2006 (2006 No 2).
+- Section 29A(3)(b): amended, on 20 September 2007, by [section 4](../2007/66-land-transport-amendment-act-2007.md#DLM968375) of the Land Transport Amendment Act 2007 (2007 No 66).
 - Subsection (4) was inserted, as from 21 March 2006, by section [4(3)](../2006/2-land-transport-amendment-act-2006.md#DLM368290) Land Transport Amendment Act 2006 (2006 No 2).
 
 </details>
@@ -1483,7 +1490,9 @@ Despite section [28(1)(g)](#DLM434559) and [(4)](#DLM434559), the date of issue 
 
 (3) If the holder of a driver licence is disqualified by order of a court from holding or obtaining a driver licence, the holder must (whether or not a demand is made on him or her) immediately surrender the licence to the court where the order was made or to a member of the Police or at any office of the Authority.
 
-(4) A person who receives a driver licence under subsection [(3)](#DLM434583) must immediately forward it to the Director.
+(3A) If an enforcement officer has suspended a person's driver licence in accordance with [section 90(2)](#DLM435012), the person must immediately surrender his or her licence to the officer.
+
+(4) A person who receives a driver licence under subsection [(3)](#DLM434583), (3A), or (4A)(b) or (c) must immediately forward it to the Director.
 
 (4A) The holder of a driver licence must, if that licence is superseded by another driver licence, surrender that driver licence to—
 
@@ -1502,6 +1511,8 @@ the Director must, subject to section [83](#DLM434889) and as soon as practicabl
 
 - The heading was amended, as from 22 June 2005, by section [17(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words “surrendered in certain circumstances” for the words “returned if suspended, revoked, etc”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
 - Subsection (1) was amended, as from 22 June 2005, by section [17(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “(4A)” for the expression “(4)”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Section 30(3A): inserted, on 20 September 2007, by [section 5(1)](../2007/66-land-transport-amendment-act-2007.md#DLM968376) of the Land Transport Amendment Act 2007 (2007 No 66).
+- Section 30(4): amended, on 20 September 2007, by [section 5(2)](../2007/66-land-transport-amendment-act-2007.md#DLM968376) of the Land Transport Amendment Act 2007 (2007 No 66).
 - Subsection (4A) was inserted, as from 22 June 2005, by section [17(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
 
 </details>
@@ -7181,3 +7192,17 @@ Section [215(2)](#DLM435656)
 > | (b) Imposing a parking prohibition or restriction; or |  |  |
 > | (c) For which any infringement fee is otherwise specified in this schedule |  |  |
 > | Failure to comply with appropriate provision |  |  |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transport Act 1998. It incorporates all the amendments to the Land Transport Act 1998 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Amendment Act 2007 (2007 No 66): [sections 4 and 5](../2007/66-land-transport-amendment-act-2007.md#DLM968375)
