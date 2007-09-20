@@ -1,5 +1,5 @@
 ---
-title: "Ministry of Energy (Abolition) Act 1989"
+title: "Energy (Fuels, Levies, and References) Act 1989"
 work: "act/public/1989/140"
 number: "1989 No 140"
 assent: "1989-12-19"
@@ -7,23 +7,52 @@ assent: "1989-12-19"
 
 <a id="DLM194753"></a>
 
-# Ministry of Energy (Abolition) Act 1989
+# Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 19 December 1989
 
-An Act to abolish the Ministry of Energy and to make provision incidental thereto
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 20 September 2007, by [section 4](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968237) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+
+</details>
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM194758"></a>
 
-#### 1 Short Title and commencement
+#### 1 Title and commencement
 
-This Act may be cited as the Ministry of Energy (Abolition) Act 1989.
+(1) This Act is the Energy (Fuels, Levies, and References) Act 1989.
 
 (2) Except as provided in section [3(4)](#DLM194765) of this Act, this Act shall come into force on the 2nd day of January 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 1 heading: amended, on 20 September 2007, by [section 5(2)](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968238) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+- Section 1(1): amended, on 20 September 2007, by [section 5(3)](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968238) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+
+</details>
+
+<a id="DLM1010703"></a>
+
+#### 1A Act binds the Crown
+
+This Act binds the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 1A: inserted, on 20 September 2007, by [section 6](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968239) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+
+</details>
 
 <a id="DLM194759"></a>
 
@@ -124,7 +153,11 @@ Any consent, licence, permit, approval, or remission, given or granted by the Mi
 
 In this Part of this Act, and in Parts [3](#DLM194793) and [4](#DLM195051) of this Act, unless the context otherwise requires,—
 
-**Energy** means work or heat that is or may be produced or derived from coal, electricity, gas, geothermal activity, petroleum, petroleum products, uranium, water, or any other fuel or any other source whatsoever
+**biofuel** means any gaseous or liquid fuel produced from biomass that can be used as a fuel for engines
+
+**Energy** means work or heat that is or may be produced or derived from coal, electricity, gas, geothermal activity, petroleum, petroleum products, uranium, water, or any other fuel (including engine fuel) or any other source whatsoever
+
+**engine fuel** means any gaseous or liquid fuel that can be used as a fuel for engines and includes biofuel, diesel, petrol, synthetic fuel, and blends of any of these
 
 **Distribution** includes sale
 
@@ -135,6 +168,14 @@ In this Part of this Act, and in Parts [3](#DLM194793) and [4](#DLM195051) of th
 **Ministry** means, subject to any enactment, the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **Secretary** means the chief executive of the Ministry.
+
+<details><summary>Amendment history</summary>
+
+- Section 12 **biofuel**: inserted, on 20 September 2007, by [section 7(2)](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968241) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+- Section 12 **energy**: amended, on 20 September 2007, by [section 7(1)](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968241) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+- Section 12 **engine fuel**: inserted, on 20 September 2007, by [section 7(2)](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968241) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+
+</details>
 
 <a id="DLM194789"></a>
 
@@ -529,9 +570,9 @@ It is hereby declared that the levies payable under this Part of this Act are ex
   - (ii) The purposes for which they are so used or to be used; and
   - (iii) The means by which they are so used or to be used; and
   - (iv) Changes or proposed changes in the kinds, forms, or sources of energy so used or to be used, or in the quantities so used or to be used:
-- (b) Prescribing standards or specifications for equipment used in the dispensing of refined petroleum products to consumers:
-- (c) Prescribing specifications to which refined petroleum products of the class or classes specified in the regulations must conform when supplied in New Zealand:
-- (d) Requiring persons who sell refined petroleum products to consumers to display or provide information as to the price, quality, quantity, or nature of such refined petroleum products:
+- (b) Prescribing standards or specifications for equipment used in the dispensing of engine fuel or refined petroleum products to consumers:
+- (c) Prescribing specifications to which engine fuel or refined petroleum products of the class or classes specified in the regulations must conform when supplied in New Zealand:
+- (d) Requiring persons who sell engine fuel or refined petroleum products to consumers to display or provide information as to the price, quality, quantity, or nature of such refined petroleum products:
 - (e) Prescribing standards or specifications for fuel tank inlets on motor vehicles:
 - (f) Prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $10,000:
 - (g) Providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
@@ -551,6 +592,9 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 <details><summary>Amendment history</summary>
 
+- Section 35(1)(b): amended, on 20 September 2007, by [section 8](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968246) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+- Section 35(1)(c): amended, on 20 September 2007, by [section 8](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968246) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+- Section 35(1)(d): amended, on 20 September 2007, by [section 8](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968246) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
 - Paragraph (f) was amended, as from 28 July 1997, by section [2](../1997/50-ministry-of-energy-abolition-amendment-act-1997.md#DLM410395) Ministry of Energy (Abolition) Amendment Act 1997 (1997 No 50) by substituting the expression “$10,000” for the expression “$1,000”.
 - Subsections (2) to (5) were inserted, as from 7 May 1999, by section [2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
 
@@ -558,11 +602,18 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 <a id="DLM195055"></a>
 
-#### 36 Power of Minister to require information to be supplied as to importation, distribution, or refining of petroleum, or distribution of refined petroleum products
+#### 36 Power of Minister to require information
 
-(1) The Minister may, from time to time, by notice in writing to any person engaged in the importation, distribution, or refining of petroleum, or the distribution of refined petroleum products, require that person to supply to the Minister, by a date specified in the notice, such information in relation to the price of petroleum or refined petroleum products, either in New Zealand or elsewhere, or such particulars with respect to the importation or distribution of refined petroleum products, as the Minister shall specify in the notice.
+(1) The Minister may, from time to time, by notice in writing to any person engaged in the importation, distribution, production, blending, or refining of petroleum, engine fuel, or refined petroleum products, require that person to supply to the Minister, by a date specified in the notice, such information in relation to the price of petroleum or engine fuel or refined petroleum products, either in New Zealand or elsewhere, or such particulars with respect to the importation or distribution or production or blending of engine fuel or of refined petroleum products, as the Minister shall specify in the notice.
 
 (2) All information and all particulars required by a notice under subsection [(1)](#DLM195055) of this section shall be furnished in such form as the Minister may require and, if the Minister so requires, shall be certified by the person supplying the same as being correct to the best of that person's knowledge and belief.
+
+<details><summary>Amendment history</summary>
+
+- Section 36 heading: amended, on 20 September 2007, by [section 9(1)](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968247) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+- Section 36(1): amended, on 20 September 2007, by [section 9(2)](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968247) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+
+</details>
 
 <a id="DLM195056"></a>
 
@@ -673,3 +724,17 @@ Section [8](#DLM194770)
 | --- | --- |
 | The Ministry of Energy Act Commencement Order 1978 | 1978/66 |
 | The Ministry of Energy Act Commencement Order (No 2) 1978 | 1978/83 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Energy (Fuels, Levies, and References) Act 1989. It incorporates all the amendments to the Energy (Fuels, Levies, and References) Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Energy (Fuels, Levies, and References) Amendment Act 2007](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968230) (2007 No 54)
