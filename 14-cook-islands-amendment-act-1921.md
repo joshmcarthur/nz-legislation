@@ -9,11 +9,23 @@ assent: "1921-12-05"
 
 # Cook Islands Amendment Act 1921
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1921/14-cook-islands-amendment-act-1921.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1921/14-cook-islands-amendment-act-1921.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1921/14-cook-islands-amendment-act-1921.md) · [Official version](https://www.legislation.govt.nz/act/public/1921/14/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1921/14-cook-islands-amendment-act-1921.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1921/14-cook-islands-amendment-act-1921.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1921/14-cook-islands-amendment-act-1921.md) · [Official version](https://www.legislation.govt.nz/act/public/1921/14/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 5 December 1921
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- Cook Islands Amendment Act 1921: repealed, on 20 September 2007, by [section 7(1)](../2007/49-cook-islands-amendment-act-2007.md#DLM968162) of the Cook Islands Amendment Act 2007 (2007 No 49).
+
+</details>
 
 An Act to amend the [Cook Islands Act 1915](../1915/40-cook-islands-act-1915.md#DLM181593)
 
@@ -183,3 +195,17 @@ Provision may be made by enactment for the making of agreements between the Mini
 - This section was further substituted, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Cook Islands Amendment Act 1921. It incorporates all the amendments to the Cook Islands Amendment Act 1921 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Cook Islands Amendment Act 2007 (2007 No 49): [section7(1)](../2007/49-cook-islands-amendment-act-2007.md#DLM968162)
