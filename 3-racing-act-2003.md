@@ -9,9 +9,15 @@ assent: "2003-03-10"
 
 # Racing Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/3-racing-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/3-racing-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/3-racing-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/3-racing-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/3/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 10 March 2003
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This act is administered in the Department of Internal Affairs.
 
@@ -356,7 +362,18 @@ The objectives of the Board are-
 
 (5) A meeting of the nomination advisory panel may be held by means of audio, audio and visual, or electronic communication by which all panel members can simultaneously communicate with each other throughout the meeting.
 
+(5A) If a panel member is unable to participate in a meeting of the panel, the panel member may designate a suitably qualified person to act as a substitute member, who is entitled, in the absence of the panel member,—
+
+- (a) to participate in the meeting in the panel member's place; and
+- (b) to be treated as a member of the nomination advisory panel for the purposes of the meeting.
+
 (6) A person must not be appointed to serve on the Board under section [11(1)(e)](#DLM184462) without first being considered by the nomination advisory panel.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(5A): inserted, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/74-racing-amendment-act-2007.md) of the Racing Amendment Act 2007 (2007 No 74).
+
+</details>
 
 ### Financial provisions and accountability
 
@@ -2679,16 +2696,16 @@ Section 2(a).
 
 ###### Seddon Shield Districts Trotting Jackpot Empowering Act 1977 (P) (1977 No 2)
 
-**Legislative history**
+**Notes**
 
-30 May 2001 Introduction (Bill 135-1)
+### 1 General
 
-21 June 2001 First reading and referral to Government Administration Committee
+This is an eprint of the Racing Act 2003. It incorporates all the amendments to the Racing Act 2003 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-5 December 2001 Reported from Government Administration Committee (Bill 135-2)
+### 2 About this eprint
 
-8 October 2002 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-4 March 2003 Committee of the whole House (Bill 135-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-6 March 2003 Third reading
+[Racing Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/74-racing-amendment-act-2007.md) (2007 No 74)
