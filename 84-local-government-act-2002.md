@@ -9,9 +9,15 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 24 December 2002
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -159,6 +165,16 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
+**network assets of Watercare Services Limited**—
+
+- (a) means the network assets of Watercare Services Limited used in its provision of water supply; and
+- (b) includes—
+  - (i) rivers, streams, lakes, waters, and underground waters, and rights relating to these; and
+  - (ii) land, watershed, catchment, and water collection areas; and
+  - (iii) any of the following that are vested in, or are acquired, constructed, or operated by, or are under the control of, Watercare Services Limited:
+    - (A) reservoirs, dams, bores, tanks, and pipes; and
+    - (B) buildings, machinery, and appliances
+
 **network infrastructure** has the meaning set out in section [197](#DLM173499)
 
 **operating expenses** and **operating revenues** have the same meaning as under generally accepted accounting practice
@@ -255,6 +271,12 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 - (a) ensure that the document or a copy of the document is accessible to the general public; and
 - (b) publicise both the fact that the document is available and the manner in which copies of the document may be obtained.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **network assets of Watercare Services Limited**: inserted, on 20 September 2007, by [section 4](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968409) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
+
+</details>
 
 <a id="DLM171482"></a>
 
@@ -3063,12 +3085,13 @@ Without limiting section [145](#DLM172978), a territorial authority may make byl
 
 (6) Nothing in this section limits the provisions of the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-(7) The requirements on a territorial authority under this section are in addition to the requirements on the territorial authority under section [156](#DLM173404), but the territorial authority may comply with both sections by using a single process.
+(7) The requirements in this section are in addition to the requirements in [section 156](#DLM173404), but a territorial authority may comply with both sections by using a single process.
 
 [1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [492](../1974/66-local-government-act-1974.md#DLM421373)
 
 <details><summary>Amendment history</summary>
 
+- Section 148(7): substituted, on 20 September 2007, by [section 5](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968412) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
 - Subsection (7) was inserted, as from 7 July 2004, by section [15](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303918) Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
@@ -4596,7 +4619,7 @@ Every person who contravenes section [192](#DLM173489) and continues to waste wa
 
 <a id="DLM174012"></a>
 
-#### 225 Offences relating to waterworks
+#### 225 Offences relating to waterworks and network assets of Watercare Services Limited
 
 (1) Every person commits an offence and is liable on summary conviction to the penalty set out in section [242(1)](#DLM174049) who, wilfully or negligently,—
 
@@ -4607,23 +4630,31 @@ Every person who contravenes section [192](#DLM173489) and continues to waste wa
 - (c) bathes or washes clothing or other things in, or throws an animal, refuse, litter, or debris into, the water of a waterworks; or
 - (d) carries out work on, or in relation to, a waterworks without first—
   - (i) notifying the local authority of the intention to carry out the work; and
-  - (ii) obtaining written authorisation from the local authority, with terms or conditions the local authority thinks fit.
+  - (ii) obtaining written authorisation from the local authority, with terms or conditions the local authority thinks fit; or
+- (e) carries out work on, or in relation to, the network assets of Watercare Services Limited without first—
+  - (i) notifying Watercare Services Limited of the intention to carry out the work; and
+  - (ii) obtaining written authorisation from Watercare Services Limited, with terms or conditions that Watercare Services Limited thinks fit.
 
-(2) It is not an offence under subsection [(1)](#DLM174012) if the work referred to in subsection [(1)(d)](#DLM174012)—
+(2) It is not an offence under subsection [(1)](#DLM174012) if the work referred to in subsection [(1)(d)](#DLM174012) or (e)—
 
 - (a) is authorised by a valid consent granted under—
   - (i) the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), regulations made under that Act, or the Building Code; or
   - (ii) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or regulations made under that Act; or
 - (b) was carried out in accordance with a valid building, plumbing, or drainage consent.
 
-(3) It is a defence to an offence under subsection [(1)(d)](#DLM174012) if the work—
+(3) It is a defence to an offence under subsection [(1)(d)](#DLM174012) or (e) if the work—
 
 - (a) was necessary to avoid an emergency, or to mitigate or remedy the effects of an emergency; and
 - (b) was carried out by a person appropriately registered to undertake the work.
 
 <details><summary>Amendment history</summary>
 
+- Section 225 heading: amended, on 20 September 2007, by [section 6(1)](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968413) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
+- Section 225(1)(d): amended, on 20 September 2007, by [section 6(2)](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968413) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
+- Section 225(1)(e): added, on 20 September 2007, by [section 6(2)](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968413) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
+- Section 225(2): amended, on 20 September 2007, by [section 6(3)](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968413) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
 - Subsection (2)(a)(i) was amended, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72) by substituting the words “Building Act 2004” for the words “Building Act 1991”. *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Section 225(3): amended, on 20 September 2007, by [section 6(3)](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968413) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
 
 </details>
 
@@ -4631,9 +4662,16 @@ Every person who contravenes section [192](#DLM173489) and continues to waste wa
 
 #### 226 Liability for cost of damage
 
-A person who commits an offence under section [225](#DLM174012) may, in addition to, or instead of, the penalty for the offence, be ordered to pay the cost incurred by the council in repairing the damage done to the waterworks by the offence.
+A person who commits an offence under section [225](#DLM174012) may, in addition to, or instead of, the penalty for the offence, be ordered to pay the cost incurred by the council or Watercare Services Limited in repairing the damage done to the waterworks or the network assets of Watercare Services Limited by the offence.
 
 [1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [395](../1974/66-local-government-act-1974.md#DLM420887)
+
+<details><summary>Amendment history</summary>
+
+- Section 226: amended, on 20 September 2007, by [section 7(a)](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968414) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
+- Section 226: amended, on 20 September 2007, by [section 7(b)](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968414) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
+
+</details>
 
 ### Offences relating to water meters
 
@@ -4892,17 +4930,24 @@ Despite the provisions of the [Summary Proceedings Act 1957](../1957/87-summary-
 
 #### 242 Penalties for offences
 
-(1) A person who is convicted of an offence under section [225](#DLM174012), section [227](#DLM174016), section [228](#DLM174018), or section [232(2)](#DLM174026), is liable to a fine not exceeding $20,000.
+(1) A person who is convicted of an offence under section [225](#DLM174012), section [227](#DLM174016), section [228](#DLM174018), or section [232(3)](#DLM174026), is liable to a fine not exceeding $20,000.
 
 (2) A person who is convicted of an offence under section [224](#DLM174011), sections [229 to 231](#DLM174021), or sections [233 to 238](#DLM174030) is liable to a fine not exceeding $5,000.
 
-(3) A person who is convicted of an offence under section [232(1)](#DLM174026) is liable to imprisonment for a term not exceeding 3 years or to a fine not exceeding $20,000 or both.
+(3) A person who is convicted of an offence under section [232(2)](#DLM174026) is liable to imprisonment for a term not exceeding 3 years or to a fine not exceeding $20,000 or both.
 
 (4) A person who is convicted of an offence against a bylaw made under Part [8](#DLM172973) (other than a bylaw made under Part [8](#DLM172973) referred to in subsection [(5)](#DLM174049)) is liable to a fine not exceeding $20,000.
 
 (5) A person who is convicted of an offence against a bylaw made under section [146(a)(iii)](#DLM172979) (which relates to trade wastes) is liable to a fine not exceeding $200,000.
 
 [1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) ss [683(1)](../1974/66-local-government-act-1974.md#DLM423801), [698](../1974/66-local-government-act-1974.md#DLM424270)
+
+<details><summary>Amendment history</summary>
+
+- Section 242(1): amended, on 20 September 2007, by [section 8(1)](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968415) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
+- Section 242(3): amended, on 20 September 2007, by [section 8(2)](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968415) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
+
+</details>
 
 <a id="DLM174050"></a>
 
@@ -16683,10 +16728,16 @@ s [272](#DLM174098)
 
 ###### Public Bodies Contracts Order 1997 (SR 1997/113)
 
-**Legislative history**
+**Notes**
 
-18 December 2001 Introduction, first reading and referral to Local Government and Environment Committee (Bill 191-1)
+### 1 General
 
-10 December 2002 Reported from Local Government and Environment Committee (Bill 191-2)
+This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-17 December 2002 Second reading, committee of the whole House, third reading
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Local Government Act 2002 Amendment Act 2007](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968402) (2007 No 69)
