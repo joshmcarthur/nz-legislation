@@ -9,9 +9,15 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 29 September 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Education
 
@@ -7893,13 +7899,14 @@ shall use force, by way of correction or punishment, towards the student or chil
 
 (3) The Minister may require that the agreement be signed by a guarantor for the person, in which case the guarantor is jointly and severally liable with the person under the agreement.
 
-(4) Agreements entered into under this section may be declared, under section [307AC](#DLM187005), to be bonded scholarships.
+(4) *\[Repealed\]*
 
 1964 No 135 s [197](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
 - Sections 139C to 139E were inserted, as from 17 May 2006, by section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 139E(4): repealed, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
 
 </details>
 
@@ -12846,20 +12853,36 @@ A registered private training establishment that receives funding under section 
 - (a) the establishment no longer meets 1 or more of the requirements set out in section [236(1)](#DLM185745); or
 - (b) the establishment is not complying, or has not complied, with 1 or more of the conditions applying to it.
 
-(2) Before cancelling a registration, the Authority must—
+(2) Before cancelling a registration under subsection (1), the Authority must—
 
 - (a) notify the establishment that it is considering cancelling registration, and give reasons; and
 - (b) give the establishment a reasonable opportunity to respond to the notice; and
 - (c) consider any submissions made by the establishment in response to the notice.
 
+(2A) The Authority may also cancel the registration of a registered establishment if—
+
+- (a) the Authority receives a written request to do so from the governing body of the registered establishment; and
+- (b) that request is not withdrawn by the governing body of the registered establishment after being advised by the Authority of its intention to cancel the registration of the establishment.
+
 (3) If the Authority cancels a registration, it must give notice of its decision to both the establishment and the Commission, with reasons.
 
 (4) Nothing in this section limits the Authority's powers under section [255A(7)](#DLM186232) to cancel an establishment's registration.
+
+(5) Cancellation under this section takes effect on the date specified by the Authority in the notice given under subsection (3) (**the date of cancellation**).
+
+(6) If the registration of an establishment is cancelled under this section, then from the date of cancellation—
+
+- (a) all approvals to provide courses of study or training granted to the establishment under [section 258](#DLM186239) are withdrawn, and no notice to the governing body of the establishment is required to be given under subsection (8) or (9A) of that section; and
+- (b) all accreditations to provide approved courses of study or training granted to the establishment under [section 259](#DLM186252) are withdrawn, and no notice to the governing body of the establishment is required to be given under subsection (5) or (7) of that section.
 
 <details><summary>Amendment history</summary>
 
 - Part 18, comprising sections 232 to 238, was inserted, as from 23 July 1990, by section [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Section 237 was substituted, as from 1 January 2003, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 237(2): amended, on 20 September 2007, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
+- Section 237(2A): inserted, on 20 September 2007, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
+- Section 237(5): added, on 20 September 2007, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
+- Section 237(6): added, on 20 September 2007, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
 
 </details>
 
@@ -15592,12 +15615,16 @@ and the recipient commits an offence and is liable on summary conviction to impr
 
 #### 307AB Allowances identified by *Gazette* notice
 
-(1) The Minister may, by notice in the *Gazette*, identify any allowance that is paid to students otherwise than under an enactment as an allowance to which this section applies.
+(1) The Minister may, by notice in the *Gazette*, identify either or both of the following as an allowance to which this section applies:
 
-(2) Subsection [(1)](#DLM187003) applies to any allowance paid otherwise than under an enactment, whether it first became payable before or after this section comes into force.
+- (a) any allowance paid to students otherwise than under an enactment:
+- (b) any money paid under any agreement entered into under [section 139E](#DLM182038).
+
+(2) Subsection (1) applies whether the allowance or money referred to in that subsection first became payable before or after 17 May 2006.
 
 <details><summary>Amendment history</summary>
 
+- Section 307AB: substituted, on 20 September 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
 - Sections 307AB and 307AC were inserted, as from 17 May 2006, by section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
 
 </details>
@@ -15606,13 +15633,15 @@ and the recipient commits an offence and is liable on summary conviction to impr
 
 #### 307AC Bonded scholarships
 
-(1) The Minister may, by notice in the *Gazette*, declare that any allowance that is gazetted under section [307AB](#DLM187003), and any agreement under section [139E](#DLM182038), is a bonded scholarship.
+(1) The Minister may, by notice in the *Gazette*, declare that any allowance to which [section 307AB](#DLM187003) applies is a bonded scholarship.
 
-(2) The effect of declaring an allowance or agreement to be a bonded scholarship is that, under section [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) applies to enable the recovery of money in accordance with the terms of the scholarship.
+(2) The effect of declaring an allowance to be a bonded scholarship is that, under section [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) applies to enable the recovery of money in accordance with the terms of the scholarship.
 
 <details><summary>Amendment history</summary>
 
 - Sections 307AB and 307AC were inserted, as from 17 May 2006, by section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19).
+- Section 307AC(1): substituted, on 20 September 2007, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
+- Section 307AC(2): amended, on 20 September 2007, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
 
 </details>
 
@@ -18469,3 +18498,17 @@ Section [288(5)](#DLM186671)
 - Schedule 18 was repealed, as from 1 January 2003, by section [45(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Education Act 1989. It incorporates all the amendments to the Education Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Education Amendment Act 2007 (2007 No 52)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md)
