@@ -9,9 +9,15 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 27 May 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -141,13 +147,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 </details>
 
-**Total operating revenue** means total operating revenue as defined in Approved Financial Reporting Standard No 9
-
-<details><summary>Amendment history</summary>
-
-- Total operating revenue: this definition was inserted, as from 1 July 1996, by section [2](../1996/53-broadcasting-amendment-act-1996.md#DLM392909) Broadcasting Amendment Act 1996 (1996 No 53).
-
-</details>
+**total revenue** means all income classified as revenue by the applicable financial reporting standard approved under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
 
 **Working day** means any day of the week other than—
 
@@ -165,6 +165,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **total operating revenue**: repealed, on 20 September 2007, by [section 4(1)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037)of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 2(1) **total revenue**: inserted, on 20 September 2007, by [section 4(2)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037)of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Subsection (2) was inserted, as from 28 August 1990, by section [3(3)](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222618) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 
 </details>
@@ -808,22 +810,27 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 <a id="DLM157488"></a>
 
-#### 30A Return on total operating revenue
+#### 30A Return on total revenue
 
-(1) Every broadcaster shall, not later than the 31st day of July in each year, give to the Authority a return, for the broadcaster's immediately preceding financial year, of the total operating revenue derived by that broadcaster in that financial year from broadcasting within New Zealand.
+(1) Every broadcaster shall, not later than the 31st day of July in each year, give to the Authority a return, for the broadcaster's immediately preceding financial year, of the total revenue derived by that broadcaster in that financial year from broadcasting within New Zealand.
 
 (2) The return—
 
 - (a) Shall be in such form and contain such particulars as the Authority may require; and
-- (b) Shall be accompanied by a certificate signed by an auditor and stating whether or not, in that auditor's opinion, the return represents a true and fair statement of the total operating revenue derived by the broadcaster in the financial year of the broadcaster to which the return relates from broadcasting within New Zealand.
+- (b) Shall be accompanied by a certificate signed by an auditor and stating whether or not, in that auditor's opinion, the return represents a true and fair statement of the total revenue derived by the broadcaster in the financial year of the broadcaster to which the return relates from broadcasting within New Zealand.
 
-(3) Notwithstanding subsection [(2)](#DLM157488) of this section, a broadcaster may in any year satisfy the requirements of subsection [(1)](#DLM157488) of this section by giving to the Authority, not later than the 31st day of July in that year, a copy of the broadcaster's financial statement for the financial year of the broadcaster to which the return relates, being a financial statement that contains a statement of the broadcaster's total operating revenue for that financial year.
+(3) Notwithstanding subsection [(2)](#DLM157488) of this section, a broadcaster may in any year satisfy the requirements of subsection [(1)](#DLM157488) of this section by giving to the Authority, not later than the 31st day of July in that year, a copy of the broadcaster's financial statement for the financial year of the broadcaster to which the return relates, being a financial statement that contains a statement of the broadcaster's total revenue for that financial year.
 
-(4) Where a broadcaster gives to the Authority in accordance with subsection [(3)](#DLM157488) of this section the broadcaster's financial statement for any financial year, the broadcaster's total operating revenue for that financial year, as stated in that financial statement, will, for the purposes of subsection [(1)](#DLM157488) of this section, be deemed to be the total operating revenue derived by that broadcaster in that financial year from broadcasting within New Zealand.
+(4) Where a broadcaster gives to the Authority in accordance with subsection [(3)](#DLM157488) of this section the broadcaster's financial statement for any financial year, the broadcaster's total revenue for that financial year, as stated in that financial statement, will, for the purposes of subsection [(1)](#DLM157488) of this section, be deemed to be the total revenue derived by that broadcaster in that financial year from broadcasting within New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Sections 30A to 30G were inserted, as from 1 July 1996, by section [13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30A heading: amended, on 20 September 2007, by [section 5(1)](../2007/42-broadcasting-amendment-act-2007.md#DLM968040) of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 30A(1): amended, on 20 September 2007, by [section 5(2)](../2007/42-broadcasting-amendment-act-2007.md#DLM968040) of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 30A(2)(b): amended, on 20 September 2007, by [section 5(3)](../2007/42-broadcasting-amendment-act-2007.md#DLM968040) of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 30A(3): amended, on 20 September 2007, by [section 5(4)](../2007/42-broadcasting-amendment-act-2007.md#DLM968040) of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 30A(4): amended, on 20 September 2007, by [section 5(5)](../2007/42-broadcasting-amendment-act-2007.md#DLM968040) of the Broadcasting Amendment Act 2007 (2007 No 42).
 
 </details>
 
@@ -831,7 +838,7 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 #### 30B Payment of annual levy
 
-(1) Where a return given to the Authority under section [30A](#DLM157488) of this Act by a broadcaster shows that, in the financial year of the broadcaster to which the return relates, the broadcaster had a total operating revenue of more than $500,000, that return shall be accompanied by an annual levy calculated in accordance with section [30C](#DLM157492) of this Act.
+(1) Where a return given to the Authority under section [30A](#DLM157488) of this Act by a broadcaster shows that, in the financial year of the broadcaster to which the return relates, the broadcaster had a total revenue of more than $500,000, that return shall be accompanied by an annual levy calculated in accordance with section [30C](#DLM157492) of this Act.
 
 (2) The annual levy shall be payable in respect of each financial year of the broadcaster during which programmes are broadcast within New Zealand by the broadcaster.
 
@@ -842,6 +849,7 @@ shall be admissible in evidence against any person in any Court or in any inquir
 <details><summary>Amendment history</summary>
 
 - Sections 30A to 30G were inserted, as from 1 July 1996, by section [13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30B(1): amended, on 20 September 2007, by [section 6](../2007/42-broadcasting-amendment-act-2007.md#DLM968041) of the Broadcasting Amendment Act 2007 (2007 No 42).
 
 </details>
 
@@ -855,12 +863,13 @@ a × b
 
 where—
 
-- (a) is the broadcaster's total operating revenue for the financial year of the broadcaster to which the return under section [30A](#DLM157488) of this Act relates; and
+- (a) is the broadcaster's total revenue for the financial year of the broadcaster to which the return under section [30A](#DLM157488) of this Act relates; and
 - (b) is .00051.
 
 <details><summary>Amendment history</summary>
 
 - Sections 30A to 30G were inserted, as from 1 July 1996, by section [13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30C: amended, on 20 September 2007, by [section 7](../2007/42-broadcasting-amendment-act-2007.md#DLM968042) of the Broadcasting Amendment Act 2007 (2007 No 42).
 
 </details>
 
@@ -3047,3 +3056,17 @@ Section [90](#DLM158933)
 | The Broadcasting Regulations 1977, Amendment No 9 | 1987/76 |
 | The Broadcasting Regulations 1977, Amendment No 10 | 1987/312 |
 | The Broadcasting Regulations 1977, Amendment No 11 | 1989/36 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Broadcasting Act 1989. It incorporates all the amendments to the Broadcasting Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Broadcasting Amendment Act 2007](../2007/42-broadcasting-amendment-act-2007.md#DLM968030) (2007 No 42)
