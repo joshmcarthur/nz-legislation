@@ -9,11 +9,23 @@ assent: "1967-10-26"
 
 # Tokelau Amendment Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/38-tokelau-islands-amendment-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/38-tokelau-islands-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/38/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/38-tokelau-islands-amendment-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/38-tokelau-islands-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/38/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 26 October 1967
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- Tokelau Amendment Act 1967: repealed, on 20 September 2007, by [section 9(1)](../2007/84-tokelau-amendment-act-2007.md#DLM968587) of the Tokelau Amendment Act 2007 (2007 No 84).
+
+</details>
 
 An Act to amend the [Tokelau Act 1948](../1948/24-tokelau-islands-act-1948.md#DLM247576)
 
@@ -450,3 +462,17 @@ It shall not be lawful or competent for any person who is the owner of any land 
 - Subsection (1) was amended, as from 9 December 1976, by section [3(4)(b)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) Tokelau Amendment Act 1976 (1976 No 122) by substituting the word “Tokelau” for the words “the Tokelau Islands”.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Tokelau Amendment Act 1967. It incorporates all the amendments to the Tokelau Amendment Act 1967 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Tokelau Amendment Act 2007 (2007 No 84): [section 9(1)](../2007/84-tokelau-amendment-act-2007.md#DLM968587)
