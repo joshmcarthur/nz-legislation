@@ -9,9 +9,15 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 10 August 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -3665,11 +3671,19 @@ No prosecution for an offence against section [134](#DLM305486) of this Act shal
 
 <a id="DLM305489"></a>
 
-#### 136 Condition in restraint of marriage
+#### 136 Condition in restraint of marriage, civil union, or de facto relationship
 
-A condition, whether oral or contained in a deed, will, or other instrument, which restrains or has the effect of restraining marriage shall be void if the person or class of person whom the person subject to the condition may or may not marry is identified or defined, expressly or by implication, by reference to the colour, race, or ethnic or national origins of the person or class of person.
+A condition, whether oral or contained in a deed, will, or other instrument, which restrains or has the effect of restraining a person from marrying or entering into a civil union or de facto relationship shall be void if the person or class of person whom the person subject to the condition may or may not marry or enter into a civil union or de facto relationship with is identified or defined, expressly or by implication, by reference to the colour, race, or ethnic or national origins of the person or class of person.
 
 1971 No 150 s 27(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 136 heading: amended, on 20 September 2007, by [section 4(1)](../2007/64-human-rights-amendment-act-2007.md#DLM968354) of the Human Rights Amendment Act 2007 (2007 No 64).
+- Section 136: amended, on 20 September 2007, by [section 4(2)](../2007/64-human-rights-amendment-act-2007.md#DLM968354) of the Human Rights Amendment Act 2007 (2007 No 64).
+- Section 136: amended, on 20 September 2007, by [section 4(3)](../2007/64-human-rights-amendment-act-2007.md#DLM968354) of the Human Rights Amendment Act 2007 (2007 No 64).
+
+</details>
 
 <a id="DLM305490"></a>
 
@@ -4595,3 +4609,17 @@ Section [146](#DLM305712)
 - Schedule 3 was repealed, as from 1 January 2002, by section [43](../2001/96-human-rights-amendment-act-2001.md#DLM122517) Human Rights Amendment Act 2001 (2001 No 96).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Human Rights Act 1993. It incorporates all the amendments to the Human Rights Act 1993 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Human Rights Amendment Act 2007](../2007/64-human-rights-amendment-act-2007.md#DLM968347) (2007 No 64)
