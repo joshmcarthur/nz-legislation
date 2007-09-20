@@ -2,6 +2,7 @@
 title: "Cook Islands Land Appellate Court Rules 1947"
 work: "secondary-legislation/pco-drafted/1947/163"
 number: "SR 1947/163"
+made: "1947-10-29"
 gazetted: "1947-10-30"
 ---
 
@@ -9,12 +10,19 @@ gazetted: "1947-10-30"
 
 # Cook Islands Land Appellate Court Rules 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1947/163-cook-islands-land-appellate-court-rules-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1947/163-cook-islands-land-appellate-court-rules-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1947/163-cook-islands-land-appellate-court-rules-1947.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1947/163/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1947/163-cook-islands-land-appellate-court-rules-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1947/163-cook-islands-land-appellate-court-rules-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1947/163-cook-islands-land-appellate-court-rules-1947.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1947/163/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Island Territories.
 
 <details><summary>Amendment history</summary>
 
+- Cook Islands Land Appellate Court Rules 1947: revoked, on 20 September 2007, by [section 7(2)](../../../act/public/2007/49-cook-islands-amendment-act-2007.md#DLM968162) of the Cook Islands Amendment Act 2007  (2007 No 49).
 - The title was amended, as from 17 November 1964, by section [57(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/70-cook-islands-amendment-act-1964.md) Cook Islands Amendment Act 1964 (1964 No 70) by substituting the reference to the “Land Appellate Court” for the reference to the “Native Appelate Court”.
 
 </details>
@@ -560,3 +568,17 @@ Clerk of the Executive Council.
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 30th day of October, 1947.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Cook Islands Land Appellate Court Rules 1947. It incorporates all the amendments to the Cook Islands Land Appellate Court Rules 1947 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Cook Islands Amendment Act 2007 (2007 No 49): [section7(2)](../../../act/public/2007/49-cook-islands-amendment-act-2007.md#DLM968162)
