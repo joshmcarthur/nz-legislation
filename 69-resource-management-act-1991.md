@@ -9,9 +9,15 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 22 July 1991
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry for the Environment.
 
@@ -11352,7 +11358,7 @@ The Environment Court shall consist of the following members:
 
 #### 253 Eligibility for appointment as Environment Commissioner or Deputy Environment Commissioner
 
-When considering whether a person is suitable to be appointed as an Environment Commissioner or Deputy Environment Commissioner of the Environment Court, the Minister of Justice shall have regard to the need to ensure that the Court possesses a mix of knowledge and experience in matters coming before the Court, including knowledge and experience in—
+When considering whether a person is suitable to be appointed as an Environment Commissioner or Deputy Environment Commissioner of the Environment Court, the Attorney-General shall have regard to the need to ensure that the Court possesses a mix of knowledge and experience in matters coming before the Court, including knowledge and experience in—
 
 - (a) Economic, commercial, and business affairs, local government, and community affairs:
 - (b) Planning, resource management, and heritage protection:
@@ -11363,6 +11369,7 @@ When considering whether a person is suitable to be appointed as an Environment 
 
 <details><summary>Amendment history</summary>
 
+- Section 253: amended, on 20 September 2007, by [section 4](../2007/77-resource-management-amendment-act-2007.md#DLM968511) of the Resource Management Amendment Act 2007 (2007 No 77).
 - Paragraph (da) was inserted, as from 2 September 1996, by section [8](../1996/160-resource-management-amendment-act-1996.md#DLM407467) Resource Management Amendment Act 1996 (1996 No 160).
 - The words “Environment Court” were substituted, as from 2 September 1996, for the words “Planning Tribunal” pursuant to section [6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) Resource Management Amendment Act 1996 (1996 No 160).
 - The word “Court” was substituted, as from 2 September 1996, for the word “Tribunal” pursuant to section [6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) Resource Management Amendment Act 1996 (1996 No 160).
@@ -18921,3 +18928,17 @@ The Minister of Conservation may—
 - (b) the holder considers, on reasonable grounds, that the effects of the activity on the environment are, or are likely to be, materially different from those effects considered when, whichever is the later,—
   - (i) the controls were last imposed; or
   - (ii) the controls were last reviewed under Part [3](#DLM242531) of this schedule.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Resource Management Act 1991. It incorporates all the amendments to the Resource Management Act 1991 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Resource Management Amendment Act 2007](../2007/77-resource-management-amendment-act-2007.md#DLM968504) (2007 No 77)
