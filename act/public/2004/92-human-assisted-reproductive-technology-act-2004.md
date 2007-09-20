@@ -9,9 +9,15 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 21 November 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -280,7 +286,7 @@ This Act binds the Crown.
 
 (1) A surrogacy arrangement is not of itself illegal, but is not enforceable by or against any person.
 
-(2) Subsection [(1)](#DLM319317) does not affect the Status of Children Amendment Act 1987.
+(2) Subsection [(1)](#DLM319317) does not affect the Human Assisted Reproductive Technology Amendment Act 2007 [Part 2](../1969/18-status-of-children-act-1969.md#DLM391031) of the Status of Children Act 1969.
 
 (3) Every person commits an offence who gives or receives, or agrees to give or receive, valuable consideration for his or her participation, or for any other person's participation, or for arranging any other person's participation, in a surrogacy arrangement.
 
@@ -294,6 +300,12 @@ This Act binds the Crown.
 - (b) to a legal adviser for independent legal advice to the woman who is, or who might become, pregnant under the surrogacy arrangement.
 
 (5) Every person who commits an offence against subsection [(3)](#DLM319317) is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2): amended, on 20 September 2007, by [section 4](../2007/63-human-assisted-reproductive-technology-amendment-act-2007.md#DLM968343) of the Human Assisted Reproductive Technology Amendment Act 2007 (2007 No 63).
+
+</details>
 
 <a id="DLM319318"></a>
 
@@ -1094,6 +1106,7 @@ A provider or the Registrar-General must not disclose any information about a do
   - (iii) the donor's children (if any); and
   - (iv) the donor's siblings (if any):
 - (j) the name of the provider who received any donated embryo or donated cell from the donor:
+- (ja) the donor's reasons for donating:
 - (k) any number or other symbol used by the provider to identify the donor, if known.
 
 (3) The following persons may give to the Registrar-General, on a form provided by the Registrar-General for the purpose, the information specified in subsection [(4)](#DLM319389):
@@ -1152,6 +1165,12 @@ A provider or the Registrar-General must not disclose any information about a do
 (10) The Registrar-General may decline to give access to information under this section if satisfied, on reasonable grounds, that the disclosure is likely to endanger any person.
 
 (11) The Registrar-General, when giving access to information under this section to a person, must advise the person of the desirability of counselling.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(2)(ja): inserted, on 20 September 2007, by [section 5](../2007/63-human-assisted-reproductive-technology-amendment-act-2007.md#DLM968344) of the Human Assisted Reproductive Technology Amendment Act 2007 (2007 No 63).
+
+</details>
 
 <a id="DLM319390"></a>
 
@@ -1558,16 +1577,16 @@ s [69(2)](#DLM319399)
 
 ![Image](92-human-assisted-reproductive-technology-act-2004/act_nzl_pub.2004_092_end_sch.2_frm.50_gph.51_v2.jpg)
 
-**Legislative history**
+**Notes**
 
-27 June 1996 Introduction and first reading (Bill 195-1)
+### 1 General
 
-23 April 1997 Second reading and referral to Health Committee
+This is an eprint of the Human Assisted Reproductive Technology Act 2004. It incorporates all the amendments to the Human Assisted Reproductive Technology Act 2004 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-6 August 2004 Reported from Health Committee (Bill 195-2)
+### 2 About this eprint
 
-25 August 2004 Consideration of report
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-6, 20 October 2004 Committee of the whole House (Bill 195-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-10 November 2004 Recommittal, third reading
+[Human Assisted Reproductive Technology Amendment Act 2007](../2007/63-human-assisted-reproductive-technology-amendment-act-2007.md#DLM968336) (2007 No 63)
