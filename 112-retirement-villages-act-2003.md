@@ -9,11 +9,17 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 30 October 2003
 
-This Act is administered in the Ministry of Economic Development and the Ministry of Social Development
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Economic Development and the Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2321,7 +2327,7 @@ The Retirement Commissioner publishes information on the code of residents' righ
 
 s [89](#DLM220956)
 
-The code of practice must specify minimum requirements to be included in any occupation right agreement in relation to the following topics:
+The code of practice must specify minimum requirements to be given effect to in any occupation right agreement in relation to the following topics:
 
 <a id="DLM221426"></a>
 
@@ -2423,14 +2429,22 @@ The matters that must be addressed in the code of practice are—
 
 The matters that must be addressed in the code of practice are requirements in relation to communication by the operator of a retirement village with residents or intending residents for whom English is a second language or whose ability to communicate is limited.
 
-**Legislative history**
+<details><summary>Amendment history</summary>
 
-17 December 2001 Introduction (Bill 190-1)
+- Schedule 5: amended, on 20 September 2007, by [section 4](../2007/78-retirement-villages-amendment-act-2007.md#DLM968521) of the Retirement Villages Amendment Act 2007 (2007 No 78).
 
-26 February 2002 First reading and referral to Justice and Electoral Committee
+</details>
 
-2 May 2003 Reported from Justice and Electoral Committee (Bill 190-2)
+**Notes**
 
-1 July 2003 Second reading
+### 1 General
 
-21 October 2003 Committee of the whole House, third reading
+This is an eprint of the Retirement Villages Act 2003. It incorporates all the amendments to the Retirement Villages Act 2003 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Retirement Villages Amendment Act 2007](../2007/78-retirement-villages-amendment-act-2007.md#DLM968514) (2007 No 78)
