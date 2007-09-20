@@ -9,9 +9,15 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 22 March 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -973,7 +979,7 @@ the Court may, if it thinks fit, make an order—
 
 #### 55 Application of certain provisions of Companies Act 1993
 
-(1) Sections [292](../1993/105-companies-act-1993.md#DLM321975) to [301](../1993/105-companies-act-1993.md#DLM322323), [310G](../1993/105-companies-act-1993.md#DLM322379), [310I](../1993/105-companies-act-1993.md#DLM322384), and [312](../1993/105-companies-act-1993.md#DLM322807) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply to a corporation that is subject to statutory management under this Act in all respects, and with such modifications as may be necessary, as if—
+(1) Sections [275](../1993/105-companies-act-1993.md#DLM321943), [292](../1993/105-companies-act-1993.md#DLM321975) to [301](../1993/105-companies-act-1993.md#DLM322323), [310G](../1993/105-companies-act-1993.md#DLM322379), [310I](../1993/105-companies-act-1993.md#DLM322384), and [312](../1993/105-companies-act-1993.md#DLM322807) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply to a corporation that is subject to statutory management under this Act in all respects, and with such modifications as may be necessary, as if—
 
 - (a) The corporation was a company in liquidation under that Act; and
 - (b) The statutory manager of the corporation was the liquidator of the company; and
@@ -981,11 +987,15 @@ the Court may, if it thinks fit, make an order—
 
 (2) Nothing in section [263](../1993/105-companies-act-1993.md#DLM321926) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall apply to a corporation by reason of the application of section [312](../1993/105-companies-act-1993.md#DLM322807) of that Act.
 
+(3) To avoid doubt, the reference in [section 275(4)](../1993/105-companies-act-1993.md#DLM321943) of the Companies Act 1993 to [clause 1(a)](../1993/105-companies-act-1993.md#DLM323546) of Schedule 7 of the Companies Act 1993 must be read as a reference to [section 65(1)](#DLM145321) of this Act.
+
 <details><summary>Amendment history</summary>
 
 - Section 55 was substituted, as from 1 July 1994, by section [5](../1993/113-corporations-investigation-and-management-amendment-act-1993.md#DLM327443) Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113). *See* section [6](../1993/113-corporations-investigation-and-management-amendment-act-1993.md#DLM327444) of that Act as to the transitional provisions.
+- Section 55(1): amended, on 20 September 2007, by [section 4(1)](../2007/50-corporations-investigation-and-management-amendment-act-2007.md#DLM968179) of the Corporations (Investigation and Management) Amendment Act 2007 (2007 No 50).
 - Subsection (1) was amended, as from 26 April 1999, by section [6(1)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22798) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20) by inserting the expression “, 310G, 310I,”.
 - Subsection (1)(c) was substituted, as from 26 April 1999, by section [6(2)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22798) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 55(3): added, on 20 September 2007, by [section 4(2)](../2007/50-corporations-investigation-and-management-amendment-act-2007.md#DLM968179) of the Corporations (Investigation and Management) Amendment Act 2007 (2007 No 50).
 
 </details>
 
@@ -1386,3 +1396,17 @@ Section [73](#DLM145341)
 - 1959, No 88—The Companies Special Investigations Amendment Act 1959 (RS Vol 6, p 78).
 - 1963, No 34—The Companies Special Investigations Amendment Act 1963 (RS Vol 6, p 79).
 - 1980, No 89—The Companies Special Investigations Amendment Act 1980.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Corporations (Investigation and Management) Act 1989. It incorporates all the amendments to the Corporations (Investigation and Management) Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Corporations (Investigation and Management) Amendment Act 2007 (2007 No 50)](../2007/50-corporations-investigation-and-management-amendment-act-2007.md#DLM968172)
