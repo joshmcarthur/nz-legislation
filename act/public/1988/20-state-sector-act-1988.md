@@ -9,9 +9,15 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 30 March 1988
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Office of the State Services Commission.
 
@@ -1144,7 +1150,13 @@ The chief executive of a Department shall be responsible to the appropriate Mini
 
 #### 33 Duty to act independently
 
-Notwithstanding anything in section [32](#DLM129548) of this Act, but subject to sections [51](#DLM129701) and [52](#DLM129705) of this Act, in matters relating to decisions on individual employees (whether matters relating to the appointment, promotion, demotion, transfer, disciplining, or the cessation of the employment of any employee, or other matters), the chief executive of a Department shall not be responsible to the appropriate Minister but shall act independently.
+Notwithstanding anything in section [32](#DLM129548) of this Act, in matters relating to decisions on individual employees (whether matters relating to the appointment, promotion, demotion, transfer, disciplining, or the cessation of the employment of any employee, or other matters), the chief executive of a Department shall not be responsible to the appropriate Minister but shall act independently.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: amended, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/82-state-sector-amendment-act-2007.md) of the State Sector Amendment Act 2007 (2007 No 82).
+
+</details>
 
 <a id="DLM129550"></a>
 
@@ -3513,3 +3525,17 @@ Section [89](#DLM130376)
 | The State Services Conditions of Employment Order 1987 | 1987/210 |
 | The Health Service Personnel (Principal Officers) Order 1984, Amendment No 2 | 1987/361 |
 | The State Services Salary Order (No 2) 1987 | 1987/404 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the State Sector Act 1988. It incorporates all the amendments to the State Sector Act 1988 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[State Sector Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/82-state-sector-amendment-act-2007.md) (2007 No 82)
