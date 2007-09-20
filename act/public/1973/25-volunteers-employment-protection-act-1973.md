@@ -9,9 +9,15 @@ assent: "1973-10-02"
 
 # Volunteers Employment Protection Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/25/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/25/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 2 October 1973
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Labour.
 
@@ -360,9 +366,15 @@ Where any employee who is employed by any employer performs or undergoes any pro
 
 (2) Every document purporting to be such a certificate as aforesaid or any other certificate authorised by this Act and to be signed by an authorised officer shall be received in evidence and shall, in the absence of proof to the contrary, be deemed to be such a certificate of an authorised officer; and in any proceedings under or for the purposes of this Act the production of a document purporting to be certified by or on behalf of an authorised officer to be a true copy of any such certificate as is mentioned in this subsection shall, in the absence of proof to the contrary, be sufficient evidence of the certificate.
 
-(3) In this section the term **authorised officer** means an officer of the Armed Forces nominated as an authorised officer for the purposes of this Act by the appropriate Chief of Staff.
+(3) In this section the term **authorised officer** means an officer of the Armed Forces nominated as an authorised officer for the purposes of this Act by the appropriate Chief of Service.
 
 1961 No 116 s 69
+
+<details><summary>Amendment history</summary>
+
+- Section 14(3): amended, on 20 September 2007, by [section 4](../2007/86-volunteers-employment-protection-amendment-act-2007.md#DLM968614) of the Volunteers Employment Protection Amendment Act 2007 (2007 No 86).
+
+</details>
 
 <a id="DLM410158"></a>
 
@@ -1559,3 +1571,17 @@ If (whether before or after the commencement of the [Volunteers Employment Prote
 #### 6
 
 For the purposes of clause [5](#DLM410492) of this schedule, any 2 employers are to be treated as associated if one is a company of which the other (directly or indirectly) has control, or if both are companies of which a third person (directly or indirectly) has control; and the expression “associated employer” is to be construed accordingly.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Volunteers Employment Protection Act 1973. It incorporates all the amendments to the Volunteers Employment Protection Act 1973 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Volunteers Employment Protection Amendment Act 2007](../2007/86-volunteers-employment-protection-amendment-act-2007.md#DLM968607) (2007 No 86)
