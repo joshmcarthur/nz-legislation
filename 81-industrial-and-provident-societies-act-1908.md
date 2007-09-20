@@ -9,9 +9,15 @@ assent: "1908-08-04"
 
 # Industrial and Provident Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 4 August 1908
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -156,7 +162,7 @@ For the purposes of this Act there shall from time to time be appointed under th
 With respect to the registry of societies the following provisions shall have effect:
 
 - (a) No society can be registered under this Act which does not consist of 7 persons at least:
-- (b) For the purpose of registry, an application to register the society, signed by 7 members and the secretary, and 3 written or printed copies of the rules, shall be sent to the Registrar:
+- (b) For the purpose of registry, an application to register the society, signed by 7 members and the secretary, and a written or printed copy of the rules, shall be sent to the Registrar:
 - (c) No society shall be registered under a name which is identical with that of any other society registered under this Act, or of a company carrying on business in New Zealand (whether registered in New Zealand or not), or of any other body corporate established or registered in New Zealand under any Act, or so nearly resembles that name as to be calculated to deceive, except where that other society or company or body corporate, as the case may be, signifies its consent in such manner as the Registrar requires, and the Registrar is satisfied that registration of the society by the proposed name will not be contrary to the public interest:
 - (ca) Except with the consent of the High Court, no society shall be registered by a name which, in the opinion of the Registrar, is undesirable:
 - (d) The words “Society Limited” shall be the last words in the name of every society registered under this Act:
@@ -170,6 +176,7 @@ With respect to the registry of societies the following provisions shall have ef
 
 <details><summary>Amendment history</summary>
 
+- Section 5(b): amended, on 20 September 2007, by [section 4](../2007/65-industrial-and-provident-societies-amendment-act-2007.md#DLM968364) of the Industrial and Provident Societies Amendment Act 2007 (2007 No 65).
 - Paragraph (b) was amended, as from 16 October 1957, by section 7(2)(a) Industrial and Provident Societies Amendment Act 1957 by substituting the figure “3” for the figure “2”.
 - Paragraph (c) was substituted, as from 22 October 1952, by section [2](../1952/45-industrial-and-provident-societies-amendment-act-1952.md#DLM266525) Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
 - Paragraph (ca) was inserted, as from 14 October 1981, by section 2 Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
@@ -231,7 +238,7 @@ With respect to the cancelling or suspension of registry the following provision
 With respect to the rules of societies the following provisions shall have effect:
 
 - (a) The rules of every society sent for registry shall contain provisions in respect of the several matters mentioned in Schedule [2](#DLM144669) hereto:
-- (b) No amendment of a rule made by a registered society shall be valid until the same has been registered under this Act, for which purpose 3 copies of the same, signed by 3 members and the secretary, shall be sent to the Registrar:
+- (b) No amendment of a rule made by a registered society shall be valid until the same has been registered under this Act, for which purpose a copy of the same, signed by 3 members and the secretary, shall be sent to the Registrar:
 - (c) The provisions herein contained as to appeals from a refusal of registry shall apply to amendments of rules:
 - (d) The Registrar shall, on being satisfied that any amendment of a rule is not contrary to the provisions of this Act, issue to the society an acknowledgment of registry of the same in the form numbered [(2)](#DLM144690) in Schedule 4 hereto, which shall be conclusive evidence that the same is duly registered:
 - (e) A copy of the rules of a registered society shall be delivered by the society to every person, on demand, on payment of a sum not exceeding 10c:
@@ -241,6 +248,7 @@ With respect to the rules of societies the following provisions shall have effec
 
 <details><summary>Amendment history</summary>
 
+- Section 7(b): amended, on 20 September 2007, by [section 5](../2007/65-industrial-and-provident-societies-amendment-act-2007.md#DLM968365) of the Industrial and Provident Societies Amendment Act 2007 (2007 No 65).
 - Paragraph (b) was amended, as from 16 October 1957, by section 7(2)(b) Industrial and Provident Societies Amendment Act 1957 (1957 No 28) by inserting the figure “3”.
 - Paragraph (f) was amended, as from 1 January 1955, by section 40(1) Criminal Justice Act 1954 (1954 No 50) by omitting the words “with or without hard labour”.
 
@@ -981,3 +989,17 @@ Sections [5(e)](#DLM144450), [7(d)](#DLM144462)
 ### (2) Acknowledgment of registry of amendment of rules
 
 ![Image](81-industrial-and-provident-societies-act-1908/act_nzl_pub.1908_081_end_sch.fourth_frm.2_gph.67_v1.jpg) THE foregoing amendment of the rules of the Society Limited is registered under the Industrial and Provident Societies Act 1908 this day of 19 . E F, Registrar. \[Seal or stamp of Registrar.\]
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Industrial and Provident Societies Act 1908. It incorporates all the amendments to the Industrial and Provident Societies Act 1908 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Industrial and Provident Societies Amendment Act 2007](../2007/65-industrial-and-provident-societies-amendment-act-2007.md#DLM968357) (2007 No 65)
