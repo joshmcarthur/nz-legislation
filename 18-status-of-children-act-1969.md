@@ -9,9 +9,15 @@ assent: "1969-08-22"
 
 # Status of Children Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/18-status-of-children-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/18-status-of-children-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/18-status-of-children-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/18/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/18-status-of-children-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/18-status-of-children-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/18-status-of-children-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/18/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 22 August 1969
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -474,7 +480,7 @@ The purpose of this Part is to—
 
 (1) In this Part, unless the context otherwise requires,—
 
-**AHR procedure** has the meaning given to it by section 14A
+**AHR procedure** has the meaning given to it by section 15
 
 **de facto partner**
 
@@ -522,6 +528,7 @@ The purpose of this Part is to—
 <details><summary>Amendment history</summary>
 
 - Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 14(1) **AHR procedure**: amended, on 20 September 2007, by [section 4](../2007/83-status-of-children-amendment-act-2007.md#DLM968572) of the Status of Children Amendment Act 2007 (2007 No 83).
 
 </details>
 
@@ -827,3 +834,17 @@ Section [12(2)](#DLM391030)
 - An item relating to section 21(3)(a) Social Security Act 1964 was repealed, as from 11 October 1987, by section [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) Social Security Amendment Act 1978 (1978 No 58).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Status of Children Act 1969. It incorporates all the amendments to the Status of Children Act 1969 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Status of Children Amendment Act 2007](../2007/83-status-of-children-amendment-act-2007.md#DLM968565) (2007 No 83)
