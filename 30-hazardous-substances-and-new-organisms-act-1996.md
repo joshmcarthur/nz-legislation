@@ -9,9 +9,15 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 10 June 1996
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry for the Environment
 
@@ -807,21 +813,23 @@ and the Minister shall have regard to those submissions and comments.
 - (e) Enquire into any incident or emergency involving a hazardous substance or a new organism:
 - (f) Keep such registers relating to hazardous substances and new organisms as may be required by this Act or as may be necessary to administer this Act:
 - (fa) approve forms for applications under Part [5](#DLM383157):
-- (fb) approve standards for containment facilities:
 - (fb) give directions as to the disposal of persistent organic pollutants:
+- (fc) approve standards for containment facilities:
 - (g) Carry out any powers, functions, and duties conferred on it by or under this Act or any other enactment.
 
 (2) The Authority must, before exercising the function specified in subsection [(1)(fb)](#DLM383104), consult the persons whom the Authority considers are representative of the classes of person who are likely to have an interest in the standards.
 
-(2) This section does not limit section [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(3) This section does not limit section [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(fa) was inserted, as from 31 December 2000, by section [5](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79518) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause [2(a)](../../../secondary-legislation/pco-drafted/2000/267-hazardous-substances-and-new-organisms-amendment-act-commencement-order-2000.md#DLM15806) [Hazardous Substances and New Organisms Amendment Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/267-hazardous-substances-and-new-organisms-amendment-act-commencement-order-2000.md#DLM15801) (SR 2000/267).
-- Subsection (1)(fb) was inserted, as from 30 October 2003, by section [7(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214996) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - A second paragraph (fb) was inserted, as from 23 December 2004, by section [5](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198999) Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/386-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act.md#DLM297371) [Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/386-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act.md#DLM297366) (SR 2004/386).
+- Section 11(1)(fc): inserted, as section 11(1)(fb), on 30 October 2003, by section [7(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214996) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 11(1)(fc) paragraph number: substituted, on 20 September 2007, by [section 4(1)](../2007/61-hazardous-substances-and-new-organisms-amendment-act-2007.md#DLM968315) of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
 - Subsection (2) was inserted, as from 30 October 2003, by section [7(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214996) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- A second subsection (2) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection 11(3): inserted, as section 11(2), on 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3) subsection number: substituted, on 20 September 2007, by [section 4(2)](../2007/61-hazardous-substances-and-new-organisms-amendment-act-2007.md#DLM968315) of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
 
 </details>
 
@@ -3418,7 +3426,13 @@ Subject to section [141](#DLM385119) of this Act, the Governor-General may, from
 
 (3) Any regulations made under this section may require any person to obtain a test certificate at any specified time certifying that any specified requirement has been met.
 
-(4) Notwithstanding section 7(2) of the Building Act 1991, regulations may be made prescribing requirements for stationary containers which require a person to achieve performance criteria additional to or more restrictive in relation to any building work than the performance criteria specified in the **building code** as defined in section 2 of the Building Act 1991.
+(4) Despite [section 18(1)](../2004/72-building-act-2004.md#DLM306339) of the Building Act 2004, regulations may be made prescribing requirements for stationary containers that require a person to achieve performance criteria that are additional to or more restrictive in relation to any building work than the performance criteria specified in the building code as defined in [section 7](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 76(4): substituted, on 20 September 2007, by [section 5](../2007/61-hazardous-substances-and-new-organisms-amendment-act-2007.md#DLM968316) of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
+
+</details>
 
 <a id="DLM384467"></a>
 
@@ -4913,7 +4927,7 @@ In this Part, unless the context otherwise requires,—
 (2) The Court may make the order if it is satisfied that the person—
 
 - (a) developed, field tested, imported, or released a new organism in breach of this Act; or
-- (b) possessed or disposed of any new organism imported, manufactured, developed, or released in breach of this Act; or
+- (b) possessed or disposed of any new organism imported, developed, or released in breach of this Act; or
 - (c) failed to comply with any controls relating to a new organism—
   - (i) imposed by any approval granted under this Act; or
   - (ii) specified in regulations made under this Act.
@@ -4923,6 +4937,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Part 7A (comprising sections 124A to 124I) was inserted, as from 30 October 2003, by section [52](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215804) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 124B(2)(b): amended, on 20 September 2007, by [section 6](../2007/61-hazardous-substances-and-new-organisms-amendment-act-2007.md#DLM968317) of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
 
 </details>
 
@@ -5014,7 +5029,7 @@ In proceedings for an order under section [124B](#DLM384955),—
 (1) A person is liable in damages for any loss or damage caused by any act or omission of the person while—
 
 - (a) developing, field testing, importing, or releasing a new organism in breach of this Act:
-- (b) possessing or disposing of any new organism imported, manufactured, developed, or released in breach of this Act; or
+- (b) possessing or disposing of any new organism imported, developed, or released in breach of this Act; or
 - (c) failing to comply with any controls relating to a new organism—
   - (i) imposed by any approval granted under this Act; or
   - (ii) specified in any regulations made under this Act.
@@ -5029,6 +5044,7 @@ In proceedings for an order under section [124B](#DLM384955),—
 <details><summary>Amendment history</summary>
 
 - Part 7A (comprising sections 124A to 124I) was inserted, as from 30 October 2003, by section [52](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215804) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 124G(1)(b): amended, on 20 September 2007, by [section 7](../2007/61-hazardous-substances-and-new-organisms-amendment-act-2007.md#DLM968318) of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
 
 </details>
 
@@ -5398,7 +5414,7 @@ No action or proceedings shall be brought against any enforcement officer or any
   - (ii) Any subspecies, infrasubspecies, variety, strain, or cultivar as a risk species where that subspecies, infrasubspecies, variety, strain, or cultivar may have adverse effects on the health and safety of people or the environment:
 - (i) Prescribing those offences under this Act that constitute infringement offences against this Act:
 - (j) Prescribing forms of infringement notices, and prescribing the infringement fees (not exceeding $1,000) for each infringement offence, which may be different fees for different offences.
-- (k) Prescribing countries or organisations for the purposes of sections [28](#DLM383190), [31](#DLM383510), [34](#DLM383520), and [40](#DLM383566) of this Act:
+- (k) Prescribing countries or organisations for the purposes of sections [28](#DLM383190), [31](#DLM383510), [34](#DLM383520), [38A](#DLM383535), and [40](#DLM383566) of this Act:
 - (l) Prescribing information to be provided with any application for approval:
 - (m) Prescribing forms for the purposes of this Act:
 - (n) Prescribing documentation to be issued in respect of any hazardous substance before importation into New Zealand:
@@ -5429,6 +5445,7 @@ No action or proceedings shall be brought against any enforcement officer or any
 - Subsection (1)(c) was amended, as from 24 March 2004, by section [13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7) by inserting the words “, whether intrinsically hazardous or not”.
 - Subsection (1)(fa) and (fb) was inserted, as from 30 October 2003, by section [53(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215825) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Subsection (1)(g) was substituted, as from 2 July 2001, by section [34(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79552) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause [3](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59549) [Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59543) (2001/171).
+- Section 140(1)(k): amended, on 20 September 2007, by [section 8](../2007/61-hazardous-substances-and-new-organisms-amendment-act-2007.md#DLM968319) of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
 - Subsection (1)(k) was amended, as from 7 May 1999, by section [15(f)](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23994) Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35) by substituting the expression “40” for the expression “39”.
 - Subsection (2A) was inserted, as from 30 October 2003, by section [53(3)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215825) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Subsection (4) was inserted, as from 2 July 2001, by section [34(2)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79552) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause [3](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59549) [Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/171-hazardous-substances-and-new-organisms-act-commencement-order-no-2-2001.md#DLM59543) (2001/171).
@@ -8766,7 +8783,7 @@ ss [25(2)](#DLM383162), [50(1) to (4)](#DLM384044)
 
 s [2(1)](#DLM381228)
 
-| **Substance** | **Use or storage** | **Manufacture** | **Expiry of permitted use or storage** |
+| **Substance** | **Use or storage** | **Manu-facture** | **Expiry of permitted use or storage** |
 | --- | --- | --- | --- |
 | Aldrin CAS No: 309-00-2 |  |  |  |
 | Chlordane CAS No: 57-74-9 |  |  |  |
@@ -9170,3 +9187,17 @@ Section [150(2)](#DLM385161)
 </details>
 
 *\[Expired\]*
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Hazardous Substances and New Organisms Act 1996. It incorporates all the amendments to the Hazardous Substances and New Organisms Act 1996 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Hazardous Substances and New Organisms Amendment Act 2007](../2007/61-hazardous-substances-and-new-organisms-amendment-act-2007.md#DLM968308) (2007 No 61)
