@@ -9,9 +9,15 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 26 August 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Agriculture
 
@@ -1174,12 +1180,13 @@ Section [28](#DLM315295) does not apply to—
 - (a) Open any bag, box, parcel, container, or other thing containing the goods:
 - (b) Inspect the goods.
 
-(2) Where any goods in a transitional facility or biosecurity control area are, or contain, risk goods, section [116](#DLM316315) applies to those goods as if the goods were unauthorised goods seized in accordance with that section.
+(2) Where any goods in a transitional facility or biosecurity control area are, or contain, risk goods or unauthorised goods, section [116](#DLM316315) applies to those goods as if the goods were unauthorised goods seized in accordance with that section.
 
 (3) For the purposes of this section an inspector may, at any reasonable time or times, enter any transitional facility or biosecurity control area and the provisions of section [112](#DLM316304) apply.
 
 <details><summary>Amendment history</summary>
 
+- Section 30A(2): amended, on 20 September 2007, by [section 4](../2007/41-biosecurity-amendment-act-2007.md#DLM968026) of the Biosecurity Amendment Act 2007 (2007 No 41).
 - Section 30A was inserted, as from 26 November 1997, by section [17](../1997/89-biosecurity-amendment-act-1997.md#DLM415947) Biosecurity Amendment Act 1997 (1997 No 89).
 - Subsections (1) to (3) were amended, as from 8 July 2003, by section [5](../2003/38-biosecurity-amendment-act-2003.md#DLM199736) Biosecurity Amendment Act 2003 (2003 No 38) by inserting the words “or biosecurity control area” after the words “transitional facility”.
 
@@ -3791,7 +3798,7 @@ to assist in the exercise of the power.
 
 #### 116 Power to seize and dispose of unauthorised goods
 
-(1) Any inspector lawfully exercising a power under any of sections [19(2)](#DLM315275), [31](#DLM315308), [34(5)](#DLM315313), [109](#DLM316083), [111](#DLM316300), [113](#DLM316306), [114](#DLM316307), or [120](#DLM316320) may seize—
+(1) Any inspector lawfully exercising a power under any of sections [19(2)](#DLM315275), [30A](#DLM315305), [31](#DLM315308), [34(5)](#DLM315313), [109](#DLM316083), [111](#DLM316300), [113](#DLM316306), [114](#DLM316307), or [120](#DLM316320) may seize—
 
 - (a) Any unauthorised goods:
 - (b) Any goods where an inspector has reasonable grounds to suspect—
@@ -3810,6 +3817,7 @@ to assist in the exercise of the power.
 
 <details><summary>Amendment history</summary>
 
+- Section 116(1): amended, on 20 September 2007, by [section 5](../2007/41-biosecurity-amendment-act-2007.md#DLM968027) of the Biosecurity Amendment Act 2007 (2007 No 41).
 - Section 116 was substituted, as from 26 November 1997, by section [80](../1997/89-biosecurity-amendment-act-1997.md#DLM416567) Biosecurity Amendment Act 1997 (1997 No 89).
 
 </details>
@@ -5999,3 +6007,17 @@ Queenstown Airport
 ###### Other ports
 
 Tauranga
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Biosecurity Act 1993. It incorporates all the amendments to the Biosecurity Act 1993 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Biosecurity Amendment Act 2007](../2007/41-biosecurity-amendment-act-2007.md#DLM968019) (2007 No 41)
