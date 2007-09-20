@@ -9,9 +9,15 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 21 November 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1649,14 +1655,14 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 #### 76 Authority to use faxed copy of warrant
 
-(1) If a warrant is issued under section [72](#DLM317658) or section [73](#DLM317660) or section [77](#DLM317665), an authority (as defined in section [77(1)](#DLM317665)) may authorise the use of a faxed copy of the warrant for the purpose of executing the warrant, on an application made by—
-
-- (a) a party to the proceedings for the issue of the warrant; or
-- (b) a person who is authorised to execute the warrant.
+(1) An authority (as defined in [section 77(1)](#DLM317665)) may authorise the use, for the purpose of executing the warrant, of a faxed copy of a warrant issued under [section 72](#DLM317658) or [73](#DLM317660) or [77](#DLM317665).
 
 (2) However, no authorisation may be granted under subsection [(1)](#DLM317664) in relation to a warrant unless the authority is satisfied, having regard to the circumstances of the case, that any delay in executing the warrant that may be caused if a faxed copy is not able to be used for that purpose would or might unduly prejudice the purpose for which the warrant was issued.
 
-(3) The power conferred by subsection [(1)](#DLM317664) may be exercised either on or after issuing the warrant.
+(3) An authority may exercise the power conferred by subsection (1) either on or after issuing the warrant, and either on its own initiative or on an application for the purpose made to it by—
+
+- (a) a party to the proceedings for the issue of the warrant; or
+- (b) a person who is authorised to execute the warrant.
 
 (4) If an authority grants an authorisation under subsection [(1)](#DLM317664) in relation to a warrant, the authority must first write on the front of the warrant, and then sign, a note that states—
 
@@ -1670,6 +1676,13 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 (7) Subsection [(6)](#DLM317664) is for the avoidance of doubt.
 
 1968 No 63 s 19C
+
+<details><summary>Amendment history</summary>
+
+- Section 76(1): substituted, on 20 September 2007, by [section 4(1)](../2007/44-care-of-children-amendment-act-2007.md#DLM968106) of the Care of Children Amendment Act 2007 (2007 No 44).
+- Section 76(3): substituted, on 20 September 2007, by [section 4(2)](../2007/44-care-of-children-amendment-act-2007.md#DLM968106) of the Care of Children Amendment Act 2007 (2007 No 44).
+
+</details>
 
 <a id="DLM317665"></a>
 
@@ -2167,7 +2180,7 @@ Subject to Articles 39 and 40 of the Convention, for the purposes of this subpar
 
 #### 106 Grounds for refusal of order for return of child
 
-(1) If an application under section [105(1)](#DLM317928) is made to a Court in relation to the removal of a child from a Contracting State to New Zealand, the Court may refuse to make an order under section [104(2)](#DLM317927) for the return of the child if any person who opposes the making of the order establishes to the satisfaction of the Court—
+(1) If an application under section [105(1)](#DLM317928) is made to a Court in relation to the removal of a child from a Contracting State to New Zealand, the Court may refuse to make an order under [section 105(2)](#DLM317928) for the return of the child if any person who opposes the making of the order establishes to the satisfaction of the Court—
 
 - (a) that the application was made more than 1 year after the removal of the child, and the child is now settled in his or her new environment; or
 - (b) that the person by whom or on whose behalf the application is made—
@@ -2176,7 +2189,7 @@ Subject to Articles 39 and 40 of the Convention, for the purposes of this subpar
 - (c) that there is a grave risk that the child's return—
   - (i) would expose the child to physical or psychological harm; or
   - (ii) would otherwise place the child in an intolerable situation; or
-- (d) that the child objects to being returned and has attained an age and degree of maturity at which it is appropriate to give weight to the child's views; or
+- (d) that the child objects to being returned and has attained an age and degree of maturity at which it is appropriate, in addition to taking them into account in accordance with [section 6(2)(b)](#DLM317242), also to give weight to the child's views; or
 - (e) that the return of the child is not permitted by the fundamental principles of New Zealand law relating to the protection of human rights and fundamental freedoms.
 
 (2) In determining whether subsection [(1)(e)](#DLM317929) applies in respect of an application made under section [105(1)](#DLM317928) in respect of a child, the Court may consider, among other things,—
@@ -2187,6 +2200,13 @@ Subject to Articles 39 and 40 of the Convention, for the purposes of this subpar
 (3) On hearing an application made under section [105(1)](#DLM317928) in respect of a child, a Court must not refuse to make an order under section [105(2)](#DLM317928) in respect of the child just because there is in force or enforceable in New Zealand an order about the role of providing day-to-day care for that child, but the Court may have regard to the reasons for the making of that order.
 
 1991 No 19 s 13
+
+<details><summary>Amendment history</summary>
+
+- Section 106(1): amended, on 20 September 2007, by [section 5(1)](../2007/44-care-of-children-amendment-act-2007.md#DLM968107) of the Care of Children Amendment Act 2007 (2007 No 44).
+- Section 106(1)(d): amended, on 20 September 2007, by [section 5(2)](../2007/44-care-of-children-amendment-act-2007.md#DLM968107) of the Care of Children Amendment Act 2007 (2007 No 44).
+
+</details>
 
 <a id="DLM317930"></a>
 
@@ -4043,18 +4063,16 @@ Omit from paragraph (c)(ii) of the definition of **support person** in section [
 
 Omit from paragraph (c)(ii) of the definition of **support person** in section [4](../2002/39-victims-rights-act-2002.md#DLM157820) the words “section 10B(1)(b) or section 10D(1)(c)(ii)” and substitute “section 31(1)(b) or section 33(1)(c)(ii)”.
 
-**Legislative history**
+**Notes**
 
-10 June 2003 Introduction (Bill 54–1)
+### 1 General
 
-1 July 2003 First reading and referral to Justice and Electoral Committee
+This is an eprint of the Care of Children Act 2004. It incorporates all the amendments to the Care of Children Act 2004 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-29 June 2004 Reported from Justice and Electoral Committee (Bill 54–2)
+### 2 About this eprint
 
-2 November 2004 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-4 November 2004 Committee of the Whole House (Bill 54-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-9 November 2004 Third reading
-
-21 November 2004 Royal Assent
+[Care of Children Amendment Act 2007](../2007/44-care-of-children-amendment-act-2007.md#DLM968099) (2007 No 44)
