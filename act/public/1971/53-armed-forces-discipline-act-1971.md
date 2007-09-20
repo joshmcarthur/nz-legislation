@@ -9,9 +9,15 @@ assent: "1971-11-12"
 
 # Armed Forces Discipline Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 12 November 1971
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Defence.
 
@@ -3033,14 +3039,14 @@ Subject to sections [181 to 183](#DLM403858) of this Act, if an officer exercisi
 
 - (a) The Board of Review constituted under section [151](#DLM403665) of this Act:
 - (b) An officer (including an officer of an allied force), not being the member's commanding officer, but superior in command to the officer who tried or dealt with the offence:
-- (c) An officer (including an officer of an allied force), not inferior in rank to the officer who tried or dealt with the offence, appointed by the Chief of Staff of any service to be a reviewing authority in respect of members of the Armed Forces (including members serving in a joint force) under the command of that Chief of Staff:
+- (c) An officer (including an officer of an allied force), not inferior in rank to the officer who tried or dealt with the offence, appointed by the Chief of any Service to be a reviewing authority in respect of members of the Armed Forces (including members serving in a joint force) under the command of that Chief of Service:
 - (d) An officer (including an officer of an allied force), not inferior in rank to the officer who tried or dealt with the offence, appointed by the Chief of Defence Force to be a reviewing authority in respect of members of the Armed Forces serving in a joint force.
 
 (2) Where any member of the Armed Forces tried summarily or dealt with summarily is found guilty of an offence against this Act, the finding and any punishment imposed on him may be reviewed—
 
 - (a) By a reviewing authority on application made by him or on his behalf within 6 months after the date of the finding; or
 - (b) By a reviewing authority within the meaning of paragraph [(b)](#DLM403431) or paragraph [(c)](#DLM403431) or paragraph [(d)](#DLM403431) of subsection (1) of this section at any time on its own initiative without any such application; or
-- (c) By the Board of Review on being referred to the Board at any time by the Chief of Defence Force or the Chief of Staff of any service.
+- (c) By the Board of Review on being referred to the Board at any time by the Chief of Defence Force or the Chief of any Service.
 
 (3) Where any reviewing authority reviews any finding or punishment, it shall, after considering the legality and justice of the finding and punishment, either—
 
@@ -3094,6 +3100,7 @@ Provided that the authority shall not impose any punishment more severe than tha
 - Subsection (1) was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28), by substituting “member of the Armed Forces” for “serviceman”.
 - Subsection (1)(b) was amended, as from 1 December 1983, by section 3 Armed Forces Discipline Amendment Act 1981 (1981 No 48) by inserting “tried or”.
 - Subsection (1)(b) was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting “member's” for “serviceman's”.
+- Section 117(1)(c): amended, on 20 September 2007, by [section 4](../2007/40-armed-forces-discipline-amendment-act-2007.md#DLM968011) of the Armed Forces Discipline Amendment Act 2007 (2007 No 40).
 - Subsection (1)(c) was amended, as from 1 December 1983, by section 3 Armed Forces Discipline Amendment Act 1981 (1981 No 48) by inserting “tried or”.
 - Subsection (1)(c) was amended as from 27 May 1988, by section 11(1) Armed Forces Discipline Amendment Act 1988 (1988 No 89) by inserting “(including servicemen serving in a joint force)”.
 - Subsection (1)(c) was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting “members of the Armed Forces (including members” for “servicemen (including servicemen”.
@@ -3101,6 +3108,7 @@ Provided that the authority shall not impose any punishment more severe than tha
 - Subsection (1)(d) was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting “Force” and “member of the Armed Forces” for “Staff” and “servicemen”.
 - Subsection (2) was substituted, as from 1 January 1986, by section 23(1) Armed Forces Discipline Amendment Act 1985 (1985 No 199) and was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting “member of the Armed Forces” for “serviceman”.
 - Subsection (2)(b) was amended, as from 28 July 1997, by section [4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) Armed Forces Discipline Amendment Act 1997 (1997 No 34) by inserting “or paragraph (d)”.
+- Section 117(2)(c): amended, on 20 September 2007, by [section 4](../2007/40-armed-forces-discipline-amendment-act-2007.md#DLM968011) of the Armed Forces Discipline Amendment Act 2007 (2007 No 40).
 - Subsection (2)(c) was substituted, as from 27 May 1988, by section 11(3) Armed Forces Discipline Amendment Act 1988 (1988 No 89).
 - Subsection (2)(c) was substituted, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28).
 - Subsection (4) was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting “member of the Armed Forces” for “serviceman”.
@@ -3166,7 +3174,7 @@ Naval Discipline Act 1957, s 50 (UK); Army Act 1955, s 84 (UK); Air Force Act 19
 - (c) An officer authorised by the Chief of Defence Force, the Chief of Navy, the Chief of Army, or the Chief of Air Force, in such circumstances and subject to such conditions as may be specified in a warrant issued to the officer for the purpose; or
 - (d) an officer of a force of another State that is for the time being declared to be serving together with a New Zealand force under section [23B](../1990/28-defence-act-1990.md#DLM206014) of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) in such circumstances and subject to such conditions as may be specified in a warrant issued to the officer by the Chief of Defence Force.
 
-(1A) Nothing in subsection [(1)](#DLM403463) of this section shall authorise any person other than the Governor-General to convene a general court-martial in respect of a Chief of Staff of any service.
+(1A) Nothing in subsection [(1)](#DLM403463) of this section shall authorise any person other than the Governor-General to convene a general court-martial in respect of a Chief of any Service.
 
 (2) A restricted court-martial may be convened by order of—
 
@@ -3183,6 +3191,7 @@ Naval Discipline Act 1957, s 50 (UK); Army Act 1955, s 84 (UK); Air Force Act 19
 - Subsection (1)(c) was amended, as from 27 May 1988, by section 12(2) Armed Forces Discipline Amendment Act 1988 (1988 No 89) by inserting “the Chief of Defence Staff,”.
 - Subsection (1)(c) was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting “Defence Force” for “Defence Staff”.
 - Subsection (1)(d) was substituted, as from 1 July 2004, by section [26](../2004/59-visiting-forces-act-2004.md#DLM302851) Visiting Forces Act 2004 (2004 No 59).
+- Section 119(1A): amended, on 20 September 2007, by [section 4](../2007/40-armed-forces-discipline-amendment-act-2007.md#DLM968011) of the Armed Forces Discipline Amendment Act 2007 (2007 No 40).
 - Subsection (1A) was inserted, as from 27 May 1988, by section 12(3) Armed Forces Discipline Amendment Act 1988 (1988 No 89).
 - Subsection (2)(b) was amended, as from 27 May 1988, by section 12(4) Armed Forces Discipline Amendment Act 1988 (1988 No 89) by inserting “the Chief of Defence Staff,”.
 - Subsection (2)(b) was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting “Defence Force” for “Defence Staff”.
@@ -3991,7 +4000,7 @@ shall be admissible in evidence of the original record or part of the original r
   - (i) One shall be an officer of the Navy not below the rank of commodore, appointed under the hand of the Chief of Navy:
   - (ii) One shall be an officer of the Army, not below the rank of brigadier, appointed under the hand of the Chief of Army:
   - (iii) One shall be an officer of the Air Force, not below the rank of air commodore, appointed under the hand of the Chief of Air Force:
-- (c) An officer (including an officer of an allied force) appointed by any such Chief of Staff to review convictions and sentences of courts-martial held outside New Zealand in respect of members of the Armed Forces (including members serving in a joint force) under the command of that Chief of Staff:
+- (c) An officer (including an officer of an allied force) appointed by any such Chief of Service to review convictions and sentences of courts-martial held outside New Zealand in respect of members of the Armed Forces (including members serving in a joint force) under the command of that Chief of Service:
 - (d) An officer (including an officer of an allied force) appointed by the Chief of Defence Force to review convictions and sentences of courts-martial held outside New Zealand, in respect of members of the Armed Forces serving in a joint force.
 
 (2) The powers and functions exercisable by a reviewing authority appointed under paragraph [(c)](#DLM403665) or paragraph [(d)](#DLM403665) of subsection (1) of this section shall be specified in the instrument of appointment.
@@ -4003,6 +4012,7 @@ shall be admissible in evidence of the original record or part of the original r
 - Subsection (1)(b)(i) was amended, as from 17 May 2005, by section [5(a)](../2005/46-armed-forces-discipline-amendment-act-2005.md#DLM347627) Armed Forces Discipline Amendment Act 2005 (2005 No 46) by substituting “Chief of Navy” for “Chief of Naval Staff”.
 - Subsection (1)(b)(ii) was amended, as from 17 May 2005, by section [5(b)](../2005/46-armed-forces-discipline-amendment-act-2005.md#DLM347627) Armed Forces Discipline Amendment Act 2005 (2005 No 46) by substituting “Chief of Army” for “Chief of General Staff”.
 - Subsection (1)(b)(iii) was amended, as from 17 May 2005, by section [5(c)](../2005/46-armed-forces-discipline-amendment-act-2005.md#DLM347627) Armed Forces Discipline Amendment Act 2005 (2005 No 46) by substituting “Chief of Air Force” for “Chief of Air Staff”.
+- Section 151(1)(c): amended, on 20 September 2007, by [section 4](../2007/40-armed-forces-discipline-amendment-act-2007.md#DLM968011) of the Armed Forces Discipline Amendment Act 2007 (2007 No 40).
 - Subsection (1)(c) was amended, as from 27 May 1988, by section 17(1) Armed Forces Discipline Amendment Act 1988 (1988 No 89) by inserting “(including servicemen serving in a joint force)”.
 - Subsection (1)(c) was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting “members of the Armed Forces (including members” for “servicemen (including servicemen”.
 - Subsection (1)(d) was inserted, as from 27 May 1988, by section 17(2) Armed Forces Discipline Amendment Act 1988 (1988 No 89).
@@ -4269,12 +4279,12 @@ Where an application for leave to appeal against conviction by a court-martial h
 (1) For the purposes of this section, the following shall be reconsidering authorities:
 
 - (a) Any board of officers appointed by the Board of Review to exercise the powers and functions of a reconsidering authority:
-- (b) An officer appointed by the Chief of Staff of any service to reconsider sentences of courts-martial held in respect of members of the Armed Forces (including members serving in a joint force) under the command of that Chief of Staff:
+- (b) An officer appointed by the Chief of any Service to reconsider sentences of courts-martial held in respect of members of the Armed Forces (including members serving in a joint force) under the command of that Chief of Service:
 - (c) An officer appointed by the Chief of Defence Force to reconsider sentences of courts-martial in respect of members of the Armed Forces serving in a joint force.
 
 (2) Any such reconsidering authority may include an officer or, in the case of a board, an officer or officers of an allied force.
 
-(3) A reconsidering authority may be appointed to reconsider the sentences imposed by courts-martial from such services or parts of services of the Armed Forces as the Board of Review, the Chief of Defence Force, or Chief of Staff, as the case may be, may specify in the instrument appointing the authority.
+(3) A reconsidering authority may be appointed to reconsider the sentences imposed by courts-martial from such services or parts of services of the Armed Forces as the Board of Review, the Chief of Defence Force, or Chief of Service, as the case may be, may specify in the instrument appointing the authority.
 
 (4) A sentence of imprisonment or detention may be reconsidered by a reconsidering authority at any time after it has been reviewed by a reviewing authority under this Part of this Act, and—
 
@@ -4297,9 +4307,11 @@ Where an application for leave to appeal against conviction by a court-martial h
 
 <details><summary>Amendment history</summary>
 
+- Section 166(1)(b): amended, on 20 September 2007, by [section 4](../2007/40-armed-forces-discipline-amendment-act-2007.md#DLM968011) of the Armed Forces Discipline Amendment Act 2007 (2007 No 40).
 - Subsection (1)(b) was amended, as from 27 May 1988, by section 18(1) Armed Forces Discipline Amendment Act 1988 (1988 No 89) by inserting “(including servicemen serving in a joint force)”.
 - Subsection (1)(b) was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting “members of the Armed Forces (including members” for “servicemen”.
 - Subsection (1)(c) was inserted, as from 27 May 1988, by section 18(2) Armed Forces Discipline Amendment Act 1988 (1988 No 89). It was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting “Force” for “Staff”.
+- Section 166(3): amended, on 20 September 2007, by [section 4](../2007/40-armed-forces-discipline-amendment-act-2007.md#DLM968011) of the Armed Forces Discipline Amendment Act 2007 (2007 No 40).
 - Subsection (3) was amended, as from 27 May 1988, by section 18(3) Armed Forces Discipline Amendment Act 1988 (1988 No 89) by inserting “the Chief of Defence Staff”. It was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting “Force” for “Staff”.
 - Subsections (4A) and (4B) were inserted, as from 27 May 1988, by section 18(4) Armed Forces Discipline Amendment Act 1988 (1988 No 89). *See* section 18(5) of that Act.
 - Subsection 4A was amended, as from 27 September 2001, by section [6](../2001/55-armed-forces-discipline-amendment-act-2001.md#DLM110951) Armed Forces Discipline Amendment Act 2001 (2001 No 55) by substituting “, as is required to be specified” for “awaiting trial, as specified”.
@@ -5925,3 +5937,17 @@ Section [208(2)](#DLM404242)
 - 1965, No 55—The Royal New Zealand Air Force Amendment Act 1965.
 - 1967, No 27—The Royal New Zealand Air Force Amendment Act 1967.
 - 1968, No 58—The Royal New Zealand Air Force Amendment Act 1968.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Armed Forces Discipline Act 1971. It incorporates all the amendments to the Armed Forces Discipline Act 1971 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Armed Forces Discipline Amendment Act 2007](../2007/40-armed-forces-discipline-amendment-act-2007.md#DLM968004) (2007 No 40)
