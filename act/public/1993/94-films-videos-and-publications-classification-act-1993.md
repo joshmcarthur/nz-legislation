@@ -9,9 +9,15 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 26 August 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Justice.
 
@@ -1294,9 +1300,15 @@ The deadline referred to in section [48(1)(b)](#DLM313499) is,—
 
 (3) The Board shall examine any publication submitted to it under section [47](#DLM313496) of this Act to determine the classification of the publication.
 
-(4) In determining the classification of any publication, the Board shall take into account the matters referred to in section [3](#DLM313407) of this Act.
+(4) In determining the classification of any publication, the Board shall take into account the matters referred to in [sections 3 to 3D](#DLM313407).
 
 1983 No 130 s 33(1)-(3); 1987 No 85 s 38(1)-(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 52(4): amended, on 20 September 2007, by [section 4](../2007/58-films-videos-and-publications-classification-amendment-act-2007.md#DLM968289) of the Films, Videos, and Publications Classification Amendment Act 2007 (2007 No 58).
+
+</details>
 
 <a id="DLM313810"></a>
 
@@ -3944,3 +3956,17 @@ Section [150(2)](#DLM314425)
 - 1993, No 28-The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): So much of Schedule [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) as relates to the Films Act 1983.
 - 1993, No 48-The [Foreign Affairs Amendment Act 1993](48-foreign-affairs-amendment-act-1993.md#DLM302515): So much of Schedule [1](48-foreign-affairs-amendment-act-1993.md#DLM302529) as relates to the Films Act 1983.
 - 1993, No 82-The [Human Rights Act 1993](82-human-rights-act-1993.md#DLM304211): So much of Schedule [2](82-human-rights-act-1993.md#DLM305904) as relates to the Films Act 1983.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Films, Videos, and Publications Classification Act 1993. It incorporates all the amendments to the Films, Videos, and Publications Classification Act 1993 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Films, Videos, and Publications Classification Amendment Act 2007](../2007/58-films-videos-and-publications-classification-amendment-act-2007.md#DLM968282) (2007 No 58)
