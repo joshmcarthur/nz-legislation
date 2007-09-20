@@ -9,9 +9,15 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 8 September 1999
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Agriculture and Forestry.
 
@@ -4457,7 +4463,7 @@ A person who is required by or under section [159](#DLM35796) to keep records or
 - (h) Setting specifications and providing for matters of detail in relation to animal product standards in accordance with section [45](#DLM34800):
 - (i) Exempting under section [50](#DLM34810) any particular consignment or animal material or product or person, or class of consignments, animal material or products, or persons, from the export requirements of Part [5](#DLM34802):
 - (j) Specifying particulars to be shown on the register of exporters under section [53(c)](#DLM34817):
-- (ja) specifying under section [59A](#DLM34830) requirements that must be met in relation to animal material or product intended for export:
+- (ja) specifying under [section 60](#DLM34835) requirements that must be met in relation to animal material or product intended for export:
 - (jb) notifying any exemption under section [60B](#DLM34839) from the requirements of any food standard:
 - (k) Setting specifications in relation to the issue and control of official assurances under section [62](#DLM34845):
 - (l) Specifying matters in relation to the obtaining of official assurances under section [63](#DLM34846):
@@ -4484,6 +4490,7 @@ A person who is required by or under section [159](#DLM35796) to keep records or
 
 <details><summary>Amendment history</summary>
 
+- Section 167(1)(ja): amended, on 20 September 2007, by [section 4](../2007/39-animal-products-amendment-act-2007.md#DLM968001) of the Animal Products Amendment Act 2007 (2007 No 39).
 - Subsection (1)(ba) was inserted, as from 26 September 2002, by section [48(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) Animal Products Amendment Act 2002 (2002 No 29).
 - Subsection (1)(e) was amended, as from 26 September 2002, by section [5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) Animal Products Amendment Act 2002 (2002 No 29) by inserting the words “risk management programme” after the word “recognised”.
 - Subsection (1)(ja) was inserted, as from 26 September 2002, by section [48(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) Animal Products Amendment Act 2002 (2002 No 29).
@@ -4555,3 +4562,17 @@ Section [94](#DLM35239)
 ### Search warrant
 
 ![Image](93-animal-products-act-1999/act_nzl_pub.1999_093_end_sch_frm.110_gph.111_v1.jpg) Section 94 Animal Products Act 1999 To every member of the police or \[Full name\], an animal product officer or \[Full name\] member of the police I am satisfied on an application in writing made on oath by \[Full name\], an animal product officer under the Animal Products Act 1999, that there is reasonable ground for believing that there is (or are) at \[Description of place, dwellinghouse, or marae\] the following thing (or things) which or each of which is a thing • in respect of which an offence against the Animal Products Act 1999 has been or may have been committed; or • that is or may be evidence of the commission of an offence against the Animal Products Act 1999; or • that is or may be intended to be used for the commission of an offence under the Animal Products Act 1999; or • that might constitute a contaminant to or in any shellfish grown or harvested adjacent to or in the vicinity of that place, being a contaminant that may pose a risk to human health. \[Description of thing or things and, in respect of each, reference to offence concerned\] I AUTHORISE YOU to enter and search that place on one occasion at any reasonable time within 14 days of the date of this warrant. I ALSO AUTHORISE YOU to exercise all of the powers of an animal product officer under sections 88 to 91 of the Animal Products Act 1999 \[or such of those powers as are specified\]. This WARRANT IS ISSUED SUBJECT TO THE CONDITIONS SPECIFIED BELOW (IF ANY) \[Conditions (if any)\] Issued at ................. this ................. day of ...................................... . District Court Judge (or Community Magistrate) (or Justice of the Peace) (or Registrar (not being a member of the police)).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Animal Products Act 1999. It incorporates all the amendments to the Animal Products Act 1999 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Animal Products Amendment Act 2007](../2007/39-animal-products-amendment-act-2007.md#DLM967994) (2007 No 39)
