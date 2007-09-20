@@ -9,9 +9,15 @@ assent: "1957-10-04"
 
 # Charitable Trusts Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 4 October 1957
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Charitable Trusts Act 1957 is administered in the Ministry of Justice.
 
@@ -162,7 +168,7 @@ For the purposes of sections [7](#DLM309925) and [8](#DLM309926) of this Act, an
 
 #### 10 Applications for incorporation
 
-(1) Each subscriber to an application for incorporation shall add to his signature his description and address. The signature of each subscriber shall be attested by a witness who is not a subscriber, and the witness shall add to his signature his description and address. When any body corporate is a subscriber its seal shall be affixed to the application.
+(1) Each subscriber to an application for incorporation must add the subscriber's name and address to the subscriber's signature.
 
 (2) Every application for incorporation under this Part of this Act shall be accompanied by—
 
@@ -177,6 +183,12 @@ For the purposes of sections [7](#DLM309925) and [8](#DLM309926) of this Act, an
 (4) Original documents may in any case accompany any such application instead of copies, and the provisions of subsection [(5)](#DLM309950) of section 29 of this Act shall thereupon apply in respect of the documents.
 
 [1908 No 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) s [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): substituted, on 20 September 2007, by [section 4](../2007/45-charitable-trusts-amendment-act-2007.md#DLM968117) of the Charitable Trusts Amendment Act 2007 (2007 No 45).
+
+</details>
 
 <a id="DLM309929"></a>
 
@@ -986,3 +998,17 @@ Section [63(1)](#DLM310203)
 - 1908, No 164—The Religious, Charitable, and Educational Trusts Act 1908. (1931 Reprint, Vol I, p 774.)
 - 1928, No 55—The Religious, Charitable, and Educational Trusts Amendment Act 1928. (1931 Reprint, Vol I, p 790.)
 - 1951, No 29—The Religious, Charitable, and Educational Trusts Amendment Act 1951.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Charitable Trusts Act 1957. It incorporates all the amendments to the Charitable Trusts Act 1957 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Charitable Trusts Amendment Act 2007](../2007/45-charitable-trusts-amendment-act-2007.md#DLM968110) (2007 No 45)
