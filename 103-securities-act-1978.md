@@ -9,9 +9,15 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 20 October 1978
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce.
 
@@ -554,14 +560,8 @@ but does not include any such policy, or a security referred to in paragraph (b)
 
 **Registrar** means,—
 
-- (a) In sections [7](#DLM27579) and [67](#DLM29720) of this Act, a person for the time being holding the office of Registrar of Companies or Deputy Registrar of Companies in accordance with the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (a) In [sections 67A to 68B](#DLM29729), [68G](#DLM29752), [68I](#DLM29756), and [68K](#DLM29760), a person for the time being holding the office of Registrar of Companies or Deputy Registrar of Companies in accordance with the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (b) In all other sections of this Act, the Registrar of Companies appointed in accordance with the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and, pursuant to sections [357](../1993/105-companies-act-1993.md#DLM323200) and [358](../1993/105-companies-act-1993.md#DLM323201) of that Act, includes every Deputy Registrar of Companies, District Registrar of Companies, and Assistant Registrar of Companies appointed in accordance with that Act:
-
-<details><summary>Amendment history</summary>
-
-- Registrar: this definition was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-
-</details>
 
 **Regulations** means regulations made under section [70](#DLM30129) of this Act
 
@@ -719,6 +719,8 @@ and **written** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **Registrar**: amended, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) of the Securities Amendment Act 2007 (2007 No 79).
+- Registrar: this definition was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Subsection (2) was inserted, as from 16 December 1982, by section 2(12) Securities Amendment Act 1982 (1982 No 147).
 - Subsection (2) was repealed by section [3(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 
@@ -4069,7 +4071,7 @@ the directors of the issuer, except any without whose knowledge or consent the a
 
 - (a) The breach occurred without his or her knowledge or consent; and
 - (b) He or she had reasonable grounds to believe and did, up to the time that he or she learned of the breach, believe that the contributory mortgage broker had complied with the regulations made under this Act; and
-- (c) Upon becoming aware of the breach he or she forthwith gave reasonable notice of the breach to the District Registrar of Companies at Wellington and any person to whom such notice is required to be given pursuant to regulations made under this Act.
+- (c) Upon becoming aware of the breach he or she forthwith gave reasonable notice of the breach to the Registrar and any person to whom such notice is required to be given pursuant to regulations made under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -4078,6 +4080,7 @@ the directors of the issuer, except any without whose knowledge or consent the a
 - Subsection (1) was substituted, as from 25 October 2006, by section [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46). *See* section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of that Act as to the transitional validation for small employer superannuation schemes. *See* section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of that Act as to the transitional provision for existing offences and contraventions.
 - Subsection (2) was amended, as from 3 May 2001, pursuant to section [5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) Securities Amendment Act 2001 (2001 No 25), by inserting after the word “he” the words “or she”.
 - Subsection (2)(a) was amended, as from 3 May 2001, pursuant to section [5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) Securities Amendment Act 2001 (2001 No 25), by inserting after the word “his” the words “or her”.
+- Section 57A(2)(c): amended, on 20 September 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) of the Securities Amendment Act 2007 (2007 No 79).
 
 </details>
 
@@ -6301,3 +6304,17 @@ Registration as a patent attorney under the [Patents Act 1953](https://github.co
 - Clause 13 was inserted by section 36 Securities Amendment Act 1982 (1982 No 147).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Securities Act 1978 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) (2007 No 79)
