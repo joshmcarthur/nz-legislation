@@ -9,7 +9,7 @@ assent: "2000-10-14"
 
 # Legal Services Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/42-legal-services-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/42-legal-services-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/42/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/42-legal-services-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/42-legal-services-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/42/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 14 October 2000
 
@@ -361,7 +361,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - (c) petitions for inquiry under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300):
 - (d) proceedings incidental to any proceedings mentioned in any of paragraphs [(a) to (c)](#DLM71928) of this subsection:
 - (e) proceedings under section [37](../1980/94-family-proceedings-act-1980.md#DLM40295) of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (which relates to dissolutions of marriage), or appeals in proceedings under that section:
-- (f) any appeal to the Residence Appeal Board under section [18C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
+- (f) any appeal to the Residence Review Board under section [18C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
 - (g) any appeal to the Removal Review Authority under Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
 - (h) proceedings before a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) (other than a Commission of Inquiry established or appointed by or under another enactment but deemed to be a Commission of Inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130)).
 
@@ -369,6 +369,7 @@ Legal aid may be granted in respect of the following criminal matters:
 
 <details><summary>Amendment history</summary>
 
+- Section 7(4)(f): amended, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/68-legal-services-amendment-act-2007.md) of the Legal Services Amendment Act 2007 (2007 No 68).
 - Subsection (1)(b) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by substituting “, the Court of Appeal, or the Supreme Court” for “or the Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 - Subsection (1)(i) was amended, as from 1 July 2006, by section [5(2)(e)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting “and Tenancy Matters” after “Restructuring”.
 - Subsection (1)(p) was inserted, as from 27 November 2002, by section [64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) Weathertight Homes Resolution Services Act 2002 (2002 No 47).
@@ -480,7 +481,7 @@ Legal aid may be granted in respect of the following criminal matters:
 (1) Subject to subsection [(2)](#DLM71943), the Agency may not grant legal aid in respect of proceedings involving a decision or matter under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to a person who—
 
 - (a) is unlawfully in New Zealand in terms of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
-- (b) is lawfully in New Zealand only by virtue of being the holder of a temporary permit or a limited purposes permit; or
+- (b) is lawfully in New Zealand only by virtue of being the holder of a temporary permit or a limited purpose permit; or
 - (c) is not in New Zealand and—
   - (i) is not a New Zealand citizen; or
   - (ii) does not hold a current returning resident's visa under section [14C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
@@ -508,6 +509,7 @@ Legal aid may be granted in respect of the following criminal matters:
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1)(b): amended, on 20 September 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/68-legal-services-amendment-act-2007.md) of the Legal Services Amendment Act 2007 (2007 No 68).
 - Subsection (1)(b) was substituted, as from 1 March 2007, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
 - Subsection (1)(c) was inserted, as from 1 March 2007, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md) Legal Services Amendment Act 2006 (2006 No 5). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) [Legal Services Amendment Act 2006 Commencement Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/179-legal-services-amendment-act-2006-commencement-order-2006.md) (SR 2006/179).
 - Subsection (2) was substituted, as from 22 October 2003, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/81-legal-services-amendment-act-2003.md) Legal Services Amendment Act 2003 (2003 No 81).
@@ -3426,14 +3428,16 @@ s [9(5)](#DLM71940)
 
 [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-**Legislative history**
+**Notes**
 
-5 October 1999 Introduction, first reading, second reading and referral to Justice and Law Reform Committee (Bill 337-1)
+### 1 General
 
-20 September 2000 Reported from Justice and Electoral Committee
+This is an eprint of the Legal Services Act 2000. It incorporates all the amendments to the Legal Services Act 2000 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-4 October 2000 Consideration of report
+### 2 About this eprint
 
-5 October 2000 Committee of the whole House
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-10 October 2000 Third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Legal Services Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/68-legal-services-amendment-act-2007.md) (2007 No 68)
