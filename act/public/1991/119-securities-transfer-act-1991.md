@@ -9,9 +9,15 @@ assent: "1991-12-09"
 
 # Securities Transfer Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/119-securities-transfer-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/119-securities-transfer-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/119/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/119-securities-transfer-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/119-securities-transfer-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/119/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 9 December 1991
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Justice
 
@@ -243,9 +249,9 @@ together with—
 
 #### 9 Effect of this Act on other Acts, etc
 
-(1) Except as provided in this section, sections [3 to 8](#DLM250649) of this Act shall have effect notwithstanding anything to the contrary in any enactment, rule of law, memorandum or articles of association, deed, or agreement.
+(1) Except as provided in this section, sections [3 to 8](#DLM250649) of this Act shall have effect notwithstanding anything to the contrary in any enactment, rule of law, constitution, deed, or agreement.
 
-(2) Sections [3 to 8](#DLM250649) of this Act shall be subject to section 430 of the Companies Act 1955 (which specifies special provisions as to the transfer of shares in mining companies).
+(2) *\[Repealed\]*
 
 (3) Nothing in this Act shall in any way derogate from section 45G(3) of the Reserve Bank of New Zealand Act 1964 (as continued in force by section [84](../1989/44-public-finance-act-1989.md#DLM163169) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)).
 
@@ -253,11 +259,9 @@ together with—
 
 (5) The following enactments shall be read subject to the provisions of this Act:
 
-- (a) Sections 82 and 84 of the Companies Act 1955:
-- (ab) Sections [35](../1993/105-companies-act-1993.md#DLM320142), [39(1)](../1993/105-companies-act-1993.md#DLM320150), and [84](../1993/105-companies-act-1993.md#DLM320442), of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
-- (b) Section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md):
-- (c) Section 45I of the Reserve Bank of New Zealand Act 1964 (as continued in force by section [84](../1989/44-public-finance-act-1989.md#DLM163169) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)):
-- (d) *\[Repealed\]*
+- (a) [Sections 35](../1993/105-companies-act-1993.md#DLM320142), [39(1)](../1993/105-companies-act-1993.md#DLM320150), and [84](../1993/105-companies-act-1993.md#DLM320442) of the Companies Act 1993:
+- (b) [Section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the Unit Trusts Act 1960:
+- (c) Section 45I of the Reserve Bank of New Zealand Act 1964 (as continued in force by [section 84](../1989/44-public-finance-act-1989.md#DLM163169) of the Public Finance Act 1989).
 
 (6) Nothing in subsection [(5)](#DLM250655) of this section limits the generality of any other provision of this Act.
 
@@ -265,9 +269,9 @@ together with—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5)(ab) was inserted, as from 1 July 1994, by section [397](../1993/105-companies-act-1993.md#DLM323286) Companies Act 1993 (1993 No 105).
-- Subsection (5)(ab) was substituted, as from 1 July 1994, by section 48 Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Subsection (5)(d) was repealed, as from 1 July 1998, by section [16(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394152) Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Section 9(1): amended, on 20 September 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/80-securities-transfer-amendment-act-2007.md) of the Securities Transfer Amendment Act 2007 (2007 No 80).
+- Section 9(2): repealed, on 20 September 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/80-securities-transfer-amendment-act-2007.md) of the Securities Transfer Amendment Act 2007 (2007 No 80).
+- Section 9(5): substituted, on 20 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/80-securities-transfer-amendment-act-2007.md) of the Securities Transfer Amendment Act 2007 (2007 No 80).
 
 </details>
 
@@ -323,3 +327,17 @@ Section [11](#DLM250660)
 - 1971, No 51-The [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728): So much of Schedule [1](#DLM250661) as relates to the Securities Transfer Act 1977. (RS Vol 23, p 771.)
 - 1977, No 20-The Securities Transfer Act 1977. (RS Vol 15, p 605.)
 - 1987, No 155-The Securities Transfer Amendment Act 1987.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Transfer Act 1991. It incorporates all the amendments to the Securities Transfer Act 1991 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Transfer Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/80-securities-transfer-amendment-act-2007.md) (2007 No 80)
