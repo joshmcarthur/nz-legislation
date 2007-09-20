@@ -9,9 +9,15 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 1 April 1990
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Defence
 
@@ -23,8 +29,14 @@ An Act—
   - (ii) The Civil Staff under the control of the Chief of Defence Force; and
 - (c) To reaffirm that the Armed Forces are under Ministerial authority; and
 - (d) To define the respective roles and relationships of the Minister of Defence, the Secretary of Defence, and the Chief of Defence Force; and
-- (e) To redefine the relationship of the Chief of Defence Force to the Chiefs of Staff; and
+- (e) To redefine the relationship of the Chief of Defence Force to the Chiefs of Service; and
 - (f) To make provision generally in respect of the establishment, control, and activities of the New Zealand Defence Force, and related matters
+
+<details><summary>Amendment history</summary>
+
+- Title: amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+
+</details>
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -304,11 +316,12 @@ For the purposes of the general responsibility of the Minister in relation to th
 (3) The Chief of Defence Force shall—
 
 - (a) command the Navy through the Chief of Navy, the Army through the Chief of Army, and the Air Force through the Chief of Air Force: and
-- (b) command any joint force either directly through the joint force commander or through the Chief of Staff of any Service.
+- (b) command any joint force either directly through the joint force commander or through the Chief of any Service.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (3)(a) was substituted, as from 17 May 2005, by section [3](../2005/49-defence-amendment-act-2005.md#DLM347658) Defence Amendment Act 2005 (2005 No 49).
+- Section 8(3)(b): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
 
 </details>
 
@@ -445,14 +458,21 @@ in connection with an actual or imminent emergency involving the deployment outs
 (1) The Chief of Defence Force may from time to time establish a joint force comprising members of 2 or more Services, and—
 
 - (a) Appoint an officer of one of the Services to command that force; or
-- (b) Place that force under the command of the Chief of Staff of any Service.
+- (b) Place that force under the command of the Chief of any Service.
 
 (2) Where a joint force is established under this section, this Act and the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) shall apply to any member of the Armed Forces serving in the joint force, subject to the following modifications:
 
-- (a) Anything required or authorised by or under this Act or the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) to be done by, to, or before the Chief of Staff of the Service to which the member belongs or is attached, may be done by, to, or before the Chief of Defence Force or, where the Chief of Defence Force has placed the joint force under the command of a Chief of Staff, that Chief of Staff:
+- (a) Anything required or authorised by or under this Act or the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) to be done by, to, or before the Chief of the Service to which the member belongs or is attached, may be done by, to, or before the Chief of Defence Force or, where the Chief of Defence Force has placed the joint force under the command of a Chief of Service, that Chief of Service:
 - (b) Such other necessary modifications as may be prescribed.
 
 1971 No 52 s 5A; 1988 No 88 s 3(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1)(b): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+- Section 12(2)(a): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+
+</details>
 
 <a id="DLM205894"></a>
 
@@ -566,11 +586,17 @@ A member of the Armed Forces belonging to one Service may be attached to either 
 
 Where a member of one Service is attached by virtue of section [18](#DLM206003), or is deemed to be attached by virtue of section [19](#DLM206004), of this Act to another Service, this Act and the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) shall apply to that member subject to the following modifications:
 
-- (a) Anything required or authorised by this Act or the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) to be done by, to, or before the Chief of Staff of the Service to which that member belongs may, in respect of any such member, be done by, to, or before the Chief of Staff of the Service to which that member is attached:
+- (a) Anything required or authorised by this Act or the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) to be done by, to, or before the Chief of the Service to which that member belongs may, in respect of any such member, be done by, to, or before the Chief of the Service to which that member is attached:
 - (b) Any member shall, in the Service to which that member is attached, have the same powers and be treated as if he or she were a member of that Service holding an equivalent rank:
 - (c) Such other necessary modifications as may be prescribed.
 
 1971 No 52 s 12
+
+<details><summary>Amendment history</summary>
+
+- Section 20(a): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+
+</details>
 
 <a id="DLM206006"></a>
 
@@ -669,7 +695,13 @@ A member of one Service may, with that member's written consent, be transferred 
 
 <a id="DLM206016"></a>
 
-## Part 3 Secretary of Defence, Chief of Defence Force, and Chiefs of Staff
+## Part 3 Secretary of Defence, Chief of Defence Force, and Chiefs of Service
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+
+</details>
 
 <a id="DLM206017"></a>
 
@@ -767,7 +799,7 @@ A member of one Service may, with that member's written consent, be transferred 
 
 <a id="DLM206024"></a>
 
-#### 28 Chiefs of Staff
+#### 28 Chiefs of Service
 
 (1) The Governor-General in Council may from time to time appoint any officer of the Royal New Zealand Navy to be Chief of Navy, who shall hold such rank as the Governor-General in Council may determine, and who shall—
 
@@ -787,28 +819,32 @@ A member of one Service may, with that member's written consent, be transferred 
 - (b) Be responsible for advising the Minister, through the Chief of Defence Force, on any matter relating to the Air Force; and
 - (c) Be responsible to the Chief of Defence Force for the implementation of policies, plans, and programmes prescribed or approved in accordance with this Act in relation to the Air Force.
 
-(4) Where the Chief of Defence Force places a joint force under the command of a Chief of Staff pursuant to section [12(1)(b)](#DLM205893) of this Act, that Chief of Staff shall, under the Chief of the Defence Force, command that force through the joint force commander; and nothing in subsections [(1) to (3)](#DLM206024) of this section shall authorise a Chief of Staff to exercise command over a joint force, or any part of a joint force, unless the Chief of the Defence Force has placed that joint force under the command of that Chief of Staff.
+(4) Where the Chief of Defence Force places a joint force under the command of a Chief of Service pursuant to section [12(1)(b)](#DLM205893) of this Act, that Chief of Service shall, under the Chief of the Defence Force, command that force through the joint force commander; and nothing in subsections [(1) to (3)](#DLM206024) of this section shall authorise a Chief of Service to exercise command over a joint force, or any part of a joint force, unless the Chief of the Defence Force has placed that joint force under the command of that Chief of Service.
 
-(5) The Chief of Defence Force shall give to each Chief of Staff written terms of reference (not being inconsistent with any of the provisions of this Act) setting out the terms and conditions of appointment as Chief of Navy or Chief of Army or Chief of Air Force, as the case may be; and it shall be the duty of each Chief of Staff to perform the functions and to exercise the powers of that appointment in accordance with those terms of reference.
+(5) The Chief of Defence Force shall give to each Chief of Service written terms of reference (not being inconsistent with any of the provisions of this Act) setting out the terms and conditions of appointment as Chief of Navy or Chief of Army or Chief of Air Force, as the case may be; and it shall be the duty of each Chief of Service to perform the functions and to exercise the powers of that appointment in accordance with those terms of reference.
 
-(6) In the exercise of command, and in the exercise of the functions imposed by or under this Act or any other enactment, each Chief of Staff may, after notifying the Chief of Defence Force in that behalf, make such representations as the Chief of Staff considers necessary or desirable to the Minister.
+(6) In the exercise of command, and in the exercise of the functions imposed by or under this Act or any other enactment, each Chief of Service may, after notifying the Chief of Defence Force in that behalf, make such representations as the Chief of Service considers necessary or desirable to the Minister.
 
 1971 No 52 s 27; 1988 No 88 s 8
 
 <details><summary>Amendment history</summary>
 
+- Section 28 heading: amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
 - Subsection (1) was amended, as from 17 May 2005, by section [4(1)](../2005/49-defence-amendment-act-2005.md#DLM347659) Defence Amendment Act 2005 (2005 No 49) by substituting the words “Chief of Navy” for the words “Chief of Naval Staff”.
 - Subsection (2) was amended, as from 17 May 2005, by section [4(2)](../2005/49-defence-amendment-act-2005.md#DLM347659) Defence Amendment Act 2005 (2005 No 49) by substituting the words “Chief of Army” for the words “Chief of General Staff”.
 - Subsection (3) was amended, as from 17 May 2005, by section [4(3)](../2005/49-defence-amendment-act-2005.md#DLM347659) Defence Amendment Act 2005 (2005 No 49) by substituting the words “Chief of Air Force” for the words “Chief of Air Staff”.
+- Section 28(4): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+- Section 28(5): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
 - Subsection (5) was amended, as from 17 May 2005, by section [4(4)](../2005/49-defence-amendment-act-2005.md#DLM347659) Defence Amendment Act 2005 (2005 No 49) by substituting the words “Chief of Navy or Chief of Army or Chief of Air Force” for the words “Chief of Naval Staff or Chief of General Staff or Chief of Air Staff”.
+- Section 28(6): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
 
 </details>
 
 <a id="DLM206029"></a>
 
-#### 29 Chiefs of Staff Committee
+#### 29 Chiefs of Service Committee
 
-(1) There shall continue to be a committee known as the Chiefs of Staff Committee, which shall consist of the following permanent members:
+(1) There shall continue to be a committee known as the Chiefs of Service Committee, which shall consist of the following permanent members:
 
 - (a) The Chief of Defence Force:
 - (b) the Chief of Navy:
@@ -823,7 +859,7 @@ A member of one Service may, with that member's written consent, be transferred 
 
 (5) An associate member of the committee shall, subject to subsection [(4)](#DLM206029) of this section, be entitled to participate in the proceedings of the committee in like manner as if he or she were a permanent member.
 
-(6) Where a meeting of the Chiefs of Staff Committee has been held, and the members of the Committee have held differing opinions on any matter, a Chief of Staff may request that the various opinions be conveyed to the Minister; in which case the Chief of Defence Force shall convey the opinions to the Minister with such advice as the Chief of Defence Force considers appropriate.
+(6) Where a meeting of the Chiefs of Service Committee has been held, and the members of the Committee have held differing opinions on any matter, a Chief of Service may request that the various opinions be conveyed to the Minister; in which case the Chief of Defence Force shall convey the opinions to the Minister with such advice as the Chief of Defence Force considers appropriate.
 
 (7) Subject to the provisions of this Act, the committee may regulate its procedure in such manner as it thinks fit.
 
@@ -831,7 +867,10 @@ A member of one Service may, with that member's written consent, be transferred 
 
 <details><summary>Amendment history</summary>
 
+- Section 29 heading: amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+- Section 29(1): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
 - Subsection (1)(b) to (1)(d) was substituted, as from 17 May 2005, by section [5](../2005/49-defence-amendment-act-2005.md#DLM347660) Defence Amendment Act 2005 (2005 No 49).
+- Section 29(6): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
 
 </details>
 
@@ -843,7 +882,7 @@ A member of one Service may, with that member's written consent, be transferred 
 
 (2) The Chief of Defence Force may, from time to time, by writing under his or her hand, either generally or particularly, delegate to any member of the Defence Force, any of the functions, duties, and powers of the Chief of Defence Force, including any functions, duties, and powers delegated to the Chief of Defence Force by the Minister.
 
-(3) Any Chief of Staff may, from time to time, by writing under his or her hand, either generally or particularly, delegate to any member of the Defence Force any of the functions, duties, or powers of the Chief of Staff, including functions, duties, and powers delegated to the Chief of Staff by the Chief of Defence Force.
+(3) Any Chief of Service may, from time to time, by writing under his or her hand, either generally or particularly, delegate to any member of the Defence Force any of the functions, duties, or powers of the Chief of Service, including functions, duties, and powers delegated to the Chief of Service by the Chief of Defence Force.
 
 (4) Notwithstanding any of the preceding provisions of this section, no function, duty, or power delegated to any person under this section shall be subdelegated by that person if such subdelegation was prohibited by the delegating authority.
 
@@ -860,6 +899,12 @@ A member of one Service may, with that member's written consent, be transferred 
 (10) Nothing in this section applies to functions, duties, or powers of command.
 
 1971 No 52 s 29; 1974 No 24 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 30(3): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+
+</details>
 
 <a id="DLM206032"></a>
 
@@ -1390,9 +1435,15 @@ Notwithstanding subsection [(3)](#DLM206095) of section 52 of this Act, but with
 
 #### 56 Discretion to relax requirements
 
-Notwithstanding sections [53 to 55](#DLM206097) of this Act, the Chief of Defence Force, or a Chief of Staff authorised for the purpose by the Chief of Defence Force, may at any time, either generally or in any particular case, waive in whole or in part the period of service that would otherwise be required of any member of the regular forces by virtue of any of those sections.
+Notwithstanding sections [53 to 55](#DLM206097) of this Act, the Chief of Defence Force, or a Chief of Service authorised for the purpose by the Chief of Defence Force, may at any time, either generally or in any particular case, waive in whole or in part the period of service that would otherwise be required of any member of the regular forces by virtue of any of those sections.
 
 1971 No 52 s 54D; 1980 No 40 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 56: amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+
+</details>
 
 <a id="DLM206404"></a>
 
@@ -1466,20 +1517,20 @@ that member's period of service shall not be deemed to have been completed until
 - (a) The benefit of members of the Armed Forces or discharged members of the Armed Forces generally or of members of the Armed Forces or discharged members of the Armed Forces of 2 or more Services, or of the dependants of members of the Armed Forces or discharged or deceased members of the Armed Forces, or the benefit of visiting members of the Armed Forces; and
 - (b) Any other object of any kind that the Chief of Defence Force considers beneficial to the Armed Forces or to members of the Armed Forces.
 
-(3) The Chief of Navy may from time to time establish, or authorise the establishment of, such funds under such names as that Chief of Staff thinks fit for—
+(3) The Chief of Navy may from time to time establish, or authorise the establishment of, such funds under such names as the Chief of Navy thinks fit for—
 
 - (a) The benefit of any naval ship or naval establishment, or of members or discharged members of the Navy generally or members or discharged members of any part of the Navy, or of the dependants of any such members or discharged or deceased members; and
-- (b) Any other object of any kind that that Chief of Staff considers will be beneficial to the Navy or to members of the Navy.
+- (b) Any other object of any kind that the Chief of Navy considers will be beneficial to the Navy or to members of the Navy.
 
-(4) The Chief of Army may from time to time establish, or authorise the establishment of, such funds under such names as that Chief of Staff thinks fit for—
+(4) The Chief of Army may from time to time establish, or authorise the establishment of, such funds under such names as the Chief of Army thinks fit for—
 
 - (a) The benefit of any army camp or unit of the Army, or of members or discharged members of the Army generally or members or discharged members of any part of the Army, or of the dependants of any such members or discharged or deceased members; and
-- (b) Any other object of any kind that that Chief of Staff considers will be beneficial to the Army or to members of the Army.
+- (b) Any other object of any kind that the Chief of Army considers will be beneficial to the Army or to members of the Army.
 
-(5) The Chief of Air Force may from time to time establish, or authorise the establishment of, such funds under such names as that Chief of Staff thinks fit for—
+(5) The Chief of Air Force may from time to time establish, or authorise the establishment of, such funds under such names as the Chief of Air Force thinks fit for—
 
 - (a) The benefit of any Air Force base or unit of the Air Force, or of members or discharged members of the Air Force generally or members or discharged members of any part of the Air Force, or of the dependants of any such members or discharged or deceased members; and
-- (b) Any other object of any kind that that Chief of Staff considers will be beneficial to the Air Force or to members of the Air Force.
+- (b) Any other object of any kind that the Chief of Air Force considers will be beneficial to the Air Force or to members of the Air Force.
 
 (6) Without limiting the provisions of subsections [(2) to (5)](#DLM206412) of this section, money forming part of any fund established under this section may from time to time, with the prior consent of the appropriate service authority, be spent on the acquisition of any land (whether Crown land or otherwise) to be held for any of the objects of the fund. Notwithstanding anything in any enactment or rule of law, any land so acquired may be vested in and held in the name of Her Majesty the Queen for the purposes of this section.
 
@@ -1506,9 +1557,15 @@ that member's period of service shall not be deemed to have been completed until
 - Subsection (1)(b) was amended, as from 17 May 2005, by section [7(1)(a)](../2005/49-defence-amendment-act-2005.md#DLM347662) Defence Amendment Act 2005 (2005 No 49) by substituting the words “Chief of Navy” for the words “Chief of Naval Staff”.
 - Subsection (1)(c) was amended, as from 17 May 2005, by section [7(1)(b)](../2005/49-defence-amendment-act-2005.md#DLM347662) Defence Amendment Act 2005 (2005 No 49) by substituting the words “Chief of Army” for the words “Chief of General Staff”.
 - Subsection (1)(d) was amended, as from 17 May 2005, by section [7(1)(c)](../2005/49-defence-amendment-act-2005.md#DLM347662) Defence Amendment Act 2005 (2005 No 49) by substituting the words “Chief of Air Force” for the words “Chief of Air Staff”.
+- Section 58(3): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
 - Subsection (3) was amended, as from 17 May 2005, by section [7(2)](../2005/49-defence-amendment-act-2005.md#DLM347662) Defence Amendment Act 2005 (2005 No 49) by substituting the words “Chief of Navy” for the words “Chief of Naval Staff”.
+- Section 58(3)(b): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+- Section 58(4): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
 - Subsection (4) was amended, as from 17 May 2005, by section [7(3)](../2005/49-defence-amendment-act-2005.md#DLM347662) Defence Amendment Act 2005 (2005 No 49) by substituting the words “Chief of Army” for the words “Chief of General Staff”.
+- Section 50(4)(b): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
+- Section 58(5): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
 - Subsection (5) was amended, as from 17 May 2005, by section [7(4)](../2005/49-defence-amendment-act-2005.md#DLM347662) Defence Amendment Act 2005 (2005 No 49) by substituting the words “Chief of Air Force” for the words “Chief of Air Staff”.
+- Section 58(5)(b): amended, on 20 September 2007, by [section 4](../2007/51-defence-amendment-act-2007.md#DLM968189) of the Defence Amendment Act 2007 (2007 No 51).
 
 </details>
 
@@ -2445,3 +2502,17 @@ Section [105(2)](#DLM206946)
 - 1987, No 180-The Defence Amendment Act 1987. (RS Vol 23, p 366.)
 - 1988, No 30-The Defence Amendment Act 1988. (RS Vol 23, p 367.)
 - 1988, No 88-The Defence Amendment Act (No 2) 1988.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Defence Act 1990. It incorporates all the amendments to the Defence Act 1990 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Defence Amendment Act 2007](../2007/51-defence-amendment-act-2007.md#DLM968182) (2007 No 51)
