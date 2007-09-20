@@ -9,9 +9,13 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 27 May 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Social Welfare
 
@@ -9383,14 +9387,11 @@ Every Social Worker, member of the Police, or other person executing any warrant
 
 (1) In this section, the term **facsimile copy**, in relation to a warrant, means a copy of the warrant that is produced by a facsimile machine, computer, or other electronic device when the warrant is sent by facsimile transmission.
 
-(2) Subject to subsection [(3)](#DLM155066) of this section, where a warrant is issued under section [39](#DLM150002) or section [40](#DLM150005) or section [122](#DLM150481) or section [157(2)](#DLM151074) or section [205(2)(b)](#DLM151666) or section [386](#DLM154515) of this Act, any District Court Judge, Justice, Community Magistrate, or Registrar (not being a member of the Police) may,—
+(2) Any District Court Judge, Justice, Community Magistrate, or Registrar (not being a member of the police) may authorise the use of a facsimile copy of a warrant issued under [section 39](#DLM150002), [40](#DLM150005), [122](#DLM150481), [157(2)](#DLM151074), [205(2)(b)](#DLM151666), or [386](#DLM154515) in the execution of that warrant.
 
-- (a) At the time of issuing the warrant, on the application of the person applying for the warrant; or
-- (b) At any subsequent time, on the *ex parte* application of—
-  - (i) The person who applied for the warrant; or
-  - (ii) Any person who is authorised to execute the warrant,—
+(2A) The use of a facsimile copy of a warrant may be authorised when the warrant is issued, or later.
 
-  authorise the use of a facsimile copy of the warrant for the purpose of executing the warrant.
+(2B) Subsection (2) is subject to subsection (3).
 
 (3) No authorisation may be granted under subsection [(2)](#DLM155066) of this section in relation to a warrant unless the District Court Judge, Justice, Community Magistrate, or Registrar is satisfied, having regard to the circumstances of the case, that any delay in executing the warrant that may be caused if a facsimile copy is not able to be used for that purpose would or might unduly prejudice the purpose for which the warrant was issued.
 
@@ -9408,6 +9409,9 @@ and shall sign that endorsement.
 <details><summary>Amendment history</summary>
 
 - Sections 445A to 445C and the preceding heading were inserted, as from 2 September 1996, by section 2(1) Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
+- Section 445B(2): substituted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
+- Section 445B(2A): inserted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
+- Section 445B(2B): inserted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
 - Subsections (2) to (4) were amended, as from 30 June 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) District Courts Amendment Act 1998 (1998 No 76), by inserting “Community Magistrate,”.
 
 </details>
@@ -9994,3 +9998,17 @@ Section [456](#DLM155308)
 - 1986, No 28—The Education Amendment Act 1986: section 2(2).
 - 1987, No 106—The Social Security Amendment Act 1987: section 32.
 - 1988, No 20—The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md): so much of Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as relates to the [Department of Social Welfare Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Children, Young Persons, and Their Families Act 1989. It incorporates all the amendments to the Children, Young Persons, and Their Families Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46)](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968120)
