@@ -9,9 +9,15 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 September 2007
 
 **Assent:** 17 May 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -3037,6 +3043,7 @@ Sections [58](#DLM297424), [65](#DLM297438)
 | Companies Act 1955 \_\_\_\_ | Sections 7, 105, 111, 118, 119, 128, and 200 |
 | [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) \_\_\_\_ | Section [7](../1955/92-marriage-act-1955.md#DLM292064) |
 | Electoral Act 1956 \_\_\_\_ |  |
+| Building Societies Act 1965 | [section 121A](../1965/22-building-societies-act-1965.md#DLM1001204) |
 | Land Transfer Regulations 1966 \_\_\_\_ | Regulation 5 |
 | Medical Auxiliaries Act 1966 \_\_\_\_ |  |
 | [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) \_\_\_\_ | Section [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) |
@@ -3072,7 +3079,6 @@ Sections [58](#DLM297424), [65](#DLM297438)
 | [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) \_\_\_\_ | Sections [38](../2001/35-local-electoral-act-2001.md#DLM94308) and [109](../2001/35-local-electoral-act-2001.md#DLM94759) |
 | [Chartered Professional Engineers of New Zealand Act 2002](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) | Sections [16 to 19](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144839) |
 | [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) | Sections [18](../2002/40-climate-change-response-act-2002.md#DLM159540), [20](../2002/40-climate-change-response-act-2002.md#DLM159547), [26](../2002/40-climate-change-response-act-2002.md#DLM159555), [27](../2002/40-climate-change-response-act-2002.md#DLM159556), and [28](../2002/40-climate-change-response-act-2002.md#DLM159557) |
-| [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) | section [29](../2004/102-civil-union-act-2004.md#DLM323445) |
 | [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) \_\_\_\_ | Section [27](../2002/6-local-government-rating-act-2002.md#DLM132252) |
 | [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) \_\_\_\_ | Section [181](../2002/49-trade-marks-act-2002.md#DLM165221) |
 | [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) \_\_\_\_ | Sections [52](../2003/12-motor-vehicle-sales-act-2003.md#DLM188814) to [73](../2003/12-motor-vehicle-sales-act-2003.md#DLM188844) |
@@ -3080,8 +3086,9 @@ Sections [58](#DLM297424), [65](#DLM297438)
 | [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) | section [137](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204364) |
 | [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) | section [204](../2003/51-gambling-act-2003.md#DLM209389) |
 | [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) \_\_\_\_ | Sections [17](../2003/114-wine-act-2003.md#DLM222953), [47](../2003/114-wine-act-2003.md#DLM222989), and [73](../2003/114-wine-act-2003.md#DLM223223) |
-| [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111) | Section [78](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305662) |
 | [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) | Sections [216](../2004/72-building-act-2004.md#DLM307859), [273](../2004/72-building-act-2004.md#DLM308255), and [298](../2004/72-building-act-2004.md#DLM308616) |
+| [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) | section [29](../2004/102-civil-union-act-2004.md#DLM323445) |
+| [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111) | Section [78](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305662) |
 | [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858) | Section [22](../2005/126-veterinarians-act-2005.md#DLM364257) |
 | [Registered Architects Act 2005](../2005/38-registered-architects-act-2005.md#DLM343165) | sections [18 to 23](../2005/38-registered-architects-act-2005.md#DLM344014) |
 
@@ -3093,6 +3100,7 @@ Sections [58](#DLM297424), [65](#DLM297438)
 - The item relating to the Births, Deaths, and Marriages Registration Act 1995 was amended, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102) by inserting the expression “62D” in the list of provisions in the second column.
 - The item relating to the Building Act 1991 was omitted, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72). *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
 - The item relating to the Building Act 2004 was inserted, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72). *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Schedule 2 Part 1 Building Societies Act 1965: inserted, on 20 September 2007, by [section 8(2)](../2007/43-building-societies-amendment-act-2007.md#DLM968068) of the Building Societies Amendment Act 2007 (2007 No 43).
 - The item relating to the Chartered Professional Engineers of New Zealand Act 2002 was inserted, as from 1 January 2003, by section [72](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145120) Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 - The item relating to the Chiropractors Act 1982 was inserted, as from 19 November 1998, by clause [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) Privacy (Second Schedule) Order 1998 (SR 1998/327).
 - The item relating to the Chiropractors Act 1982 was repealed, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
@@ -3349,6 +3357,14 @@ Sections [111](#DLM298400), [113](#DLM298402)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 *Ministry of Justice records* Suspended sentences:repealed, on 20 September 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Vehicles of interest: amended, on 20 September 2007, by [section 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Wanted persons: amended, on 20 September 2007, by [section 4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Protection orders: amended, on 20 September 2007, by [section 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Restraining orders: amended, on 20 September 2007, by [section 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Ministry of Transport records* Motor vehicles register: amended, on 20 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Ministry of Transport records* Road user charges: amended, on 20 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Department of Corrections records* Records of prisoners: substituted, on 20 September 2007, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
 - Schedule 5 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by omitting “Transport” wherever it occurs in the third column and substituting “Land Transport Safety Authority of New Zealand.”
 - Schedule 5 was amended, as from 20 August 1993, by the same provision by omitting the heading “Ministry of Transport Records” and substituting the heading “Land Transport Safety Authority Records”, and by omitting from the second column of Schedule 5 “Ministry of Transport” where they occur in the part relating to Ministry of Transport Records, and substituting “Land Transport Safety Authority of New Zealand”.
 - Schedule 5 was amended, as from 1 September 1993, by section [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/43-criminal-justice-amendment-act-1993.md) Criminal Justice Amendment Act 1993 (1993 No 43) by inserting an item concerning suspended sentences in the part of this Schedule referring to Department of Justice Records.
@@ -3438,9 +3454,6 @@ Sections [111](#DLM298400), [113](#DLM298402)
 |  |  |  |
 |  |  |  |
 |  |  | Legal Services Agency, for the purpose of determining an application for a grant of legal aid in relation to a criminal matter |
-| Suspended sentences | Particulars of persons subject to suspended sentence orders or sentences subsequently imposed in respect of the original offences for which suspended sentence orders were made, pursuant to section [21A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) | Police |
-|  |  | Department of Corrections |
-|  |  |  |
 | Non-performance of bail conditions | Records relating to failure to comply with bail conditions entered under section [38(3)](../2000/38-bail-act-2000.md#DLM68962) or section [63(3)](../2000/38-bail-act-2000.md#DLM69610) of the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379). | Police |
 
 <a id="DLM299164"></a>
@@ -3478,11 +3491,11 @@ Sections [111](#DLM298400), [113](#DLM298402)
 |  |  | Ministry of Justice (access is limited to obtaining information for the purpose of processing cases before a court) |
 |  |  | Legal Services Agency (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter) |
 | Vehicles of interest | Particulars of motor vehicles stolen, unlawfully taken, missing, abandoned, or found, or where location is for other reasons required to be known by the Police | Ministry of Transport (access is limited so as to exclude such particulars as the Police may determine in any case) |
-|  |  | Ministry of Economic Development (access is limited to information required for purposes of section 9 of the Motor Vehicle Securities Act 1989 by the Registrar of Motor Vehicle Securities) |
+|  |  |  |
 | Wanted persons | Particulars concerning persons wanted for arrest | Land Transport New Zealand |
 |  |  | Ministry of Justice (access is limited to obtaining information for the purposes of— |
 |  |  | (a) Section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md): |
-|  |  | (b) Carrying out the functions conferred on the Authority by section 17(1) of the Land Transport Act 1993: |
+|  |  | (b) Carrying out the functions conferred on the Authority by [section 69(1)](../2003/118-land-transport-management-act-2003.md#DLM227588) of the Land Transport Management Act 2003: |
 |  |  | (c) Carrying out the functions conferred on the Authority by the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |
 |  |  | Department for Courts (access is limited to persons wanted in connection with fines enforcement) |
 | Missing persons | Particulars concerning persons missing or required to be located | Land Transport New Zealand (access is limited so as to exclude such particulars as the Police may determine in any case) |
@@ -3490,12 +3503,12 @@ Sections [111](#DLM298400), [113](#DLM298402)
 | Firearms licences | Particulars of persons authorised to possess firearms in accordance with the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Ministry of Justice (access is limited to identity details of persons who possess firearms, where that information is required for the purpose of serving orders made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)) |
 | Protection orders | Details of protection | Department of Corrections orders made under the (access is limited to Domestic Violence Act obtaining information 1995 about any offender who is subject to a protection order while also subject to— |
 |  |  | (a) a full-time custodial sentence (including while released on parole); or |
-|  |  | (b) a sentence of periodic detention, supervision, community service, community programme, or community work; or |
+|  |  | (b) a sentence of supervision or community work; or |
 |  |  | (c) a non-association order. |
 |  |  | Access is for the purpose of managing the offender's sentence in a manner consistent with any protection order.) |
 | Restraining orders | Details of restraining orders made under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) | Department of Corrections (access is limited to obtaining information about any offender who is subject to a restraining order while also subject to— |
 |  |  | (a) a full-time custodial sentence (including while released on parole); or |
-|  |  | (b) a sentence of periodic detention, supervision, community service, community programme, or community work; or |
+|  |  | (b) a sentence of supervision or community work; or |
 |  |  | (c) a non-association order. |
 |  |  | Access is for the purpose of managing the offender's sentence in a manner consistent with any restraining order.) |
 
@@ -3529,13 +3542,13 @@ Sections [111](#DLM298400), [113](#DLM298402)
 |  |  | Local authorities authorised under section [112](#DLM298401) of this Act |
 |  |  | Serious Fraud Office |
 |  |  | Land Transport New Zealand (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |
-|  |  | (a) Section [190(1)](../1998/110-land-transport-act-1998.md#DLM435478) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612): |
+|  |  | (a) [section 69(1)](../2003/118-land-transport-management-act-2003.md#DLM227588) of the Land Transport Management Act 2003: |
 |  |  | (b) The notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626). |
 |  |  | Legal Services Agency (access is limited to obtaining information for the purpose of determining financial eligibility of an applicant for a grant of legal aid in relation to a criminal matter) |
 |  |  | An enforcement authority under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229). |
 | Road user charges | Details of licences issued under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) and details of the corresponding licence holders | Police (access is limited to obtaining information for the purpose of enforcing the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)) |
 |  |  | Land Transport New Zealand (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |
-|  |  | (a) Section 17(1) of the Land Transport Act 1993: |
+|  |  | (a) section 69(1) of the Land Transport Management Act 2003: |
 |  |  | (b) The notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626). |
 
 <a id="DLM299170"></a>
@@ -3549,9 +3562,8 @@ Sections [111](#DLM298400), [113](#DLM298402)
 | (b) in the case of a person released from a prison, the conditions of the person's release (whether imposed on release or imposed or varied subsequently, and including any direction issued to that person by a probation officer) |  |  |
 |  |  |  |
 |  |  | Ministry of Justice |
-| Records of prisoners | Particulars of prisoners of prison including the date of release from the prison | Police (access is limited to the location and the date of release of the inmate) |
+| Records of prisoners | Particulars of prisoners in a prison, including the date of release from the prison | Police (access is limited to the location and the date of release of the prisoner) Ministry of Justice |
 |  |  |  |
-|  |  | Ministry of Justice |
 
 <a id="DLM299172"></a>
 
@@ -3620,3 +3632,19 @@ Section [129(3)](#DLM298439)
 | The Wanganui Computer Centre Order 1981 | 1981/13 |
 | The Wanganui Computer Centre Order 1987 | 1987/403 |
 | The Wanganui Computer Centre Order 1992 | 1992/104 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Privacy Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) (2007 No 73)
+
+Building Societies Amendment Act 2007 (2007 No 43): [section 8(2)](../2007/43-building-societies-amendment-act-2007.md#DLM968068)
