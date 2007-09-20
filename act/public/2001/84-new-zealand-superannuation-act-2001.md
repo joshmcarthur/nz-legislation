@@ -9,9 +9,15 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 11 October 2001
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Work and Income and the Treasury.
 
@@ -448,14 +454,14 @@ SR 1993/250 cl 4
 
 (4) The rate of New Zealand superannuation payable to a person who is a patient in a hospital for more than 13 weeks is, on and after the commencement of the 14th week of hospitalisation, the rate stated in clause [3](#DLM115004) of Schedule 1.
 
-(5) Subsection [(3)](#DLM114237) does not apply to a resident assessed as requiring care (as defined in section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) who is a patient in a hospital and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section [141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or section [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+(5) Subsection (4) does not apply to a resident assessed as requiring care (as defined in section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) who is a patient in a hospital and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section [141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or section [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
 
 (6) However, the chief executive may, at the chief executive's discretion,—
 
-- (a) pay to any patient to whom subsection [(3)](#DLM114237) applies a higher rate than the rate stated in clause [3](#DLM115004) of Schedule 1 after having regard to the patient's personal financial circumstances; or
+- (a) pay to any patient to whom subsection (4) applies a higher rate than the rate stated in clause [3](#DLM115004) of Schedule 1 after having regard to the patient's personal financial circumstances; or
 - (b) pay to any of those patients a lower rate than the rate so stated after having regard to the patient's capacity to appreciate the payments.
 
-(7) If, after 13 weeks' hospitalisation, the New Zealand superannuation of a person who is married or in a civil union or in a de facto relationship is reduced under subsection [(4)](#DLM114237) or subsection [(5)](#DLM114237), and that person's spouse or partner is either not in hospital or has been in hospital for less than 13 weeks, any New Zealand superannuation payable to or for the spouse or partner must be increased, on the same date as the effective date of that reduction, by an amount equal to the difference between—
+(7) If, after 13 weeks' hospitalisation, the New Zealand superannuation of a person who is married or in a civil union or in a de facto relationship is reduced under subsection [(4)](#DLM114237) or subsection (6)(b), and that person's spouse or partner is either not in hospital or has been in hospital for less than 13 weeks, any New Zealand superannuation payable to or for the spouse or partner must be increased, on the same date as the effective date of that reduction, by an amount equal to the difference between—
 
 - (a) the maximum rate of New Zealand superannuation payable to a single person; and
 - (b) the maximum rate of New Zealand superannuation payable to a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is receiving New Zealand superannuation.
@@ -470,6 +476,9 @@ SR 1993/250 cl 4
 
 <details><summary>Amendment history</summary>
 
+- Section 19(5): amended, on 20 September 2007, by [section 4(1)](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968425) of the New Zealand Superannuation and Retirement Income Amendment Act 2007 (2007 No 70).
+- Section 19(6)(a): amended, on 20 September 2007, by [section 4(2)](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968425) of the New Zealand Superannuation and Retirement Income Amendment Act 2007 (2007 No 70).
+- Section 19(7): amended, on 20 September 2007, by [section 4(3)](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968425) of the New Zealand Superannuation and Retirement Income Amendment Act 2007 (2007 No 70).
 - Subsection (2) was amended, as from 26 April 2005, by section [3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting “person who is married or in a civil union and who has no dependent children, and a single” for “married person with no dependent children and an unmarried”.
 - Subsection (2) was amended, as from 1 April 2007, by section [4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting “or in a de facto relationship” after “union”.
 - Subsection (5) was substituted, as from 1 July 2005, by section [12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
@@ -2747,18 +2756,16 @@ s [86](#DLM114895)
 
 Despite section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the Commissioner must not delegate the power to appoint an attorney under section [129](../2004/115-crown-entities-act-2004.md#DLM330396) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) without the prior written consent of the Minister.
 
-**Legislative history**
+**Notes**
 
-28 November 2000 Introduction (Bill 89-1)
+### 1 General
 
-13 December 2000 First reading and referral to Finance and Expenditure Committee
+This is an eprint of the New Zealand Superannuation and Retirement Income Act 2001. It incorporates all the amendments to the New Zealand Superannuation and Retirement Income Act 2001 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-12 June 2001 Reported from Finance and Expenditure Committee (Bill 89-2)
+### 2 About this eprint
 
-24 July 2001 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-1, 28 August, 4, 5, 11 September, 3 October 2001 Committee of the whole House (Bill 89-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-10 October 2001 Third reading
-
-11 October 2001 Royal assent
+[New Zealand Superannuation and Retirement Income Amendment Act 2007](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968418) (2007 No 70)
