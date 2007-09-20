@@ -9,9 +9,15 @@ assent: "1989-04-28"
 
 # Trade in Endangered Species Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 28 April 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Conservation
 
@@ -767,7 +773,7 @@ Sections [149A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 39 Seizure of endangered species traded in contravention of Act
 
-(1) Where an officer finds, in or on any ship or aircraft or at any port or aerodrome, any specimen of an endangered, threatened, or exploited species that—
+(1) Where an officer finds, in or on any ship or aircraft or at any port, aerodrome, transitional facility, or Customs controlled area, any specimen of an endangered, threatened, or exploited species that—
 
 - (a) Is being traded otherwise than in accordance with this Act; or
 - (b) Is not listed on the inward or outward report in respect of that ship or aircraft,—
@@ -793,6 +799,19 @@ and shall deliver it into the custody of the Director-General:
 Provided that the owner or the person entitled to the possession of the items seized under this subsection may apply to the District Court at any time for the return of those items, not being items that are required for evidential purposes in a hearing of any Court, and the Court may order the retention of those items or their return on such conditions as the Court thinks fit.
 
 (5) No compensation shall be payable in respect of any specimen seized under subsection [(1)](#DLM146598) of this section.
+
+(6) For the purposes of subsection (1),—
+
+**Customs controlled area** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+
+**transitional facility** has the meaning given to it in [section 2(1)](../1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1): amended, on 20 September 2007, by [section 4(1)](../2007/85-trade-in-endangered-species-amendment-act-2007.md#DLM968600) of the Trade in Endangered Species Amendment Act 2007 (2007 No 85).
+- Section 39(6): added, on 20 September 2007, by [section 4(2)](../2007/85-trade-in-endangered-species-amendment-act-2007.md#DLM968600) of the Trade in Endangered Species Amendment Act 2007 (2007 No 85).
+
+</details>
 
 <a id="DLM146599"></a>
 
@@ -2725,3 +2744,17 @@ s [3(1)](#DLM145972)
 | (b) seedling or tissue cultures obtained in vitro, in solid or liquid media, and transported in sterile containers; and |  |  |  |
 | (c) cut flowers of artificially propagated plants; and |  |  |  |
 | (d) fruits and parts and derivatives of them of artificially propagated plants of the genus Vanilla. |  |  |  |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Trade in Endangered Species Act 1989. It incorporates all the amendments to the Trade in Endangered Species Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Trade in Endangered Species Amendment Act 2007](../2007/85-trade-in-endangered-species-amendment-act-2007.md#DLM968593) (2007 No 85)
