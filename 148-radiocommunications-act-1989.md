@@ -9,9 +9,15 @@ assent: "1989-12-19"
 
 # Radiocommunications Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 19 December 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -182,7 +188,7 @@ This Act may be cited as the Radiocommunications Act 1989.
 - (a) when used as a noun, means the Register of Radio Frequencies established under section [5](#DLM196500):
 - (b) when used as a verb, means to record on the Register:
 
-**Registrar** means the Registrar of Radio Frequencies appointed under section [4](#DLM196299); and includes the Deputy Registrar of Radio Frequencies appointed under that section
+**Registrar** means the Registrar of Radio Frequencies appointed under section [4](#DLM196299); and includes a Deputy Registrar of Radio Frequencies appointed under that section
 
 **rightholder**—
 
@@ -229,6 +235,7 @@ This Act may be cited as the Radiocommunications Act 1989.
 - Mobile transmitter: this definition was, in the original subsection (1), inserted, as from 31 August 1990, by section 2 Radiocommunications Amendment Act 1990 (1990 No 104).
 - Radio New Zealand: this definition was, in the original subsection (1), substituted, as from 1 December 1995, by section [20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) Radio New Zealand Act 1995 (1995 No 52). *See* clause [2](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207109) [Radio New Zealand Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207104) (SR 1995/226).
 - Subsection (1) was substituted, as from 12 October 2001, by section [3](../2000/8-radiocommunications-amendment-act-2000.md#DLM53937) Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause [2](../../../secondary-legislation/pco-drafted/2001/239-radiocommunications-amendment-act-commencement-order-2001.md#DLM71509) [Radiocommunications Amendment Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/239-radiocommunications-amendment-act-commencement-order-2001.md#DLM71504) (SR 2001/239).
+- Section 2(1) **Registrar**: amended, on 20 September 2007, by [section 4](../2007/75-radiocommunications-amendment-act-2007.md#DLM968489) of the Radiocommunications Amendment Act 2007 (2007 No 75).
 
 </details>
 
@@ -244,18 +251,24 @@ This Act binds the Crown.
 
 <a id="DLM196299"></a>
 
-#### 4 Appointment of Registrar and Deputy Registrar
+#### 4 Appointment of Registrar and Deputy Registrars
 
-(1) There shall be—
+(1) There must be—
 
-- (a) A Registrar of Radio Frequencies; and
-- (b) A Deputy Registrar of Radio Frequencies,—
+- (a) a Registrar of Radio Frequencies; and
+- (b) 1 or more Deputy Registrars of Radio Frequencies.
 
-both of whom shall be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by the Secretary.
+(2) Each Registrar and Deputy Registrar must be appointed under the State Sector Act 1988 by the Secretary.
 
-(2) Subject to the control of the Registrar, the Deputy Registrar shall have and may exercise or perform all the powers, duties, and functions of the Registrar.
+(3) Subject to the control of the Registrar, a Deputy Registrar has and may exercise or perform all the powers, duties, and functions of the Registrar.
 
-(3) The fact that the Deputy Registrar exercises or performs any of the powers, duties, or functions of the Registrar shall be conclusive evidence of the Deputy Registrar's authority to do so.
+(4) The fact that a Deputy Registrar exercises or performs any of the powers, duties, or functions of the Registrar is conclusive evidence of the Deputy Registrar's authority to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: substituted, on 20 September 2007, by [section 5](../2007/75-radiocommunications-amendment-act-2007.md#DLM968490) of the Radiocommunications Amendment Act 2007 (2007 No 75).
+
+</details>
 
 <a id="DLM196500"></a>
 
@@ -4211,3 +4224,17 @@ Section [170](#DLM198217)
 - The item relating to the “Trustees of the Te Arawa Lakes Trust” was amended, as from 26 September 2006, by section [99(2)](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382169) Te Arawa Lakes Settlement Act 2006 (2006 No 43) by substituting the words “Trustees of the Te Arawa Lakes Trust” for the words “Te Arawa Maori Trust Board” from the second column.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Radiocommunications Act 1989. It incorporates all the amendments to the Radiocommunications Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Radiocommunications Amendment Act 2007](../2007/75-radiocommunications-amendment-act-2007.md#DLM968482) (2007 No 75)
