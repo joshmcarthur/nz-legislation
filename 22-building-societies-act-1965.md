@@ -9,9 +9,15 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 17 September 1965
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -40,8 +46,6 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 **Alteration**, in relation to the rules of a society, includes any addition to the rules, and also includes the rescission of all or any of the rules, with or without the substitution of one or more new rules for any rules rescinded
 
 **Annual return** means the annual return required to be made by a society pursuant to section [103](#DLM372082) of this Act
-
-**Appropriate District Registrar of Companies**, in relation to any society, means the District Registrar of Companies in whose office a copy of the society's registered rules is filed
 
 **Board of directors**, in relation to a society managed by a committee of management, means that committee
 
@@ -135,6 +139,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **appropriate District Registrar of Companies**: repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Bonus ballot and Bonus balloting shares: these definitions were inserted in the original section 2, as from 22 December 1980, by section [2](../1980/92-building-societies-amendment-act-1980.md#DLM39704) Building Societies Amendment Act 1980 (1980 No 92).
 - Land: this definition in the original section 2 was amended, as from 27 November 1970, by section [2(1)](../1970/117-building-societies-amendment-act-1970.md#DLM395775) Building Societies Amendment Act 1970 (1970 No 117) by adding the words “or under a deferred payment licence within the meaning of the Land Act 1948”.
 - Local authority securities: this definition was inserted in the original section 2, as from 27 November 1970, by section [2(2)](../1970/117-building-societies-amendment-act-1970.md#DLM395775) Building Societies Amendment Act 1970 (1970 No 117).
@@ -159,29 +164,41 @@ For the purposes of this Act, there shall from time to time be appointed under t
 
 #### 4 Deputy Registrar of Building Societies
 
-(1) There may also from time to time be appointed under the State Services Act 1962 a Deputy Registrar of Building Societies, who shall, under the control of the Registrar, perform such general official duties as he is called upon to perform by the Registrar.
+(1) There may also be 1 or more Deputy Registrars of Building Societies appointed under the State Sector Act 1988.
 
-(2) On the occurrence from any cause of a vacancy in the office of Registrar (whether by reason of death, resignation, or otherwise), and in the case of the absence from duty of the Registrar (from whatever cause arising), and so long as any such vacancy or absence continues, the Deputy Registrar shall have and may exercise all the powers, duties, and functions of the Registrar.
+(2) A Deputy Registrar has and may exercise the powers, duties, and functions of the Registrar under this Act (subject to the control of the Registrar).
 
-(3) The fact that the Deputy Registrar exercises any such power, duty, or function shall be conclusive evidence of his authority to do so, and no person shall be concerned to inquire whether the occasion has arisen requiring or authorising him to do so.
+(3) The fact that a Deputy Registrar exercises those powers, duties, or functions is conclusive evidence of the authority to do so.
 
-1908 No 18 s 4A; 1955 No 97 s 4; Building Societies Act 1962, s 119 (U K)
+<details><summary>Amendment history</summary>
+
+- Section 4: substituted, on 20 September 2007, by [section 4](../2007/43-building-societies-amendment-act-2007.md#DLM968052) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
 
 <a id="DLM371353"></a>
 
 #### 5 Official seal
 
-There shall be an official seal in the custody of the Registrar.
+<details><summary>Amendment history</summary>
 
-1908 No 18 s 4C; 1955 No 97 s 4
+- Section 5: repealed, on 20 September 2007, by [section 5](../2007/43-building-societies-amendment-act-2007.md#DLM968054) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM371354"></a>
 
 #### 6 Registers to be kept
 
-The Registrar shall cause to be kept in his office a register of building societies and such other registers as he considers necessary for the purposes of this Act, in which shall be recorded all matters required by this Act or by regulations made under this Act to be recorded by the Registrar.
+<details><summary>Amendment history</summary>
 
-1908 No 18 s 4D; 1955 No 97 s 4
+- Section 6: repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM371355"></a>
 
@@ -199,22 +216,15 @@ The Registrar shall cause to be kept in his office a register of building societ
 
 #### 8 Information as to societies, and inspection of documents kept by Registrars
 
-(1) Any person shall be entitled, on application to the Registrar and on payment of the prescribed fee (if any), to be informed of the names and addresses of any building societies together with the addresses of the District Registrars of Companies at whose offices copies of the rules, accounts, and annual returns of the societies are filed pursuant to this Act.
-
-(2) Any person may, on payment to the appropriate District Registrar of Companies of the fee (if any) for the time being prescribed by regulations made under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) in respect of the inspection of documents relating to companies, inspect the documents filed in the office of that District Registrar pursuant to this Act.
-
-(3) Any person may, on payment to the appropriate District Registrar of Companies of the fee (if any) for the time being prescribed by regulations made under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) in respect of certificates of incorporation of companies or in respect of copies of or extracts from other documents or parts thereof, require a certificate of the incorporation of any society, or a copy of or extract from any other document filed in his office pursuant to this Act, to be given or certified by that Registrar or an Assistant Registrar of Companies under his hand and seal.
-
-(4) No process for compelling the production of any document kept by any District Registrar of Companies shall issue from any Court except with the leave of that Court, and any such process if issued shall bear on it a statement that it is issued with the leave of the Court.
-
-1908 No 18 s 17
-
 <details><summary>Amendment history</summary>
 
+- Section 8: repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Subsections (2) and (3) were amended, as from 1 September 1987, by section [3](../1987/175-building-societies-amendment-act-1987.md#DLM123667) Building Societies Amendment Act 1987 (1987 No 175) by omitting the words “Subject to subsection (4) of section 105 of this Act,”.
 - Subsections (2) and (3) were amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “by regulations made under the Companies Act 1993” for the words “in Schedule 1 to the Companies Act 1955”.
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM371360"></a>
 
@@ -321,12 +331,13 @@ No person is affected by or is deemed to have notice or knowledge of the rules o
 - (a) Pursuant to this Act—
   - (i) Registered by the Registrar, or
   - (ii) Filed or lodged with the Registrar; or
-  - (iii) Filed or lodged with the District Registrar of Companies; or
+  - (iii) *\[Repealed\]*
 - (b) Available for inspection at an office of the society.
 
 <details><summary>Amendment history</summary>
 
 - Section 9 was repealed, the preceding heading was substituted, and sections 9A to 9F were inserted, by section [4(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) Building Societies Amendment Act 1987 (1987 No 175). *See* section [4(3)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) and [(4)](../1987/175-building-societies-amendment-act-1987.md#DLM123668) of that Act as to the commencement of sections [9D to 9F](#DLM371372).
+- Section 9D(a)(iii): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -446,21 +457,34 @@ Provided that whenever the society proposes to repay any such funds it shall not
 Any 20 or more persons may establish a society under this Act by—
 
 - (a) Agreeing upon rules for the government of the society, being rules that conform to the requirements of this Act relating to rules of building societies; and
-- (b) Sending to the Registrar 4 printed copies of those rules, signed by not less than 20 of those persons and by the intended secretary or other officer.
+- (b) Sending to the Registrar for registration a copy of those rules, signed by not less than 20 of those persons and by the intended secretary or other officer.
 
 1908 No 18 ss 7, 13; 1955 No 97 s 5(a); Building Societies Act 1962, s 1(3) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 13(b): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
 
 <a id="DLM371385"></a>
 
 #### 14 Registration of rules of society
 
-(1) Where copies of rules have been sent to the Registrar in accordance with section [13](#DLM371384) of this Act he may, if he thinks fit, refer a copy to the Solicitor-General for the purpose of ensuring that the rules conform to the requirements of this Act relating to rules of building societies. If the Solicitor-General is of opinion that the rules do not so conform he may notify the intended secretary or other officer of the society of the matters in respect of which, in his opinion, they do not conform.
+(1) The Registrar may refer the rules sent to the Registrar under [section 13](#DLM371384) to the Solicitor-General to ensure they comply with the requirements of this Act relating to rules of building societies.
 
-(2) When the Registrar is satisfied that the rules conform to such requirements as aforesaid, he shall, subject to section [21](#DLM371605) of this Act, retain and register 2 copies and return one copy to the secretary or other officer of the society, together with a certificate of incorporation.
+(2) If the Solicitor-General considers that the rules do not comply with those requirements, he or she may notify the society of the ways in which they do not comply.
 
-(3) On the registration of the rules as aforesaid the Registrar shall certify under his hand and seal on the remaining copy that the rules are registered, and send that copy, together with a copy of the certificate of incorporation, to the District Registrar of Companies whose office is nearest to the registered office of the society, or to such other District Registrar of Companies as may be approved for the purpose after consultation with the society.
+(3) If the Registrar is satisfied that the rules comply with those requirements, the Registrar must—
 
-1908 No 18 ss 5, 14; 1955 No 97 ss 2(3), 5(b); Building Societies Act 1962, s 2(1) (UK)
+- (a) register the rules; and
+- (b) send a certificate of incorporation to the building society.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
 
 <a id="DLM371386"></a>
 
@@ -582,13 +606,15 @@ Provided that any society that does issue shares not expressly authorised by its
 
 (1) Any society may alter its rules by special resolution.
 
-(2) Where a society alters its rules by special resolution, it shall send to the Registrar, within 14 days after the passing of the special resolution, 4 printed copies of the alteration, or, in the case of the rescission of a rule, 4 copies of the resolution, signed by a director and the secretary of the society.
+(2) The society must send notice of the alteration, signed by a director and the secretary of the society, to the Registrar for registration within 14 days after the passing of the special resolution.
 
-(3) Where copies are so sent to the Registrar, he may, if he thinks fit, refer a copy to the Solicitor-General for the purpose of ensuring that the alteration is in conformity with this Act; and the Solicitor-General shall have the same functions as he has in relation to original rules.
+(3) The Registrar may refer the alteration to the Solicitor-General to ensure it complies with this Act.
 
-(4) When the Registrar is satisfied that the alteration is in conformity with this Act, he shall return one copy to the secretary of the society with a certificate of registration, and shall retain and register 2 copies; and on such registration the alteration shall take effect.
+(3A) If the Solicitor-General considers that the alteration does not comply with this Act, he or she may notify the society of the ways in which it does not comply.
 
-(5) On the registration of such copies the Registrar shall certify under his hand and seal, on the remaining copy, that the alteration is registered, and send that copy to the appropriate District Registrar of Companies.
+(4) If the Registrar is satisfied that the alteration complies with this Act, the Registrar must register the alteration.
+
+(5) The alteration takes effect on registration.
 
 (6) If the Registrar refuses to register the alteration, the society shall have the same right of appeal to a Judge of the High Court as it would have against a refusal to register rules, and the provisions of section [16](#DLM371387) of this Act shall apply accordingly.
 
@@ -600,8 +626,13 @@ Provided that any society that does issue shares not expressly authorised by its
 
 <details><summary>Amendment history</summary>
 
+- Section 19(2): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Subsection (2) was amended by section [8(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123672) Building Societies Amendment Act 1987 (1987 No 175) by substituting the words “a director and the secretary of the society” for the words “3 members and the secretary, and a statutory declaration of an officer of the society that the resolution has been passed as a special resolution”.
+- Section 19(3): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(3A): inserted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 19(4): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Subsection (4) was amended by section [8(2)](../1987/175-building-societies-amendment-act-1987.md#DLM123672) Building Societies Amendment Act 1987 (1987 No 175) by omitting the words “or other officer”.
+- Section 19(5): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -666,17 +697,25 @@ Building Societies Act 1962, s 15 (UK)
 
 (2) If, through inadvertence or otherwise, a society at its first registration under this Act or on its registration in a new name is registered in a name which is in contravention of section [21](#DLM371605) of this Act, or of any enactment, other than this Act, relating to restrictions on the use of any name, the society shall, within a period of 6 weeks from the date of its being required by the Registrar to do so, or within such further period as he may allow, change its name by resolution to a name that is not in contravention as aforesaid.
 
-(3) The society shall give notice in writing of any such change to the Registrar within 14 days after the passing of the special resolution or resolution, as the case may be.
+(3) The society shall give notice in writing of any such change to the Registrar for registration within 14 days after the passing of the special resolution or resolution, as the case may be.
 
-(4) On receipt of the notice the Registrar shall, unless in his opinion the new name is undesirable, register the new name and send to the society a certificate of such registration.
+(4) On receipt of the notice the Registrar shall, unless in his opinion the new name is undesirable, register the new name.
 
-(5) On the issue of a certificate of registration the Registrar shall send a copy of the certificate to the appropriate District Registrar of Companies.
+(5) *\[Repealed\]*
 
 (6) Any such change of name shall not affect the rights and obligations of the society or of any of its members or of any other person concerned.
 
 (7) If a society fails to send to the Registrar a notice of any change of name within the time prescribed or allowed by this section the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
 1908 No 18 s 24; Building Societies Act 1962, s 16 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 23(3): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 23(4): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 23(5): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
 
 ### Membership
 
@@ -815,7 +854,7 @@ Any person under the age of 20 years may, if the rules do not otherwise provide,
 
 #### 29 Minimum subscription by founding members
 
-(1) A society incorporated after the commencement of this Act shall not commence any business or borrow any money unless there has been produced to the Registrar evidence satisfying him that all those members who signed copies of the rules for sending to the Registrar under section [13](#DLM371384) of this Act—
+(1) A society incorporated after the commencement of this Act shall not commence any business or borrow any money unless there has been produced to the Registrar evidence satisfying him that all those members who signed a copy of the rules for sending to the Registrar under section [13](#DLM371384) of this Act—
 
 - (a) Have each been issued with shares in the society to the value of $1,000 or more on terms that conform to the requirements of Schedule [2](#DLM372514) to this Act; and
 - (b) Have together received shares issued under paragraph [(a)](#DLM371632) of this subsection to a total value of at least $200,000; and
@@ -825,7 +864,7 @@ and that the Registrar has issued to the society his certificate that the requis
 
 (2) If at the end of the period of 2 months beginning with the date on which the society became a body corporate the requisite evidence has not been produced to the Registrar under subsection [(1)](#DLM371632) of this section, the Registrar may if he thinks fit cancel the registration of the society, and the society shall cease to enjoy the privileges of a society under this Act.
 
-(3) Notice of the cancellation of registration of a society under subsection [(2)](#DLM371632) of this section shall be published by the Registrar in the *Gazette*, and in such other ways as appear to him to be expedient for informing the public, and shall also be sent by him to the appropriate District Registrar of Companies.
+(3) Notice of the cancellation of registration of a society under subsection [(2)](#DLM371632) of this section shall be published by the Registrar in the *Gazette*, and in such other ways as appear to him to be expedient for informing the public, and the Registrar must register the cancellation.
 
 (4) The provisions of Schedule [2](#DLM372514) to this Act shall have effect in respect of shares issued in conformity with subsection [(1)](#DLM371632) of this section, for the purpose of ensuring that the conditions attaching to the shares are observed until the end of the period of 5 years beginning with the date on which the Registrar issued his certificate to the society under that subsection.
 
@@ -835,7 +874,9 @@ Building Societies Act 1962, s 13 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Subsection (1) was substituted, as from 22 December 1980, by section [8(1)](../1980/92-building-societies-amendment-act-1980.md#DLM39710) Building Societies Amendment Act 1980 (1980 No 92).
+- Section 29(3): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -907,13 +948,14 @@ whichever is the less.
 
 (1) Two or more building societies may unite and become one society, with or without a dissolution or division of the funds of any one or more of those societies, if the terms of the union are approved by a special resolution of each of the societies.
 
-(2) Notice of every union of societies shall be sent to the Registrar.
+(2) Notice of every union of societies shall be sent to the Registrar for registration.
 
 (3) If any society fails to send notice to the Registrar under subsection [(2)](#DLM371645) of this section, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
 <details><summary>Amendment history</summary>
 
 - Sections 32, 33, and 34 were substituted, and section 34A and its preceding heading inserted, as from 1 September 1987, by section [11](../1987/175-building-societies-amendment-act-1987.md#DLM123675) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 32(2): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -925,7 +967,7 @@ whichever is the less.
 
 (2) A society may, by resolution of a general meeting of the society or of the board of directors of the society, undertake to fulfil all or part of the engagements of another society.
 
-(3) It shall be the duty of a society transferring all or part of its engagements under this section to send notice of the transfer to the Registrar.
+(3) It shall be the duty of a society transferring all or part of its engagements under this section to send notice of the transfer to the Registrar for registration.
 
 (4) A transfer of engagements between societies under this section shall not have effect unless notice of the transfer has been registered.
 
@@ -934,6 +976,7 @@ whichever is the less.
 <details><summary>Amendment history</summary>
 
 - Sections 32, 33, and 34 were substituted, and section 34A and its preceding heading inserted, as from 1 September 1987, by section [11](../1987/175-building-societies-amendment-act-1987.md#DLM123675) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 33(3): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -950,7 +993,7 @@ whichever is the less.
 
 (2) A statement under subsection [(1)](#DLM371649) of this section shall be sent to every member qualified to vote on the special resolution to approve the union, or to effect the transfer of engagements, as the case may be, together with the notice of meeting required to be sent to each such member.
 
-(3) Where notice of the union or transfer is sent to the Registrar under section [32](#DLM371645) or section [33](#DLM371647) of this Act the Registrar shall, if the Registrar is satisfied that the provisions of those sections and of this section have been complied with, register the notice and give notice thereof to the appropriate District Registrars of Companies.
+(3) If the Registrar receives a notice of a union or transfer under [section 32](#DLM371645) or [33](#DLM371647) and is satisfied that those sections and this section have been complied with, the Registrar must register the notice.
 
 (4) The registration by the Registrar of notice of the union or transfer shall operate, by virtue of this subsection and without further assurance, as an effectual transfer and assignment, as at the date of the registration, to the united society or, as the case may be, to the society to which the engagements are transferred, of the funds, property, and assets of the relevant society, or, as the case may be, of such part of those funds, property, and assets as are provided for by the resolution to approve the union or to effect the transfer, as the case may be.
 
@@ -963,6 +1006,7 @@ whichever is the less.
 <details><summary>Amendment history</summary>
 
 - Sections 32, 33, and 34 were substituted, and section 34A and its preceding heading inserted, as from 1 September 1987, by section [11](../1987/175-building-societies-amendment-act-1987.md#DLM123675) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 34(3): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -1668,15 +1712,22 @@ For the purposes of section [79](https://github.com/joshmcarthur/nz-legislation/
 
 #### 73 Change of registered office
 
-(1) Where a society changes the situation of its registered office notice of the change shall be given to the Registrar by the society within 14 days after the date of the change; and on receipt of the notice the Registrar shall issue to the society a certificate of registration of the office.
+(1) A society must send notice of a change to its registered office to the Registrar for registration within 14 days after the date of the change.
 
-(2) On issuing such a certificate the Registrar shall give notice of the change to the appropriate District Registrar of Companies.
+(2) *\[Repealed\]*
 
 (3) It shall not be necessary to alter the rules of a society by reason only that its registered office is changed.
 
 (4) If a society fails to give notice to the Registrar in accordance with subsection [(1)](#DLM372001) of this section, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
 Building Societies Act 1962, s 108 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 73(1): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 73(2): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
 
 ### Register of members
 
@@ -1928,13 +1979,23 @@ Building Societies Act 1962, s 73 (UK)
 
 #### 88 Notice of changes in holding of certain offices
 
-(1) Whenever a person becomes or ceases to be a director or the manager or secretary of a society, the society shall within one month thereafter give notice to the Registrar, in duplicate, stating the full name and address of that person, and particulars of the office that he has taken or relinquished.
+(1) If a person becomes, or ceases to be, a director or the manager or secretary of a society, the society must give notice of the change to the Registrar for registration within 1 month after the change.
 
-(2) The Registrar shall send one copy of the notice to the appropriate District Registrar of Companies.
+(1A) The notice must state the full name and address of the person and details of the office that he or she has taken or relinquished.
+
+(2) *\[Repealed\]*
 
 (3) If a society fails to comply with this section, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
 Building Societies Act 1962, s 75 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 88(1): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 88(1A): inserted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 88(2): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
 
 ### Office management
 
@@ -2159,9 +2220,9 @@ the financial year to which they relate; and
 - (a) be sent to the members of the society; or
 - (b) subject to the society's rules and to any conditions or requirements that may be prescribed, be published in major daily newspapers circulating generally in those parts of New Zealand where the members reside.
 
-(2) Except in the case of a society that is an issuer within the meaning of section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), 2 copies of the financial statements and reports referred to in subsection [(1)](#DLM372063), each having been certified both by a director and the manager or secretary of the society to be a true copy, must be sent at the same time to the Registrar, who must then send 1 copy to the appropriate District Registrar of Companies.
+(2) The society (unless it is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993) must send to the Registrar for registration at the same time a copy of those financial statements and reports, certified by a director and the manager or secretary of the society as being a true copy.
 
-(3) The directors of a society that is an issuer within the meaning of section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) must attach to the financial statements to be delivered to the Registrar of Companies under that Act any financial statements required by section [91(1)(d)](#DLM372037).
+(3) The directors of a society that is an issuer within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 must attach to the financial statements to be delivered to the Registrar of Companies under that Act any financial statements required by section [91(1)(d)](#DLM372037).
 
 (4) Every depositor in or member of a society, including a depositor or member who has made an election under section [97B](#DLM372068), is entitled, on demand and without charge, to be supplied a copy of the last financial statements required under section [91](#DLM372037) and reports of the society required to be laid before that society at the annual general meeting.
 
@@ -2178,6 +2239,7 @@ the financial year to which they relate; and
 <details><summary>Amendment history</summary>
 
 - Section 97A was inserted, as from 1 September 1987, by section [20](../1987/175-building-societies-amendment-act-1987.md#DLM123684) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 97A(2): substituted, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Subsection (2) was amended, as from 1 July 1994, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106) by substituting the words “Except in the case of a society that is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, 2” for the word “Two”.
 - Subsection (2A) was inserted, as from 1 July 1994, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106).
 - Section 97A was substituted, as from 15 April 2004, by section [6](../2004/22-building-societies-amendment-act-2004.md#DLM244104) Building Societies Amendment Act 2004 (2004 No 22).
@@ -2365,17 +2427,25 @@ Building Societies Act 1962, s 87 (UK)
 
 #### 103 Duty to make annual return
 
-(1) Every society shall, in the first 3 months of each financial year, make to the Registrar, in duplicate, a return relating to its affairs for the previous financial year:
+(1) Every society shall, in the first 3 months of each financial year, send to the Registrar for registration a return relating to its affairs for the previous financial year:
 
 Provided that a society need not make a return under this subsection in the financial year in which it is incorporated.
 
-(2) The annual return shall contain such information and be in such form as may be prescribed, and each copy sent to the Registrar shall be signed by 2 of the directors and by the manager or secretary of the society.
+(2) The annual return shall contain such information and be in such form as may be prescribed, and must be signed by 2 of the directors and by the manager or secretary of the society.
 
-(3) The Registrar shall send one such copy to the appropriate District Registrar of Companies.
+(3) *\[Repealed\]*
 
 (4) If a society fails to comply with any of the provisions of this section or of any regulations made for the purposes thereof, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
 1908 No 18 ss 44, 45; Building Societies Act 1962, s 88(1)-(3), (5), (6) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 103(1): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 103(2): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 103(3): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
 
 <a id="DLM372083"></a>
 
@@ -2675,13 +2745,14 @@ Subject to section [113](#DLM372304) of this Act, every determination of a dispu
 - (a) Thirty days after the date the application is determined by the Court; or
 - (b) If there is an appeal against that determination, 30 days after the date that appeal is finally determined.
 
-(4) The Registrar, on being satisfied that the requirements of section [113A](#DLM372309) of this Act have been complied with, shall retain and register the documents delivered in accordance with subsection [(2)](#DLM372315) or subsection [(3)](#DLM372315) of this section, as the case may be, and shall certify the registration under his or her hand or seal, which shall be conclusive evidence that the requirements of this section and section [113A](#DLM372309) of this Act have been complied with.
+(4) The Registrar, on being satisfied that the requirements of section [113A](#DLM372309) of this Act have been complied with, shall retain and register the documents delivered in accordance with subsection [(2)](#DLM372315) or subsection [(3)](#DLM372315) of this section, as the case may be, and shall certify the registration, which shall be conclusive evidence that the requirements of this section and section [113A](#DLM372309) of this Act have been complied with.
 
 (5) If a society makes default in delivering to the Registrar any document required by this section to be delivered to the Registrar, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
 <details><summary>Amendment history</summary>
 
 - Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section [26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113C(4): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -3065,9 +3136,9 @@ A society may be dissolved in the manner prescribed by its rules.
 
 (2) The provisions of this Act shall continue to apply in relation to the society as if the liquidators or other persons conducting its dissolution, or, as the case may be, the trustees appointed under the instrument of dissolution, were the board of directors of the society.
 
-(3) Such liquidators, trustees, or other persons as aforesaid shall, within 28 days from the termination of the dissolution, send to the Registrar, in duplicate, an account and balance sheet signed and certified by them as correct, and showing the assets and liabilities of the society at the commencement of the dissolution and the way in which those assets and liabilities have been applied and discharged; and if they fail to do so each of them shall be guilty of an offence and shall be liable to a fine not exceeding $10 for every day during which the default has continued.
+(3) Such liquidators, trustees, or other persons as aforesaid shall, within 28 days from the termination of the dissolution, send to the Registrar for registration an account and balance sheet signed and certified by them as correct, and showing the assets and liabilities of the society at the commencement of the dissolution and the way in which those assets and liabilities have been applied and discharged; and if they fail to do so each of them shall be guilty of an offence and shall be liable to a fine not exceeding $10 for every day during which the default has continued.
 
-(4) The Registrar shall send one copy of the account and balance sheet to the appropriate District Registrar of Companies.
+(4) *\[Repealed\]*
 
 (5) Except with the consent of the Registrar—
 
@@ -3079,6 +3150,13 @@ shall be of any effect if the purpose of the proposed dissolution is to effect o
 (6) Any provision in a resolution or document that members of a society proposed to be dissolved shall accept investments in another society, whether in shares, deposits, or any other form, in or towards satisfaction of their rights in the dissolution shall be conclusive evidence of such a purpose as is mentioned in subsection [(5)](#DLM372360) of this section.
 
 Building Societies Act 1962, s 102 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 116(3): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 116(4): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
 
 <a id="DLM372361"></a>
 
@@ -3145,9 +3223,9 @@ Building Societies Act 1962, s 104 (UK)
 
 #### 120 Notice of dissolution or liquidation
 
-(1) Notice of the commencement and of the termination of the dissolution or liquidation of a society shall be sent, in duplicate, to the Registrar, and one copy shall be registered.
+(1) Notice of the commencement and of the termination of the dissolution or liquidation of a society shall be sent to the Registrar for registration.
 
-(2) The Registrar shall send the remaining copy to the appropriate District Registrar of Companies.
+(2) *\[Repealed\]*
 
 (3) If a society fails to send any such notice, the society, and every officer of the society who is in default, commits an offence against this Act.
 
@@ -3156,6 +3234,8 @@ Building Societies Act 1962, s 104 (UK)
 <details><summary>Amendment history</summary>
 
 - Sections 118, 119, and 120 were substituted, as from 1 July 1994, by section [8](../1993/111-building-societies-amendment-act-1993.md#DLM327422) Building Societies Amendment Act 1993 (1993 No 111). *See* section [9](../1993/111-building-societies-amendment-act-1993.md#DLM327423) of that Act for the transitional provisions applying to the winding up of societies.
+- Section 120(1): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 120(2): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -3166,6 +3246,160 @@ Building Societies Act 1962, s 104 (UK)
 In relation to a terminating society, the provisions of this Part of this Act shall have effect without prejudice to the termination of the society on the happening of any event on which the society is to terminate.
 
 1908 No 18 s 33(1)(a); Building Societies Act 1962, s 106 (UK)
+
+<a id="DLM1001203"></a>
+
+## Part 8A Register of building societies
+
+<details><summary>Amendment history</summary>
+
+- Part 8A: inserted, on 20 September 2007, by [section 6](../2007/43-building-societies-amendment-act-2007.md#DLM968055) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
+
+<a id="DLM1001204"></a>
+
+#### 121A Register of building societies
+
+(1) The Registrar must ensure that a register of building societies is kept in New Zealand.
+
+(2) The register may be—
+
+- (a) an electronic register; or
+- (b) kept in any other manner that the Registrar thinks fit.
+
+(3) The Registrar must take all reasonable steps to ensure that the information contained in the register is available to members of the public at all reasonable times.
+
+<details><summary>Amendment history</summary>
+
+- Section 121A: inserted, on 20 September 2007, by [section 6](../2007/43-building-societies-amendment-act-2007.md#DLM968055) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
+
+<a id="DLM1001205"></a>
+
+#### 121B Registration of documents
+
+(1) On receipt of a document for registration under this Act, the Registrar must (unless [section 121C](#DLM1001207) applies or he or she is not satisfied that any registration condition is met)—
+
+- (a) register the document in the register; and
+- (b) give written advice of the registration to the person from whom the document was received (except in the case of an annual turn or the financial statements and reports referred to in [section 97A(1)](#DLM372063)).
+
+(2) Neither registration nor refusal of registration of a document by the Registrar affects, or creates a presumption as to, the validity or invalidity of the document or the correctness or otherwise of the information contained in it.
+
+(3) In this section, a **registration condition** for a document is a matter of which the Registrar must be satisfied under this Act before registering that document.
+
+<details><summary>Amendment history</summary>
+
+- Section 121B: inserted, on 20 September 2007, by [section 6](../2007/43-building-societies-amendment-act-2007.md#DLM968055) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
+
+<a id="DLM1001207"></a>
+
+#### 121C Registrar may require document to be registrable or otherwise comply before registration
+
+(1) The Registrar may refuse to register a document received by the Registrar for registration under this Act if that document—
+
+- (a) is not in the prescribed form, if any; or
+- (b) does not comply with this Act or regulations made under this Act; or
+- (c) is not printed or typewritten; or
+- (d) if the register is an electronic register, is not in a form that enables particulars to be entered directly by electronic or other means in the register; or
+- (e) has not been properly completed; or
+- (f) contains material that is not clearly legible.
+
+(2) If the Registrar refuses to register a document in reliance on this section, the Registrar must request either—
+
+- (a) that the document be appropriately amended or completed and submitted for registration again; or
+- (b) that a fresh document be submitted in its place.
+
+<details><summary>Amendment history</summary>
+
+- Section 121C: inserted, on 20 September 2007, by [section 6](../2007/43-building-societies-amendment-act-2007.md#DLM968055) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
+
+<a id="DLM1001208"></a>
+
+#### 121D When documents are registered
+
+A document is **registered** when—
+
+- (a) the document itself is constituted as part of the register; or
+- (b) particulars of the document are entered in an electronic register.
+
+<details><summary>Amendment history</summary>
+
+- Section 121D: inserted, on 20 September 2007, by [section 6](../2007/43-building-societies-amendment-act-2007.md#DLM968055) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
+
+<a id="DLM1001210"></a>
+
+#### 121E Alterations to register
+
+The Registrar may make an amendment to the register if satisfied that it is necessary—
+
+- (a) to reflect any changes in the information that is contained in the register; or
+- (b) to correct an obvious error in or omission from the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 121E: inserted, on 20 September 2007, by [section 6](../2007/43-building-societies-amendment-act-2007.md#DLM968055) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
+
+<a id="DLM1001211"></a>
+
+#### 121F Inspection of register
+
+A person may, on payment of the prescribed fee (if any), inspect—
+
+- (a) any registered document; or
+- (b) particulars of a registered document entered into an electronic register.
+
+<details><summary>Amendment history</summary>
+
+- Section 121F: inserted, on 20 September 2007, by [section 6](../2007/43-building-societies-amendment-act-2007.md#DLM968055) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
+
+<a id="DLM1001212"></a>
+
+#### 121G Obtaining certified copy or extract from register
+
+(1) A person may, on payment of the prescribed fee (if any), require the Registrar to give or certify—
+
+- (a) a certificate of incorporation of a building society; or
+- (b) a copy of or extract from a registered document; or
+- (c) any particulars of a registered document entered into an electronic register.
+
+(2) A process to compel the production of—
+
+- (a) a registered document; or
+- (b) evidence of the entry of particulars of a registered document in an electronic register—
+
+must not issue from the Court without the leave of the Court and, if it does, it must have a statement attached to it that it is issued with the leave of the Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 121G: inserted, on 20 September 2007, by [section 6](../2007/43-building-societies-amendment-act-2007.md#DLM968055) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
+
+<a id="DLM1001213"></a>
+
+#### 121H Certified copy or extract is evidence
+
+(1) A copy of or extract from a registered document that purports to be certified by the Registrar as a true copy or extract is admissible in evidence in legal proceedings to the same extent as the original document.
+
+(2) A certificate purporting to be signed by the Registrar as to the particulars of a registered document in an electronic register or any other matters in the register is conclusive evidence, in the absence of proof to the contrary, of the entry of those particulars or those other matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 121H: inserted, on 20 September 2007, by [section 6](../2007/43-building-societies-amendment-act-2007.md#DLM968055) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
 
 <a id="DLM372371"></a>
 
@@ -3201,7 +3435,7 @@ In relation to a terminating society, the provisions of this Part of this Act sh
 (4) A person who has made an inspection under subsection [(1)](#DLM372374) of this section shall give, divulge, or communicate any records or information that that person has acquired in the course of the inspection to such of the following persons as may require such records or information, namely:
 
 - (a) The Registrar:
-- (b) The Deputy Registrar.
+- (b) a Deputy Registrar.
 
 (5) A person who has made an inspection under subsection [(1)](#DLM372374) of this section shall, upon being directed to do so by a person for the time being holding the office of Registrar or Deputy Registrar, give, divulge, or communicate any records or information that that person has acquired in the course of the inspection to such of the following persons as that Registrar or Deputy Registrar specifies, namely:
 
@@ -3223,6 +3457,7 @@ In relation to a terminating society, the provisions of this Part of this Act sh
 
 - Sections 122A to 122D were inserted, as from 1 September 1987, by section [29](../1987/175-building-societies-amendment-act-1987.md#DLM123693) Building Societies Amendment Act 1987 (1987 No 175).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Tax Administration Act 1994” for the words “Inland Revenue Department Act 1974”.
+- Section 122A(4)(b): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Subsection (5)(b) was substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Subsection (6) was substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
@@ -3336,11 +3571,17 @@ Building Societies Act 1962, s 110 (UK)
 
 (5) The Registrar shall consider any representations with respect to the proposed cancellation or suspension that may be made to him by the society within the said period of 2 months or such further period as he may allow, and, if the society so requests, shall afford to it an opportunity of being heard by him within such period or further period as aforesaid.
 
-(6) The Registrar shall give public notice of any cancellation or suspension, or any extension of a suspension, under this section, and shall also notify the appropriate District Registrar of Companies.
+(6) The Registrar shall give public notice of any cancellation or suspension, or any extension of a suspension, under this section and must register the cancellation, suspension, or extension of a suspension.
 
 (7) Where under this section the registration of a society is cancelled, or is suspended for a period exceeding 6 months, the society may appeal to the High Court or a Judge thereof; and on any such appeal the Court or Judge, if it or he thinks fit just to do so, may set aside the cancellation or suspension.
 
 Building Societies Act 1962, s 113 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 124(6): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
 
 <a id="DLM372388"></a>
 
@@ -3401,15 +3642,23 @@ Building Societies Act 1962, s 115 (U K)
 
 <a id="DLM372396"></a>
 
-#### 129 Evidence of documents
+#### 129 Evidence of rules
 
-(1) Any document purporting to have been signed by the Registrar and to be a certificate of incorporation or registration or other document relating to a society shall be received in evidence in any Court and by any person acting judicially and shall, in the absence of any evidence to the contrary, be deemed to have been signed by the Registrar.
+(1) *\[Repealed\]*
 
-(2) A copy of or extract from any document kept at the office of any District Registrar of Companies pursuant to this Act, certified to be a true copy under the hand and seal of that District Registrar or an Assistant Registrar (whose official position and signature it shall not be necessary to prove), shall in all legal proceedings be admissible in evidence as of equal validity with the original document.
+(2) *\[Repealed\]*
 
 (3) Any printed document purporting to be a copy of the rules of a society, and certified by the secretary or other officer of the society to be a true copy of its rules as registered, shall be received in evidence and shall, in the absence of any evidence to the contrary, be deemed to be a true copy of the rules.
 
 1908 No 18 s 22; Building Societies Act 1962, s 121 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 129 heading: amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 129(1): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 129(2): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+
+</details>
 
 <a id="DLM372397"></a>
 
@@ -3499,26 +3748,34 @@ Every society or person who commits an offence against this Act, or against any 
 
 #### 137 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Prescribing the forms of, and the particulars to be included in, applications, notices, certificates, returns, reports, or other documents made or issued under or for the purposes of this Act:
+- (a) Prescribing the forms of, and the particulars to be included in, applications, notices, certificates, returns, reports, or other documents made or issued under or for the purposes of this Act (and those regulations may require the inclusion in, or attachment to, forms of specified information or documents and forms to be signed by specified persons), and prescribing requirements, not inconsistent with this Act, with which those documents must comply:
 - (aa) Prescribing the financial statements to be prepared by a society, and prescribing the forms of, and the information and particulars to be included in, such financial statements:
 - (ab) Prescribing the manner in which any financial statements required under section [92](#DLM372042) of this Act are to be published or distributed:
 - (ac) Prescribing requirements for the auditing of any financial statements required under section [92](#DLM372042) of this Act, and conferring on the auditors such powers, including the power of inspection of documents and records, as may be necessary or desirable for the purposes of auditing those statements:
 - (b) Prescribing the procedure to be followed in respect of applications to and proceedings before the Registrar:
-- (c) Prescribing fees to be paid to the Registrar in respect of the registration of rules, alterations in rules, and other documents and matters under this Act, the issue of certificates and other documents, and the exercise by the Registrar of any of his functions under this Act:
+- (c) Prescribing fees to be paid to the Registrar in respect of the registration of rules, alterations in rules, and other documents and matters under this Act, the issue of certificates and other documents, search or inspection of the register, and the exercise by the Registrar of any of his functions under this Act:
 - (ca) Regulating bonus ballots and bonus balloting shares:
 - (d) Prescribing the procedure for the institution, hearing, and determination of appeals under this Act:
 - (e) Providing for the keeping of records by the Registrar for the purposes of this Act:
 - (f) Providing the procedure for the giving or service of notices and documents under this Act:
 - (g) Providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof.
 
+(2) The Registrar may refuse to perform a function or exercise a power until the prescribed fee is paid.
+
+(3) Any fee payable to the Registrar is recoverable by the Registrar in any court of competent jurisdiction as a debt due to the Crown.
+
 1908 No 18 s 51; Building Societies Act 1962, s 123 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 137(1)(a): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Paragraphs (aa), (ab), and (ac) were inserted by section [32](../1987/175-building-societies-amendment-act-1987.md#DLM123696) Building Societies Amendment Act 1987 (1987 No 175).
 - Paragraph (ca) was inserted by section [19](../1980/92-building-societies-amendment-act-1980.md#DLM39721) Building Societies Amendment Act 1980. *See* [Building Societies Regulations 1989](../../../secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md#DLM128302) (SR 1989/33).
+- Section 137(1)(c): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 137(2): added, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 137(3): added, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
 
@@ -3546,7 +3803,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (5) Every reference in any enactment or document to the Registrar of Building Societies under the Building Societies Act 1908, or to any District Registrar or Assistant Registrar of Building Societies under that Act shall hereafter, unless the context otherwise requires, be read as a reference to the Registrar of Building Societies under this Act.
 
-(6) Every reference in any enactment or document to the Deputy Registrar of Building Societies under the Building Societies Act 1908 shall hereafter, unless the context otherwise requires, be read as a reference to the Deputy Registrar of Building Societies under this Act.
+(6) Every reference in any enactment or document to the Deputy Registrar of Building Societies under the Building Societies Act 1908 shall hereafter, unless the context otherwise requires, be read as a reference to a Deputy Registrar of Building Societies under this Act.
 
 (7) For the purposes and without limiting the operation of the Acts Interpretation Act 1924, a resolution passed before the commencement of this Act in accordance with any of the provisions of the Building Societies Act 1908 shall be treated as a resolution that could have been passed under the corresponding provisions of this Act if it would have fallen to be so treated if passed after the commencement of this Act as a special resolution.
 
@@ -3558,6 +3815,7 @@ Building Societies Act 1962, s 132(2) (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 139(6): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Subsections (8) and (9) were repealed, as from 1 September 1987, by section [33](../1987/175-building-societies-amendment-act-1987.md#DLM123697) Building Societies Amendment Act 1987 (1987 No 175).
 
 </details>
@@ -3715,3 +3973,35 @@ Section [139(1)](#DLM372510)
 </details>
 
 *\[Repealed\]*
+
+**Building Societies Amendment Act 2007**
+
+2007-09-19
+
+see section 2
+
+#### 1 Title
+
+This Act is the Building Societies Amendment Act 2007.
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 9 Transitional provision for register
+
+All documents registered under the principal Act and sent to the appropriate District Registrar of Companies before the amendments in this Act come into force form part of the register under [section 121A](#DLM1001204) of the principal Act as inserted by this Act.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Building Societies Act 1965. It incorporates all the amendments to the Building Societies Act 1965 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Building Societies Amendment Act 2007](../2007/43-building-societies-amendment-act-2007.md#DLM968045) (2007 No 43)
