@@ -9,11 +9,17 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 28 September 1993
 
-This Act is administered in the Ministry of Commerce
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Commerce.
 
 An Act to reform the law relating to companies, and, in particular,—
 
@@ -8339,12 +8345,13 @@ The removal of a company from the New Zealand register does not affect the liabi
 
 #### 327 Liquidation of company removed from New Zealand register
 
-(1) Notwithstanding the fact that a company has been removed from the New Zealand register, the Court may appoint a liquidator under section [241](#DLM321678) of this Act as if the company continued in existence.
+<details><summary>Amendment history</summary>
 
-(2) If a liquidator is appointed under subsection [(1)](#DLM322854) of this section,—
+- Section 327: repealed, on 20 September 2007, by [section 4](../2007/48-companies-amendment-act-2007.md#DLM968147) of the Companies Amendment Act 2007 (2007 No 48).
 
-- (a) Part [16](#DLM321666) of this Act applies to the liquidation with such modifications as may be necessary:
-- (b) The provisions of section [331](#DLM322859) of this Act shall apply, with such modifications as may be necessary, to property of the company that is vested in the Crown under section [324](#DLM322850) of this Act as if the company had been restored to the New Zealand register.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM322855"></a>
 
@@ -10860,3 +10867,17 @@ Nothing in this Act excludes the right of a creditor of an overseas company in r
 
 - (a) To bring proceedings outside New Zealand against the overseas company in relation to a debt not claimed in the liquidation or the balance of a debt remaining unpaid after the completion of a liquidation; or
 - (b) To bring an action in New Zealand in relation to the balance of a debt remaining unpaid after the completion of a liquidation.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Companies Amendment Act 2007](../2007/48-companies-amendment-act-2007.md#DLM968140)(2007 No 48)
