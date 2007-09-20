@@ -9,9 +9,15 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 14 October 1999
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Economic Development
 
@@ -2845,15 +2851,21 @@ Personal Property Security Act 1993 s 42(1) (New Brunswick)
 
 The register contains the following data:
 
-- (a) The name and address of the debtor and, if the debtor is an individual, the debtor's date of birth, or, if the debtor is an organisation, the name of the organisation and the name and address of the person acting on its behalf:
+- (a) if the debtor is an individual, the debtor's name, address, and date of birth or, if the debtor is an organisation,—
+  - (i) the name and address of the organisation; and
+  - (ii) the name or job title, and contact details, of the person acting on its behalf:
 - (b) If the debtor is an organisation that is incorporated, the unique number assigned to it on its incorporation:
-- (c) The name and address of the secured party or, if the secured party is an organisation, the name of the organisation and the name and address of the person acting on its behalf:
+- (c) if the secured party is an individual, the secured party's name and address or, if the secured party is an organisation,—
+  - (i) the name and address of the organisation; and
+  - (ii) the name or job title, and contact details, of the person acting on its behalf:
 - (d) A description of the collateral, including its serial number if required by this Act or by the regulations:
 - (e) The date of prior registration, if prior registration law (as defined in section [193](#DLM47642)) applies in respect of the security interest:
 - (f) Any other data specified in the regulations.
 
 <details><summary>Amendment history</summary>
 
+- Section 140(a): substituted, on 20 September 2007, by [section 4(1)](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968455) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
+- Section 140(c): substituted, on 20 September 2007, by [section 4(2)](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968455) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
 - Paragraph (d) was amended, as from 15 April 2004, by section [19](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244566) Personal Property Securities Amendment Act 2004 (2004 No 30) by omitting the words “or authorised”.
 
 </details>
@@ -2874,10 +2886,14 @@ Personal Property Security Act 1993 s 43(1) (New Brunswick)
 
 (1) The following data must be contained in the financing statement in order to register it:
 
-- (a) The name and address of the debtor or, if the debtor is an organisation, the name of the organisation and the name and address of the person acting on its behalf:
-- (b) The debtor's date of birth (if the debtor is an individual):
+- (a) if the debtor is an individual, the debtor's name, address, and date of birth or, if the debtor is an organisation,—
+  - (i) the name and address of the organisation; and
+  - (ii) the name or job title, and contact details, of the person acting on its behalf:
+- (b) *\[Repealed\]*
 - (c) If the debtor is an organisation that is incorporated, the unique number assigned to it on its incorporation:
-- (d) The name and address of the secured party or, if the secured party is an organisation, the name of the organisation and the name and address of the person acting on its behalf:
+- (d) if the secured party is an individual, the secured party's name and address or, if the secured party is an organisation,—
+  - (i) the name and address of the organisation; and
+  - (ii) the name or job title, and contact details, of the person acting on its behalf:
 - (e) A description of the collateral, including its serial number if required by this Act or by the regulations:
 - (f) The date of prior registration, if prior registration law (as defined in section [193](#DLM47642)) applies in respect of the security interest:
 - (g) Any other data required by this Act or the regulations to be contained in the financing statement.
@@ -2886,6 +2902,9 @@ Personal Property Security Act 1993 s 43(1) (New Brunswick)
 
 <details><summary>Amendment history</summary>
 
+- Section 142(1)(a): substituted, on 20 September 2007, by [section 5(1)](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968456) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
+- Section 142(1)(b): repealed, on 20 September 2007, by [section 5(1)](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968456) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
+- Section 142(1)(d): substituted, on 20 September 2007, by [section 5(2)](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968456) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
 - Subsection (1)(e) was amended, as from 15 April 2004, by section [20(1)](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244567) Personal Property Securities Amendment Act 2004 (2004 No 30) by omitting the words “or authorised”.
 - Subsection (2) was inserted, as from 15 April 2004, by section [20(2)](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244567) Personal Property Securities Amendment Act 2004 (2004 No 30).
 
@@ -3262,7 +3281,7 @@ A person may search the register, and obtain a printed search result, in accorda
 The register may be searched only by reference to the following criteria:
 
 - (a) The name of the debtor:
-- (b) The name and address of the debtor (including, if the debtor is an organisation, the name of the organisation and the name and address of the person acting on its behalf):
+- (b) the name and address of the debtor or, if the debtor is an organisation, the name and address of the organisation and the name or job title, and contact details, of the person acting on its behalf:
 - (c) The name and date of birth of the debtor:
 - (d) If the debtor is a company, the unique number assigned to the company by the Registrar of Companies on the registration of the company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (e) If collateral is required by this Act or by the regulations to be described by serial number in a financing statement, the serial number of the collateral:
@@ -3271,6 +3290,7 @@ The register may be searched only by reference to the following criteria:
 
 <details><summary>Amendment history</summary>
 
+- Section 172(b): substituted, on 20 September 2007, by [section 6](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968457) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
 - Paragraph (e) was amended, as from 15 April 2004, by section [24](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244575) Personal Property Securities Amendment Act 2004 (2004 No 30) by omitting the words “or authorised”.
 
 </details>
@@ -3297,13 +3317,16 @@ A search of the register may be carried out only by the following persons for th
 - (i) The holder of a lien or charge, or a creditor, for a purpose that relates to the enforcement of the lien, charge, or creditor's rights, as the case may be:
 - (j) A bailiff of the High Court of New Zealand or of any other court for a purpose that relates to the enforcement of a court order or warrant:
 - (k) Any news medium for the purpose of verifying or establishing, in relation to a particular record, a fact that relates to its news activities:
-- (l) A person for the purpose of advising another person in connection with any of the purposes referred to in paragraphs [(a) to (k)](#DLM47611).
+- (ka) the Registrar for a purpose that relates to any of the functions, duties, and powers exercisable by the Registrar in relation to this Act:
+- (l) A person for the purpose of advising another person in connection with any of the purposes referred to in paragraphs [(a) to (ka)](#DLM47611).
 
 <details><summary>Amendment history</summary>
 
 - Paragraph (c)(iia) was inserted, as from 15 April 2004, by section [25(1)](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244576) Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Paragraph (c)(iv) was inserted, as from 15 April 2004, by section [25(2)](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244576) Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Paragraph (j) was amended, as from 15 December 2005, by section [4](../2005/110-personal-property-securities-amendment-act-2005.md#DLM362258) Personal Property Securities Amendment Act 2005 (2005 No 110) by substituting the words “bailiff of the High Court of New Zealand or of any other court” for the words “court bailiff”.
+- Section 173(ka): inserted, on 20 September 2007, by [section 7(1)](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968458) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
+- Section 173(l): amended, on 20 September 2007, by [section 7(2)](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968458) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
 
 </details>
 
@@ -4224,3 +4247,17 @@ Section [192(2)](#DLM47640)
 - “Motor Vehicle Securities (Fees) Regulations 1990”: this item was substituted by the item “Motor Vehicle Securities (Fees) Regulations 1999”, as from 1 May 2002, by section [14(2)](../2001/23-personal-property-securities-amendment-act-2001.md#DLM90784) Personal Property Securities Amendment Act 2001 (2001 No 23). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/63-personal-property-securities-amendment-act-commencement-order-2002.md#DLM115737) [Personal Property Securities Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/63-personal-property-securities-amendment-act-commencement-order-2002.md#DLM115732) (SR 2002/63).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Personal Properties Securities Act 1999. It incorporates all the amendments to the Personal Properties Securities Act 1999 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Personal Property Securities Amendment Act 2007](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968448) (2007 No 72)
