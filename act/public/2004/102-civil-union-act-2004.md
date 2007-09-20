@@ -9,9 +9,15 @@ assent: "2004-12-13"
 
 # Civil Union Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/102-civil-union-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/102-civil-union-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/102-civil-union-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/102/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/102-civil-union-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/102-civil-union-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/102-civil-union-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/102/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 13 December 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -365,7 +371,7 @@ The purpose of section [18](#DLM323429) is to allow couples who are married or i
 
 <a id="DLM323440"></a>
 
-#### 25 Registrar may issue certificate of no impediment
+#### 25 Registrar-General may issue certificate of no impediment
 
 (1) A person who wishes to enter into a civil union outside New Zealand in accordance with the law of another country or jurisdiction may apply to the Registrar-General, in a form that complies with any relevant regulations, for a certificate of no impediment.
 
@@ -376,6 +382,12 @@ The purpose of section [18](#DLM323429) is to allow couples who are married or i
 (4) The Registrar-General may issue a certificate of no impediment to the applicant if he or she is satisfied that no lawful impediment to the civil union has been shown to exist.
 
 [1955 No 92](../1955/92-marriage-act-1955.md#DLM292027) s [41](../1955/92-marriage-act-1955.md#DLM292372)
+
+<details><summary>Amendment history</summary>
+
+- Section 25 heading: amended, on 20 September 2007, by [section 4](../2007/47-civil-union-amendment-act-2007.md#DLM968137) of the Civil Union Amendment Act 2007 (2007 No 47).
+
+</details>
 
 <a id="DLM323441"></a>
 
@@ -1441,16 +1453,16 @@ Insert, in rule [38](../../../secondary-legislation/pco-drafted/2002/261-family-
 
 </details>
 
-**Legislative history**
+**Notes**
 
-21 June 2004 Introduction (Bill 149-1)
+### 1 General
 
-24 June 2004 First reading and referral to Justice and Electoral Committee
+This is an eprint of the Civil Union Act 2004. It incorporates all the amendments to the Civil Union Act 2004 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-29 November 2004 Reported from Justice and Electoral Committee (Bill 149-2)
+### 2 About this eprint
 
-2 December 2004 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-7 December 2004 Committee of the whole House
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-9 December 2004 Third reading
+[Civil Union Amendment Act 2007](../2007/47-civil-union-amendment-act-2007.md#DLM968130)(2007 No 47)
