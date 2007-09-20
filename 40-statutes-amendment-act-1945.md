@@ -9,9 +9,15 @@ assent: "1945-12-07"
 
 # Statutes Amendment Act 1945
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/40-statutes-amendment-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/40-statutes-amendment-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/40-statutes-amendment-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/40/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/40-statutes-amendment-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/40-statutes-amendment-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/40-statutes-amendment-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/40/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 7 December 1945
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to amend certain enactments of the Parliament of New Zealand
 
@@ -111,28 +117,23 @@ This Act may be cited as the Statutes Amendment Act 1945.
 
 ## Part Cook Islands
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 20 September 2007, by [section 6](../2007/49-cook-islands-amendment-act-2007.md#DLM968161) of the Cook Islands Amendment Act 2007 (2007 No 49).
+
+</details>
+
 <a id="DLM239119"></a>
 
 #### 13 Leases for public purposes or church purposes
 
-(1) This section shall be read together with and deemed part of the [Cook Islands Act 1915](../1915/40-cook-islands-act-1915.md#DLM181593) (in this section referred to as the principal Act).
-
-(2) In this section the expression **church purposes** means the provision for the benefit of the adherents of some Christian denomination of a site for a place of worship, or for a pastor's house, or for a school conducted by the denomination, or for houses for pupils or teachers of such a school.
-
-(3) Notwithstanding anything contained in section 469 of the principal Act it shall be lawful for a Native or descendant of a Native, subject to the provisions of this section and to the other provisions contained in Part [16](../1915/40-cook-islands-act-1915.md#DLM184795) of the principal Act, to alienate Native freehold land by way of lease for public purposes or for church purposes for any term not exceeding 60 years, with a perpetual right of renewal:
-
-Provided that no period of renewal shall exceed 60 years.
-
-(4) Every such lease as aforesaid and every renewal thereof shall be expressed to be for public purposes or for church purposes within the meaning of this section.
-
-(5) If at any time the land affected by any lease authorised by this section, or any renewal thereof, shall cease to be used exclusively for public purposes or for church purposes, as the case may be, any Native or descendant of a Native entitled to any interest in the land may make application to the Land Court for an order terminating the lease then in force, and if the Court is satisfied that the land is no longer used exclusively for public purposes or for church purposes, as the case may be, it may make an order terminating the lease then in force, and thereupon the interest of the lessee in the land and under the lease shall cease and determine, but without prejudice to any liability of the lessee in respect of the breach or non-observance before the date of the order of any covenant, condition, or stipulation contained or implied in the lease.
-
 <details><summary>Amendment history</summary>
 
-- Subsection (3) and (5) were amended, as from 1 December 1950, by section [11(3)](../1950/92-cook-islands-amendment-act-1950.md#DLM263645) Cook Islands Amendment Act 1950 (1950 No 92) by inserting the words “or descendant of a Native”.
-- In subsection (5) the words “the Land Court” were substituted, as from 4 August 1965, for the words “the Native Land Court” pursuant to section [57(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/70-cook-islands-amendment-act-1964.md) Cook Islands Amendment Act 1964 (1964 No 70). *See* regulation [2](../../../secondary-legislation/pco-drafted/1965/128-cook-islands-constitution-act-commencement-order-1965.md#DLM21945) [Cook Islands Constitution Act Commencement Order 1965](../../../secondary-legislation/pco-drafted/1965/128-cook-islands-constitution-act-commencement-order-1965.md#DLM21937) (SR 1965/128).
+- Section 13: repealed, on 20 September 2007, by [section 6](../2007/49-cook-islands-amendment-act-2007.md#DLM968161) of the Cook Islands Amendment Act 2007 (2007 No 49).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM239123"></a>
 
@@ -673,3 +674,17 @@ Provided that this section shall not apply unless the number of owners who have 
 #### 93
 
 *\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Statutes Amendment Act 1945. It incorporates all the amendments to the Statutes Amendment Act 1945 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Cook Islands Amendment Act 2007 (2007 No 49): [section 6](../2007/49-cook-islands-amendment-act-2007.md#DLM968161)
