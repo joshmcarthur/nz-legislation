@@ -9,9 +9,15 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 20 March 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -2891,7 +2897,7 @@ A Standards Committee that receives a report from an investigator may, in its di
 (1) A Standards Committee may,—
 
 - (a) after both inquiring into a complaint and conducting a hearing with regard to that complaint; or
-- (b) after both inquiring into a matter under section [130(1)(c)](#DLM366167) and conducting a hearing with regard to that matter,—
+- (b) after both inquiring into a matter under section [130(c)](#DLM366167) and conducting a hearing with regard to that matter,—
 
 make 1 or more of the determinations described in subsection [(2)](#DLM366192).
 
@@ -2907,6 +2913,12 @@ make 1 or more of the determinations described in subsection [(2)](#DLM366192).
 (3) Nothing in this section limits the power of a Standards Committee to make, at any time, a decision under section [138](#DLM366176) with regard to a complaint.
 
 (4) Subject to the right of review conferred by section [193](#DLM366740) and to section [156(4)](#DLM366196), every determination made under subsection [(1)](#DLM366192) and every order made under section [156](#DLM366196) or section [157](#DLM366198) is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 152(1)(b): amended, on 20 September 2007, by [section 4](../2007/67-lawyers-and-conveyancers-amendment-act-2007.md#DLM968388) of the Lawyers and Conveyancers Amendment Act 2007 (2007 No 67).
+
+</details>
 
 <a id="DLM366193"></a>
 
@@ -8079,16 +8091,16 @@ So much of Part [1](../2004/113-public-finance-amendment-act-2004.md#DLM328872) 
 
 Part [6](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411379).
 
-**Legislative history**
+**Notes**
 
-24 June 2003 Introduction (Bill 59-1)
+### 1 General
 
-29 July 2003 First reading and referral to Justice and Electoral Committee
+This is an eprint of the Lawyers and Conveyancers Act 2006. It incorporates all the amendments to the Lawyers and Conveyancers Act 2006 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-27 July 2004 Reported from Justice and Electoral Committee (Bill 59-2)
+### 2 About this eprint
 
-29 March 2005 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-30 March 2005, February 2006 Committee of the whole House (Bill 59-3)28 February 2006
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-14 March 2006 Third reading
+[Lawyers and Conveyancers Amendment Act 2007](../2007/67-lawyers-and-conveyancers-amendment-act-2007.md#DLM968381) (2007 No 67)
