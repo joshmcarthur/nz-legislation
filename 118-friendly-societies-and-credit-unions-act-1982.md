@@ -9,9 +9,15 @@ assent: "1982-12-01"
 
 # Friendly Societies And Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2007
 
 **Assent:** 1 December 1982
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Treasury
 
@@ -300,7 +306,7 @@ The Registrar may from time to time prepare, cause to be circulated, or publish,
 
 (1) An application to register a society under this Part of this Act shall be signed by 7 adult members and the secretary of the society, and shall be sent to the Registrar.
 
-(2) Together with an application under subsection [(1)](#DLM59830) of this section, there shall be sent at least 2 copies of the rules of the society signed by those persons who signed that application and a list of the names, addresses, and designations of the committee of management, the secretary, treasurer, and other principal officers, the trustees, and those persons who are authorised to sue and be sued on behalf of the society.
+(2) Together with an application under subsection [(1)](#DLM59830) of this section, there shall be sent a copy of the rules of the society signed by those persons who signed that application and a list of the names, addresses, and designations of the committee of management, the secretary, treasurer, and other principal officers, the trustees, and those persons who are authorised to sue and be sued on behalf of the society.
 
 (3) The rules of the society so sent shall either—
 
@@ -320,6 +326,12 @@ the society shall, within a period of 4 weeks from the date of its being require
 
 1909 No 12 ss 12, 13
 
+<details><summary>Amendment history</summary>
+
+- Section 12(2): amended, on 20 September 2007, by [section 4](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968299) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+
+</details>
+
 <a id="DLM59831"></a>
 
 #### 13 Certain societies not disentitled to registration because of division of funds
@@ -337,7 +349,7 @@ A society which is neither a benevolent society nor a working men's club shall n
 - (a) A list of all the branches and notice of the place where the registered office of each branch, to which all communications and notices may be addressed, is to be situated:
 - (b) A list of the names, addresses, and designations of the committee of management of each branch, the secretary, treasurer, and other principal officers, and the trustees of each branch:
 - (c) If any branch is to have persons authorised to sue and be sued on its behalf (other than the persons authorised to sue and be sued on behalf of the society), a list of the names of all such persons, distinguishing the branches for which they are authorised to sue and be sued:
-- (d) Two copies of all branch rules.
+- (d) a copy of all branch rules.
 
 (2) The rules in respect of a branch shall either—
 
@@ -351,6 +363,12 @@ A society which is neither a benevolent society nor a working men's club shall n
 (5) No society shall be registered until every branch of the society in being when the society makes application for registration is capable of being registered at the same time, and when the Registrar issues to the society an acknowledgment of registration under section [17](#DLM59835) of this Act, he shall at the same time issue to each branch of that society a separate acknowledgment of registration.
 
 1909 No 12 ss 18, 20, 21
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1)(d): amended, on 20 September 2007, by [section 5](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968300) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+
+</details>
 
 <a id="DLM59833"></a>
 
@@ -366,13 +384,19 @@ A society which is neither a benevolent society nor a working men's club shall n
 
 #### 16 Revising Barrister may examine rules
 
-(1) On receiving the copies of the rules under section [12](#DLM59830) or section [19](#DLM59837) of this Act, the Registrar may, if he thinks fit, refer a copy to the Revising Barrister.
+(1) On receiving the copy of the rules under section [12](#DLM59830) or section [19](#DLM59837) of this Act, the Registrar may, if he thinks fit, refer a copy to the Revising Barrister.
 
 (2) If the Revising Barrister is of the opinion that the objects of the society and the rules comply with the requirements of this Act, he shall advise the Registrar accordingly.
 
 (3) If the Revising Barrister is of opinion that the objects of the society, or any of them, or any of the rules do not comply with the requirements of this Act, he shall notify his opinion in writing to the Registrar, specifying in what particulars the rules or other matters do not so comply; and the Registrar shall then return the rules to the secretary of the society, with a copy of the opinion of the Revising Barrister, and the society may submit amended rules to the Registrar, signed as required under section [12](#DLM59830) of this Act.
 
 1909 No 12 s 15
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1): amended, on 20 September 2007, by [section 6](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968301) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+
+</details>
 
 <a id="DLM59835"></a>
 
@@ -381,7 +405,7 @@ A society which is neither a benevolent society nor a working men's club shall n
 (1) On being satisfied that the society or branch has complied with the provisions of this Part of this Act as to registration, the Registrar shall—
 
 - (a) Issue to that society or branch an acknowledgment of registration which, in the case of a society, shall specify the designation of that society according to the classification set out in section [11(1)](#DLM59829) of this Act; and
-- (b) Publish, by notice in the *Gazette*, details of the registration of the society or branch.
+- (b) *\[Repealed\]*
 
 (2) An acknowledgment of registration under subsection [(1)](#DLM59835) of this section shall be conclusive evidence that the society or branch therein mentioned is duly registered under this Act, unless it is proved that the registration of the society or, in the case of a branch, the society of which it is a branch, has been suspended or cancelled.
 
@@ -390,9 +414,16 @@ A society which is neither a benevolent society nor a working men's club shall n
 - (a) Through inadvertence or otherwise, a society at its registration is wrongly designated according to the classification set out in section [11(1)](#DLM59829) of this Act; or
 - (b) A society is for the time being designated in a classification which, in the opinion of the Registrar, is incorrect for that society—
 
-the Registrar may, after considering any representations of the society made within 4 weeks from the date of its being requested by the Registrar to do so, amend the designation and publish, by notice in the *Gazette*, details of the amendment.
+the Registrar may, after considering any representations of the society made within 4 weeks from the date of its being requested by the Registrar to do so, amend the designation.
 
 1909 No 12 ss 16(1), 17, 18(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1)(b): repealed, on 20 September 2007, by [section 7(1)](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968302) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 17(3): amended, on 20 September 2007, by [section 7(2)](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968302) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+
+</details>
 
 <a id="DLM59836"></a>
 
@@ -459,7 +490,7 @@ Friendly Societies Act 1974, s 17 (UK)
 
 #### 23 Amendment of rules
 
-(1) Subject to subsection [(2)](#DLM59842) of this section, any amendment of the rules of a society or branch as for the time being registered under this Act shall not be valid until the amendment has been so registered, and for this purpose 2 copies of the amendment, signed by 3 members and the secretary of the society or of the branch, as the case may be, shall be sent to the Registrar.
+(1) Subject to subsection [(2)](#DLM59842) of this section, any amendment of the rules of a society or branch as for the time being registered under this Act shall not be valid until the amendment has been so registered, and for this purpose a copy of the amendment, signed by 3 members and the secretary of the society or of the branch, as the case may be, shall be sent to the Registrar.
 
 (2) Subsection [(1)](#DLM59842) of this section shall not apply to a change in the situation of the registered office of a society or branch; but—
 
@@ -471,6 +502,12 @@ Friendly Societies Act 1974, s 17 (UK)
 (4) No amendment of the rules of a branch shall be registered if the objects of the branch thereby cease to be identical with or comprised in the objects of the society of which the branch forms a part.
 
 1909 No 12 ss 28(1), 31, 34(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 20 September 2007, by [section 8](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968303) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+
+</details>
 
 <a id="DLM59843"></a>
 
@@ -1708,7 +1745,7 @@ but no such amalgamation, transfer of engagements, or conversion shall take plac
 (4) Where a resolution under this section has been passed at a general meeting of a registered society, there shall be sent to the Registrar—
 
 - (a) A copy of the rules of the society marked to show the amendments (if any) made at the meeting; and
-- (b) Two copies of the resolution and of any such amendment of rules, a copy of each being signed by the chairman of the meeting and by the secretary of the society and countersigned by the secretary of the society or branch of which it is to become a branch.
+- (b) a copy of the resolution and of any such amendment of rules,  each being signed by the chairman of the meeting and by the secretary of the society and countersigned by the secretary of the society or branch of which it is to become a branch.
 
 (5) If the Registrar finds that the rules of a society, with or without any such amendment, comply with the provisions of this Part of this Act, he shall—
 
@@ -1722,6 +1759,13 @@ and until such registration the resolution shall not take effect.
 (7) The rules of a society which becomes a branch under this section shall, so far as they are not contrary to any express provision of this Part of this Act and subject to any amendment made under the preceding provisions of this section, continue in force as the rules of the branch until amended.
 
 1909 No 12 s 71
+
+<details><summary>Amendment history</summary>
+
+- Section 88(4)(b): amended, on 20 September 2007, by [section 9(a)](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968304) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 88(4)(b): amended, on 20 September 2007, by [section 9(b)](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968304) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+
+</details>
 
 ### Inspection, winding up, and suspension of business
 
@@ -3017,11 +3061,17 @@ Industrial and Provident Societies Act 1965, s 24 (UK)
 
 (1) An application to register an Association under this Part of this Act shall be signed on behalf of at least 7 of the credit unions agreeing to form the Association by at least one representative of each of those credit unions, and shall be sent to the Registrar.
 
-(2) Together with an application under subsection [(1)](#DLM60891) of this section, there shall be sent at least 2 copies of the rules of the Association signed by those persons who signed that application and a list of the names, addresses, and designations of the committee of management, the secretary, treasurer, and other principal officers, the trustees, and those persons who are authorised to sue and be sued on behalf of the Association.
+(2) Together with an application under subsection [(1)](#DLM60891) of this section, there shall be sent a copy of the rules of the Association signed by those persons who signed that application and a list of the names, addresses, and designations of the committee of management, the secretary, treasurer, and other principal officers, the trustees, and those persons who are authorised to sue and be sued on behalf of the Association.
 
 (3) Except where otherwise authorised in writing by the Registrar in the circumstances of any case, the name of every Association of credit unions shall contain the words “association of credit unions”.
 
 (4) An Association shall not be registered under a name identical with that under which any other existing Association, credit union, or society is registered, or so nearly resembling that name as to be likely, or in any name likely, in the opinion of the Registrar, to deceive its component members or the public as to its nature or its identity or in any name which in his opinion is otherwise undesirable.
+
+<details><summary>Amendment history</summary>
+
+- Section 145(2): amended, on 20 September 2007, by [section 10](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968305) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+
+</details>
 
 <a id="DLM60892"></a>
 
@@ -3726,3 +3776,17 @@ Section [161(2)](#DLM61310)
 - 1972, No 61-The Friendly Societies Amendment Act 1972. (RS Vol 6, p 483.)
 - 1975, No 21-The Friendly Societies Amendment Act 1975. (RS Vol 6, p 484.)
 - 1977, No 152-The Friendly Societies Amendment Act 1977. (RS Vol 6, p 485.)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Friendly Societies And Credit Unions Act 1982. It incorporates all the amendments to the Friendly Societies And Credit Unions Act 1982 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Friendly Societies and Credit Unions Amendment Act 2007](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968292) (2007 No 59)
