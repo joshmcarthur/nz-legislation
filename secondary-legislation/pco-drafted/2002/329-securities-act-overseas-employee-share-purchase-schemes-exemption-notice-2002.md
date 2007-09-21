@@ -10,7 +10,13 @@ gazetted: "2002-09-30"
 
 # Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/329/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/329/en/2007-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered in the Securities Commission.
 
@@ -32,11 +38,17 @@ This notice comes into force on 1 October 2002.
 
 #### 3 Expiry
 
-This notice expires on the close of 30 September 2007.
+This notice expires on the close of 30 September 2012.
 
-2007-10-01
+2012-10-01
 
 [Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002](#DLM164305)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
+
+</details>
 
 <a id="DLM164312"></a>
 
@@ -216,23 +228,13 @@ The exemption in clause [5](#DLM164346) is subject to the further condition that
 
 #### 10 Condition of exemption for specified securities that exempt issuer gives annual report to Commission
 
-(1) The exemption in clause [5](#DLM164346) (other than the exemptions from sections [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)) is subject to the further condition, in respect of specified securities offered after 31 March in a calendar year, that the exempt overseas issuer has sent to the Commission a written report, for the preceding calendar year, that states—
-
-- (a) each employee share purchase scheme under which the exempt overseas issuer offered specified securities in New Zealand in that year; and
-- (b) for each scheme,—
-  - (i) the number of specified securities allotted to eligible persons in New Zealand in that year and the amount of money paid by them; and
-  - (ii) the total number of specified securities allotted since 1 January 2001 to eligible persons in New Zealand and the total amount of money paid by them; and
-  - (iii) the number of specified securities allotted to persons in other jurisdictions in that year and the amount of money paid by them; and
-  - (iv) the total number of specified securities allotted since 1 January 2001 to persons in other jurisdictions and the total amount of money paid by them; and
-- (c) for each scheme, whether the exempt overseas issuer intends to continue to offer specified securities in New Zealand in reliance on the exemptions granted by this notice.
-
-(2) This condition applies only in respect of specified securities offered after 31 March 2003.
-
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b)(ii) and (1)(b)(iv) was amended, as from 28 March 2003, by clause [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/65-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 2) 2003 (SR 2003/65) by substituting the words “allotted since 1 January 2001” for the words “previously allotted”.
+- Clause 10: revoked, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM164357"></a>
 
@@ -357,3 +359,17 @@ Those notices due to expire on 1 October 2002 have been extended for a further 6
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 September 2002.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002. It incorporates all the amendments to the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002 as at 21 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) (SR 2007/277)
