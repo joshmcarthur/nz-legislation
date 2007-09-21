@@ -10,7 +10,13 @@ gazetted: "2002-12-12"
 
 # Securities Act (Industrial and Provident Societies) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/404/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/404-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/404/en/2007-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered in the Securities Commission.
 
@@ -32,11 +38,17 @@ This notice comes into force on the day after the date of its notification in th
 
 #### 3 Expiry
 
-This notice expires on the close of 30 November 2007.
+This notice expires on the close of 30 November 2012.
 
-2007-12-01
+2012-12-01
 
 [Securities Act (Industrial and Provident Societies) Exemption Notice 2002](#DLM176341)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
+
+</details>
 
 <a id="DLM176348"></a>
 
@@ -69,12 +81,18 @@ This notice expires on the close of 30 November 2007.
 
 - (a) section [33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of specified participatory securities; and
 - (b) section [37A(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of specified participatory securities and specified debt securities; and
-- (c) section [37A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of specified participatory securities; and
+- (c) *\[Revoked\]*
 - (d) section [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of specified participatory securities and specified debt securities; and
 - (e) regulation [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations in respect of specified participatory securities; and
 - (f) clauses [5 to 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), [15 to 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), and [34 to 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Second Schedule of the Regulations in respect of specified debt securities.
 
 (2) However, the exemption from clause [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Second Schedule of the Regulations does not apply to a first offer to the public of a class of specified debt securities of the society.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(1)(c): revoked, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
+
+</details>
 
 <a id="DLM176362"></a>
 
@@ -114,7 +132,7 @@ The exemption in clause [5(1)(a)](#DLM176361) is subject to the further conditio
 
 #### 9 Condition about financial statements
 
-The exemptions in clause [5(1)(b)](#DLM176361) and [(c)](#DLM176361) are subject to the further condition that a copy of the most recent audited financial statements of the society, being financial statements that comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), is attached to, or contained in, every copy of the registered prospectus sent to a person under section [54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act.
+The exemption in [clause 5(1)(b)](#DLM176361) is subject to the further condition that a copy of the most recent audited financial statements of the society, being financial statements that comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), is attached to, or contained in, every copy of the registered prospectus sent to a person under section [54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act.
 
 <a id="DLM176366"></a>
 
@@ -148,15 +166,15 @@ cl [4(1)](#DLM176348)
 - Combined Rural Traders Society Limited.
 - Composite Retail Society Limited.
 - Farmlands Trading Society Limited.
-- GreenFields Society Limited.
-- Independent Timber Merchants Society Limited.
-- Landbase Trading Society Limited.
 - Mayfield Hinds Irrigation Society Limited.
 - Rural Couriers Society Limited.
 
 <details><summary>Amendment history</summary>
 
-- “Mayfield Hinds Irrigation Society Limited.”: this item was inserted, as from 19 December 2002, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/407-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) Securities Act (Industrial and Provident Societies) Exemption Notice 2002 Amendment Notice 2002 (SR 2002/407).
+- Schedule GreenFields Society Limited: revoked, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
+- Schedule Independent Timber Merchants Society Limited: revoked, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
+- Schedule Landbase Trading Society Limited: revoked, on 21 September 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) of the Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007 (SR 2007/277).
+- “Schedule Mayfield Hinds Irrigation Society Limited”: this item was inserted, as from 19 December 2002, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/407-securities-act-industrial-and-provident-societies-exemption-notice-2002.md) Securities Act (Industrial and Provident Societies) Exemption Notice 2002 Amendment Notice 2002 (SR 2002/407).
 
 </details>
 
@@ -189,3 +207,17 @@ The notice also exempts, subject to conditions, industrial and provident societi
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 12 December 2002.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Industrial and Provident Societies) Exemption Notice 2002. It incorporates all the amendments to the Securities Act (Industrial and Provident Societies) Exemption Notice 2002 as at 21 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Act (Extension of Term, Amendment, and Revocation of Certain Exemptions) Exemption Notice 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/277-securities-act-extension-of-term-amendment-and-revocation-of-certain-exemptions.md) (SR 2007/277)
