@@ -9,9 +9,15 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2007-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 September 2007
 
 **Assent:** 4 December 1964
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Social Welfare
 
@@ -34,17 +40,44 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (2) This Act shall come into force on the 1st day of April 1965.
 
-<a id="DLM359114"></a>
+<a id="DLM1001030"></a>
 
 #### 1A Purpose
 
-*\[Not-in-force\]*
+The purpose of this Act is—
 
-<a id="DLM359115"></a>
+- (a) to enable the provision of financial and other support as appropriate—
+  - (i) to help people to support themselves and their dependants while not in paid employment; and
+  - (ii) to help people to find or retain paid employment; and
+  - (iii) to help people for whom work may not currently be appropriate because of sickness, injury, disability, or caring responsibilities, to support themselves and their dependants:
+- (b) to enable in certain circumstances the provision of financial support to people to help alleviate hardship:
+- (c) to ensure that the financial support referred to in paragraphs (a) and (b) is provided to people taking into account—
+  - (i) that where appropriate they should use the resources available to them before seeking financial support under this Act; and
+  - (ii) any financial support that they are eligible for or already receive, otherwise than under this Act, from publicly funded sources:
+- (d) to impose administrative and, where appropriate, work-related requirements on people seeking or receiving financial support under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 1A: inserted, on 24 September 2007, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+
+</details>
+
+<a id="DLM1001031"></a>
 
 #### 1B Principles
 
-*\[Not-in-force\]*
+Every person exercising or performing a function, duty or power under this Act must have regard to the following general principles:
+
+- (a) work in paid employment offers the best opportunity for people to achieve social and economic well-being:
+- (b) the priority for people of working age should be to find and retain work:
+- (c) people for whom work may not currently be an appropriate outcome should be assisted to plan for work in the future and develop employment-focused skills:
+- (d) people for whom work is not appropriate should be supported in accordance with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 1B: inserted, on 24 September 2007, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+
+</details>
 
 <a id="DLM359116"></a>
 
@@ -91,13 +124,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 **Applicant**, in relation to any benefit, means a person by whom or on whose behalf an application is made for the benefit; and, where the context so requires, includes a beneficiary
 
-**Application** means an application for a benefit; and includes an application, or a signed declaration or statement indicating eligibility, for the renewal of a benefit
-
-<details><summary>Amendment history</summary>
-
-- Application: this definition was inserted by section 2(1) Social Security Amendment Act 1979 (1979 No 14).
-
-</details>
+**application** means an application for a benefit
 
 **Assessable income**
 
@@ -267,7 +294,7 @@ a date which is the number of days (excluding Saturdays and Sundays) after the d
 
 </details>
 
-**date of first contact**
+**date of first contact**, in relation to a person's application for a benefit, means the date on which the department first received from the person (or some other person acting on the person's behalf) the oral or written request for financial assistance that led to the making of the application
 
 **Debt insurance payment**, in relation to a person, means a payment made, or the value of any credit provided, on the occurrence of a contingency—
 
@@ -771,16 +798,9 @@ and used for paying or reimbursing those costs
 
 - (a) Became voluntarily unemployed; or
 - (b) Lost his or her employment, or position on a scheme, through misconduct; or
-- (c) Failed to comply with a request under section [60HA](#DLM362309); or
+- (c) *\[Repealed\]*
 - (d) Failed to comply with the work test:
-- (e) *\[Not-in-force\]*
-
-<details><summary>Amendment history</summary>
-
-- Non-entitlement period: this definition was inserted, as from 1 April 1997, by section 2(4) Social Security Amendment Act 1996 (1996 No 20).
-- Non-entitlement period: this definition was substituted, as from 1 October 1998, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
-
-</details>
+- (e) failed to comply with an obligation under [section 60GAB](#DLM362173)
 
 **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
@@ -879,19 +899,10 @@ and used for paying or reimbursing those costs
 
 </details>
 
-**Part-time work-tested beneficiary** means a person with a youngest dependent child aged 6 years or older, but under 14 years, who is—
+**part-time work-tested beneficiary** means a person—
 
-- (a) A work-tested spouse or partner; or
-- (b) *\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Part-time work-tested beneficiary: this definition was inserted, as from 1 October 1998, by section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
-- Part-time work-tested beneficiary: this definition was substituted, as from 1 February 1999, by section [58(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19). *See* section [78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of that Act as to the various application dates of this amendment.
-- Part-time work-tested beneficiary: paragraph (a) of this definition was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting the words “or partner” after the word “spouse”.
-- Part-time work-tested beneficiary: paragraph (b) of this definition was repealed, as from 10 March 2003, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-
-</details>
+- (a) who is a work-tested spouse or partner; and
+- (b) whose youngest dependent child is aged 6 years or older, but under 18 years
 
 **partner**, in the phrase “spouse or partner” and in related contexts, means a civil union partner or de facto partner
 
@@ -1126,15 +1137,7 @@ and used for paying or reimbursing those costs
 
 </details>
 
-**Suitable employment**, in relation to a person, means employment that the chief executive is satisfied is suitable for the person to undertake for any number of hours a week that is less than or equal to the employment required to satisfy the work test for that person
-
-<details><summary>Amendment history</summary>
-
-- Suitable employment: this definition was inserted, as from 1 October 1998, by section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
-- Suitable employment: this definition was substituted, as from 1 October 1998, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Suitable employment: this definition was amended, as from 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting “chief executive” for “Director-General”.
-
-</details>
+**suitable employment**, in relation to a person, means employment that the chief executive is satisfied is suitable for the person to undertake for a number of hours a week that is at least the employment required to satisfy the work test for that person (or, as the case may be, the person's obligations under [section 60GAB](#DLM362173))
 
 **Temporary employment** means full employment for a period of less than 26 weeks
 
@@ -1217,37 +1220,15 @@ and used for paying or reimbursing those costs
 - (b) A work-tested spouse or partner; or
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
-- (e) A person granted an independent youth benefit (other than a person granted an independent youth benefit who is enrolled in a course of secondary instruction):
-
-<details><summary>Amendment history</summary>
-
-- Work-tested beneficiary: this definition was inserted, as from 1 April 1997, by section 2(6) Social Security Amendment Act 1996 (1996 No 20).
-- Work-tested beneficiary: paragraph (a) of this definition was amended, as from 1 January 1998, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting “young job seeker's allowance” for “job search allowance”.
-- Work-tested beneficiary: this definition was substituted, as from 1 October 1998, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
-- “Work-tested beneficiary”: paragraph (a) of this definition was substituted, as from 1 July 2001, by section [13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
-- Work-tested beneficiary: paragraph (b) of this definition were amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or partner” after “spouse”.
-- Work-tested beneficiary: paragraphs (c) and (d) of this definition were repealed, as from 10 March 2003, by section [4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-
-</details>
+- (e) *\[Repealed\]*
 
 **Work-tested benefit** means—
 
 - (a) A community wage; or
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
-- (d) An independent youth benefit (other than an independent youth benefit granted to a person who is enrolled in a course of secondary instruction); or:
+- (d) *\[Repealed\]*
 - (e) In relation to a work-tested spouse or partner, includes an emergency benefit or an invalid's benefit:
-
-<details><summary>Amendment history</summary>
-
-- Work-tested benefit: this definition was inserted, as from 1 April 1997, by section 2(6) Social Security Amendment Act 1996 (1996 No 20).
-- Work-tested benefit: paragraph (a) of this definition was amended, as from 1 January 1998, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting “young job seeker's allowance” for “job search allowance”.
-- Work-tested benefit: this definition was substituted, as from 1 October 1998, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
-- Work-tested benefit: paragraph (b) was amended, as from 1 February 1999, by inserting “; or”, and paragraph (c) was inserted, by section [58(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
-- Work-tested benefit: paragraphs (b) and (c) of this definition were repealed, as from 10 March 2003, by section [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Work-tested benefit: paragraph (e) of this definition were amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or partner” after “spouse”.
-
-</details>
 
 **Work-tested domestic purposes beneficiary**
 
@@ -1339,6 +1320,35 @@ and used for paying or reimbursing those costs
 
 <details><summary>Amendment history</summary>
 
+- Section 3(1) **application**: substituted, on 24 September 2007, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) **date of first contact**: inserted, on 24 September 2007, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) **non-entitlement period** paragraph (c): repealed, on 24 September 2007, by [section 32(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) **non-entitlement period** paragraph (e): added, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) **part-time work-tested beneficiary**: substituted, on 24 September 2007, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) **suitable employment**: substituted, on 24 September 2007, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) **work-tested beneficiary** paragraph (e): repealed, on 24 September 2007, by [section 22(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) **work-tested benefit** paragraph (d): repealed, on 24 September 2007, by [section 22(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Non-entitlement period: this definition was inserted, as from 1 April 1997, by section 2(4) Social Security Amendment Act 1996 (1996 No 20).
+- Non-entitlement period: this definition was substituted, as from 1 October 1998, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
+- Part-time work-tested beneficiary: this definition was inserted, as from 1 October 1998, by section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
+- Part-time work-tested beneficiary: this definition was substituted, as from 1 February 1999, by section [58(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19). *See* section [78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of that Act as to the various application dates of this amendment.
+- Part-time work-tested beneficiary: paragraph (a) of this definition was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting the words “or partner” after the word “spouse”.
+- Part-time work-tested beneficiary: paragraph (b) of this definition was repealed, as from 10 March 2003, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Suitable employment: this definition was inserted, as from 1 October 1998, by section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
+- Suitable employment: this definition was substituted, as from 1 October 1998, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Suitable employment: this definition was amended, as from 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting “chief executive” for “Director-General”.
+- Work-tested beneficiary: this definition was inserted, as from 1 April 1997, by section 2(6) Social Security Amendment Act 1996 (1996 No 20).
+- Work-tested beneficiary: paragraph (a) of this definition was amended, as from 1 January 1998, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting “young job seeker's allowance” for “job search allowance”.
+- Work-tested beneficiary: this definition was substituted, as from 1 October 1998, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
+- “Work-tested beneficiary”: paragraph (a) of this definition was substituted, as from 1 July 2001, by section [13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
+- Work-tested beneficiary: paragraph (b) of this definition were amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or partner” after “spouse”.
+- Work-tested beneficiary: paragraphs (c) and (d) of this definition were repealed, as from 10 March 2003, by section [4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Work-tested benefit: this definition was inserted, as from 1 April 1997, by section 2(6) Social Security Amendment Act 1996 (1996 No 20).
+- Work-tested benefit: paragraph (a) of this definition was amended, as from 1 January 1998, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting “young job seeker's allowance” for “job search allowance”.
+- Work-tested benefit: this definition was substituted, as from 1 October 1998, by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
+- Work-tested benefit: paragraph (b) was amended, as from 1 February 1999, by inserting “; or”, and paragraph (c) was inserted, by section [58(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
+- Work-tested benefit: paragraphs (b) and (c) of this definition were repealed, as from 10 March 2003, by section [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Work-tested benefit: paragraph (e) of this definition were amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or partner” after “spouse”.
 - Subsection (1) was amended, as from 1 July 1998, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19) by substituting “In this Act” for “In this Part of this Act and in the Schedules to this Act”.
 - Subsection (2) was amended, as from 1 July 1998, by section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19) by substituting “this Act” for “this Part of this Act”.
 - Subsection (2A) was inserted, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21).
@@ -1758,11 +1768,47 @@ may make a complaint to the Privacy Commissioner that the requirement breaches t
 
 </details>
 
-<a id="DLM360926"></a>
+<a id="DLM1001034"></a>
 
 #### 11D Application process for benefits
 
-*\[Not-in-force\]*
+(1) A benefit must not be granted to an applicant unless the requirement stated in subsection (2) has been complied with.
+
+(2) The requirement referred to in subsection (1) is that the department has received—
+
+- (a) an application form (provided by the chief executive for the purpose) completed by or on behalf of the applicant and his or her spouse or partner (if any) to the chief executive's satisfaction; and
+- (b) any supporting evidence (for example, a medical certificate) reasonably required by the chief executive.
+
+(3) The form referred to in subsection (2)(a) does not have to refer to a benefit of any particular kind.
+
+(4) The receipt by the department of a completed application form relating to a benefit of one kind is sufficient compliance with subsection (2)(a) to enable the granting of a benefit of another kind.
+
+(5) The chief executive—
+
+- (a) may waive all or part of a requirement to provide information under this section if satisfied that the department—
+  - (i) already holds the information concerned; or
+  - (ii) already holds enough other information to determine the matter for which the information concerned is needed; and
+- (b) may waive the requirement to complete an application form if satisfied that the department already holds a form relating to an application that has lapsed under subsection (8).
+
+(6) Subsection (1) is subject to subsection (5) and to [section 81(3)](#DLM364431).
+
+(7) If the requirement stated in subsection (2) has been complied with, an application for a benefit must for the purposes of [sections 80](#DLM364308) and [80BA](#DLM364384) be treated as having been received on the date of first contact.
+
+(8) An application for a benefit lapses at the close of the period of 20 working days after the date of first contact (as from time to time extended under subsection (10)) unless, within the period, the requirement stated in subsection (2) has been complied with.
+
+(9) Subsection (8) does not apply to an application for a benefit made by a person resident in an overseas country to the competent authority of that country pursuant to an agreement or convention given effect in relation to New Zealand by an Order in Council made pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990.
+
+(10) Before or after the expiration of the period referred to in subsection (8), the chief executive may extend that period, if in any particular case he or she thinks that there is a good and sufficient reason for non-compliance with the requirement stated in subsection (2) within that period.
+
+(11) The combined effect of subsections (1) and (8) is that an applicant whose application for a benefit has lapsed cannot become entitled to the benefit without applying for it again and establishing his or her eligibility to receive it.
+
+(12) This section is subject to [section 96A](#DLM365225).
+
+<details><summary>Amendment history</summary>
+
+- Section 11D: inserted, on 24 September 2007, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+
+</details>
 
 <a id="DLM360927"></a>
 
@@ -1770,7 +1816,10 @@ may make a complaint to the Privacy Commissioner that the requirement breaches t
 
 (1) Every claim for a benefit shall be investigated by the chief executive or by an officer of the Department acting with the authority of the chief executive, and all benefits shall (subject to any delegation of the chief executive's powers under this Act) be granted by the chief executive.
 
-(1AA) *\[Not-in-force\]*
+(1AA) If he or she thinks an investigation into an application for a benefit of kind A is unlikely to be completed quickly (for example, because of the need to obtain further medical evidence), the chief executive may grant the applicant a benefit of kind B to which the applicant is entitled, on the basis that a benefit of kind A will be granted retroactively if it becomes apparent that the applicant is entitled to a benefit of kind A; and in that case, if (when the investigation has been completed) it becomes apparent that the applicant is in fact entitled to a benefit of kind A, the chief executive may—
+
+- (a) grant the applicant a benefit of kind A commencing on the date on which it would have commenced if the investigation had been completed before the benefit of kind B was granted; and
+- (b) terminate the benefit of kind B on that date.
 
 (1A) The chief executive or any officer of the Department acting with the authority of the chief executive may investigate the circumstances of any person who has been in receipt of a benefit as those circumstances existed immediately before the benefit was granted or during the period that the benefit was paid.
 
@@ -1782,6 +1831,7 @@ may make a complaint to the Privacy Commissioner that the requirement breaches t
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1AA): inserted, on 24 September 2007, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (1) was amended, as from 1 October 1998, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by omitting “section 10 of”.
 - Subsection (1A) was inserted, as from 24 August 1979, by section 3(1) Social Security Amendment Act 1979 (1979 No 14)
 - Subsection (2) was amended by section 3(1) Social Security Amendment Act 1969 (1969 No 46) by inserting the words “or concerning the means, earning capacity, and economic circumstances of any person, for the purposes of section 8 of the Domestic Proceedings Act 1968”.
@@ -2565,8 +2615,6 @@ shall be entitled to receive a widow's benefit under this Act.
 - (e) a woman who is the mother of 1 or more dependent children and who has lost the regular support of her spouse or partner because he or she is subject to a sentence of imprisonment and is—
   - (i) serving the sentence in a penal institution; or
   - (ii) subject to release conditions or detention conditions (as those terms are defined in section [4(1)](../2002/10-parole-act-2002.md#DLM137641) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631)) that prevent him or her undertaking employment:
-  - (iii) *\[Not-in-force\]*
-- (ea) *\[Not-in-force\]*
 - (f) A man who is the father of 1 or more dependent children whose mother is dead or who for any other reason are not being cared for by their mother.
 
 (2) Subject to the provisions of this Act, an applicant shall be entitled to receive a domestic purposes benefit if the chief executive is satisfied that—
@@ -3666,7 +3714,10 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 
 (5) A person must not be granted an invalid's benefit if the chief executive is satisfied that the person's restricted capacity for work, or total blindness, was self-inflicted and brought about by the person with a view to qualifying for a benefit.
 
-(6) *\[Not-in-force\]*
+(6) A person who is granted a benefit under this section must—
+
+- (a) comply with a requirement under [section 60Q](#DLM362513); and
+- (b) comply with any other obligation arising under any of [sections 60Q to 60S](#DLM362513).
 
 <details><summary>Amendment history</summary>
 
@@ -3678,6 +3729,7 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 - Section 40 was substituted, and the preceding heading “Invalids' benefits” was repealed, as from 1 September 1998, by section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
 - Subsection (1AA) was inserted, as from 2 July 2007, by section [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) Social Security Amendment Act 2007 (2007 No 20). *See* section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of that Act for transitional arrangements for financially disadvantaged people.
 - Subsection (3A) was inserted, as from 1 July 2004, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections [23 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of that Act as to the transitional provisions.
+- Section 40(6): added, on 24 September 2007, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -3731,16 +3783,19 @@ and section [83](#DLM364464) does not apply to either rate of benefit.
 
 (1) This section applies to the spouse or partner of a person granted an invalid's benefit at a work-test married rate.
 
-(2) A person to whom this section applies must—
+(2) A person to whom this section applies—
 
-- (a) Comply with a request under section [60HA](#DLM362309); or
-- (b) If he or she is a work-tested spouse or partner, comply with the work test.
+- (a) must comply with—
+  - (i) a requirement under [section 60Q](#DLM362513); and
+  - (ii) any other obligation arising under any of [sections 60Q to 60S](#DLM362513); or
+- (b) if he or she is a work-tested spouse or partner, must comply with the work test.
 
 <details><summary>Amendment history</summary>
 
 - Section 42A was inserted, as from 1 February 1999, by section [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
 - The heading to section 42 was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting the words “or partner” after the word “spouse” in each place it appears.
 - Subsections (1) and (2)(b) were amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting the words “or partner” after the word “spouse” in each place it appears.
+- Section 42A(2): substituted, on 24 September 2007, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -3808,16 +3863,13 @@ Provided that an allowance shall not be granted under this section of such an am
 
 #### 45 Invalids' beneficiaries may be required to undertake activities
 
-(1) The chief executive may require a person who is granted an invalid's benefit to participate in activities (including vocational training but not participation in work) that the chief executive considers would or might improve the person's prospects of obtaining employment or moving towards independence.
-
-(2) The chief executive may suspend payment of the benefit, in whole or in part, if the chief executive is satisfied the beneficiary has, without good and sufficient reason, failed or refused to participate in an activity under subsection [(1)](#DLM361832) when required to do so.
-
 <details><summary>Amendment history</summary>
 
-- Section 45 was repealed, as from 1 October 1986, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) Social Security Amendment Act 1986 (1986 No 39).
-- Section 45 was inserted, as from 1 September 1998, by section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
+- Section 45: repealed, on 24 September 2007, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361835"></a>
 
@@ -3963,7 +4015,7 @@ Provided that an allowance shall not be granted under this section of such an am
 - (bb) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
-- (da) *\[Not-in-force\]*
+- (da) under [section 60Q(7)](#DLM362513), the chief executive refuses to exempt a person receiving an invalid's benefit from the application of [section 60Q](#DLM362513); or
 - (e) Any claim for a veteran's pension under section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), on the grounds of the applicant's mental or physical infirmity, is declined, or any such pension is cancelled on those grounds—
 
 the applicant or beneficiary shall, at any time within 3 months after the decision of the chief executive has been communicated to that person or (if the Board considers there is good reason for the delay) within such further period as the Board may allow on application made either before or after the expiration of that period of 3 months, have a right of appeal to a Board.
@@ -3998,6 +4050,7 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 - Subsection (1)(d) was inserted, as from 30 June 1993, by section [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Subsection (1)(d) was amended, as from 17 September 1997, by section [10(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) Social Security Amendment Act (No 4) 1997 (1997 No 63) by substituting “Act; or” for “Act—”.
 - Subsection (1)(d) was repealed, as from 17 November 2000, by section [7(2)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22). *See* clause [2](../../../secondary-legislation/pco-drafted/2000/189-housing-restructuring-income-related-rents-amendment-act-commencement-order-2000.md#DLM8296) [Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/189-housing-restructuring-income-related-rents-amendment-act-commencement-order-2000.md#DLM8291) (SR 2000/189).
+- Section 53A(1)(da): inserted, on 24 September 2007, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (1)(e) was inserted, as from 17 September 1997, by section [10(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Subsection (1)(e) was amended, as from 15 April 2003, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) War Pensions Amendment Act 2003 (2003 No 18) by substituting “section 70 of the War Pensions Act 1954” for “section 8 of the Social Welfare (Transitional Provisions) Act 1990”.
 - Subsection (1A) was inserted, as from 1 September 1998, by section [16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
@@ -4034,7 +4087,10 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 
 (6) For the purposes of subsection [(1)(b)](#DLM361900), any payment made by a person to any other person who acts as his or her substitute during a period of sickness or injury may be treated as a loss of earnings by the first-mentioned person.
 
-(7) *\[Not-in-force\]*
+(7) A person who is granted a benefit under this section must—
+
+- (a) comply with a requirement under [section 60Q](#DLM362513); and
+- (b) comply with any other obligation arising under any of [sections 60Q to 60S](#DLM362513).
 
 <details><summary>Amendment history</summary>
 
@@ -4048,6 +4104,7 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 - Subsection (2)(b) was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or in a civil union” after “married”.
 - Subsection (2)(b) was amended, as from 1 April 2007, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or in a de facto relationship” after “union”.
 - Subsection (3) was substituted, as from 2 July 2007, by section [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) Social Security Amendment Act 2007 (2007 No 20). *See* section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of that Act for transitional arrangements for financially disadvantaged people.
+- Section 54(7): added, on 24 September 2007, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -4149,13 +4206,16 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 
 #### 54E Obligations of spouse or partner of sickness beneficiary
 
-From the time that payment of the sickness benefit commences, the spouse or partner of a person granted a sickness benefit at a work-test married rate must—
+From the time that payment of the sickness benefit commences, the spouse or partner of a person granted a sickness benefit at a work-test married rate—
 
-- (a) comply with any request under section [60HA](#DLM362309); or
-- (b) if he or she is a work-tested spouse or partner, comply with the work test.
+- (a) must comply with—
+  - (i) a requirement under [section 60Q](#DLM362513); and
+  - (ii) any other obligation arising under any of [sections 60Q](#DLM362513) to [60S](#DLM362517); or
+- (b) if he or she is a work-tested spouse or partner, must comply with the work test.
 
 <details><summary>Amendment history</summary>
 
+- Section 54E: substituted, on 24 September 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Sections 54B to 54F were inserted, as from 1 July 2001, by section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
 - The heading to section 54E was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting the words “or partner” after the word “spouse”.
 - Section 54E was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting the words “or partner” after the word “spouse” in both places it appears.
@@ -4489,7 +4549,7 @@ From the time that payment of the sickness benefit commences, the spouse or part
 
 - (a) Is unemployed (other than because of a strike either by the person or by fellow members of the same union at the same place of employment); and
 - (b) Is capable of undertaking suitable employment and is willing to do so; and
-- (c) Complies with the work test; and
+- (c) *\[Repealed\]*
 - (d) Is not a full-time student.
 
 (4) The second situation is that the person—
@@ -4513,6 +4573,7 @@ From the time that payment of the sickness benefit commences, the spouse or part
 - Subsection (2)(c) was substituted, as from 2 July 2007, by section [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) Social Security Amendment Act 2007 (2007 No 20). *See* section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of that Act for transitional arrangements for financially disadvantaged people.
 - Subsection (3) was substituted, as from 1 October 1998, by section [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
 - Subsection (3)(a) was amended, as from 1 July 2001, by section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1) by substituting “union” for “employees organisation”.
+- Section 60F(3)(c): repealed, on 24 September 2007, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (6) was substituted, as from 1 October 1998, by section [26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19).
 - As from 1 October 1998, references to “Director-General” were replaced by references to “chief executive”, pursuant to section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
@@ -4648,13 +4709,55 @@ The rate of independent youth benefit payable to any beneficiary shall be the ap
 
 #### 60GAB Independent youth benefits: obligations
 
-*\[Not-in-force\]*
+(1) A person granted an independent youth benefit is subject to the obligations set out in subsection (2) or (3) from the day on which the benefit is first paid.
+
+(2) Unless subsection (3) applies, the obligations are—
+
+- (a) when required by the chief executive, to participate, for at least 30 hours a week and not more than 40 hours a week, in any approved activities the person has previously agreed in writing to undertake; or
+- (b) to be available for, and take reasonable steps to obtain, full-time employment, to the satisfaction of the chief executive.
+
+(3) The obligations of a person granted an independent youth benefit on the grounds stated in [section 60F(6)](#DLM362133) are to participate when required by the chief executive in at least one approved activity (being an educational, training, or developmental activity) for at least 3 hours a week.
+
+(4) A failure without good and sufficient reason to comply with obligations under this section is subject to sanctions, as provided in [section 115A](#DLM365390).
+
+(5) In this section—
+
+**approved activity**, in relation to a person, means—
+
+- (a) attending and participating in education or employment-related training; or
+- (b) taking reasonable steps to obtain suitable employment, including attending and participating in any interview for any opportunity of suitable employment to which the person is referred by the chief executive, and undertaking work-focused activities; or
+- (c) attending and participating in an activity (other than activity in the community) intended to develop the person's capabilities for employment, including a social rehabilitation programme; or
+- (d) attending and participating in skills training; or
+- (e) a combination of any of the activities described in paragraphs (a) to (d)
+
+**work-focused activity** means any of the following
+
+- (a) attending and participating in an employment-related seminar provided by the department, or by any other person approved by the chief executive for the purpose:
+- (b) attending and participating in an interview for an opportunity of suitable employment to which the person concerned is referred by the chief executive:
+- (c) attending and participating in employment-related training approved by the chief executive for the purpose:
+- (d) attending and participating in an interview with an officer of the department:
+- (e) completing any self-assessment or planning required by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 60GAB: inserted, on 24 September 2007, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+
+</details>
 
 <a id="DLM362174"></a>
 
 #### 60GAC Department to explain obligations to beneficiaries
 
-*\[Not-in-force\]*
+The chief executive must take reasonable and appropriate steps to make every person granted an independent youth benefit aware, as soon as is practicable after the benefit is granted, of—
+
+- (a) his or her obligations under [section 60GAB](#DLM362173); and
+- (b) the consequences of failure to comply with the obligations and, in particular, the sanctions that may be imposed under [section 115A](#DLM365390).
+
+<details><summary>Amendment history</summary>
+
+- Section 60GAC: inserted, on 24 September 2007, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+
+</details>
 
 ### Further conditions of benefits
 
@@ -5085,14 +5188,16 @@ In sections [60P to 60Z](#DLM362511), unless the context otherwise requires,—
 
 The purpose of sections [60Q to 60Z](#DLM362513) is—
 
-- (a) to facilitate the movement of domestic purposes beneficiaries and widows' beneficiaries into ongoing employment as their parenting responsibilities and individual circumstances allow:
-- (ab) *\[Not-in-force\]*
+- (a) to facilitate the movement of domestic purposes beneficiaries and widows' beneficiaries, and the spouses and partners (other than work-tested spouses or partners) of emergency, invalids', sickness, and unemployment beneficiaries, into ongoing employment as their parenting responsibilities and individual circumstances allow:
+- (ab) to facilitate the movement of invalids' beneficiaries and sickness beneficiaries into employment as their disability-related or medical conditions, and circumstances, allow:
 - (b) to provide opportunities for those beneficiaries to improve their capabilities for employment:
 - (c) to improve social and economic outcomes for those beneficiaries and their dependent children.
 
 <details><summary>Amendment history</summary>
 
 - Sections 60O to 60Z were inserted, as from 10 March 2003, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60P(a): amended, on 24 September 2007, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60P(ab): inserted, on 24 September 2007, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -5102,12 +5207,15 @@ The purpose of sections [60Q to 60Z](#DLM362513) is—
 
 (1) The chief executive may, from time to time, require a person to whom this section applies—
 
-- (a) to attend and participate in 1 or more interviews with the chief executive for the purpose of identifying the matters referred to in subsection [(2)](#DLM362513), and for the purpose of carrying out any of the activities referred to in paragraph [(b)](#DLM362513), paragraph [(c)](#DLM362513), or paragraph [(d)](#DLM362513) of this subsection:
-- (ab) *\[Not-in-force\]*
-- (b) to develop, in co-operation and with the assistance of the chief executive, a personal development and employment plan for the person based on the matters referred to in subsection [(2)](#DLM362513):
-- (c) to co-operate with the chief executive in the conduct of an annual review of the person's personal development and employment plan:
-- (ca) *\[Not-in-force\]*
-- (cb) *\[Not-in-force\]*
+- (a) to attend and participate in one or more interviews with the chief executive for any or all of the following purposes:
+  - (i) identifying the matters referred to in subsection (2):
+  - (ii) carrying out any of the activities referred to in any of paragraphs (ab) to (d):
+  - (iii) any other purpose related to either of those purposes:
+- (ab) to undertake planning for personal development and employment:
+- (b) to develop, in co-operation with and with the assistance of the chief executive, a personal development and employment plan for the person based on the matters referred to in subsection (2):
+- (c) to co-operate with the chief executive in the conduct of any review of the person's personal development and employment plan under [section 60S](#DLM362517):
+- (ca) to undertake a work-related activity or programme included in the person's personal development and employment plan:
+- (cb) to undertake any activity or any rehabilitation (other than an activity or rehabilitation involving participation in work, voluntary work, activity in the community, or unpaid work experience, or medical treatment) the chief executive considers suitable for the beneficiary to improve the beneficiary's work-readiness or prospects for employment:
 - (d) to develop, in co-operation with and with the assistance of the chief executive, a new plan for the person, if the chief executive considers that, because of a substantial change to the person's circumstances, the person's existing plan is inappropriate and the person requires a new plan.
 
 (2) The matters referred to in subsection [(1)](#DLM362513) are—
@@ -5123,25 +5231,44 @@ The purpose of sections [60Q to 60Z](#DLM362513) is—
 - (b) a document developed by any person as his or her personal development and employment plan is not a plan unless he or she signs it:
 - (c) a personal development and employment plan developed in accordance with section [60W(3)](#DLM362525) or section [60Y(4)(b)](#DLM362530) is, unless the context otherwise requires, to be treated as a plan developed under subsection [(1)(d)](#DLM362513).
 
-(3A) *\[Not-in-force\]*
+(3A) A person—
 
-(3B) *\[Not-in-force\]*
+- (a) cannot be required to include in his or her personal development and employment plan provisions relating to his or her undertaking activity in the community; and
+- (b) cannot be required under subsection (1) to undertake activity in the community (whether or not it is included in his or her personal development and employment plan).
+
+(3B) Subsection (3A)(a) does not prevent the inclusion in a person's personal development and employment plan of provisions relating to his or her undertaking activity in the community.
 
 (4) A personal development and employment plan does not create any rights or obligations that are enforceable in a court or tribunal.
 
 (5) Nothing in subsection [(4)](#DLM362513) affects section [10A](#DLM360761) or sections [12J to 12R](#DLM360964).
 
-(6) This section applies to a person who is the recipient of—
+(6) This section applies to every person (other than a person for the time being exempted under subsection (7)) who—
 
-- (a) a benefit under section [21](#DLM361067) (the widows' benefit):
-- (b) a benefit under section [27B](#DLM361221) (the domestic purposes benefit for solo parents):
-- (c) a benefit under s [27C](#DLM361260) (the domestic purposes benefit for women alone).
+- (a) is the recipient of—
+  - (i) a benefit under [section 21](#DLM361067) (the widow's benefit); or
+  - (ii) a benefit under [section 27B](#DLM361221) (the domestic purposes benefit for solo parents); or
+  - (iii) a benefit under [section 27C](#DLM361260) (the domestic purposes benefit for women alone); or
+  - (iv) a benefit under [section 40](#DLM361695) (the invalid's benefit); or
+  - (v) a benefit under [section 54](#DLM361900) (the sickness benefit); or
+- (b) is the spouse or partner of a person who—
+  - (i) is the recipient of an emergency benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit; and
+  - (ii) has a dependent child aged under 6.
 
-(7) *\[Not-in-force\]*
+(7) The chief executive may, on the grounds of severe disability or sickness, exempt a person receiving an invalid's benefit from the application of this section.
 
 <details><summary>Amendment history</summary>
 
 - Sections 60O to 60Z were inserted, as from 10 March 2003, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60Q(1)(a): substituted, on 24 September 2007, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(1)(ab): inserted, on 24 September 2007, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(1)(b): substituted, on 24 September 2007, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(1)(c): substituted, on 24 September 2007, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(1)(ca): inserted, on 24 September 2007, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(1)(cb): inserted, on 24 September 2007, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(3A): inserted, on 24 September 2007, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(3B): inserted, on 24 September 2007, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(6): substituted, on 24 September 2007, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(7): added, on 24 September 2007, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -5156,9 +5283,9 @@ The purpose of sections [60Q to 60Z](#DLM362513) is—
 
 (2) If, despite reasonable efforts by the chief executive, the beneficiary does not co-operate in the prompt development of a personal development and employment plan or does not sign it, the chief executive may conclude that the beneficiary has failed to comply with a requirement under section [60Q(1)](#DLM362513).
 
-(3) At any time after a personal development and employment plan is signed, a beneficiary or, if the beneficiary agrees, the chief executive, may ask for a review of the plan, but, until a review is completed, the beneficiary must demonstrate commitment to the plan in its current form.
+(3) At any time after a personal development and employment plan is signed, a beneficiary or the chief executive, may ask for a review of the plan, but, until a review is completed, the beneficiary must demonstrate commitment to the plan in its current form.
 
-(4) If a beneficiary asks for, or agrees to, a review of the beneficiary's personal development and employment plan,—
+(4) If a beneficiary or the chief executive asks for a review of the beneficiary's personal development and employment plan,—
 
 - (a) the beneficiary, in co-operation with and with the assistance of the chief executive, must review the plan as soon as practicable; and
 - (b) the beneficiary—
@@ -5168,20 +5295,22 @@ The purpose of sections [60Q to 60Z](#DLM362513) is—
 <details><summary>Amendment history</summary>
 
 - Sections 60O to 60Z were inserted, as from 10 March 2003, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60R(3): amended, on 24 September 2007, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60R(4): amended, on 24 September 2007, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
 <a id="DLM362517"></a>
 
-#### 60S Beneficiary must demonstrate commitment to personal development and employment plan at annual review
+#### 60S Beneficiary must demonstrate commitment to personal development and employment plan at review
 
 (1) This section applies to a beneficiary who has signed a personal development and employment plan developed in accordance with a request under s [60Q(1)](#DLM362513).
 
-(2) The chief executive must review the personal development and employment plan annually with the beneficiary.
+(2) The chief executive may, at any reasonable time after the beneficiary's current personal development and employment plan was signed or last reviewed, review it with the beneficiary.
 
-(3) If the plan has been amended or replaced by a new plan, the chief executive must review that amended or new plan when the chief executive would have reviewed the original plan under subsection [(2)](#DLM362517).
+(3) *\[Repealed\]*
 
-(4) At the annual review of the personal development and employment plan, the chief executive may require the beneficiary to demonstrate that, during the period under review, the beneficiary has had a commitment to the goals set out in that plan and in any other plan in effect during that period.
+(4) At any review of the personal development and employment plan, the chief executive may require the beneficiary to demonstrate that, during the period under review, the beneficiary has had a commitment to the goals set out in that plan and in any other plan in effect during that period.
 
 (5) The chief executive determines whether a beneficiary has demonstrated a commitment to achieving the goals set out in a personal development and employment plan during any period by considering the overall response of the beneficiary to those goals and to the action plan included in the plan, having regard to,—
 
@@ -5190,16 +5319,19 @@ The purpose of sections [60Q to 60Z](#DLM362513) is—
   - (ii) undertaken any other activities relevant to the goals set out in that plan; and
 - (b) if the beneficiary has failed to undertake any or all of the activities set out in the plan, whether those activities were realistically achieveable during the period under consideration.
 
-(5A) *\[Not-in-force\]*
+(5A) When considering whether a beneficiary has demonstrated commitment to the goals in their plan, the chief executive must not have any regard to whether the beneficiary has failed or refused to undertake activity in the community
 
-(6) The annual review of each personal development and employment plan required by this section must be undertaken,—
-
-- (a) in the case of the first review, within a period beginning not less than 8 months and ending not more than 19 months after the date on which the plan, or, if the original plan has been amended or replaced, the original plan, was signed:
-- (b) in the case of each subsequent review, within a period beginning 8 weeks before and ending 4 weeks after the anniversary of the first review.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Sections 60O to 60Z were inserted, as from 10 March 2003, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60S heading: amended, on 24 September 2007, by section [31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60S(2): substituted, on 24 September 2007, by section [31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60S(3): repealed, on 24 September 2007, by section [31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60S(4): amended, on 24 September 2007, by section [31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60S(5A): inserted, on 24 September 2007, by section [31(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60S(6): repealed, on 24 September 2007, by section [31(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -5228,7 +5360,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 (1) The chief executive must impose the sanctions set out in section [60Y](#DLM362530) on a beneficiary if the chief executive considers that a beneficiary has, without a good and sufficient reason,—
 
 - (a) failed to comply with a requirement under section [60Q(1)](#DLM362513); or
-- (ab) *\[Not-in-force\]*
+- (ab) failed to comply with a request under [section 60HA](#DLM362309); or
 - (b) failed to demonstrate commitment to the goals in the beneficiary's personal development and employment plan.
 
 (2) Before determining that there is a failure by the beneficiary and that the failure is a failure without good and sufficient reason, the chief executive must—
@@ -5246,6 +5378,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 <details><summary>Amendment history</summary>
 
 - Sections 60O to 60Z were inserted, as from 10 March 2003, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60U(1)(ab): inserted, on 24 September 2007, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -5328,7 +5461,10 @@ The chief executive must take reasonable and appropriate steps to make every ben
 - (a) the person's benefit must be reduced by 20% until the person complies; and
 - (b) if, after 4 weeks from the date on which the reduction under paragraph [(a)](#DLM362530) takes effect, the person has not complied, the benefit must be reduced by a further 30% (so that the total reduction is 50%) until the person complies.
 
-(1A) *\[Not-in-force\]*
+(1A) A reduction under subsection (1),—
+
+- (a) in the case of an emergency benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit, that is payable at the rate for a person who is married or in a civil union or de facto relationship, applies to only half the benefit (but the beneficiary's spouse or partner is, subject to the appropriate Income Test applied at half its abatement rate, entitled to receive the other half of the benefit); and
+- (b) in any other case, applies to the whole of the benefit payable to the beneficiary.
 
 (2) A reduction under subsection [(1)](#DLM362530) applies to the rate of benefit payable to the beneficiary after any abatement on account of income.
 
@@ -5344,6 +5480,7 @@ The chief executive must take reasonable and appropriate steps to make every ben
 <details><summary>Amendment history</summary>
 
 - Sections 60O to 60Z were inserted, as from 10 March 2003, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60Y(1A): inserted, on 24 September 2007, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -5423,10 +5560,12 @@ Provided also that, where the chief executive is of the opinion that a person ap
 - (a) The spouse or partner of a person granted an emergency benefit at a work-test married rate; or
 - (b) A person (being a person who is under the age of 60) granted an emergency benefit under regulations made under section [155](#DLM366354).
 
-(2) A person to whom this section applies must—
+(2) A person to whom this section applies—
 
-- (a) Comply with a request under section [60HA](#DLM362309); and
-- (b) If he or she is a work-tested spouse or partner, comply with the work test.
+- (a) must comply with—
+  - (i) a requirement under [section 60Q](#DLM362513); and
+  - (ii) any other obligation arising under any of [sections 60Q to 60S](#DLM362513); or
+- (b) if he or she is a work-tested spouse or partner, must comply with the work test.
 
 <details><summary>Amendment history</summary>
 
@@ -5436,7 +5575,7 @@ Provided also that, where the chief executive is of the opinion that a person ap
 - The heading to section 61A was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting the words “or partner” after the word “spouse”.
 - Subsection (1)(a) was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting the words “or partner” after the word “spouse”.
 - Subsection (1)(b) was amended, as from 1 July 2005, by section [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101) by substituting “section 155” for “section 132B”. *See* sections [7 to 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of that Act for the transitional provisions.
-- Subsection (2)(b) was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting the words “or partner” after the word “spouse”.
+- Section 61A(2): substituted, on 24 September 2007, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -7744,9 +7883,9 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 
 (1) Except as provided in this section or in any agreement or convention adopted under section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or in sections [21 to 35](../2001/84-new-zealand-superannuation-act-2001.md#DLM114251) of the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or in sections [74E to 74T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), a benefit is not payable while a beneficiary is absent from New Zealand.
 
-(2) A benefit (other than an unemployment benefit or a sickness benefit, an emergency benefit, an independent youth benefit, or invalid's benefit, for a work-tested beneficiary) that would otherwise be payable to a beneficiary shall be payable in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied that the absence does not affect the beneficiary's eligibility for the benefit.
+(2) A benefit (other than an unemployment benefit or a sickness benefit, an emergency benefit, or an invalid's benefit, for a work-tested beneficiary, or an independent youth benefit) that would otherwise be payable to a beneficiary shall be payable in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied that the absence does not affect the beneficiary's eligibility for the benefit.
 
-(3) The chief executive may, in the chief executive's discretion, pay an unemployment benefit or a sickness benefit, an emergency benefit, an independent youth benefit, or invalid's benefit, for a work-tested beneficiary that would otherwise be payable to a beneficiary in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied—
+(3) The chief executive may, in the chief executive's discretion, pay an unemployment benefit or a sickness benefit, an emergency benefit, or an invalid's benefit, for a work-tested beneficiary, or an independent youth benefit that would otherwise be payable to a beneficiary in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied—
 
 - (a) That the requirements set out in subsection [(2)](#DLM363974) have been met; or
 - (b) That for humanitarian reasons the beneficiary is required to be absent from New Zealand.
@@ -7756,9 +7895,9 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 (4) The chief executive may, in the chief executive's discretion, pay a benefit to any person who would otherwise be entitled to receive it, but who is absent from New Zealand for any period or periods not exceeding 2 years in total because—
 
 - (a) That person or his or her spouse or partner, dependent child, or sibling is receiving medical treatment overseas for which the Ministry of Health is granting assistance; or
-- (b) That person is receiving vocational or guide-dog training, but only if—
-  - (i) He or she is in receipt of an invalid's benefit due to his or her blindness; and
-  - (ii) The chief executive is satisfied that the person could not obtain the training in New Zealand during the period or periods of absence.
+- (b) the person is in receipt of an invalid's benefit granted on the grounds of his or her sickness, injury, disability, or total blindness, and is absent from New Zealand in order to receive vocational training or disability assistance-dog training; and the chief executive is satisfied that—
+  - (i) the training is an activity, or is linked to a goal, included in the person's personal development and employment plan; and
+  - (ii) the person could not obtain the training in New Zealand during the period or periods of absence.
 
 (5) For the purposes of this section, if a person who is absent from New Zealand would have become entitled to a benefit during his or her absence but for subsection [(1)](#DLM363974) of this section, the person's absence shall be regarded as having commenced on the day he or she would have become so entitled.
 
@@ -7772,6 +7911,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 - Subsection (1) was substituted, as from 15 April 2003, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) War Pensions Amendment Act 2003 (2003 No 18).
 - Subsection (1) was amended, as from 21 April 2005, by section [9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting “New Zealand Superannuation and Retirement Income Act 2001” for “New Zealand Superannuation Act 2001”.
 - Subsection (2) was substituted, as from 1 July 1993, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/42-social-security-amendment-no-2-act-1996.md) Social Security Amendment Act (No 2) 1996 (1996 No 42). *See* section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/42-social-security-amendment-no-2-act-1996.md) of that Act as to the transitional provisions.
+- Section 77(2): amended, on 24 September 2007, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (2) was amended, as from 1 April 1997, by section 33(1) Social Security Amendment Act 1996 (1996 No 20) by inserting “, or a widow's benefit or a domestic purposes benefit for a work-tested beneficiary,”.
 - Subsection (2) was amended, as from 1 January 1998, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting “young job seeker's allowance” for “job search allowance”.
 - Subsection (2) was amended, as from 1 October 1998, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19) by substituting “a community wage, an emergency benefit, an independent youth benefit, or a widow's benefit or domestic purposes benefit for a work-tested beneficiary” for “a sickness, training, unemployment, independent youth, or emergency benefit, or a widow's benefit or a domestic purposes benefit for a work-tested beneficiary, or a young job seeker's allowance”.
@@ -7780,6 +7920,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 - Subsection (2) was amended, as from 10 March 2003, by section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by omitting “or a widow's benefit or domestic purposes benefit”.
 - Subsection (3) was substituted, as from 1 July 1993, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/42-social-security-amendment-no-2-act-1996.md) Social Security Amendment Act (No 2) 1996 (1996 No 42). *See* section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/42-social-security-amendment-no-2-act-1996.md) of that Act as to the transitional provisions.
 - Subsection (3) was substituted, as from 1 April 1997, by section 33(2) Social Security Amendment Act 1996 (1996 No 20).
+- Section 77(3): amended, on 24 September 2007, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (3) was amended, as from 1 January 1998, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting “young job seeker's allowance” for “job search allowance”.
 - Subsection (3) was amended, as from 1 October 1998, by section [48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19) by substituting “a community wage, an emergency benefit, an independent youth benefit, or a widow's benefit or domestic purposes benefit for a work-tested beneficiary” for “a sickness, training, unemployment, independent youth, or an emergency benefit, or a widow's benefit or a domestic purposes benefit for a work-tested beneficiary, or a young job seeker's allowance”.
 - Subsection (3) was amended, as from 1 February 1999, by section [75(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19) by inserting the words “or invalid's benefit,”.
@@ -7790,6 +7931,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 - Subsection (3A) was amended, as from 1 February 1999, by section [75(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) Social Security Amendment Act 1998 (1998 No 19) by inserting “(not being a work-tested spouse of an invalid's beneficiary)”.
 - Subsection (3A) was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or partner” after “spouse”.
 - Subsection (4)(a) was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or partner” after “spouse”.
+- Section 77(4)(b): substituted, on 24 September 2007, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - As from 1 October 1998, references to “Director-General” were replaced by references to “chief executive”, pursuant to section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
@@ -7841,7 +7983,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 
 (2) A benefit is subject to a stand down, and commences on a date calculated in accordance with section [80BA](#DLM364384), if—
 
-- (a) the benefit is a work-tested benefit (other than an independent youth benefit granted to a person undertaking employment-related training) and the applicant is not subject to a non-entitlement period; or
+- (a) the benefit is a work-tested benefit or an independent youth benefit (other than an independent youth benefit granted to a person undertaking employment-related training or who is enrolled in a course of secondary instruction) and the applicant is not subject to a non-entitlement period; or
 - (b) the benefit is a widow's benefit, a domestic purposes benefit, a sickness benefit, or an invalid's benefit.
 
 (3) Subsection [(2)](#DLM364308) of this section is subject to subsections [(5) to (10)](#DLM364308) of this section (which relate to exemptions from the benefit stand down).
@@ -7905,6 +8047,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 
 - Section 80 was substituted, as from 20 October 1972, by section [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) Social Security Amendment Act 1972 (1972 No 133).
 - Subsection (1) was amended, as from 1 April 1994, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting “transitional retirement benefit,”.
+- Section 80(2)(a): amended, on 24 September 2007, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (2B) was amended, as from 1 April 1994, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting “or a transitional retirement benefit”.
 - Subsection (5A) was inserted, as from 9 December 1994, by section 3 Social Security Amendment Act (No 2) 1994 (1994 No 142).
 - Subsection (8) proviso (a) and (b) were amended, as from 1 April 1994, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting “or of a transitional retirement benefit”.
@@ -8225,16 +8368,9 @@ but does not include—
   - (i) On the date of the beneficiary's death; or
   - (ii) On a date set by the chief executive (being a date no later than 4 weeks after the date of the beneficiary's death).
 
-(6) A widow's benefit or a domestic purposes benefit, or a rate of that benefit, ends 8 weeks after the beneficiary stops caring for a dependent child or a sick or infirm person if—
+(6) A benefit or a rate of benefit payable to a sole parent ends 8 weeks after the beneficiary stops caring for the dependent child concerned if the beneficiary stops caring for the child because of a sudden change of circumstances beyond the beneficiary's control.
 
-- (a) The beneficiary is receiving—
-  - (i) The widow's benefit under section [21(1)(a)](#DLM361067) of this Act; or
-  - (ii) The domestic purposes benefit under section [27B](#DLM361221) or section [27G](#DLM361308) of this Act; and
-- (b) The beneficiary—
-  - (i) Stops caring for the dependent child because of a sudden change of circumstances which was beyond the beneficiary's control; or
-  - (ii) Stops caring for the sick or infirm person because that person has died or is admitted to hospital.
-
-(6A) *\[Not-in-force\]*
+(6A) A domestic purposes benefit under [section 27G](#DLM361308) or a rate of that benefit ends 8 weeks after the beneficiary stops caring for the sick or infirm person concerned if the beneficiary stops caring for the sick or infirm person because the person dies, or is admitted to hospital, or enters residential care.
 
 (7) An orphan's benefit or unsupported child's benefit ends—
 
@@ -8254,6 +8390,8 @@ but does not include—
 - Subsection (5)(a) was repealed, as from 26 September 2002, by section [18(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Subsection (5)(b) was amended, as from 26 September 2002, by section [18(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28) by omitting “other”.
 - As from 1 October 1998, references in this section to “Director-General” were replaced by references to “chief executive”, pursuant to section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 80BD(6): substituted, on 24 September 2007, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80BD(6A): inserted, on 24 September 2007, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -9264,13 +9402,71 @@ In this Part, unless the context otherwise requires,—
 
 #### 96A Unemployment benefit: pre-benefit activities
 
-*\[Not-in-force\]*
+(1) This section applies to a person who contacts the department requesting financial assistance on or after the commencement of this section.
+
+(2) If the chief executive considers that the appropriate financial assistance for the person would be an unemployment benefit, the chief executive may (for the purpose stated in [section 1A(a)(ii)](#DLM1001030)) require him or her to do any or all of the following:
+
+- (a) undertake one or more stated pre-benefit activities:
+- (b) at any time before an unemployment benefit commences, attend and participate in any interview for an opportunity of suitable employment to which the person is referred by the chief executive:
+- (c) at any time before an unemployment benefit commences, accept any offer of suitable employment (whether or not the offer results from an interview of the kind described in paragraph (b)).
+
+(3) A requirement under subsection (2) may be oral or written.
+
+(4) A pre-benefit activity stated under subsection (2)(a) must be available for the person to undertake not later than 10 working days after the date of first contact.
+
+(5) The chief executive is not required to investigate the person's claim for an unemployment benefit under [section 12](#DLM360927) unless satisfied that the person has undertaken any required pre-benefit activities.
+
+(6) Subsection (5) applies whether or not the person has completed the form of application for an unemployment benefit.
+
+(7) If the person fails to undertake any required pre-benefit activities within 20 working days after the date of first contact, any application for an unemployment benefit the person has made lapses.
+
+(8) Subsection (7) overrides [section 11D(5)](#DLM1001034).
+
+(9) This subsection applies to a person if the chief executive considers that he or she has, without a good and sufficient reason, failed to comply with a requirement under paragraph (b) or (c) of subsection (2).
+
+(10) If subsection (9) applies to a person, the chief executive must, as the case requires,—
+
+- (a) refuse to grant the person an unemployment benefit; or
+- (b) terminate any grant of unemployment benefit already made to the person.
+
+(11) This subsection applies to a person if—
+
+- (a) his or her application for an unemployment benefit has lapsed under subsection (7); or
+- (b) he or she has been refused an unemployment benefit under subsection (10)(a); or
+- (c) his or her grant of unemployment benefit has been terminated under subsection (10)(b).
+
+(12) A person to whom subsection (11) applies cannot become entitled to an unemployment benefit without applying for it again and establishing his or her eligibility to receive it.
+
+(13) In this section, **pre-benefit activity**—
+
+- (a) means any of the following:
+  - (i) attending and participating in an employment related seminar provided by the department, or by any other person approved by the chief executive for the purpose:
+  - (ii) attending and participating in employment related training approved by the chief executive for the purpose:
+  - (iii) attending and participating in any interview with an officer of the department:
+  - (iv) completing any self-assessment or planning required by the chief executive:
+  - (v) any other activity specified in regulations under [section 132J](#DLM366038); but
+- (b) does not include activity in the community.
+
+<details><summary>Amendment history</summary>
+
+- Section 96A: inserted, on 24 September 2007, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+
+</details>
 
 <a id="DLM365226"></a>
 
 #### 96B Department must explain obligations in relation to pre-benefit activities
 
-*\[Not-in-force\]*
+The chief executive must take reasonable and appropriate steps to make every person on whom requirements are placed under [section 96A(2)](#DLM365225) aware of—
+
+- (a) the person's obligations in relation to the requirements; and
+- (b) the consequences of failure to comply with the requirements.
+
+<details><summary>Amendment history</summary>
+
+- Section 96B: inserted, on 24 September 2007, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+
+</details>
 
 <a id="DLM365227"></a>
 
@@ -9278,15 +9474,18 @@ In this Part, unless the context otherwise requires,—
 
 (1) A person granted an unemployment benefit is subject to the work test from the time that payment of the unemployment benefit commences.
 
-(2) From the time that payment of an unemployment benefit commences, the spouse or partner of a person granted an unemployment benefit at a work-test married rate must—
+(2) From the time that payment of an unemployment benefit commences, the spouse or partner of a person granted an unemployment benefit at a work-tested married rate—
 
-- (a) comply with a request under section [60HA](#DLM362309); or
-- (b) if he or she is a work-tested spouse or partner, comply with the work test.
+- (a) must comply with—
+  - (i) a requirement under [section 60Q](#DLM362513); and
+  - (ii) any other obligation arising under any of [sections 60Q to 60S](#DLM362513); or
+- (b) if he or she is a work-tested spouse or partner, must comply with the work test.
 
 <details><summary>Amendment history</summary>
 
 - Section 97 was substituted, as from 29 September 1969, by section 14 Social Security Amendment Act 1969 (1969 No 46.).
 - Subsections (1) and (2) were repealed, as from 14 November 1973, by section [22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) Social Security Amendment Act 1973 (1973 No 34).
+- Section 97(2): substituted, on 24 September 2007, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (3) was amended, as from 1 January 1978, by section [27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md) Social Security Amendment Act (No 2) 1977 (1977 No 133) by substituting paras (a), (b) and (c) for the former paras (a) and (b).
 - Subsection (4) was amended, as from 1 October 1969, by section 6(1) Social Security Amendment Act 1970 (1970 No 9) by substituting “or where any specialist provides any specialist medical services for such a person who has not been referred to him by another medical practitioner, the person by whom the fee in respect of those services is paid to the medical practitioner or specialist” for “the person by whom the fee in respect of these services is paid to the medical practitioner”.
 - Subsection (4) was amended, as from 1 November 1972, by section [34(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) Social Security Amendment Act 1972 (1972 No 133) by substituting “$1.25” for “75 cents”.
@@ -9355,7 +9554,7 @@ In this Part, unless the context otherwise requires,—
 (4) If an applicant for an unemployment benefit has a spouse or partner who is ineligible for a benefit because of—
 
 - (a) The application of section [60H](#DLM362182) (which relates to voluntary unemployment or loss of employment through misconduct etc); or
-- (ab) the application of section [117](#DLM365398) (which relates to sanctions that may be imposed for failures to comply with work test and work preparation interviews and exercises); or
+- (ab) the application of section [117](#DLM365398) (which relates to sanctions that may be imposed for failures to comply with work test or other obligations and work preparation interviews and exercises); or
 - (b) A strike, either by himself or herself, or by fellow members of the same union (as defined in section [91(2)](#DLM365159)) at the same place of employment,—
 
 then the rate of unemployment benefit that the applicant is entitled to receive during the period of non-entitlement of the spouse or partner is the appropriate rate in clause 5 of Schedule 9.
@@ -9377,6 +9576,7 @@ then the rate of unemployment benefit that the applicant is entitled to receive 
 - Subsection (4) was amended, as from 1 July 2001, by section [26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1) by substituting “an unemployment benefit” for “a community wage”, and by substituting “unemployment benefit” for “community wage”.
 - Subsection (4) was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting the words “or partner” after the word “spouse” in both places it appears.
 - Subsection (4)(ab) was inserted, as from 15 April 2005, by section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 99(4)(ab): amended, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (4)(b) was amended, as from 1 July 2001, by section [26(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1) by substituting “union” for “employees organisation (as defined in section 91(2)”.
 
 </details>
@@ -9470,22 +9670,28 @@ then the rate of unemployment benefit that the applicant is entitled to receive 
 - (b) to accept any offer of suitable employment, whether full-time employment, part-time work, temporary employment, or employment that is seasonal or subsidised; and
 - (c) to attend and participate in an interview for any opportunity of suitable employment to which the beneficiary is referred by the chief executive; and
 - (d) when required by the chief executive, to attend and participate in any interview with an officer of the department or other person on behalf of the chief executive; and
-- (da) *\[Not-in-force\]*
-- (e) when required by the chief executive, to co-operate in the development of a job seeker agreement to the satisfaction of the chief executive, and then to sign it; and
-- (f) when required to by the chief executive, to select at least 1 job seeker development activity from a list of activities that the chief executive considers are suitable for the beneficiary, and to include it or them in the beneficiary's job seeker agreement; and
-- (g) once the person has signed a job seeker agreement,—
+- (da) to undertake planning for employment:
+- (e) if required by the chief executive, to co-operate to the satisfaction of the chief executive in developing a job-seeker agreement and then to sign it; and
+- (f) if required to by the chief executive, to include in the beneficiary's job-seeker agreement a job-seeker development activity that the chief executive considers is suitable for the beneficiary; and
+- (g) once the person has signed a job-seeker agreement,—
   - (i) to undertake the job-search activities set out in the agreement; and
-  - (ii) to undertake and complete any job seeker development activity or recognised community activity set out in the agreement (subject to the chief executive taking reasonable steps to arrange for the beneficiary to undertake the activity); and
-  - (iii) to undertake and complete any other activities set out in the agreement.
-- (h) *\[Not-in-force\]*
+  - (ii) to undertake and complete any job-seeker development activity or recognised community activity described in the agreement (subject to the chief executive's taking reasonable steps to arrange for the person to undertake the activity); and
+  - (iii) to undertake and complete any other activities set out in the agreement; and
+- (h) in the case of a beneficiary to whom subsection (2B) applies, to undertake, when required by the chief executive, any activity (including rehabilitation but not medical treatment) the chief executive considers suitable for the beneficiary to improve the beneficiary's work-readiness or prospects for employment.
 
-(2A) *\[Not-in-force\]*
+(2A) A person—
 
-(2B) *\[Not-in-force\]*
+- (a) cannot be required to include in his or her job seeker agreement provisions relating to his or her undertaking activity in the community; and
+- (b) cannot be required under subsection (1) to undertake activity in the community (whether or not it is included in his or her job seeker agreement).
 
-(2C) *\[Not-in-force\]*
+(2B) Subsection (2)(h) applies whether or not a beneficiary is subject to a sanction for failing to comply with the work test.
 
-(3) The failure by a beneficiary to undertake or complete a recognised community activity, as set out in his or her job seeker agreement, is not a failure to comply with a work test obligation for the purpose of section [115(1)(a)](#DLM365386).
+(2C) This subsection applies to a work-tested beneficiary who—
+
+- (a) has not been required to co-operate in developing a job-seeker agreement in accordance with subsection (2)(e); or
+- (b) has not signed, or has failed or refused to co-operate in developing or signing, a job-seeker agreement in accordance with subsection (2)(e).
+
+(3) The failure by a beneficiary to undertake or complete a recognised community activity or activity in the community, as set out in his or her job seeker agreement, is not a failure to comply with a work test obligation for the purpose of section [115(1)(a)](#DLM365386).
 
 (4) The employment referred to in subsection [(2)(a)](#DLM365290) is,—
 
@@ -9494,19 +9700,26 @@ then the rate of unemployment benefit that the applicant is entitled to receive 
 
 (5) The work test does not apply to a work-tested beneficiary if the chief executive is satisfied that the beneficiary is undertaking employment of the kind required to satisfy the work test for that beneficiary.
 
-(6) The work test obligations apply,—
+(6) A work test obligation set out in subsection (2) does not apply on any day unless—
 
-- (a) *\[Repealed\]*
-- (aa) *\[Repealed\]*
-- (b) in the case of any other work-tested beneficiary, on any 5 days of the week determined by the chief executive after consultation with the beneficiary, which must not include—
-  - (i) a Saturday, except by agreement with the beneficiary; or
-  - (ii) a Sunday.
+- (a) the day is a day between Monday and Friday (inclusive); or
+- (b) regulations under this Act provide (in relation to the obligation, obligations that include it, or all obligations) that it applies on that day of the week.
 
 <details><summary>Amendment history</summary>
 
 - Part 2 (sections 87 to 123A) was repealed, as from 1 July 1993, by section [24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 - Sections 101 to 123D were inserted, as from 1 October 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 102 was substituted, as from 1 July 2001, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
+- Section 102(2)(da): inserted, on 24 September 2007, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 102(2)(e): substituted, on 24 September 2007, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 102(2)(f): substituted, on 24 September 2007, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 102(2)(g): substituted, on 24 September 2007, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 102(2)(h): added, on 24 September 2007, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 102(2A): inserted, on 24 September 2007, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 102(2B): inserted, on 24 September 2007, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 102(2C): inserted, on 24 September 2007, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 102(3): amended, on 24 September 2007, by [section 40(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 102(6): substituted, on 24 September 2007, by [section 40(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (6)(a) was repealed, as from 2 July 2007, by section [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) Social Security Amendment Act 2007 (2007 No 20). *See* section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of that Act for transitional arrangements for financially disadvantaged people.
 - Subsection (6)(aa) was inserted, as from 26 September 2002, by section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Subsection (6)(aa) was repealed, as from 2 July 2007, by section [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) Social Security Amendment Act 2007 (2007 No 20). *See* section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of that Act for transitional arrangements for financially disadvantaged people.
@@ -9623,7 +9836,7 @@ then the rate of unemployment benefit that the applicant is entitled to receive 
 
 #### 105A Description of job seeker agreement and responsibilities arising from it
 
-(1) A job seeker agreement is a statutory agreement in which—
+(1) A job seeker agreement is a statutory agreement and plan for obtaining employment in which—
 
 - (a) the chief executive sets out what the department will do to assist a work-tested beneficiary to obtain employment, improve his or her employment prospects, or both; and
 - (b) the beneficiary acknowledges the responsibilities arising out of receipt of the benefit or (in the case of a work-tested spouse or partner) payment of part of the benefit in respect of the spouse or partner.
@@ -9643,6 +9856,7 @@ then the rate of unemployment benefit that the applicant is entitled to receive 
 <details><summary>Amendment history</summary>
 
 - Sections 105A to 105D were inserted, as from 1 July 2001, by section [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
+- Section 105A(1): amended, on 24 September 2007, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (1)(b) was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting the words “or partner” after the word “spouse” in both places it appears.
 
 </details>
@@ -9952,30 +10166,31 @@ A notice may be given under section [113](#DLM365374) to a person—
 
 #### 115A Failure to comply with obligations under section 60GAB
 
-*\[Not-in-force\]*
+The sanctions stated in [section 117](#DLM365398) must be imposed on a person who is required to comply with an obligation under [section 60GAB](#DLM362173) if the chief executive considers that the person has, without a good and sufficient reason, failed to comply with it.
+
+<details><summary>Amendment history</summary>
+
+- Section 115A: inserted, on 24 September 2007, by [section 42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+
+</details>
 
 <a id="DLM365391"></a>
 
 #### 116 Failure to participate in activity under section [60HA](#DLM362309)
 
-(1) The sanctions in section [117](#DLM365398) may be imposed on a person who is required to comply with a request under section [60HA](#DLM362309) if the chief executive considers that the person has, without a good and sufficient reason, failed to comply with a request under that section.
-
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 4 December 1968, by section 7(1) Social Security Amendment Act 1968 (1968 No 44) by inserting the words “or elsewhere”.
-- Subsection (2) was amended, as from 28 September 1982, by section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) Social Security Amendment Act 1982 (1982 No 16) by inserting the words “for chiropractic services”.
-- Part 2 (sections 87 to 123A) was repealed, as from 1 July 1993, by section [24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Sections 101 to 123D were inserted, as from 1 October 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Subsection (1A) was inserted, as from 1 April 2001, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
-- Sections 115 to 117 were substituted, and section 118 was repealed, as from 1 July 2001, by section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
+- Section 116: repealed, on 24 September 2007, by [section 32(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365398"></a>
 
 #### 117 Sanctions that may be imposed for failures
 
-(1) The sanctions that the chief executive must apply in respect of failures under section [115](#DLM365386) or section [116](#DLM365391) are,—
+(1) The sanctions that the chief executive must apply in respect of failures under section [115](#DLM365386) or section [115A](#DLM365390) are,—
 
 - (a) for a first failure, suspension of the person's benefit until the person recomplies:
 - (b) for a second failure (being a failure that occurs after the person has recomplied following a first failure), suspension of the person's benefit until the person recomplies:
@@ -9993,6 +10208,7 @@ A notice may be given under section [113](#DLM365374) to a person—
 - Part 2 (sections 87 to 123A) was repealed, as from 1 July 1993, by section [24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 - Sections 101 to 123D were inserted, as from 1 October 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Sections 115 to 117 were substituted, and section 118 was repealed, as from 1 July 2001, by section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
+- Section 117(1): amended, on 24 September 2007, by [section 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -10023,11 +10239,11 @@ A notice may be given under section [113](#DLM365374) to a person—
   - (i) It is not of a kind to which that particular section applies; or
   - (ii) It occurred more than 12 months before the failure for which the calculation is made if, during that period, that beneficiary has not incurred a failure to which any of those sections applies.
 
-(2) For the purpose of subsection [(1)(b)(ii)](#DLM365408), a failure under section [115](#DLM365386) or section [116](#DLM365391) is considered to have occurred on the date the chief executive decides he or she is satisfied the beneficiary has failed, without a good and sufficient reason, to comply with the appropriate work test obligation.
+(2) For the purpose of subsection [(1)(b)(ii)](#DLM365408), a failure under section [115](#DLM365386) or section [115A](#DLM365390) is considered to have occurred on the date the chief executive decides he or she is satisfied the beneficiary has failed, without a good and sufficient reason, to comply with the appropriate work test obligation or other obligation imposed by this Act.
 
 (3) In determining whether a benefit has been continuously paid in respect of the beneficiary, the chief executive must disregard any period during which the benefit was cancelled or suspended because the beneficiary commenced in employment that continued for less than 10 working days.
 
-(4) Nothing in subsection [(1)(b)(ii)](#DLM365408) affects the implementation, after the 12-month period, of a sanction based on any prior calculation of the number of failures by a person to comply with the work test.
+(4) Nothing in subsection [(1)(b)(ii)](#DLM365408) affects the implementation, after the 12-month period, of a sanction based on any prior calculation of the number of failures by a person to comply with the the appropriate work test obligation or other obligation imposed by this Act.
 
 (5) In this section, **working day** means a day on which a person was required to work in the employment referred to in subsection [(2)](#DLM365408).
 
@@ -10038,33 +10254,31 @@ A notice may be given under section [113](#DLM365374) to a person—
 - Subsection (1) was amended, as from 1 July 2001, by section [37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1) by substituting “section 117” for “section 115 or section 116 or section 118”.
 - Subsection (1)(a) was substituted, as from 1 July 2001, by section [37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
 - Subsection (2) was amended, as from 1 July 2001, by section [37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1) by substituting “section 115 or section 116” for “any of sections 115, 116, and 118”.
+- Section 119(2): amended, on 24 September 2007, by [section 42(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 119(2): amended, on 24 September 2007, by [section 42(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 119(4): amended, on 24 September 2007, by [section 42(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
 <a id="DLM365415"></a>
 
-#### 120 Effect of sanctions on rate of benefit for persons married or in civil union or de facto relationship
+#### 120 Modified effect in some cases of sanctions on rate of benefit for people married or in civil union or de facto relationship
 
-(1) Where under section [117](#DLM365398) the payment of a benefit is to be suspended or the benefit is to be cancelled, and the benefit is payable at a rate for a person who is married or in a civil union or in a de facto relationship,—
+(1) If the suspension or cancellation under [section 117](#DLM365398) of a benefit payable at a work-test married rate results from the failure of one of the spouses or partners in respect of whom the benefit is paid to comply with a work-test obligation—
 
-- (a) The suspension or cancellation applies only to 50% of the applicable rate of the benefit before any abatement on account of income; and
-- (b) The person's spouse or partner is entitled to receive 50% of that rate of the benefit, and the appropriate Income Test applies to that rate, but at half the abatement rate in that Income Test.
+- (a) it applies to only half the applicable rate of the benefit before any abatement on account of income; and
+- (b) the other spouse or partner is entitled to receive half of that rate (and the appropriate Income Test applies to that rate, but at half the abatement rate in that test).
 
-(2) *\[Repealed\]*
+(2) If the suspension or cancellation under [section 117](#DLM365398) of a benefit payable at a work-test married rate results from the failure of both work-tested spouses or partners in respect of whom the benefit is paid to comply with work-test obligations, and they have one or more dependent children,—
+
+- (a) the suspension or cancellation applies to only half the applicable rate of the benefit before any abatement on account of income; and
+- (b) the spouses or partners are entitled to receive half that rate (and the appropriate Income Test applies to that rate).
+
+(3) Section (2)(b) is subject to [section 83](#DLM364464).
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (sections 87 to 123A) was repealed, as from 1 July 1993, by section [24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Sections 101 to 123D were inserted, as from 1 October 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- The heading to section 120 was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by substituting “rate of benefit for persons married or in civil union” for “married rate of benefit”.
-- The heading to section 120 was amended, as from 1 April 2007, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or de facto relationship” after “union”.
-- Subsection (1) was amended, as from 1 July 2001, by section [43(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1) by substituting “section 117” for “section 115 or section 116”.
-- Subsection (1) was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by substituting “rate for a person who is married or in a civil union” for “married rate” in the first place they appear.
-- Subsection (1) was amended, as from 1 April 2007, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or in a de facto relationship” after “union”.
-- Subsection (1)(a) was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by omitting “married”.
-- Subsection (1)(b) was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by omitting “married”.
-- Subsection (1)(b) was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or partner” after “spouse”.
-- Subsection (2) was repealed, as from 1 July 2001, by section [43(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
+- Section 120: substituted, on 24 September 2007, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
@@ -10091,32 +10305,34 @@ Where under section [60H](#DLM362182) or section [117](#DLM365398) the payment o
 
 #### 122 Meaning of recompliance
 
-In relation to a failure under section [115](#DLM365386) or section [116](#DLM365391), a person recomplies (for the purpose of section [117](#DLM365398)) if the person remedies the relevant failure or, if it is not possible to remedy the failure, the person undertakes to the satisfaction of the chief executive,—
+In relation to a failure under section [115](#DLM365386) or section [115A](#DLM365390), a person recomplies (for the purpose of section [117](#DLM365398)) if the person remedies the relevant failure or, if it is not possible to remedy the failure, the person undertakes to the satisfaction of the chief executive,—
 
 - (a) in the case of a work-tested beneficiary, some other activity specified in the person's job seeker agreement or, if there is no other activity specified, a job seeker development activity approved by the chief executive; or
-- (b) in any other case, some other activity of the kind specified in section [60HA](#DLM362309) and approved by the chief executive.
+- (b) in any other case, some other activity of the kind specified in section [60GAB(5)](#DLM362173) and approved by the chief executive.
 
 <details><summary>Amendment history</summary>
 
+- Section 122: amended, on 24 September 2007, by [section 42(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (1) was amended, as from 17 July 1970, by section 7 Social Security Amendment Act 1970 (1970 No 9) by inserting “or fixed by any regulations for the time being in force under this Act”.
 - Subsection (8A) was inserted, as from 14 November 1973, by section 27(1) Social Security Amendment Act 1970 (1970 No 9).
 - Subsection (12) was inserted, as from 14 November 1973, by section 27(2) Social Security Amendment Act 1970 (1970 No 9).
 - Part 2 (sections 87 to 123A) was repealed, as from 1 July 1993, by section [24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 - Sections 101 to 123D were inserted, as from 1 October 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 122 was substituted, as from 1 July 2001, by section [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
+- Section 122(b): amended, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 
 </details>
 
 <a id="DLM365439"></a>
 
-#### 123 Effect of ceasing to be subject to obligation to comply with section [60HA](#DLM362309) or work test
+#### 123 Effect of ceasing to be subject to obligation to comply with section [60HA](#DLM362309) or obligations under section 60GAB or work test
 
 (1) This section applies to a person—
 
 - (a) Whose benefit has been suspended, or who is not entitled to a benefit for 13 weeks, under section [60H](#DLM362182) or section [117](#DLM365398); and
 - (b) Who either—
   - (i) Ceases to be a work-tested beneficiary (other than because of the imposition of that suspension or 13-week period); or
-  - (ia) ceases to be a beneficiary who is required to comply with a request under section [60HA](#DLM362309) (other than because of the imposition of that suspension or 13-week period); or
+  - (ia) ceases to be a beneficiary who is required to comply with a request under section [60HA](#DLM362309) or obligations under [section 60GAB](#DLM362173) (other than because of the imposition of that suspension or 13-week period); or
   - (ii) Obtains, under section [105](#DLM365312), an exemption from the work test or an exemption from complying with section [60HA](#DLM362309).
 
 (2) From the date the chief executive decides he or she is satisfied this section applies to a person,—
@@ -10130,6 +10346,7 @@ In relation to a failure under section [115](#DLM365386) or section [116](#DLM36
 
 <details><summary>Amendment history</summary>
 
+- Section 123 heading: amended, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (1)(ga) was inserted, as from 14 November 1973, by section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) Social Security Amendment Act 1973 (1973 No 34).
 - Subsection (1)(h) was amended, as from 17 July 1970, by section 8 Social Security Amendment Act 1970 (1970 No 9) by inserting “or not to be specialist medical services”.
 - Subsection (1)(i) was repealed, as from 7 June 1967, by section 13 Social Security Amendment Act 1967 (1967 No 4).
@@ -10137,6 +10354,7 @@ In relation to a failure under section [115](#DLM365386) or section [116](#DLM36
 - Part 2 (sections 87 to 123A) was repealed, as from 1 July 1993, by section [24(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295159) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
 - Sections 101 to 123D were inserted, as from 1 October 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Subsection (1)(a) was amended, as from 1 July 2001, by section [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1) by substituting “section 117” for “section 115 or section 116”.
+- Section 123(1)(b)(ia): amended, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (1)(b)(ia) was inserted, as from 1 July 2001, by section [39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
 - Subsection (1)(b)(ii) was amended, as from 1 July 2001, by section [39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1) by inserting “or an exemption from complying with section 60HA”.
 
@@ -10183,11 +10401,11 @@ In relation to a failure under section [115](#DLM365386) or section [116](#DLM36
 
 (3) Despite subsection [(2)(b)](#DLM365457), if the person applies for a benefit, the chief executive must grant the person a benefit during the person's satisfactory participation in the approved activity or activities.
 
-(4) ) Payment of a benefit granted under subsection [(3)](#DLM365457) is subject to the condition that the person is liable to repay the whole of any amount paid during the non-entitlement period if he or she fails to complete a continuous period of 6 weeks of satisfactory participation in an approved activity or activities, or fails to continue satisfactory participation until the end of the non-entitlement period (whichever is earlier).
+(4) Payment of a benefit granted under subsection [(3)](#DLM365457) is subject to the condition that the person is liable to repay the whole of any amount paid during the non-entitlement period if he or she fails to complete a continuous period of 6 weeks of satisfactory participation in an approved activity or activities, or fails to continue satisfactory participation until the end of the non-entitlement period (whichever is earlier).
 
 (5) No obligation to repay under subsection [(4)](#DLM365457) arises if the reason for the person's failure is that he or she—
 
-- (a) ceases to be a work-tested beneficiary or a beneficiary required to comply with a request under section [60HA](#DLM362309); or
+- (a) ceases to be a work-tested beneficiary or a beneficiary required to comply with a request under section [60HA](#DLM362309) or obligations under [section 60GAB](#DLM362173); or
 - (b) obtains, under section [105](#DLM365312), an exemption from the work test or an exemption from complying with section [60HA](#DLM362309).
 
 (6) If the person is still entitled to the benefit at the end of the period of satisfactory participation or non-entitlement (as the case may be), payment of the benefit is no longer subject to the condition in subsection [(4)](#DLM365457).
@@ -10198,6 +10416,7 @@ In relation to a failure under section [115](#DLM365386) or section [116](#DLM36
 
 - Sections 101 to 123D were inserted, as from 1 October 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Sections 123B and 123C were substituted, as from 1 July 2001, by section [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
+- Section 123B(5)(a): amended, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (7) was amended, as from 26 September 2002, by section [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by substituting “86(1)” for “86(1A)”.
 
 </details>
@@ -10209,7 +10428,7 @@ In relation to a failure under section [115](#DLM365386) or section [116](#DLM36
 (1) In this section, **person A** is a person—
 
 - (a) who, in accordance with his or her job seeker agreement or under section [122](#DLM365432) or section [123B](#DLM365457), is doing work as part of a job seeker activity; or
-- (b) who is a beneficiary and, in accordance with a personal development and employment plan or otherwise, is doing work as part of an employment-related activity or activity in the community arranged by the department.
+- (b) who is a beneficiary and, in accordance with a personal development and employment plan or a requirement under [section 60GAB](#DLM362173) or otherwise, is doing work as part of an employment-related activity or activity in the community arranged by the department.
 
 (2) The [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) and the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) apply to person A and the person providing the work that person A is doing, as if person A were the employee of the person providing the work.
 
@@ -10223,6 +10442,7 @@ In relation to a failure under section [115](#DLM365386) or section [116](#DLM36
 - Sections 123B and 123C were substituted, as from 1 July 2001, by section [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) Social Security Amendment Act 2001 (2001 No 1).
 - Subsection (1) was substituted, as from 26 September 2002, by section [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Subsection (1)(a) was amended, as from 2 July 2007, by section [14(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) Social Security Amendment Act 2007 (2007 No 20) by omitting “or an activity in the community”. *See* section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of that Act for transitional arrangements for financially disadvantaged people.
+- Section 123C(1)(b): amended, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (1)(b) was amended, as from 2 July 2007, by section [14(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) Social Security Amendment Act 2007 (2007 No 20) by inserting “or activity in the community” after “activity”. *See* section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of that Act for transitional arrangements for financially disadvantaged people.
 
 </details>
@@ -11006,7 +11226,21 @@ Without limiting the general power to make regulations conferred by section [132
 
 #### 132J Regulations stating pre-benefit activities
 
-*\[Not-in-force\]*
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations stating pre-benefit activities for the purposes of [section 96A](#DLM365225).
+
+(2) The Minister must not recommend the making of regulations under subsection (1) unless, in his or her opinion, each pre-benefit activity concerned is likely to—
+
+- (a) increase the awareness of the people undertaking it of opportunities for employment; or
+- (b) strengthen incentives for the people undertaking it to move into employment; or
+- (c) facilitate the movement of the people undertaking it into employment.
+
+(3) This section does not limit [section 132](#DLM365893).
+
+<details><summary>Amendment history</summary>
+
+- Section 132J: inserted, on 24 September 2007, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+
+</details>
 
 <a id="DLM366039"></a>
 
@@ -13174,3 +13408,17 @@ ss [61DB](#DLM362709), [61DD](#DLM362759), [61EA(3)](#DLM362856), [69C(1)](#DLM3
 - Schedule 31: clauses 11 and 12 were amended, as from 1 April 2007, by clause [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/60-social-security-rates-of-benefits-and-allowances-order-2007.md) Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60) by substituting “510.01” and “742.05” for “506.47” and “735.62”, respectively.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Social Security Act 1964. It incorporates all the amendments to the Social Security Act 1964 as at 24 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Social Security Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) (2007 No 20)
