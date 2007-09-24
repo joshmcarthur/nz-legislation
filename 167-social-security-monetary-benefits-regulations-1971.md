@@ -2,6 +2,7 @@
 title: "Social Security (Monetary Benefits) Regulations 1971"
 work: "secondary-legislation/pco-drafted/1971/167"
 number: "SR 1971/167"
+made: "1971-07-26"
 gazetted: "1971-07-29"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1971-07-29"
 
 # Social Security (Monetary Benefits) Regulations 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1971/167-social-security-monetary-benefits-regulations-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1971/167-social-security-monetary-benefits-regulations-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1971/167-social-security-monetary-benefits-regulations-1971.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1971/167/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1971/167-social-security-monetary-benefits-regulations-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1971/167-social-security-monetary-benefits-regulations-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1971/167-social-security-monetary-benefits-regulations-1971.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1971/167/en/2007-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Social Security Department.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Monetary Benefits) Regulations 1971: revoked, on 24 September 2007, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md) of the Social Security (Monetary Benefits) Regulations 2007 (SR 2007/229).
+
+</details>
 
 PURSUANT to the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -327,3 +340,17 @@ These regulations replace the Social Security (Monetary Benefits) Regulations 19
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 29 July 1971.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Social Security (Monetary Benefits) Regulations 1971. It incorporates all the amendments to the Social Security (Monetary Benefits) Regulations 1971 as at 24 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Social Security (Monetary Benefits) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md) (SR 2007/229)
