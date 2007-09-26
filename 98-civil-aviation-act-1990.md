@@ -9,9 +9,15 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2007-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2007-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 September 2007
 
 **Assent:** 8 August 1990
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Transport.
 
@@ -429,6 +435,8 @@ In this Act, unless the context otherwise requires,—
 
 **Security designated navigation installation** means a navigation installation for the time being designated as a security navigation installation under section [82](#DLM217803) of this Act.
 
+**security enhanced area** means an area that the Director has declared to be a security enhanced area under [section 84(1A)](#DLM217805)
+
 **Service charter** means a service charter prepared and made available to the public under section [72G](#DLM217428) of this Act.
 
 <details><summary>Amendment history</summary>
@@ -450,6 +458,8 @@ In this Act, unless the context otherwise requires,—
 
 </details>
 
+**sterile area** means the area at an aerodrome, between the passenger inspection and screening station and the aircraft, into which access is strictly controlled
+
 **unruly passenger offence** —
 
 - (a) means an offence against Part [5A](#DLM217101); and
@@ -462,6 +472,13 @@ In this Act, unless the context otherwise requires,—
 </details>
 
 1964 No 68 s 2; 1968 No 39 s 16(1); 1969 No 9 s 2; 1973 No 6 s 6(1); [1976 No 122](../1976/122-tokelau-amendment-act-1976.md#DLM439956) s [3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964); 1976 No 153 s 2; 1977 No 146 s 2; 1987 No 108 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **security enhanced area**: inserted, on 26 September 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 2 **sterile area**: inserted, on 26 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
 
 <a id="DLM215582"></a>
 
@@ -3335,6 +3352,23 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 </details>
 
+<a id="DLM1031175"></a>
+
+#### 56A Security check offences
+
+(1) Every person commits an offence who, in relation to a security check of that person,—
+
+- (a) provides information that the person knows is false or misleading in a material particular; or
+- (b) fails to disclose, without reasonable excuse, information that the person knows to be materially relevant.
+
+(2) Every person who commits an offence under subsection (1) is liable to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 56A: inserted, on 26 September 2007, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
 ### Infringement offences
 
 <a id="DLM216978"></a>
@@ -4707,6 +4741,130 @@ The Minister shall ensure that aviation security services are provided at all se
 
 </details>
 
+<a id="DLM1031110"></a>
+
+#### 77F Powers and duties of Director relating to security checks
+
+(1) The Director may carry out a security check of a person who falls within a category of persons specified in the rules as requiring a security check if—
+
+- (a) the security check is for the purpose of determining whether the person poses a threat to aviation security; and
+- (b) the person consents.
+
+(2) If a person refuses consent to a security check under subsection (1), the person may not be granted any authorisation under the rules if the rules require a favourable security check determination.
+
+(3) The Director may grant a favourable security check determination if the Director decides that the person has undergone an alternative security check that is acceptable to the Director.
+
+(4) For the purpose of determining whether a person poses a threat to aviation security, the Director may—
+
+- (a) seek and receive any information that the Director considers relevant, including (but not limited to) a recommendation made by the New Zealand Security Intelligence Service under [section 4(1)(bb)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969; and
+- (b) give weight to any component of the information as the Director considers appropriate in the circumstances.
+
+(5) If the Director determines that a person does not pose a threat to aviation security, the Director must advise the person of the favourable security check determination.
+
+(6) The Director may reconsider any previous security check determination that the Director has made if—
+
+- (a) new information is made available; or
+- (b) the Director has reason to believe that the person may pose a threat to aviation security.
+
+(7) If the Director proposes to reconsider any previous security check determination, the Director must—
+
+- (a) advise the person to whom the security check determination relates that the Director is reconsidering that determination; and
+- (b) complete the reconsideration of that determination within 20 working days of advising the person under paragraph (a); and
+- (c) if the reconsideration results in an adverse security check determination or a proposed adverse security check determination, initiate the review process set out in [section 77G](#DLM1031108); and
+- (d) if a favourable security check determination is required for any previous authorisation granted to the person under the rules, withdraw that authorisation for—
+  - (i) the period of the reconsideration; and
+  - (ii) any subsequent review period under [section 77G](#DLM1031108); and
+- (e) if a favourable security check determination is required for any previous authorisation granted to the person by any other entity, require that entity to withdraw the authorisation for—
+  - (i) the period of the reconsideration; and
+  - (ii) any subsequent review period under [section 77G](#DLM1031108).
+
+(8) Nothing in this section limits the power of the Director to grant an exemption under [section 37](#DLM216375).
+
+<details><summary>Amendment history</summary>
+
+- Section 77F: inserted, on 26 September 2007, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
+<a id="DLM1031108"></a>
+
+#### 77G Review procedures for security check determinations
+
+(1) If the Director makes an adverse security check determination with respect to a New Zealand person based on a recommendation made by the New Zealand Security Intelligence Service under [section 4(1)(bb)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969, the Director must advise the New Zealand person that the person may lodge a complaint regarding the recommendation with the Inspector-General of Intelligence and Security in accordance with [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996.
+
+(2) If the Director proposes to make an adverse security check determination with respect to a person based on information other than a recommendation made by the New Zealand Security Intelligence Service, the Director must—
+
+- (a) advise the person of the proposed determination and the reasons for the proposed determination; and
+- (b) give the person written notice that, within 20 working days of the date of the notice, the person may—
+  - (i) seek legal advice or assistance with respect to the proposed determination:
+  - (ii) respond to, comment on, or make submissions on the proposed determination:
+  - (iii) provide new information relevant to the proposed determination; and
+- (c) give the person notice of the date on which the proposed determination will, unless the Director decides otherwise, be made (which must be a date that is as soon as practicable after the expiry of the 20-working-day period referred to in paragraph (b)); and
+- (d) consider any response, comment, submission, or new information that the person provides along with the information on which the proposed determination was made; and
+- (e) make a final determination and inform the person and any other affected party of,—
+  - (i) in the case of the person, the final determination and the reasons for the final determination; and
+  - (ii) in the case of any other affected party, the final determination but not the reasons for the final determination.
+
+(3) If the Director proposes to make an adverse security check determination based on a recommendation made by the New Zealand Security Intelligence Service and on information other than that recommendation, the Director must—
+
+- (a) follow the procedure set out in subsection (2) with respect to the information other than the recommendation and advise the person that the proposed determination is based on—
+  - (i) a recommendation made by the New Zealand Security Intelligence Service; and
+  - (ii) information other than the recommendation; and
+- (b) then follow the procedure set out in subsection (1) with respect to the recommendation if—
+  - (i) the Director is satisfied that the information other than the recommendation is no longer sufficient to support an adverse security check determination; and
+  - (ii) the person is a New Zealand person.
+
+(4) If the Director makes a final adverse security check determination, the Director must—
+
+- (a) revoke any authorisation granted to the person by the Director under the rules, if a favourable security check determination is required under the rules for the authorisation; and
+- (b) require any other entity to revoke any authorisation granted to the person, if a favourable security check determination is required under the rules for the authorisation.
+
+(5) For the purposes of this section,—
+
+**Inspector-General of Intelligence and Security** means the person holding office under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996
+
+**New Zealand person** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Section 77G: inserted, on 26 September 2007, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
+<a id="DLM1031183"></a>
+
+#### 77H Offence to carry out activity while authorisation withdrawn or after authorisation revoked
+
+(1) Every person commits an offence who carries out an activity that requires an authorisation—
+
+- (a) during a period when that authorisation has been withdrawn under [section 77F(7)(d) or (e)](#DLM1031110); or
+- (b) if that authorisation has been revoked under [section 77G(4)](#DLM1031108).
+
+(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 77H: inserted, on 26 September 2007, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
+<a id="DLM1031185"></a>
+
+#### 77I Offence to fail to comply with Director's requirement to withdraw or revoke authorisation
+
+(1) Every person commits an offence who fails, without reasonable excuse, to comply with the Director's requirement to—
+
+- (a) withdraw an authorisation under [section 77F(7)(e)](#DLM1031110); or
+- (b) revoke an authorisation under [section 77G(4)(b)](#DLM1031108).
+
+(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 77I: inserted, on 26 September 2007, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
 <a id="DLM217488"></a>
 
 #### 78 Aviation Security Service
@@ -4758,13 +4916,13 @@ The Minister shall ensure that aviation security services are provided at all se
 
 <a id="DLM217494"></a>
 
-#### 80 Functions and duties of Aviation Security Service
+#### 80 Powers, functions, and duties of Aviation Security Service
 
-Without limiting the powers, functions, duties, or responsibilities of the Police under this Act or any other enactment, and without limiting the generality of section [77](#DLM217479) of this Act, the Aviation Security Service shall have the following functions and duties:
+Without limiting the powers, functions, duties, or responsibilities of the Police under this Act or any other enactment, and without limiting the generality of section [77](#DLM217479) of this Act, the Aviation Security Service shall have the following powers, functions, and duties:
 
 - (a) to carry out—
   - (i) crew, passenger, and baggage screening of all international aircraft passenger services; and
-  - (ii) the screening specified in section [77A(1)](#DLM217480) or section [77B(1)](#DLM217483):
+  - (ii) the screening, reasonable searches, or seizures specified in section [77A(1)](#DLM217480) or section [77B(1)](#DLM217483):
 - (ab) to undertake, if necessary, reasonable searches of crew, passengers, baggage, cargo, aircraft, aerodromes, and navigation installations:
 - (b) To carry out aerodrome security patrols and patrols of navigation installations:
 - (c) To review, inquire into, and keep itself informed on security techniques, systems, devices, practices, and procedures related to the protection of civil aviation and persons employed in or using it:
@@ -4780,8 +4938,11 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 <details><summary>Amendment history</summary>
 
+- Section 80 heading: amended, on 26 September 2007, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80: amended, on 26 September 2007, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 80 was amended, as from 20 August 1993, by section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) Civil Aviation Amendment Act 1993 (1993 No 90) by substituting “Director” for “Secretary” wherever it appears.
 - Paragraph (a) was substituted, as from 1 June 2002, by section [19](../2002/15-civil-aviation-amendment-act-2002.md#DLM143169) Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 80(a)(ii): amended, on 26 September 2007, by [section 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Paragraph (ab) was inserted, as from 1 June 2002, by section [19](../2002/15-civil-aviation-amendment-act-2002.md#DLM143169) Civil Aviation Amendment Act 2002 (2002 No 15).
 - Paragraph (ea) was inserted, as from 24 March 2004, by section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) Civil Aviation Amendment Act 2004 (2004 No 8).
 - Paragraph (eb) was inserted, as from 1 December 2004, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) Civil Aviation Amendment Act (No 2) 2004 (2004 No 95). *See* section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of that Act for the transitional provisions relating to rules.
@@ -4811,6 +4972,40 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 <details><summary>Amendment history</summary>
 
 - Section 80A was inserted, as from 1 June 2002, by section [20](../2002/15-civil-aviation-amendment-act-2002.md#DLM143170) Civil Aviation Amendment Act 2002 (2002 No 15).
+
+</details>
+
+<a id="DLM1031190"></a>
+
+#### 80B Power of aviation security officers to search for and seize certain items or substances to be carried on aircraft or into sterile areas
+
+(1) Without limiting [section 80](#DLM217494) of this Act or [section 12(1)](../1972/137-aviation-crimes-act-1972.md#DLM409204) of the Aviation Crimes Act 1972, an aviation security officer may, for the purpose of detecting any item or substance specified in a direction given under [section 77A(1)](#DLM217480) or [77B(1)](#DLM217483), screen or search any person, item, substance, or vehicle—
+
+- (a) before the person, item, substance, or vehicle enters a sterile area:
+- (b) present in a sterile area.
+
+(2) A search undertaken under subsection (1) must be carried out in accordance with the requirements for searches specified in [section 12(2) to (8)](../1972/137-aviation-crimes-act-1972.md#DLM409204) of the Aviation Crimes Act 1972.
+
+(3) If an item or substance specified in [section 11(1)](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the Aviation Crimes Act 1972 or a direction under [section 77A(1)](#DLM217480) or [77B(1)](#DLM217483) is detected in a search undertaken under subsection (1) or [section 80](#DLM217494) of this Act or [section 12](../1972/137-aviation-crimes-act-1972.md#DLM409204) of the Aviation Crimes Act 1972, and an aviation security officer has reasonable grounds to believe that there is no lawful authority or reasonable excuse for the item or substance to be carried on an aircraft or into a sterile area, the aviation security officer may seize and detain the item or substance for the purpose of determining whether there is lawful authority or reasonable excuse for the item or substance to be carried on an aircraft or into a sterile area.
+
+(4) If the aviation security officer determines that the item or substance may be lawfully carried into, or remain in, an aircraft or a sterile area, the aviation security officer must,—
+
+- (a) if practicable, return the item or substance to the person from whom it was seized; or
+- (b) if impracticable to return the item or substance to the person from whom it was seized, deliver the item or substance to the carrier of the aircraft that the person boarded or intended to board when the item or substance was seized.
+
+(5) If the aviation security officer determines that there is no lawful authority or reasonable excuse for the item or substance to be carried on an aircraft or into a sterile area, the aviation security officer may—
+
+- (a) detain the item or substance until it is dealt with in accordance with paragraph (b) or (c); or
+- (b) dispose of or destroy the item or substance; or
+- (c) deliver the item or substance to a member of the police.
+
+(6) If an aviation security officer delivers an item or substance to a member of the police under subsection (5)(c), the aviation security officer must record the delivery and the relevant details of the seizure.
+
+(7) Despite anything in this section, if the aviation security officer has reasonable grounds to believe that an item or substance poses an imminent risk to safety, the aviation security officer may destroy or otherwise dispose of the item or substance.
+
+<details><summary>Amendment history</summary>
+
+- Section 80B: inserted, on 26 September 2007, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 
 </details>
 
@@ -4874,18 +5069,51 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 <a id="DLM217807"></a>
 
-#### 85 Powers of arrest
+#### 85 Powers of arrest and seizure of items or substances
 
 (1) Every aviation security officer is justified in arresting without warrant any person on or in the vicinity of any security designated aerodrome or security designated navigation installation if he or she has reasonable grounds to believe that an offence has been or is being committed by that person against any of the following enactments:
 
-- (a) Sections [3](../1972/137-aviation-crimes-act-1972.md#DLM409172), [4](../1972/137-aviation-crimes-act-1972.md#DLM409173), [5](../1972/137-aviation-crimes-act-1972.md#DLM409174), and [11](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116):
+- (a) Sections [3](../1972/137-aviation-crimes-act-1972.md#DLM409172), [4](../1972/137-aviation-crimes-act-1972.md#DLM409173), [5](../1972/137-aviation-crimes-act-1972.md#DLM409174), [5A](../1972/137-aviation-crimes-act-1972.md#DLM409176), and [11](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116):
 - (b) Section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (which relates to unlawful carriage of firearms, ammunition, or explosives).
+
+(1A) An aviation security officer may—
+
+- (a) search a person arrested under subsection (1):
+- (b) seize any item or substance that may be evidence of an offence against an enactment specified in subsection (1), if the officer has reasonable grounds to believe that—
+  - (i) the person has an item or substance hidden or in clear view on or about his or her person that is evidence of an offence against an enactment specified in subsection (1); and
+  - (ii) the item or substance poses a threat to the safety of the officer or any other person; and
+  - (iii) immediate action is necessary to address the threat.
+
+(1B) An aviation security officer may use reasonable force, or any assistance that is reasonably necessary in the circumstances, to—
+
+- (a) arrest a person under subsection (1):
+- (b) search a person under subsection (1A):
+- (c) seize an item or substance under subsection (1A).
+
+(1C) To avoid doubt, an aviation security officer may search a person under this section whether or not an aviation security officer has previously searched the person under another section of this Act or under the Aviation Crimes Act 1972.
+
+(1D) An aviation security officer who undertakes a search under this section must, within 3 working days of the search, give the Director a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (1A)(b).
 
 (2) Any person called upon to do so by an aviation security officer is justified in assisting him or her in good faith to arrest any person.
 
-(3) An aviation security officer shall as soon as may be practicable deliver any person he or she arrests to a member of the Police.
+(3) An aviation security officer shall as soon as may be practicable deliver any person he or she arrests, and any item or substance he or she seizes, to a member of the Police.
+
+(4) An aviation security officer may seize an item or substance in the possession of a person that the aviation security officer arrests if the aviation security officer has reasonable grounds to believe that the item or substance is evidence of an offence against an enactment specified in subsection (1).
 
 1964 No 68 s 21F; 1976 No 153 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 85 heading: amended, on 26 September 2007, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1)(a): amended, on 26 September 2007, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1A): inserted, on 26 September 2007, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1B): inserted, on 26 September 2007, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1C): inserted, on 26 September 2007, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1D): inserted, on 26 September 2007, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(3): amended, on 26 September 2007, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(4): added, on 26 September 2007, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
 
 <a id="DLM217808"></a>
 
@@ -6867,7 +7095,9 @@ Without limiting section [100](#DLM218720) of this Act, the Governor-General may
 
 - (a) Prescribing, or providing for the fixing of, fees and charges payable under this Act:
 - (b) Prescribing those breaches of rules made under this Act that constitute offences against this Act:
+- (ba) prescribing those breaches of regulations made under paragraph (ee) that constitute offences under this Act:
 - (c) Prescribing those breaches of rules made under this Act that constitute infringement offences against this Act:
+- (ca) prescribing those breaches of regulations made under paragraph (ee) that constitute infringement offences against this Act:
 - (d) Prescribing the penalty for each offence prescribed under paragraph [(b)](#DLM218720) of this subsection, which,—
   - (i) In the case of an individual, shall be a fine not exceeding $10,000; or
   - (ii) In the case of a body corporate, shall be a fine not exceeding $50,000:
@@ -6878,14 +7108,33 @@ Without limiting section [100](#DLM218720) of this Act, the Governor-General may
 - (eb) Providing for the refund or waiver of any fee or charge payable under Part [8A](#DLM217810) of this Act, in whole or in part, in any specified case or class of cases:
 - (ec) Prescribing the information and documents that may be required to be supplied by applicants for scheduled international air services licences under Part [8A](#DLM217810) of this Act, and the time within which such information or documents must be supplied:
 - (ed) specifying, for the purposes of Part [1A](#DLM215734), the agreements or arrangements between the Governments of Australia and New Zealand regarding mutual recognition of aviation-related certification:
+- (ee) assisting aviation security, including (but not limited to)—
+  - (i) the specification and application of security controls for—
+    - (A) screening:
+    - (B) searching:
+    - (C) seizing items and substances:
+  - (ii) any matter for which—
+    - (A) rules may be made under [section 28](#DLM216335), [29](#DLM216341), [29A](#DLM216343), or [30](#DLM216347):
+    - (B) directions may be made under [section 77A](#DLM217480):
+  - (iii) the revocation, substitution, or amendment of any—
+    - (A) rule made under [section 28](#DLM216335), [29](#DLM216341), [29A](#DLM216343), or [30](#DLM216347); or
+    - (B) direction made under [section 77A](#DLM217480):
 - (f) Such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 (2) Any regulations made under this Act may be so made that different regulations shall apply with respect to different classes of persons, aerodromes, aircraft, aeronautical products, aviation related services, or aeronautical procedures, or with respect to the same class of person, aerodrome, aircraft, aeronautical product, aviation related service, or aeronautical procedure in different circumstances.
+
+(3) To the extent that a rule made under [section 28](#DLM216335), [29](#DLM216341), [29A](#DLM216343), or [30](#DLM216347) or a direction made under [section 77A](#DLM217480) is inconsistent with a regulation made under subsection (1)(ee), the rule or direction is subject to the regulation.
+
+(4) No regulation made under subsection (1)(ee) may be considered invalid because it confers any discretion upon or allows any matter to be determined or approved by the Authority or the Director or any other person, or allows the Authority or the Director or any other person to impose requirements as to the performance of any activities.
+
+(5) So far as the bylaws of any local authority are inconsistent with or repugnant to any regulation made under subsection (1)(ee) in force in the same locality, the bylaws must be construed subject to the regulations made under subsection (1)(ee).
 
 1964 No 68 s 29(2)
 
 <details><summary>Amendment history</summary>
 
+- Section 100(1)(ba): inserted, on 26 September 2007, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(1)(ca): inserted, on 26 September 2007, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Subsection (1)(d) amended, as from 28 November 1991, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md) Civil Aviation Amendment Act 1991 (1991 No 116) by substituting “paragraph (b)” for “paragraph (c)”.
 - Subsection (1)(d)(i) was amended, as from 1 June 2004, by section [39(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) Civil Aviation Amendment Act 2004 (2004 No 8) by substituting “$10,000” for “$5,000”.
 - Subsection (1)(d)(ii) was amended, as from 1 June 2004, by section [39(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) Civil Aviation Amendment Act 2004 (2004 No 8) by substituting “$50,000” for “$30,000”.
@@ -6893,6 +7142,10 @@ Without limiting section [100](#DLM218720) of this Act, the Governor-General may
 - Subsections (1)(d)(ii) and (1)(e)(ii) were amended, as from 10 August 1992, by section [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) Civil Aviation Amendment Act 1992 (1992 No 75) by substituting “a body corporate” for “any other person”.
 - Subsection (1)(ea) to (ec) was inserted, as from 13 August 1996, by section 32 Civil Aviation Amendment Act 1996 (1996 No 91).
 - Subsection (1)(ed) was inserted, as from 1 June 2004, by section [39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 100(1)(ee): inserted, on 26 September 2007, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(3): added, on 26 September 2007, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(4): added, on 26 September 2007, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(5): added, on 26 September 2007, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 
 </details>
 
@@ -9326,3 +9579,17 @@ No reservation may be made to this Convention except that a State Party may at a
 IN WITNESS WHEREOF the undersigned Plenipotentiaries, having been duly authorized, have signed this Convention.
 
 DONE at Montreal on the 28th day of May of the year one thousand nine hundred and ninety-nine in the English, Arabic, Chinese, French, Russian and Spanish languages, all texts being equally authentic. This Convention shall remain deposited in the archives of the International Civil Aviation Organization, and certified copies thereof shall be transmitted by the Depositary to all States Parties to this Convention, as well as to all States Parties to the Warsaw Convention, The Hague Protocol, the Guadalajara Convention, the Guatemala City Protocol, and the Montreal Protocols.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Civil Aviation Act 1990. It incorporates all the amendments to the Civil Aviation Act 1990 as at 26 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Civil Aviation Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) (2007 No 89)
