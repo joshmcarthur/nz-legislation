@@ -9,9 +9,15 @@ assent: "1988-03-12"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2007-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 September 2007
 
 **Assent:** 12 March 1988
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -2210,11 +2216,21 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - (a) Making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by barristers and solicitors appointed under section [65](#DLM127087) of this Act, which fees and expenses may differ according to the complexity of the proceedings and the time spent, and according to whether or not professional services are to be provided in a specified number of proceedings during a specified period:
 - (b) Making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of the preparation of reports requested pursuant to section [76](#DLM127504) of this Act, which fees and expenses may differ according to the type of report and the time spent, and according to whether or not professional services are to be available in a specified number of proceedings during a specified period:
+- (ba) prescribing forms for enduring powers of attorney for the purposes of [Part 9](#DLM127554):
+- (bb) prescribing forms for certificates for the purposes of the witnessing requirements in section 94A(7):
+- (bc) prescribing forms for certificates for the purposes of any medical examination or assessment under [Part 9](#DLM127554):
+- (bd) prescribing forms that may be used for the suspension and revocation of enduring powers of attorney for the purposes of [Part 9](#DLM127554):
+- (be) prescribing the form for the certificate of non-revocation and non-suspension of the enduring power of attorney for the purposes of section 103C(6):
 - (c) Providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 <details><summary>Amendment history</summary>
 
 - This section was substituted, as from 1 July 1994, by section 12 Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 112(ba): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(bb): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(bc): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(bd): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(be): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 
 </details>
 
@@ -2478,3 +2494,17 @@ Section [116](#DLM128107)
 1975, No 118—The Mental Health Amendment Act 1975.
 
 1985, No 112—The [Judicature Amendment Act (No 2) 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md): so much of Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of Schedule 2 as relates to section 30 of the Aged and Infirm Persons Protection Act 1912.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Protection of Personal and Property Rights Act 1988. It incorporates all the amendments to the Protection of Personal and Property Rights Act 1988 as at 26 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90): [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956)
