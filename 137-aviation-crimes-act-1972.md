@@ -9,11 +9,17 @@ assent: "1972-10-20"
 
 # Aviation Crimes Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2007-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 September 2007
 
 **Assent:** 20 October 1972
 
-This Act is administered in the Ministry of Justice
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Justice.
 
 An Act to give effect to the provisions of the Hague Convention for the Suppression of Unlawful Seizure of Aircraft, the Montreal Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, the Montreal Protocol for the Suppression of Unlawful Acts of Violence at Airports Serving International Civil Aviation, and the Tokyo Convention on Offences and Certain Other Acts Committed on Board Aircraft, and for matters incidental thereto
 
@@ -107,6 +113,10 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 </details>
 
+**security enhanced area** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+
+**sterile area** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+
 **The Hague Convention** means the Convention for the Suppression of Unlawful Seizure of Aircraft, done at the Hague on the 16th day of December 1970
 
 **The Montreal Convention** means the Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on the 23rd day of September 1971
@@ -141,6 +151,13 @@ Provided that in the case of a forced landing an aircraft is in flight until the
 - (d) The aircraft, having commenced the flight, ceases to be in flight,—
 
 whichever is the latest.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **security enhanced area**: inserted, on 26 September 2007, by [section 4(2)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968767) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 2(1) **sterile area**: inserted, on 26 September 2007, by [section 4(3)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968767) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+
+</details>
 
 <a id="DLM409170"></a>
 
@@ -354,16 +371,39 @@ Nothing in section [8](../1961/43-crimes-act-1961.md#DLM328038) of the [Crimes A
 
 <a id="DLM409201"></a>
 
-#### 11 Taking firearms, explosives, etc, on to aircraft
+#### 11 Taking firearms, explosives, etc, on to aircraft or into sterile area or security enhanced area
 
 (1) Everyone commits a crime, and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, or without the permission of the owner or operator of the aircraft or of a person duly authorised by either of them to give such permission, takes or attempts to take on board any aircraft—
 
 - (a) Any firearm; or
 - (b) Any other dangerous or offensive weapon or instrument of any kind whatsoever; or
 - (c) Any ammunition; or
-- (d) Any explosive substance or device, or any other injurious substance or device of any kind whatsoever which could be used to endanger the safety of the aircraft or of persons on board the aircraft.
+- (d) Any explosive substance or device, or any other injurious substance or device of any kind whatsoever which could be used to endanger the safety of the aircraft or of persons on board the aircraft; or
+- (e) an imitation of an item or substance specified in paragraphs (a) to (d).
+
+(1A) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, takes, or attempts to take, into a sterile area or a security enhanced area an item or substance specified in subsection (1).
+
+(1B) Every person commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, who—
+
+- (a) has the intention of causing bodily injury or of doing any act that would constitute a crime under [section 3](#DLM409172), [4](#DLM409173), [5](#DLM409174), or [5A](#DLM409176); and
+- (b) takes on board an aircraft or into a sterile area or a security enhanced area an item or substance that is capable of—
+  - (i) causing bodily injury or of endangering the safety of an aircraft or an airport when combined with another item or substance; or
+  - (ii) activating another item or substance that is capable of causing bodily injury or of endangering the safety of an aircraft or an airport
 
 (2) For the purposes of this section, the term **firearm** means any gun, rifle, or pistol, whether acting by force of explosives or not; and includes any such gun, rifle, or pistol which for the time being is not capable of discharging any shot, bullet, or other missile, but which by its completion or the replacement of any component part or parts or the correction or repair of any defect or defects, would be so capable; and also includes any such gun, rifle, or pistol which is for the time being dismantled.
+
+(3) For the purposes of this section, **dangerous or offensive weapon** means any item or substance capable of being used to endanger the safety of an aircraft or cause bodily injury.
+
+<details><summary>Amendment history</summary>
+
+- Section 11 heading: amended, on 26 September 2007, by [section 5(1)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1)(d): amended, on 26 September 2007, by [section 5(2)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1)(e): added, on 26 September 2007, by [section 5(2)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1A): inserted, on 26 September 2007, by [section 5(3)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(1B): inserted, on 26 September 2007, by [section 5(3)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 11(3): added, on 26 September 2007, by [section 5(4)](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968776) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+
+</details>
 
 <a id="DLM409203"></a>
 
@@ -373,23 +413,51 @@ Nothing in section [8](../1961/43-crimes-act-1961.md#DLM328038) of the [Crimes A
 
 #### 12 Search of passengers, baggage, and cargo
 
-(1) Any member of the New Zealand Police, any aviation security officer, or any officer of Customs, or any employee or agent of the carrier authorised by the carrier for the purpose may, with the consent of the passenger, search any passenger and his baggage before the passenger boards any aircraft in New Zealand pursuant to any contract providing for the carriage of the passenger by air from any place in New Zealand to any other place (whether in New Zealand or elsewhere).
+(1) Any member of the police, any aviation security officer, any Customs officer, or any employee or agent of the carrier authorised by the carrier for the purpose may, with the consent of the passenger, search a passenger and the passenger's baggage for the purpose of detecting any item or substance that could pose a threat to aviation safety and security (including, but not limited to, any item or substance specified in [section 11(1)](#DLM409201)), before the passenger boards any aircraft in New Zealand pursuant to a contract providing for the carriage of the passenger by air from a place in New Zealand to any other place (whether in New Zealand or elsewhere).
 
-(2) If the passenger declines to allow himself or his baggage to be searched, the carrier may refuse to carry him.
+(2) If the passenger declines to allow himself or herself or his or her baggage to be searched, the carrier must refuse to carry—
 
-(3) A carrier shall not be liable to any civil proceeding, other than a proceeding in respect of any right that the passenger may have for the recovery of the fare or any part thereof, by reason of the fact that the carrier has refused to carry a passenger who has declined to allow himself or his baggage to be searched.
+- (a) the passenger:
+- (b) his or her baggage.
 
-(4) The following provisions shall apply with respect to any search made pursuant to subsection [(1)](#DLM409204) of this section:
+(3) A carrier is not liable to any civil proceeding, other than a proceeding in respect of any right that the passenger may have for the recovery of the fare or any part of the fare, by reason of the fact that the carrier has refused to carry—
 
-- (a) The passenger shall not be required to remove any article of clothing (other than a coat or similar article), for the purpose of being searched:
-- (b) Except where the search is made by means of any mechanical or electrical or electronic or other similar device, no female shall be searched except by a female.
+- (a) a passenger who has declined to allow himself or her self or his or her baggage to be searched:
+- (b) the baggage of a passenger who has declined to allow himself or herself or his or her baggage to be searched.
 
-(5) Any employee or agent of the carrier authorised by the carrier for the purpose, or any aviation security officer, may examine any cargo before the cargo is loaded on to any aircraft in New Zealand pursuant to a contract providing for the carriage of the cargo by air from a place in New Zealand to any other place (whether in New Zealand or elsewhere).
+(4) With respect to a search made under subsection (1),—
+
+- (a) by an employee or agent of the carrier authorised by the carrier for the purpose, the passenger must not be required to remove any article of clothing (other than a coat or similar article) for the purpose of being searched:
+- (b) by a member of the police, an aviation security officer, or a Customs officer, the passenger must, if directed to do so,—
+  - (i) remove, raise, lower, or open any outer clothing, including (but not limited to) any coat, jacket, jumper, cardigan, or similar article that the passenger is wearing to enable the search to be carried out, except where the passenger has no other clothing, or only underclothing, under the outer clothing:
+  - (ii) remove any gloves, footwear (including socks or stockings), head coverings, belts, jewellery, or other accessories:
+  - (iii) allow a member of the police, an aviation security officer, or a Customs officer to carry out a pat down search:
+- (c) by a member of the police, an aviation security officer, a Customs officer, or an employee or agent of the carrier authorised by the carrier for the purpose, a female may only be searched by a female unless the search is made by means of a mechanical or electrical or electronic or other similar device.
+
+(5) Any aviation security officer, or any employee or agent of the carrier authorised by the carrier for the purpose, may examine any cargo before the cargo is loaded onto any aircraft in New Zealand pursuant to a contract providing for the carriage of the cargo by air from a place in New Zealand to any other place (whether in New Zealand or elsewhere).
+
+(6) Subject to subsection (7), with respect to a search made under subsection (1) or (5), a member of the police, an aviation security officer, or a Customs officer may use any aid or device that is reasonably necessary to facilitate the search, including (but not limited to) a dog, chemical substance, or x-ray or imaging equipment, or some other mechanical, electrical, or electronic device.
+
+(7) Despite subsection (6), with respect to a person searched under subsection (1), a member of the police, an aviation officer, a Customs officer, or an agent of the carrier authorised by the carrier for the purpose may not use an aid or device that produces an unclothed image of the person.
+
+(8) For the purposes of this section, **pat down search**—
+
+- (a) means a search of a clothed person in which the person conducting the search may do all or any of the following:
+  - (i) run or pat his or her hand over the body of the person being searched, whether outside or inside the clothing (other than any underclothing) of that person:
+  - (ii) insert his or her hand inside any pocket or pouch in the clothing (other than any underclothing) of the person being searched:
+  - (iii) for the purpose of permitting a visual inspection, require the person being searched to do all or any of the following, namely:
+    - (A) open his or her mouth:
+    - (B) display the palms of his or her hands:
+    - (C) display the soles of his or her feet:
+    - (D) lift or rub his or her hair; and
+- (b) includes the authority to search
+  - (i) any item or substance carried by, or in the possession of, the person; and
+  - (ii) any outer clothing removed, raised, lowered, or opened for the purposes of the search; and
+  - (iii) any head covering, gloves, or footwear (including socks or stockings) removed for the purposes of the search.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 14 December 1976, by section 6(2) Civil Aviation Amendment Act 1976 (1976 No 153) by inserting the words “any aviation security officer,”.
-- Subsection (5) was amended, as from 14 December 1976, by section 6(3) Civil Aviation Amendment Act 1976 (1976 No 153) by inserting the words “, or any aviation security officer,”.
+- Section 12: substituted, on 26 September 2007, by [section 6](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968778) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
 
 </details>
 
@@ -533,3 +601,17 @@ Nothing in this Act shall be construed to limit or affect the operation of any p
 - Section 21 was amended, as from 1 September 1999, by section [11](../1999/57-aviation-crimes-amendment-act-1999.md#DLM28272) Aviation Crimes Amendment Act 1999 (1999 No 57) by omitting the words “Aliens Act 1948, or of any provision of the”. The Aliens Act 1948 was repealed, as from 1 December 1978, by section 9(a) Immigration Amendment Act 1978 (1978 No 9).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Aviation Crimes Act 1972. It incorporates all the amendments to the Aviation Crimes Act 1972 as at 26 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Aviation Crimes Amendment Act 2007](../2007/88-aviation-crimes-amendment-act-2007.md#DLM968760) (2007 No 88)
