@@ -2,6 +2,7 @@
 title: "Electoral Regulations 1996"
 work: "secondary-legislation/pco-drafted/1996/93"
 number: "SR 1996/93"
+made: "1996-05-06"
 gazetted: "1996-05-09"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2007-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Justice.
 
@@ -598,6 +605,7 @@ section [170](../../../act/public/1993/87-electoral-act-1993.md#DLM309836) of th
 - (ca) a person approved under regulation [26](#DLM210073) and authorised by a candidate to witness, for the purposes of the election, declarations by special voters; or
 - (d) A person authorised to administer an oath for the purpose of a judicial proceeding in the country in which the declaration is made; or
 - (e) A Commissioner of Oaths; or
+- (ea) a notary public; or
 - (f) A relative of the special voter; or
 - (g) A member of the household of the special voter; or
 - (ga) an elector registered in any electoral district; or
@@ -619,6 +627,7 @@ section [170](../../../act/public/1993/87-electoral-act-1993.md#DLM309836) of th
 - Subclause (2) was amended, as from 16 May 2002, by regulation [11(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) Electoral Amendment Regulations (No 2) 2002 (SR 2002/96), by omitting the words “form 17 or”.
 - Subclause (2)(a) was revoked, as from 16 May 2002, by regulation [11(3)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Subclause (3)(ca) was inserted, as from 16 May 2002, by regulation [11(4)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 25(3)(ea): inserted, on 27 September 2007, by [regulation 4](../2007/260-electoral-amendment-regulations-2007.md#DLM972347) of the Electoral Amendment Regulations 2007 (SR 2007/260).
 - Subclause (3)(ga) was inserted, as from 16 May 2002, by regulation [11(5)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Subclause (4) was revoked, as from 16 May 2002, by regulation [11(6)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
@@ -766,7 +775,13 @@ Every Issuing Officer shall, either before or immediately after the close of the
 
 (1) At the first opportunity, the Returning Officer for the district for which the vote was issued shall open the declaration compartment of the envelope and extract therefrom the declaration form.
 
-(2) Each declaration form shall be consecutively numbered by that Returning Officer, who shall, in each case, place the same number on the relative envelope.
+(2) The Returning Officer must ensure that the declaration form and its envelope are marked with the same unique number.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(2): substituted, on 27 September 2007, by [regulation 5](../2007/260-electoral-amendment-regulations-2007.md#DLM972347) of the Electoral Amendment Regulations 2007 (SR 2007/260).
+
+</details>
 
 <a id="DLM210088"></a>
 
@@ -1594,7 +1609,7 @@ The regulations specified in Schedule [2](#DLM211046) to these regulations are h
 - Form 7 Request by Registrar of Electors for confirmation of elector's new place of residence
 - Form 14 Special ballot paper for general election
 - Form 15 Special ballot paper for by-election
-- Form 16 Declaration by voter before polling day
+- Form 16 Declaration by voter before polling day where voter is on printed roll for that electorate
 - Form 17 Declaration by special voter before polling day
 - Form 18 Declaration by special voter on polling day
 - Form 19 Declaration by resident or former resident of Campbell Island or Raoul Island
@@ -1660,9 +1675,9 @@ Reg [3(2)](#DLM210006)
 
 Reg [4](#DLM210009)
 
-![Image](93-electoral-regulations-1996/reg_nzl_pub.1996_093_end_sch.first_frm.4_gph.30_v1.jpg)
+![Image](93-electoral-regulations-1996/reg_nzl_pub.2001_007_end_sch_frm.4_gph.3_v1.jpg)
 
-![Image](93-electoral-regulations-1996/reg_nzl_pub.1996_093_end_sch.first_frm.4_gph.31_v1.jpg)
+![Image](93-electoral-regulations-1996/reg_nzl_pub.2001_007_end_sch_frm.4_gph.4_v1.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -1806,37 +1821,49 @@ Regs [17(3)](#DLM210037), [21(1)(b)](#DLM210048)
 
 <a id="DLM211029"></a>
 
-### 16 Declaration by voter before polling day where the voter is on the printed roll for that electorate
+### 16 Declaration by voter before polling day where voter is on printed roll for that electorate
 
-Regs [21(5)(a)(i)](#DLM210048), [25(1A)](#DLM210066)
+rr[21(5)(a)(i)](#DLM210048), [25(1A)](#DLM210066)
+
+![Form 16 Declaration by voter before polling day](93-electoral-regulations-1996/electoralsch1form16.jpg) Declaration by voter before polling day<br>where the voter is on the printed roll for that electorate<br>\[Consecutive Number\] Page line no. Official Mark<br>Voter’s electorate<br>This must be the electorate in which you last resided continuously for at least one month<br>I believe I am qualified to vote in the electorate of:<br>Grounds for special vote<br>Tick circle(s) where applicable<br>Show the ground or grounds that apply to you:<br>I intend to be outside my electorate on polling day.<br>I intend to be outside New Zealand on polling day.<br>I will be unable to attend a polling place in my electorate on polling day because of illness, infirmity, pregnancy, or recent childbirth.<br>I have a religious objection to attending a polling place on polling day.<br>I have satisfied the issuing Officer that I cannot attend a polling place in the electorate on polling day without suffering hardship or serious inconvenience for the following reason: (Give reason below)<br>Voter’s details Please PRINT clearly<br>My surname or family name is:<br>My full given or first names are:<br>My occupation is:<br>Declaration by voter<br>I declare that to the best of my knowledge and belief the details given in this declaration are true.<br>Signature of voter Date<br>Official use only<br>Signature of Issuing Officer
 
 <details><summary>Amendment history</summary>
 
-- Forms 16 to 21 were substituted on 16 May 2002, by regulation [33(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120270) Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Schedule 1 form 16: substituted, on 27 September 2007, by [regulation 6](../2007/260-electoral-amendment-regulations-2007.md#DLM972349) of the Electoral Amendment Regulations 2007 (SR 2007/260).
 
 </details>
 
 <a id="DLM211031"></a>
 
-### 17 Declaration by special voter where the voter is present at an issuing office or polling place or by a tangata whenua voter
+### 17 Declaration by special voter where voter is present at issuing office or polling place or by tangata whenua voter
 
-Regs [21(5)(a)(i)](#DLM210048), [22(3)](#DLM210050), [25(1A)](#DLM210066)
+rr [21(5)(a)(1)](#DLM210048), [22(3)](#DLM210050), [25(1A)](#DLM210066)
+
+![Form 17 Declaration by special voter page 1](93-electoral-regulations-1996/electoralsch1form17p1.jpg) Instructions to voters: • for a special vote, other than as a tangata whenua vote, complete Part 1 of this form only • for a tangata whenua vote, complete Part 2 of this form only<br>where the voter is present at an issuing office or polling place or by a tangata whenua voter<br>\[Consecutive Number\] Page line no official mark<br>Part 1 Declaration by special voter where the voter is present at an issuing office or polling place<br>Special voter’s electorate This must be the electorate in which you last resided continuously for at least one month<br>I believe I am qualified to vote in the electorate of:<br>OFFICIAL USE ONLY Index Reference<br>Grounds for special vote Tick circle(s) where applicable<br>Show the ground or grounds that apply to you:<br>My name is not on the printed roll for this electorate or has been wrongly deleted.<br>I am, or will be, outside my electorate on polling day.<br>I intend to be outside New Zealand on polling day.<br>I am, or will be, unable to attend a polling place in my electorate on polling day because of illness, infirmity, pregnancy, or recent childbirth.<br>I have a religious objection to attending a polling place on polling day.<br>I have satisfied the Issuing Officer that I cannot attend a polling place in the electorate without suffering hardship or serious inconvenience for the following reason: (Give reason below)<br>Special voter’s details Please PRINT clearly<br>My surname or family name is:<br>My full given or first names are:<br>My occupation is: My contact telephone number is:<br>You do not have to show your date of birth but it will help with the checking of your enrolment if you do My date of birth is:<br>You do not have to show your former name but it will help with the checking of your enrolment if you do Has your name changed since you enrolled?<br>Yes My former name was: No<br>My present residential address is: Flat/House number Street/Road: Town/City or Locality:<br>I have resided at the above address for: Tick one<br>Less than one month One month or more<br>Show the last address where you lived continuously for at least one month: Flat/House number Street/Road: Town/City or Locality:<br>Declaration by special voter<br>I declare that to the best of my knowledge and belief the details given in this declaration are true. Signature of special voter Date<br>Official use only I certify that the special voter signed the declaration in my presence. Signature of Issuing Officer<br>Part 2 Tangata whenua vote \[Consecutive Number\] PAGE LINE NO. OFFICIAL MARK<br>Grounds for a tangata whenua vote All grounds must apply<br>I am attending a general polling place on polling day that does not provide ordinary Maori voting facilities<br>My name appears on an electoral roll for a Maori electorate<br>This general polling place is situated in that Maori electorate.<br>Voter’s details Please PRINT clearly My surname or family name is:<br>My full given or first names are:<br>My occupation is: My contact telephone number is:<br>You do not have to show your date of birth but it will help with the checking of your enrolment if you do My date of birth is:<br>You do not have to show your former name but it will help with the checking of your enrolment if you do Has your name changed since you enrolled? Yes My former name was: No<br>My present residential address is: Flat/House number Street/Road: Town/City or Locality:<br>I have resided at the above address for: Tick one Less than one month One month or more Show the last address where you lived continuously for at least one month: Flat/House number Street/Road: Town/City or Locality:
+
+![Form 17 Declaration by special voter page 2](93-electoral-regulations-1996/electoralsch1form17p2.jpg) I have resided at the above address for: Tick one<br>Less than one month<br>One month or more<br>Show the last address where you lived continuously for at least one month:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Declaration by special voter<br>I declare that to the best of my knowledge and belief the details given in this declaration are true.<br>Signature of special voter<br>Date<br>Official use only<br>I Certify that the special voter signed the declaration in my presence.<br>Signature of Issuing Officer<br>Date<br>OFFICIAL MARK ISSUING OFFICER
+
+![Form 17 Declaration by special voter page 3](93-electoral-regulations-1996/electoralsch1form17p3.jpg) Tangata whenua vote<br>PAGE LINE NO.<br>OFFICIAL MARK<br>Grounds for a tangata whenua vote<br>All grounds must apply<br>I am attending a general polling place on polling day that does not provide ordinary Maori voting facilities<br>My name appears on an electoral roll for a Maori electorate<br>This general polling place is situated in that Maori electorate.<br>Voter’s details<br>Please PRINT clearly<br>My surname or family name is:<br>My full given or first names are:<br>My occupation is:<br>My contact telephone number is:<br>You do not have to show your date of birth but it will help with the checking of your enrolment if you do<br>My date of birth is:<br>You do not have to show your former name but it will help with the checking of your enrolment if you do<br>Has your name changed since you enrolled?<br>Yes<br>My former name was:<br>No<br>My present residential address is:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>I have resided at the above address for: Tick one<br>Less than one month<br>One month or more<br>Show the last address where you lived continuously for at least one month:<br>Flat/House number Street/Road:<br>Town/City or Locality:
 
 <details><summary>Amendment history</summary>
 
-- Forms 16 to 21 were substituted on 16 May 2002, by regulation [33(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120270) Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Schedule 1 form 17: substituted, on 27 September 2007, by [regulation 6](../2007/260-electoral-amendment-regulations-2007.md#DLM972349) of the Electoral Amendment Regulations 2007 (SR 2007/260).
 
 </details>
 
 <a id="DLM211033"></a>
 
-### 18 Declaration by special voter where the voter is not present at an issuing office or polling place
+### 18 Declaration by special voter where voter is not present at issuing office or polling place
 
-Regs [21(5)(a)(i)](#DLM210048), [25(2)](#DLM210066)
+rr [21(5)(a)(1)](#DLM210048), [25(2)](#DLM210066)
+
+![Form 18 Declaration by special voter page 1](93-electoral-regulations-1996/electoralsch1form18p1.jpg) Declaration by special voter where the voter is NOT present at an issuing office or polling place \[Consecutive Number\] PAGE LINE NO OFFICIAL MARK<br>Special voter’s electorate This must be the electorate in which you last resided continuously for at least one month<br>I believe I am qualified to vote in the electorate of: OFFICIAL USE ONLY Index Reference<br>Grounds for special vote Tick circle(s) where applicable<br>Show the ground or grounds that apply to you:<br>I am, or will be outside my electorate on polling day.<br>I intend to be outside New Zealand on polling day.<br>I am, or will be, unable to attend a polling place in my electorate on polling day because of illness, infirmity, pregnancy, or recent childbirth.<br>I have a religious objection to attending a pollling place on polling day.<br>I have satisfied the Issuing Officer that I cannot attend a polling place in the electorate without suffering hardship or serious inconvenience for the following reason (Give reason below)<br>Special voter’s details Please PRINT clearly OFFICIAL USE ONLY<br>My surname or family name is:<br>My full given or first names are:<br>My occupation is:<br>My contact telephone number is:<br>My date of birth is: You do not have to show your date of birth but it will help with the checking of your enrolment if you do<br>Has your name changed since you enrolled? You do not have to show your former name but it will help with the checking of your enrolment if you do Yes My former name was: No<br>Witness I certify that the special voter signed the declaration in my presence. Signature of witness<br>Witness details My surname or family name is:<br>My full given or first names are:<br>My residential address is: Flat/House number Street/Road: Town/City or Locality:<br>Show how you qualify as a witness: Tick one<br>Person authorised to take a statutory declaration<br>Person approved by the Returning Officer<br>Relative, or member of the household, of the special voter<br>Registered New Zealand elector<br>My present residential address is: Flat/House number Street/Road: Town/City or Locality:<br>I have resided at the above address for: Tick one<br>Less than one month One month or more Show the last address where you lived continuously for at least on month: Flat/House number Street/Road: Town/City or Locality:<br>Declaration by special voter I declare that to the best of my knowledge and belief the details given in this declaration are true.<br>Signature of special voter Date
+
+![Form 18 Declaration by special voter page 2](93-electoral-regulations-1996/electoralsch1form18p2.jpg) You do not have to show your former name but it will help with the checking of your enrolment if you do<br>Has your name changed since you enrolled?<br>Yes My former name was:<br>No<br>I certify that the special voter signed the declaration in my presence.<br>Signature of witness<br>Witness details<br>My surname or family name is:<br>My full given or first names are:<br>My residential address is:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Show how you qualify as a witness: Tick one<br>Person authorised to take a statutory declaration<br>Person approved by the Returning Officer<br>Relative, or member of the household, of the special voter<br>Registered New Zealand elector<br>My present residential address is:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>I have resided at the above address for: Tick one Less than one month One month or more<br>Show the last address where you lived continuously for at least on month:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Declaration by special voter<br>I declare that to the best of my knowledge and belief the details given in this declaration are true.<br>Signature of special voter Date
 
 <details><summary>Amendment history</summary>
 
-- Forms 16 to 21 were substituted on 16 May 2002, by regulation [33(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120270) Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Schedule 1 form 18: substituted, on 27 September 2007, by [regulation 6](../2007/260-electoral-amendment-regulations-2007.md#DLM972349) of the Electoral Amendment Regulations 2007 (SR 2007/260).
 
 </details>
 
@@ -1866,13 +1893,17 @@ Regs [25(3)](#DLM210066), [45(2)(a)](#DLM210519)
 
 <a id="DLM211039"></a>
 
-### 21 Declaration by special voter who is overseas or on a fishing vessel
+### 21 Declaration by special voter who is overseas or on fishing vessel
 
-Regs [25(3)](#DLM210066), [45(2)(b)](#DLM210519)
+rr [25(3)](#DLM210066), [45(2)(b)](#DLM210519) [45A(3)](#DLM210527)
+
+![Form 21 Declaration by special voter page 1](93-electoral-regulations-1996/electoralsch1form21p1.jpg) Declaration by special voter who is overseas or on a fishing vessel \[Consecutive Number\] PAGE LINE NO. OFFICIAL MARK<br>Special voter’s electorate This must be the electorate in which you last resided continuously in New Zealand for at least one month I believe I am qualified to vote in the electorate of: OFFICIAL USE ONLY Index Reference<br>Show the ground or grounds that apply to you:<br>Tick circle(s) where applicable<br>(A) I am outside New Zealand, and (show the additional grounds that apply to you)<br>1\. I am a New Zealand citizen and have been in New Zealand within the past 3 years; or<br>2\. I am a permanent resident of New Zealand and have been in New Zealand within the last 12 months; or<br>3\. I am carrying out my duties as: (a) public servant, or (b) a member of the Defence Force, or (c) a head of mission or head of post within the meaning of the Foreign Affairs Act 1988, or (d) an officer or employee of Trade New Zealand; or<br>4\. I am accompanying a person described in category 3 above, and (a) I am the spouse, civil union partner, or de facto partner of that person, or (b) I am the child of that person, or (c) I am the child of the spouse, civil union partner or de facto partner of that person;<br>OR (B) I am on a fishing vessel that is not scheduled to return to port in the period between the close of nominations and the close of the poll;<br>OR (C) I am in the Ross Dependency.<br>Special voter’s details Please PRINT clearly My surname or family name is:<br>My full given or first names are:<br>Witness I certify that the special voter signed the declaration in my presence. Signature of witness<br>Is the witness the Issuing Officer? No Give your details below Details are only needed if witness is NOT the Issuing Officer Yes OFFICIAL MARK IF WITNESS IS ISSUING OFFICER<br>My surname or family name is:<br>My full given or first names are:<br>My residential address is: Flat/House number Street/Road: Town/City or Locality: Country:<br>Show how you qualify as a witness: Tick one<br>Commonwealth Representative<br>Person authorised to take a statutory declaration in New Zealand<br>Commissioner of Oaths<br>Notary Public<br>Person approved by Returning Officer<br>Person authorised to administer an oath for the purpose of a judicial proceeding in the country in which the declaration is made<br>Relative, or member of the household, or business colleague or associate, of the special voter<br>Registered New Zealand elector<br>My occupation is:<br>My contact telephone number is:<br>My date of birth is: You do not have to show your date of birth but it will help with the checking of your enrolment if you do<br>Has your name changed since you enrolled? No You do not have to show your former name but it will help with the checking of your enrolment if you do Yes My former name was:<br>My residential address is: Not required for Ground B Flat/House number Street/Road: Town/City or Locality: Country:<br>Show the last address in New Zealand at which you have resided continuously for at least on month: Flat/House number Street/Road: Town/City or Locality:<br>Declaration by special voter For the grounds that I have indicated above, I am unable to attend a polling place in New Zealand on polling day. I declare that to the best of my knowledge and belief the details given in this declaration are true.<br>Signature of special voter Date OFFICIAL USE ONLY
+
+![Form 21 Declaration by special voter page 2](93-electoral-regulations-1996/electoralsch1form21p2.jpg) Witness I certify that the special voter signed the declaration in my presence. Signature of witness<br>Is the witness the Issuing Officer? No Yes<br>OFFICIAL MARK IF WITNESS IS ISSUING OFFICER<br>Give your details below Details are only needed if witness is NOT the Issuing Officer<br>My surname or family name is:<br>My full given or first names are:<br>My residential address is:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Country:<br>Show how you qualify as a witness: Tick one<br>Commonwealth Representative<br>Person authorised to take a statutory declaration in New Zealand<br>Commissioner of Oaths<br>Notary Public<br>Person approved by Returning Officer<br>Person authorised to administer an oath for the purpose of a judicial proceeding in the country in which the declaration is made<br>Relative, or member of the household, or business colleague or associate, of the special voter<br>Registered New Zealand elector<br>My full given or first names are:<br>My occupation is:<br>My contact telephone number is:<br>My date of birth is: You do not have to show your date of birth but it will help with the checking of your enrolment if you do<br>Has your name changed since you enrolled? No Yes My former name was:<br>My residential address is: Not required for Ground B<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Country:<br>Show the last address in New Zealand at which you have resided continuously for at least on month:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Declaration by special voter<br>For the grounds that I have indicated above, I am unable to attend a polling place in New Zealand on polling day.<br>I declare that to the best of my knowledge and belief the details given in this declaration are true.<br>Signature of special voter Date<br>OFFICIAL USE ONLY
 
 <details><summary>Amendment history</summary>
 
-- Forms 16 to 21 were substituted on 16 May 2002, by regulation [33(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120270) Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Schedule 1 form 21: substituted, on 27 September 2007, by [regulation 6](../2007/260-electoral-amendment-regulations-2007.md#DLM972349) of the Electoral Amendment Regulations 2007 (SR 2007/260).
 
 </details>
 
@@ -1933,3 +1964,17 @@ Many of the amendments to the regulations relate to amendments made to the [Elec
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 9 May 1996.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Electoral Regulations 1996. It incorporates all the amendments to the Electoral Regulations 1996 as at 27 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Electoral Amendment Regulations 2007](../2007/260-electoral-amendment-regulations-2007.md#DLM972338) (SR 2007/260)
