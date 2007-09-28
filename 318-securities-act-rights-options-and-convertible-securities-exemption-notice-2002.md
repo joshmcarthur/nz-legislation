@@ -10,7 +10,13 @@ gazetted: "2002-09-30"
 
 # Securities Act (Rights, Options, and Convertible Securities) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/318-securities-act-rights-options-and-convertible-securities-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/318-securities-act-rights-options-and-convertible-securities-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/318-securities-act-rights-options-and-convertible-securities-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/318/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/318-securities-act-rights-options-and-convertible-securities-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/318-securities-act-rights-options-and-convertible-securities-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/318-securities-act-rights-options-and-convertible-securities-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/318/en/2007-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered in the Securities Commission.
 
@@ -32,13 +38,17 @@ This notice comes into force on 1 October 2002.
 
 #### 3 Expiry
 
-This notice expires on the close of 30 September 2007.
+This notice expires on the close of 30 September 2012.
 
 2012-10-01
 
 [Securities Act (Rights, Options, and Convertible Securities) Exemption Notice 2002](#DLM163314)
 
-NOTE: SR 2007/288 has extended this expiry from 2007 to 2012. It'll be clearer when compiled.
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 28 September 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/288-securities-act-rights-options-and-convertible-securities-exemption-amendment.md) of the Securities Act (Rights, Options, and Convertible Securities) Exemption Amendment Notice 2007 (SR 2007/288).
+
+</details>
 
 <a id="DLM163321"></a>
 
@@ -184,3 +194,17 @@ Clauses [11](#DLM163338) and [12](#DLM163343) are new. Under clauses [11](#DLM16
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 September 2002.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Rights, Options, and Convertible Securities) Exemption Notice 2002. It incorporates all the amendments to the Securities Act (Rights, Options, and Convertible Securities) Exemption Notice 2002 as at 28 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Act (Rights, Options, and Convertible Securities) Exemption Amendment Notice 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/288-securities-act-rights-options-and-convertible-securities-exemption-amendment.md) (SR 2007/288)
