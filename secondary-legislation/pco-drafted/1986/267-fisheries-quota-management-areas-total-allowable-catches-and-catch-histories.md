@@ -2,6 +2,7 @@
 title: "Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986"
 work: "secondary-legislation/pco-drafted/1986/267"
 number: "SR 1986/267"
+made: "1986-09-18"
 gazetted: "1986-09-19"
 ---
 
@@ -9,9 +10,15 @@ gazetted: "1986-09-19"
 
 # Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2007-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This notice is administered in the Ministry of Agriculture and Fisheries.
+**Version as at:** 30 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This notice is administered in the Ministry of Fisheries.
 
 PURSUANT to sections [28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the Minister of Fisheries, acting after consultation with the Fishing Industry Board in the case of section [28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and after allowing for the matters specified in section [28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), hereby gives the following notice.
 
@@ -130,7 +137,7 @@ Cl [3](#DLM116145), [4](#DLM116148)
 | Flatfishes (*Rhombosolea plebeia; Pelotretis flavilatus; Peltorhamphus novaezeelandiae; Rhombosolea leporina; Colistium guntheri; Colistium nudipinnis; Rhombosolea retiaria; Rhombosolea tapirina*) | A. | Auckland (East) and Auckland (West) combined | 1 9 | 1 100 |
 |  | B. | Central (East) and Central (Egmont) combined | 2 8 | 670 |
 |  | C. | Challenger/ Central (Plateau) | 7 | 1 840 |
-|  | D. | South-East (Coast), South-East (Chatham Rise), Southland, and Sub- Antarctic combined | 3,4,5, 6 | 2 430 |
+|  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined | 3, 4, 5, and 6 | 1 430 |
 |  | E. | Kermadec | 10 | 10 |
 | Freshwater eel |  | Nelson/Marlborough | ANG11 | 40.00 |
 |  |  | North Canterbury | ANG12 | 42.74 |
@@ -189,7 +196,7 @@ Cl [3](#DLM116145), [4](#DLM116148)
 |  | F. | South-East (Chatham Rise) | 4 | 300 |
 |  | G. | Southland and Sub-Antarctic combined | 5 6 | 410 |
 |  | H. | Kermadec | 10 | 10 |
-| Hoki (*Macruronus novaezelandiae*) | A. | Auckland (East), Auckland (West), Central (East), Central (Egmont), Challenger/ Central (Plateau), South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined | 1,2,3,4,5,6,7, 8, and 9 | 100 000 |
+| Hoki (*Macruronus novaezelandiae*) | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), Challenger/Central (Plateau), South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined | 1, 2, 3, 4, 5, 6, 7, 8, and 9 | 90 000 |
 |  | B. | Kermadec | 10 | 10 |
 | John Dory (*Zeus faber*) | A. | Auckland (East) and Auckland (West) combined | 1 9 | 600 |
 |  | B. | Central (East) and Central (Egmont) combined | 2 8 | 240 |
@@ -204,15 +211,15 @@ Cl [3](#DLM116145), [4](#DLM116148)
 |  | F. | Southland | 5 | 3,595 |
 |  | G. | Sub Antarctic | 6 | 8,505 |
 |  | H. | Kermadec | 10 | 10 |
-| Orange Roughy (*Hoplostethus atlanticus*) | A. | Auckland (East), Auckland (West), and Central (Egmont) combined | 1, 8, & 9 | 800 |
+| Orange Roughy (*Hoplostethus atlanticus*) | A | Auckland (East), Auckland (West), and Central (Egmont) combined | 1, 8, and 9 | 870 |
 |  | B. | Central (Gisborne) | 2A | 1,100 |
 |  | C. | Central (Wairarapa) | 2B | 185 |
 |  | D. | Central, Challenge/South-East (Cook Strait/Kaikoura) | 3A | 415 |
-|  | E. | Challenger (South) | 7B | 430 |
+|  | E. | Challenger (South) | 7B | 1 |
 |  | F. | Challenger (North) | 7A | 1 |
-|  | G. | South-East (Strathallan), South-East (Chatham Rise), South-East (Otago)/Southland, and Sub-Antarctic combined | 3B, 4, 5A, & 6 | 11 500 |
+|  | G | South-East (Strathallan), South-East (Chatham Rise), South-East (Otago)/Southland, and Sub-Antarctic combined | 3B, 4, 5A, and 6 | 10 500 |
 |  | H. | Kermadec | 10 | 10 |
-| Oreos (*Allocyttus spp; Pseudocyttus maculatus; Neocyttus rhomboidalis)*) | A. | Auckland (East), Central (Gisborne), Central (Wairarapa), South-East (Otago), Southland, Challenger (North), Challenger (South), Central (Egmont), and Auckland (West) combined | 1, 2A, 2B, 5A, 7A, 7B, 8, & 9 | 5033 |
+| Oreos (*Allocyttus spp; Pseudocyttus maculatus; Neocyttus rhomboidalis)*) | A | Auckland (East), Central (Gisborne), Central (Wairarapa), South-East (Otago/Southland), Challenger (North), Challenger (South), Central (Egmont), and Auckland (West) combined | 1, 2A, 2B, 5A, 7A, 7B, 8, and 9 | 2 500 |
 |  | B. | Central, Challenger, South-East (Cook Strait/Kaikoura), and South-East (Strathallen) combined | 3A & 3B | 3,100 |
 |  | C. | South-East (Chatham Rise) | 4 | 7 000 |
 |  | D. | Sub-Antarctic | 6 | 6,000 |
@@ -230,7 +237,7 @@ Cl [3](#DLM116145), [4](#DLM116148)
 | Red Cod (*Pseudophycis bachus*) | A. | Auckland (East) and Auckland (West) combined | 1 9 | 30 |
 |  | B. | Central (East) and Central (Egmont) combined | 2 8 | 500 |
 |  | C. | Challenger/ Central (Plateau) | 7 | 2 940 |
-|  | D. | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined | 3, 4, 5, and 6 | 12 024.100 |
+|  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined | 3, 4, 5, and 6 | 4 600 |
 |  | E. | Kermadec | 10 | 10 |
 | Ribaldo (*Mora moro*) | A | Auckland (East) | 1 | 121 |
 |  | B. | Central (East) | 2 | 176 |
@@ -255,11 +262,11 @@ Cl [3](#DLM116145), [4](#DLM116148)
 |  | E. | Southland | 5 | 0 |
 |  | F. | Sub-Antarctic | 6 | 0 |
 |  | G. | Challenger/Central (Plateau) | 7 | 33 |
-|  | H. | Central (Egmont) | 8 | 55 |
+|  | H | Central (Egmont) | 8 | 6 |
 |  | I. | Auckland (West) | 9 | 19 |
 |  | J. | Kermadec | 10 | 0 |
-| School Shark (*Galeorhinus galeus*) | I. | Auckland (West) | 9 | 2 |
-|  | J. | Kermadec | 10 | 0''. |
+| School Shark (*Galeorhinus galeus*) | A | Auckland (East) and Auckland (West) combined | 1 and 9 | 689 |
+|  | B | Central (East) | 2 | 160 |
 |  | C. | Central (Egmont) | 8 | 529 |
 |  | D. | Challenger/ Central (Plateau) | 7 | 641 |
 |  | E. | South-East (Chatham Rise) | 4 | 200 |
@@ -299,7 +306,7 @@ Cl [3](#DLM116145), [4](#DLM116148)
 |  | F. | South-East (Chatham Rise) | 4 | 2 013.8 |
 |  | G. | Southland and Sub-Antarctic combined | 5 6 | 1 264 |
 |  | H. | Kermadec | 10 | 10 |
-| Tarakihi (*Nemadactylus sp* commonly referred to as “King Tarakihi”; *Nemadactylus macropterus*) | A. | Auckland (East) and Auckland (West) combined | 1 9 | 1 210 |
+| Tarakihi (*Nemadactylus sp* commonly referred to as “King Tarakihi”; *Nemadactylus macropterus*) | A. | Auckland (East) and Auckland (West) | 1 and 9 | 1 447.483 |
 |  | B. | Central (East) | 2 | 1,796 |
 |  | C. | Central (Egmont) | 8 | 190 |
 |  | D. | Challenger/ Central (Plateau) | 7 | 930 |
@@ -326,8 +333,8 @@ Cl [3](#DLM116145), [4](#DLM116148)
 |  | B. | Central (East) | 2 | 73 |
 |  | C. | South-East (Coast) | 3 | 583 |
 |  | D. | South-East (Chatham Rise) | 4 | 330 |
-|  | E. | Southland | 5 | 2127 |
-|  | F. | Sub-Antarctic | 6 | 490 |
+|  | E | Southland and Sub-Antarctic combined | 5 and 6 | 2 617 |
+|  | F | *\[Revoked\]* |  |  |
 |  | G. | Challenger/Central (Plateau) | 7 | 127 |
 |  | H. | Central (Egmont) | 8 | 1 |
 |  | I. | Auckland (West) | 9 | 0 |
@@ -365,6 +372,7 @@ Cl [3](#DLM116145), [4](#DLM116148)
 - Item D of the item relating to “Elephant Fish” was substituted, as from 30 September 2002, by clause 3 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2002 (No F229) Gazette 2002, p 3768.
 - Item E of the item relating to “Elephant Fish” was substituted, as from 24 September 2004, by clause 5 Fisheries (Quota Management Areas, Total Allowable Catches and Catch Histories) Amendment Notice 2004 (No F298) Gazette 2004, p 3071.
 - The item relating to “Flatfish” was amended, as from 1 October 2001, by section [319(3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399980) Fisheries Act 1996 (1996 No 88) by substituting the expression “Flatfish (Rhombosolea plebeia; Pelotretis flavilatus; Peltorhamphus novaezeelandia e; Rhombosolea leporina; Colistium guntheri; Colistium nudipinnis; Rhombosolea retiara; Rhombosolea retiaria; Rhombosolea tapririn)” for the expression “Flatfish (Rhombosolea plebeia; Pelotretis flavilatus; Peltorhamphus novaezeelandia e; Rhombosolea leporina; Colistium guntheri; Colistium nudipinnis; Rhombosolea retiara; Rhombosolea retiara; Rhombosolea tapririn)”. *See* clause [2(4)](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) [Fisheries Act Commencement Order (No 2) 2001](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/79).
+- Schedule 1 Flatfishes item D: substituted, on 30 September 2007, by[clause 4(a)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
 - The item relating to “Freshwater eel” was inserted, as from 1 October 2000, by clause [4](../2000/141-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM6635) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2000 (SR 2000/141).
 - The item relating to “Frostfish” was inserted, as from 1 October 1998, by clause [4](../1998/275-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM259317) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 1998 (SR 1998/275).
 - Items B to D of the item relating to “Frostfish” were substituted, as from 30 September 2006, by clause [4(b)](../2006/302-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM411509) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2006 (SR 2006/302).
@@ -384,6 +392,7 @@ Cl [3](#DLM116145), [4](#DLM116148)
 - Item B of the item relating to “Hake” was substituted, as from 1 October 2005, by clause [3(1)](../2005/278-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM353944) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2005 (SR 2005/278).
 - Item C of the item relating to “Hake” was substituted, as from 24 September 2004, by clause 7 Fisheries (Quota Management Areas, Total Allowable Catches and Catch Histories) Amendment Notice 2004 (No F298) Gazette 2004, p 3071.
 - The item relating to “Hapuku and Bass combined” was amended, as from 1 October 2001, by section [319(3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399980) Fisheries Act 1996 (1996 No 88) by substituting the expression “Hapuku (Polyprion oxygeneios) and Bass (Polyprion americanus \[=Polyprion moeone\])” for the expression “Hapuku and Bass combined (Polyprion oxygeneios:Polyprion moene)”. *See* clause [2(4)](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) [Fisheries Act Commencement Order (No 2) 2001](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/79).
+- Schedule 1 Hoki item A: substituted, on 30 September 2007, by [clause 4(b)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
 - Item A of the item relating to “Hoki” was substituted by clause 2 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 8 (SR 1990/267), and substituted again, as from 1 October 1994, by clause 3 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 12 (SR 1994/216), further substituted, as from 1 October 1995, by clause 5 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 13 (SR 1995/196) and further substituted, as from 1 October 1996, by clause 5 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 14 (SR 1996/253), and further, as from 24 September 2004, by clause 8 Fisheries (Quota Management Areas, Total Allowable Catches and Catch Histories) Amendment Notice 2004 (No F298) Gazette 2004, p 3071.
 - The item relating to “John Dory” was substituted by clause 4 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 5 (SR 1988/224).
 - Item C of the item relating to “John Dory” was substituted, as from 24 September 2004, by clause 9 Fisheries (Quota Management Areas, Total Allowable Catches and Catch Histories) Amendment Notice 2004 (No F298) Gazette 2004, p 3071.
@@ -391,6 +400,9 @@ Cl [3](#DLM116145), [4](#DLM116148)
 - Items D and E of the item relating to “Ling” were substituted, as from 1 October 1994, by clause 4 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 12 (SR 1994/216).
 - Items D and E of the item relating to “Ling” were substituted, as from 1 October 2000, by clause [4](../2000/171-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM7305) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 3) 2000 (SR 2000/171).
 - Items F and G of the item relating to “John Dory” were substituted, as from 24 September 2004, by clause 10 Fisheries (Quota Management Areas, Total Allowable Catches and Catch Histories) Amendment Notice 2004 (No F298) Gazette 2004, p 3071.
+- Schedule 1 Orange roughy item A: substituted, on 30 September 2007, by [clause 4(c)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
+- Schedule 1 Orange roughy item E: substituted, on 30 September 2007, by [clause 4(c)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
+- Schedule 1 Orange roughy item G: substituted, on 30 September 2007, by [clause 4(c)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
 - The item relating to “Orange Roughy” was substituted by clause 3 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 1 (SR 1986/284), substituted again by clause 2 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 4 (SR 1988/177) and substituted again by clause 5 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 5 (SR 1988/224). Items F and G were substituted by clause 3 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 8 (SR 1990/267). Item G was substituted again by clause 4 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 10 (SR 1992/252). Item D was substituted by clause 4 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 11 (SR 1993/308).
 - The item relating to “Orange Roughy” was substituted again, as from 1 October 1994, by clause 5 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 12 (SR 1994/216) and further substituted, as from 1 October 1995, by clause 6 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 13 (SR 1995/196).
 - Items B and F of the item relating to “Orange Roughy” were substituted, as from 1 October 1998, by clause [8](../1998/275-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM259325) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 1998 (SR 1998/275).
@@ -399,6 +411,7 @@ Cl [3](#DLM116145), [4](#DLM116148)
 - Items B, C and D of the item relating to “Orange Roughy” were substituted, as from 30 September 2002, by clause 5 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2002 (No F229) Gazette 2002, p 3768.
 - Items B, C, and D of the item relating to “Orange Roughy” were substituted, as from 24 September 2004, by clause 11 Fisheries (Quota Management Areas, Total Allowable Catches and Catch Histories) Amendment Notice 2004 (No F298) Gazette 2004, p 3071.
 - Item G of the item relating to “Orange Roughy” was substituted, as from 30 September 2006, by clause [4(d)](../2006/302-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM411509) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2006 (SR 2006/302).
+- Schedule 1 Oreos item A: substituted, on 30 September 2007, by [clause 4(d)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
 - Item A of the item relating to “Oreo Dories” was substituted by clause 5 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 10 (SR 1992/252).
 - Item A of the item relating to “Oreo Dories” was substituted, as from 1 October 1998, by clause [9](../1998/275-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM259327) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 1998 (SR 1998/275).
 - Item B of the item relating to “Oreo Dories” was substituted, as from 1 October 1999, by clause [4](../1999/307-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM293920) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 1999.
@@ -409,6 +422,7 @@ Cl [3](#DLM116145), [4](#DLM116148)
 - Item E of the item relating to “Paua” was substituted, as from 1 October 1999, by clause [5](../1999/307-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM293922) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 1999 (SR 1999/307).
 - Item E of the item relating to “Paua” was substituted, as from 1 October 2000, by clause [7](../2000/171-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM7311) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 3) 2000 (SR 2000/171).
 - Items E and G of the item relating to “Paua” were substituted, as from 30 September 2002, by clause 7 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2002 (No F229) Gazette 2002, p 3768.
+- Schedule 1 Red cod item D: substituted, on 30 September 2007, by [clause 4(e)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
 - Item D of the item relating to “Red Cod” was substituted by clause 4 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 8 (SR 1990/267) and further amended, as from 1 October 1995, by clause 7 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 3 (SR 1995/196) by substituting item B.
 - The item relating to “Red Cod” was amended, as from 1 October 2001, by section [319(3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399980) Fisheries Act 1996 (1996 No 88) by substituting the expression “Red Cod (Pseudophycis bachus)” for the expression “Red Cod (Pseudophycis bacchus)”. *See* clause [2(4)](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) [Fisheries Act Commencement Order (No 2) 2001](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/79).
 - The item relating to “Ribaldo” was inserted, as from 1 October 1998, by clause [10](../1998/275-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM259329) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 1998 (SR 1998/275).
@@ -421,8 +435,10 @@ Cl [3](#DLM116145), [4](#DLM116148)
 - The item relating to “Rubyfish” was inserted, as from 1 October 1998, by clause [11](../1998/275-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM259331) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 1998 (SR 1998/275).
 - Item A of the item relating to “Rubyfish” was substituted, as from 30 September 2002, by clause 9 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2002 (No F229) Gazette 2002, p 3768.
 - Items D, G, and H of the item relating to “Rubyfish” were substituted, as from 30 September 2006, by clause [4(g)](../2006/302-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM411509) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2006 (SR 2006/302).
+- Schedule 1 Rubyfish item H: substituted, on 30 September 2007, by [clause 4(f)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
 - The item relating to “School Shark” was substituted by clause 2(2) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 3 (SR 1987/306).
 - The item relating to “School Shark” was amended, as from 1 October 2001, by section [319(3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399980) Fisheries Act 1996 (1996 No 88) by substituting the expression “School Shark (Galeorhinus galeus)” for the expression “School Shark (Galeorhinus australis)”. *See* clause [2(4)](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) [Fisheries Act Commencement Order (No 2) 2001](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/79).
+- Schedule 1 School shark item A: substituted, on 30 September 2007, by [clause 4(g)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
 - Items C, D, F, and G of the item relating to “School Shark” were substituted, as from 24 September 2004, by clause 13 Fisheries (Quota Management Areas, Total Allowable Catches and Catch Histories) Amendment Notice 2004 (No F298) Gazette 2004, p 3071.
 - The item relating to “Sea Perch” was inserted, as from 1 October 1998, by clause [12](../1998/275-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM259333) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 1998 (SR 1998/275).
 - Item A of the item relating to “Sea Perch” was substituted, as from 30 September 2006, by clause [4(h)](../2006/302-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM411509) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2006 (SR 2006/302).
@@ -445,10 +461,13 @@ Cl [3](#DLM116145), [4](#DLM116148)
 - The item relating to “Stargazer” was amended, as from 1 October 2001, by section [319(3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399980) Fisheries Act 1996 (1996 No 88) by substituting the expression “Stargazer (Kathetostoma spp)” for the expression “Stargazer (Kathetostoma giganteum)”. *See* clause [2(4)](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) [Fisheries Act Commencement Order (No 2) 2001](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/79).
 - Item D of the item relating to “Stargazer”, was substituted, as from 30 September 2002, by clause 12 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2002 (No F229) Gazette 2002, p 3768.
 - The item relating to “Tarakihi” was amended, as from 1 October 2001, by section [319(3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399980) Fisheries Act 1996 (1996 No 88) by substituting the expression “Tarakihi ( Nemadactylus sp commonly referred to as “King Tarakihi”; Nemadactylus macropterus)” for the expression “Tarakihi ( Nemadactylus macropterus)”. *See* clause [2(4)](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) [Fisheries Act Commencement Order (No 2) 2001](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/79).
+- Schedule 1 Tarakihi item A: substituted, on 30 September 2007, by [clause 4(h)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
 - Items B and E of the item relating to “Tarakihi” were substituted, as from 24 September 2004, by clause 15 Fisheries (Quota Management Areas, Total Allowable Catches and Catch Histories) Amendment Notice 2004 (No F298) Gazette 2004, p 3071.
 - The item relating to “Trevally” was amended, as from 1 October 2001, by section [319(3)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399980) Fisheries Act 1996 (1996 No 88) by substituting the expression “Trevally ( Pseudocaranx dentex \[=Caranz georgianus\]))” for the expression “Trevally (Caranz georgianus\]”. *See* clause [2(4)](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60518) [Fisheries Act Commencement Order (No 2) 2001](../2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/79).
 - The items relating to “Trumpeter” and “White warehou” were inserted, as from 1 October 1998, by clause [13](../1998/275-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM259335) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 1998 (SR 1998/275).
 - Items C, D, and G of the item relating to “White warehou” were substituted, as from 30 September 2006, by clause [4(i)](../2006/302-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM411509) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2006 (SR 2006/302).
+- Schedule 1 White warehou item E: substituted, on 30 September 2007, by [clause 4(i)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
+- Schedule 1 White warehou item F: revoked, on 30 September 2007, by [clause 4(i)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
 - The item relating to “Yellow-eyed mullet” was inserted, as from 1 October 1998, by clause [13](../1998/275-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM259335) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 1998 (SR 1998/275).
 - The total allowable catches for barracouta, bluenose, gemfish, hoki, oreo dories, and gurnard were substituted, as from 1 October 1996, by regulations 2 to 7 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986, Amendment No 14 (SR 1996/253).
 
@@ -503,3 +522,17 @@ This notice prescribes the quota management areas for various species and classe
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 19 September 1986.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986. It incorporates all the amendments to the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986 as at 30 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973179) (SR 2007/281)
