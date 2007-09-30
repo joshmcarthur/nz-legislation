@@ -2,6 +2,7 @@
 title: "Fisheries (Total Allowable Catches) Notice (No 2) 1998"
 work: "secondary-legislation/pco-drafted/1998/274"
 number: "SR 1998/274"
+made: "1998-09-14"
 gazetted: "1998-09-17"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1998-09-17"
 
 # Fisheries (Total Allowable Catches) Notice (No 2) 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/274/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/274/en/2007-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered in the Ministry of Fisheries.
 
@@ -49,86 +56,57 @@ Reg [3](#DLM259302)
 | Barracouta | 5 & 6 | BAR 5 | 7475.000 |
 | Black cardinalfish | 2 | CDL 2 | 2223.000 |
 |  | 3 | CDL 3 | 196.000 |
-|  | 4 | CDL 4 | 5.000 |
-|  | 5 | CDL 5 | 2.000 |
 |  | 6 | CDL 6 | 1.000 |
 |  | 7 | CDL 7 | 39.000 |
 |  | 8 | CDL 8 | 0.000 |
 |  | 10 | CDL 10 | 0.000 |
 | Frostfish | 1 | FRO 1 | 151.000 |
-|  | 2 | FRO 2 | 22.000 |
-|  | 3 | FRO 3 | 128.000 |
-|  | 4 | FRO 4 | 5.000 |
 |  | 5 | FRO 5 | 135.000 |
 |  | 6 | FRO 6 | 11.000 |
 |  | 7 | FRO 7 | 2625.000 |
 |  | 8 | FRO 8 | 649.000 |
 |  | 9 | FRO 9 | 140.000 |
 |  | 10 | FRO 10 | 0.000 |
-| Gemfish | 1 & 9 | SKI 1 | 468.000 |
-|  | 2 | SKI 2 | 528.000 |
-| Ghost shark | 1 | GSH 1 | 10.000 |
-|  | 2 | GSH 2 | 33.000 |
-|  | 3 | GSH 3 | 1185.000 |
+| Ghost shark | 3 | GSH 3 | 1185.000 |
 |  | 4 | GSH 4 | 370.000 |
 |  | 5 | GSH 5 | 109.000 |
 |  | 6 | GSH 6 | 95.000 |
 |  | 7 | GSH 7 | 1121.000 |
-|  | 8 | GSH 8 | 12.000 |
-|  | 9 | GSH 9 | 8.000 |
 |  | 10 | GSH 10 | 0.000 |
 | Grey mullet | 1 & 9 | GMU 1 | 1125.000 |
-| Orange roughy | 2A | ORH 2A | 3949.000 |
-|  | 7A | ORH 7A | 1500.000 |
-| Oreo dories | 1, 2A, 2B, 5A, 7A, 7B, 8, & 9 | OEO 1 | 5033.000 |
 | Ribaldo | 1 | RIB 1 | 121.000 |
 |  | 2 | RIB 2 | 176.000 |
 |  | 3 | RIB 3 | 394.000 |
 |  | 4 | RIB 4 | 357.000 |
 |  | 5 | RIB 5 | 52.000 |
-|  | 6 | RIB 6 | 124.000 |
-|  | 7 | RIB 7 | 55.000 |
 |  | 8 | RIB 8 | 1.000 |
 |  | 9 | RIB 9 | 2.000 |
 |  | 10 | RIB 10 | 0.000 |
-| Rubyfish | 1 | RBY 1 | 111.000 |
-|  | 2 | RBY 2 | 435.000 |
+| Rubyfish | 2 | RBY 2 | 435.000 |
 |  | 3 | RBY 3 | 3.000 |
-|  | 4 | RBY 4 | 3.000 |
 |  | 5 | RBY 5 | 0.000 |
 |  | 6 | RBY 6 | 0.000 |
-|  | 7 | RBY 7 | 27.000 |
-|  | 8 | RBY 8 | 1.000 |
 |  | 9 | RBY 9 | 19.000 |
 |  | 10 | RBY 10 | 0.000 |
-| Sea perch | 1 | SPE 1 | 20.000 |
-|  | 2 | SPE 2 | 93.000 |
-|  | 3 | SPE 3 | 760.000 |
-|  | 4 | SPE 4 | 533.000 |
+| Sea perch | 2 | SPE 2 | 93.000 |
 |  | 5 | SPE 5 | 38.000 |
 |  | 6 | SPE 6 | 9.000 |
 |  | 7 | SPE 7 | 98.000 |
 |  | 8 | SPE 8 | 21.000 |
 |  | 9 | SPE 9 | 8.000 |
 |  | 10 | SPE 10 | 0.000 |
-| Snapper | 8 & 9 | SNA 8 | 2060.000 |
 | Trumpeter | 1 | TRU 1 | 5.000 |
 |  | 2 | TRU 2 | 22.000 |
 |  | 3 | TRU 3 | 53.000 |
 |  | 4 | TRU 4 | 59.000 |
 |  | 5 | TRU 5 | 54.000 |
 |  | 6 | TRU 6 | 0.000 |
-|  | 7 | 401.000TRU 7 | 11.000 |
+|  | 7 | TRU 7 | 11.000 |
 |  | 8 | TRU 8 | 1.000 |
 |  | 9 | TRU 9 | 0.000 |
 |  | 10 | TRU 10 | 0.000 |
 | White warehou | 1 | WWA 1 | 4.000 |
 |  | 2 | WWA 2 | 75.000 |
-|  | 3 | WWA 3 | 401.000 |
-|  | 4 | WWA 4 | 222.000 |
-|  | 5 | WWA 5 | 2129.000 |
-|  | 6 | WWA 6 | 492.000 |
-|  | 7 | WWA 7 | 62.000 |
 |  | 8 | WWA 8 | 1.000 |
 |  | 9 | WWA 9 | 0.000 |
 |  | 10 | WWA 10 | 0.000 |
@@ -143,6 +121,39 @@ Reg [3](#DLM259302)
 |  | 9 | YEM 9 | 38.000 |
 |  | 10 | YEM 10 | 0.000 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule Black cardinalfish Quota management area 4: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Black cardinalfish Quota management area 5: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Frostfish Quota management area 2: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Frostfish Quota management area 3: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Frostfish Quota management area 4: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Gemfish: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Ghost shark Quota management area 1: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Ghost shark Quota management area 2: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Ghost shark Quota management area 8: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Ghost shark Quota management area 9: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Orange roughy Quota management area 2A: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Orange roughy Quota management area 7A: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Oreo dories: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Ribaldo Quota management area 6: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Ribaldo Quota management area 7: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Rubyfish Quota management area 1: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Rubyfish Quota management area 4: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Rubyfish Quota management area 7: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Rubyfish Quota management area 8: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Sea perch Quota management area 1: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Sea perch Quota management area 3: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Sea perch Quota management area 4: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule Snapper: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule White warehou Quota management area 3: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule White warehou Quota management area 4: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule White warehou Quota management area 5: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule White warehou Quota management area 6: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+- Schedule White warehou Quota management area 7: revoked, on 30 September 2007, by [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168) of the Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280).
+
+</details>
+
 <a id="DLM259306"></a>
 
 ## Explanatory note
@@ -154,3 +165,17 @@ This notice, which comes into force on 1 October 1998, sets various total allowa
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 17 September 1998.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Total Allowable Catches) Notice (No 2) 1998. It incorporates all the amendments to the Fisheries (Total Allowable Catches) Notice (No 2) 1998 as at 30 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Fisheries (Total Allowable Catches) Notices Amendment Notice 2007 (SR 2007/280): [clause 3(2)](../2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md#DLM973168)
