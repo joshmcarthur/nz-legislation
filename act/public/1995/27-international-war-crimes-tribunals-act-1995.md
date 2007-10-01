@@ -9,11 +9,17 @@ assent: "1995-06-09"
 
 # International War Crimes Tribunals Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/27/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/27-international-war-crimes-tribunals-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/27/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 9 June 1995
 
-This Act is administered in the Department of Justice
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Department of Justice.
 
 An Act to provide for New Zealand to assist—
 
@@ -536,7 +542,7 @@ the Attorney-General may, subject to section [57](#DLM365945) of this Act, autho
 - (b) The person is in New Zealand and is—
   - (i) A prisoner; or
   - (ii) on parole, home detention, or compassionate release, or is subject to release conditions, under Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631); or
-  - (iia) *\[Not-in-force\]*
+  - (iia) subject to a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; or
   - (iii) *\[Repealed\]*
   - (iv) At large pursuant to section [62](../2004/50-corrections-act-2004.md#DLM295478) of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848); or
   - (v) Subject to a community-based sentence (within the meaning of section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Sentencing Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)).
@@ -564,6 +570,7 @@ the Attorney-General may, subject to section [57](#DLM365945) of this Act, autho
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(b)(ii) was substituted, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
+- Section 31(1)(b)(iia): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1)(b)(iii) was repealed, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
 - Subsection (1)(b)(iv) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “section 62 of the Corrections Act 2004” for the words “section 21 of the Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Subsection (1)(b)(v) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9) by substituting the words “section 4(1) of the Sentencing Act 2002” for the words “section 2 of the Criminal Justice Act 1985”. *See* sections [148 to 160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
@@ -1776,3 +1783,17 @@ The working languages of the International Tribunal shall be English and French.
 #### Article 32 Annual report
 
 The President of the International Tribunal for Rwanda shall submit an annual report of the International Tribunal for Rwanda to the Security Council and to the General Assembly.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the International War Crimes Tribunals Act 1995. It incorporates all the amendments to the International War Crimes Tribunals Act 1995 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
