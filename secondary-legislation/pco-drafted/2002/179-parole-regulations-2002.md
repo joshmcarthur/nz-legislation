@@ -2,6 +2,7 @@
 title: "Parole Regulations 2002"
 work: "secondary-legislation/pco-drafted/2002/179"
 number: "SR 2002/179"
+made: "2002-06-13"
 gazetted: "2002-06-20"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2002-06-20"
 
 # Parole Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/179/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/179/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Corrections and the Ministry of Justice.
 
@@ -49,20 +56,27 @@ These regulations come into force on 30 June 2002.
 
 (2) The forms are—
 
-- (a) form 1 (release licence for offender subject to short-term sentence who is released on court-imposed conditions):
-- (b) form 2 (release licence for offender subject to long-term sentence released on parole from prison or from home detention):
-- (c) form 3 (release licence for offender released on compassionate release):
-- (d) form 4 (release licence for offender subject to long-term sentence released from prison or home detention at statutory release date):
-- (e) form 5 (detention licence for offender on home detention):
-- (f) form 6 (notice of revocation of direction to continue serving sentence on home detention):
-- (g) form 7 (recall application):
-- (h) form 8 (interim recall order):
-- (i) form 9 (warrant to arrest and detain offender following interim recall order):
-- (j) form 10 (notice to offender of recall application):
-- (k) form 11 (final recall order):
-- (l) form 12 (notice to offender of final recall order):
-- (m) form 13 (warrant to arrest and detain released offender following final recall order):
-- (n) form 14 (order that offender not be released).
+- (a) [form 1](#DLM132925) (release licence for offender subject to short-term sentence who is released from prison on court-imposed conditions):
+- (b) [form 2](#DLM132927) (release licence for offender subject to long-term sentence released on parole from prison):
+- (c) [form 3](#DLM132929) (release licence for offender released on compassionate release):
+- (d) [form 4](#DLM132931) (release licence for offender subject to long-term sentence released from prison at statutory release date):
+- (e) [form 7](#DLM132937) (recall application):
+- (f) [form 8](#DLM132938) (interim recall order):
+- (g) [form 9](#DLM132939) (warrant to arrest and detain released offender following interim recall order):
+- (h) [form 10](#DLM132942) (notice to offender of recall application):
+- (i) [form 11](#DLM132943) (final recall order):
+- (j) [form 12](#DLM132944) (notice to offender of final recall order):
+- (k) [form 13](#DLM132945) (warrant to arrest and detain released offender following final recall order):
+- (l) [form 14](#DLM132948) (order that offender not be released):
+- (m) [form 15](#DLM132949) (application for extended supervision order):
+- (n) [form 16](#DLM132952) (extended supervision order):
+- (o) [form 17](#DLM132956) (application for extension of short extended supervision order).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2): substituted, on 1 October 2007, by [regulation 4](../2007/257-parole-amendment-regulations-2007.md#DLM972269) of the Parole Amendment Regulations 2007 (SR 2007/257).
+
+</details>
 
 <a id="DLM132917"></a>
 
@@ -99,7 +113,7 @@ These regulations come into force on 30 June 2002.
 
 #### 7 Notice of conditions of release
 
-(1) This regulation applies when an offender is released from prison or from home detention subject to conditions imposed by a court under section [93](../../../act/public/2002/9-sentencing-act-2002.md#DLM136469) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341) or by the Parole Board under the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631).
+(1) This regulation applies when an offender is released from prison subject to conditions imposed by a court under section [93](../../../act/public/2002/9-sentencing-act-2002.md#DLM136469) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341) or by the Parole Board under the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631).
 
 (2) Before or as soon as practicable after the offender is released, the manager of the prison must ensure that the following information is made available to the controlling officer of the probation area where the offender will reside:
 
@@ -109,6 +123,7 @@ These regulations come into force on 30 June 2002.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7(1): amended, on 1 October 2007, by [regulation 5](../2007/257-parole-amendment-regulations-2007.md#DLM972270) of the Parole Amendment Regulations 2007 (SR 2007/257).
 - Subclause (2) was amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “superintendent”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
 </details>
@@ -131,138 +146,32 @@ These regulations apply to every pre-cd sentence, and to every offender who is s
 
 <a id="DLM132925"></a>
 
-### 1 Release licence for offender subject to short-term sentence who is released from prison or home detention on court-imposed conditions
+### 1 Release licence for offender subject to short-term sentence who is released from prison on court-imposed conditions
 
-###### Section [53(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138864), [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)
+![Form 1 Release licence for offender subject to short-term sentence who is released from prison on court-imposed conditions](179-parole-regulations-2002/paroleschform1a.jpg) Section 53(1), Parole Act 2002 To \[full name\]: Today, \[date\], you are released from \[name of prison\] where you have been serving a sentence(s) of imprisonment for a term of \[period\], which started on \[date\], for the offence(s) of \[specify offence(s)\]. Conditions of release You are released from \[name of prison\] on the conditions imposed by the court under section 93(1) of the Sentencing Act 2002. \*You are subject to the standard release conditions set out in section 14(1) of the Parole Act 2002 (which are also set out on this form). These standard release conditions apply from the date of your release and cease to apply on \[date\]. \*In addition to the standard release conditions, you are subject to special conditions. These conditions apply from the date of your release and cease to apply on \[date\]: \[state conditions\]. \*Delete if inapplicable. Recall to prison You are not liable to be recalled to prison to continue serving your sentence. Offence to breach conditions If you breach any of the conditions of your release without reasonable excuse, you may be charged with an offence under section 96(1) of the Sentencing Act 2002. If you are convicted, you may be sentenced to a term of imprisonment not exceeding 1 year or to a fine, not exceeding $2,000. Variation of conditions You may apply to the court that imposed your conditions of release to vary, suspend, or discharge any of your release conditions. For further information, speak to your probation officer. Dated at \[name of prison\] on \[date\]. (for) manager Standard release conditions You must comply with the following standard release conditions: (a) you must report in person to a probation officer in the probation area in which you are to reside as soon as practicable, and not later than 72 hours, after the release; and (b) you must report to a probation officer as and when required to do so by a probation officer, and must notify the probation officer of your residential address and the nature and place of your employment when asked to do so; and (c) you must not move to a new residential address in another probation area without the prior written consent of the probation officer; and (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and (f) you must not reside at any address at which a probation officer has directed you not to reside; and (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
 
-**To** \[*full name*\]:
-
-Today, \[*date*\], you are released from \*\[*name of prison*\] or \*home detention where you have been serving a sentence(s) of imprisonment for a term of \[*specify period*\], which started on \[*date*\], for the offence(s) of \[*specify offence(s)*\].
-
-\*Delete if inapplicable.
-
-**Conditions of release**
-
-You are subject to the standard release conditions set out in section [14(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138469) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631) (which are also set out on this form). These standard release conditions apply from the date of your release and cease to apply on \[*date*\].
-
-\*In addition to the standard release conditions, you are subject to special conditions. These conditions apply from the date of your release and cease to apply on \[*date*\]: \[*state conditions*\].
-
-\*Delete if inapplicable.
-
-**Recall to prison**
-
-You are **not** liable to be recalled to prison to continue serving your sentence.
-
-**Offence to breach conditions**
-
-If you breach any of the conditions of your release without reasonable excuse, you may be charged with an offence under section [96(1)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136481) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341). If you are convicted, you may be sentenced to a term of imprisonment not exceeding 1 year or to a fine not exceeding $2,000.
-
-**Variation of conditions**
-
-You may apply to the court that imposed your conditions of release to vary, suspend, or discharge any of your release conditions. For further information, speak to your probation officer.
-
-Dated at \[*name of prison*\] on \[*date*\].
-
-|  |
-| --- |
-| (for) manager |
-
-**Standard release conditions**
-
-You must comply with the following standard release conditions:
-
-- (a) you must report in person to a probation officer in the probation area in which you are to reside as soon as practicable, and not later than 72 hours, after the release; and
-- (b) you must report to a probation officer as and when required to do so by a probation officer, and must notify the probation officer of your residential address and the nature and place of your employment when asked to do so; and
-- (c) you must not move to a new residential address in another probation area without the prior written consent of the probation officer; and
-- (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and
-- (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and
-- (f) you must not reside at any address at which a probation officer has directed you not to reside; and
-- (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and
-- (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and
-- (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
+![Form 1 Release licence for offender subject to short-term sentence who is released from prison on court-imposed conditions](179-parole-regulations-2002/paroleschform1b.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 1: substituted, on 1 October 2007, by [regulation 6](../2007/257-parole-amendment-regulations-2007.md#DLM972271) of the Parole Amendment Regulations 2007 (SR 2007/257).
 - Forms 1, 2, 3, 4, 5, 6, 9, and 13 were amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “superintendent” wherever it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
 </details>
 
 <a id="DLM132927"></a>
 
-### 2 Release licence for offender subject to long-term sentence released on parole from prison or from home detention
+### 2 Release licence for offender subject to long-term sentence released on parole from prison
 
-###### Section [53(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138864), [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)
+![Form 2 Release licence for offender subject to long-term sentence released on parole from prison](179-parole-regulations-2002/paroleschform2a.jpg) Section 53(1) and (3), Parole Act 2002 To \[full name\]: Today, \[date\], you are released on parole from \[name of prison\] where you have been serving a sentence of— \*imprisonment for a term of \[period\]; or \*imprisonment for life; or \*preventive detention— that started on \[date\] for the offence(s) of \[specify offence(s)\]. \*Delete if inapplicable. Conditions of release You are released on parole from \[name of prison\] on the conditions imposed by the Parole Board under section 29 of the Parole Act 2002. The Parole Board imposed the standard release conditions set out in section 14(1) of the Parole Act 2002 (which are also set out on this form). These conditions apply from the date of your release and \*apply for life/\*cease to apply on \[date\] (except during any period when all or any of the conditions are suspended by the Parole Board under section 29(2) of the Parole Act 2002). \*In addition to the standard release conditions, the Parole Board imposed special conditions. These conditions apply from the date of your release and \*apply for life/\*cease to apply on \[date\]: \[state conditions\]. \*In addition to the standard release conditions, the Parole Board has imposed the special condition of residential restrictions. The following requirements apply from the date of your release and \*apply for life/\*cease to apply on \[date\]: \*(a) you are required to stay at \[address\] at the following times: \[times\]: or \*(a) you are required to stay at \[address\] at all times: (b) you are under the supervision of a probation officer and are required to co-operate with, and comply with any lawful direction given by, that probation officer: (c) you are required to submit, in accordance with the directions of a probation officer, to the electronic monitoring of compliance with these requirements: (d) you are required to keep this licence in your possession and must produce it if requested to do so by a member of the police or a probation officer. \*Delete if inapplicable. Recall to prison You are liable to be recalled to continue serving your sentence \*for life/\*until \[date\] if the Parole Board is satisfied on reasonable grounds that 1 or more of the grounds for recall set out in section 61 of the Parole Act 2002 is established. The grounds for recall that may apply to you are that— (a) you pose an undue risk to the safety of the community or any person or class of persons; or (b) you have breached your release conditions; or (c) you have committed an offence punishable by imprisonment (whether or not you have been convicted of it); or (d) if you are subject to the special condition of residential restrictions,— (i) you are jeopardising the safety of any person at your residence; or (ii) a suitable residence in an area in which the residential restriction scheme is operated by the chief executive of the Department of Corrections is no longer available; or (iii) you no longer wish to be subject to residential restrictions; or (e) if you are subject to a special condition that requires your attendance at a residential programme,— (i) you are jeopardising the safety of any person at the residence, or the order or security of the residence; or (ii) you have failed to remain at the residence for the duration of the programme; or (iii) the programme has ceased to operate, or your participation in it has been terminated for any reason. \*Delete if inapplicable. Offence to breach conditions If you breach any of the conditions of your release without reasonable excuse, you may be charged with an offence under section 71(1) of the Parole Act 2002. If you are convicted, you may be sentenced to a term of imprisonment not exceeding 1 year or to a fine not exceeding $2,000. Variation of conditions You may apply to the Parole Board at any time for the variation or discharge of any of your release conditions. For further information, speak to your probation officer. Dated at \[name of prison\] on \[date\] (for) manager Standard release conditions You must comply with the following standard release conditions: (a) you must report in person to a probation officer in the probation area in which you are to reside as soon as practicable, and not later than 72 hours, after the release; and (b) you must report to a probation officer as and when required to do so by a probation officer, and must notify the probation officer of your residential address and the nature and place of your employment when asked to do so; and (c) you must not move to a new residential address in another probation area without the prior written consent of the probation officer; and (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and (f) you must not reside at any address at which a probation officer has directed you not to reside; and (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
 
-**To** \[*full name*\]:
+![Form 2 Release licence for offender subject to long-term sentence released on parole from prison](179-parole-regulations-2002/paroleschform2b.jpg)
 
-Today, \[*date*\], you are released on parole from \*\[*name of prison*\] *or*
-
-\*home detention where you have been serving a sentence of—
-
-\*imprisonment for a term of \[*specify period*\]; or
-
-\*imprisonment for life; or
-
-\*preventive detention—
-
-that started on \[*date*\] for the offence(s) of \[*specify offence(s)*\].
-
-\*Delete if inapplicable.
-
-**Conditions of release**
-
-You are released on parole from \*\[*name of prison*\] or \*home detention on the conditions imposed by the Parole Board under section [29](../../../act/public/2002/10-parole-act-2002.md#DLM138497) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631).
-
-The Parole Board imposed the standard release conditions set out in section [14(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138469) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631) (which are also set out on this form). These conditions apply from the date of your release and cease to apply on \*\[*date*\]/\*continue to apply for life.
-
-\*In addition to the standard conditions of release, the Parole Board imposed special conditions. These conditions apply from the date of your release and \*apply for life/\*cease to apply on \[*date*\]: \[*state conditions*\].
-
-\*Delete if inapplicable.
-
-**Recall to prison**
-
-You are liable to be recalled to continue serving your sentence until \*\[*date*\]/\*for life if the Parole Board is satisfied on reasonable grounds that 1 or more of the grounds for recall set out in section [61](../../../act/public/2002/10-parole-act-2002.md#DLM138884) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631) is established. The grounds for recall that may apply to you are that—
-
-- (a) you pose an undue risk to the safety of the community or any person or class of persons; or
-- (b) you have breached your release conditions; or
-- (c) you have committed an offence punishable by imprisonment; or
-- (d) if you are subject to a special condition that requires your attendance at a residential programme,—
-  - (i) you are jeopardising the safety of any person at the residence, or the order or security of the residence; or
-  - (ii) you have failed to remain at the residence for the duration of the programme; or
-  - (iii) the programme has ceased to operate, or your participation in it has been terminated for any reason.
-
-\*Delete if inapplicable.
-
-**Offence to breach conditions**
-
-If you breach any of the conditions of your release without reasonable excuse, you may be charged with an offence under section [71(1)](../../../act/public/2002/10-parole-act-2002.md#DLM139307) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631). If you are convicted, you may be sentenced to a term of imprisonment not exceeding 1 year or to a fine not exceeding $2,000.
-
-**Variation of conditions**
-
-You may apply to the Parole Board at any time for the variation or discharge of any of your release conditions. For further information, speak to your probation officer.
-
-Dated at \[*name of prison*\] on \[*date*\].
-
-|  |
-| --- |
-| (for) manager |
-
-**Standard release conditions**
-
-You must comply with the following standard release conditions:
-
-- (a) you must report in person to a probation officer in the probation area in which you are to reside as soon as practicable, and not later than 72 hours, after the release; and
-- (b) you must report to a probation officer as and when required to do so by a probation officer, and must notify the probation officer of your residential address and the nature and place of your employment when asked to do so; and
-- (c) you must not move to a new residential address in another probation area without the prior written consent of the probation officer; and
-- (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and
-- (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and
-- (f) you must not reside at any address at which a probation officer has directed you not to reside; and
-- (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and
-- (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and
-- (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
+![Form 2 Release licence for offender subject to long-term sentence released on parole from prison](179-parole-regulations-2002/paroleschform2c.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 2: substituted, on 1 October 2007, by [regulation 6](../2007/257-parole-amendment-regulations-2007.md#DLM972271) of the Parole Amendment Regulations 2007 (SR 2007/257).
 - Forms 1, 2, 3, 4, 5, 6, 9, and 13 were amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “superintendent” wherever it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
 </details>
@@ -271,136 +180,32 @@ You must comply with the following standard release conditions:
 
 ### 3 Release licence for offender released on compassionate release
 
-###### Section [53(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138864), [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)
+![Form 3 Release licence for offender released on compassionate release](179-parole-regulations-2002/paroleschform3a.jpg) Section 53(1) and (3), Parole Act 2002 To \[full name\]: Today, \[date\], you are released on compassionate release from \[name of prison\] where you have been serving a sentence of— \*imprisonment for a term of \[period\]; or \*imprisonment for life; or \*preventive detention— that started on \[date\] for the offence(s) of \[specify offence(s)\]. \*Delete if inapplicable. Conditions of release You are released on compassionate release from \[name of prison\] on the conditions imposed by the Parole Board under section 41(3) of the Parole Act 2002. \*The Parole Board imposed the standard release conditions set out in section 14(1) of the Parole Act 2002 (which are also set out on this form). These conditions apply from the date of your release and \*apply for life/\*cease to apply on \[date\]. \*In addition to the standard release conditions, the Parole Board imposed special conditions. These conditions apply from the date of your release and \*apply for life/\*cease to apply on \[date\]: \[state conditions\]. \*In addition to the standard release conditions, the Parole Board has imposed the special condition of residential restrictions. The following requirements apply from the date of your release and \*apply for life/\*cease to apply on \[date\]: \*(a) you are required to stay at \[address\] at the following times: \[times\]: or \*(a) you are required to stay at \[address\] at all times: (b) you are under the supervision of a probation officer and are required to co-operate with, and comply with any lawful direction given by, that probation officer: (c) you are required to submit, in accordance with the directions of a probation officer, to the electronic monitoring of compliance with these requirements: (d) you are required to keep this licence in your possession and must produce it if requested to do so by a member of the police or a probation officer. \*Delete if inapplicable. Recall to prison You are liable to be recalled to continue serving your sentence \*for life/\*until \[date\] if the Parole Board is satisfied on reasonable grounds that 1 or more of the grounds for recall set out in section 61 of the Parole Act 2002 is established. The grounds for recall that may apply to you are that— (a) you pose an undue risk to the safety of the community or any person or class of persons; or (b) you have breached your release conditions; or (c) you have committed an offence punishable by imprisonment (whether or not you have been convicted of it); or (d) if you are subject to the special condition of residential restrictions,— (i) you are jeopardising the safety of any person at your residence; or (ii) a suitable residence in an area in which the residential restriction scheme is operated by the chief executive of the Department of Corrections is no longer available; or (iii) you no longer wish to be subject to residential restrictions; or (e) if you are subject to a special condition that requires your attendance at a residential programme,— (i) you are jeopardising the safety of any person at the residence, or the order or security of the residence; or (ii) you have failed to remain at the residence for the duration of the programme; or (iii) the programme has ceased to operate, or your participation in it has been terminated for any reason. \*Delete if inapplicable. Offence to breach conditions If you breach any of the conditions of your release without reasonable excuse, you may be charged with an offence under section 71(1) of the Parole Act 2002. If you are convicted, you may be sentenced to a term of imprisonment not exceeding 1 year or to a fine not exceeding $2,000. Variation of conditions You may apply to the Parole Board at any time for the variation or discharge of any of your release conditions. For further information, speak to your probation officer. Dated at \[name of prison\] on \[date\]. (for) manager Standard release conditions You must comply with the following standard release conditions: (a) you must report in person to a probation officer in the probation area in which you are to reside as soon as practicable, and not later than 72 hours, after the release; and (b) you must report to a probation officer as and when required to do so by a probation officer, and must notify the probation officer of your residential address and the nature and place of your employment when asked to do so; and (c) you must not move to a new residential address in another probation area without the prior written consent of the probation officer; and (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and (f) you must not reside at any address at which a probation officer has directed you not to reside; and (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
 
-**To** \[*full name*\]:
+![Form 3 Release licence for offender released on compassionate release](179-parole-regulations-2002/paroleschform3b.jpg)
 
-Today, \[*date*\], you are released on compassionate release from \*\[*name of prison*\] or \*home detention where you have been serving a sentence of—
-
-\*imprisonment for a term of \[*specify period*\]; or
-
-\*imprisonment for life; or
-
-\*preventive detention—
-
-that started on \[*date*\] for the offence(s) of \[*specify offence(s)*\].
-
-\*Delete if inapplicable.
-
-**Conditions of release**
-
-You are released on compassionate release from \*\[*name of prison*\] *or*\*home detention on the conditions imposed by the Parole Board under section [41(3)](../../../act/public/2002/10-parole-act-2002.md#DLM138832) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631).
-
-\*The Board imposed the standard release conditions set out in section [14(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138469) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631) (which are also set out on this form). These conditions apply from the date of your release and \*cease to apply on \[*date*\]/\*apply for life.
-
-\*In addition to the standard conditions of release, the Parole Board imposed special conditions. These conditions apply from the date of your release and cease to apply on \[*date*\]: \[*state conditions*\].
-
-\*Delete if inapplicable.
-
-**Recall to prison**
-
-You are liable to be recalled to continue serving your sentence until \*\[*date*\]/\*for life if the Parole Board is satisfied on reasonable grounds that 1 or more of the grounds for recall set out in section [61](../../../act/public/2002/10-parole-act-2002.md#DLM138884) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631) is established. The grounds for recall that may apply to you are that—
-
-- (a) you pose an undue risk to the safety of the community or any person or class of persons; or
-- (b) you have breached your release conditions; or
-- (c) you have committed an offence punishable by imprisonment; or
-- (d) if you are subject to a special condition that requires your attendance at a residential programme,—
-  - (i) you are jeopardising the safety of any person at the residence, or the order or security of the residence; or
-  - (ii) you have failed to remain at the residence for the duration of the programme; or
-  - (iii) the programme has ceased to operate, or your participation in it has been terminated for any reason.
-
-\*Delete if inapplicable.
-
-**Offence to breach conditions**
-
-If you breach any of the conditions of your release without reasonable excuse, you may be charged with an offence under section [71(1)](../../../act/public/2002/10-parole-act-2002.md#DLM139307) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631). If you are convicted, you may be sentenced to a term of imprisonment not exceeding 1 year or to a fine not exceeding $2,000.
-
-**Variation of conditions**
-
-You may apply to the Parole Board at any time for the variation or discharge of any of your release conditions. For further information, speak to your probation officer.
-
-Dated at \[*name of prison*\] on \[*date*\].
-
-|  |
-| --- |
-| (for) manager |
-
-**Standard release conditions**
-
-You must comply with the following standard release conditions:
-
-- (a) you must report in person to a probation officer in the probation area in which you are to reside as soon as practicable, and not later than 72 hours, after the release; and
-- (b) you must report to a probation officer as and when required to do so by a probation officer, and must notify the probation officer of your residential address and the nature and place of your employment when asked to do so; and
-- (c) you must not move to a new residential address in another probation area without the prior written consent of the probation officer; and
-- (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and
-- (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and
-- (f) you must not reside at any address at which a probation officer has directed you not to reside; and
-- (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and
-- (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and
-- (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
+![Form 3 Release licence for offender released on compassionate release](179-parole-regulations-2002/paroleschform3c.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 3: substituted, on 1 October 2007, by [regulation 6](../2007/257-parole-amendment-regulations-2007.md#DLM972271) of the Parole Amendment Regulations 2007 (SR 2007/257).
 - Forms 1, 2, 3, 4, 5, 6, 9, and 13 were amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “superintendent” wherever it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
 </details>
 
 <a id="DLM132931"></a>
 
-### 4 Release licence for offender subject to long-term sentence released from prison or home detention at statutory release date
+### 4 Release licence for offender subject to long-term sentence released from prison at statutory release date
 
-###### Section [53(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138864), [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)
+![Form 4 Release licence for offender subject to long-term sentence released from prison at statutory release date](179-parole-regulations-2002/paroleschform4a.jpg) Section 53(1) and (3), Parole Act 2002 To \[full name\]: Today, \[date\], you are released from \[name of prison\] where you have been serving a sentence(s) of imprisonment for a term of \[period\], which started on \[date\], for the offence(s) of \[specify offence(s)\]. Conditions of release You are released from \[name of prison\] on the conditions imposed by the Parole Board under section 18(2) of the Parole Act 2002. The Parole Board imposed the standard release conditions set out in section 14(1) of the Parole Act 2002 (which are also set out on this form). These conditions apply from the date of your release and cease to apply on \[date\] (except during any period when all or any of the conditions are suspended by the Parole Board under section 18(2AA) of the Parole Act 2002). \*In addition to the standard release conditions, the Parole Board imposed special conditions. These conditions apply from the date of your release and cease to apply on \[date\]: \[state conditions\]. \*In addition to the standard release conditions, the Parole Board has imposed the special condition of residential restrictions. The following requirements apply from the date of your release and cease to apply on \[date\]: \*(a) you are required to stay at \[address\] at the following times: \[times\]: or \*(a) you are required to stay at \[address\] at all times: (b) you are under the supervision of a probation officer and are required to co-operate with, and comply with any lawful direction given by, that probation officer: (c) you are required to submit, in accordance with the directions of a probation officer, to the electronic monitoring of compliance with these requirements: (d) you are required to keep this licence in your possession and must produce it if requested to do so by a member of the police or a probation officer. \*Delete if inapplicable. Recall to prison You are not liable to be recalled to prison to continue serving your sentence. Offence to breach conditions If you breach any of the conditions of your release without reasonable excuse, you may be charged with an offence under section 71(1) of the Parole Act 2002. If you are convicted, you may be sentenced to a term of imprisonment not exceeding 1 year or to a fine not exceeding $2,000. Variation of conditions You may apply to the Parole Board at any time for the variation or discharge of any of your release conditions. For further information, speak to your probation officer. Dated at \[name of prison\] on \[date\]. (for) manager Standard release conditions You must comply with the following standard release conditions: (a) you must report in person to a probation officer in the probation area in which you are to reside as soon as practicable, and not later than 72 hours, after the release; and (b) you must report to a probation officer as and when required to do so by a probation officer, and must notify the probation officer of your residential address and the nature and place of your employment when asked to do so; and (c) you must not move to a new residential address in another probation area without the prior written consent of the probation officer; and (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and (f) you must not reside at any address at which a probation officer has directed you not to reside; and (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
 
-**To** \[*full name*\]:
+![Form 4 Release licence for offender subject to long-term sentence released from prison at statutory release date](179-parole-regulations-2002/paroleschform4b.jpg)
 
-Today, \[*date*\], you are released from \*\[*name of prison*\] or \*home detention where you have been serving a sentence(s) of imprisonment for a term of \[*specify period*\], which started on \[*date*\], for the offence(s) of \[*specify offence(s)*\].
-
-\*Delete if inapplicable.
-
-**Conditions of release**
-
-You are released from \*\[*name of prison*\] *or*\*home detention on the conditions imposed by the Parole Board under section [18(2)](../../../act/public/2002/10-parole-act-2002.md#DLM138480) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631).
-
-The Parole Board imposed the standard release conditions set out in section [14(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138469) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631) (which are also set out on this form). These conditions apply from the date of your release and cease to apply on \[*date*\].
-
-\*In addition to the standard release conditions, the Parole Board imposed special conditions. These conditions apply from the date of your release and cease to apply on \[*date*\]: \[*state conditions*\].
-
-\*Delete if inapplicable.
-
-**Recall to prison**
-
-You are not liable to be recalled to prison to continue serving your sentence.
-
-**Offence to breach conditions**
-
-If you breach any of the conditions of your release without reasonable excuse, you may be charged with an offence under section [71(1)](../../../act/public/2002/10-parole-act-2002.md#DLM139307) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631). If you are convicted, you may be sentenced to a term of imprisonment not exceeding 1 year or to a fine not exceeding $2,000.
-
-**Variation of conditions**
-
-You may apply to the Parole Board at any time for the variation or discharge of any of your release conditions. For further information, speak to your probation officer.
-
-Dated at \[*name of prison*\] on \[*date*\].
-
-|  |
-| --- |
-| (for) manager |
-
-**Standard release conditions**
-
-You must comply with the following standard release conditions:
-
-- (a) you must report in person to a probation officer in the probation area in which you are to reside as soon as practicable, and not later than 72 hours, after the release; and
-- (b) you must report to a probation officer as and when required to do so by a probation officer, and must notify the probation officer of your residential address and the nature and place of your employment when asked to do so; and
-- (c) you must not move to a new residential address in another probation area without the prior written consent of the probation officer; and
-- (d) if consent is given under paragraph [(c)](#DLM132931), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and
-- (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and
-- (f) you must not reside at any address at which a probation officer has directed you not to reside; and
-- (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and
-- (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and
-- (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
+![Form 4 Release licence for offender subject to long-term sentence released from prison at statutory release date](179-parole-regulations-2002/paroleschform4c.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 4: substituted, on 1 October 2007, by [regulation 6](../2007/257-parole-amendment-regulations-2007.md#DLM972271) of the Parole Amendment Regulations 2007 (SR 2007/257).
 - Forms 1, 2, 3, 4, 5, 6, 9, and 13 were amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “superintendent” wherever it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
 </details>
@@ -409,231 +214,63 @@ You must comply with the following standard release conditions:
 
 ### 5 Detention licence for offender on home detention
 
-###### Section [53(3)](../../../act/public/2002/10-parole-act-2002.md#DLM138864), [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)
-
-**To** \[*full name*\]:
-
-The Parole Board has, under section [35(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138815) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631), directed you to \*continue serving your sentence on home detention/ *or* \*serve your sentence on home detention.
-
-\*Today, \[*date*\], you are released from \[*name of prison*\] where you have been serving a sentence(s) of imprisonment for a term of \[*specify period*\], which started on \[*date*\], for the offence(s) of \[*specify offence(s)*\], to continue serving your sentence on home detention.
-
-\*The commencement of your sentence was deferred. Now you are not required to serve your sentence at a prison where you would otherwise have been required to serve a sentence(s) of imprisonment for a term of \[*specify period*\] for the offence(s) of \[*specify offence(s)*\]. Instead, you must serve your sentence on home detention from \[*date*\].
-
-\*Delete if inapplicable.
-
-**Residence**
-
-Your address of residence on home detention is \[*address*\].
-
-**Conditions of detention**
-
-You are subject to the standard detention conditions set out in section [36(2)](../../../act/public/2002/10-parole-act-2002.md#DLM138820) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631) (which are also set out on this form). These conditions apply from \[*date*\].
-
-Your standard detention conditions cease to apply on \*\[*date*\]/\*your release on parole (if granted) or your statutory release date (if parole not granted).
-
-\*In addition, the Parole Board has imposed special conditions. These conditions apply from \[*date*\]: \[*state conditions*\].
-
-Your special detention conditions cease to apply on \*\[*date*\]/\*your release on parole (if granted) or your statutory release date (if parole not granted).
-
-\*Delete if inapplicable.
-
-**Recall to prison**
-
-You are liable to be recalled to continue serving your sentence in prison if the Parole Board is satisfied on reasonable grounds that 1 or more of the grounds for recall set out in section [61](../../../act/public/2002/10-parole-act-2002.md#DLM138884) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631) is established. The grounds for recall that may apply to you are that—
-
-- (a) you pose an undue risk to the safety of the community or any person or class of persons; or
-- (b) you have breached your detention conditions; or
-- (c) you have committed an offence punishable by imprisonment; or
-- (d) you are jeopardising the safety of any person at your residence; or
-- (e) a suitable residence in the area where a home detention scheme is operated by the chief executive of the Department of Corrections is no longer available because of changed circumstances.
-
-**Offence to breach conditions**
-
-If you breach any of the conditions of your detention without reasonable excuse, you may be charged with an offence under section [71(1)](../../../act/public/2002/10-parole-act-2002.md#DLM139307) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631). If you are convicted, you may be sentenced to a term of imprisonment not exceeding 1 year or to a fine not exceeding $2,000.
-
-**Variation of conditions**
-
-You may apply to the Parole Board at any time for the variation or discharge of any of your detention conditions. For further information, speak to your probation officer.
-
-**Application by offender for return to prison**
-
-While you are on home detention you may apply to the Parole Board at any time for a direction returning you to a prison.
-
-**\*Expiry**
-
-\*You are an offender serving a long-term sentence and accordingly the direction for home detention expires after 12 months on \[*date*\]. With your consent, the Parole Board may extend the direction for home detention for 1 further period of up to 12 months.
-
-\*Delete if inapplicable.
-
-Dated at \[*name of prison*\] on \[*date*\].
-
-|  |
-| --- |
-| (for) manager |
-
-**Standard detention conditions**
-
-- (1) You must comply with the following standard detention conditions:
-  - (a) you must be under the supervision of a probation officer and must co-operate with, and comply with any lawful direction given by, that probation officer; and
-  - (b) you must not, at any time, leave the residence where you are detained on home detention except in the circumstances set out in paragraph [2](#DLM132933); and
-  - (c) you must keep this document in your possession (detention licence for offender on home detention issued under section [53(3)](../../../act/public/2002/10-parole-act-2002.md#DLM138864) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)) and, if requested to do so by a member of the police or a probation officer, you must produce this document for inspection.
-- (2) You may leave the residence in which you are on home detention only—
-  - (a) to seek urgent medical or dental treatment; or
-  - (b) to avoid or minimise a serious risk of death or injury to you or any other person; or
-  - (c) with the approval of a probation officer—
-    - (i) to seek or engage in employment; or
-    - (ii) to attend training or other rehabilitative or reintegrative activities or programmes; or
-    - (iii) to attend a restorative justice conference or other process relating to your offending; or
-    - (iv) to carry out any undertaking arising from any restorative justice process; or
-    - (v) for any other purpose specifically approved by the probation officer.
-
 <details><summary>Amendment history</summary>
 
+- Schedule form 5: revoked, on 1 October 2007, by [regulation 7](../2007/257-parole-amendment-regulations-2007.md#DLM972272) of the Parole Amendment Regulations 2007 (SR 2007/257).
 - Forms 1, 2, 3, 4, 5, 6, 9, and 13 were amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “superintendent” wherever it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM132935"></a>
 
 ### 6 Notice of revocation of direction to continue serving sentence on home detention
 
-###### Section [37(3)](../../../act/public/2002/10-parole-act-2002.md#DLM138822), [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)
-
-To \[*full name*\]of \[*address*\] \[*occupation*\](the **offender**):
-
-You were detained on home detention at \[*place*\]in respect of a sentence of imprisonment for a term of \[*specify period*\]for the offence(s) of \[*specify offence(s)*\]
-
-Following your application for return to prison, the Parole Board on \[*date*\]revoked its direction dated \[*date*\]that you continue serving your sentence on home detention.
-
-You must, when required to do so, accompany a probation officer to \[*name of prison*\] to resume detention.
-
-**And to** the manager of \[*name of prison*\]
-
-You are directed to receive the offender into your custody and detain the offender for the purposes of the sentence.
-
-Dated at \[*place*\]on \[*date*\].
-
-|  |
-| --- |
-| (for) Parole Board |
-
 <details><summary>Amendment history</summary>
 
+- Schedule form 6: revoked, on 1 October 2007, by [regulation 7](../2007/257-parole-amendment-regulations-2007.md#DLM972272) of the Parole Amendment Regulations 2007 (SR 2007/257).
 - Forms 1, 2, 3, 4, 5, 6, 9, and 13 were amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “superintendent” wherever it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM132937"></a>
 
 ### 7 Recall application
 
-###### Section [60](../../../act/public/2002/10-parole-act-2002.md#DLM138882), [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)
+![Form 7 Recall application](179-parole-regulations-2002/paroleschform7a.jpg) Section 60, Parole Act 2002 To the Parole Board: I \[full name\] of \[address\], \*chief executive/\*probation officer/\*Commissioner of Police apply for an order that \[full name\], of \[address\], \[occupation\] (the offender), who was released from \[name of prison\] on \[date\] in respect of a sentence(s) of imprisonment for a term of \[period\] for the offence(s) of \[specify offence(s)\], be recalled to continue serving the sentence(s). \*Delete if inapplicable. \*Grounds of application by chief executive (or probation officer) The ground(s) for the application is (or are) that— \*(a) the offender poses an undue risk to the safety of the community or any person or class of persons: \*(b) the offender has breached his (or her) release conditions: \*(c) the offender has committed an offence punishable by imprisonment (whether or not this has resulted in a conviction): \*(d) the offender is subject to the special condition of residential restrictions and— \*(i) is jeopardising the safety of any person at his (or her) residence; or \*(ii) a suitable residence in an area in which a residential restriction scheme is operated by the chief executive of the Department of Corrections is no longer available; or \*(iii) no longer wishes to be subject to residential restrictions: \*(e) the offender is subject to a special condition that requires his (or her) attendance at a residential programme and the offender— \*(i) is jeopardising the safety of any person at the residence, or the order or security of the residence; or \*(ii) has failed to remain at the residence for the duration of the programme; or \*(iii) the programme has ceased to operate, or the offender’s participation in it has been terminated. \*Delete if inapplicable. \*Ground of application by Commissioner of Police The ground for the application is that the offender poses an undue risk to the safety of the community or any person or class of persons. \*Delete if inapplicable. Affidavit in support of application I attach to this form my affidavit sworn at \[place\] on \[date\]. In my affidavit I set out all the information that I believe is relevant to this application and specify the basis on which I am satisfied that the ground(s) set out above applies (or apply) in this case. \*Delete if inapplicable. Dated at \[place\] on \[date\]. Applicant
 
-**To** the Parole Board:
+![Form 7 Recall application](179-parole-regulations-2002/paroleschform7b.jpg)
 
-I \[*full name*\]of \[*address*\] chief executive (*or* probation officer) apply for an order that \[*full name*\] of \[*address*\] \[*occupation*\](the offender),—
+<details><summary>Amendment history</summary>
 
-\*who was released from \[*name of prison*\]on \[*date*\] or
+- Schedule form 7: substituted, on 1 October 2007, by [regulation 8](../2007/257-parole-amendment-regulations-2007.md#DLM972273) of the Parole Amendment Regulations 2007 (SR 2007/257).
 
-\*who has been on home detention at \[*place*\]-
-
-in respect of a sentence(s) of imprisonment for a term of \[*specify period*\]for the offence(s) of \[*specify offence(s)*\] be recalled to continue serving that sentence.
-
-\*Delete if inapplicable.
-
-**Grounds of application**
-
-The ground(s) for the application are that-
-
-- (\*(a) the offender poses an undue risk to the safety of the community or any person or class of persons
-- (\*(b) the offender has breached his or her release conditions or detention conditions:
-- (\*(c) the offender has committed an offence punishable by imprisonment:
-- (\*(d) the offender is serving his or her sentence by way of home detention and—
-  - (\*(i) the offender is jeopardising the safety of a person at his or her residence; or
-  - (\*(ii) a suitable residence in the area where a home detention scheme is operated by the chief executive of the Department of Corrections is no longer available because of changed circumstances; or
-- (\*(e) the offender is subject to a special condition that requires his or her attendance at a residential programme and the offender—
-  - (\*(i) is jeopardising the safety of a person at the residence, or the order or security of the residence; or
-  - (\*(ii) has failed to remain at the residence for the duration of the programme; or
-  - (\*(iii) the programme has ceased to operate, or the offender's participation in it has been terminated.
-
-\*Delete if inapplicable.
-
-**Affidavit in support of application**
-
-I attach to this form my affidavit sworn at \[*place*\] on \[*date*\]. In my affidavit I set out all the information that I believe is relevant to this application, and specify the basis on which I am satisfied that the ground(s) set out above applies in this case.
-
-Dated at \[*place*\] on \[*date*\].
-
-|  |
-| --- |
-| Applicant |
+</details>
 
 <a id="DLM132938"></a>
 
 ### 8 Interim recall order
 
-###### Section [62(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138885), [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)
-
-**Today**, I \[*full name*\], \*Chairperson or \*Panel Convenor of the Parole Board, having received an application dated \[*date*\] for the recall of \[*full name*\] of \[*address*\], \[*occupation*\] (the offender), who was—
-
-\*released from \[*name of prison*\] on \[*date*\]; or
-
-\*detained on home detention at \[*place*\]-
-
-in respect of a sentence(s) of imprisonment for a term of \[*specify period*\] for the offence(s) of \[*specify offence(s)*\]
-
-\*Delete if inapplicable.
-
-**And being satisfied** on reasonable grounds that—
-
-- (\*(a) the offender poses an undue risk to the safety of the community or to a person or class of persons; or
-- (\*(b) the offender is likely to abscond before the determination of the application for recall; or
-- (\*(c) the offender is on home detention and a suitable residence in the area where a home detention scheme is operating is no longer available:
-
-\*Delete if inapplicable.
-
-**Now make an interim recall order** under section [62(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138885) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631) that the offender be detained in custody pending determination of the application for recall.
-
-Dated at \[*place*\] on \[*date*\].
-
-|  |
-| --- |
-| \*Chairperson *or*<br>\*Panel Convenor of the Parole Board |
-
-<a id="DLM132939"></a>
-
-### 9 Warrant to arrest and detain offender following interim recall order
-
-###### Section [63(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138886), [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)
-
-**To** every member of the police and to the manager of \[*name of prison*\]:
-
-\[*Full name*\] of \[*address*\], \[*occupation*\] (the **offender**), was-
-
-\*released from \[*name of prison*\] on \[*date*\]; or
-
-\*detained on home detention at \[*place*\]—
-
-in respect of a sentence(s) of imprisonment for a term of \[*specify period*\] for the offence(s) of \[*specify offence(s)*\].
-
-\*Delete if inapplicable.
-
-On \[*date*\], an application was made for an order that the offender be recalled to a prison to continue serving the sentence(s).
-
-Today I have made an interim recall order under section [62(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138885) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631) for the recall of the offender.
-
-**You**, the members of the police, are directed to arrest the offender and to deliver (*or* return) the offender to the manager of \[*name of prison*\].
-
-**And you**, the manager, are directed to receive the offender into your custody and to detain the offender pending determination of the application for recall.
-
-Dated at \[*place*\] on \[*date*\].
-
-|  |
-| --- |
-| \*Chairperson *or*<br>\*Panel Convenor of the Parole Board |
+![Form 8 Interim recall order](179-parole-regulations-2002/paroleschform8.jpg) Section 62(1), Parole Act 2002 Today, I, \[full name\], \*Chairperson/\*Panel Convenor of the Parole Board, having received an application dated \[date\] for the recall of \[full name\] of \[address\], \[occupation\] (the offender), who was released from \[name of prison\] on \[date\] in respect of a sentence(s) of imprisonment for a term of \[period\] for the offence(s) of \[specify offence(s)\] \*Delete if inapplicable. And being satisfied on reasonable grounds that— \*(a) the offender poses an undue risk to the safety of the community or to a person or class of persons; or \*(b) the offender is likely to abscond before the determination of the application for recall; or \*(c) the offender is subject to the special condition of residential restrictions, and— \*(i) a suitable residence in an area in which a residential restriction scheme is operated by the chief executive of the Department of Corrections is no longer available; or \*(ii) the offender no longer wishes to be subject to residential restrictions: \*Delete if inapplicable. Now make an interim recall order under section 62(1) of the Parole Act 2002 that the offender be detained in custody pending determination of the application for recall. Dated at \[place\] on \[date\]. Chairperson or Panel Convenor of the Parole Board
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 8: substituted, on 1 October 2007, by [regulation 8](../2007/257-parole-amendment-regulations-2007.md#DLM972273) of the Parole Amendment Regulations 2007 (SR 2007/257).
+
+</details>
+
+<a id="DLM132939"></a>
+
+### 9 Warrant to arrest and detain released offender following interim recall order
+
+![Form 9 Warrant to arrest and detain released offender following interim recall order](179-parole-regulations-2002/paroleschform9.jpg) Section 63(1), Parole Act 2002 To every member of the police and to the manager of \[name of prison\]: \[Full name\] of \[address\], \[occupation\] (the offender), was released from \[name of prison\] on \[date\] in respect of a sentence(s) of imprisonment for a term of \[period\] for the offence(s) of \[specify offence(s)\]. On \[date\], an application was made for an order that the offender be recalled to a prison to continue serving the sentence(s). Today I have made an interim recall order under section 62(1) of the Parole Act 2002 for the recall of the offender. You, the members of the police, are directed to arrest the offender and to deliver (or return) the offender to the manager of \[name of prison\]. And you, the manager, are directed to receive the offender into your custody and to detain the offender pending determination of the application for recall. Dated at \[place\] on \[date\]. Chairperson or Panel Convenor of the Parole Board
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 9: substituted, on 1 October 2007, by [regulation 8](../2007/257-parole-amendment-regulations-2007.md#DLM972273) of the Parole Amendment Regulations 2007 (SR 2007/257).
 - Form 9 was amended, as from 8 July 2004, by section [35](../../../act/public/2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304562) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by inserting the words “arrest the offender and to” after the words “the members of the police, are directed to”.
 - Forms 1, 2, 3, 4, 5, 6, 9, and 13 were amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “superintendent” wherever it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
@@ -693,42 +330,13 @@ Dated at \[*place*\] on \[*date*\].
 
 ### 11 Final recall order
 
-###### Section [66(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138893), [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)
+![Form 11 Final recall order](179-parole-regulations-2002/paroleschform11.jpg) Section 66(1), Parole Act 2002 On \[date\], the Parole Board heard an application for the recall of \[full name\] of \[address\], \[occupation\] (the offender) who was released from \[name of prison\] on \[date\] in respect of a sentence(s) of imprisonment for a term of \[period\] for the offence(s) of \[specify offence(s)\]. The Parole Board orders, under section 66(1) of the Parole Act 2002, that the offender be recalled to continue serving his (or her) sentence in prison. Grounds for order The Parole Board makes the order for the recall of the offender because, after a hearing on the application for recall, it is satisfied on reasonable grounds that— \*(a) the offender poses an undue risk to the safety of the community or to a person or class of persons: \*(b) the offender has breached his (or her) release conditions: \*(c) the offender has committed an offence punishable by imprisonment (whether or not this has resulted in a conviction): \*(d) the offender is subject to the special condition of residential restrictions and— \*(i) is jeopardising the safety of any person at his (or her) residence; or \*(ii) a suitable residence in an area in which a residential restriction scheme is operated by the chief executive of the Department of Corrections is no longer available; or \*(iii) no longer wishes to be subject to residential restrictions: \*(e) the offender is subject to a special condition that requires his (or her) attendance at a residential programme and— \*(i) is jeopardising the safety of any person at the residence, or the order or security of the residence; or \*(ii) has failed to remain at the residence for the duration of the programme; or \*(iii) the programme has ceased to operate, or the offender’s participation in it has been terminated. \*Delete if inapplicable. Dated at \[place\] on \[date\]. Chairperson or Panel Convenor of the Parole Board
 
-**On** \[*date*\], the Parole Board heard an application for the recall of \[*full name*\] of \[*address*\], \[*occupation*\] (the **offender**) who was,—
+<details><summary>Amendment history</summary>
 
-\*released from \[*prison*\]; or
+- Schedule form 11: substituted, on 1 October 2007, by [regulation 9](../2007/257-parole-amendment-regulations-2007.md#DLM972274) of the Parole Amendment Regulations 2007 (SR 2007/257).
 
-\*detained on home detention at \[*place*\]—
-
-in respect of a sentence(s) of imprisonment for a term of \[*specify period*\] for the offence(s) of \[*specify offence(s)*\].
-
-\*Delete if inapplicable.
-
-**The Parole Board orders**, under section [66(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138893) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631), that the offender be recalled to continue serving his (*or* her) sentence in prison.
-
-**Grounds for order**
-
-The Parole Board makes the order for the recall of the offender because, after a hearing on the application for recall, it is satisfied on reasonable grounds that—
-
-- (\*(a) the offender poses an undue risk to the safety of the community or to a person or class of persons:
-- (\*(b) the offender has breached his or her release conditions or detention conditions:
-- (\*(c) the offender has committed an offence punishable by imprisonment:
-- (\*(d) the offender is serving his or her sentence by way of home detention and—
-  - (\*(i) the offender is jeopardising the safety of a person at his or her residence; or
-  - (\*(ii) a suitable residence in the area where a home detention scheme is operated by the chief executive of the Department of Corrections is no longer available because of changed circumstances:
-- (\*(e) the offender is subject to a special condition that requires his or her attendance at a residential programme and—
-  - (\*(i) is jeopardising the safety of a person at the residence, or the order or security of the residence; or
-  - (\*(ii) has failed to remain at the residence for the duration of the programme; or
-  - (\*(iii) the programme has ceased to operate, or the offender's participation in it has been terminated.
-
-\*Delete if inapplicable.
-
-Dated at \[*place*\] on \[*date*\].
-
-|  |
-| --- |
-| \*Chairperson *or*<br>\*Panel Convenor of the Parole Board |
+</details>
 
 <a id="DLM132944"></a>
 
@@ -771,36 +379,11 @@ Dated at \[*place*\] on \[*date*\].
 
 ### 13 Warrant to arrest and detain released offender following final recall order
 
-###### Section [66(3)](../../../act/public/2002/10-parole-act-2002.md#DLM138893), [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)
-
-**To** every member of the police and to the manager of \[*name of prison*\]:
-
-\[*Full name*\] of \[*address*\], \[*occupation*\] (the offender), was—
-
-\*released from the prison on \[*date*\]; or
-
-\*detained on home detention at \[*place*\]—
-
-in respect of a sentence of imprisonment for a term of \[*specify period*\] for the offence(s) of \[*specify offence(s)*\].
-
-\*Delete if inapplicable.
-
-On \[*date*\], an application was made for an order that the offender be recalled to a prison to continue serving the sentence.
-
-Today the Parole Board has made a final recall order under section [66(1)](../../../act/public/2002/10-parole-act-2002.md#DLM138893) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631) for the recall of the offender.
-
-**You**, the members of the police, are directed to arrest the offender and to deliver the offender to the manager of \[*name of prison*\].
-
-**And you**, the manager, are directed to receive the offender into your custody and to detain the offender for the purposes of the sentence.
-
-Dated at \[*place*\] on \[*date*\].
-
-|  |
-| --- |
-| \*Chairperson *or*<br>\*Panel Convenor of the Parole Board |
+![Form 13 Warrant to arrest and detain released offender following final recall order](179-parole-regulations-2002/paroleschform13.jpg) Section 66(3), Parole Act 2002 To every member of the police and to the manager of \[name of prison\]: \[Full name\] of \[address\], \[occupation\] (the offender), was released from \[name of prison\] on \[date\] in respect of a sentence(s) of imprisonment for a term of \[period\] for the offence(s) of \[specify offence(s)\]. On \[date\], an application was made for an order that the offender be recalled to a prison to continue serving the sentence(s). Today the Parole Board has made a final recall order under section 66(1) of the Parole Act 2002 for the recall of the offender. You, the members of the police, are directed to arrest the offender and to deliver the offender to the manager of \[name of prison\]. And you, the manager, are directed to receive the offender into your custody and to detain the offender for the purposes of the sentence. Dated at \[place\] on \[date\]. Chairperson or Panel Convenor of the Parole Board
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 13: substituted, on 1 October 2007, by [regulation 10](../2007/257-parole-amendment-regulations-2007.md#DLM972275) of the Parole Amendment Regulations 2007 (SR 2007/257).
 - Form 13 was amended, as from 8 July 2004, by section [35](../../../act/public/2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304562) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by inserting the words “arrest the offender and to” after the words “the members of the police, are directed to”.
 - Forms 1, 2, 3, 4, 5, 6, 9, and 13 were amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “superintendent” wherever it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
@@ -838,12 +421,15 @@ Dated at \[*place*\] on \[*date*\].
 
 ### 16 Extended supervision order
 
-![Image](179-parole-regulations-2002/act_nzl_pub.2004_067_end_sch_gph.8_v1.jpg)
+![Form 16 Extended supervision order](179-parole-regulations-2002/paroleschform16a.jpg) Section 107I, Parole Act 2002 Case number: To the Chief Executive of the Department of Corrections and \[full name of offender to whom order relates\]: On \[date\], the \*High Court/\*District Court at \[place\] made an extended supervision order against \[full name of offender\] under section 107I of the Parole Act 2002. \*Delete if inapplicable. The term of the order is: \[specify\] \*The order comes into force on the offender’s statutory release date (in the case of an offender who is detained or liable to be recalled). \*The order comes into force on \[date\]. \*Delete if inapplicable. The standard extended supervision conditions set out in section 107JA of the Parole Act 2002 (which are also set out on this form) apply to the offender from the time the order comes into force and throughout the term of the order except— • during any period when any conditions are suspended by the Parole Board under section 107K(3)(c) of the Parole Act 2002; or • during any period when the conditions are suspended under section 107P of the Parole Act 2002; or • as varied by the Parole Board. \*The court has imposed the following special conditions on the offender under section 107IA of the Parole Act 2002: \[state conditions\]. \*These special conditions continue in force— (a) until the date that is 3 months from the date this order comes into force; or (b) if an application is made to the Parole Board seeking the imposition of special conditions under section 107K of the Parole Act 2002 within that 3-month period, until the Board— (i) imposes 1 or more special conditions under section 107K of that Act; or (ii) imposes any other special condition that it is entitled to impose under section 15 of that Act; or (iii) declines to impose any special conditions. \*Delete if inapplicable. The Parole Board may also impose special conditions on the offender. Dated at the \[specify\] Court at \[place\] on \[date\]. (Deputy) Registrar Standard conditions of extended supervision order The offender is subject to the following conditions: (a) the offender must report in person to a probation officer in the probation area in which the offender resides as soon as practicable, and not later than 72 hours, after the commencement of the extended supervision order: (b) the offender must report to a probation officer as and when required to do so by a probation officer, and must notify the probation officer of his or her residential address and the nature and place of his or her employment when asked to do so: (c) the offender must obtain the prior written consent of a probation officer before moving to a new residential address: (d) if consent is given under paragraph (c) and the offender is moving to a new probation area, the offender must report in person to a probation officer in the new probation area in which the offender is to reside as soon as practicable, and not later than 72 hours, after the offender’s arrival in the new area: (e) the offender must not reside at any address at which a probation officer has directed the offender not to reside: (f) the offender must obtain the prior written consent of a probation officer before changing his or her employment: (g) the offender must not engage, or continue to engage, in any employment or occupation in which a probation officer has directed the offender not to engage or continue to engage: (h) the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer: (i) the offender must not associate with, or contact (including communicating, or attempting to communicate, by any means, such as by telephone or via the internet), a person under the age of 16 years, except in the presence and under the supervision of an adult who— (i) has been informed about the relevant offending: (ii) has been approved in writing by a probation officer as suitable to undertake the role of supervision: (j) the offender must not associate with, or contact (including communicating, or attempting to communicate, by any means, such as by telephone or via the internet), a victim of the offender without the prior written approval of a probation officer: (k) the offender must not associate with, or contact (including communicating, or attempting to communicate, by any means, such as by telephone or via the internet), any person or class of person specified in a written direction given to the offender for the purposes of this paragraph.
 
-![Image](179-parole-regulations-2002/act_nzl_pub.2004_067_end_sch_gph.9_v1.jpg)
+![Form 16 Extended supervision order](179-parole-regulations-2002/paroleschform16b.jpg)
+
+![Form 16 Extended supervision order](179-parole-regulations-2002/paroleschform16c.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 16: substituted, on 1 October 2007, by [regulation 11](../2007/257-parole-amendment-regulations-2007.md#DLM972276) of the Parole Amendment Regulations 2007 (SR 2007/257).
 - Form 16 was inserted, as from 8 July 2004, by section [16](../../../act/public/2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304535) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
 </details>
@@ -879,3 +465,47 @@ These regulations, which come into force on 30 June 2002, prescribe forms for us
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 June 2002.
+
+**Parole Amendment Regulations 2007**
+
+At Wellington this 27th day of August 2007
+
+Pursuant to section 74 of the Parole Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+<a id="DLM972266"></a>
+
+#### 1 Title
+
+These regulations are the Parole Amendment Regulations 2007.
+
+<a id="DLM972267"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 October 2007.
+
+<a id="DLM972277"></a>
+
+#### 12 Savings
+
+The regulations as they read immediately before the coming into force of these regulations apply to the extent required by [sections 72 to 74](../../../act/public/2007/28-parole-amendment-act-2007.md#DLM411451) of the Parole Amendment Act 2007.
+
+Martin Bell,
+
+for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 30 August 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Parole Regulations 2002. It incorporates all the amendments to the Parole Regulations 2002 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Parole Amendment Regulations 2007](../2007/257-parole-amendment-regulations-2007.md#DLM972260) (SR 2007/257)
