@@ -2,6 +2,7 @@
 title: "Corrections Regulations 2005"
 work: "secondary-legislation/pco-drafted/2005/53"
 number: "SR 2005/53"
+made: "2005-03-07"
 gazetted: "2005-03-10"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Corrections.
 
@@ -2677,10 +2684,19 @@ SR 2000/81 r 171
 
 - (a) the prisoner's statutory release date; or
 - (b) the prisoner's applicable release date as defined in section [107(9)](../../../act/public/2002/10-parole-act-2002.md#DLM139395) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631); or
-- (c) the date on which the prisoner is in accordance with a decision of the Parole Board to be released on home detention, parole, or compassionate release; or
+- (c) the date on which the prisoner is, in accordance with a decision of the Parole Board, to be released—
+  - (i) to serve a sentence of imprisonment by way of home detention; or
+  - (ii) on parole; or
+  - (iii) on compassionate release; or
 - (d) the prisoner's final release date (if he or she is to be released under section [104](../../../act/public/2002/10-parole-act-2002.md#DLM139389) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)).
 
 SR 2000/81 r 172
+
+<details><summary>Amendment history</summary>
+
+- Regulation 144(3)(c): substituted, on 1 October 2007, by [regulation 4](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972334) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
+
+</details>
 
 <a id="DLM317015"></a>
 
@@ -2877,14 +2893,15 @@ SR 2000/81 r 154
 (1) Every person under control or supervision must be given the required information—
 
 - (a) in the case of a prisoner, promptly after the prisoner is received in a prison, and in any case not later than 24 hours after the prisoner is received:
+- (ab) in the case of a person sentenced to a sentence of home detention, as soon as practicable after the sentence commences:
 - (b) in the case of a person who is required to report to a probation officer, promptly after the person first reports to a probation officer, and in any case not later than 14 days after the date of first report:
-- (c) in the case of a person who commences home detention, as soon as practicable after the detention commences:
+- (c) in the case of a person who is serving a sentence of imprisonment by way of home detention, as soon as practicable after the person begins serving the sentence in that way:
 - (d) in the case of a prisoner who makes a complaint to the manager of a prison and indicates to the manager that he or she is dissatisfied with the outcome of the complaint, promptly after that indication is received by the manager:
 - (e) in the case of a person who makes a complaint to the controlling officer of a community work centre or probation office and indicates to the controlling officer that he or she is dissatisfied with the outcome of the complaint, promptly after that indication is received by the controlling officer.
 
 (2) The required information is—
 
-- (a) in the case of a person referred to in subclause [(1)(a)](#DLM317037), [(b)](#DLM317037), or [(c)](#DLM317037)—
+- (a) in the case of a person referred to in subclause (1)(a), (ab), (b), or (c)—
   - (i) a description of the complaints system operating at the prison, community work centre, or probation office, as the case may be:
   - (ii) contact details for the office of the Ombudsmen and an inspector of corrections, together with a statement that a person under control or supervision may make a complaint to an ombudsman or an inspector of corrections at any time:
 - (b) in the case of a person referred to in subclause [(1)(d)](#DLM317037) or [(e)](#DLM317037), contact details for the Office of the Ombudsmen and an inspector of corrections, together with a statement that a person under control or supervision may make a complaint to an ombudsman or an inspector of corrections at any time.
@@ -2892,10 +2909,21 @@ SR 2000/81 r 154
 (3) The person responsible for ensuring that a person is given the required information is,—
 
 - (a) in the case of a prisoner, the manager of the prison:
+- (ab) in the case of a person sentenced to a sentence of home detention, the controlling officer of the probation office from which the offender is being supervised:
 - (b) in the case of a person required to attend a community work centre or probation office, the controlling officer of the community work centre or probation office:
-- (c) in the case of a person who commences home detention, the controlling officer of the probation office from which the offender on home detention is being supervised.
+- (c) in the case of a person who is serving a sentence of imprisonment by way of home detention, the controlling officer of the probation office from which the offender on home detention is being supervised.
 
 (4) In this clause outcome, in relation to any complaint, includes a refusal to investigate a complaint under regulation [163](#DLM317041).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 159(1)(ab): inserted, on 1 October 2007, by [regulation 5(1)](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972335) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
+- Regulation 159(1)(c): substituted, on 1 October 2007, by [regulation 5(2)](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972335) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
+- Regulation 159(2)(a): amended, on 1 October 2007, by [regulation 5(3)](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972335) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
+- Regulation 159(3)(ab): inserted, on 1 October 2007, by [regulation 5(4)](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972335) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
+- Regulation 159(3)(c): amended, on 1 October 2007, by [regulation 5(5)](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972335) of the Corrections Amendment Regulations (No 3) 2007 (SR 2007/259).
+
+</details>
 
 <a id="DLM317038"></a>
 
@@ -4645,3 +4673,17 @@ These regulations, which come into force on 1 June 2005, provide rules for—
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 10 March 2005.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Corrections Regulations 2005. It incorporates all the amendments to the Corrections Regulations 2005 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Corrections Amendment Regulations (No 3) 2007 (SR 2007/259)
