@@ -9,11 +9,17 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 24 October 1957
 
-This Act is administered in the Ministry of Justice and the Department for Courts
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Justice and the Department for Courts.
 
 An Act to consolidate and amend certain enactments of the General Assembly relating to summary criminal proceedings in District Courts
 
@@ -484,8 +490,8 @@ the plea of previous acquittal or, as the case may be, previous conviction, shal
 - (g) make, under section [112](../2002/9-sentencing-act-2002.md#DLM136818) of that Act, a non-association order in respect of the offender:
 - (h) impose, under section [55](../2002/9-sentencing-act-2002.md#DLM136044) of that Act, a sentence of community work on the offender:
 - (i) impose, under section [45](../2002/9-sentencing-act-2002.md#DLM136018) of that Act, a sentence of supervision on the offender:
-- (ia) *\[Not-in-force\]*
-- (ib) *\[Not-in-force\]*
+- (ia) impose under [section 54B](../2002/9-sentencing-act-2002.md#DLM136032) of that Act, a sentence of intensive supervision on the offender:
+- (ib) impose under [section 69B](../2002/9-sentencing-act-2002.md#DLM136069) of that Act a sentence of community detention on the offender:
 - (j) make, under section [124](../2002/9-sentencing-act-2002.md#DLM136832) of that Act, an order that disqualifies the offender from holding or obtaining a driver licence:
 - (k) make, under section [128](../2002/9-sentencing-act-2002.md#DLM136850) or section [129](../2002/9-sentencing-act-2002.md#DLM136853) of that Act, a confiscation order in respect of a motor vehicle:
 - (l) make, under section [131(2)(a)](../2002/9-sentencing-act-2002.md#DLM136860) of that Act, an order that prohibits the offender from acquiring any interest in any motor vehicle within 12 months after the date of the order:
@@ -497,6 +503,8 @@ the plea of previous acquittal or, as the case may be, previous conviction, shal
 
 - Sections 9A to 9G were inserted, as from 30 June 1998, by section [3(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427935) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Subsection (2) was substituted, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 9C(2)(ia): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 9C(2)(ib): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting the words “a sentence of imprisonment (within the meaning of section 4(1) of the Sentencing Act 2002)” for the words “a full-time custodial sentence (within the meaning of section 2(1) of the Criminal Justice Act 1985)”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 
 </details>
@@ -3214,8 +3222,8 @@ the bank is liable to pay to the Registrar a penalty calculated in accordance wi
 
 - (a) Refer the matter to the Registrar with a direction that one or more of the enforcement procedures referred to in section [87(1)](#DLM312228) of this Act, as specified in the direction, be invoked; or
 - (b) Subject to section [106E](#DLM312642) of this Act, direct that a warrant of commitment in the prescribed form be issued; or
-- (ba) *\[Not-in-force\]*
-- (bb) *\[Not-in-force\]*
+- (ba) subject to [sections 80A to 80ZM](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 and [section 106E](#DLM312642) of this Act, sentence the defendant to a sentence of home detention; or
+- (bb) subject to [sections 69B to 69M](../2002/9-sentencing-act-2002.md#DLM136069) and [sections 70 to 80](../2002/9-sentencing-act-2002.md#DLM136082) of the Sentencing Act 2002 and [section 106E](#DLM312642) of this Act, sentence the defendant to a sentence of community detention; or
 - (c) subject to sections [55 to 80](../2002/9-sentencing-act-2002.md#DLM136044) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) and section [106E](#DLM312642) of this Act, sentence the defendant to community work; or
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
@@ -3227,20 +3235,20 @@ the bank is liable to pay to the Registrar a penalty calculated in accordance wi
 
 (3AAA) No Community Magistrate may direct, under subsection [(3)(b)](#DLM312264), the issue of a warrant of commitment; but, in any case where a Community Magistrate considers the issue of such a warrant to be appropriate, the Community Magistrate must refer the matter to a District Court Judge, in which case sections [45 to 59](#DLM311655) of this Act, so far as they are applicable and with the necessary modifications, apply.
 
-(3AAB) *\[Not-in-force\]*
+(3AAB) No Community Magistrate may sentence a defendant to a sentence of home detention under subsection (3)(ba); but in any case where a Community Magistrate considers such a sentence to be appropriate, the Community Magistrate must refer the matter to a District Court Judge, in which case [sections 45 to 59](#DLM311655), so far as they are applicable and with the necessary modifications, apply.
 
 (3AA) Notwithstanding anything in subsection [(3)](#DLM312264) of this section, where—
 
 - (a) The fine was imposed in respect of a traffic offence (as defined in section [2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)) not punishable by imprisonment; and
 - (b) At the date of the commission of the offence, the defendant was a young person within the meaning of that Act,—
 
-a period of imprisonment must not be imposed under subsection [(3)](#DLM312264) of this section on the defendant in respect of the fine.
+a period of imprisonment or sentence of home detention must not be imposed under subsection [(3)](#DLM312264) of this section on the defendant in respect of the fine.
 
 (3A) Where a District Court Judge or Community Magistrate exercises any power conferred by subsection [(3)](#DLM312264) of this section and considers it appropriate to do so, he or she may also make an order under subsection [(9)](#DLM312264) of this section for the return of the defendant.
 
 (4) *\[Repealed\]*
 
-(5) A warrant of commitment, or a sentence of community work, may be issued or imposed under this section notwithstanding that the defendant was not liable to be imprisoned on the determination of the information or complaint in respect of which the fine was imposed.
+(5) A warrant of commitment, or a sentence of community work, community detention, or home detention, may be issued or imposed under this section notwithstanding that the defendant was not liable to be imprisoned on the determination of the information or complaint in respect of which the fine was imposed.
 
 (6) Any warrant of commitment directed to be issued under this section may be issued by any District Court Judge and may be withdrawn at any time by any District Court Judge.
 
@@ -3275,6 +3283,8 @@ a period of imprisonment must not be imposed under subsection [(3)](#DLM312264) 
 - Subsection (3) was amended, as from 8 January 1995, by section [47(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344640) Children, Young Persons, and their Families Amendment Act 1994 (1994 No 121) by inserting the words “Subject to subsection (3AA) of this section,”. *See* section [47(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344640) and [(4)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344640) of that Act.
 - Subsection (3) was amended, as from 30 June 1998, by section [21(4)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427957) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting “or Community Magistrate”.
 - Subsection (3)(a) was amended, as from 1 November 1998, by section [24(2)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428866) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by substituting “more” for “both”.
+- Section 88(3)(ba): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 88(3)(bb): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3)(c) was substituted, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 - Subsection (3)(c) was amended, as from 9 October 2006, by section [17(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372278) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting “55 to 80” for “56 to 77”. *See* section [40](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372705) of that Act for the transitional provisions.
 - Subsection (3)(d) and (e) were repealed, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
@@ -3284,11 +3294,14 @@ a period of imprisonment must not be imposed under subsection [(3)](#DLM312264) 
 - Subsection (3AAA) was inserted, as from 30 June 1998, by section [21(5)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427957) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Subsection (3AAA) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by omitting “or impose, under subsection (3)(e), a sentence of corrective training”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 - Subsection (3AAA) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by omitting the words “or the imposition of such a sentence”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 88(3AAB): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 88(3AA): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3AA) was inserted, as from 8 January 1995, by section [47(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344640) Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121). *See* section [47(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344640) and [(4)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344640) of that Act.
 - Subsection (3AA) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “a period of imprisonment must not” for “neither a period of imprisonment nor a sentence of corrective training shall”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 - Subsection (3A) was inserted, as from 1 September 1993, by section [14](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302297) Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Subsection (3A) was amended, as from 30 June 1998, by section [21(6)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427957) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting “or Community Magistrate”.
 - Subsection (4) was repealed, as from 1 November 1998, by section [24(4)](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428866) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 88(5): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (5) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “or a sentence of community work” for “or a sentence of community service, periodic detention, or corrective training”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 - Subsection (8) was substituted, as from 1 September 1993, by section [14](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302297) Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Subsections (9) to (12) were inserted, as from 1 September 1993, by section [14](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302297) Summary Proceedings Amendment Act 1993 (1993 No 47).
@@ -3341,7 +3354,7 @@ a period of imprisonment must not be imposed under subsection [(3)](#DLM312264) 
 
 (1) Every defendant attending before a District Court Judge or Community Magistrate pursuant to any provision of section [88](#DLM312264) is entitled to be represented by a barrister or solicitor.
 
-(2) Where a defendant is sentenced to community work under section [88(3)](#DLM312264) or is imprisoned pursuant to a warrant of commitment issued under that provision,—
+(2) Where a defendant is sentenced to community work, community detention, or home detention under section [88(3)](#DLM312264) or is imprisoned pursuant to a warrant of commitment issued under that provision,—
 
 - (a) The defendant has, if sentenced by a District Court Judge, the same right to appeal under section [115](#DLM312674) as if the defendant had been convicted on an information or complaint; and
 - (b) The defendant has, if sentenced by a Community Magistrate, a right of appeal under section [114A](#DLM312668).
@@ -3354,6 +3367,7 @@ a period of imprisonment must not be imposed under subsection [(3)](#DLM312264) 
 - Subsection (6) was amended, as from 1 May 1981, by section 9 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting “15 kilometres” for “10 miles”.
 - Subsection (12) was amended, as from 1 May 1981, by section 24 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting “$500” for the words “$200” for “$200”.
 - Part 3 (comprising sections 79 to 106F) was substituted, as from 1 November 1987, by section [14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 89(2): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (2) was amended, as from 1 September 1993, by section [15](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302298) Summary Proceedings Amendment Act 1993 (1993 No 47), by inserting “or is imprisoned pursuant to a warrant of commitment issued under that provision”.
 - Section 89 was substituted, as from 30 June 1998, by section [22(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427958) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Subsection (2) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “community work” for “community service, periodic detention, or corrective training”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
@@ -3384,7 +3398,7 @@ The period of imprisonment imposed under this Act in respect of the non-payment 
 
 (2) *\[Repealed\]*
 
-(3) If a defendant is, on the non-payment of a fine, subject to a sentence of community work and a probation officer receives written notice from a Registrar that the fine in respect of which the sentence was imposed has been paid, the probation officer must direct that the defendant is no longer subject to that sentence in respect of the fine.
+(3) If a defendant is, on the non-payment of a fine, subject to a sentence of community work, community detention, or home detention and a probation officer receives written notice from a Registrar that the fine in respect of which the sentence was imposed has been paid, the probation officer must direct that the defendant is no longer subject to that sentence in respect of the fine.
 
 (4) *\[Repealed\]*
 
@@ -3398,6 +3412,7 @@ The period of imprisonment imposed under this Act in respect of the non-payment 
 - Subsection (1) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “prison” for “penal institution” in both places it appeared. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Subsection (1) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “manager” for “Superintendent” in both places it appeared. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Subsection (2) was repealed, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 91(3): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3) was substituted, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 - Subsection (4) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “sentence of community work and a probation officer” for “community service order and the probation officer supervising the sentence”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 - Subsection (4) was repealed, as from 9 October 2006, by section [19](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372280) Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -3944,17 +3959,31 @@ If a fine has been ordered to be paid or an order has been made by a Court or th
 
 <a id="DLM312642"></a>
 
-#### 106E Restriction on imprisonment
+#### 106E Restrictions on alternative sentences
 
 (1) A District Court Judge or Community Magistrate shall not sentence a defendant to community work under this Part of this Act for non-payment of a fine unless—
 
 - (a) A statement of means has been completed by the defendant; and
 - (b) The Judge or Community Magistrate has considered the statement of means; and
-- (c) The Judge or Community Magistrate is satisfied that all other methods of enforcing the fine, other than the issue of a warrant of commitment, have been considered or tried and that they are inappropriate or unsuccessful.
+- (c) The Judge or Community Magistrate is satisfied that all other methods of enforcing the fine, other than a sentence of community detention or home detention, or the issue of a warrant of commitment, have been considered or tried and that they are inappropriate or unsuccessful.
 
-(1A) *\[Not-in-force\]*
+(1A) A District Court Judge or Community Magistrate must not sentence a defendant to a sentence of community detention under this Part for non-payment of a fine unless—
 
-(1B) *\[Not-in-force\]*
+- (a) a statement of means has been completed by the defendant; and
+- (b) the Judge or Community Magistrate has considered the statement of means; and
+- (c) the Judge or Community Magistrate is satisfied that all other methods of enforcing the fine, other than a sentence of home detention or the issue of a warrant of commitment, have been considered or tried and that they are inappropriate or unsuccessful; and
+- (d) a pre-sentence report has been provided in accordance with [section 26A](../2002/9-sentencing-act-2002.md#DLM135582) of the Sentencing Act 2002; and
+- (e) the Judge or Community Magistrate is satisfied of the matters in [section 69C](../2002/9-sentencing-act-2002.md#DLM136070) of the Sentencing Act 2002.
+
+(1B) A District Court Judge must not sentence a defendant to a sentence of home detention under this Part for non-payment of a fine unless—
+
+- (a) a statement of means has been completed by the defendant within the immediately preceding 14 days; and
+- (b) the defendant is before a District Court Judge; and
+- (c) the defendant's last completed statement of means has been considered by the District Court Judge; and
+- (d) a pre-sentence report has been provided in accordance with [section 26A](../2002/9-sentencing-act-2002.md#DLM135582) of the Sentencing Act 2002; and
+- (e) the Judge is satisfied of the matters in [section 80A(2)(a)](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; and
+- (f) the Judge is satisfied that all other methods of enforcing the fine, other than the issue of a warrant of commitment, have been considered or tried and that they are inappropriate or unsuccessful; and
+- (g) the Judge is satisfied that the defendant has the means to pay the fine.
 
 (2) Subject to section [83](#DLM311891) of this Act, a District Court Judge shall not direct the issue of a warrant of commitment for the imprisonment of the defendant under this Part of this Act for non-payment of a fine unless—
 
@@ -3966,7 +3995,7 @@ If a fine has been ordered to be paid or an order has been made by a Court or th
 - (f) The Judge is satisfied that all other methods of enforcing the fine have been considered or tried and that they are inappropriate or unsuccessful; and
 - (g) The Judge is satisfied that the defendant has the means to pay the fine.
 
-(3) Before a District Court Judge directs that a warrant of commitment be issued under section [88(3)](#DLM312264) of this Act, he or she may direct that a warrant for the defendant's arrest be issued to have the defendant brought before a District Court Judge to enable the defendant's financial ability to pay the fine to be assessed.
+(3) Before a District Court Judge imposes a sentence of home detention or directs that a warrant of commitment be issued under section [88(3)](#DLM312264) of this Act, he or she may direct that a warrant for the defendant's arrest be issued to have the defendant brought before a District Court Judge to enable the defendant's financial ability to pay the fine to be assessed.
 
 (4) Where a defendant is arrested pursuant to subsection [(3)](#DLM312642) of this section, the provisions of section [88(2F)](#DLM312264) of this Act shall apply.
 
@@ -3978,19 +4007,25 @@ If a fine has been ordered to be paid or an order has been made by a Court or th
 
 (6) If a District Court Judge directs that a warrant for the defendant's arrest be issued pursuant to subsection [(3)](#DLM312642) of this section, a Registrar may issue the warrant.
 
-(7) Nothing in subsection [(1)](#DLM312642) or subsection [(2)](#DLM312642) of this section shall apply in the case of a defendant who, at the time of the sentence being imposed, is already undergoing a sentence of detention in a prison.
+(7) Nothing in subsections (1), (1A), (1B), or (2) of this section shall apply in the case of a defendant who, at the time of the sentence being imposed, is already undergoing a sentence of detention in a prison.
 
 <details><summary>Amendment history</summary>
 
 - The original Part 3 (comprising sections 79 to 105) was substituted, was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Part 3 (comprising sections 79 to 106F) was substituted, as from 1 November 1987, by section [14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 106E was substituted, as from 1 September 1993, by section [20](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302504) Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 106E heading: substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1) was amended, as from 30 June 1998, by section [23(a)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427959) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting “or Community Magistrate”.
 - Subsection (1) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “community work” for “periodic detention”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 106E(1)(c): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 106E(1A): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 106E(1B): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (2)(b) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “sentence of imprisonment under section 30 of the Sentencing Act 2002” for “full-time custodial sentence under section 10 of the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions.
+- Section 106E(3): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (4) was amended, as from 1 April 1996, by section [16](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371202) Summary Proceedings Amendment Act 1995 (1995 No 64) by substituting “subsection (3)” for “subsection (2)”. *See* clause [2](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208482) [Summary Proceedings Amendment Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/27-summary-proceedings-amendment-act-commencement-order-1996.md#DLM208477) (SR 1996/27).
 - Subsection (4) was amended, as from 9 October 2006, by section [25](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372286) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting “88(2F)” for “88(2)”.
 - Subsection (5) was amended, as from 30 June 1998, by section [23(b)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427959) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting “or Community Magistrate”.
+- Section 106E(7): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (7) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “prison” for “penal institution”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
 </details>
@@ -4465,7 +4500,7 @@ Provided that, whether or not any objection is allowed, the Court may direct or 
 
 (2) Where notice of appeal has been given and the defendant is released on bail before the warrant of commitment is executed, the warrant shall be suspended until the appeal has been determined or, as the case may be, until the District Court Judge or Justice or Justices have certified that it has not been prosecuted or the Registrar of the High Court has certified that it has been dismissed for non-prosecution.
 
-(3) Where under any determination in respect of which either party appeals the Court has sentenced the defendant to supervision, the term of the sentence specified shall cease to run on the day notice of appeal is filed.
+(3) Where under any determination in respect of which either party appeals the Court has sentenced the defendant to supervision, intensive supervision, community detention, or home detention, the term of the sentence specified shall cease to run on the day notice of appeal is filed.
 
 (3A) Where under any determination in respect of which either party appeals the Court has sentenced the defendant to community work, the sentence ceases to run on the day notice of appeal is filed.
 
@@ -4487,6 +4522,7 @@ Provided that, whether or not any objection is allowed, the Court may direct or 
 <details><summary>Amendment history</summary>
 
 - Subsections (1) and (3) were amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting “either party appeals” for “the defendant appeals”.
+- Section 124(3): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3) was amended by section [150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) Criminal Justice Act 1985 (1985 No 120) by substituting “sentenced the defendant to supervision, the term of the sentence” for “released the defendant on probation, the term of probation”.
 - Subsection (3A) was inserted by section 15 Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Subsection (3A) was amended by section 29(1) Criminal Justice Amendment Act 1980 (1980 No 21) by inserting “(including any period of probation ordered as part of the sentence)”.
@@ -4706,7 +4742,7 @@ that party shall be entitled, subject to the order of the High Court, to a retur
 
 (1) Where, under any determination in respect of which either party appeals, a District Court has—
 
-- (a) sentenced the defendant to supervision or community work; or
+- (a) sentenced the defendant to supervision, intensive supervision, community work, community detention, or home detention; or
 - (b) Made a non-association order in respect of the defendant—
 
 and when the appeal is determined neither the sentence nor the order, as the case may be, nor the conviction upon which it was imposed is set aside, the term of the sentence or the order as specified by the District Court or as varied by the High Court, as the case may be, shall be resumed—
@@ -4716,7 +4752,7 @@ and when the appeal is determined neither the sentence nor the order, as the cas
 
 (2) Where, under any determination in respect of which either party appeals, the District Court has—
 
-- (a) sentenced the defendant to supervision or community work; or
+- (a) sentenced the defendant to supervision, intensive supervision, community work, community detention, or home detention; or
 - (b) Made a non-association order in respect of the defendant—
 
 and the appeal is not prosecuted and a District Court Judge or Justice or Justices certify that it has not been prosecuted, the term of the sentence or the order as specified by the District Court shall be resumed—
@@ -4726,7 +4762,7 @@ and the appeal is not prosecuted and a District Court Judge or Justice or Justic
 
 (3) Where, under any determination in respect of which either party appeals, a District Court has—
 
-- (a) sentenced the defendant to supervision or community work; or
+- (a) sentenced the defendant to supervision, intensive supervision, community work, community detention, or home detention; or
 - (b) Made a non-association order in respect of the defendant—
 
 and the appeal is dismissed for non-prosecution and the Registrar of the High Court certifies that it has been dismissed for non-prosecution, the term of the sentence as specified by the District Court shall be resumed—
@@ -4746,8 +4782,11 @@ and the appeal is dismissed for non-prosecution and the Registrar of the High Co
 - The original section 137 (that part before paragraph (a)) was amended, as from 1 January 1970, by section 5(2) Summary Proceedings Amendment Act 1969 by substituting “either party” for “the defendant”.
 - Section 137 was substituted, as from 1 September 1993, by section [23](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302507) Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Subsection (1)(a) was substituted, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 137(1)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (2)(a) was substituted, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 137(2)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3)(a) was substituted, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 137(3)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (4) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “community work” for “periodic detention”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 - Subsection (4) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “community work centre” for “periodic detention centre”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 - Subsection (5) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “controlling officer of the probation area” for “Manager Community Corrections of the district”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
@@ -8037,3 +8076,17 @@ Section [214(1)](#DLM314306)
 - Offenders Legal Aid Act 1954: omitted, as from 1 February 1992, section 159(2) Legal Services Act 1991 (1991 No 71).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
