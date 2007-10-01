@@ -2,6 +2,7 @@
 title: "Summary Proceedings Regulations 1958"
 work: "secondary-legislation/pco-drafted/1958/38"
 number: "SR 1958/38"
+made: "1958-03-17"
 gazetted: "1958-03-20"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1958-03-20"
 
 # Summary Proceedings Regulations 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Justice.
 
@@ -526,14 +533,15 @@ A Registrar or bailiff may, before entering into an arrangement with a defendant
 
 <a id="DLM11611"></a>
 
-#### 15L Orders for sentences of community work
+#### 15L Orders for sentences of community work, community detention, or home detention
 
-If a defendant is sentenced to community work under section [88(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312264) of the Act, the Registrar must immediately ensure that an order recording the sentence is served personally on the defendant.
+If a defendant is sentenced to community work, community detention, or home detention under section [88(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312264) of the Act, the Registrar must immediately ensure that an order recording the sentence is served personally on the defendant.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 - Regulation 15L was substituted, as from 30 June 2002, by regulation [4](../2002/182-summary-proceedings-amendment-regulations-2002.md#DLM134006) Summary Proceedings Amendment Regulations 2002 (SR 2002/182).
+- Regulation 15L: amended, on 1 October 2007, by [regulation 4(2)](../2007/294-summary-proceedings-amendment-regulations-2007.md#DLM973388) of the Summary Proceedings Amendment Regulations 2007 (SR 2007/294).
+- Regulation 15L heading: amended, on 1 October 2007, by [regulation 4(1)](../2007/294-summary-proceedings-amendment-regulations-2007.md#DLM973388) of the Summary Proceedings Amendment Regulations 2007 (SR 2007/294).
 
 </details>
 
@@ -580,13 +588,13 @@ Where the defendant named in a warrant of commitment is delivered by the bailiff
 
 #### 15O Notice of payment of fine if defendant imprisoned, etc
 
-If a defendant is, for default in the payment of a fine, imprisoned, or subject to a sentence of community work, the Registrar must, immediately on payment of the fine, give to the Manager of the prison or the probation officer supervising the sentence of community work, as the case may be, notice in writing of the payment.
+If a defendant is, for default in the payment of a fine, imprisoned, or subject to a sentence of community work, community detention, or home detention, the Registrar must, immediately on payment of the fine, give to the Manager of the prison or the probation officer supervising the sentence of community work, community detention, or home detention, as the case may be, notice in writing of the payment.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 - Regulation 15O was substituted, as from 30 June 2002, by regulation [6](../2002/182-summary-proceedings-amendment-regulations-2002.md#DLM134009) Summary Proceedings Amendment Regulations 2002 (SR 2002/182).
-- Section 15O was amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Regulation 15O: amended, on 1 October 2007, by [regulation 5](../2007/294-summary-proceedings-amendment-regulations-2007.md#DLM973389) of the Summary Proceedings Amendment Regulations 2007 (SR 2007/294).
+- Regulation15O was amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
 </details>
 
@@ -1251,6 +1259,50 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 </details>
 
+<a id="DLM1076402"></a>
+
+### 28A Order for sentence of home detention for unpaid fine
+
+![Order for sentence of home detention for unpaid fine, page 1](38-summary-proceedings-regulations-1958/summarysch1form28ap1v1.jpg) Section 88(3)(ba), Summary Proceedings Act 1957 PPN: To \[defendant's full name\] of \[current address\], \[current occupation\], \[current phone number(s)\] You have been ordered to pay the fine(s) specified in the Schedule of this order. \*The amount remains unpaid. \*These amounts remain unpaid. \*Delete whichever is inapplicable. Because of this, on \[specify date of sentence\], a District Court Judge or Community Magistrate sentenced you to home detention for a period of \[specify period\] starting on \[specify home detention start date\]. You must serve your sentence at \[specify home detention address\]. \*You must go to this address and begin serving your sentence immediately. \*You must go to this address and begin serving your sentence on \[specify home detention start date\]. \*Delete whichever is inapplicable. During your sentence, you must comply with the standard detention conditions listed in paragraph 1 of the “Important information” sheet attached. These conditions finish on \[specify standard conditions end date\]. \*In addition, you must comply with the following special detention conditions: \*\[specify special conditions\]. \*These finish on \[specify special conditions end date\]. \*Delete if inapplicable. To ensure you comply with this sentence, you may be monitored electronically. \*After you have completed your sentence on \[specify home detention end date\], you must comply with the standard post-detention conditions set out in paragraph 7 of the “Important information” sheet attached. These finish on \[specify standard post-detention conditions end date\]. \*Delete if inapplicable. \*You must also comply with the following special post-detention conditions:
+
+![Order for sentence of home detention for unpaid fine, page 2](38-summary-proceedings-regulations-1958/summarysch1form28ap2v1.jpg) \*\[specify special post-detention conditions\]. \*These finish on \[specify special post-detention conditions end date\]. \*Delete if inapplicable. \*This sentence is to be served at the same time as (that is, concurrently with) the sentence of home detention imposed in the High Court at \[place\] on \[date\], CRN \[specify case reference number\]. \*Delete if inapplicable. \*This sentence is to be served at the same time as (that is, concurrently with) the sentence of home detention imposed in the District Court at \[place\] on \[date\], CRN \[specify case reference number\]. \*Delete if inapplicable. \*This sentence is to be served after (that is, cumulatively with) the sentence of home detention imposed in the High Court at , CRN \[specify case reference number\]. \*Delete if inapplicable. \*This sentence is to be served after (that is, cumulatively with) the sentence of home detention imposed in the District Court at \[place\] on \[date\], CRN \[specify case reference number\]. \*Delete if inapplicable. If you pay $ \[specify total amount owing\] to the Court, this sentence will be cancelled. Registrar Date Order served on defendant at . \*Delete whichever is inapplicable.
+
+![Order for sentence of home detention for unpaid fine, page 3](38-summary-proceedings-regulations-1958/summarysch1form28ap3v1.jpg) Bailiff/Registrar/Court Officer\* \*Delete whichever is inapplicable. I, the defendant, have received a copy of this order. Defendant Date Department of Corrections advised of order on \[date\]. Important information Standard detention conditions 1 You must comply with the following standard detention conditions: (a) you are under the supervision of a probation officer. You must co-operate with the probation officer and comply with any lawful direction given by that probation officer: (b) you must NOT leave the home detention residence at any time, except as outlined in paragraph 2 below: (c) you must keep a copy of this order in your possession at all times. You must produce this order for inspection if a member of the police or a probation officer asks you to do so: (d) you must, when required to do so by a probation officer, submit to the electronic monitoring of compliance with your detention conditions:
+
+![Order for sentence of home detention for unpaid fine, page 4](38-summary-proceedings-regulations-1958/summarysch1form28ap4v1.jpg) (e) a probation officer may direct you not to engage, or continue to engage, in a specific employment or occupation. If a probation officer gives you that direction, you must not engage, or continue to engage, in that employment or occupation: (f) a probation officer may give you a written direction not to associate with any specified person, or with persons of a specified class. If a probation officer gives you that written direction, you must not associate with that specified person or with persons of that specified class: (g) a probation officer may direct you to take part in an assessment of your rehabilitative and reintegrative needs. If and when you are directed to do so, you must take part in that assessment. 2 You may leave your home detention residence ONLY in the following circumstances: (a)to seek urgent medical or dental treatment; or (b)to avoid or minimise a serious risk of death or injury to yourself or another person; or (c)with the approval of a probation officer,— to comply with any special condition of your sentence of home detention: to seek or engage in employment: to attend training or other rehabilitative or reintegrative activities or programmes: to attend a restorative justice conference or other process related to your offending: to carry out any undertaking arising from any restorative justice process: for any other purpose that has been approved specifically by a probation officer, such as the completion of a concurrent community work sentence. 3 A probation officer may approve an alternative residence while an application to vary your home detention residence is being considered.
+
+![Order for sentence of home detention for unpaid fine, page 5](38-summary-proceedings-regulations-1958/summarysch1form28ap5v1.jpg) 4 If you have been sentenced to home detention for 6 months or more, and you have completed three-quarters of your sentence, a probation officer may authorise you to spend up to 4 hours per day away from your home detention residence without a specified purpose. The probation officer may authorise such absences for any or all of the remaining days of the sentence. Warning If you do not comply with the standard detention conditions, without reasonable excuse, you could be arrested and prosecuted. You could be liable to imprisonment for a tenn not exceeding 1 year or to a fine not exceeding $2,000. Other detention requirements 5 You must allow a probation officer to enter your home detention residence if you are required to be there at that time. 6 You must also allow an authorised person to enter your home detention residence at any time if the authorised person seeks entry to service or inspect the electronic monitoring equipment. Warning If you do not comply with these other detention requirements, without reasonable excuse, you could be arrested and prosecuted. You could be liable to imprisonment for a term not exceeding 3 months or be liable to a fine not exceeding $5,000. Standard post-detention conditions 7 After you have completed your sentence, you must comply with the following standard post-detention conditions: (a) you must report to a probation officer whenever you are directed to do so: (b) you must tell a probation officer, if he or she asks you to do so, where you are living and the nature and place of any employment you undertake:
+
+![Order for sentence of home detention for unpaid fine, page 6](38-summary-proceedings-regulations-1958/summarysch1form28ap6v1.jpg) (c) if you plan to move within a probation area, you must give a probation officer reasonable notice (unless prior notification is impossible) before moving. You must advise a probation officer of your new address: (d) you must have written permission from a probation officer before you move to a new residential address in another probation area. You must report to a probation officer in your new probation area as soon as you can, and not later than 72 hours, after you arrive in the new probation area: (e) you must not live at any address that a probation officer has directed you not to live at: (f) a probation officer may direct you to not engage, or continue to engage, in a specific employment or occupation. If a probation officer gives you that direction, you must not engage, or continue to engage, in that employment or occupation: (g) a probation officer may give you a written direction not to associate with any specified person, or with persons of a specified class. If a probation officer gives you that written direction, you must not associate with that specified person or with persons of that specified class: (h) a probation officer may direct you to take part in an assessment of your rehabilitative and reintegrative needs. If and when you are directed to do so, you must take part in that assessment. Warning If you do not comply with these standard post-detention conditions, without reasonable excuse, you could be arrested and prosecuted. You could be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,500. Variation, cancellation, or discharge of sentence or conditions 8 You, or a probation officer, may apply to vary or cancel your home detention sentence under section 80F of the Sentencing Act 2002.
+
+![Order for sentence of home detention for unpaid fine, page 7](38-summary-proceedings-regulations-1958/summarysch1form28ap7v1.jpg) 9 You, or a probation officer, may apply to vary or discharge your post-detention conditions under section 80R of the Sentencing Act 2002. Schedule of unpaid fines CRN Offence date Offence Amount imposed
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 28A: inserted, on 1 October 2007, by [regulation 6(1)](../2007/294-summary-proceedings-amendment-regulations-2007.md#DLM973390) of the Summary Proceedings Amendment Regulations 2007 (SR 2007/294)
+
+</details>
+
+<a id="DLM1076410"></a>
+
+### 28B Order for sentence of community detention for unpaid fine
+
+![Order for sentence of community detention for unpaid fine, page 1](38-summary-proceedings-regulations-1958/summarysch1form28bp1v1.jpg) PPN: To \[defendant's full name\] of \[current address\], \[current occupation\], \[current phone number(s)\] You have been ordered to pay the fine(s) specified in the Schedule of this order. \*The amount remains unpaid. \*These amounts remain unpaid. \*Delete whichever is inapplicable. Because of this, on \[specify date of sentence\], a District Court Judge or Community Magistrate sentenced you to \[specify number\] months, \[specify number\] weeks, and \[specify number\] days of community detention. This sentence starts on \[specify sentence start date\]. During this sentence, you will be subject to a curfew. This means that you must be at the curfew address \[specify curfew address\] during the curfew period. \*Your curfew starts every day at \[specify time\] and finishes at \[specify time\]. \*Delete if inapplicable. \*Your curfew starts on \[specify day\] day at \[specify time\] and finishes on \[specify day\] day at \[specify time\]. \*Delete if inapplicable. \*Your curfew starts every week on \[specify day\] at \[specify time\] and finishes on \[specify day\] at \[specify time\]. \*Delete if inapplicable. \*Your curfew starts every month on \[specify day\] at \[specify time\] and finishes on \[specify day\] at \[specify time\]. \*Delete if inapplicable. To ensure you comply with this sentence, you may be monitored electronically.
+
+![Order for sentence of community detention for unpaid fine, page 2](38-summary-proceedings-regulations-1958/summarysch1form28bp2v1.jpg) \*This sentence is to be served at the same time as (that is, concurrently with) the sentence of community detention imposed in the High Court at \[place\] on \[date\], CRN \[specify case reference number\]. \*Delete if inapplicable. \*This sentence is to be served at the same time as (that is, concurrently with) the sentence of community detention imposed in the District Court at \[place\] on \[date\], CRN \[specify case reference number\]. \*Delete if inapplicable. \*This sentence is to be served after (that is, cumulatively with) the sentence of community detention imposed in the High Court at \[place\] on \[date\], CRN \[specify case reference number\]. \*Delete if inapplicable. \*This sentence is to be served after (that is, cumulatively with) the sentence of community detention imposed in the District Court at \[place\] on \[date\], CRN \[specify case reference number\]. \*Delete if inapplicable. You must report in person to a probation officer in the probation area in which you reside as soon as practicable, and not later than 24 hours, after \[specify start date of sentence\]. If the 24 hours elapses on a weekend or a public holiday, you must report on the next working day instead. If you pay $ \[total amount owing\] to the Court, this sentence will be cancelled. Registrar Date Order served on defendant at \[time\] am/pm\* on \[date\]. \*Delete whichever is inapplicable.
+
+![Order for sentence of community detention for unpaid fine, page 3](38-summary-proceedings-regulations-1958/summarysch1form28bp3v1.jpg) Bailiff/Registrar/Court Officer\* \*Delete whichever is inapplicable. I, the defendant, have received a copy of this order. Defendant Date Department of Corrections advised of order on \[date\]. Important information Community detention general conditions 1 You must comply with the following community detention general conditions: (a) you must report to a probation officer whenever you are directed to do so by the probation officer during your sentence: (b) you must tell a probation officer where you are living, including any change of address, and the nature and place of any employment you are undertaking if you are asked to do so: (c) you must keep a copy of this order in your possession at all times. You must produce this order for inspection if a member of the police or a probation officer asks you to do so. Community detention curfew conditions 2 You must comply with the following curfew conditions:
+
+![Order for sentence of community detention for unpaid fine, page 4](38-summary-proceedings-regulations-1958/summarysch1form28bp4v1.jpg) (a) during the curfew, you are under the supervision of a probation officer and must comply with any lawful direction given by that probation officer: (b) during the curfew, you must NOT leave the curfew address, except in the circumstances set out in paragraph 3 below. 3 During the curfew, you may leave the curfew address ONLY in the following circumstances: (a) to seek urgent medical or dental treatment: (b) to avoid or minimise a serious risk of death or injury to yourself or another person: (c) if a probation officer agrees, on humanitarian grounds. You must comply with any conditions imposed by that probation officer: (d) if you are also completing a sentence of supervision or intensive supervision at the same time as (that is, concurrently with) this sentence, and a probation officer agrees, you may leave the curfew address during your curfew period to: • seek or engage in employment: • attend training or other rehabilitative or reintegrative activities or programmes: • attend a restorative justice conference or other process related to your offending: • carry out any undertaking arising from any restorative justice process. Warning If you do not comply with the community detention general conditions or the community detention curfew conditions, without reasonable excuse, you could be arrested and prosecuted. You could be liable to imprisonment for a teiin not exceeding 6 months or to a fine not exceeding $1,500. Other community detention requirements 4 You must allow a probation officer to enter your curfew address if you are required to be there at that time.
+
+![Order for sentence of community detention for unpaid fine, page 5](38-summary-proceedings-regulations-1958/summarysch1form28bp5v1.jpg) 5 You must also allow an authorised person to enter your curfew address at any time if the authorised person seeks entry to service or inspect the electronic monitoring equipment. Warning If you do not comply with these other community detention requirements, without reasonable excuse, you could be arrested and prosecuted. You could be liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000. Variation or cancellation of sentence or conditions 6 You, or a probation officer, may apply to vary or cancel your community detention sentence under section 69I of the Sentencing Act 2002. Schedule of unpaid fines CRN Offence date Offence Amount imposed
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 28B: inserted, on 1 October 2007, by [regulation 6(1)](../2007/294-summary-proceedings-amendment-regulations-2007.md#DLM973390) of the Summary Proceedings Amendment Regulations 2007 (SR 2007/294)
+
+</details>
+
 <a id="DLM11786"></a>
 
 ### 29
@@ -1266,41 +1318,19 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 <a id="DLM11789"></a>
 
-### 30 Order for sentence of community work where default in payment of fine
+### 30 Order for sentence of community work for unpaid fine
 
-|  |
-| --- |
-| CR No \_\_\_\_ |
+![Order for sentence of community work for unpaid fine, page 1](38-summary-proceedings-regulations-1958/summarysch1form30p1v1.jpg) Section 88(3)(c), Summary Proceedings Act 1957 PPN: To \[defendant's full name\] of \[current address\], \[current occupation\], \[current phone number(s)\] You have been ordered to pay the fine(s) specified in the Schedule of this order. \*The amount remains unpaid. \*These amounts remain unpaid. 'Delete whichever is inapplicable. Because of this, on \[specify date of sentence\], a District Court Judge or Community Magistrate sentenced you to \[specify hours of community work\] hours of community work. \*You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 72 hours after \[specify date of sentence\]. \*The start of your sentence is deferred until \[specify sentence start date\]. You must report to a probation officer in the probation area in which you reside on that date. \*Delete whichever is inapplicable. \*This sentence is to be served at the same time as (that is, concurrently with) the sentence of community work imposed in the High Court at \[place\] on \[date\], CRN \[specify case reference number\]. \*Delete if inapplicable. \*This sentence is to be served at the same time as (that is, concurrently with) the sentence of community work imposed in the District Court at \[place\] on \[date\], CRN \[specify case reference number\]. \*Delete if inapplicable. \*This sentence is to be served after (that is, cumulatively with) the sentence of community work imposed in the High Court at \[place\] on \[date\], CRN \[specify case reference number\]. \*Delete if inapplicable.
 
-###### Section 88(3)(c), Summary Proceedings Act 1957
+![Order for sentence of community work for unpaid fine, page 2](38-summary-proceedings-regulations-1958/summarysch1form30p2v1.jpg) \*This sentence is to be served after (that is, cumulatively with) the sentence of community work imposed in the District Court at \[place\] on \[date\], CRN \[specify case reference number\]. \*Delete if inapplicable. \*The probation officer may allow you to complete up to 20% of your sentence as training in basic work and living skills. \*Delete if inapplicable. If you pay $ \[total amount owing\] to the Court, this sentence will be cancelled. Registrar Date Order served on defendant at \[time\] am/pm\* on \[date\]. \*Delete whichever is inapplicable. Bailiff/Registrar/Court Officer\* \*Delete whichever is inapplicable. I, the defendant, have received a copy of this order. Defendant Date Department of Corrections advised of order on \[date\].
 
-|  |  |  |
-| --- | --- | --- |
-| **To** \[*full name*\] of \[*address*\], \[*occupation*\] |  |  |
-| On \[*date*\] you were convicted of \[*specify offence*\] by the District Court at \[*place*\] and were ordered to pay: Fine $\[*specify amount*\], Court costs $\[*specify amount*\], Other costs $\[*specify amount*\]. |  |  |
-| You have made default in the payment of those sums. |  |  |
-| Because of this default a District Court Judge has sentenced you to community work for a period of \[*number*\] hours. |  |  |
-| 1. | You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 72 hours, after your sentence of community work is imposed. |  |
-| 2. | During the course of your sentence, you must report to a probation officer at any time you are directed to do so. |  |
-| 3. | You must work as directed by your probation officer until the completion of your sentence. |  |
-| **Notes:** |  |  |
-| In accordance with section [58(1)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136048) and [(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136048) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341),— |  |  |
-| • | if your sentence requires you to perform community work for 200 hours or less, the sentence must be served within 12 months of the date that it commences: |  |
-| • | if your sentence requires you to perform community work for more than 200 hours, the sentence must be served within 24 months of the date that it commences. |  |
-| In accordance with section [60](../../../act/public/2002/9-sentencing-act-2002.md#DLM136050) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341), if you move to a new residential address, you must, within 72 hours, notify a probation officer of your new residential address. |  |  |
-| In accordance with section [64(3)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136054) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341), you must not be required to work for more than 10 hours in succession, nor more than 40 hours in a week. |  |  |
-| In accordance with section [67](../../../act/public/2002/9-sentencing-act-2002.md#DLM136061) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341), if a probation officer is satisfied that you have a good record of compliance with your sentence, the probation officer may remit up to 10% from the number of hours of community work imposed by the Court. |  |  |
-| Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\] |  |  |
-|  |  | \_\_\_\_ |
-|  |  | Registrar |
-| **Note:** |  |  |
-| If you pay the sum of $ \[*here state the total amount remaining payable by the defendant*\] to the Registrar, you will cease to be subject to this sentence. |  |  |
+![Order for sentence of community work for unpaid fine, page 3](38-summary-proceedings-regulations-1958/summarysch1form30p3v1.jpg) Important information Community work conditions 1 You must comply with the following community work conditions: (a) you must report to a probation officer whenever you are directed to do so during your sentence: (b) you must work as directed by a probation officer until you have completed your sentence: (c) if you move to a new residential address, you must advise a probation officer of your new residential address within 72 hours: (d) if the probation officer is not satisfied with the quality of your work, he or she can refuse to count these hours towards your sentence. This means that you could be required to complete further hours not exceeding 10% of your total sentence: (e) a probation officer may remit up to 10% of your sentence if he or she is satisfied with your compliance with your sentence. Your sentence 2 The following conditions apply to your sentence: (a) you may have to work a maximum of 10 hours in 1 day and a maximum of 40 hours in one week: (b) if you are sentenced to 100 hours or less of community work, you must serve your sentence within 6 months of its start date: (c) if you are sentenced to more than 100 hours of community work, you must serve at least 100 hours in every 6-month period from your sentence’s start date until all the hours in it are served: \*(d) if you fail, without reasonable excuse, to complete training in basic work and living skills, the hours that you spent undertaking that training will not be counted towards your sentence. \*Delete if inapplicable.
+
+![Order for sentence of community work for unpaid fine, page 4](38-summary-proceedings-regulations-1958/summarysch1form30p4v1.jpg) Warning If you do not comply with these conditions, without reasonable excuse, you could be arrested and prosecuted. You could be liable to imprisonment for a term not exceeding 3 months or be liable to a fine not exceeding $1,000. Variation or cancellation of sentence 3 Your sentence can be varied or cancelled by the Court following an application from you or a probation officer under section 68 of the Sentencing Act 2002. Schedule of unpaid fines CRN Offence date Offence Amount imposed
 
 <details><summary>Amendment history</summary>
 
-- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
-- Form 30 was amended, as from 1 April 1996, by regulation 3(7) Summary Proceedings Regulations 1958, Amendment No 25 (SR 1996/26) by substituting the expressions “10 hours” and “18 hours” for the expressions “9 hours” and “15 hours”.
-- Form 30 was substituted, as from 30 June 2002, by regulation [7(3)](../2002/182-summary-proceedings-amendment-regulations-2002.md#DLM134011) Summary Proceedings Amendment Regulations 2002 (SR 2002/182).
+- Schedule 1 form 30: substituted, on 1 October 2007, by [regulation 6(2)](../2007/294-summary-proceedings-amendment-regulations-2007.md#DLM973390) of the Summary Proceedings Amendment Regulations 2007 (SR 2007/294).
 
 </details>
 
@@ -2130,3 +2160,17 @@ J K McLAY, Attorney-General.
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification of principal regulations in *Gazette*: 20 March 1958.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Summary Proceedings Regulations 1958. It incorporates all the amendments to the Summary Proceedings Regulations 1958 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Summary Proceedings Amendment Regulations 2007 (SR 2007/294)
