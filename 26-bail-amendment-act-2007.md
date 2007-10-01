@@ -9,9 +9,15 @@ assent: "2007-07-31"
 
 # Bail Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/26-bail-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/26-bail-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/26-bail-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/26/en/2007-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/26-bail-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/26-bail-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/26-bail-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/26/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 31 July 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Justice.
 
@@ -28,6 +34,12 @@ This Act is the Bail Amendment Act 2007.
 #### 2 Commencement
 
 This Act comes into force on a day to be appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Bail Amendment Act 2007 brought into force, on 1 October 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/258-bail-amendment-act-2007-commencement-order-2007.md#DLM972322) of the Bail Amendment Act 2007 Commencement Order 2007 (SR 2007/258).
+
+</details>
 
 <a id="DLM410220"></a>
 
@@ -131,8 +143,16 @@ OIC 2007-10-01
 
 [Section 65A(3)](../2000/38-bail-act-2000.md#DLM69617)
 
-**Legislative history**
+**Notes**
 
-19 July 2007 Divided from the Criminal Justice Reform Bill (Bill 93-2) by the committee of the whole House (Bill 93-3B)
+### 1 General
 
-24 July 2007 Third reading
+This is an eprint of the Bail Amendment Act 2007. It incorporates all the amendments to the Bail Amendment Act 2007 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Bail Amendment Act 2007 Commencement Order 2007 (SR 2007/258)](../../../secondary-legislation/pco-drafted/2007/258-bail-amendment-act-2007-commencement-order-2007.md#DLM972315)
