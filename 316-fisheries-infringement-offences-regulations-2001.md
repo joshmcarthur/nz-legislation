@@ -2,6 +2,7 @@
 title: "Fisheries (Infringement Offences) Regulations 2001"
 work: "secondary-legislation/pco-drafted/2001/316"
 number: "SR 2001/316"
+made: "2001-10-15"
 gazetted: "2001-10-18"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2001-10-18"
 
 # Fisheries (Infringement Offences) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Fisheries.
 
@@ -222,6 +229,7 @@ rr [3](#DLM88647), [4](#DLM88652), [5](#DLM88653)
 | r [3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Using or possessing a set net with undersized mesh | 250 |
 | r [3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking blue cod contrary to the regulations | 250 |
 | r [3D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Set netting contrary to the regulations | 250 |
+| [r 3E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Leaving set net unattended in East Otago Taiapure contrary to regulations | 250 |
 | r [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Netting in North Canterbury contrary to the regulations | 250 |
 | r [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Using a net in Lake Ellesmere with undersized mesh | 250 |
 | r [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Using nets at and near Lake Ellesmere contrary to the regulations | 250 |
@@ -230,6 +238,12 @@ rr [3](#DLM88647), [4](#DLM88652), [5](#DLM88653)
 | r [6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Set netting at southern end of Moeraki Peninsula | 250 |
 | r [6G](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Drag netting in Catlins River | 250 |
 | r [7B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) | Taking or possessing rock lobster from Chatham Islands contrary to the regulations | 250 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 table Fisheries (South-East Area Amateur Fishing) Regulations 1986 item r 3E: inserted, on 1 October 2007, by [regulation 4(1)](../2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md#DLM972139) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2007 (SR 2007/250).
+
+</details>
 
 <a id="DLM88678"></a>
 
@@ -253,9 +267,11 @@ rr [3](#DLM88647), [4](#DLM88652), [5](#DLM88653)
 | r [5AA(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Using 4 rock lobster pots in Paterson Inlet contrary to the regulations | 500 |
 | r [5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than the daily limit of mussels in Southland Fishery Management Area, but not more than 2 times the daily limit | 250 |
 | r [5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than 2 times the daily limit of mussels in Southland Fishery Management Area, but not more than 3 times the daily limit | 500 |
+| [r 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Dredging in Foveaux Strait contrary to regulations | 250 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 table Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991 item r 5C: inserted, on 1 October 2007, by [regulation 4(2)](../2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md#DLM972139) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2007 (SR 2007/250).
 - Schedule 1 was amended, as from 1 October 2004, by regulation [3(5)](../2004/287-fisheries-infringement-offences-amendment-regulations-2004.md#DLM285324) Fisheries (Infringement Offences) Amendment Regulations 2004 (SR 2004/287) by revoking the item relating to “r 5AA(1)” in the table that relates to the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991 (SR 1991/57).
 - Schedule 1 was amended, as from 1 October 2004, by regulation [3(5)](../2004/287-fisheries-infringement-offences-amendment-regulations-2004.md#DLM285324) Fisheries (Infringement Offences) Amendment Regulations 2004 (SR 2004/287) by inserting the item relating to “r 5AA(1)(a)” in the table that relates to the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991 (SR 1991/57).
 - Schedule 1 was amended, as from 21 October 2004, by regulation [4(1)](../2004/327-fisheries-infringement-offences-amendment-regulations-no-2-2004.md#DLM290062) Fisheries (Infringement Offences) Amendment Regulations (No 2) 2004 (SR 2004/327) by revoking the item relating to reg 5AA(2) in the table that relates to the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991 (SR 1991/57).
@@ -296,6 +312,12 @@ rr [3](#DLM88647), [4](#DLM88652), [5](#DLM88653)
 | r [10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) | Failing to provide a nil paua catch, effort landing return by the due date | 400 |
 | r [11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) | In the case of a trawl catch, effort, and processing return due not later than the 15th day after the last day of the fishing trip, providing the return between the 16th and 20th days after the last day of the fishing trip (both days inclusive) | 400 |
 | r [11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) | In the case of a trawl catch, effort, and processing return due not later than the 15th day after the last day of the fishing trip, providing the return between 6 days and 1 calendar month after the date it was due (both dates inclusive) | 750 |
+| [r 11C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) | Failing to complete a lining trip catch effort return as required | 400 |
+| [r 11C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) | In the case of a lining trip catch effort return due not later than the 15th day of the month, providing the return between the 16th day and the 20th day of that month (both days inclusive) | 400 |
+| [r 11C(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) | In the case of a lining trip catch effort return due not later than the 15th day of the month, providing the return between the 21st day of that month and the 15th day of the following month (both days inclusive) | 750 |
+| [r 11D(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) | Failing to complete a trawl catch effort return | 400 |
+| [r 11D(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) | In the case of a trawl catch effort return due not later than the 15th day of the month, providing the return between the 16th day and the 20th day of that month (both days inclusive) | 400 |
+| [r 11D(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) | In the case of a trawl catch effort return due not later than the 15th day of the month, providing the return between the 21st day of that month and the 15th day of the following month (both days inclusive) | 750 |
 | r [12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) | In the case of a squid jigging catch effort return due not later than the 15th day after the last day of the fishing trip, providing the return between the 16th and 20th days after the last day of the fishing trip (both days inclusive) | 400 |
 | r [12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) | In the case of a squid jigging catch effort return due not later than the 15th day after the last day of the fishing trip, providing the return between 6 days and 1 calendar month after the date it was due (both dates inclusive) | 750 |
 | r [13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) | In the case of a tuna longlining catch effort return due not later than 15 days after the last day of the calendar month, providing the return between the 16th and 20th days after the last day of the calendar month (both days inclusive) | 400 |
@@ -313,6 +335,12 @@ rr [3](#DLM88647), [4](#DLM88652), [5](#DLM88653)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 table Fisheries (Reporting) Regulations 2001 item r 11C(2): inserted, on 1 October 2007, by [regulation 4(3)](../2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md#DLM972139) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2007 (SR 2007/250).
+- Schedule 1 table Fisheries (Reporting) Regulations 2001 item r 11C(4): inserted, on 1 October 2007, by [regulation 4(3)](../2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md#DLM972139) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2007 (SR 2007/250).
+- Schedule 1 table Fisheries (Reporting) Regulations 2001 item r 11C(5): inserted, on 1 October 2007, by [regulation 4(3)](../2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md#DLM972139) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2007 (SR 2007/250).
+- Schedule 1 table Fisheries (Reporting) Regulations 2001 item r 11D(2): inserted, on 1 October 2007, by [regulation 4(3)](../2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md#DLM972139) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2007 (SR 2007/250).
+- Schedule 1 table Fisheries (Reporting) Regulations 2001 item r 11D(3): inserted, on 1 October 2007, by [regulation 4(3)](../2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md#DLM972139) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2007 (SR 2007/250).
+- Schedule 1 table Fisheries (Reporting) Regulations 2001 item r 11D(4): inserted, on 1 October 2007, by [regulation 4(3)](../2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md#DLM972139) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2007 (SR 2007/250).
 - Schedule 1 was amended, as from 11 July 2002, by regulation [3](../2002/165-fisheries-infringement-offences-amendment-regulations-2002.md#DLM130958) Fisheries (Infringement Offences) Amendment Regulations 2002 (SR 2002/165) by inserting items relating to “r 6(3A)”, “r 6(4)”, “r 11(3)”, “r 12(3)”, “r 13(3)”, and “r 20(4)” in the table that relates to the Fisheries (Reporting) Regulations 2001 (SR 2001/188).
 - Schedule 1 was amended, as from 2 October 2003, by regulation [3(3)](../2003/220-fisheries-infringement-offences-amendment-regulations-no-2-2003.md#DLM206784) Fisheries (Infringement Offences) Amendment Regulations (No 2) 2003 (SR 2003/220) by adding to the description of offences in the items relating to regs 7(4) and 16(3) the words “as required”.
 - Schedule 1 was amended, as from 1 October 2004, by regulation [3(6)](../2004/287-fisheries-infringement-offences-amendment-regulations-2004.md#DLM285324) Fisheries (Infringement Offences) Amendment Regulations 2004 (SR 2004/287) by substituting the items relating to “5(5)”, “6(4)”, “7(4)”, “9(2)”, “9(4)”, “9(5)”, “10(4)”, “14(1)”, “14(3)”, “15(1)”, “15(3)” and “16(3)” in the table that relates to the Fisheries (Reporting) Regulations 2001 (SR 2001/188).
@@ -486,3 +514,17 @@ These regulations, which come into force on 15 November 2001, prescribe—
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 October 2001.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Infringement Offences) Regulations 2001. It incorporates all the amendments to the Fisheries (Infringement Offences) Regulations 2001 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Infringement Offences) Amendment Regulations (No 2) 2007](../2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md#DLM972130) (SR 2007/250)
