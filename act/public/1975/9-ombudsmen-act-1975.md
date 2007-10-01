@@ -9,7 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 26 June 1975
 
@@ -1019,7 +1021,6 @@ Section [13](#DLM431123)
 - The Animal Remedies Board.
 - The Arts Board.
 - The Arts Council of New Zealand Toi Aotearoa.
-- Asure New Zealand Limited
 - Aviation Security Service
 - Boards of Trustees constituted under Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 - Board of Trustees of the National Provident Fund
@@ -1154,6 +1155,7 @@ Section [13](#DLM431123)
 - Alcohol Advisory Council of New Zealand: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
 - Animal Control Products Limited: this item was inserted, as from 25 January 2005, by section [5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 - The Arts Council of New Zealand Toi Aotearoa and The Arts Board: this item was inserted, as from 1 July 1994, by section [34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Schedule 1 Part 2 Asure New Zealand Limited: repealed, on 1 October 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273).
 - Asure New Zealand Limited: this item was inserted, as from 1 November 1998, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/322-state-owned-enterprises-agriquality-new-zealand-limited-and-asure-new-zealand.md) State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
 - At Work Insurance Limited: this item was inserted, as from 19 March 1999, by clause 3 State-Owned Enterprises (At Work Insurance Limited) Order 1999 (SR 1999/64).
 - At Work Insurance Limited: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
@@ -1574,3 +1576,17 @@ Section [33(1)](#DLM431202)
 - 1972, No 43—The Accident Compensation Act 1972: So much of Schedule 3 as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
 - 1974, No 3—The Rural Banking and Finance Corporation Act 1974: So much of the Schedule as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
 - 1974, No 19—The [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md): So much of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) as relates to the Parliamentary Commissioner (Ombudsman) Act 1962.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Ombudsmen Act 1975 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md)
