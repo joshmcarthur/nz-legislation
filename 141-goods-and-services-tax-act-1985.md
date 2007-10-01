@@ -9,9 +9,15 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 3 December 1985
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Inland Revenue Department.
 
@@ -83,13 +89,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 </details>
 
-**balance date** is defined in section [15AB](#DLM83416) for the purposes of that section
-
-<details><summary>Amendment history</summary>
-
-- balance date: this definition was inserted, as from 3 April 2006, by section [283(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for taxable periods of a registered person that begin as from the beginning of the person's 2007–08 income year.
-
-</details>
+**balance date** is defined in [section 15B](#DLM83418) for the purposes of that section
 
 **Challenge** means—
 
@@ -259,7 +259,7 @@ but does not include—
 
 </details>
 
-**income year**
+**income year** means an income year as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
 
 **Input tax**
 
@@ -424,7 +424,7 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **Person** includes a company, an unincorporated body of persons, a public authority, and a local authority
 
-**provisional tax**
+**provisional tax** means provisional tax as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
 
 **Public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
 
@@ -476,7 +476,7 @@ Provided that, notwithstanding anything in those sections,—
 
 **Return** means any return required to be furnished under Part [3](#DLM83095) of this Act
 
-**return of income**
+**return of income** means a return of income required under [section 33](../1994/166-tax-administration-act-1994.md#DLM351027) of the Tax Administration Act 1994
 
 **Revenue from the Crown** means any amount brought to charge from the Crown (not being revenue received from any other public authority) by any public authority for the supply of outputs (within the meaning of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)) by that public authority; but does not include—
 
@@ -561,9 +561,9 @@ where—
 
 </details>
 
-**tax year**
+**tax year** means a tax year as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
 
-**Taxable period**, in relation to a registered person, means a taxable period determined under section [15](#DLM83096) or section [15A](#DLM83408) of this Act
+**Taxable period**, in relation to a registered person, means a taxable period determined under [sections 15 to 15E](#DLM83096) of this Act
 
 <details><summary>Amendment history</summary>
 
@@ -646,6 +646,12 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **balance date**: substituted, on 1 October 2007, by [section 283(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) **income year**: inserted, on 1 October 2007, by [section 283(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) **provisional tax**: inserted, on 1 October 2007, by [section 283(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) **return of income**: inserted, on 1 October 2007, by [section 283(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) **tax year**: inserted, on 1 October 2007, by [section 283(8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) **taxable period**: amended, on 1 October 2007, by [section 283(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1) was amended by section [82(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 12” for the expression “sections 12 and 13”, with application as from 1 October 1996.
 
 </details>
@@ -656,7 +662,7 @@ where—
 
 (1) In this Act, **associated persons** or persons associated with each other are—
 
-- (a) two companies if a group of persons—
+- (a)
   - (i) has voting interests in each of those companies of 50% or more when added together; or
   - (ii) has market value interests in each of those companies of 50% or more when added together and a market value circumstance exists in respect of either company; or
   - (iii) has control of each of those companies by any other means whatsoever:
@@ -2110,51 +2116,33 @@ by reference to the value of the goods as determined under subsection [(2)](#DLM
 
 #### 15 Taxable periods
 
-(1) Each registered person shall be placed by the Commissioner in one of the following categories for the purpose of determining that person's taxable periods for the purposes of this Act:
+(1) A registered person's taxable period must be 1 of the following:
 
-- (a) Category A, with taxable periods of 2 months ending with the last day of January, March, May, July, September, and November in any year:
-- (b) Category B, with taxable periods of 2 months ending with the last day of February, April, June, August, October, and December in any year:
-- (c) Category C, with taxable periods of 6 months ending on the last day of such 2 months in any year as are requested by the registered person:
-- (d) Category D, with taxable periods of one month ending on the last day of each month in each year.
+- (a) a 6-month period, if subsection (2) applies:
+- (b) a 2-month period:
+- (c) a 1-month period, if subsection (3) or (4) applies.
 
-(2) Every registered person who is not placed in Category C pursuant to subsection [(3)](#DLM83096) of this section, or in Category D pursuant to subsection [(4)](#DLM83096) of this section, shall be placed by the Commissioner in either Category A or Category B, as may be requested by the registered person in writing or (in the absence of such request) as may be determined by the Commissioner.
+(2) A person's taxable period may be a 6-month period if
 
-(3) The Commissioner may, on written application by a registered person, place that person in category C if the total value of that person's taxable supplies—
+- (a) the person's taxable supplies in a 12-month period are no more, and are not likely to be more, than $250,000; and
+- (b) the person applies to the Commissioner to pay on this basis.
 
-- (a) Has not, in the period of 12 months ending with the last day of any month, exceeded $250,000 (or such greater amount as the Governor-General may from time to time declare by Order in Council); or
-- (b) Is not likely to exceed that amount in the period of 12 months beginning on the first day of any month.
+(3) A person's taxable period may be a 1-month period if the person applies to the Commissioner to pay on that basis.
 
-(4) The Commissioner shall place in category D any registered person—
+(4) A person's taxable period must be a 1-month period if the person's taxable supplies in a 12-month period are more, or are likely to be more, than $24,000,000.
 
-- (a) Who applies in writing to be so placed; or
-- (b) Whose total value of taxable supplies—
-  - (i) Has, in the period of 12 months ending with the last day of any month, exceeded $24,000,000 (or such greater amount as the Governor-General may from time to time declare by Order in Council); or
-  - (ii) Is likely to exceed that amount in the period of 12 months beginning on the first day of any month.
+(5) For the purposes of subsections (2) and (4),
 
-(5) Any registered person whom the Commissioner has not placed in any category shall be deemed to be in category A.
-
-(6) For the purposes of this section and of section [15A](#DLM83408) of this Act, the total value of a registered person's taxable supplies shall be deemed not to have exceeded any amount specified in or under subsection [(3)](#DLM83096) or subsection [(4)](#DLM83096) of this section where that total value exceeds any such amount solely as a consequence of—
-
-- (a) any ending of, including a premature ending of, or any substantial and permanent reduction in the size or scale of, any taxable activity carried on by that registered person; or
-- (b) The replacement of any plant or other capital asset used in any taxable activity carried on by that registered person.
-
-(7) Notwithstanding anything in this section or in section [15A(1A)](#DLM83408) of this Act, the Commissioner may, upon written application by a registered person, determine a day in substitution for the last day referred to in any of paragraphs [(a) to (d)](#DLM83096) of subsection [(1)](#DLM83096) of this section or section [15A(1A)](#DLM83408) of this Act, not being a day more than 7 days earlier or 7 days later than that last day, but any such determination shall be disregarded for the purposes of section [16(1)](#DLM83422) of this Act.
-
-(8) Notwithstanding any other provision in this section, where any registered person dies, or goes into liquidation or receivership, or becomes bankrupt, or ceases to exist on an amalgamation (as defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) the date of that person's death, liquidation, receivership, or bankruptcy, or cessation of existence as the case may be, shall be deemed to be the last day of that person's taxable period.
+- (a) the 12-month period is a period that starts on the first day of a month and ends on the last day of a month:
+- (b) the amount of a person's taxable supplies does not include the amount of taxable supplies arising as part of
+  - (i) the ending, including a premature ending, of a taxable activity carried on by the person:
+  - (ii) a substantial and permanent reduction in the size or scale of a taxable activity carried on by the person:
+  - (iii) the replacement of plant or a capital asset used in a taxable activity carried on by the person:
+- (c) the Governor-General, from time to time, may declare by Order in Council another amount as the limit applying to the value of a person's taxable supplies.
 
 <details><summary>Amendment history</summary>
 
-- Sections 15 and 15A were substituted from 3 December 1985 by section 13 Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 15 was substituted, as from 17 March 1988, by section [2(1)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
-- Subsection (1)(c) and (d) were substituted, as from 1 September 1990, for the former paragraphs (as amended from 19 December 1989, by section 9 Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152)) by section 2(1) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93).
-- Subsection (2) was substituted, as from 1 September 1990, by section 2(2) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93).
-- Subsection (6)(a) was amended by section [93(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71211) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), by substituting the words “any ending of, including a premature ending of” for the words “Any cessation of”, with application as from 10 October 2000.
-- Subsection (7) was amended, as from 1 September 1990, by section 2(3)(a) and (b) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93) by inserting the words “or in section 15A(1A) of this Act” and “or section 15A(1A) of this Act”.
-- Subsection (8) was inserted, as from 1 August 1990, by section [7](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213006) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Subsection (8) was amended, as from 1 July 1994, by section [4(a)](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333516) Goods and Services Tax Amendment Act 1994 (1994 No 77) by inserting the words “or ceases to exist on an amalgamation (as defined in section 191WD(2) of the Income Tax Act 1976)”.
-- Subsection (8) was amended, as from 1 July 1994, by section [4(b)](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333516) Goods and Services Tax Amendment Act 1994 (1994 No 77) by inserting the words “or cessation of existence”.
-- Subsection (8) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section YB 4 of the Income Tax Act 1994” for the words “section 191WD(2) of the Income Tax Act 1976”.
-- Subsection (8) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 15: substituted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
 
@@ -2162,123 +2150,134 @@ by reference to the value of the goods as determined under subsection [(2)](#DLM
 
 #### 15A Change in registered person's taxable period
 
-(1) The Commissioner may from time to time direct that a registered person change from being in category A, category B, category C, or category D to any other appropriate category that determines the person's taxable periods—
-
-- (a) On written application by the registered person; or
-- (b) Following notification by the registered person under paragraph [(c)](#DLM84846) or paragraph [(ca)](#DLM84846) of section 53(1) of this Act of a change of status; or
-- (c) Where the Commissioner is otherwise satisfied that the person now satisfies or, as the case may be, has ceased to satisfy, the conditions of subsection [(3)](#DLM83096) or subsection [(4)](#DLM83096) of section 15 of this Act.
-- (d) *\[Repealed\]*
-
-(1AA) The Commissioner may, on written application by a registered person who falls within any one of categories A, B or D, direct that the registered person be placed within category C after considering the following factors:
-
-- (a) the person's history of filing and paying tax:
-- (b) the person's record keeping practices:
-- (c) whether the person has been placed within category C before:
-- (d) the nature and volume of the person's taxable supplies.
-
-(1A) The Commissioner may, on the written application of a person who is a Category C registered person in terms of section [15(1)(c)](#DLM83096) of this Act, direct that the person's taxable periods be changed so that each 6-monthly taxable period ends on the last day of such 2 months of any year as may have been requested by the registered person, and, where the Commissioner does so, subsections [(4)](#DLM83408) and [(6)](#DLM83408) of this section shall apply to any such direction as if it were a direction given under subsection [(1)](#DLM83408) of this section.
-
-(2) The Commissioner shall not direct that a registered person change—
-
-- (a) To category C from another category; or
-- (b) From category D to another category,—
-
-unless the person so requests the Commissioner in writing.
-
-(3) Except as provided in subsection [(2)](#DLM83408) of this section, the Commissioner shall direct an appropriate change in category where—
-
-- (a) A registered person applies to be changed to category D; or
-- (b) The Commissioner is satisfied that a registered person satisfies or, as the case may be, ceases to satisfy the conditions of subsection [(3)](#DLM83096) or subsection [(4)](#DLM83096) of section 15 of this Act.
-
-(4) Where the Commissioner directs that a registered person change from one category to another, the person shall be deemed to have been placed in the new category with effect from—
-
-- (a) The day following the end of the taxable period during which the direction is made by the Commissioner; or
-- (b) Such earlier day as the Commissioner may, with the agreement of the registered person, determine.
-
-(5) Notwithstanding anything in this section or in section [15](#DLM83096) of this Act, where, in relation to a registered person in category A or category B or category C,—
-
-- (a) The total value of the registered person's taxable supplies has, in the period of 12 months ending with the last day of any taxable period of the registered person, exceeded the amount specified in or under paragraph [(b)](#DLM83096) of section 15(4) of this Act; and
-- (b) That person has not, before the last day of the person's immediately subsequent taxable period, notified the Commissioner of a change of status pursuant to section [53(1)(ca)](#DLM84846) of this Act—
-
-that registered person shall be deemed to have been placed in category D with effect from the day following the end of the immediately subsequent period referred to in paragraph [(b)](#DLM83408) of this subsection.
-
-(6) The first return of a registered person after any change in category shall not include any period in respect of which that person has previously furnished a return.
-
 <details><summary>Amendment history</summary>
 
-- Section 15A was inserted, as from 17 March 1988, by section [2(1)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
-- Subsection (1)(b) was substituted, as from 23 September 1997, by section [110(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412955) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- In subsection (1)(c) the word “; or” was omitted, as from 1 September 1990, by section 3(1) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93).
-- Subsection (1)(d) was repealed, as from 1 September 1990, by section 3(1) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93).
-- Subsection (1AA) was inserted by section [94(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71212) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
-- Subsection (1A) was inserted, as from 1 September 1990, by section 3(2) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93).
-- Subsection (5)(b) was substituted, as from 23 September 1997, by section [110(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412955) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 15A: repealed, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM83416"></a>
 
 #### 15AB Transitional provision: alignment of taxable periods with balance dates
 
-(1) This section applies to a registered person who has a provisional tax liability in the person's 2007–08 income year.
-
-(2) The registered person may have a taxable period that is a 1-month period if the person applies to the Commissioner for such a period.
-
-(3) The registered person must have a taxable period that is a 1-month period if the person's total taxable supplies in a 12-month period are more, or are likely to be more, than $24,000,000.
-
-(4) If neither of subsections [(2)](#DLM83416) and [(3)](#DLM83416) applies to the registered person, the registered person must have a taxable period that is a 2-month period or a 6-month period.
-
-(5) The registered person must pay a GST liability in a set of instalments that is aligned with the registered person's balance date under section [33](../1994/166-tax-administration-act-1994.md#DLM351027) or [38](../1994/166-tax-administration-act-1994.md#DLM351171) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), reflecting the applicable payment dates in schedule 13, part [A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
-
-(6) For the purposes of subsection [(5)](#DLM83416), a registered person whose balance date changes during an income year must,—
-
-- (a) before the new balance date, use the payment frequency applying at the start of the income year:
-- (b) after the new balance date, use the cycle of taxable periods starting on the first day of the new income year.
-
-(7) If the registered person's GST cycle is not aligned with the person's balance date and the person has a provisional tax liability for a tax year, the Commissioner must adjust the person's taxable periods by truncating the last taxable period before the balance date so that the taxable period and income year end on the same date.
-
-(8) The Commissioner may make the adjustment in subsection [(7)](#DLM83416) if—
-
-- (a) the registered person's income tax liability indicates that a provisional tax liability is likely to arise:
-- (b) the registered person asks for the adjustment.
-
-(9) If there is a change in the basis on which the registered person's taxable period is set and the change could result in the person's taxable period not being aligned with the person's balance date, the Commissioner must adjust the effective date of the change in taxable period to produce alignment.
-
-(10) In this section, balance date for a registered person means,—
-
-- (a) if neither of paragraphs [(b)](#DLM83416) and [(c)](#DLM83416) applies, the person's annual balance date for their accounts for the income year corresponding to the tax year for which the person must provide a return of income under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
-- (b) if the person has an income year that coincides with the tax year or is not required to provide a return of income for the tax year, 31 March:
-- (c) if the person is a non-resident company that does not have a fixed establishment in New Zealand, 31 March.
-
 <details><summary>Amendment history</summary>
 
-- Section 15AB was inserted, as from 3 April 2006, by section [290](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370729) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for taxable periods of a registered person that begin as from the beginning of the person's 2007–08 income year.
+- Section 15AB: repealed, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM83418"></a>
 
 #### 15B Taxable periods aligned with balance dates
 
-*\[Not-in-force\]*
+(1) Unless section 15(3) or (4) applies, a person with a provisional tax liability must have a taxable period that is either a 2-month period or a 6-month period.
+
+(2) A person must have a taxable period that is aligned with the person's balance date under [section 33](../1994/166-tax-administration-act-1994.md#DLM351027) or [38](../1994/166-tax-administration-act-1994.md#DLM351171) of the Tax Administration Act 1994, reflecting the applicable payment dates in [schedule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), part A of the Income Tax Act 2004.
+
+(3) For the purposes of subsection (2), a person whose balance date changes during an income year must,
+
+- (a) before the new balance date, use the payment frequency applying at the start of the income year:
+- (b) after the new balance date, use the cycle of taxable periods starting on the first day of the new income year.
+
+(4) If a person's GST cycle is not aligned with the person's balance date and the person has a provisional tax liability for a tax year, the Commissioner must adjust the person's taxable periods by truncating the last taxable period before the balance date so that the taxable period and income year end on the same date.
+
+(5) The Commissioner may make the adjustment in subsection (4) if
+
+- (a) the person's income tax liability indicates that a provisional tax liability is likely to arise:
+- (b) the person asks for the adjustment.
+
+(6) In this section, **balance date**, for a registered person mean,
+
+- (a) if neither of paragraphs (b) and (c) applies, the person's annual balance date for their accounts for the income year corresponding to the tax year for which the person must provide a return of income under the Tax Administration Act 1994:
+- (b) if the person has an income year that coincides with the tax year or is not required to provide a return of income for the tax year, 31 March:
+- (c) if the person is a non-resident company that does not have a fixed establishment in New Zealand, 31 March.
+
+<details><summary>Amendment history</summary>
+
+- Section 15B: inserted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+</details>
 
 <a id="DLM83419"></a>
 
 #### 15C Changes in taxable periods
 
-*\[Not-in-force\]*
+(1) A person to whom [section 15(1)(b) or (c)](#DLM83096) applies may apply to the Commissioner, in a way acceptable to the Commissioner, to change the person's taxable period to a 6-month period.
+
+(2) The factors that the Commissioner must consider in directing a change of taxable period are
+
+- (a) the person's history in filing returns and paying tax liabilities:
+- (b) the person's financial reporting practices:
+- (c) the nature and volume of the person's taxable supplies:
+- (d) the previous use of a 6-month cycle.
+
+(3) A person to whom [section 15(1)(a)](#DLM83096) applies may apply to the Commissioner, in a way acceptable to the Commissioner, to change the person's taxable period to a 2-month period.
+
+(3B) A person to whom [section 15(1)(a) or (b)](#DLM83096) applies may apply to the Commissioner, in a way acceptable to the Commissioner, to change the person's taxable period to a 1-month period.
+
+(3C) A person to whom [section 15(1)(c)](#DLM83096) applies may apply to the Commissioner, in a way acceptable to the Commissioner, to change the person's taxable period to a 2-month period, unless section 15(4) applies.
+
+(4) A person whose taxable period is based on a 6-month or 2-month cycle is treated as having changed to a 1-month cycle if
+
+- (a) the threshold in [section 15(4)](#DLM83096) applies at the end of a taxable period to the person's taxable supplies; and
+- (b) the person has not notified the Commissioner of a change of status under [section 53(1)(ca)](#DLM84846) before the end of the next taxable period.
+
+(5) A return provided after a change in taxable period must not include amounts for a period for which a return has already been provided.
+
+<details><summary>Amendment history</summary>
+
+- Section 15C: inserted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15C(3B): inserted, on 1 October 2007, by [section 214(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 15C(3C): inserted, on 1 October 2007, by [section 214(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM83420"></a>
 
 #### 15D When change in taxable period takes effect
 
-*\[Not-in-force\]*
+(1) This section applies if a registered person, who qualifies under [section 15](#DLM83096),
+
+- (a) applies under [section 15B(5)(b)](#DLM83418) or [15C](#DLM83419) to change the basis on which the person's taxable period is set; or
+- (b) is required because of [section 39B](../1994/166-tax-administration-act-1994.md#DLM351183) of the Tax Administration Act 1994 to change the basis on which the person's taxable period is set.
+
+(2) A change in taxable period takes effect at the end of the taxable period in which the person applies or is required to change the basis on which the person's taxable period is set.
+
+(3) Despite subsection (2), for a person to whom [section 15B](#DLM83418) applies, the Commissioner must adjust the effective date of the change in taxable period if, as a result of the change, the person's taxable period is not aligned with the person's balance date.
+
+(4) [Sections MB 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [MB 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 override this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 15D: inserted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15D(1)(a): amended, on 1 October 2007, by [section 215(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM83421"></a>
 
 #### 15E Meaning of end of taxable period
 
-*\[Not-in-force\]*
+(1) A taxable period ends on the last day of a month.
+
+(2) Despite subsection (1), a registered person may apply to the Commissioner to have a taxable period ending on a day that is not more than 7 days before or after the last day of a month.
+
+(3) Subsection (4) applies if 1 or more of the following events occurs in relation to a registered person:
+
+- (a) the natural person dies or is made bankrupt:
+- (b) the company goes into liquidation or receivership, or ceases to exist on amalgamation (as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)of the Income Tax Act 2004).
+
+(4) Despite subsection (1), if an event referred to in subsection (3) occurs, the date of the event is treated as the end of the person's taxable period.
+
+<details><summary>Amendment history</summary>
+
+- Section 15E: inserted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+</details>
 
 <a id="DLM83422"></a>
 
@@ -4343,7 +4342,7 @@ Provided that the Commissioner shall not at any time cancel the registration of 
 
 - (a) Any change in the name, address, constitution, or nature of the principal taxable activity or activities of that registered person:
 - (b) Any change of address from which, or the name in which, any taxable activity is carried on by that registered person:
-- (c) Any change whereby that registered person, if in category C, ceases to satisfy the conditions of section [15(3)](#DLM83096) of this Act:
+- (c) Any change whereby that registered person, if in category C, ceases to satisfy the conditions of [section 15(2)](#DLM83096) of this Act:
 - (ca) Any change whereby that registered person now satisfies the conditions of either subparagraph [(i)](#DLM83096) or subparagraph [(ii)](#DLM83096) of subsection (4)(b) of section 15 of this Act:
 - (cb) Any change whereby that registered person ceases to satisfy the conditions of section [19A](#DLM83449) of this Act, where the Commissioner has made a direction in respect of that registered person under that section:
 - (d) Any change where that registered person, being a member of a group within the meaning of section [55](#DLM84853) of this Act, ceases to be eligible to be a member of that group:
@@ -4358,6 +4357,7 @@ Provided that paragraphs [(a) to (cb)](#DLM84846) of this section shall not appl
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(c), (ca), and (cb) were substituted, as from 17 March 1988, for the original paragraph (c) (as amended from 3 December 1985 by section 28(a) and (b) Goods and Services Tax Amendment Act 1986 (1986 No 43)) by section [2(4)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
+- Section 53(1)(c): amended, on 1 October 2007, by [section 294](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)(cb) was amended, as from 1 April 1991, by section 5(6) Goods and Services Tax Amendment Act 1991 (1991 No 11) by substituting the expression “section 19A” for the expression “section 19(2)”.
 - In the proviso to subsection (1), the expression “(cb)” was substituted, as from 17 March 1988, for the expression “(c)” by section [2(5)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 - Subsection (2) was inserted, as from 13 March 1992, by section 9 Goods and Services Tax Amendment Act 1992 (1992 No 2).
@@ -4415,7 +4415,7 @@ the Commissioner shall, by notice in writing given to that member or that repres
 (7) Subject to subsection [(7B)](#DLM84853), where any companies are a group of companies for the purposes of this section,—
 
 - (a) Any taxable activity carried on by a member of the group shall be deemed to be carried on by the representative member and not to be carried on by any other member of the group; and
-- (b) All members of the group shall have the same taxable period pursuant to section [15](#DLM83096) or section [15A](#DLM83408) of this Act and the same accounting basis pursuant to section [19](#DLM83446) or section [19A](#DLM83449) of this Act; and
+- (b) All members of the group shall have the same taxable period pursuant to [sections 15 to 15E](#DLM83096) of this Act and the same accounting basis pursuant to section [19](#DLM83446) or section [19A](#DLM83449) of this Act; and
 - (c) Subject to paragraphs [(db)](#DLM84853) and [(dc)](#DLM84853) of this subsection, any taxable supply of goods and services by a member of the group to another member of the group may be disregarded; and
 - (d) Any other taxable supply of goods and services by a member of the group shall be deemed to be a taxable supply by the representative member; and
 - (da) Any supply of goods and services, other than a taxable supply, made by a member of the group, shall be deemed to be made by the representative member; and
@@ -4458,6 +4458,7 @@ the Commissioner may deem those registered persons to be members of a group, and
 - Subsection (4A) was inserted by section [110(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71247) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
 - Subsection (5)(a) was substituted, as from 1 April 1997, by section [115](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412960) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Subsection (7) was amended, as from 1 January 2005, by section [164(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “Subject to subsection (7B), where any companies” for the word “Where any companies”. *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
+- Section 55(7)(b): amended, on 1 October 2007, by [section 295](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370742) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (7)(b) was amended, , as from 17 March 1988, by section [2(6)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15) by inserting the words “or section 15A”.
 - Subsection (7)(b) was amended, as from 1 April 1991, by section 5(7) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the words “or section 19A”.
 - Subsection (7)(c) was substituted, as from 22 March 1989, for the original paragraph (c) (as amended from 3 December 1985 by section 29(2) Goods and Services Tax Amendment Act 1986 (1986 No 43)) by section 10(1) Goods and Services Tax Amendment Act 1989 (1989 No 8).
@@ -4492,10 +4493,11 @@ the Commissioner may deem those registered persons to be members of a group, and
 
 (5) Where any branch or division separately registered pursuant to this section makes default in doing anything required to be done under this Act, the liability for the doing of that thing shall revert to the registered person first mentioned in subsection [(1)](#DLM84888) of this section.
 
-(6) Notwithstanding the forgoing provisions of this section, for the purposes of sections [15](#DLM83096), [15A](#DLM83408), [19](#DLM83446), and [19A](#DLM83449) of this Act this section shall be deemed not to have applied, and any placement or direction made pursuant to the said sections [15](#DLM83096), [15A](#DLM83408), [19](#DLM83446), and [19A](#DLM83449) in respect of the registered person first mentioned in subsection [(1)](#DLM84888) of this section shall, for the purposes of this Act, apply equally to each branch or division separately registered pursuant to this section.
+(6) Notwithstanding the forgoing provisions of this section, for the purposes of sections [15 to 15E](#DLM83096), [19](#DLM83446), and [19A](#DLM83449) of this Act this section shall be deemed not to have applied, and any placement or direction made pursuant to the said sections [15 to 15E](#DLM83096), [19](#DLM83446), and [19A](#DLM83449) in respect of the registered person first mentioned in subsection [(1)](#DLM84888) of this section shall, for the purposes of this Act, apply equally to each branch or division separately registered pursuant to this section.
 
 <details><summary>Amendment history</summary>
 
+- Section 56(6): amended, on 1 October 2007, by section 296(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (6) was amended, as from 17 March 1988, by section [2(7)(b)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15) by substituting the word “placement” for the word “determination”.
 - In subsection (6) the expression “sections 15, 15A, 19, and 19A” was substituted, as from 1 April 1991, in 2 places for the expression “sections 15, 15A, and 19” (as amended from 17 March 1988 by section [2(7)(a)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15) by inserting the expression “, 15A,” in both places) by section 5(8) Goods and Services Tax Amendment Act 1991 (1991 No 11).
 
@@ -5560,3 +5562,198 @@ Provided that the time when that supply is made shall be determined solely by re
 - Section 86 was inserted, as from 3 December 1985, by section 38 Goods and Services Tax Amendment Act 1986 (1986 No 43).
 
 </details>
+
+**Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006**
+
+3 April 2006
+
+see section 2
+
+#### 1 Title
+
+This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006.
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) Sections [267](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370462) and [279(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370479) are treated as coming into force on 1 April 1995.
+
+(3) Sections [274](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370474) and [278](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370478) are treated as coming into force on 1 April 2003.
+
+(4) Section [231](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370406) is treated as coming into force on 25 November 2003.
+
+(5) Sections [121](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369490) and [122](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369491) are treated as coming into force on 4 June 2004.
+
+(6) Section [281](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370700) is treated as coming into force on 1 July 2004.
+
+(7) Sections [230(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405), [234](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370409), and [270](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370465) are treated as coming into force on 21 December 2004.
+
+(8) Sections [11(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368832), [12](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368833), [40](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369104), [57](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369134), [65](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369146), [80](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369184), [93](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369412), [104](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369460), [105](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369461), [143(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937), [180(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103), [(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103), and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103), [187](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370114), [191(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(12)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(21)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(49)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(60)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [193](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370216), [199](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370229), [202](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370249), [206](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370254), [207](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370255), [208](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370257), [210(19)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [211(1) to (4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) and [(6) to (8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), [212](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370278), [223 to 229](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370298), [237](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370412), [240](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370415), [257](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370448), [284(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719), [287(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) and [(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368812), and [303](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370762) are treated as coming into force on 1 April 2005.
+
+(9) Section [73](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369177) is treated as coming into force on 19 May 2005.
+
+(10) Sections [144(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369938) and [(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369938), [146](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369941), and [191(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) are treated as coming into force on 21 July 2005.
+
+(11) Sections [13](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834), [15(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368845) and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368845), [21](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368859), [22](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368860), [23](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368861), [25](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368868), [50](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369125), [51](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369126), [53](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369128), [68](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369149), [75](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369179), [81](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369185), [83(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369185), [84](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369193), [85](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369194), [87](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369400), [88](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369401), [94](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369413), [95](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369414), [100](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369430), [106](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369462), [113](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369481), [116](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369484), [117(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369486) and [(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369486), [120](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369489), [123](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369492), [141](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369935), [150](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369945), [188](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370115), [191(10)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(15)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(17)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(18) to (20)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(43)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(46)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(47)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(53)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(57)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(69)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [198](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370228) are treated as coming into force on 1 October 2005.
+
+(12) Section [191(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) and [(72)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) is treated as coming into force on 21 December 2005.
+
+(13) Sections [8(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368817), [15(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368845), [16](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368848), [17](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368849), [28](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368878), [29 to 37](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368879), [45](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369115), [91](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369410), [92](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369411), [97](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369421), [98](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369424), [111](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369478), [125](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369494), [131 to 134](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369701), [166 to 178](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369973), [191(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(11)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(22)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(31)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(51)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(70)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [194(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370217) and [(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370217), [197(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370227), and [200](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370231) come into force on 1 April 2006.
+
+(14) Sections [7](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368816), [8(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368817), [14](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368841), [20](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368858), [39](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369100), [41](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369106), [44](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369114), [59](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369138), [66](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369147), [67](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369148), [83(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369192), [86](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369195), [110](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369476), [112](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369480), [124](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369493), [128 to 130](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369498), [142](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369936), [143(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937) and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937), [145](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369939), [147(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942) and [(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942), [148(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369943) and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369943), [152](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369949), [153](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369950), [155](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369952), [156](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369953), [179](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370102), [180(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) and [(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103), [181 to 184](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370107), [185(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370111), [186](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370112), [191(8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(27)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(28)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(38)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(40)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(42)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(52)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(55)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(58)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(59)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [197(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370227), [205](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370253), and [214](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370280) come into force on 1 July 2006.
+
+(15) Sections [5](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368812), [42](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369112), [43](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369113), [103](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369457), [108](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369474), [117(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369486), [119](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369488), [191(48)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(54)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(68)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [210(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), and [(11)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [211(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), [(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), [(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), [(8)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), and [(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), [221](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370295), [222](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370297), [230(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405), [254](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370443), [255](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370444), and [256](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370445) come into force on 1 October 2006.
+
+(16) Sections [292](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370738), [293](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370740), and [297(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) come into force on 31 March 2007.
+
+(17) Section [180(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) comes into force on 1 April 2007.
+
+(18) Sections [77](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369181), [114](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369482), [115](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369483), [118](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369487), [137 to 140](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369708), [143(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937) and [(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937), [147(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942) and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942), [148(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369943), [149](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369944), [160 to 163](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369957), [165](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369972), [190](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370117), [191(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(16)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(26)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(29)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(30)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(44)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(45)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(50)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(56)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(61)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(65) to (67)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [194(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370217), [204](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370252), [210(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(5) to (7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(10)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(12)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(14)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(17)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), and [(18)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [217](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290), [218](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370291), [241 to 251](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370416), [258 to 260](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370449), [283(4) to (9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704), [291](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731), [294 to 296](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741), and [300](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) come into force on 1 October 2007.
+
+(19) Sections [18](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368853), [19](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368857), [26](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368872), [47](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369120), [49](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369122), [127](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369496), [192](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370215), [215](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370283), [216](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370284), and [297(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) come into force on 1 April 2008.
+
+(20) Sections [61 to 64](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369142), [101](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369431), [301](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370750), and [302](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370753) come into force on 1 August 2006.
+
+## Part 3 Amendments to other Acts
+
+### Goods and Services Tax Act 1985
+
+#### 283 Interpretation
+
+(1) This section amends section 2.
+
+(2) *Amendment incorporated in the principal Act.*
+
+(3) *Amendment incorporated in the principal Act.*
+
+(4) *Amendment incorporated in the principal Act.*
+
+(5) *Amendment incorporated in the principal Act.*
+
+(6) *Amendment incorporated in the principal Act.*
+
+(7) *Amendment incorporated in the principal Act.*
+
+(8) *Amendment incorporated in the principal Act.*
+
+(9) *Amendment incorporated in the principal Act.*
+
+(10) Subsection (3) applies for taxable periods of a registered person that begin on or after the beginning of the person's 2007–08 income year.
+
+(11) Subsections (4) to (9) apply for a registered person for—
+
+- (a) a taxable period that begins on or after the beginning of the registered person's 2008–09 income year, if the registered person derives assessable income in that income year:
+- (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
+
+#### 291 Sections 15 to 15AB replaced
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies for a registered person for
+
+- (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
+- (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
+
+#### 296 Branches and divisions
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies for a registered person for
+
+- (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
+- (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
+
+**Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006**
+
+18 December 2006
+
+see section 2
+
+#### 1 Title
+
+This Act is the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006.
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) Section [209](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401645) is treated as coming into force on 30 November 1993.
+
+(3) Section [201](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401628) is treated as coming into force on 1 April 1995.
+
+(4) Section [207(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401636) is treated as coming into force on 26 July 1996.
+
+(5) Section [207(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401636) is treated as coming into force on 20 May 1999.
+
+(6) Section [206](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401635) is treated as coming into force on 1 April 2000.
+
+(7) Section [218(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657), [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), and [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980) is treated as coming into force on 1 October 2001.
+
+(8) Section [205](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401634) is treated as coming into force on 26 March 2003.
+
+(9) Sections [202](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401629), [204](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401632), and [207(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401636) are treated as coming into force on 1 April 2003.
+
+(10) Section [25(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), and [(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982) are treated as coming into force on 1 February 2004.
+
+(11) Sections [6](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [12](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398997), [13](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399400), [16](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399408), [17](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399411), [20(1)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399416), [27](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431), [31](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399452), [40](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399472), [58](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399807), [59(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399808), [60](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399809), [62](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399826), [63](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399829), [77(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400109), [78(1)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [(4)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), [(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), and [(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), [80(1)(c)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400117) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [82](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400122), [85](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400129), [88](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400138), [94](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400146), [96](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400148), [129](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401211), [138](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401225), [139](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401226), [140](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401227), [141](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401228), [152(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401254) and [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [155(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), [(10)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398988), [(11)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398989), [(17)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399411), [(19)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [(21)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399417), [(22)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399421), [(36)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399464), and [(45)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399483), [156](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401563), [158(2)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401565), [166](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401578), [167](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401580), [169(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583), [170](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401586), [171](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401587), [172](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401588), [179](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401597), [183](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401602), and [218(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657) are treated as coming into force on 1 April 2005.
+
+(12) Sections [19](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399413) and [195](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401618) are treated as coming into force on 21 June 2005.
+
+(13) Sections [14](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399401), [32](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399454), [33](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399455), [37](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399465), [38](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399466), [43](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399481), [48](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399489), [49](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399490), [50](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399491), [54](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399803), [55](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399804), [56](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399805), [77(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400109), [86](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400131), [87](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400133), [90](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400140), [91](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400141), [92(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400143), [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), and [(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [95](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400147), [102](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400971), [147(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401245) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [148](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401246), [155(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [(9)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398987), and [(33)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399455), [159](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401566), and [163](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401575) are treated as coming into force on 1 October 2005.
+
+(14) Sections [22](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399421), [110](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400983), [119](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400997), [137](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401224), [155(23)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), and [161(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401569) are treated as coming into force on 1 April 2006.
+
+(15) Sections [34](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399462), [35](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399463), [36](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399464), [135](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401222), [136](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401223), [149](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401251), [153](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401255), [155(32)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [157](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401564), [177](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401595), [186](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401606), [187](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401607), and [208](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401643) are treated as coming into force on 3 April 2006.
+
+(16) Sections [29](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399450), [39](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399471), [44](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399482), [45](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399483), [46](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399484), [92(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400143), [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), and [(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), and [131(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401218) are treated as coming into force on 17 May 2006.
+
+(17) Sections [117](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400993), [132](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401219), [151](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401253), [155(24)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), and [178](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401596) are treated as coming into force on 1 July 2006.
+
+(18) Section [11](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398989) comes into force 3 months after the date on which this Act receives the Royal assent.
+
+(19) Sections [191](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401612) and [216](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) come into force on 31 March 2007.
+
+(20) Sections [5(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [8(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), and [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), [24(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399428), [25(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), [(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [(8)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), and [(9)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398987), [26(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399430), [61(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399810), [64(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399830), [65(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399831), [66(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399833), [67(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399836) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [68(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399837), [69(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399838), [70(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399839), [71(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399884), [72(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399885), [73(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400105), [74(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400106), [75(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400107), [76(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400108), [77(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400109), [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), and [(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [78(1)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [(4)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), and [(8)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), [79(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400111), [80(1)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400117) and [(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400117), [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), and [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), [81(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400121) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [83(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400123), [89(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400139), [93(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400145) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [99(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400968), [101(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400970) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [142](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401229), [143](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401230), [144](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401231), [145(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233), [155(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), [(13)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399400), [(15)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399402), [(16)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399408), [(18)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399412), [(19)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [(29)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399450), [(42)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399480), [(44)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399482), and [(46)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399484), [160](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401567), [162](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401574), [181](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401600), [189](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401610), and [193](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401614) come into force on 1 April 2007.
+
+(21) Sections [145(2) to (6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233), [146](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401236), [155(26)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) and [(27)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431), and [220 to 227](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401662) come into force on 1 July 2007.
+
+(22) Sections [4](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), [7](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), [10](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398988), [15](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399402), [18](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399412), [21](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399417), [28](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399449), [51](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399494), [97](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400149), [98](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400967), [100](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400969), [103(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400972), [112](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400985), [113](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400989), [114](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400990), [115](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400991), [116](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400992), [118](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400994), [120](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400998), [121](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400999), [122](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401201), [123](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401203), [124](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401204), [125](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401205), [126](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401206), [127](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401208), [128](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401210), [131(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401218), [133](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401220), [134](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401221), [147(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401245), [150](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401252), [152(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401254), [154](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401256), [155(20)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [(25)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), [(30)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399451), [(35)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399463), [(37)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399465), [(39)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399471), [(43)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399481), and [(47)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399487), [158(2)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401565), [165](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401577), [176](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401593), [180](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401598), [182](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401601), [184](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401603), [185](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401605), [188](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401608), [196](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619), [197](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621), [198](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401623), [199](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624), [214](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653), [215](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654), [219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660), [229](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401677), [230](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401680), [232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684), [233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689), [240](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906), [241](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906), [243](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401911), [244](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401914), [246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918), and [247](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401921) come into force on 1 October 2007.
+
+## Part 3 Amendments to other Acts and regulations
+
+### Goods and Services Tax Act 1985
+
+#### 214 Changes in taxable periods
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies for a registered person for—
+
+- (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
+- (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
+
+#### 215 When change in taxable period takes effect
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) Subsection (1) applies for a registered person for—
+
+- (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
+- (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 214](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653), [215](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654)
+
+Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006: [sections 283(4)-(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704), [294–296](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741)
