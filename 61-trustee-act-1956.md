@@ -9,11 +9,17 @@ assent: "1956-10-25"
 
 # Trustee Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 25 October 1956
 
-This Act is administered in the Department of Justice.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Justice.
 
 An Act to consolidate and amend certain enactments of the General Assembly relating to trusts and trustees
 
@@ -94,7 +100,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 **Possession** includes receipt of income or the right to receive the same, if any; and **possessed** applies to receipt of income of and to any vested estate less than a life interest, at law or in equity, in possession or in expectancy in any land
 
-**portfolio investment entity**
+**portfolio investment entity** means a portfolio investment entity within the meaning of the Income Tax Act 2004
 
 **Property** includes real and personal property, and any estate, share, and interest in any property, real or personal, and any debt, and any thing in action, and any other right or interest, whether in possession or not
 
@@ -171,6 +177,7 @@ Trustee Act 1925 (UK), ss 68, 69; 1908 No 200 ss 2, 78(5), 79(3), 96(2), 98(3), 
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **portfolio investment entity**: inserted, on 1 October 2007, by [section 240](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401903) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - In subsection (4) the words in the first set of square brackets were inserted by section 8(1)(a) of the Trustee Amendment Act 1960; and the words in the second set of square brackets were substituted for the words “so conferred” by section 8(1)(b) of that Act.
 - In subsection (5) the words in square brackets were substituted for the words “so conferred” by section 8(1)(b) of the Trustee Amendment Act 1960.
 - Subsection (5A) was inserted by section [2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of 1988 No 119.
@@ -1521,11 +1528,23 @@ Where any property settled by way of succession is employed in a business that t
 
 ### Special powers in respect of portfolio investment entities
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2007, by [section 241](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
+
 <a id="DLM305500"></a>
 
 #### 42E Power to adjust interests in trust property of portfolio investment entity
 
-*\[Not-in-force\]*
+Where any property is employed in an activity that the trustee is empowered or authorised to carry on as a portfolio investment entity, the trustee may adjust the interests of the beneficiaries in the property in the way required by [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 despite any other provision in this Act, in the Superannuation Schemes Act 1989, or in any instrument creating the trust under which the property is held
+
+<details><summary>Amendment history</summary>
+
+- Section 42E: inserted, on 1 October 2007, by [section 241](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM305501"></a>
 
@@ -2691,3 +2710,17 @@ Section [89(2)](#DLM305825)
 ### \*Form 2 Certificate that power of attorney has come into operation and that the donee is acting in the execution of the trust or the administration of the estate
 
 ![Image](61-trustee-act-1956/act_nzl_pub.1956_061_end_sch.fourth_frm.form_2_gph.182_v1.jpg) I, \[Full name\], of \[Place of residence\] in New Zealand, \[Occupation\], hereby certify: 1. That I am a\[n\] director \[or manager or secretary or officer\] of the \[Full name of corporation holding power of attorney\], a duly incorporated company \[or society or association\] having its registered office \[or principal place of business\] at \[Address of registered office or principal place of business\], and as such am authorised to give this certificate. 2. That by deed dated \[Date of instrument creating the power of attorney\], \[Full name of donor of power of attorney\], of \[Place of residence of donor\], in New Zealand, \[Occupation of donor\] delegated to the said \[Full name of corporation\] the execution or exercise, during any period for which \[Full name of donor\] may be absent from New Zealand \[or incapable of performing all of his \[or her\] duties as a trustee\], of all \[or some\] of the trusts, powers, authorities, and discretions vested in the said \[Full name of donor\] in accordance with the terms and conditions set out in the said deed. 3. That to the best of my knowledge and belief the power of attorney set out in the said deed has come into operation. 4. That in \[Describe particular transaction\] the \[Full name of corporation\] is acting in the execution of the trust \[or the administration of the estate\]. Signed at ................... this ............... day of ........... 19....... \*NOTE—This form should be used only if the person holding the power of attorney is a corporation aggregate.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Trustee Act 1956. It incorporates all the amendments to the Trustee Act 1956 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 240, 241](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401903)
