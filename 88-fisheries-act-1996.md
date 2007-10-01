@@ -9,9 +9,15 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 13 August 1996
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Fisheries.
 
@@ -15677,11 +15683,17 @@ All that area of New Zealand fisheries waters lying within Fishery Management Ar
 
 ###### White warehou (WWA) management area
 
-*\[Not-in-force\]*
-
 <a id="DLM401476"></a>
 
 ###### Quota management area WWA5B—Southland/Sub-Antarctic
+
+All that area of New Zealand fisheries waters lying within fishery management areas 5 and 6.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3 White warehou (WWA) management area: added, on 1 October 2007, by [clause 4](../../../secondary-legislation/pco-drafted/2007/175-fisheries-amalgamation-of-quota-management-areas-order-2007.md#DLM441528) of the Fisheries (Amalgamation of Quota Management Areas) Order 2007 (2007 No 175).
+
+</details>
 
 <a id="DLM401477"></a>
 
@@ -15706,7 +15718,7 @@ Section [13](#DLM395507)
 - The item relating to Coromandel scallops was inserted, as from 11 July 2002, by clause [3(1)](../../../secondary-legislation/pco-drafted/2002/154-fisheries-schedules-2-5a-and-6-order-2002.md#DLM129938) Fisheries (Schedules 2, 5A, And 6) Order 2002 (SR 2002/154).
 - The item relating to Coromandel scallops was omitted, as from 5 January 2006, by clause [3(1)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360073) Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
 - The item relating to freshwater eel was inserted, as from 1 July 2000, by section [17(2)](../2000/20-fisheries-amendment-act-2000.md#DLM56933) Fisheries Amendment Act 2000 (2000 No 20).
-- The item relating to freshwater eel was amended, as from 1April 2007, by clause [3](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426775) Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31) by substituting “ANG13” for “ANG11 to ANG16”.
+- The item relating to freshwater eel was amended, as from 1 April 2007, by clause [3](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426775) Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31) by substituting “ANG13” for “ANG11 to ANG16”.
 - The item relating to Northland scallops was inserted, as from 11 July 2002, by clause [3(2)](../../../secondary-legislation/pco-drafted/2002/154-fisheries-schedules-2-5a-and-6-order-2002.md#DLM129938) Fisheries (Schedules 2, 5A, and 6) Order 2002 (SR 2002/154).
 - The item relating to Northland scallops was omitted, as from 5 January 2006, by clause [3(1)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360073) Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
 - The item relating to Scallop was inserted, as from 5 January 2006, by clause [3(2)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360073) Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
@@ -16287,7 +16299,7 @@ Section [74](#DLM396517)
 | PAU5A | 1 |
 | PAU5B | 1 |
 | PAU5D | 1 |
-| PAU6 | 1 |
+| PAU6 | 0.1 |
 | PAU6A | 1 |
 | PAU7 | 1 |
 | PAU10 | 1 |
@@ -16297,6 +16309,7 @@ Section [74](#DLM396517)
 <details><summary>Amendment history</summary>
 
 - The items relating to the minimum annual holdings of annual catch entitlement for South Island freshwater eel (ANG11 to ANG16) were inserted, as from 1 July 2000, by section [17(5)](../2000/20-fisheries-amendment-act-2000.md#DLM56933) Fisheries Amendment Act 2000 (2000 No 20).
+- Schedule 8 PAU6: amended, on 1 October 2007, by [clause 6](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426778) of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
 - The item relating to PHC1 was omitted, as from 31 March 2003, by clause [3](../../../secondary-legislation/pco-drafted/2003/28-fisheries-removal-of-packhorse-rock-lobster-from-eighth-schedule-order-2003.md#DLM183457) Fisheries (Removal of Packhorse Rock Lobster from Eighth Schedule) Order 2003 (SR 2003/28).
 
 </details>
@@ -18168,3 +18181,19 @@ s [369T(2)](#DLM400798)
 - Schedule 16 was amended, as from 29 November 2004, by section [214](../2004/78-maori-fisheries-act-2004.md#DLM313622) Maori Fisheries Act 2004 (2004 No 78) by substituting the words “Te Ohu Kai Moana Trustee Limited” for the words “Treaty of Waitangi Fisheries Commission”. *See* clause [3](../../../secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md#DLM300218) [Maori Fisheries (Appointed Day) Order 2004](../../../secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md#DLM300212) (SR 2004/401).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Fisheries Act 1996 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Amalgamation of Quota Management Areas) Order 2007](../../../secondary-legislation/pco-drafted/2007/175-fisheries-amalgamation-of-quota-management-areas-order-2007.md#DLM441519) (SR 2007/175)
+
+[Fisheries (Schedules 2, 5, 6, and 8) Order 2007](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426767) (SR 2007/31)
