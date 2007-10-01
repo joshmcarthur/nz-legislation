@@ -2,6 +2,7 @@
 title: "Land Transport (Infringement and Reminder Notices) Regulations 1998"
 work: "secondary-legislation/pco-drafted/1998/447"
 number: "SR 1998/447"
+made: "1998-12-14"
 gazetted: "1998-12-17"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1998-12-17"
 
 # Land Transport (Infringement and Reminder Notices) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/447/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/447/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Transport.
 
@@ -75,7 +82,7 @@ The following regulations are revoked:
 
 Reg [2](#DLM269944)
 
-![Image](447-land-transport-infringement-and-reminder-notices-regulations-1998/reg_nzl_pub.1998_447_end_sch.1_gph.23_v2.jpg) INFRINGEMENT NOTICE (Issued under the Authority of the Land Transport Act 1998) NOTICE NUMBER ENFORCEMENT AUTHORITY: \[Specify\] ADDRESS FOR CORRESPONDENCE: \[Specify\] TO USER OF VEHICLEForename(s)Family Name Full name: Full address: Occupation:Date of Birth:Driver Licence Number: ALLEGED INFRINGEMENT OFFENCE(S) DETAILS Date:Time:Day of Week: S M T W T F S Vehicle Type:Vehicle Make:Reg No: Road/Street:Locality: Offence NumberOffenceInfringement Fee Payable 1. $ 2. $ 3. $ DETAILS OF SPEEDING OFFENCE (IF APPLICABLE) Speed limit:km/hAlleged Speed:km/hLimit Exceeded by:km/h If speed limit fixed exceeded by:No more than 10 km/hMore than 10 km/h but not more than 20km/hMore than 20 km/h but not more than 30km/hMore than 30 km/h but not more than 35km/hMore than 35km/h Demerit points to be recorded:1020354050 PAYMENT OF INFRINGEMENT FEE(S) The infringement fee(s) is/are payable within 28 days after:(Earliest date notice attached to vehicle delivered personally, or posted) PROCEDURES FOR PAYMENT OF PENALTY Payment Verification stamp \[Specify method(s) and places(s) of payment\] REMITTANCE ADVICE MUST ACCOMPANY ALL PAYMENTS. CHEQUES SHOULD BE CROSSED AND MARKED NOT NEGOTIABLE. IMPORTANT— PLEASE READ THE INFORMATION PRINTED ON THIS FORM
+![Infringement notice](447-land-transport-infringement-and-reminder-notices-regulations-1998/landsch1notice1av1.jpg) INFRINGEMENT NOTICE (Issued under the Authority of the Land Transport Act 1998) NOTICE NUMBER ENFORCEMENT AUTHORITY: \[Specify\] ADDRESS FOR CORRESPONDENCE: \[Specify\] TO USER OF VEHICLEForename(s)Family Name Full name: Full address: Occupation:Date of Birth:Driver Licence Number: ALLEGED INFRINGEMENT OFFENCE(S) DETAILS Date:Time:Day of Week: S M T W T F S Vehicle Type:Vehicle Make:Reg No: TSL No: Road/Street:Locality: Offence NumberOffenceInfringement Fee Payable 1. $ 2. $ 3. $ DETAILS OF SPEEDING OFFENCE (IF APPLICABLE) Speed limit:km/hAlleged Speed:km/hLimit Exceeded by:km/h If speed limit fixed exceeded by:No more than 10 km/hMore than 10 km/h but not more than 20km/hMore than 20 km/h but not more than 30km/hMore than 30 km/h but not more than 35km/hMore than 35km/h Demerit points to be recorded:1020354050 PAYMENT OF INFRINGEMENT FEE(S) The infringement fee(s) is/are payable within 28 days after:(Earliest date notice attached to vehicle delivered personally, or posted) PROCEDURES FOR PAYMENT OF PENALTY Payment Verification stamp \[Specify method(s) and places(s) of payment\] REMITTANCE ADVICE MUST ACCOMPANY ALL PAYMENTS. CHEQUES SHOULD BE CROSSED AND MARKED NOT NEGOTIABLE. IMPORTANT— PLEASE READ THE INFORMATION PRINTED ON THIS FORM
 
 ![Image](447-land-transport-infringement-and-reminder-notices-regulations-1998/reg_nzl_pub.1998_447_end_sch.1_gph.24_v3.jpg)
 
@@ -99,6 +106,7 @@ Reg [2](#DLM269944)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/234-land-transport-infringement-and-reminder-notices-amendment-regulations-2007.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2007 (SR 2007/234).
 - Schedule 1 infringement notice was amended, as from 10 October 2006, by regulation [5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244) by substituting the words “Full name:” for the expression “Name:”.
 - Schedule 1 infringement notice was amended, as from 10 October 2006, by regulation [5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244) by substituting the words “Full address:” for the expression “Address:”.
 
@@ -110,7 +118,7 @@ Reg [2](#DLM269944)
 
 Reg [3](#DLM269945)
 
-![Image](447-land-transport-infringement-and-reminder-notices-regulations-1998/reg_nzl_pub.1998_447_end_sch.2_gph.26_v2.jpg) MOVING VEHICLE OFFENCE INFRINGEMENT NOTICE (Issued under the Authority of the Land Transport Act 1998) ENFORCEMENT AUTHORITY: \[Specify\]Notice Number ADDRESS FOR CORRESPONDENCE: \[Specify\]ICN: TO: Full name:Date of Birth: Full address:Driver Licence Number: Being: ALLEGED INFRINGEMENT OFFENCE DETAILS Date:Time:Day of Week: Type of Vehicle:Vehicle Make:Reg No: Road/Street:Locality: Site Reference Number (location): Offence: The infringement fee payable is: $This infringement fee is payable within 28 days after:(Earliest date notice delivered personally or posted) DETAILS OF SPEEDING OFFENCE (IF APPLICABLE) Speed Limit: km/hAlleged Speed: km/hLimit Exceeded by: km/h Demerit points are not recorded in respect of moving vehicle infringement offences. PROCEDURES FOR PAYMENT OF PENALTY Payment Verification Stamp \[Specify method(s) and place(s) of payment\] REMITTANCE ADVICE MUST ACCOMPANY ALL PAYMENTS. CHEQUES SHOULD BE CROSSED AND MARKED NOT NEGOTIABLE. IMPORTANT— PLEASE READ THE INFORMATION PRINTED ON THIS FORM.
+![Image](447-land-transport-infringement-and-reminder-notices-regulations-1998/landsch2notice1v1.jpg) MOVING VEHICLE OFFENCE INFRINGEMENT NOTICE (Issued under the Authority of the Land Transport Act 1998) ENFORCEMENT AUTHORITY: \[Specify\]Notice Number ADDRESS FOR CORRESPONDENCE: \[Specify\]ICN: TO: Full name:Date of Birth: Full address:Driver Licence Number: Being: ALLEGED INFRINGEMENT OFFENCE DETAILS Date:Time:Day of Week: Type of Vehicle:Vehicle Make:Reg No: TSL No: Road/Street:Locality: Site Reference Number (location): Offence: The infringement fee payable is: $This infringement fee is payable within 28 days after:(Earliest date notice delivered personally or posted) DETAILS OF SPEEDING OFFENCE (IF APPLICABLE) Speed Limit: km/hAlleged Speed: km/hLimit Exceeded by: km/h Demerit points are not recorded in respect of moving vehicle infringement offences. PROCEDURES FOR PAYMENT OF PENALTY Payment Verification Stamp \[Specify method(s) and place(s) of payment\] REMITTANCE ADVICE MUST ACCOMPANY ALL PAYMENTS. CHEQUES SHOULD BE CROSSED AND MARKED NOT NEGOTIABLE. IMPORTANT— PLEASE READ THE INFORMATION PRINTED ON THIS FORM.
 
 |  |
 | --- |
@@ -139,6 +147,7 @@ Reg [3](#DLM269945)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 October 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/234-land-transport-infringement-and-reminder-notices-amendment-regulations-2007.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2007 (SR 2007/234).
 - Schedule 2 infringement notice was amended, as from 10 October 2006, by regulation [5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244) by substituting the words “Full name:” for the expression “Name:”.
 - Schedule 2 infringement notice was amended, as from 10 October 2006, by regulation [5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244) by substituting the words “Full address:” for the expression “Address:”.
 
@@ -150,7 +159,7 @@ Reg [3](#DLM269945)
 
 Reg [4](#DLM269946)
 
-![Image](447-land-transport-infringement-and-reminder-notices-regulations-1998/reg_nzl_pub.1998_447_end_sch.3_gph.28_v3.jpg) OVERLOADING OFFENCE INFRINGEMENT NOTICE (Issued under the Authority of the Land Transport Act 1998) NOTICE NUMBER ENFORCEMENT AUTHORITY: \[Specify\] ADDRESS FOR CORRESPONDENCE: \[Specify\] TO HEAVY MOTOR VEHICLE USER Forename(s)Family Name Full name: Full address:Date of Birth (where applicable): Driver Licence Number: ALLEGED OVERLOADING INFRINGEMENT OFFENCE(S) DETAILS Date:Time:Day of Week: S M T W T F S Road/Street:Locality: VehicleVehicleReg Type 1:Make:No 1: VehicleRegVehicleReg Type 2:No 2:Type 3:No 3: VehicleRegVehicleReg Type 4:No 4:Type 5:No 5: Offence NumberOffenceInfringement Fee Payable EXCEEDING PERMITTED 1. $ Limit WeightWeightExceeded Limit:kgMeasured:....................kgby:kg EXCEEDING PERMITTED 2. $ Limit WeightWeightExceeded Limit:kgMeasured:....................kgby:kg EXCEEDING PERMITTED 3. $ Limit WeightWeightExceeded Limit:kgMeasured:....................kgby:kg PAYMENT OF OVERLOADING INFRINGEMENT FEE(S) The infringement fee(s) is/are payable within 28 days after:(Earliest date notice attached to vehicle, delivered personally, or posted) PROCEDURES FOR PAYMENT OF PENALTY Payment Verification Stamp \[Specify method(s) and place(s) of payment\] REMITTANCE ADVICE MUST ACCOMPANY ALL PAYMENTS. CHEQUES SHOULD BE CROSSED AND MARKED NOT NEGOTIABLE. IMPORTANT— PLEASE READ THE INFORMATION PRINTED ON THIS FORM.
+![Image](447-land-transport-infringement-and-reminder-notices-regulations-1998/landsch3notice1av1.jpg) OVERLOADING OFFENCE INFRINGEMENT NOTICE (Issued under the Authority of the Land Transport Act 1998) NOTICE NUMBER ENFORCEMENT AUTHORITY: \[Specify\] ADDRESS FOR CORRESPONDENCE: \[Specify\] TO HEAVY MOTOR VEHICLE USER Forename(s)Family Name Full name: Full address:Date of Birth (where applicable): Driver Licence Number: ALLEGED OVERLOADING INFRINGEMENT OFFENCE(S) DETAILS Date:Time:Day of Week: S M T W T F S Road/Street:Locality: VehicleVehicleReg Type 1:Make:No 1: TSL No: VehicleRegVehicleReg Type 2:No 2:Type 3:No 3: VehicleRegVehicleReg Type 4:No 4:Type 5:No 5: Offence NumberOffenceInfringement Fee Payable EXCEEDING PERMITTED 1. $ Limit WeightWeightExceeded Limit:kgMeasured:....................kgby:kg EXCEEDING PERMITTED 2. $ Limit WeightWeightExceeded Limit:kgMeasured:....................kgby:kg EXCEEDING PERMITTED 3. $ Limit WeightWeightExceeded Limit:kgMeasured:....................kgby:kg PAYMENT OF OVERLOADING INFRINGEMENT FEE(S) The infringement fee(s) is/are payable within 28 days after:(Earliest date notice attached to vehicle, delivered personally, or posted) PROCEDURES FOR PAYMENT OF PENALTY Payment Verification Stamp \[Specify method(s) and place(s) of payment\] REMITTANCE ADVICE MUST ACCOMPANY ALL PAYMENTS. CHEQUES SHOULD BE CROSSED AND MARKED NOT NEGOTIABLE. IMPORTANT— PLEASE READ THE INFORMATION PRINTED ON THIS FORM.
 
 ![Image](447-land-transport-infringement-and-reminder-notices-regulations-1998/reg_nzl_pub.1998_447_end_sch.3_gph.29_v1.jpg)
 
@@ -174,6 +183,7 @@ Reg [4](#DLM269946)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 1 October 2007, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/234-land-transport-infringement-and-reminder-notices-amendment-regulations-2007.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2007 (SR 2007/234).
 - Schedule 3 infringement notice was amended, as from 10 October 2006, by regulation [5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244) by substituting the words “Full name:” for the expression “Name:”.
 - Schedule 3 infringement notice was amended, as from 10 October 2006, by regulation [5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244) by substituting the words “Full address:” for the expression “Address:”.
 
@@ -195,6 +205,7 @@ Reg [5](#DLM269947)
 | The infringement fee is payable within 28 days of this notice. |  |  |
 |  | Notice No: |  |
 |  | Registration No: |  |
+|  | TSL No: |  |
 |  | Type: |  |
 |  | Make: |  |
 |  | Date: | Day: |
@@ -239,6 +250,12 @@ Reg [5](#DLM269947)
 - (5.) If you don't do anything when you receive this notice, a reminder notice explaining fully how to defend the charge and containing a statement of your rights will be issued to you.
 
 **NOTE: ALL QUERIES AND ALL CORRESPONDENCE REGARDING THIS INFRINGEMENT NOTICE MUST BE DIRECTED TO THE** \[*ENFORCEMENT AUTHORITY*\] **AT THE ADDRESS SHOWN FOR CORRESPONDENCE.**
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 1 October 2007, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/234-land-transport-infringement-and-reminder-notices-amendment-regulations-2007.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2007 (SR 2007/234).
+
+</details>
 
 <a id="DLM269971"></a>
 
@@ -395,3 +412,17 @@ These regulations, which come into force on 1 March 1999, prescribe the form of 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 17 December 1998.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transport (Infringement and Reminder Notices) Regulations 1998. It incorporates all the amendments to the Land Transport (Infringement and Reminder Notices) Regulations 1998 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transport (Infringement and Reminder Notices) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/234-land-transport-infringement-and-reminder-notices-amendment-regulations-2007.md) (SR 2007/234)
