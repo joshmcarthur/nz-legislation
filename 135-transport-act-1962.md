@@ -9,9 +9,15 @@ assent: "1962-12-14"
 
 # Transport Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/135-transport-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/135-transport-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/135/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/135-transport-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/135-transport-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/135/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 14 December 1962
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Transport
 
@@ -363,14 +369,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 </details>
 
-**Goods service**, and **goods service licence** have the same meanings as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- Goods service: this definition was repealed, as from 1 November 1989, by section 2(3) Transport Amendment Act 1989 (1989 No 77).
-- Goods service and goods service licence: this definition was inserted, as from 1 November 1989, by section 2(3) Transport Amendment Act 1989 (1989 No 77).
-
-</details>
+**Goods service**, and **goods service licence** have the same meanings as in [section 2](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **Goods-service vehicle** means a motor vehicle designed exclusively or principally for the carriage of goods but does not include a tractor
 
@@ -530,13 +529,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 </details>
 
-**Large passenger service vehicle** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- Large passenger service vehicle: this definition was inserted, as from 1 November 1989, by section 2(4) Transport Amendment Act 1989 (1989 No 77).
-
-</details>
+**Large passenger service vehicle** has the same meaning as in [section 2](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **Licensing Appeal Authority**
 
@@ -764,13 +757,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 </details>
 
-**Passenger service**, **passenger service licence**, and **passenger service vehicle** have the same meanings as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- Passenger service and Passenger service vehicle: these definitions were substituted, as from 1 November 1989, by section 2 Transport Amendment Act 1989 (1989 No 77).
-
-</details>
+**Passenger service**, **passenger service licence**, and **passenger service vehicle** have the same meanings as in [section 2](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **Pedestrian-controlled machine** means a vehicle (not designed for the carriage of persons or goods) controlled by a pedestrian and designed exclusively to perform some mechanical operation by means of machinery either forming an integral part of, or permanently attached to, the vehicle
 
@@ -828,13 +815,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 </details>
 
-**Rental service**, **rental service licence**, and **rental service vehicle** have the same meanings as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- Rental service, rental service licence, and rental service vehicle: these definitions were substituted, as from 1 November 1989, by section 2(6) Transport Amendment Act 1989 (1989 No 77) for the definitions rental service, and rental vehicle.
-
-</details>
+**Rental service**, **rental service licence**, and **rental service vehicle** have the same meanings as in [section 2](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **Road** has the same meaning as it has in section [2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
@@ -872,13 +853,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 </details>
 
-**Small passenger service vehicle** has the same meaning as in section 2 of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- Small passenger service vehicle: this definition was inserted, as from 1 November 1989, by section 2(7) Transport Amendment Act 1989 (1989 No 77).
-
-</details>
+**Small passenger service vehicle** has the same meaning as in [section 2](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **Speeding offence** and **speed limit** have the same meanings as they have in section [2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
@@ -1004,13 +979,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 </details>
 
-**Transport service**, **transport service licence**, and **transport service vehicle** have the same meanings as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- Transport service, transport service licence, and transport service vehicle: this definition was substituted for the definition of transport licence, as from 1 November 1989, by section 2(8) Transport Amendment Act 1989 (1989 No 77).
-
-</details>
+**Transport service**, **transport service licence**, and **transport service vehicle** have the same meanings as in [section 2](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **Trolley omnibus**
 
@@ -1044,13 +1013,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 </details>
 
-**Vehicle recovery service**, **vehicle recovery service licence**, and **vehicle recovery service vehicle** have the same meanings as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- Vehicle recovery service, vehicle recovery service licence, and vehicle recovery service vehicle: this definition was inserted, as from 1 November 1989, by section 2(9) Transport Amendment Act 1989 (1989 No 77).
-
-</details>
+**Vehicle recovery service**, **vehicle recovery service licence**, and **vehicle recovery service vehicle** have the same meanings as in [section 2](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **Waybill**
 
@@ -1077,6 +1040,21 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **goods service** and **goods service licence**: amended, on 1 October 2007, by [section 91(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352993) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Goods service: this definition was repealed, as from 1 November 1989, by section 2(3) Transport Amendment Act 1989 (1989 No 77).
+- Goods service and goods service licence: this definition was inserted, as from 1 November 1989, by section 2(3) Transport Amendment Act 1989 (1989 No 77).
+- Large passenger service vehicle: this definition was inserted, as from 1 November 1989, by section 2(4) Transport Amendment Act 1989 (1989 No 77).
+- Section 2(1) **large passenger service vehicle**: amended, on 1 October 2007, by [section 91(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352993) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **passenger service**, **passenger service licence**, and **passenger service vehicle**: amended, on 1 October 2007, by [section 91(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352993) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Passenger service and Passenger service vehicle: these definitions were substituted, as from 1 November 1989, by section 2 Transport Amendment Act 1989 (1989 No 77).
+- Rental service, rental service licence, and rental service vehicle: these definitions were substituted, as from 1 November 1989, by section 2(6) Transport Amendment Act 1989 (1989 No 77) for the definitions rental service, and rental vehicle.
+- Section 2(1) **rental service**, **rental service licence**, and **rental service vehicle**: amended, on 1 October 2007, by [section 91(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352993) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **small passenger service vehicle**: amended, on 1 October 2007, by [section 91(6)](../2005/77-land-transport-amendment-act-2005.md#DLM352993) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Small passenger service vehicle: this definition was inserted, as from 1 November 1989, by section 2(7) Transport Amendment Act 1989 (1989 No 77).
+- Transport service, transport service licence, and transport service vehicle: this definition was substituted for the definition of transport licence, as from 1 November 1989, by section 2(8) Transport Amendment Act 1989 (1989 No 77).
+- Section 2(1) **transport service**, **transport service licence**, and **transport service vehicle**: amended, on 1 October 2007, by [section 91(8)](../2005/77-land-transport-amendment-act-2005.md#DLM352993) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Vehicle recovery service, vehicle recovery service licence, and vehicle recovery service vehicle: this definition was inserted, as from 1 November 1989, by section 2(9) Transport Amendment Act 1989 (1989 No 77).
+- Section 2(1) **vehicle recovery service**, **vehicle recovery service licence**, and **vehicle recovery service vehicle**: amended, on 1 October 2007, by [section 91(9)](../2005/77-land-transport-amendment-act-2005.md#DLM352993) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2 was substituted, as from 20 October 1972, by section 2(1) Transport Amendment Act 1972 (1972 No 129).
 - Subsection (2) was repealed, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
 - Subsection (3) was repealed, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
@@ -3355,238 +3333,47 @@ commits an offence against this Act, and is liable to a fine not exceeding $1,00
 
 ### Driving hours and logbooks
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2007, pursuant to [section 93](../2005/77-land-transport-amendment-act-2005.md#DLM352995) of the Land Transport Amendment Act 2005 (2005 No 77).
+
+</details>
+
 <a id="DLM343743"></a>
 
 #### 70B Driving hours
 
-(1) No person shall drive any heavy motor vehicle, or any vehicle that is being used under a transport service licence (other than a rental service licence) or in circumstances in which it ought to be being used under such a licence, or any 2 or more such vehicles, and no person shall operate any such vehicle or vehicles, in such a manner that any one person—
-
-- (a) Drives any such vehicle for a continuous period exceeding 5 ½ hours; or
-- (b) In respect of any 24-hour period during which the person drives any such vehicle—
-  - (i) Spends more than a total of 11 hours in driving any such vehicle; or
-  - (ii) Works or is on duty for more than a total of 14 hours within that period; or
-  - (iii) Does not have at least 9 consecutive hours off duty within that period (not being a 24-hour period that commences during the currency of any such 9-hour off duty period); or
-- (c) Does not have at least 24 consecutive hours off duty after driving for 66 hours or being on duty for 70 hours, whichever first occurs (which 66-hour or 70-hour periods shall be reckoned as from the close of the most recent 24 consecutive hours off duty and shall include all periods of driving or being on duty, as the case may be).
-
-(2) For the purposes of this section and of section [70C](#DLM343757) of this Act—
-
-- (a) Any 2 or more periods spent in driving shall be deemed to be a single continuous period unless separated by an interval of not less than half an hour which is available to the driver for rest or during which the driver is off duty:
-- (b) No period shall be counted as available for rest if it is spent by the driver in or on any vehicle referred to in subsection [(1)](#DLM343743) of this section, being a vehicle connected with the driver's business or employment, while that vehicle is moving:
-- (c) The terms **working** and **on duty** include engaging in any of the following activities:
-  - (i) Driving a vehicle referred to in subsection [(1)](#DLM343743) of this section:
-  - (ii) Loading or unloading any such vehicle or waiting for the loading or unloading of any such vehicle:
-  - (iii) Maintenance, cleaning (other than unpaid cleaning that occurs during any off duty period of not less than 24 hours), or other activities relating to any such vehicle:
-  - (iv) Any other activity (whether or not it relates to a vehicle of any kind) relating to the provision of transport services for passengers or goods:
-  - (v) Any paid employment of any kind (whether or not it relates to any transport service or to any vehicle of any kind), including any period of paid employment that is, or is set aside for or available as, a rest period; but does not include paid leave of any kind, or any other period for which payment is made but during which the person is not required to perform any duties unless that period is a period when the person is to be regarded as working or on duty by virtue of any of subparagraphs [(i) to (iv)](#DLM343743) of this paragraph:
-- (d) A person shall be deemed to be off duty only when that person is not working or on duty within the meaning of paragraph [(c)](#DLM343743) of this subsection.
-
-(3) The requirements of this section shall apply in respect of any vehicle referred to in subsection [(1)](#DLM343743) of this section whether or not the vehicle is engaged in any transport service or is carrying any load or passengers at any time.
-
-(4) The Director may grant partial or total written exemptions from some or all of the requirements of this section in respect of any driver or operator, any class of driver or operator, any service or occasion, any class of services or occasions, or any time spent on any activity or employment, and may impose conditions relating to the exemption and the records to be kept of driving or time spent in terms of the exemption.
-
-(5) Any exemption granted under subsection [(4)](#DLM343743) of this section may be amended or revoked at any time by the Director in writing.
-
-(6) Every person who drives a vehicle referred to in subsection [(1)](#DLM343743) of this section, and every person who employs any such person, shall make all relevant time records, wage records, and related employment records in the possession or control of the person available for immediate inspection on demand at any reasonable time by a constable or a traffic officer who is a non-sworn member of the Police or by an employee of the Authority authorised in writing by the Director in respect of the particular case.
-
-(6A) Every constable, traffic officer, or authorised employee of the Authority to whom records are made available for inspection under subsection [(6)](#DLM343743) of this section shall be entitled to make copies of those records.
-
-(7) Every person commits an offence who fails to comply with any of the requirements of this section or the conditions of any exemption granted under subsection [(4)](#DLM343743) of this section, and is liable on conviction—
-
-- (a) In the case of a driver, to a fine not exceeding $2,000, and the person shall be disqualified from holding or obtaining a licence to drive a heavy motor vehicle and any vehicle being used in the relevant transport service for a period of 1 calendar month or such greater period as the Court thinks fit:
-- (b) In any other case, to a fine not exceeding $10,000.
-
-(8) It shall be a defence in any proceedings for an offence of failing to comply with this section if the defendant proves that the failure to comply with this section was due to unavoidable delay in the completion of any journey arising out of circumstances that could not reasonably have been foreseen by the defendant.
-
-(9) Nothing in this section applies in respect of any goods service vehicle fitted with 2 axles and having a manufacturer's gross laden weight of less than 14 tonnes that—
-
-- (a) Is used within a radius of 50 kilometres of—
-  - (i) The business location of the operator of the vehicle; or
-  - (ii) The normal base of operation for the vehicle; but
-- (b) Is not used for hire or reward.
-
 <details><summary>Amendment history</summary>
 
-- Sections 70B, 70C, and 70D were inserted, as from 1 August 1987, by section 24 Transport Amendment Act 1987 (1987 No 96).
-- Sections 70B, 70C, and 70D were substituted, as from 1 November 1989, by section 15(1) Transport Amendment Act 1989 (1989 No 77).
-- Subsection (1) was amended, as from 1 April 1993, by section 28(1) Transport Amendment Act (No 3) 1992 (1992 No 108) by substituting “9” and “9 hour” for “10” and “10 hour” respectively.
-- Subsection (1)(c) was inserted, as from 1 April 1993, by section 28(1) Transport Amendment Act (No 3) 1992 (1992 No 108).
-- Subsection (6) was amended, as from 1 July 1992, by section 21 Transport Amendment Act (No 2) 1992 (1992 No 67) by inserting the words “a constable or a traffic officer who is a non-sworn member of the Police or by”.
-- Subsection (6) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Director”.
-- Subsection (6) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “employee of the Authority” for the words “officer of the Authority”
-- Subsections (6)(a) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “authorised employee of the Authority” for the words “authorised officer of the Authority”
-- Subsection (6A) was inserted, as from 29 July 1995, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) Transport Amendment Act 1995 (1995 No 44). *See* section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) of that Act as to the transitional provisions.
-- Subsection (9) was inserted, as from 1 April 1993, by section 28(3) Transport Amendment Act (No 3) 1992 (1992 No 108).
-- Subsection (9) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by omitting the words “any rail service vehicle, or in respect of”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
+- Section 70B: repealed, on 1 October 2007, by [section 93](../2005/77-land-transport-amendment-act-2005.md#DLM352995) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM343757"></a>
 
 #### 70C Driver logbooks
 
-(1) Every driver of any vehicle to which this section applies shall maintain a logbook, which shall be in a form approved by the Director, containing a clear and legible record of—
-
-- (a) The driver's name and residential address; and
-- (b) All periods spent—
-  - (i) In driving any vehicle referred to in section [70B(1)](#DLM343743) of this Act; and
-  - (ii) Working or on duty; and
-  - (iii) As rest periods (being periods of not less than half an hour); and
-  - (iv) Off duty; and
-- (c) The relevant starting and finishing dates, times, and (except in the case of off duty periods) places of the periods referred to in paragraph [(b)](#DLM343757) of this subsection; and
-- (d) The registration number of each vehicle driven; and
-- (e) Where the vehicle is required to be fitted with a distance recorder by or under the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the distance recorder readings at the start and finish of each period of driving.
-
-(2) Every logbook required to be maintained under subsection [(1)](#DLM343757) of this section shall be maintained by the driver in respect of a period of at least 10 days after the last day on which any period spent driving any vehicle is or ought to have been recorded.
-
-(3) Except as provided in subsection [(4)](#DLM343757) of this section—
-
-- (a) The date, time, and place of commencement of every period required by subsection [(1)](#DLM343757) of this section to be entered in a logbook, and (where driving is involved in any such period) the relevant distance recorder reading and vehicle registration number, shall be entered in the driver's logbook at the commencement of that period; and
-- (b) The date, time, and place of finishing of any such period, and, where appropriate, the relevant distance recorder reading, shall be entered in the driver's logbook at the finish of that period.
-
-(4) Where 2 or more periods spent in driving are deemed by section [70B(2)(a)](#DLM343743) of this Act to constitute a single continuous period—
-
-- (a) The driver may enter the relevant dates, times, and places of commencement and finishing, and (except where more than 1 vehicle is driven) the relevant distance recorder readings and vehicle registration number, as if those 2 or more periods were a single period spent in driving; but
-- (b) Where the driver so elects, the total of those 2 or more periods, together with any time spent between those periods (whether or not such time is actually spent in driving) shall be treated for the purposes of section [70B(1)(a)](#DLM343743) and [(b)](#DLM343743) of this Act as a single continuous period spent in driving.
-
-(5) Every driver shall—
-
-- (a) Retain every logbook required to be maintained by the driver under subsection [(1)](#DLM343757) of this section for a period of 12 months after the date of the last entry in the logbook; and
-- (b) In the case of a driver who is an employee, deliver a copy of the logbook to the driver's employer as soon as practicable after the expiry of 10 days after the last entry in the logbook, and the employer shall retain the copy of the logbook for a period of 12 months after the date of the last entry in the logbook.
-
-(6) Every driver of any vehicle to which this section applies shall carry with him or her at all times when driving a vehicle to which section [70B](#DLM343743) of this Act applies, and shall (on demand by any constable, traffic officer, or any employee of the Authority authorised in writing in that behalf by the Director) forthwith produce, any current logbook relating to that day and the previous 10 days that the driver is required by this section to maintain.
-
-(6A) Where the form of the logbook required to be maintained under subsection [(1)](#DLM343757) of this section includes an identical copy made simultaneously with the original of that logbook, and the logbook has been produced to a constable, traffic officer, or employee of the Authority authorised in writing in that behalf by the Director, in accordance with subsection [(6)](#DLM343757) of this section, that constable, traffic officer, or authorised employee of the Authority shall be entitled, on demand,—
-
-- (a) To remove that identical copy; or
-- (b) Where that identical copy has previously been removed or is illegible, to make a copy of the logbook.
-
-(6B) Where an approved alternative record is being kept under this Act and that record has been produced in accordance with subsection [(6)](#DLM343757) of this section to a constable, traffic officer, or employee of the Authority authorised in accordance with that subsection, that constable, traffic officer, or authorised employee of the Authority shall be entitled to make a copy of that record.
-
-(7) Every person who is required to retain any logbook or any copy of any logbook under subsection [(5)](#DLM343757) of this section shall make it and any relevant time records, wage records, and related employment records available for immediate inspection on demand by a constable or a traffic officer who is a non-sworn member of the Police or by the Director or an employee of the Authority at any reasonable time during the period for which it is required to be retained.
-
-(7A) Any person to whom any logbook or any copy of any logbook or records are required to be made available for inspection under subsection [(7)](#DLM343757) of this section shall be entitled to make a copy of that logbook or that copy or those records.
-
-(8) Every person who fails to comply with any requirement of or demand made under subsection [(5)](#DLM343757) or subsection [(6)](#DLM343757) or subsection [(6A)](#DLM343757) or subsection [(6B)](#DLM343757) or subsection [(7)](#DLM343757) or subsection [(7A)](#DLM343757) of this section commits an offence and is liable on conviction—
-
-- (a) In the case of a driver, to a fine not exceeding $2,000, and the person shall, unless the Court for special reasons relating to the offence thinks fit to order otherwise, be disqualified from holding or obtaining a licence to drive a heavy motor vehicle and any vehicle being used in the relevant transport service for a period of 1 calendar month or such greater period as the Court thinks fit:
-- (b) In any other case, to a fine not exceeding $10,000.
-
-(9) Except as provided in any notice given under subsection [(10)](#DLM343757) of this section, or as provided in subsection [(11)](#DLM343757) of this section, this section applies in respect of—
-
-- (a) All passenger service vehicles:
-- (b) All goods-service vehicles that have more than 2 axles:
-- (c) All goods-service vehicles that have a gross laden weight of 3,500 kilograms or more:
-- (d) All goods-service vehicles while being used in conjunction with any other vehicle where the total number of axles of the vehicles exceeds 3:
-- (e) All vehicles operated (or that should be operated) under a vehicle recovery service licence:
-- (f) Any vehicle or service or class of vehicle or service that is declared by the Governor-General, by Order in Council, to be a vehicle or service or class of vehicle or service to which this section shall apply.
-
-(9A) Notwithstanding anything in this section,—
-
-- (a) The Director may approve the use of an alternative means of recording particulars required by this section to be recorded in a logbook; and may at any time in writing revoke any such approval; and
-- (b) The provisions of subsections [(1) to (9)](#DLM343757) of this section shall apply with any necessary modifications to a record kept by such an approved alternative means (in this section and in section [70D](#DLM343773) of this Act referred to as an **approved alternative record**) as if the record were a logbook; and
-- (c) The use of an approved alternative record in accordance with this subsection shall be sufficient compliance with the requirements of this section.
-
-(10) This section shall not apply in respect of any vehicle or service or class of vehicle, or of any person or class of person, declared by the Director, by notice in the *Gazette*, to be exempt from this section. Any such exemption may be amended or revoked at any time by the Director in writing.
-
-(10A) Any approval under subsection [(9A)](#DLM343757) of this section and any exemption under subsection [(10)](#DLM343757) of this section may at any time be made subject to such conditions as the Director may specify in writing and any such conditions may in like manner be amended or revoked.
-
-(11) Nothing in this section shall apply in respect of the driving of any vehicle—
-
-- (a) Operated by the Armed Forces, any ambulance service, any firefighting service, or the Police:
-- (b) Owned and operated by a local authority while the vehicle is being used in a rubbish collection service:
-- (c) Operated by a passenger service operator whose drivers are working approved rosters of timetabled services (being rosters approved by the Director) over distances no greater than 100 kilometres from terminus to terminus.
-
 <details><summary>Amendment history</summary>
 
-- Sections 70B, 70C, and 70D were inserted, as from 1 August 1987, by section 24 Transport Amendment Act 1987 (1987 No 96).
-- Sections 70B, 70C, and 70D were substituted, as from 1 November 1989, by section 15(1) Transport Amendment Act 1989 (1989 No 77).
-- Subsection (6) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
-- Subsections (6) and (7) were amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “employee of the Authority” for the words “officer of the Authority”
-- Subsections (6A) and (6B) were inserted, as from 29 July 1995, by section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) Transport Amendment Act 1995 (1995 No 44). *See* section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) of that Act as to the transitional provisions.
-- Subsections (6A) and (6B) were amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “employee of the Authority” for the words “officer of the Authority”. They were further amended by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of that Act by substituting the words “authorised employee of the Authority” for the words “authorised officer of the Authority”
-- Subsection (7) was amended, as from 1 July 1992, by section 22 Transport Amendment Act (No 2) 1992 (1992 No 67) by inserting in subs (7) the words “a constable or a traffic officer who is a non-sworn member of the Police or by”.
-- Subsection (7) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Minister”.
-- Subsection (7A) was inserted, as from 29 July 1995, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) Transport Amendment Act 1995 (1995 No 44). *See* section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) of that Act as to the transitional provisions.
-- Subsection (8) was amended, as from 1 April 1993, by section 29(1) Transport Amendment Act (No 3) 1992 (1992 No 108) by inserting the words “or subsection (6)”.
-- Subsection (8) was amended, as from 29 July 1995, by section [5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) Transport Amendment Act 1995 (1995 No 44) by substituting the words “subsection (6A) or subsection (6B) or subsection (7) or subsection (7A)” for the expression “subsection (7)”. *See* section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) of that Act as to the transitional provisions.
-- Subsection (9A) was inserted, as from 1 April 1993, by section 29(2) Transport Amendment Act (No 3) 1992 (1992 No 108).
-- Subsection (10) was amended, as from 1 April 1993, by section 29(1) Transport Amendment Act (No 3) 1992 (1992 No 108) by inserting the words “, or of any person or class of person,”.
-- Subsection (10A) was inserted, as from 1 April 1993, by section 29(4) Transport Amendment Act (No 3) 1992 (1992 No 108).
+- Section 70C: repealed, on 1 October 2007, by [section 93](../2005/77-land-transport-amendment-act-2005.md#DLM352995) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM343773"></a>
 
 #### 70D Offences and proceedings concerning logbooks and driving hours
 
-(1) Every person commits an offence who—
-
-- (a) Maintains an approved logbook or approved alternative record under section [70C](#DLM343757) of this Act while maintaining any other approved logbook or approved alternative record under that section; or
-- (b) Makes or causes to be made any false statement in the logbook or approved alternative record, or allows any omission to occur in the logbook or other record.
-
-(2) Every person commits an offence who, being the driver of a vehicle to which section [70C](#DLM343757) of this Act applies,—
-
-- (a) On demand by a constable, traffic officer, or any employee of the Authority authorised in writing in that behalf by the Director, fails forthwith to produce all logbooks and other records of driving hours that are so demanded; or
-- (b) On demand by a constable, traffic officer, or any employee of the Authority authorised in writing in that behalf by the Director, produces any logbook or other record of driving hours that is false in a material particular, whether or not the driver knows of the falsehood; or
-- (c) On demand by a constable, traffic officer, or any employee of the Authority authorised in writing in that behalf by the Director, produces any logbook or other record of driving hours—
-  - (i) That omits a material particular, whether or not the driver knows of the omission; or
-  - (ii) In which any material particular is entered illegibly or in such a manner that the matters specified in section [70C(1)](#DLM343757) of this Act cannot be readily ascertained.
-
-(3) Every person, not being the driver of the vehicle, commits an offence where the person causes or permits a vehicle to which section [70C](#DLM343757) of this Act applies to be used and—
-
-- (a) A logbook or approved alternative record is not maintained in respect of the driving of that vehicle, whether or not the person knows that a logbook is not maintained; or
-- (b) The logbook or approved alternative record maintained in respect of the driving of that vehicle is false in a material particular, whether or not the person knows of the falsehood; or
-- (c) The logbook or approved alternative record maintained in respect of the driving of that vehicle omits a material particular, whether or not the person knows of the omission.
-
-(4) It shall be a defence to a charge under subsection [(1)](#DLM343773) or subsection [(2)](#DLM343773) or subsection [(3)](#DLM343773) of this section if the defendant proves that the proceedings relate to a motor vehicle that has been exempted from the requirements of this section by a notice given under section [70C(10)](#DLM343757) of this Act.
-
-(5) In the case of a defendant who was not the driver of the vehicle to which the charge relates, it shall be a defence to a charge under subsection [(1)](#DLM343773), or under paragraph [(b)](#DLM343773) or paragraph [(c)](#DLM343773) of subsection (3), of this section if the defendant proves that—
-
-- (a) Reasonable steps were taken by the defendant to prevent the false statement or material omission in the logbook or approved alternative record; and
-- (b) As soon as reasonably practicable after the false statement or material omission was drawn to the person's attention by any constable, traffic officer, or other authorised person authorised to demand the production of logbooks or approved alternative records under section [70C(6)](#DLM343757) of this Act, the person produced to the constable or officer or other person a logbook or approved alternative record containing no false statement or material omission.
-
-(6) Except as provided in subsection [(7)](#DLM343773) of this section, subsection [(5)](#DLM343773) of this section shall not apply unless within 7 days after the service of the summons, or within such further time as the Court may allow, the defendant has delivered to the prosecutor a written notice—
-
-- (a) Stating that the defendant intends to rely on subsection [(5)](#DLM343773) of this section; and
-- (b) Specifying the reasonable steps that the defendant will claim to have taken.
-
-(7) In any proceedings relating to a charge to which subsection [(5)](#DLM343773) of this section applies, evidence that the defendant took a step not specified in the written notice required by subsection [(6)](#DLM343773) of this section shall not, except with the leave of the Court, be admissible for the purpose of supporting a defence under subsection [(5)](#DLM343773) of this section.
-
-(8) In proceedings for an offence against section [70B](#DLM343743) of this Act, or subsection [(1)](#DLM343773) or subsection [(2)](#DLM343773) or subsection [(3)](#DLM343773) of this section,—
-
-- (a) Evidence given by a constable, traffic officer, or other person authorised to demand the production of logbooks or approved alternative records under section [70C(6)](#DLM343757) of this Act, or by any person who had that status at the time when the alleged offence was committed, as to the contents of any logbook or approved alternative record as seen and recorded by that person at the time it was produced; and
-- (b) An identical copy of any logbook removed, or a copy of any logbook or approved alternative record made, by a constable, traffic officer, or other person in accordance with subsection [(6A)](#DLM343757) or subsection [(6B)](#DLM343757) of section 70C of this Act,—
-
-shall be sufficient evidence of the contents of that logbook or approved alternative record, until the contrary is proved by production to the Court of the logbook or approved alternative record or of an identical copy of the logbook or approved alternative record made simultaneously with the original logbook or the approved alternative record.
-
-(9) In any proceedings in respect of an offence against section [70B](#DLM343743) of this Act it shall be presumed, until the contrary is proved, that the contents of any logbook produced to a constable, traffic officer, or other authorised person authorised to demand production of the logbook are an accurate statement of the truth of the matter required to be recorded in the logbook by section [70C](#DLM343757) of this Act.
-
-(10) Every person who commits an offence against this section is liable on conviction—
-
-- (a) In the case of a driver to a fine not exceeding $2,000, and the person shall, unless the Court for special reasons relating to the offence thinks fit to order otherwise, be disqualified from holding or obtaining a licence to drive a heavy motor vehicle and any vehicle being used in the relevant transport service for a period of 1 calendar month or such greater period as the Court thinks fit:
-- (b) In any other case, to a fine not exceeding $10,000.
-
 <details><summary>Amendment history</summary>
 
-- Sections 70B, 70C, and 70D were inserted, as from 1 August 1987, by section 24 Transport Amendment Act 1987 (1987 No 96).
-- Sections 70B, 70C, and 70D were substituted, as from 1 November 1989, by section 15(1) Transport Amendment Act 1989 (1989 No 77).
-- Subsection (1) was substituted, as from 1 April 1993, by section 30(1) Transport Amendment Act (No 3) 1992 (1992 No 108).
-- Subsection (2) was substituted, as from 1 April 1993, by section 30(1) Transport Amendment Act (No 3) 1992 (1992 No 108).
-- Subsection (2) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Director”.
-- Subsection (3) was amended, as from 1 April 1993, by section 30(2) Transport Amendment Act (No 3) 1992 (1992 No 108) by inserting the words “or approved alternative record”.
-- Subsections (3)(a) to (c) were amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “employee of the Authority” for the words “officer of the Authority”
-- Subsection (5) was amended, as from 1 April 1993, by section 30(3)(a) Transport Amendment Act (No 3) 1992 (1992 No 108) by inserting the words “or approved alternative record”.
-- Subsection (5) was amended, as from 1 April 1993, by section 30(3)(b) Transport Amendment Act (No 3) 1992 (1992 No 108) by inserting the words “or approved alternative records”.
-- Subsection (5) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Director”.
-- Subsection (5)(d) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110), by substituting the words “other person” for the words “officer of the Authority” and also by inserting after the words “constable or officer” the words “or other authorised person”.
-- Subsection (8) was amended, as from 1 April 1993, by section 30(3)(a) Transport Amendment Act (No 3) 1992 (1992 No 108) by inserting the words “or approved alternative record”.
-- Subsection (8) was amended, as from 1 April 1993, by section 30(3)(b) Transport Amendment Act (No 3) 1992 (1992 No 108) by inserting the words “or approved alternative records”.
-- Subsection (8) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word “Authority” for the word “Director”.
-- Subsection (8) was substituted, as from 29 July 1995, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) Transport Amendment Act 1995 (1995 No 44). *See* section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) of that Act as to the transitional provisions.
-- Subsections (8)(a) and (8)(b) were amended, as from 1 March 1999, by section Land Transport Amendment Act 1998 (1998 No 110) by substituting the words “other person” for the words “officer of the Authority”.
-- Subsection (9) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Amendment Act 1998 (1998 No 110) by substituting the words “or other authorised person” for the words “or other officer”.
+- Section 70D: repealed, on 1 October 2007, by [section 93](../2005/77-land-transport-amendment-act-2005.md#DLM352995) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
+
+*\[Repealed\]*
 
 ### Hazardous substances
 
@@ -6855,16 +6642,6 @@ Section [42A](#DLM342910)
 
 ### 9 Offences against [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
-<details><summary>Amendment history</summary>
-
-- The second item in Part 9, relating to section 17 Transport (Vehicle and Driver Registration and Licensing) Act 1986, was inserted, as from 1 April 1993, by section 39(4) Transport Amendment Act (No 3) 1992 (1992 No 108).
-- The Infringement Fee in respect of the final item in Part 9 was amended from “50” to “500”, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-- Parts 1, 2, 5, 7, 8, 9, and 10 were substituted, as from 1 March 1999, by section [215(2)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
-- The item relating to section 36A(1)(b) was inserted, as from 2 May 2003, by section [11](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- The item relating to section 42(1) was inserted, as from 22 June 2005, by section [94(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352996) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](../1998/110-land-transport-act-1998.md#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
-
-</details>
-
 | Section | Brief Description of Offence | Infringement Fee $ |
 | --- | --- | --- |
 | 31(1)(a) | Driving without appropriate current driver licence | 400 |
@@ -6883,6 +6660,18 @@ Section [42A](#DLM342910)
 | 52(1)(c) or (d) | Failing to comply with direction or requirement concerning off-loading of heavy motor vehicle or securing of load on heavy motor vehicle | 750 |
 | 52(1)(c) | Failing to comply with direction to stop heavy motor vehicle or to drive heavy motor vehicle to weighing device | 1000 |
 | 53(1) | Obstruction, etc, in relation to inspection of vehicle required to have evidence of vehicle inspection or certificate of loading | 370 |
+| 79M | Failure to pay passenger service fares | 150 |
+
+<details><summary>Amendment history</summary>
+
+- The second item in Part 9, relating to section 17 Transport (Vehicle and Driver Registration and Licensing) Act 1986, was inserted, as from 1 April 1993, by section 39(4) Transport Amendment Act (No 3) 1992 (1992 No 108).
+- The Infringement Fee in respect of the final item in Part 9 was amended from “50” to “500”, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
+- Parts 1, 2, 5, 7, 8, 9, and 10 were substituted, as from 1 March 1999, by section [215(2)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
+- The item relating to section 36A(1)(b) was inserted, as from 2 May 2003, by section [11](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- The item relating to section 42(1) was inserted, as from 22 June 2005, by section [94(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352996) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](../1998/110-land-transport-act-1998.md#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Schedule 2 Part 9 item 79M: added, on 1 October 2007, by [section 94(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352996) of the Land Transport Amendment Act 2005 (2005 No 77).
+
+</details>
 
 <a id="DLM345179"></a>
 
@@ -7060,3 +6849,62 @@ Section [201(2)](#DLM345115)
 The Transport Licensing Regulations 1960: Regulations 7, 13, and 18 (SR 1960/21).
 
 The Transport Licensing Regulations 1960, Amendment No 4: Regulation 2 (SR 1961/75).
+
+**Land Transport Amendment Act 2005**
+
+21 June 2005
+
+see section 2
+
+#### 1 Title
+
+(1) This Act is the Land Transport Amendment Act 2005.
+
+(2) In this Act, the Land Transport Act 1998 is called “the principal Act”.
+
+#### 2 Commencement
+
+(1) Sections [11 to 16](../2005/77-land-transport-amendment-act-2005.md#DLM352371), [21](../2005/77-land-transport-amendment-act-2005.md#DLM352549), [24](../2005/77-land-transport-amendment-act-2005.md#DLM352553), [30(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352563), [31 to 34](../2005/77-land-transport-amendment-act-2005.md#DLM352565), [36](../2005/77-land-transport-amendment-act-2005.md#DLM352570), [43](../2005/77-land-transport-amendment-act-2005.md#DLM352908), [44](../2005/77-land-transport-amendment-act-2005.md#DLM352909), [46 to 50](../2005/77-land-transport-amendment-act-2005.md#DLM352926), [52 to 55](../2005/77-land-transport-amendment-act-2005.md#DLM352934), [65](../2005/77-land-transport-amendment-act-2005.md#DLM352954), [75](../2005/77-land-transport-amendment-act-2005.md#DLM352969), [81](../2005/77-land-transport-amendment-act-2005.md#DLM352977), [82(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352978), [(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351794), [(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797), and [(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352363), [84](../2005/77-land-transport-amendment-act-2005.md#DLM352981), [95(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), and [(9)](../2005/77-land-transport-amendment-act-2005.md#DLM352368), [95(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [98](../1998/110-land-transport-act-1998.md#DLM353505), and [99](../1998/110-land-transport-act-1998.md#DLM353506) come into force—
+
+- (a) on 16 January 2006; or
+- (b) on an earlier date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
+
+(2) Sections [4(1)](../2005/77-land-transport-amendment-act-2005.md#DLM351797), [4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797), [4(5) to (8)](../2005/77-land-transport-amendment-act-2005.md#DLM351797), [4(13)](../2005/77-land-transport-amendment-act-2005.md#DLM351797), [5](../2005/77-land-transport-amendment-act-2005.md#DLM352363), [18](../2005/77-land-transport-amendment-act-2005.md#DLM352389), [19](../2005/77-land-transport-amendment-act-2005.md#DLM352532), [29](../2005/77-land-transport-amendment-act-2005.md#DLM352562), [38 to 40](../2005/77-land-transport-amendment-act-2005.md#DLM352573), [42](../2005/77-land-transport-amendment-act-2005.md#DLM352907), [45](../2005/77-land-transport-amendment-act-2005.md#DLM352911), [51](../2005/77-land-transport-amendment-act-2005.md#DLM352932), [56](../2005/77-land-transport-amendment-act-2005.md#DLM352941), [61 to 63](../1998/110-land-transport-act-1998.md#DLM352946), [66 to 69](../2005/77-land-transport-amendment-act-2005.md#DLM352955), [71 to 73](../2005/77-land-transport-amendment-act-2005.md#DLM352963), [77](../2005/77-land-transport-amendment-act-2005.md#DLM352971), [78(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352972), [79](../2005/77-land-transport-amendment-act-2005.md#DLM352973), [82(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352978), [83](../2005/77-land-transport-amendment-act-2005.md#DLM352979), [85](../2005/77-land-transport-amendment-act-2005.md#DLM352984), [86](../2005/77-land-transport-amendment-act-2005.md#DLM352985), [91(2) to (6)](../2005/77-land-transport-amendment-act-2005.md#DLM352993), [91(8)](../2005/77-land-transport-amendment-act-2005.md#DLM352993), [91(9)](../2005/77-land-transport-amendment-act-2005.md#DLM352993), [93](../2005/77-land-transport-amendment-act-2005.md#DLM352995), [94(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352996), [95(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) and [(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797), [95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [96](../1998/110-land-transport-act-1998.md#DLM353503), [97](../1998/110-land-transport-act-1998.md#DLM353504), and [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
+
+(3) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 4(1), 4(3), 4(5) to (8), 4(13), 5, 18, 19, 29, 38 to 40, 42, 45, 51, 56, 61 to 63, 66 to 69, 71 to 73, 77, 78(2), 79, 82(2), 83, 85, 86, 91(2) to (6), 91(8), 91(9), 93, 94(1), 95(3) and (4), 95(6), 95(8), 95(11), 96, 97, and 100 brought into force, on 1 October 2007, by the [Land Transport Amendment Act 2005 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/232-land-transport-amendment-act-2005-commencement-order-2007.md#DLM445702) (SR 2007/232).
+
+</details>
+
+## Part 2 Amendments to principal Act
+
+### Subpart 2 Repeals, amendments, and transitional and savings provisions
+
+### Transitional and savings provisions
+
+#### 100 Transitional provision for holders of exemptions in respect of driving hours or logbooks
+
+Every variation or exemption granted under [section 70B](#DLM343743) or [section 70C](#DLM343757) of the Transport Act 1962 ceases to have effect 6 months after the date of commencement of this section.
+
+2008-08-01
+
+Transport Act 1962
+
+This amends note just means take this skeleton out sometime after 1 April 2008.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Transport Act 1962. It incorporates all the amendments to the Transport Act 1962 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Amendment Act 2005 (2005 No 77): [sections 91(2)-(6), (8), (9),](../2005/77-land-transport-amendment-act-2005.md#DLM352993) [93](../2005/77-land-transport-amendment-act-2005.md#DLM352995), [94(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352996)
