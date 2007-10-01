@@ -9,9 +9,15 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2007-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 20 December 1994
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Inland Revenue Department.
 
@@ -198,7 +204,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **Bank** is defined in section 157(10) for the purposes of that section
 
-**base amount**
+**base amount** has the same meaning as in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
 
 **Basis of exemption**, in section [208(1)(f)](#DLM359063) of this Act, has the meaning given by section [NF 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -868,7 +874,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 </details>
 
-**GST ratio**
+**GST ratio** has the same meaning as in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
 
 **Hearing authority** means—
 
@@ -962,16 +968,9 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **Inland Revenue Acts** means the Acts specified in the [Schedule](#DLM359333) to this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 to the Inland Revenue Department Act 1974
 
-**Instalment date**, in sections [120K](#DLM355166) of this Act, has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+**Instalment date**, in [sections 120KB to 120KE](#DLM355312) of this Act, has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-<details><summary>Amendment history</summary>
-
-- Instalment date: this definition was amended by section [3(29)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression “120K” for the expression “121 and 122”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Instalment date: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
-
-**interest instalment date**
+**interest instalment date** has the same meaning as in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
 
 **Instalment portion**
 
@@ -1377,7 +1376,7 @@ for the purposes of one or more return periods; and, where the context permits, 
 
 </details>
 
-**provisional taxpayer**
+**provisional taxpayer** has the same meaning as in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
 
 **Private dwelling** is defined in section 16(7) for the purposes of that section
 
@@ -1404,7 +1403,7 @@ for the purposes of one or more return periods; and, where the context permits, 
 
 </details>
 
-**ratio instalment date**
+**ratio instalment date** has the same meaning as in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
 
 **Record**—
 
@@ -1480,15 +1479,8 @@ for the purposes of one or more return periods; and, where the context permits, 
 
 **Residual income tax**—
 
-- (a) Is defined in section [120K](#DLM355166) for the purposes of Part [7](#DLM354985):
+- (a) Is defined in [section 120KB(4)](#DLM355312) for the purposes of Part [7](#DLM354985):
 - (b) For the purposes of any other provision of this Act, has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
-
-<details><summary>Amendment history</summary>
-
-- Residual income tax: this definition was substituted by section [3(51)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Residual income tax: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
 
 **response period** for a notice in response to another notice (called the **initiating notice**) means—
 
@@ -1544,15 +1536,6 @@ for the purposes of one or more return periods; and, where the context permits, 
 
 - Return period: this definition was inserted by section [3(53)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Return period: this definition was substituted by section [62(1)(f)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 April 1999.
-
-</details>
-
-**Second instalment date**, in section [120K](#DLM355166) of this Act, has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Second instalment date: this definition was amended by section [3(54)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression “section 120K” for the expression “sections 121 and 122”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Second instalment date: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
 
@@ -1964,29 +1947,11 @@ whether as principal, or as an agent or employee or officer of another person, o
 
 </details>
 
-**Third instalment date**, in section [120K](#DLM355166) of this Act, has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Third instalment date: this definition was amended by section [3(63)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression “section 120K” for the expression “sections 121 and 122”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Third instalment date: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
-
 **Trade credit**
 
 <details><summary>Amendment history</summary>
 
 - Trade credit: this definition was repealed, as from 20 May 1999, by section [62(1)(i)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-
-</details>
-
-**Trustee income**, in section [120K](#DLM355166) of this Act, has the same meaning as in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Trustee income: this definition was amended by section [3(64)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression “section 120K” for the expression “sections 121 and 122”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Trustee income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
 
@@ -2036,6 +2001,26 @@ under the tax law
 
 <details><summary>Amendment history</summary>
 
+- Section 3(1) **base amount**: inserted, on 1 October 2007, by [section 210(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) **GST ratio**: inserted, on 1 October 2007, by [section 210(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) **instalment date**: amended, on 1 October 2007, by [section 210(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Instalment date: this definition was amended by section [3(29)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression “120K” for the expression “121 and 122”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Instalment date: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 3(1) **interest instalment date**: inserted, on 1 October 2007, by [section 210(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) **provisional taxpayer**: inserted, on 1 October 2007, by [section 210(8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) **ratio instalment date**: inserted, on 1 October 2007, by [section 210(10)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) **residual income tax** paragraph (a): amended, on 1 October 2007, by [section 210(12)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Residual income tax: this definition was substituted by section [3(51)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Residual income tax: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 3(1) **second instalment date**: repealed, on 1 October 2007, by [section 210(14)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Second instalment date: this definition was amended by section [3(54)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression “section 120K” for the expression “sections 121 and 122”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Second instalment date: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 3(1) **third instalment date**: repealed, on 1 October 2007, by [section 210(17)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Third instalment date: this definition was amended by section [3(63)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression “section 120K” for the expression “sections 121 and 122”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Third instalment date: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 3(1) **trustee income**: repealed, on 1 October 2007, by [section 210(18)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Trustee income: this definition was amended by section [3(64)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression “section 120K” for the expression “sections 121 and 122”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Trustee income: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax years” for the words “income years”. However, this subsection was repealed, as from 1 April 2005, by section 210(19) of 2006 No 3.
 - Subsection (3) was repealed, as from 1 April 2005, by section [210(19)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
@@ -3558,7 +3543,13 @@ Every recipient who receives from any payer a payment of resident withholding in
 
 #### 28B Investor advising portfolio tax rate entity of portfolio investor rate
 
-*\[Not-in-force\]*
+An investor who notifies a portfolio tax rate entity that the prescribed investor rate for the investor and a portfolio calculation period is less than 33% must provide the investor's tax file number to the entity at the time of the notice
+
+<details><summary>Amendment history</summary>
+
+- Section 28B: inserted, on 1 October 2007, by [section 176](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401593) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM350771"></a>
 
@@ -3721,7 +3712,35 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 #### 31B Portfolio tax rate entity to give statement to investors and request information
 
-*\[Not-in-force\]*
+(1) A portfolio tax rate entity must give to a zero-rated portfolio investor in the entity a notice giving information that the Commissioner considers relevant for each tax year
+
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+
+(2) A portfolio tax rate entity must give to an investor in the entity who has a portfolio investor exit period a notice giving information that the Commissioner considers relevant for each portfolio calculation period in which the portfolio exit period falls, if the portfolio calculation period is more than a day.
+
+(2B) A notice required by subsection (2) must be given by the end of the month following the quarter in which the portfolio investor exit period ends.
+
+(3) If subsections (1) and (2) do not apply to an investor in a portfolio tax rate entity, the entity must give to the investor in the entity a notice giving information that the Commissioner considers relevant—
+
+- (a) for each tax year; and
+- (b) by the 30 June after the end of the tax year.
+
+(4) A portfolio tax rate entity must at least once in each tax year give a notice to an investor in the entity requesting that the investor provide the entity with the investor's prescribed investor rate.
+
+<details><summary>Amendment history</summary>
+
+- Section 31B: inserted, on 1 October 2007, by [section 180](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401598) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 31B(1): amended, on 1 October 2007, by [section 52(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(1)(a): repealed, on 1 October 2007, by [section 52(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(1)(b): repealed, on 1 October 2007, by [section 52(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(2): substituted, on 1 October 2007, by [section 52(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(2B): inserted, on 1 October 2007, by [section 52(3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(3)(a): amended, on 1 October 2007, by [section 52(4)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(3)(b): amended, on 1 October 2007, by [section 52(5)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(4): amended, on 1 October 2007, by [section 52(6)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+
+</details>
 
 <a id="DLM350796"></a>
 
@@ -3854,7 +3873,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 #### 33 Annual returns of income
 
-(1) In each tax year, a taxpayer, other than a taxpayer to whom section [33A](#DLM351039) applies, must furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed.
+(1) In each tax year, a taxpayer, other than a taxpayer to whom section [33A](#DLM351039) applies or a portfolio tax rate entity, must furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed.
 
 (1B) In an income year, a trust, society or institution to which section [CW 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [CW 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies, may furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed if the trust, society or institution receives a taxable Maori authority distribution.
 
@@ -3869,6 +3888,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Subsection (2) was substituted by section [8(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431931) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
 - Section 33 was substituted, by section [192](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116776) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
 - The heading to section 33 was amended by section [89(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by omitting the words “by taxpayers” with application as from the 2004–05 income year.
+- Section 33(1): amended, on 1 October 2007, by [section 182](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401601) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “each tax year” for the words “an income year”.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “preceding tax year” for the words “preceding income year”.
 - Subsection (1B) was inserted by section [89(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004–05 income year.
@@ -3914,7 +3934,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
   - (x) Interest or a dividend that—
     - (A) Does not have a New Zealand source; and
     - (B) was not resident withholding income under section [NF 2(1A)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
-  - (xi) *\[Not-in-force\]*
+  - (xi) portfolio investor allocated income that is not excluded income; and
 - (c) Does not receive income from employment from which a tax deduction is made and the amount of the tax deduction is determined in whole or in part by a special tax code certificate issued under section [NC 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
 - (d) Is not issued a family certificate of entitlement for any part of the tax year; and
 - (e) is not living in a marriage, civil union, or de facto relationship, with a person who is issued with a family certificate of entitlement for any part of the tax year; and
@@ -4004,6 +4024,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Subsection (1)(b)(vii) and (1)(b)(viii) were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
 - Subsection (1)(b)(ixa) was inserted by section [61(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70820) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 1 April 1999.
 - Subsection (1)(b)(x)(B) was substituted by section [126(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356046) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 33A(1)(b)(xi): added, on 1 October 2007, by [section 53](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408505) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Subsection (1)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
 - Subsection (1)(d) and (e) were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
 - Subsection (1)(e) was amended, as from 26 April 2005, by section [3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) Tax Administration Amendment Act 2005 (2005 No 22) by substituting “is not living in a marriage, civil union, or de facto relationship between a man and a woman, with a person” for “does not have a spouse”.
@@ -4109,7 +4130,7 @@ shall in all Courts and in all proceedings (including proceedings before a Taxat
 
 - (a) The taxpayer or registered person shall retain or cause to be retained a hard-copy transcript of the information so transmitted; and
 - (b) The hard-copy transcript shall be deemed to be the return of the taxpayer or registered person, and shall be signed by the taxpayer or registered person in accordance with section [40](#DLM351184) and held by the taxpayer or registered person on behalf of the Commissioner; and
-- (ba) Paragraph [(b)](#DLM351127) does not apply to an employer monthly schedule furnished electronically; and
+- (ba) Paragraph [(b)](#DLM351127) does not apply to an employer monthly schedule or annual reconciliation statement under [section 57B](#DLM351593) furnished electronically; and
 - (c) The information transmitted to the Commissioner shall be treated for the purposes of this Act and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) as if it were a return furnished under such provisions of this Act or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) as relate to the kind of return in question.
 
 (4) In this section, registered person has the same meaning as in section [2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
@@ -4121,6 +4142,7 @@ shall in all Courts and in all proceedings (including proceedings before a Taxat
 - Section 36 was substituted, as from 12 December 1995, by section 4 Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
 - Subsection (3)(ba) was inserted by section [11(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431935) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999.
+- Section 36(3)(ba): amended, on 1 October 2007, by [section 54](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408506) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
 </details>
 
@@ -4147,7 +4169,15 @@ shall in all Courts and in all proceedings (including proceedings before a Taxat
 
 #### 36AB Electronic format of returns by portfolio investment entity
 
-*\[Not-in-force\]*
+(1) The Commissioner must prescribe one or more electronic formats in which a return required under [section 57B](#DLM351593) must be furnished by a portfolio tax rate entity or portfolio investor proxy.
+
+(2) A format prescribed under subsection (1) is subject to the conditions specified by the Commissioner, whether generally or in a particular case.
+
+<details><summary>Amendment history</summary>
+
+- Section 36AB: inserted, on 1 October 2007, by [section 184](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401603) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM351137"></a>
 
@@ -4336,7 +4366,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 (1) Instead of furnishing a tax year return under section [33](#DLM351027) on the basis of a corresponding income year that ends on 31 March, a taxpayer (other than a taxpayer to whom section [33A(1)](#DLM351039) or [(5)](#DLM351039) applies) may, with the consent of the Commissioner, elect to furnish a return based on a corresponding income year that ends with the date of the annual balance of the taxpayer's accounts.
 
-(1B) *\[Not-in-force\]*
+(1B) A portfolio tax rate entity that does not make payments of tax under [section HL 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 must not make an election under subsection (1).
 
 (2) *\[Repealed\]*
 
@@ -4350,6 +4380,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Subsection (1) was amended by section [15(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431944) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by substituting the words “a taxpayer (other than a taxpayer to whom section 33A applies)” for the words “any taxpayer” with application as from the 1999-2000 income year.
 - Subsection (1) was amended by section [63(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39081) Taxation (Remedial Matters) Act 1999 (1999 No 98) by substituting the words “sections 33A(1) or (5)” for the words “section 33A” with application as from the 1999-2000 income years.
 - Subsection (1) was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 38(1B): inserted, on 1 October 2007, by [section 185](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401605) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (2) was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -4358,9 +4389,9 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 #### 39 Consequential adjustments on change in balance date
 
-(1) If the Commissioner approves a change to a new balance date that is earlier in the year than the original balance date, the change is effected by the taxpayer having a transitional income year of the period from the original balance date up to and including the new balance date in the next succeeding year.
+(1) If the Commissioner approves a change to a new balance date that is earlier in the year than the original balance date, the change is effected by the taxpayer having a transitional year of the period from the original balance date up to and including the new balance date in the next succeeding year.
 
-(2) If the Commissioner approves a change to a new balance date that is later in the year than the original balance date, the change is effected by the taxpayer having a transitional income year of the period from the original balance date up to and including the new balance date in the same year.
+(2) If the Commissioner approves a change to a new balance date that is later in the year than the original balance date, the change is effected by the taxpayer having a transitional year of the period from the original balance date up to and including the new balance date in the same year.
 
 (3) If the change in balance date means that a taxpayer has 2 corresponding income years for the same tax year, the figures for both corresponding income years are aggregated when the taxpayer's net income or net loss is determined.
 
@@ -4368,11 +4399,13 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 <details><summary>Amendment history</summary>
 
+- Section 39(1): substituted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39(1): amended, on 1 October 2007, by [section 217(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 39(2): amended, on 1 October 2007, by [section 217(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsections (2) and (3) were substituted by section 437 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (3) was substituted, by section [194](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116779) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
 - Subsection (4) was amended, by section [194](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116779) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by omitting the words “or additional assessments”, with application as from the 2002-03 income year.
 - Subsection (4) was amended by section [94(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186708) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words “an income year, make an assessment” for the expression “any year or years of assessment, make all such assessments” with application as from the 2002–03 income year.
-- Section 39 was substituted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -4380,7 +4413,40 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 #### 39B Changes in return dates: taxpayers with provisional tax and GST liabilities
 
-*\[Not-in-force\]*
+(1) Subsection (2) applies if a provisional taxpayer—
+
+- (a) is a person registered under the Goods and Services Tax Act 1985, and pays GST on a 2-month cycle or a 6-month cycle; and
+- (b) elects under [section 38(1)](#DLM351171) to change their balance date at some time in an income year; and
+- (c) moves from—
+  - (i) a balance date in an even-numbered month to a balance date in another even-numbered month; or
+  - (ii) a balance date in an odd-numbered month to a balance date in another odd-numbered month.
+
+(2) Until the new balance date is reached, the taxpayer must—
+
+- (a) continue with the due dates for their provisional tax instalments that applied before the change in balance date was approved; and
+- (b) apply [sections MB 19 to MB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), as relevant, and schedule 13, [part B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 for the transitional period to determine the due date and amount of an instalment.
+
+(3) Subsection (4) applies if a provisional taxpayer—
+
+- (a) is a person registered under the Goods and Services Tax Act 1985, and pays GST on a 2-month cycle or a 6-month cycle; and
+- (b) elects under [section 38(1)](#DLM351171) to change their balance date at some time in an income year; and
+- (c) moves from—
+  - (i) a balance date in an even-numbered month to a balance date in an odd-numbered month; or
+  - (ii) a balance date in an odd-numbered month to a balance date in an even-numbered month.
+
+(4) Until the new balance date is reached, the taxpayer must—
+
+- (a) continue with the due dates for their provisional tax instalments that applied before the change in balance date was approved; and
+- (b) apply [sections MB 20 to MB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), as relevant, and schedule 13, [part B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 for the transitional period to determine the due date and amount of an instalment; and
+- (c) make an adjustment to their provisional tax liability for the income year for the part of the taxable period in which the new balance date falls.
+
+(5) If a change in balance date means that the taxpayer's taxable period is not aligned with their balance date, the Commissioner must make an adjustment to the taxable period under [section 15B](../1985/141-goods-and-services-tax-act-1985.md#DLM83418) of the Goods and Services Tax Act 1985.
+
+<details><summary>Amendment history</summary>
+
+- Section 39B: inserted, on 1 October 2007, by [section 218](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370291) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+</details>
 
 <a id="DLM351184"></a>
 
@@ -5230,7 +5296,54 @@ Every authorised savings institution shall, not later than 15 May in each year,�
 
 #### 57B Portfolio tax rate entities and portfolio investor proxies to make returns, file annual reconciliation statement
 
-*\[Not-in-force\]*
+(1) A person who is a portfolio tax rate entity or portfolio investor proxy in a tax year and who has not made an election under [section HL 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [HL 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 for the tax year must perform the responsibilities referred to in subsection (4)—
+
+- (a) for a portfolio calculation period in the tax year; and
+- (b) by the end of the month beginning from the end of the month in which the portfolio calculation period ends.
+
+(2) A person who is a portfolio tax rate entity or portfolio investor proxy in a tax year and who has made an election under [section HL 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 for the tax year must perform the responsibilities of a provisional taxpayer under the provisional tax rules.
+
+(3) A person who is a portfolio tax rate entity or portfolio investor proxy in a tax year and who has made an election under [section HL 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 for the tax year must perform the responsibilities referred to in subsection (4),—
+
+- (a) for an investor with a portfolio investor exit period in the tax year,—
+  - (i) for the portfolio investor exit period; and
+  - (ii) by the end of the month beginning from the end of the month in which the portfolio investor exit period ends; and
+- (b) for the investors who hold portfolio investor interests at the end of the tax year,—
+  - (i) for the tax year; and
+  - (ii) by the end of the month beginning from the end of the tax year.
+
+(4) The responsibilities of a person for each period are to—
+
+- (a) file a return in the prescribed form showing—
+  - (i) the amount of the portfolio entity tax liability of the person for the period; and
+  - (ii) *\[Repealed\]*
+  - (iii) further information that the Commissioner considers relevant; and
+- (b) pay an amount of income tax equal to the portfolio entity tax liability of the person for the period.
+
+(5) A person who is a portfolio tax rate entity or portfolio investor proxy in a tax year must file for the tax year a return in the prescribed form showing—
+
+- (a) the income tax paid by the person for the tax year; and
+- (b) further information that the Commissioner considers relevant.
+
+(6) A person required by subsection (5) to file a return must file the return—
+
+- (a) by 30 June of the calendar year in which the tax year ends, if—
+  - (i) the person has a corresponding income year that does not end after the end of the tax year; and
+  - (ii) the person is a portfolio tax rate entity or portfolio investor proxy at the end of that corresponding income year; or
+- (b) by the end of the second month following the month in which the corresponding income year for the portfolio tax rate entity ends, if—
+  - (i) the portfolio tax rate entity has a corresponding income year that ends after the end of the tax year; and
+  - (ii) the person is a portfolio tax rate entity or portfolio investor proxy at the end of that corresponding income year; or
+- (c) by the end of the second month following the month in which the entity ceases to be a portfolio tax rate entity or portfolio investor proxy, if the person ceases to be a portfolio tax rate entity or portfolio investor proxy in the corresponding year.
+
+<details><summary>Amendment history</summary>
+
+- Section 57B: inserted, on 1 October 2007, by [section 188](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401608) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 57B(4)(a)(ii): repealed, on 1 October 2007, by [section 55(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408507) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 57B(6)(a): substituted, on 1 October 2007, by [section 55(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408507) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 57B(6)(b): substituted, on 1 October 2007, by [section 55(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408507) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 57B(6)(c): added, on 1 October 2007, by [section 55(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408507) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+
+</details>
 
 <a id="DLM351594"></a>
 
@@ -10704,10 +10817,10 @@ An assessment made by the Commissioner is not invalidated—
 - (a) The person defaults in furnishing the annual return of income required to be furnished for the immediately preceding tax year; or
 - (b) The Commissioner is not satisfied with a return made by the person for any of the 2 immediately preceding tax years; or
 - (c) The Commissioner has reason to believe that the person, although the person has not furnished a return, is a provisional taxpayer; or
-- (d) The Commissioner considers that any estimate of residual income tax furnished by a taxpayer pursuant to section [MB 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) was not fair and reasonable—
+- (d) The Commissioner considers that any estimate of residual income tax furnished by a taxpayer pursuant to [section MB 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 was not fair and reasonable—
   - (i) At the time the estimate was furnished; or
-  - (ii) On any instalment date.
-- (e) *\[Not-in-force\]*
+  - (ii) On any instalment date; or
+- (e) the person is required, under [sections MB 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [MB 17(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, to estimate their residual income tax for a tax year, and fails to provide an estimation or re-estimation to the Commissioner.
 
 (2) The Commissioner may at any time determine the amount that, in the opinion of the Commissioner, ought to be the provisional tax payable by a provisional taxpayer for a tax year (being an amount greater or lesser than the amount that would otherwise be payable) where—
 
@@ -10731,7 +10844,10 @@ An assessment made by the Commissioner is not invalidated—
 - Subsection (1)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (1)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax years” for the words “income years”.
 - Subsection (1)(d) was substituted by section [80(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412907) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
+- Section 119(1)(d): amended, on 1 October 2007, by [section 241(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370416) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)(d) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 119(1)(d)(ii): amended, on 1 October 2007, by [section 241(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370416) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 119(1)(e): added, on 1 October 2007, by [section 241(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370416) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
 - Subsection (2)(a) was repealed by section [80(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412907) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
 - Subsection (2)(b) was amended by section 459 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the expression “section BH 1” for the expression “section BB 11” with application as from the 1997-98 income year.
@@ -10854,15 +10970,17 @@ Nothing in this Part applies to—
     - (A) The day after the due date for payment of the tax; or
     - (B) Where the due date is a new due date or, in the case of GST, a later due date for payment of the tax, the day after the original due date for payment of the tax:
   - (ii) If the Commissioner refunds or applies tax which should be kept and taken into account in respect of satisfying a taxpayer's tax liability at a due date, the day after the day the Commissioner refunds or applies the tax; and
-  - (iii) *\[Not-in-force\]*
+  - (iii) for a provisional taxpayer to whom [section 120KE(7)](#DLM355315) applies, the day after whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date; and
 - (b) for overpaid tax, other than GST or fringe benefit tax for the final quarter of a tax year, means the later of the following days—
-  - (i) If a taxpayer pays too much tax by or after a due date—
+  - (i) if a taxpayer pays too much tax by or after a due date and subparagraph (iv) does not apply—
     - (A) The day after the later of the due date for payment of the tax and the date the payment is made; or
     - (B) Where the due date is a new due date, the day after the later of the original due date for payment of the tax and the date on which the payment is made; and
   - (ii) If a tax return is also to be provided in respect of the tax, the day after the tax return is provided; and
   - (iii) For a taxpayer to whom section [80D](#DLM352149) applies, the date on which the initial income statement is issued; and
-  - (iv) *\[Not-in-force\]*
-  - (v) *\[Not-in-force\]*
+  - (iv) for a provisional taxpayer other than one to whom [section 120KE(1) or (3)](#DLM355315) applies, the first day of the income year; and
+  - (v) for a provisional taxpayer to whom [section 120KE(6)](#DLM355315) applies, the later of
+    - (A) the day after the date set out in section [MB 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or MB 17(3), as applicable:
+    - (B) the day after their last ratio instalment date; and
 - (c) For a GST refund, means the latest of the following days:
   - (i) The day after the earlier of—
     - (A) The 15th working day after the taxpayer provides a tax return for the return period to which the GST refund relates; and
@@ -10874,23 +10992,6 @@ Nothing in this Part applies to—
 - (f) for unpaid tax, being terminal tax for the tax year in which a taxpayer dies, the due date for the deceased person's terminal tax, if—
   - (i) each instalment of provisional tax payable by the deceased person for that tax year is paid by the due date under section [MB 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) for the instalment; and
   - (ii) the terminal tax payable by the deceased person for that tax year is paid by the due date under section [MC 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) for the terminal tax
-
-<details><summary>Amendment history</summary>
-
-- Date interest starts: the portion of paragraph (b) before subparagraph (i) was substituted by section [37(1)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68334) Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34) with application as from 1 April 2000.
-- Date interest starts: paragraph (b) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Date interest starts: paragraph (b)(iii) of this definition was inserted, as from 7 October 1998, by section [31(a)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431980) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Date interest starts: paragraph (c)(iii) of this definition was amended by section [37(2)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68334) Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34) by substituting the expression “made; and” for the expression “made:” with application as from 1 April 2000 .
-- Date interest starts: paragraph (d) of this definition was inserted, by section [37(2)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68334) Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34) with application as from 1 April 2000.
-- Date interest starts: paragraph (d) of this definition was amended, as from 1 April 2003, by section [109(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186728) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words “filed; and” for the expression “filed.”.
-- Date interest starts: paragraph (d) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Date interest starts: paragraph (e) of this definition was inserted, as from 1 April 2003, by section [109(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186728) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Date interest starts: paragraph (e) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart MBA of the Income Tax Act 2004” for the words “Part MBB of the Income Tax Act 1994”.
-- Date interest starts: paragraph (e) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section MBA 5(3)” for the words “section MBB 5(3)”.
-- Date interest starts: paragraph (f) of this definition was inserted, as from 21 June 2005, by section [145(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356080) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Date interest starts: paragraph (f) of this definition was substituted, as from 21 June 2005, by section [195](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401618) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-
-</details>
 
 **Interest paid to a taxpayer** means interest credited to, or dealt with in the interests of or on behalf of, the taxpayer; and **interest paid** and **paid** have corresponding meanings
 
@@ -10941,6 +11042,22 @@ Nothing in this Part applies to—
 <details><summary>Amendment history</summary>
 
 - Part 7 (comprising sections 120 to 124) was substituted by a new Part 7 (comprising sections 120A to 120U) by section [36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* section [36(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of that Act as to the continued application of the original Part [7](#DLM354985). *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 120C(1) **Date interest starts** paragraph (a)(iii): added, on 1 October 2007, by [section 242(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Date interest starts: the portion of paragraph (b) before subparagraph (i) was substituted by section [37(1)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68334) Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34) with application as from 1 April 2000.
+- Date interest starts: paragraph (b) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
+- Section 120C(1) **Date interest starts** paragraph (b)(i): amended, on 1 October 2007, by [section 242(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Date interest starts: paragraph (b)(iii) of this definition was inserted, as from 7 October 1998, by section [31(a)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431980) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 120C(1) **Date interest starts** paragraph (b)(iv): added, on 1 October 2007, by [section 242(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120C(1) **Date interest starts** paragraph (b)(v): added, on 1 October 2007, by [section 242(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370417) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Date interest starts: paragraph (c)(iii) of this definition was amended by section [37(2)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68334) Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34) by substituting the expression “made; and” for the expression “made:” with application as from 1 April 2000 .
+- Date interest starts: paragraph (d) of this definition was inserted, by section [37(2)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68334) Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34) with application as from 1 April 2000.
+- Date interest starts: paragraph (d) of this definition was amended, as from 1 April 2003, by section [109(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186728) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words “filed; and” for the expression “filed.”.
+- Date interest starts: paragraph (d) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
+- Date interest starts: paragraph (e) of this definition was inserted, as from 1 April 2003, by section [109(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186728) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Date interest starts: paragraph (e) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart MBA of the Income Tax Act 2004” for the words “Part MBB of the Income Tax Act 1994”.
+- Date interest starts: paragraph (e) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section MBA 5(3)” for the words “section MBB 5(3)”.
+- Date interest starts: paragraph (f) of this definition was inserted, as from 21 June 2005, by section [145(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356080) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Date interest starts: paragraph (f) of this definition was substituted, as from 21 June 2005, by section [195](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401618) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (3) was inserted, by section [220](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116809) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application from the 1997-98 income year to the 2001-02 income year (both income years inclusive).
 - Subsection (3) was amended by section [109(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186728) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the expression “paragraph (a)(i)” for the expression “paragraph (a)” with application from the 1997-98 income year to the 2001-02 income year (both income years inclusive).
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
@@ -11115,138 +11232,145 @@ The Governor-General may from time to time, by Order in Council,—
 
 #### 120K Instalments of and due dates for provisional tax
 
-(1) Except where this section requires otherwise, in a tax year, other than a transitional year, a provisional taxpayer's residual income tax is due and payable in equal instalments on each of the 3 instalment dates of the tax year.
-
-(2) Subsection [(1)](#DLM355166) does not apply to new provisional taxpayers.
-
-(3) Other than in a transitional year, a new provisional taxpayer's residual income tax for a tax year is to be treated for the purpose of this Part as being due and payable—
-
-- (a) In equal instalments on each of the 3 instalment dates in the tax year, where the taxpayer is required by section [MB 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to pay provisional tax in 3 instalments; and
-- (b) In 2 equal instalments on, respectively, the second instalment date and the third instalment date in the tax year, where the taxpayer is required by section [MB 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to pay provisional tax in 2 instalments; and
-- (c) In one instalment on the third instalment date in the tax year, where the taxpayer is required by section [MB 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to pay provisional tax in one instalment.
-
-(4) A provisional taxpayer's residual income tax for a tax year is due and payable in one instalment on the taxpayer's terminal tax date if—
-
-- (a) the provisional taxpayer is a natural person, other than in the person's capacity as a trustee; and
-- (b) the provisional taxpayer's residual income tax is less than $35,000 in the tax year; and
-- (c) the provisional taxpayer has not provided an estimate of the person's residual income tax under section [MB 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
-- (d) the provisional taxpayer has not, at any time during the tax year, held a valid certificate of exemption issued under section [NF 9(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
-
-(4A) Other than a natural person to whom subsection [(4)](#DLM355166) applies, a provisional taxpayer's residual income tax for a transitional year is due and payable as follows:
-
-- (a) on the instalment date or dates occurring after the new provisional taxpayer's first business day in accordance with section [MB 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
-- (b) subject to paragraph [(c)](#DLM355166), the amount payable on the instalment dates determined in paragraph [(a)](#DLM355166) is calculated according to the formula:
-
-  ![Image](166-tax-administration-act-1994/act_nzl_pub.1994_166_bdy_pt.vii_sg.613_s.120k_ss.4a_p.b_eqn.615_gph.971_v2.jpg) 4 X RIT/m
-
-  where—
-
-  - (RIT) is the residual income tax for the transitional year; and
-  - (m) is the number of months in the transitional year:
-- (c) the amount payable on a final instalment date is determined in accordance with section [MB 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), being the residual income tax for the tax year less any amount of residual income tax treated as due on an instalment date determined under paragraph [(b)](#DLM355166).
-
-(4AB) A new provisional taxpayer's residual income tax for a transitional year is due and payable as follows:
-
-- (a) on the instalment date or dates occurring after the new provisional taxpayer's first business day in accordance with section [MB 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), other than a date that is not more than 30 days after the new provisional taxpayer's first business day:
-- (b) subject to paragraph [(c)](#DLM355166), the amount payable on the instalment dates determined in paragraph [(a)](#DLM355166) is calculated according to the formula:
-
-  ![Image](166-tax-administration-act-1994/act_nzl_pub.1994_166_bdy_pt.vii_sg.613_s.120k_ss.4ab_p.b_eqn.617_gph.972_v1.jpg) 4 X RIT/m
-
-  where—
-
-  - (RIT) is the residual income tax for the transitional year; and
-  - (m) is the number of months in the transitional year:
-- (c) the amount payable on a final instalment date is determined in accordance with section [MB 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), being the residual income tax for the tax year less any amount of residual income tax treated as due on an instalment date determined under paragraph [(b)](#DLM355166).
-
-(4B) A provisional taxpayer to whom subsection [(4)](#DLM355166) applies—
-
-- (a) Is not liable for use of money interest under section [120D](#DLM355139) for unpaid tax from the due date for payment of provisional tax under either section [MB 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [MB 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) until the terminal tax date (both dates inclusive); and
-- (b) Is not entitled to use of money interest under section [120D](#DLM355139) for overpaid tax from the due date for payment of provisional tax under either section [MB 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [MB 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) until the terminal tax date (both dates inclusive).
-
-(4BA) Subsection [(4B)](#DLM355166) applies to the 1997-98 and subsequent tax years, except if a taxpayer has notified the Commissioner in writing or filed a return of income before 23 August 1999 on the basis that section [120K(4B)](#DLM355166), as it was before the date on which the [Taxation (Remedial Matters) Act 1999](../1999/98-taxation-remedial-matters-act-1999.md#DLM38655) received the Royal assent, applied to the taxpayer.
-
-(4C) Notwithstanding section [59(3)](#DLM351597), subsection [(4B)](#DLM355166) is deemed to apply to the 1997-98 tax year.
-
-(5) In this section—
-
-**Person incorrectly assumed to be a provisional taxpayer**
-
-**Residual income tax** means a person's residual income tax for a tax year, within the meaning of section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md),—
-
-- (a) As increased by an amount calculated in relation to the person and the tax year under section [KD 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) As reduced by an amount calculated in relation to the person and the tax year under section [KD 4(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
-
 <details><summary>Amendment history</summary>
 
-- Part 7 (comprising section 120 to 124) was substituted by a new Part 7 (comprising sections 120A to 120U) by section [36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* section [36(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of that Act as to the continued application of the original Part [7](#DLM354985). *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Subsection (1) was substituted by section 463(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Subsection (1) was amended by section [70(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70829) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), by substituting the words “a provisional taxpayer's residual income tax” for the words “the income liability of a provisional taxpayer”, with application as from the 1997-98 income year.
-- Subsection (1) was substituted by section [83(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412910) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
-- Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (3) was amended by section 463(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words “The income tax liability of a new provisional taxpayer whose residual income tax for the income year is greater than $30,000 is to be treated for the purposes of this Part as due and payable—” for the words before paragraph (a), with application as from the 1997-98 income year.
-- Subsection (3) was amended by section [83(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412910) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by inserting the words “, other than in a transitional year,” with application to the 1998-99 and subsequent income years.
-- Subsection (3) was amended, by section [70(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70829) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), by substituting the portion before paragraph (a) with application as from the 2000-2001 income year.
-- Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Subsection (3)(a) to (c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (3)(a) to (c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (4) was amended by section 463(3) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words “The income tax liability of—” for the words before paragraph (a), with application as from the 1997-98 income year.
-- Subsection (4) was substituted by section [70(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70829) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from the 1997-98 income year.
-- Subsection (4) was substituted by section [83(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412910) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
-- Subsection (4) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Subsection (4)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (4)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (4)(d) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (4)(d) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (4A) was inserted by section [83(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412910) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
-- Subsection (4A)(a) and (c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Subsection (4A)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (4AB) was inserted by section [70(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70829) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from the 1998-99 income year.
-- Subsection (4AB)(a) and (c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
-- Subsection (4AB)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (4B) was inserted by section [83(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412910) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years
-- Subsection (4B) was substituted, as from 8 September 1999, by section [70(2)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39088) Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Subsection (4B)(a) and (b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by inserting the words “of the Income Tax Act 2004” after the expression “section MB 5A”.
-- Subsection (4BA) was inserted, as from 8 September 1999, by section [70(2)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39088) Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Subsection (4BA) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax years” for the words “income years”.
-- Subsection (4C) was inserted by section [83(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412910) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years
-- Subsection (4C) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (5) person incorrectly assumed to be a provisional taxpayer: this definition was repealed by section [83(4)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412910) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
-- Subsection (5) residual income tax: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Subsection (5) residual income tax: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” wherever they appear.
-- Subsection (5) residual income tax: paragraphs (a) and (b) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” in both places they appear.
+- Section 120K: repealed, on 1 October 2007, by [section 243(1)](#DLM355166)of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM355312"></a>
 
 #### 120KB Provisional tax instalments and due dates generally
 
-*\[Not-in-force\]*
+(1) This section applies—
+
+- (a) in a tax year other than a transitional year:
+- (b) to a provisional taxpayer who is not a new provisional taxpayer.
+
+(2) A provisional taxpayer's residual income tax is due and payable as set out in [section MB 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
+
+(3) If a provisional taxpayer uses a GST ratio to determine the amount of provisional tax payable, and an adjustment to a base amount referred to in [section MB 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 will, or is likely to, change the amount payable, the taxpayer may ask the Commissioner to make the adjustment and reassess their liability.
+
+(4) For the purposes of this section and [sections 120KC to 120KE](#DLM355313), residual income tax means a person's residual income tax for a tax year as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004—
+
+- (a) as increased by an amount calculated in relation to the person and the income year under [section KD 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004; or
+- (b) as reduced by an amount calculated in relation to the person and the income year under [section KD 4(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 120KB: inserted, on 1 October 2007, by [section 243(1)](#DLM355166)of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+</details>
 
 <a id="DLM355313"></a>
 
 #### 120KC Residual income tax of new provisional taxpayer
 
-*\[Not-in-force\]*
+(1) In a tax year other than a transitional year, and for the purposes of this Part, a new provisional taxpayer's residual income tax is treated as due and payable—
+
+- (a) in 3 equal instalments on the interest instalment dates B, D, and F for the taxpayer's corresponding income year, if [section MB 8(8)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 applies:
+- (b) in 2 equal instalments on the interest instalment dates C and F for the taxpayer's corresponding income year if [section MB 8(8)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies:
+- (c) in 1 instalment on the interest instalment date F for the taxpayer's corresponding income year, if [section MB 8(8)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies.
+
+(2) In this section, a reference to an instalment classified by the letters A to F is a reference to an instalment date in the table in schedule 13, [part A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
+
+**Example**
+
+![Example section 120KC](166-tax-administration-act-1994/taxs120kcexample.jpg) Example: Section 120KC Mr Yellow, who has a March balance date, decides to change to a May balance date. The transitional year is 14 months long. He starts business on 31 July, estimating provisional tax at $15,000 for the income year. At the end of the year, Mr Yellow's residual income tax is $20,000. He is not subject to GST.<br>2007 2008 Transitional year<br>Apr May Jun Jul Aug Sept Oct Nov Dec Jan Feb Mar Apr May Jun starts business (no instalment) first instalment second instalment (final instalment)<br>Instalments in transitional year: 28th day of 5th, 9th, and 13th months after balance date, and final instalment on 28th day of month following fmal month in transitional year (s MB 20(2) and schedule 13, part B Income Tax Act 2004). But first business day falls within 30 days of the date that would be the first instalment, 28 August (s MB 20(4)(a) of that Act), so no instalment is due. The April instalment only is due on 7 May. Amounts payable on the instalment dates are calculated under s MB 22 of that Act. First instalment due 15 January: $15,000 x 4/14 = $4,285 Second instalment due 7 May: $15,000 x 8/14 - $4,285 = $4,286 Final instalment due 28 June: $15,000 - $8,571 = $6,429. Three interest start dates apply: 16 January, 29 April, and 29 June (s 20KD(2)). First instalment 15 January on RIT: $20,000 x 4/14 = $5,714 interest payable from 16 January on: ($5,714 - $4,285) = $1,429 Second instalment 7 May on RIT: $20,000 x 4/14 = $5,714 interest payable from 8 May on: ($5,714 - $4,286) = $1,428 Final instalment 28 June on RIT: $20,000 - ($5,714 + $5,714) = $8,572 interest payable from 29 June on RIT: ($8,572 - $6,429) = $2,143.
+
+<details><summary>Amendment history</summary>
+
+- Section 120KC: inserted, on 1 October 2007, by [section 243(1)](#DLM355166)of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120KC example: substituted, on 1 October 2007, by [section 196(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM355314"></a>
 
 #### 120KD Provisional tax instalments in transitional years
 
-*\[Not-in-force\]*
+(1) For a transitional year to which schedule 13, [part B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 applies, the residual income tax of a provisional taxpayer, other than a person to whom [section 120KE(1)](#DLM355315) applies, is due and payable as determined under [sections MB 20 to MB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
+
+(2) A provisional taxpayer in a transitional year is liable for use of money interest for unpaid tax in relation to the instalments of provisional tax payable in the months set out in schedule 13, [part B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004. The date interest starts is the day after the 28th day of the month on which an instalment is payable.
+
+(3) For the purposes of calculating the amount of interest due in relation to an instalment of provisional tax other than a final instalment, the amount of residual income tax payable on the instalment date is calculated using the formula—
+
+![Residual income tax formula](166-tax-administration-act-1994/taxs120kd%283%29.jpg) residual income tax x instalment period<br>months in transitional year.
+
+(4) In the formula, the **instalment period** is either
+
+- (a) 4, for provisional taxpayers who pay on the equivalent of instalment dates B, D, and F; or
+- (b) 6, for provisional taxpayers who pay on the equivalent of instalment dates C and F.
+
+(5) For the purposes of calculating the amount of interest due in relation to a final instalment of provisional tax, the amount of residual income tax payable is the residual income tax for the tax year minus any amount treated as due on an instalment date referred to in subsection (3).
+
+(6) In this section, a provisional taxpayer includes a new provisional taxpayer.
+
+**Example**
+
+![Example section 120KD](166-tax-administration-act-1994/taxs120kdexample.jpg) Example: Section 120KD<br>Dr Beige starts the income year (March balance date) using a GST ratio to determine the amount of provisional tax payable. He makes payments in June and August. On 10 September 2007, Dr Beige decides to change his determination method. He must then estimate his residual income tax for the income year (s MB 17(5) Income Tax Act 2004), and pay 2 instalments under the estimation method on instalment dates D and F (s MB 6(5) of that Act). Dr Beige provides a return for the income year that shows residual income tax of $30,000. Four interest start dates apply: for credit interest, the interest start date is 11 September 2007 (s 120KE(6)): for debit interest, the interest start dates are: 11 September for unpaid instalments under the GST ratio method (s 120KE(7)) 16 January 2008 for unpaid instalments under estimation method (s 120C(1)(a)(i)(A)) 8 May 2008 for unpaid instalments under estimation method (s 120C(1)(a)(i)(A)). 2007 2008-01-22 Apr May Jun Jul Aug Sept Oct Nov Dec Jan Feb Mar Apr May Ratio payments $2,000 $2,500 Changes determination method on 10 September Estimates provisional tax for year of $10,500 Estimate instalments $3,000 Files return for year and RIT is $30,000 Balance is $25,500 ($30,000 - $4,500) Estimation instalments: interest calculated on unpaid tax of: on 16 Jan 2008 on $9,750 ($12,750 - $3,000) (s 120C(2)(b)) on 8 May 2008 on $9,750 ($12,750 - $3,000) (s 120C(2)(b)).
+
+<details><summary>Amendment history</summary>
+
+- Section 120KD: inserted, on 1 October 2007, by [section 243(1)](#DLM355166)of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120KD example: substituted, on 1 October 2007, by [section 197(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM355315"></a>
 
 #### 120KE Provisional tax and rules on use of money interest
 
-*\[Not-in-force\]*
+(1) A provisional taxpayer's residual income tax for a tax year is due and payable in 1 instalment on their terminal tax date if—
+
+- (a) they are a natural person, other than in their capacity as trustee; and
+- (b) their residual income tax is less than $35,000 for the tax year; and
+- (c) they have not estimated their residual income tax under [section MB 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 for the tax year; and
+- (d) they have not used a GST ratio under [section MB 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 in the tax year to determine the amount of provisional tax payable for the tax year; and
+- (e) they have not at any time in the tax year held a valid certificate of exemption under [section NF 9(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
+
+(2) When subsection (1) applies, in relation to the payment of provisional tax under [section MB 8(2) or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [MB 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the provisional taxpayer—
+
+- (a) is not liable for use of money interest under [section 120D](#DLM355139) for unpaid tax until their terminal tax date:
+- (b) is not entitled to use of money interest under [section 120D](#DLM355139) for overpaid tax until their terminal tax date.
+
+(3) A provisional taxpayer's residual income tax for a tax year is due and payable in 1 instalment on their terminal tax date if—
+
+- (a) they use a GST ratio to determine the amount of provisional tax payable for the tax year; and
+- (b) they use the GST ratio as the determination method for the whole of the corresponding income year.
+
+(4) When subsection (3) applies, in relation to the amount of provisional tax paid or payable for the period in the corresponding income year in which the GST ratio is used, the provisional taxpayer—
+
+- (a) is not liable for use of money interest under [section 120D](#DLM355139) for unpaid tax until their terminal tax date:
+- (b) is not entitled to use of money interest under [section 120D](#DLM355139) for overpaid tax until their terminal tax date.
+
+(5) Subsections (6) and (7) apply if, under [section MB 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, a provisional taxpayer changes the way they determine the amount of provisional tax.
+
+(6) For credit interest, the taxpayer is entitled to use of money interest from the later of—
+
+- (a) the day after the date set out in [section MB 17(2) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), as applicable:
+- (b) the day after their last ratio instalment date.
+
+(7) For debit interest, the taxpayer is liable for use of money interest—
+
+- (a) for the period of the tax year in which they use the GST ratio, from the later of the dates set out in subsection (6):
+- (b) for the period of the tax year in which they estimate their provisional tax, from whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date.
+
+(8) In this section, a reference to an instalment classified by the letters A to F is a reference to a date in the table in schedule 13, [part A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
+
+<details><summary>Amendment history</summary>
+
+- Section 120KE: inserted, on 1 October 2007, by [section 243(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370418) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+</details>
 
 <a id="DLM355316"></a>
 
 #### 120L Meaning of unpaid tax and overpaid tax for provisional tax purposes
 
-(1) For the purposes of determining amounts of unpaid tax and overpaid tax in respect of instalment dates for a tax year, a taxpayer's residual income tax is to be calculated in accordance with the definition of that term in section [120K](#DLM355166).
+(1) For the purposes of determining amounts of unpaid tax and overpaid tax in respect of instalment dates for a tax year, a taxpayer's residual income tax is to be calculated in accordance with the definition of that term in [section 120KB(4)](#DLM355312).
 
 (2) If a taxpayer makes a payment and does not specify how the payment is to be applied, the Commissioner must apply the payment towards the provisional tax that is due on an instalment date to which the Commissioner considers the payment relates
 
@@ -11255,6 +11379,7 @@ The Governor-General may from time to time, by Order in Council,—
 <details><summary>Amendment history</summary>
 
 - Part 7 (comprising section 120 to 124) was substituted by a new Part 7 (comprising sections 120A to 120U) by section [36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* section [36(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of that Act as to the continued application of the original Part [7](#DLM354985). *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 120L(1): amended, on 1 October 2007, by [section 244(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370430) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
 - Subsections (2) and (3) were inserted by section [103(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28999) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from the 1998-99 income year.
 
@@ -11267,14 +11392,17 @@ The Governor-General may from time to time, by Order in Council,—
 No amount of tax paid by a company is to be treated as overpaid tax to the extent that—
 
 - (a) The tax is provisional tax paid by the company for a tax year in excess of the company's residual income tax for the tax year, and is retained by the Commissioner under section [MD 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) at any time after the company would, but for that section, be entitled to a refund of the tax; or
-- (b) The tax would not be in excess of the company's residual income tax for a tax year, but for the payment of an instalment of provisional tax being satisfied by an amount of further income tax in accordance with section [MB 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (b) The tax would not be in excess of the company's residual income tax for a tax year, but for the payment of an instalment of provisional tax being satisfied by an amount of further income tax in accordance with [section MB 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
 <details><summary>Amendment history</summary>
 
 - Part 7 (comprising section 120 to 124) was substituted by a new Part 7 (comprising sections 120A to 120U) by section [36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* section [36(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of that Act as to the continued application of the original Part [7](#DLM354985). *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Paragraph (a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Paragraphs (a) and (b) were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
-- Paragraphs (a) and (b) were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Paragraph (a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
+- Paragraph (a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 120M(b): amended, on 1 October 2007, by [section 245(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370431) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Paragraph (b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
+- Paragraph (b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
 
@@ -11439,11 +11567,12 @@ If a taxpayer sets off a foreign investor tax credit against its income tax liab
 
 #### 120Q Due date for underestimation penalty tax
 
-For the purposes of this Part, the due date for the payment by a taxpayer of underestimation penalty tax is deemed to be the taxpayer's third instalment date.
+For the purposes of this Part, the due date for the payment by a taxpayer of underestimation penalty tax is deemed to be the date of instalment F set out in schedule 13, [part A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, for the taxpayer's corresponding income year.
 
 <details><summary>Amendment history</summary>
 
 - Part 7 (comprising section 120 to 124) was substituted by a new Part 7 (comprising sections 120A to 120U) by section [36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* section [36(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of that Act as to the continued application of the original Part [7](#DLM354985). *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 120Q: amended, on 1 October 2007, by [section 246(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370432) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
 
@@ -12631,7 +12760,7 @@ The purposes of this Part are—
   - (i) an annual tax return:
   - (ii) an annual imputation return required to be furnished under section [69(1)](#DLM351858) and [(1B)(a)](#DLM351858):
   - (iii) a reconciliation statement:
-  - (iiib) *\[Not-in-force\]*
+  - (iiib) a return required to be furnished under [section 57B](#DLM351593):
   - (iv) an employer monthly schedule; and
 - (b) The Commissioner notifies the taxpayer that the penalty is payable.
 
@@ -12658,6 +12787,7 @@ The purposes of this Part are—
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (2)(a) was substituted, by section [32(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431981) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for the 1999-2000 and subsequent income years.
 - Subsection (2)(a) was substituted, as from 1 April 2003, by section [128(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 139A(2)(a)(iiib): inserted, on 1 October 2007, by [section 198](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401623) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (4) was substituted, by section [32(3)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431981) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for the 1999-2000 and subsequent income years.
 - Subsection (4) was amended by section [128(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “an annual imputation return or” for the word “a”.
 - Subsection (5) was inserted, as from 23 September 1997, by section [89](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412921) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -12675,10 +12805,10 @@ The purposes of this Part are—
 (1) This section applies to—
 
 - (a) an employer who must comply, in a prescribed electronic format, with section [NC 15(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [NC 15(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
-- (ab) *\[Not-in-force\]*
+- (ab) a portfolio investment entity; and
 - (b) a PAYE intermediary.
 
-(2) An employer or a PAYE intermediary is liable to a non-electronic filing penalty if the employer or the PAYE intermediary furnishes the employer monthly schedule in a format that is not prescribed.
+(2) A person who is an employer, a portfolio investment entity, a portfolio investor proxy, or a PAYE intermediary is liable to a non-electronic filing penalty if the person furnishes a return required to be in electronic format in a format that is not prescribed.
 
 (3) Subsection [(2)](#DLM356131) does not apply if the employer is authorised under section [36B(1)](#DLM351137) to furnish the employer monthly schedule in a format that is not prescribed.
 
@@ -12689,6 +12819,8 @@ The purposes of this Part are—
 - Section 139AA was inserted, by section [33(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431983) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to employer monthly schedules required to be furnished as from 1 April 1999.
 - Subsection (1) was substituted by section [120(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186760) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 139AA(1)(ab): inserted, on 1 October 2007, by [section 199(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 139AA(2): substituted, on 1 October 2007, by [section 199(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (2) was substituted by section [74(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39093) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application to employer monthly schedules that must be furnished as from 8 September 1999.
 - Subsection (2) was substituted by section [120(2)(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186760) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “or a PAYE intermediary” after the words “An employer” with application for pay periods beginning as from 1 April 2004.
 - Subsection (2) was substituted by section [120(2)(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186760) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words “or the PAYE intermediary” after the words “if the employer” with application for pay periods beginning as from 1 April 2004.
@@ -12781,11 +12913,17 @@ The purposes of this Part are—
 
 #### 139C Late payment penalty and provisional tax
 
-(1) A late payment penalty will only arise on provisional tax that is unpaid at the expiry of an instalment date, or a Commissioner-set instalment date, to the extent that the provisional tax payable exceeds the provisional tax paid.
+(1) A late payment penalty will only arise on provisional tax that is unpaid at the expiry of an instalment date, or a Commissioner-set instalment date, to the extent that the provisional tax payable exceeds the provisional tax paid. Subsection (1B) overrides this subsection.
 
-(1B) *\[Not-in-force\]*
+(1B) Subsection (1C) applies if—
 
-(1C) *\[Not-in-force\]*
+- (a) a person makes an election under [section MB 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 that an amount of a GST refund (**elected amount**) be used to pay an amount of provisional tax due on an instalment date; and
+- (b) the Commissioner reassesses the amount of the GST refund as being less than the elected amount.
+
+(1C) The person is not liable for a late payment penalty in relation to the amount of any shortfall in the person's payment of provisional tax that arises as a result of the reassessment referred to in subsection (1B) until—
+
+- (a) the date that is 30 days after the date on which the Commissioner gives notice of the reassessment, if the Commissioner does not set a date under paragraph (b); or
+- (b) a date set by the Commissioner that is later than the date referred to in paragraph (a).
 
 (2) In subsection [(1)](#DLM356158)—
 
@@ -12804,31 +12942,37 @@ The purposes of this Part are—
 
 **Provisional tax payable**—
 
-- (a) in respect of an instalment date and a taxpayer to whom section [MB 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies, means the lesser of:
-  - (i) the amount calculated as payable under section [MB 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act ; and
-  - (ii) the amount calculated as payable under [MB 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act if the taxpayer's residual income tax is substituted for the amount of provisional tax payable under section [MB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act:
-- (aa) in respect of an instalment date and a taxpayer to whom section [MB 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies, means the lesser of—
-  - (i) the amount calculated as payable under section [MB 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act; and
-  - (ii) the amount calculated as payable under section [MB 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act if the taxpayer's residual income tax is substituted for item p of the formulae in section [MB 5A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and section [MB 5A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act).
+- (a) in respect of an instalment date and a taxpayer to whom [section MB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies, means the lesser of:
+  - (i) the amount calculated as payable under [section MB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act ; and
+  - (ii) the amount calculated as payable under [section MB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act if the taxpayer's residual income tax is substituted for the amount of provisional tax payable under [section MB 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act:
+- (aa) in respect of an instalment date and a taxpayer to whom [sections MB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [MB 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 applies, means the lesser of—
+  - (i) the amount calculated as payable under [sections MB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [MB 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act; and
+  - (ii) the amount calculated as payable under [sections MB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [MB 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act if the taxpayer's residual income tax is substituted for item **residual income tax** in the formula in [section MB 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act.
 - (b) In respect of a Commissioner-set instalment date, means the provisional tax payable on the Commissioner-set instalment date in accordance with section [119(4)(a)](#DLM354968).
 
 <details><summary>Amendment history</summary>
 
+- Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section [43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 139C(1): amended, on 1 October 2007, by [section 247(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(1B): inserted, on 1 October 2007, by [section 247(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(1C): inserted, on 1 October 2007, by [section 247(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(2) **provisional tax payable** paragraph (a): amended, on 1 October 2007, by [section 247(3)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - provisional tax payable: paragraph (a) of this definition was substituted, by section [73(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70838) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from the 1998-99 income year.
 - provisional tax payable: paragraph (a) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 139C(2) **provisional tax payable** paragraph (a)(i): amended, on 1 October 2007, by [section 247(3)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - provisional tax payable: paragraph (a)(i) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by inserting the words “of that Act”.
+- Section 139C(2) **provisional tax payable** paragraph (a)(ii): amended, on 1 October 2007, by [section 247(3)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(2) **provisional tax payable** paragraph (a)(ii): amended, on 1 October 2007, by [section 247(3)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - provisional tax payable: paragraph (a)(ii) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by inserting the words “of that Act” after the words “section MB 5”.
 - provisional tax payable: paragraph (a)(ii) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “of that Act” for the words “, or sections MB 2AA or MB 2AB”.
+- Section 139C(2) **provisional tax payable** paragraph (aa): amended, on 1 October 2007, by [section 247(3)(d)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - provisional tax payable: paragraph (aa) of this definition was inserted, by section [73(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70838) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from the 1998-99 income year.
 - provisional tax payable: paragraph (aa) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 139C(2) **provisional tax payable** paragraph (aa)(i): amended, on 1 October 2007, by [section 247(3)(d)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - provisional tax payable: paragraph (aa)(i) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by inserting the words “of that Act”.
+- Section 139C(2) **provisional tax payable** paragraph (aa)(ii): amended, on 1 October 2007, by [section 247(3)(d)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(2) **provisional tax payable** paragraph (aa)(ii): amended, on 1 October 2007, by [section 247(3)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - provisional tax payable: paragraph (aa)(ii) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by inserting the words “of that Act” after the words “section MB 5A” and after the words “MB 5A(7)”.
-
-</details>
-
-<details><summary>Amendment history</summary>
-
-- Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section [43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
 </details>
 
@@ -12927,14 +13071,14 @@ For the purposes of determining a person's liability to pay a late payment penal
 - (a) The provisions listed in section [OB 6(3)(a) to (o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
 - (b) The dividend withholding payment rules; or
 - (c) subpart [MF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (d) Calculating a taxpayer's residual income tax liability for the purposes of section [120K](#DLM355166) of this Act.
+- (d) Calculating a taxpayer's residual income tax liability for the purposes of [sections 120KB to 120KE](#DLM355312) of this Act.
 
 (3) Nothing in the dividend withholding payment rules is to be construed so as to include dividend withholding payment penalty tax within the meaning of **income tax** or **tax** for the purposes of—
 
 - (a) The provisions listed in section [OB 6(3)(a) to (o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
 - (b) The imputation rules; or
 - (c) subpart [MF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (d) Section [120K](#DLM355166) of this Act.
+- (d) [sections 120KB to 120KE](#DLM355312) of this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -12943,8 +13087,10 @@ For the purposes of determining a person's liability to pay a late payment penal
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in both places they appear.
 - Subsection (2)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section OB 6(3)(a) to (o) of the Income Tax Act 2004” for the words “section OZ 1(3)(a) to (o) of the Income Tax Act 1994”.
 - Subsection (2)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart MF of the Income Tax Act 2004” for the words “Part MF of the Income Tax Act 1994”.
+- Section 140D(2)(d): amended, on 1 October 2007, by [section 248(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370435) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (3)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section OB 6(3)(a) to (o) of the Income Tax Act 2004” for the words “section OZ 1(3)(a) to (o) of the Income Tax Act 1994”.
 - Subsection (3)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart MF of the Income Tax Act 2004” for the words “Part MF of the Income Tax Act 1994”.
+- Section 140D(3)(d): amended, on 1 October 2007, by [section 248(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370435) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
 
@@ -12957,13 +13103,14 @@ For the purposes of determining a person's liability to pay a late payment penal
 (2) Despite subsection [(1)](#DLM356402), Maori authority distribution penalty tax is not included within the meaning of income tax or tax for the purpose of—
 
 - (a) subpart [HI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [MK](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) calculating a taxpayer's residual income tax liability for the purpose of section [120K](#DLM355166) of this Act.
+- (b) calculating a taxpayer's residual income tax liability for the purpose of [sections 120KB to 120KE](#DLM355312) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 140DB was inserted by section [122(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186763) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004-05 income year.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (2)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart HI or MK of the Income Tax Act 2004” for the words “Parts HI or MK of the Income Tax Act 1994”.
+- Section 140DB(2)(b): amended, on 1 October 2007, by [section 249(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370436) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
 
@@ -13092,7 +13239,7 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 
 (4) Subsection [(3)](#DLM356427) and section [141B(1B)](#DLM356435) do not exclude a taxpayer who makes a mistake in the calculation or recording of numbers in a return from being liable for a penalty for not taking reasonable care.
 
-(5) If the Commissioner assesses a shortfall penalty under this section in relation to a tax position of a taxpayer after deciding under section [141KB(1)](#DLM356633) that the taxpayer is not liable to pay a shortfall penalty that has been assessed under section [141B](#DLM356435) in relation to the tax position, the liability for the shortfall penalty under this section is treated as arising at the time of the decision under section [141KB(1)](#DLM356633).
+(5) If the Commissioner assesses a shortfall penalty under this section in relation to a tax position of a taxpayer after deciding under [section 141KB(1)](#DLM356633) that the taxpayer is not liable to pay a shortfall penalty that has been assessed under [section 141B](#DLM356435) in relation to the tax position, the liability for the shortfall penalty under this section is treated as arising at the time of the decision under [section 141KB(1)](#DLM356633).
 
 <details><summary>Amendment history</summary>
 
@@ -13101,7 +13248,7 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 - Subsection (3) was substituted by section [93(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412925) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section [66(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412675) of that Act as to the application of this amendment as from 1 April 1997.
 - Subsection (3) was amended by section [124(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186766) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words “takes an acceptable tax position” for the words “, in taking a taxpayer's tax position, has used an acceptable interpretation of the tax law” with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Subsection (4) was inserted by section [124(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186766) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
-- Subsection (5) was inserted, as from 1 October 2007, by section [250(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370437) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a tax position taken by a taxpayer after 1 April 2003.
+- Section 141A(5): added, on 1 October 2007, by [section 250(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370437) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
 
@@ -13278,7 +13425,16 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 
 #### 141EA Shortfall penalty and provisional tax
 
-*\[Not-in-force\]*
+Despite [sections 141A to 141E](#DLM356427), a provisional taxpayer who uses a GST ratio in a tax year to determine the amount of an instalment of provisional tax payable for the tax year is not liable to pay a shortfall penalty in the following circumstances:
+
+- (a) the taxpayer pays by the instalment date the amount, determined using the GST ratio, of the instalment but underpays their annual liability:
+- (b) the taxpayer pays by the instalment date the amount, determined using the GST ratio, of the instalment but the GST ratio is changed after the instalment date by a reassessment of their residual income tax.
+
+<details><summary>Amendment history</summary>
+
+- Section 141EA: inserted, on 1 October 2007, by [section 251(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370438) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+</details>
 
 <a id="DLM356477"></a>
 
@@ -15516,7 +15672,7 @@ provisional tax paid — refunds — provisional tax liability
 where—
 
 - (provisional tax paid) is the provisional tax paid for a tax year on or before date A, including:
-  - (a) voluntary payments made under section [MB 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+  - (a) voluntary payments made under [section MB 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
   - (b) tax transferred to the taxpayer:
 - (refunds) are the refunds of the provisional tax that are paid to the taxpayer on or before date A, including transfers by the taxpayer or offsets by the Commissioner against unpaid tax:
 - (provisional tax liability) is the provisional tax payable by date A.
@@ -15528,6 +15684,7 @@ where—
 - Part 10B (comprising sections 173K to 173U) was inserted by section [91(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149716) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section [91(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149716) of that Act as to its application.
 - Subsections (1)(b) and (2) were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 173P(2) formula item **provisional tax paid** paragraph (a): amended, on 1 October 2007, by [section 258(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370449) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 
 </details>
@@ -15541,7 +15698,7 @@ where—
 - (a) a taxpayer or their agent requests a transfer allowed by section [173L](#DLM357958), section [173M(2)(a) to 173M(2)(f)](#DLM357961), or section [173M(3)](#DLM357961); and
 - (b) on the date that the Commissioner actions the request, the taxpayer—
   - (i) has paid provisional tax for a tax year based on an estimate of their residual income tax and, as a result of a revised estimate for the year, the taxpayer has paid more provisional tax than the revised estimate for the year; or
-  - (ii) pays provisional tax for a tax year in accordance with section [MB 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [MB 2(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and, as a result of estimating their residual income tax for the year, the taxpayer has paid more provisional tax than the estimated residual income tax for the year; and
+  - (ii) pays provisional tax for a tax year in accordance with [section MB 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and, as a result of estimating their residual income tax for the year, the taxpayer has paid more provisional tax than the estimated residual income tax for the year; and
 - (c) the request is actioned before an assessment is made under Part [6](#DLM354188).
 
 (2) The excess provisional tax that may be transferred on a particular date (**date A**) is calculated according to the formula:
@@ -15553,10 +15710,10 @@ where—
 |  |  |
 | --- | --- |
 | provisional tax paid | is the provisional tax paid for a tax year on or before date A, including: |
-| (a) voluntary payments made under section [MB 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and |  |
+| (a) voluntary payments made under [section MB 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and |  |
 | (b) tax transferred to the taxpayer: |  |
 | refunds | are the refunds of the provisional tax that are paid to the taxpayer on or before date A, including transfers by the taxpayer or offsets by the Commissioner against unpaid tax: |
-| estimated RIT | is the taxpayer's estimated residual income tax or revised estimated residual income tax that would be due by date A for the purpose of calculating interest under Part [7](#DLM354985), calculated as if the estimated residual income tax or revised estimated residual income tax were residual income tax and section [120K(4)](#DLM355166) did not apply. |
+| estimated RIT | is the taxpayer's estimated residual income tax or revised estimated residual income tax that would be due by date A for the purpose of calculating interest under Part [7](#DLM354985), calculated as if the estimated residual income tax or revised estimated residual income tax were residual income tax and [section 120KE(1)](#DLM355315) did not apply. |
 
 (3) The Commissioner must not transfer an amount on date A if, as a result,—
 
@@ -15572,9 +15729,12 @@ where—
 
 - Part 10B (comprising sections 173K to 173U) was inserted by section [91(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149716) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section [91(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149716) of that Act as to its application.
 - Subsection (1)(b)(i) and (ii) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
+- Section 173Q(1)(b)(ii): amended, on 1 October 2007, by [section 259(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370450) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)(b)(ii) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 173Q(2) formula item **provisional tax paid** paragraph (a): amended, on 1 October 2007, by [section 259(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370450) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 173Q(2) formula item **estimated RIT**: amended, on 1 October 2007, by [section 259(1)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370450) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4)(a) and (b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 
 </details>
@@ -15595,10 +15755,10 @@ provisional tax paid — refunds — residual income tax
 where—
 
 - (provisional tax paid) is the provisional tax paid for the tax year on or before date A, including:
-  - (a) voluntary payments made under section [MB 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+  - (a) voluntary payments made under [section MB 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
   - (b) tax transferred to the taxpayer:
 - (refunds) are the refunds of the provisional tax that are paid to the taxpayer on or before date A, including transfers by the taxpayer or offsets by the Commissioner against unpaid tax:
-- (residual income tax) is the taxpayer's residual income tax that would be due by date A for the purpose of calculating interest under Part [7](#DLM354985), calculated as if section [120K(4)](#DLM355166) did not apply.
+- (residual income tax) is the taxpayer's residual income tax that would be due by date A for the purpose of calculating interest under Part [7](#DLM354985), calculated as if [section 120KE(1)](#DLM355315) did not apply.
 
 (3) The Commissioner must not transfer an amount on date A if, as a result, the taxpayer would be liable to pay interest on unpaid tax under Part [7](#DLM354985) or would have a late payment penalty imposed under Part [9](#DLM356110) in respect of their provisional tax payments for the tax year on a date (**date B**) that falls after date A, unless the taxpayer requests a transfer back to their account so as to prevent interest or a late payment penalty being imposed on date B in respect of their provisional tax payments.
 
@@ -15610,6 +15770,8 @@ where—
 - Subsection (1)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 173R(2) formula item **provisional tax paid** paragraph (a): amended, on 1 October 2007, by [section 260(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370451) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 173R(2) formula item **residual income tax**: amended, on 1 October 2007, by [section 260(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370451) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (4) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
 
@@ -17300,3 +17462,294 @@ Tax Administration Act 1994.
 - The item relating to the KiwiSaver Act 2006 was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
 
 </details>
+
+**Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006**
+
+3 April 2006
+
+see section 2
+
+#### 1 Title
+
+This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006.
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) Sections [267](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370462) and [279(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370479) are treated as coming into force on 1 April 1995.
+
+(3) Sections [274](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370474) and [278](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370478) are treated as coming into force on 1 April 2003.
+
+(4) Section [231](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370406) is treated as coming into force on 25 November 2003.
+
+(5) Sections [121](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369490) and [122](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369491) are treated as coming into force on 4 June 2004.
+
+(6) Section [281](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370700) is treated as coming into force on 1 July 2004.
+
+(7) Sections [230(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405), [234](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370409), and [270](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370465) are treated as coming into force on 21 December 2004.
+
+(8) Sections [11(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368832), [12](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368833), [40](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369104), [57](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369134), [65](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369146), [80](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369184), [93](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369412), [104](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369460), [105](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369461), [143(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937), [180(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103), [(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103), and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103), [187](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370114), [191(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(12)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(21)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(49)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(60)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [193](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370216), [199](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370229), [202](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370249), [206](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370254), [207](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370255), [208](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370257), [210(19)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [211(1) to (4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) and [(6) to (8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), [212](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370278), [223 to 229](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370298), [237](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370412), [240](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370415), [257](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370448), [284(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719), [287(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) and [(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368812), and [303](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370762) are treated as coming into force on 1 April 2005.
+
+(9) Section [73](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369177) is treated as coming into force on 19 May 2005.
+
+(10) Sections [144(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369938) and [(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369938), [146](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369941), and [191(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) are treated as coming into force on 21 July 2005.
+
+(11) Sections [13](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834), [15(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368845) and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368845), [21](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368859), [22](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368860), [23](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368861), [25](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368868), [50](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369125), [51](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369126), [53](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369128), [68](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369149), [75](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369179), [81](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369185), [83(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369185), [84](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369193), [85](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369194), [87](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369400), [88](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369401), [94](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369413), [95](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369414), [100](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369430), [106](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369462), [113](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369481), [116](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369484), [117(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369486) and [(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369486), [120](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369489), [123](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369492), [141](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369935), [150](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369945), [188](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370115), [191(10)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(15)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(17)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(18) to (20)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(43)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(46)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(47)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(53)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(57)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(69)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [198](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370228) are treated as coming into force on 1 October 2005.
+
+(12) Section [191(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) and [(72)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) is treated as coming into force on 21 December 2005.
+
+(13) Sections [8(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368817), [15(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368845), [16](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368848), [17](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368849), [28](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368878), [29 to 37](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368879), [45](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369115), [91](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369410), [92](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369411), [97](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369421), [98](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369424), [111](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369478), [125](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369494), [131 to 134](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369701), [166 to 178](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369973), [191(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(11)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(22)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(31)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(51)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(70)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [194(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370217) and [(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370217), [197(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370227), and [200](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370231) come into force on 1 April 2006.
+
+(14) Sections [7](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368816), [8(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368817), [14](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368841), [20](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368858), [39](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369100), [41](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369106), [44](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369114), [59](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369138), [66](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369147), [67](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369148), [83(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369192), [86](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369195), [110](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369476), [112](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369480), [124](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369493), [128 to 130](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369498), [142](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369936), [143(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937) and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937), [145](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369939), [147(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942) and [(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942), [148(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369943) and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369943), [152](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369949), [153](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369950), [155](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369952), [156](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369953), [179](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370102), [180(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) and [(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103), [181 to 184](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370107), [185(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370111), [186](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370112), [191(8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(27)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(28)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(38)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(40)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(42)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(52)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(55)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(58)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(59)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [197(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370227), [205](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370253), and [214](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370280) come into force on 1 July 2006.
+
+(15) Sections [5](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368812), [42](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369112), [43](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369113), [103](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369457), [108](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369474), [117(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369486), [119](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369488), [191(48)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(54)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(68)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [210(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), and [(11)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [211(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), [(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), [(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), [(8)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), and [(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277), [221](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370295), [222](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370297), [230(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405), [254](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370443), [255](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370444), and [256](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370445) come into force on 1 October 2006.
+
+(16) Sections [292](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370738), [293](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370740), and [297(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) come into force on 31 March 2007.
+
+(17) Section [180(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) comes into force on 1 April 2007.
+
+(18) Sections [77](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369181), [114](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369482), [115](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369483), [118](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369487), [137 to 140](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369708), [143(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937) and [(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369937), [147(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942) and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942), [148(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369943), [149](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369944), [160 to 163](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369957), [165](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369972), [190](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370117), [191(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(16)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(26)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(29)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(30)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(44)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(45)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(50)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(56)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [(61)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), and [(65) to (67)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118), [194(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370217), [204](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370252), [210(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(5) to (7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(10)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(12)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(14)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(17)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), and [(18)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [217](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290), [218](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370291), [241 to 251](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370416), [258 to 260](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370449), [283(4) to (9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704), [291](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731), [294 to 296](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741), and [300](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370749) come into force on 1 October 2007.
+
+(19) Sections [18](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368853), [19](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368857), [26](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368872), [47](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369120), [49](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369122), [127](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369496), [192](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370215), [215](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370283), [216](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370284), and [297(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) come into force on 1 April 2008.
+
+(20) Sections [61 to 64](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369142), [101](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369431), [301](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370750), and [302](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370753) come into force on 1 August 2006.
+
+## Part 2 Amendments to Tax Administration Act 1994
+
+#### 210 Interpretation
+
+(1) This section amends section [3](#DLM348353).
+
+(2) Subsections (3) to (18) amend [3(1)](#DLM348353).
+
+(3) *Amendment incorporated in the principal Act*
+
+(4) *Amendment incorporated in the principal Act*
+
+(5) *Amendment incorporated in the principal Act*
+
+(6) *Amendment incorporated in the principal Act*
+
+(7) *Amendment incorporated in the principal Act*
+
+(8) *Amendment incorporated in the principal Act*
+
+(9) *Amendment incorporated in the principal Act*
+
+(10) *Amendment incorporated in the principal Act*
+
+(11) *Amendment incorporated in the principal Act*
+
+(12) *Amendment incorporated in the principal Act*
+
+(13) *Amendments incorporated in the principal Act*
+
+(14) *Amendment incorporated in the principal Act*
+
+(15) *Amendment incorporated in the principal Act*
+
+(16) *Amendment incorporated in the principal Act*
+
+(17) *Amendment incorporated in the principal Act*
+
+(18) *Amendment incorporated in the principal Act*
+
+(19) *Amendments incorporated in the principal Act*
+
+(20) Subsection (19) applies for income years corresponding to the 2005–06 and subsequent tax years.
+
+(21) Subsection (13) applies for an initiating notice that is issued
+
+- (a) in relation to a GST return period commencing on or after 1 April 2005:
+- (b) on or after 1 April 2005, if the initiating notice is issued other than in relation to a GST return period.
+
+(22) Subsections (4), (5) to (7), (8), (10), (12), (14), (17), and (18) apply for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 217 Consequential adjustments on change in balance date
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 218 New section 39B inserted
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 241 Commissioner may determine amount of provisional tax
+
+(1) *Amendments incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 242 Definitions
+
+(1) *Amendments incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 243 Section 120K replaced
+
+(1) *Amendments incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 244 Meaning of unpaid tax and overpaid tax for provisional tax purposes
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 245 Where provisional tax paid by company does not count as overpaid tax
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 246 Due date for underestimation penalty tax
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 247 Late payment penalty and provisional tax
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) *Amendments incorporated in the principal Act*
+
+(3) *Amendments incorporated in the principal Act*
+
+(4) Subsections (1) to (3) apply for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 248 Application of other provisions of Act to imputation penalty tax and dividend withholding payment penalty tax
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 249 Application of other provisions of Act to Maori authority distribution penalty tax
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 250 Not taking reasonable care
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for a tax position taken by a taxpayer after 1 April 2003.
+
+#### 251 New section 141EA inserted
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 258 Transfer of excess provisional tax if provisional tax paid is more than taxpayer's provisional tax liability, determined before assessment
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 259 Transfer of excess provisional tax if taxpayer estimates or revises estimate of residual income tax, determined before assessment
+
+(1) *Amendments incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+#### 260 Transfer of excess tax if provisional tax is more than taxpayer's residual income tax, determined after assessment
+
+(1) *Amendments incorporated in the principal Act*
+
+(2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+**Taxation (Savings Investment and Miscellaneous Provisions) Act 2006**
+
+18 December 2006
+
+see section 2
+
+#### 1 Title
+
+This Act is the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006.
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) Section [209](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401645) is treated as coming into force on 30 November 1993.
+
+(3) Section [201](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401628) is treated as coming into force on 1 April 1995.
+
+(4) Section [207(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401636) is treated as coming into force on 26 July 1996.
+
+(5) Section [207(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401636) is treated as coming into force on 20 May 1999.
+
+(6) Section [206](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401635) is treated as coming into force on 1 April 2000.
+
+(7) Section [218(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657), [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), and [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980) is treated as coming into force on 1 October 2001.
+
+(8) Section [205](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401634) is treated as coming into force on 26 March 2003.
+
+(9) Sections [202](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401629), [204](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401632), and [207(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401636) are treated as coming into force on 1 April 2003.
+
+(10) Section [25(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), and [(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982) are treated as coming into force on 1 February 2004.
+
+(11) Sections [6](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [12](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398997), [13](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399400), [16](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399408), [17](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399411), [20(1)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399416), [27](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431), [31](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399452), [40](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399472), [58](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399807), [59(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399808), [60](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399809), [62](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399826), [63](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399829), [77(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400109), [78(1)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [(4)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), [(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), and [(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), [80(1)(c)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400117) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [82](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400122), [85](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400129), [88](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400138), [94](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400146), [96](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400148), [129](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401211), [138](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401225), [139](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401226), [140](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401227), [141](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401228), [152(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401254) and [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [155(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), [(10)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398988), [(11)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398989), [(17)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399411), [(19)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [(21)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399417), [(22)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399421), [(36)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399464), and [(45)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399483), [156](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401563), [158(2)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401565), [166](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401578), [167](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401580), [169(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583), [170](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401586), [171](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401587), [172](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401588), [179](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401597), [183](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401602), and [218(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657) are treated as coming into force on 1 April 2005.
+
+(12) Sections [19](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399413) and [195](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401618) are treated as coming into force on 21 June 2005.
+
+(13) Sections [14](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399401), [32](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399454), [33](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399455), [37](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399465), [38](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399466), [43](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399481), [48](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399489), [49](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399490), [50](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399491), [54](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399803), [55](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399804), [56](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399805), [77(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400109), [86](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400131), [87](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400133), [90](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400140), [91](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400141), [92(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400143), [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), and [(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [95](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400147), [102](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400971), [147(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401245) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [148](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401246), [155(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [(9)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398987), and [(33)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399455), [159](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401566), and [163](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401575) are treated as coming into force on 1 October 2005.
+
+(14) Sections [22](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399421), [110](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400983), [119](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400997), [137](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401224), [155(23)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), and [161(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401569) are treated as coming into force on 1 April 2006.
+
+(15) Sections [34](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399462), [35](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399463), [36](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399464), [135](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401222), [136](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401223), [149](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401251), [153](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401255), [155(32)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [157](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401564), [177](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401595), [186](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401606), [187](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401607), and [208](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401643) are treated as coming into force on 3 April 2006.
+
+(16) Sections [29](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399450), [39](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399471), [44](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399482), [45](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399483), [46](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399484), [92(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400143), [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), and [(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), and [131(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401218) are treated as coming into force on 17 May 2006.
+
+(17) Sections [117](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400993), [132](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401219), [151](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401253), [155(24)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), and [178](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401596) are treated as coming into force on 1 July 2006.
+
+(18) Section [11](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398989) comes into force 3 months after the date on which this Act receives the Royal assent.
+
+(19) Sections [191](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401612) and [216](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) come into force on 31 March 2007.
+
+(20) Sections [5(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [8(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), and [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), [24(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399428), [25(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), [(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [(8)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), and [(9)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398987), [26(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399430), [61(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399810), [64(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399830), [65(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399831), [66(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399833), [67(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399836) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [68(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399837), [69(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399838), [70(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399839), [71(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399884), [72(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399885), [73(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400105), [74(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400106), [75(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400107), [76(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400108), [77(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400109), [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), and [(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [78(1)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [(4)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), and [(8)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), [79(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400111), [80(1)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400117) and [(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400117), [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), and [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), [81(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400121) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [83(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400123), [89(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400139), [93(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400145) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [99(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400968), [101(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400970) and [(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398974), [142](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401229), [143](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401230), [144](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401231), [145(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233), [155(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), [(13)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399400), [(15)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399402), [(16)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399408), [(18)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399412), (19)(b), [(29)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399450), [(42)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399480), [(44)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399482), and [(46)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399484), [160](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401567), [162](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401574), [181](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401600), [189](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401610), and [193](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401614) come into force on 1 April 2007.
+
+(21) Sections [145(2) to (6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233), [146](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401236), [155(26)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) and [(27)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431), and [220 to 227](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401662) come into force on 1 July 2007.
+
+(22) Sections [4](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), [7](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), [10](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398988), [15](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399402), [18](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399412), [21](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399417), [28](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399449), [51](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399494), [97](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400149), [98](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400967), [100](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400969), [103(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400972), [112](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400985), [113](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400989), [114](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400990), [115](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400991), [116](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400992), [118](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400994), [120](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400998), [121](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400999), [122](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401201), [123](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401203), [124](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401204), [125](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401205), [126](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401206), [127](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401208), [128](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401210), [131(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401218), [133](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401220), [134](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401221), [147(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401245), [150](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401252), [152(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401254), [154](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401256), [155(20)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [(25)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), [(30)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399451), [(35)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399463), [(37)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399465), [(39)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399471), [(43)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399481), and [(47)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399487), [158(2)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401565), [165](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401577), [176](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401593), [180](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401598), [182](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401601), [184](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401603), [185](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401605), [188](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401608), [196](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619), [197](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621), [198](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401623), [199](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624), [214](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653), [215](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654), [219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660), [229](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401677), [230](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401680), [232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684), [233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689), [240](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906), [241](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906), [243](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401911), [244](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401914), [246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918), and [247](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401921) come into force on 1 October 2007.
+
+## Part 2 Amendments to Tax Administration Act 1994
+
+#### 196 Example: Section 120KC
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+#### 197 Example: Section 120KD
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Tax Administration Act 1994 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [sections 52–55](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504)
+
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 176](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401593), [180](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401598), [182](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401601), [184](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401603), [185](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401605), [188](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401608), [196](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619), [197](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621), [198](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401623), [199](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624)
+
+Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [sections 210(4)-(8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(10)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(12)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(14)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(17)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [(18)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260), [217](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290), [218](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370291), [241–251](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370416), [258–260](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370449)
