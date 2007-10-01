@@ -9,7 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 27 May 1989
 
@@ -17,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Department of Social Welfare
+This Act is administered in the Department of Social Welfare.
 
 An Act to reform the law relating to children and young persons who are in need of care or protection or who offend against the law and, in particular,—
 
@@ -4165,8 +4167,8 @@ In this Part, unless the context otherwise requires,—
 - (e) Any consultation required under section [207G](#DLM152115) has been carried out; and
 - (f) The child or young person is not subject to—
   - (i) An order made under paragraph [(c)](#DLM152107), or any of paragraphs [(k) to (o)](#DLM153436), of section 283; or
-  - (ii) A community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); and
-  - (iii) *\[Not-in-force\]*
+  - (ii) A community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
+  - (iii) a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; and
 - (g) Neither the chief executive, nor any officer or employee of the Department, knows of any information laid, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph [(f)](#DLM152107).
 
 (2) In determining whether a protection order to the same or a similar effect as the home order could be made under the child welfare law of a participating State, the chief executive must not take into account the maximum period for which such an order can have effect in that State.
@@ -4176,7 +4178,9 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Part 3A, comprising sections 207A to 207ZO, was inserted, as from 1 November 1999, by section [3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 207D(1)(f)(ii): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1)(f)(ii) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9) by substituting “under the Sentencing Act 2002” for “, or a suspended sentence, under the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the savings and transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 207D(1)(f)(iii): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -4314,8 +4318,8 @@ Any review proceedings in respect of a decision to transfer a protection order�
 - (d) The interstate officer of the participating State has consented in writing to the transfer of the protection order and to the proposed terms of the order to be transferred; and
 - (e) The child or young person is not subject to—
   - (i) An order made under paragraph [(c)](#DLM152124), or any of paragraphs [(k) to (o)](#DLM153436), of section 283; or
-  - (ii) A community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); and
-  - (iii) *\[Not-in-force\]*
+  - (ii) A community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
+  - (iii) a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; and
 - (f) The chief executive certifies that neither the chief executive, nor any officer or employee of the Department, knows of any information laid, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph [(e)](#DLM152124).
 
 (2) Before deciding whether to order the transfer of a protection order, the Court may direct a Care and Protection Co-ordinator to convene a family group conference for the purpose of considering whether the transfer should be ordered, and sections [20 to 36](#DLM149478) apply, with any necessary modification, to the convening of such a family group conference.
@@ -4325,7 +4329,9 @@ Any review proceedings in respect of a decision to transfer a protection order�
 <details><summary>Amendment history</summary>
 
 - Part 3A, comprising sections 207A to 207ZO, was inserted, as from 1 November 1999, by section [3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 207K(1)(e)(ii): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1)(e)(ii) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9) by substituting “under the Sentencing Act 2002” for “, or a suspended sentence, under the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 207K(1)(e)(iii): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -4439,8 +4445,8 @@ The following provisions apply to an appeal to the High Court under section [341
 - (b) The interstate officer of the participating State has consented in writing to the transfer of the proceedings; and
 - (c) The child or young person is not subject to—
   - (i) An order made under paragraph [(c)](#DLM153436), or any of paragraphs [(k) to (o)](#DLM153436), of section 283; or
-  - (ii) A community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); and
-  - (iii) *\[Not-in-force\]*
+  - (ii) A community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
+  - (iii) a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; and
 - (d) The chief executive certifies that neither the chief executive, nor any officer or employee of the Department, knows of any information laid, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph [(c)](#DLM152138).
 
 (2) Before deciding whether to order that protection proceedings be transferred, the Court may direct a Care and Protection Co-ordinator to convene a family group conference for the purpose of considering whether the transfer should be ordered, and sections [20 to 36](#DLM149478) apply, with any necessary modification, to the convening of such a family group conference.
@@ -4448,7 +4454,9 @@ The following provisions apply to an appeal to the High Court under section [341
 <details><summary>Amendment history</summary>
 
 - Part 3A, comprising sections 207A to 207ZO, was inserted, as from 1 November 1999, by section [3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 207Q(1)(c)(ii): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1)(c)(ii) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9) by substituting “under the Sentencing Act 2002” for “, or a suspended sentence, under the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 207Q(1)(c)(iii): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -5592,7 +5600,7 @@ a Youth Justice Co-ordinator shall, subject to sections [248 to 250](#DLM152972)
 
   for any other offence (not being an offence the maximum penalty for which is less than the maximum penalty that may be imposed in respect of the first-mentioned offence); or
 
-- (b) The young person is subject to a sentence of imprisonment or a community-based sentence (as those terms are defined in section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)), or to any order made under any of paragraphs [(k) to (o)](#DLM153436) of section 283 of this Act,—
+- (b) The young person is subject to a sentence of imprisonment or a community-based sentence (as those terms are defined in section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002), or to a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002, or to any order made under any of paragraphs [(k) to (o)](#DLM153436) of section 283 of this Act,—
 
 and, subject to subsection [(5)](#DLM152972) of this section, in either case, a Youth Justice Co-ordinator is of the view that the holding of a family group conference would serve no useful purpose, and the family or whanau or family group of the young person agree with that view.
 
@@ -5630,6 +5638,7 @@ the family group conference may make in respect of the latter offence any decisi
 <details><summary>Amendment history</summary>
 
 - Section 248 was substituted, as from 8 January 1995, by section [34](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344626) Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 248(1)(b): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1)(b) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “sentence of imprisonment or a community-based sentence (as those terms are defined in section 4(1) of the Sentencing Act 2002)” for “full-time custodial sentence or a community-based sentence (as those terms are defined in section 2(1) of the Criminal Justice Act 1985)”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 
 </details>
@@ -5712,10 +5721,10 @@ and, subject to subsection [(2)](#DLM152977) of this section and to sections [24
 - (i) a representative of an Iwi Social Service, of a Cultural Social Service, or of the Director of a Child and Family Support Service, if that Service or that Director—
   - (i) is a guardian of the child or young person; or
   - (ii) has the role of providing day-to-day care for the child or young person under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), or is entitled to custody of the child or young person under an order or agreement made under Part [2](#DLM149452) of this Act.
-- (j) if the young person is subject to a community-based sentence (as that term is defined in section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)),—
+- (j) if the young person is subject to a community-based sentence (as that term is defined in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002) or a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002,—
   - (i) a probation officer:
   - (ii) in the case of a young person who is subject to a sentence of community work (within the meaning of that Act), a representative of the agency on whose behalf the young person is required to perform any work for the purposes of the sentence:
-  - (iii) in the case of a young person who is subject to a sentence of supervision (within the meaning of that Act), any person or agency, or a representative of any person or agency, that provides any course or conducts any programme that the young person is required to undertake as a condition of the sentence or to undergo under the sentence:
+  - (iii) in the case of a young person who is subject to a sentence of supervision, intensive supervision, or a sentence of home detention (within the meaning of that Act), any person or agency, or a representative of any person or agency, that provides any course or conducts any programme that the young person is required to undertake as a condition of the sentence or to undergo under the sentence:
 - (k) If the child or young person is under the guardianship of the Court under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), any person appointed as agent for the Court under that Act, or any representative of that person:
 - (l) Where the child or young person is subject to an order made under section [91](#DLM150402) of this Act, a representative of the person or organisation required, pursuant to that order to provide support to that child or young person:
 - (m) Where the young person is under the supervision of any person (not being the chief executive), or any organisation, pursuant to an order made under section [283(k)](#DLM153436) or section [307](#DLM153497) of this Act, that person or a representative of that organisation:
@@ -5734,6 +5743,7 @@ and, subject to subsection [(2)](#DLM152977) of this section and to sections [24
 - Subsection (1)(h)(ii) was substituted, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90).
 - Subsection (1)(i) was substituted, as from 8 January 1995, by section 46 Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Subsection (1)(i) was substituted, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90).
+- Section 251(1)(j): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1)(j) was substituted, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 - Subsection (1)(k) was substituted, as from 3 June 1998, by section 8 Guardianship Amendment Act 1998 (1998 No 48). *See* section 7 of that Act as to the transitional provision relating to appeals from the Family to appeals from the Family Court to the High Court.
 - Subsection (1)(h)(ii) was substituted, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90).
@@ -6279,14 +6289,14 @@ Where a charge against a young person is proved before a Youth Court, the Court 
 
 - (a) Any other order made under any of those paragraphs; or
 - (b) Any community-based sentence (as that term is defined in section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
-- (ba) *\[Not-in-force\]*
+- (ba) any sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; or
 - (c) Any sentence of imprisonment (as that term is so defined),—
 
 unless that other order or that sentence will expire not later than 14 days after the date of the making of the first-mentioned order.
 
 (6) Where—
 
-- (a) But for the provisions of paragraph [(b)](#DLM153442) or paragraph [(c)](#DLM153442) of subsection (5) of this section, the Court would have made an order under paragraph [(l)](#DLM153436) or paragraph [(m)](#DLM153436) or paragraph [(n)](#DLM153436) of section 283 of this Act; and
+- (a) But for the provisions of paragraph (b), (ba), or (c) of subsection (5) of this section, the Court would have made an order under paragraph [(l)](#DLM153436) or paragraph [(m)](#DLM153436) or paragraph [(n)](#DLM153436) of section 283 of this Act; and
 - (b) The Court considers that it would not be appropriate to make an order under any of paragraphs [(a) to (k)](#DLM153436) of that section as an alternative to such an order,—
 
 notwithstanding anything in section [290](#DLM153451) of this Act the Court may, if the young person is of or over the age of 15 years, make an order under section [283(o)](#DLM153436) of this Act.
@@ -6297,7 +6307,9 @@ notwithstanding anything in section [290](#DLM153451) of this Act the Court may,
 
 - Subsection (3) was amended, as from 1 October 1999, by section [13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) Department of Child, Youth and Family Services Act 1999 (1999 No 82) by substituting “chief executive” for “Director-General”.
 - Subsection (5)(b) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “section 4(1) of the Sentencing Act 2002” for “section 2(1) of the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 285(5)(ba): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (5)(c) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “sentence of imprisonment” for “full-time custodial sentence”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 285(6)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -6342,7 +6354,7 @@ The Court shall not make an order under paragraph [(m)](#DLM153436) of section 2
 (1) No order shall be made under paragraph [(n)](#DLM153436) or paragraph [(o)](#DLM153436) of section 283 of this Act in respect of a young person unless—
 
 - (a) The offence is a purely indictable offence; or
-- (b) The nature or circumstances of the offence are such that if the young person were an adult and had been convicted of the offence in a Court other than a Youth Court, a sentence of imprisonment (within the meaning of section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)) would be required to be imposed on the young person; or
+- (b) The nature or circumstances of the offence are such that if the young person were an adult and had been convicted of the offence in a Court other than a Youth Court, a sentence of imprisonment (within the meaning of section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)) or a sentence of home detention under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 would be required to be imposed on the young person; or
 - (c) The Court is satisfied that, because of the special circumstances of the offence or of the offender, any order of a non-custodial nature would be clearly inadequate.
 
 (2) No order shall be made under section [283(o)](#DLM153436) of this Act unless the Court has considered all other alternatives available to it under this Part of this Act and is satisfied that none of them is appropriate in the circumstances of the particular case.
@@ -6353,6 +6365,7 @@ The Court shall not make an order under paragraph [(m)](#DLM153436) of section 2
 
 <details><summary>Amendment history</summary>
 
+- Section 290(1)(b): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1)(b) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “sentence of imprisonment (within the meaning of section 4(1) of the Sentencing Act 2002” for “full-time custodial sentence (within the meaning of section 2(1) of the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 
 </details>
@@ -6382,13 +6395,14 @@ Where, in any proceedings before a Youth Court, the Court makes an order under p
 Every order or decision made under any of the provisions of paragraphs [(d) to (h)](#DLM153436) of section 283 of this Act shall have effect as if made by a District Court and as if any fine imposed or such sum ordered to be paid had been adjudged to be paid by conviction, except that—
 
 - (a) The enforcement of every such order or decision shall be the responsibility of a Youth Court and its officers; and
-- (b) No young person shall be liable to imprisonment for failing to comply with any such order or decision; and
+- (b) No young person shall be liable to imprisonment or a sentence of community detention or home detention for failing to comply with any such order or decision; and
 - (c) No costs, expenses, or fees shall be payable in respect of the enforcement of any such order or decision.
 
 1974 No 72 s 111(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 293(b): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Paragraph (b) was amended, as from 8 January 1995, by section [39](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344631) Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121) by inserting “or corrective training”.
 - Paragraph (b) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by omitting “or corrective training”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 
@@ -6586,7 +6600,7 @@ When a young person performs any service or does any work for the purposes of a 
 Where—
 
 - (a) A community work order is in force in respect of a young person; and
-- (b) A sentence of imprisonment or a community-based sentence (as those terms are defined in section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)) is subsequently imposed on that young person for another offence,—
+- (b) A sentence of imprisonment or a community-based sentence (as those terms are defined in section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)) or a sentence of home detention under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 is subsequently imposed on that young person for another offence,—
 
 the community work order shall be deemed to be cancelled unless the Court imposing that sentence otherwise orders.
 
@@ -6594,6 +6608,7 @@ the community work order shall be deemed to be cancelled unless the Court imposi
 
 <details><summary>Amendment history</summary>
 
+- Section 303(b): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Paragraph (b) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “sentence of imprisonment or a community-based sentence (as those terms are defined in section 4(1) of the Sentencing Act 2002)” for “full-time custodial sentence or a community-based sentence (as those terms are defined in section 2(1) of the Criminal Justice Act 1985)”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 
 </details>
@@ -10003,12 +10018,14 @@ Section [456](#DLM155308)
 
 ### 1 General
 
-This is an eprint of the Children, Young Persons, and Their Families Act 1989. It incorporates all the amendments to the Children, Young Persons, and Their Families Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Children, Young Persons, and Their Families Act 1989. It incorporates all the amendments to the Children, Young Persons, and Their Families Act 1989 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
 [Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46)](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968120)
