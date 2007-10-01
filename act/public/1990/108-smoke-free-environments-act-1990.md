@@ -9,9 +9,15 @@ assent: "1990-08-28"
 
 # Smoke-free Environments Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 28 August 1990
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Health.
 
@@ -395,7 +401,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 </details>
 
-**Passenger service vehicle** and **small passenger service vehicle** have the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+**Passenger service vehicle** and **small passenger service vehicle** have the same meaning as in [section 2](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **Permitted smoking area**
 
@@ -686,6 +692,7 @@ and **advertise** has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **passenger service vehicle** and **small passenger service vehicle**: amended, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Subsections (2) and (3) were inserted, as from 11 December 2003, by section [3(3)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) Smoke-free Environments Amendment Act 2003 (2003 No 127).
 
 </details>
@@ -2755,3 +2762,17 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 </details>
 
 *\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Smoke-free Environments Act 1990. It incorporates all the amendments to the Smoke-free Environments Act 1990 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Amendment Act 2005 (2005 No 77): [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
