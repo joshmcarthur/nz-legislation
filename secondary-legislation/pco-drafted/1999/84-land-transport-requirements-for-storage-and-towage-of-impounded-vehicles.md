@@ -2,6 +2,7 @@
 title: "Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Regulations 1999"
 work: "secondary-legislation/pco-drafted/1999/84"
 number: "SR 1999/84"
+made: "1999-03-29"
 gazetted: "1999-04-01"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1999-04-01"
 
 # Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/84/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/84-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/84/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Transport.
 
@@ -41,7 +48,7 @@ In these regulations, unless the context otherwise requires,—
 
 **Employee** means an employee of an approved storage provider or an approved vehicle recovery service operator
 
-**Impounded vehicle** means any motor vehicle seized and impounded under section [96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) or section [122](../../../act/public/1998/110-land-transport-act-1998.md#DLM435117) of the Act
+**Impounded vehicle** means any motor vehicle seized and impounded under [section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033), [96A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435045), or [122](../../../act/public/1998/110-land-transport-act-1998.md#DLM435117) of the Act
 
 **public holiday** means a day listed as a holiday in section [44](../../../act/public/2003/129-holidays-act-2003.md#DLM237120) of the [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md#DLM236386)
 
@@ -52,6 +59,12 @@ In these regulations, unless the context otherwise requires,—
 </details>
 
 **Storage premises** means the place or places where impounded vehicles, and any property in or on those vehicles at the time of seizure, that are in the care of an approved storage provider are stored.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **impounded vehicle**:amended, on 1 October 2007, by [regulation 4](../2007/236-land-transport-requirements-for-storage-and-towage-of-impounded-vehicles.md#DLM445772) of the Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Amendment Regulations 2007 (SR 2007/236).
+
+</details>
 
 <a id="DLM278669"></a>
 
@@ -184,3 +197,17 @@ These regulations, which come into force on 3 May 1999, impose conditions, requi
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 April 1999.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Regulations 1999. It incorporates all the amendments to the Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Regulations 1999 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport (Requirements for Storage and Towage of Impounded Vehicles) Amendment Regulations 2007 (SR 2007/236)
