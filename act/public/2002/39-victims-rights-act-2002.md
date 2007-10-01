@@ -9,9 +9,15 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 17 October 2002
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -833,7 +839,13 @@ A notice appointing, or terminating the appointment of, a representative, takes 
 
 #### 47 Victim may participate in process for offender's release from prison or release to or from home detention
 
-A victim to whom this section applies may participate in the process for making decisions about the offender's release from prison or release to or from home detention, under sections [43(5)](10-parole-act-2002.md#DLM138835), [46(1)](10-parole-act-2002.md#DLM138846), [47(1) to (3)](10-parole-act-2002.md#DLM138847), and [49(4)](10-parole-act-2002.md#DLM138849) (and any other relevant provisions) of the [Parole Act 2002](10-parole-act-2002.md#DLM137631).
+A victim to whom this section applies may participate in the process for making decisions about the offender's release from prison or release to or from home detention, under sections [43(5)](10-parole-act-2002.md#DLM138835), [46(1)](10-parole-act-2002.md#DLM138846), [48A](10-parole-act-2002.md#DLM137631), [48B](10-parole-act-2002.md#DLM137631), and [49(4)](10-parole-act-2002.md#DLM138849) (and any other relevant provisions) of the [Parole Act 2002](10-parole-act-2002.md#DLM137631).
+
+<details><summary>Amendment history</summary>
+
+- Section 47: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
 
 ### Submissions on deportation of offender
 
@@ -1142,12 +1154,16 @@ Repeal paragraph (a) of the definition of **victim** in section [4(1)](9-sentenc
 >   - (iii) a parent or legal guardian of a child, or of a young person, who falls within subparagraph (i) or subparagraph (ii), unless that parent or guardian is charged with the commission of, or convicted or found guilty of, or pleads guilty to, the offence concerned; and
 >   - (iv) a member of the immediate family of a person who, as a result of an offence committed by another person, dies or is incapable, unless that member is charged with the commission of, or convicted or found guilty of, or pleads guilty to, the offence concerned; and
 
-**Legislative history**
+**Notes**
 
-5 October 1999 Introduction, first and second reading and referral to Justice and Law Reform Committee (Bill 331-1)
+### 1 General
 
-23 August 1999 Reported from Justice and Law Reform Committee (Bill 331-2)
+This is an eprint of the Victims' Rights Act 2002. It incorporates all the amendments to the Victims' Rights Act 2002 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-8 October 2002 Consideration of report, committee of the whole House
+### 2 About this eprint
 
-15 October 2002 Third reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
