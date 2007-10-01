@@ -9,9 +9,15 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2007-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 19 August 2000
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Labour.
 
@@ -3383,7 +3389,13 @@ Where the chief executive receives a notice of intention to strike or lock out u
 
 (4) An employer who is given notice of a strike under subsection [(1)](#DLM59989) must take all practicable steps to ensure that the public who are likely to be affected are notified of the strike as soon as possible after the employer receives the notice.
 
-(5) For the purposes of this section and section [94](#DLM59991), **passenger road service** means the carriage of passengers on any road, whether or not for hire or reward, by means of a large passenger service vehicle within the meaning of that term in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) (not including any service specified as an exempt service in Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of Schedule 1 of that Act or in regulations referred to in that Part).
+(5) For the purposes of this section and [section 94](#DLM59991), **passenger road service** means the carriage of passengers on any road, whether or not for hire or reward, by means of a large passenger service vehicle within the meaning of that term in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998 (not including any service specified as an exempt service in the regulations or the rules made under that Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 93(5): substituted, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+
+</details>
 
 <a id="DLM59991"></a>
 
@@ -8862,14 +8874,16 @@ Section 2.
 
 Sections 2(1), (3), 4, and 5.
 
-**Legislative history**
+**Notes**
 
-13 March 2000 Introduction (Bill 8-1)
+### 1 General
 
-16 March 2000 First reading and referral to the Employment and Accident Insurance Legislation Committee
+This is an eprint of the Employment Relations Act 2000. It incorporates all the amendments to the Employment Relations Act 2000 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-27 July 2000 Reported from Employment and Accident Insurance Legislation Committee (Bill 8-2)
+### 2 About this eprint
 
-9, 14, 15, 16 August 2000 Committee of the whole House
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-16 August 2000 Third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Amendment Act 2005 (2005 No 77): [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
