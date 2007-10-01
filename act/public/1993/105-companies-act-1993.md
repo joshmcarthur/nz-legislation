@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 October 2007
 
 **Assent:** 28 September 1993
 
@@ -1010,9 +1010,16 @@ A share is issued when the name of the holder is entered on the share register.
 - (a) In respect of some but not all the shares in a class; or
 - (b) That is of a greater value per share in respect of some shares of a class than it is in respect of other shares of that class—
 
-unless the amount of the dividend in respect of a share of that class is in proportion to the amount paid to the company in satisfaction of the liability of the shareholder under the constitution of the company or under the terms of issue of the share.
+unless the amount of the dividend in respect of a share of that class is in proportion to the amount paid to the company in satisfaction of the liability of the shareholder under the constitution of the company or under the terms of issue of the share or is required, for a portfolio tax rate entity, as a result of [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
 
 (3) Notwithstanding subsection [(2)](#DLM320173) of this section, a shareholder may waive his or her entitlement to receive a dividend by notice in writing to the company signed by or on behalf of the shareholder.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(2): amended, on 1 October 2007, by [section 70](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408533) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 53(2): amended, on 1 October 2007, by [section 219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM320174"></a>
 
@@ -10872,12 +10879,16 @@ Nothing in this Act excludes the right of a creditor of an overseas company in r
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [section 70](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408533)
+
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [section 219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660)
 
 [Companies Amendment Act 2007](../2007/48-companies-amendment-act-2007.md#DLM968140)(2007 No 48)
