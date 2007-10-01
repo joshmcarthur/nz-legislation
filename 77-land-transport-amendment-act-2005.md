@@ -9,9 +9,17 @@ assent: "2005-06-21"
 
 # Land Transport Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/77-land-transport-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/77-land-transport-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/77-land-transport-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/77/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/77-land-transport-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/77-land-transport-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/77-land-transport-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/77/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 21 June 2005
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -22,6 +30,10 @@ The Parliament of New Zealand enacts as follows:
 (1) This Act is the Land Transport Amendment Act 2005.
 
 (2) In this Act, the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) is called “the principal Act”.
+
+Sections 6 and 7 of the Land Transport Amendment Act 2007 come into force when ss 19 and 39 of this Act come into force. 2007-10-01
+
+[sections 4(1), 4(3), 4(5) to (8), 4(13), 5, 18, 19, 29, 38 to 40, 42, 45, 51, 56, 61 to 63, 66 to 69, 71 to 73, 77, 78(2), 79, 82(2), 83, 85, 86, 91(2) to (6), 91(8), 91(9), 93, 94(1), 95(3) and (4), 95(6), 95(8), 95(11), 96, 97, and 100](#DLM351787) [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
 <a id="DLM351792"></a>
 
@@ -35,6 +47,12 @@ The Parliament of New Zealand enacts as follows:
 (2) Sections [4(1)](#DLM351797), [4(3)](#DLM351797), [4(5) to (8)](#DLM351797), [4(13)](#DLM351797), [5](#DLM352363), [18](#DLM352389), [19](#DLM352532), [29](#DLM352562), [38 to 40](#DLM352573), [42](#DLM352907), [45](#DLM352911), [51](#DLM352932), [56](#DLM352941), [61 to 63](../1998/110-land-transport-act-1998.md#DLM352946), [66 to 69](#DLM352955), [71 to 73](#DLM352963), [77](#DLM352971), [78(2)](#DLM352972), [79](#DLM352973), [82(2)](#DLM352978), [83](#DLM352979), [85](#DLM352984), [86](#DLM352985), [91(2) to (6)](#DLM352993), [91(8)](#DLM352993), [91(9)](#DLM352993), [93](#DLM352995), [94(1)](#DLM352996), [95(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) and [(4)](#DLM351797), [95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [96](../1998/110-land-transport-act-1998.md#DLM353503), [97](../1998/110-land-transport-act-1998.md#DLM353504), and [100](#DLM353507) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
 
 (3) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 4(1), 4(3), 4(5) to (8), 4(13), 5, 18, 19, 29, 38 to 40, 42, 45, 51, 56, 61 to 63, 66 to 69, 71 to 73, 77, 78(2), 79, 82(2), 83, 85, 86, 91(2) to (6), 91(8), 91(9), 93, 94(1), 95(3) and (4), 95(6), 95(8), 95(11), 96, 97, and 100 brought into force, on 1 October 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/232-land-transport-amendment-act-2005-commencement-order-2007.md#DLM445709) of the Land Transport Amendment Act 2005 Commencement Order 2007 (SR 2007/232).
+
+</details>
 
 <a id="DLM351793"></a>
 
@@ -548,7 +566,7 @@ The principal Act is amended by inserting, after Part [4](../1998/110-land-trans
 > - (a) in the interests of public safety; or
 > - (b) to ensure that the public is protected from serious or organised criminal activity.
 >
-> (2) (2) For the purpose of determining whether or not a person is a fit and proper person for any of the purposes of this Part, the Director may consider, and may give any relative weight that the Director thinks fit having regard to the degree and nature of the person's involvement in any transport service, to the following matters:
+> (2) For the purpose of determining whether or not a person is a fit and proper person for any of the purposes of this Part, the Director may consider, and may give any relative weight that the Director thinks fit having regard to the degree and nature of the person's involvement in any transport service, to the following matters:
 >
 > - (a) the person's criminal history (if any):
 > - (b) any offending by the person in respect of transport-related offences (including any infringement offences):
@@ -1690,8 +1708,8 @@ The principal Act is amended by inserting, after section [87](../1998/110-land-t
 > - (c) prohibit the person from carrying out duties or activities as a driving instructor or testing officer.
 >
 > (2) Nothing in this section or in any of sections 87A to 87F derogates from or affects any power of the Director under this Act, the regulations, or the rules, to revoke, suspend, or otherwise deal with any driver licence.
-
-1989 No 74 s [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
+>
+> 1989 No 74 s [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
 
 <a id="DLM352926"></a>
 
@@ -2031,8 +2049,8 @@ The principal Act is amended by inserting, after section [113](../1998/110-land-
 > (1) For the purpose of ascertaining whether this Act has been or is being complied with by any person to whom this Act applies, any enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may require that person to produce without delay for inspection all relevant books or records in that person's possession or over which that person has control, including (but not limited to) logbooks, records associated with log-books, financial records relating to expenditure on fuel, invoices, vehicle maintenance records, depreciation records for vehicles, time and wage records, and waybills.
 >
 > (2) The enforcement officer may take extracts from or make copies of any books or records so produced.
-
-1989 No 74 s [63A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+>
+> 1989 No 74 s [63A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <a id="DLM352953"></a>
 
@@ -2072,8 +2090,8 @@ Section [115](../1998/110-land-transport-act-1998.md#DLM435107) of the principal
 
 (2) Section [118(3)](../1998/110-land-transport-act-1998.md#DLM435112) of the principal Act is amended by—
 
-- (a) inserting, after the expression “subsection (2)”, the words **or subsection (6)** ; and
-- (b) inserting, after the word “hirer”, the words **or licence holder**.
+- (a) inserting, after the expression “subsection (2)”, the words or subsection (6) ; and
+- (b) inserting, after the word “hirer”, the words or licence holder.
 
 (3) Section [118](../1998/110-land-transport-act-1998.md#DLM435112) of the principal Act is amended by adding the following subsection:
 
@@ -2160,8 +2178,8 @@ The principal Act is amended by inserting, after section [145](../1998/110-land-
 > - (b) evidence of the contents of the register maintained under section 199A may be given by a certificate signed by the Director or any officer of the Authority authorised for that purpose by the Director; and every such certificate is sufficient evidence of the matters stated in it, until the contrary is proved:
 > - (c) the production of a certificate signed by the Director or by an officer of the Authority authorised for that purpose by the Director to the effect that on a specified date a person was or was not the holder of any transport service licence or any specified type of transport service licence is sufficient evidence of the matter certified, until the contrary is proved:
 > - (d) it is to be presumed that every certificate purporting to have been certified or given under this section has been certified or given by the Director or by an officer of the Authority authorised by the Director to certify documents or give certificates under this section, until the contrary is proved.
-
-1989 No 74 s [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+>
+> 1989 No 74 s [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <a id="DLM352967"></a>
 
@@ -2335,8 +2353,8 @@ The principal Act is amended by inserting, after section [199](../1998/110-land-
 > - (b) must describe the person named with sufficient particularity to enable the Director to identify the person and the licences concerned.
 >
 > (6) Information requested under subsection (4) may be given in writing or electronically or orally.
-
-1989 No 74 s [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+>
+> 1989 No 74 s [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <a id="DLM352981"></a>
 
@@ -2443,6 +2461,10 @@ Section [219](../1998/110-land-transport-act-1998.md#DLM435662) of the principal
 
 (11) Section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) is repealed.
 
+2007-10-01
+
+[Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
 <a id="DLM352994"></a>
 
 #### 92 General penalties
@@ -2454,6 +2476,10 @@ Section [30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 #### 93 Sections [70B to 70D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) repealed
 
 Sections [70B to 70D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) are repealed.
+
+2007-10-01
+
+[Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <a id="DLM352996"></a>
 
@@ -2477,6 +2503,10 @@ Sections [70B to 70D](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 > | --- | --- | --- |
 > | Section 87(1)(a), Transit New Zealand Act 1989 | Acts in contravention of or fails to comply in any respect with any provision of section 82 of the Transit New Zealand Act 1989 (restrictions on use of motorways). | 250 |
 
+2007-10-01
+
+[Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
 ### Other consequential amendments
 
 <a id="DLM353501"></a>
@@ -2492,24 +2522,44 @@ Sections [70B to 70D](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (3) Sections [4 to 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), and [66(cd)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) and [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), and Schedules [1 to 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) (1989 No 74) are repealed.
 
+2007-10-01
+
+[Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
 (4) Despite the repeal of those sections of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) by subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), the [Transport Services Licensing Regulations 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) (SR 1989/313)—
 
 - (a) continue in force as if those sections had not been repealed; and
 - (b) may be amended or revoked in the same manner in which they could have been amended or revoked under that Act.
 
+2007-10-01
+
+[Transport Services Licensing Regulations 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md)
+
 (5) The Acts specified in Part [1](#DLM353509) of the Schedule are amended in the manner indicated in that Part of the Schedule.
 
 (6) The Acts specified in Part [2](#DLM353519) of the Schedule are amended in the manner indicated in that Part of the Schedule.
 
+2007-10-01
+
+[s 201A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 [s 93(5)](../2000/24-employment-relations-act-2000.md#DLM59989) of the Employment Relations Act 2000 [s 16(5)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57626) of the New Zealand Railways Corporation Act 1981 [Sch 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 [s 2](../1990/108-smoke-free-environments-act-1990.md#DLM223196) of the Smoke-free Environments Act 1990
+
 (7) The regulations specified in Part [3](#DLM353526) of the Schedule are amended in the manner indicated in that Part of the Schedule.
 
 (8) The regulations specified in Part [4](#DLM353539) of the Schedule are amended in the manner indicated in that Part of the Schedule.
+
+2007-10-01
+
+[Schedule](../../../secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md#DLM133739) of the Auckland International Airport By-Laws Approval Order 1989 [Schedule](../../../secondary-legislation/pco-drafted/1989/405-christchurch-international-airport-by-laws-approval-order-1989.md#DLM134551) of the Christchurch International Airport By-Laws Approval Order 1989 [r 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 [r 59(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999
 
 (9) The regulations specified in Part [5](#DLM353545) of the Schedule are amended in the manner indicated in that Part of the Schedule.
 
 (10) The Land Transport Rules specified in Part [6](#DLM353551) of the Schedule are amended in the manner indicated in that Part of the Schedule.
 
 (11) The Land Transport Rule specified in Part [7](#DLM353707) of the Schedule is amended in the manner indicated in that Part of the Schedule.
+
+2007-10-01
+
+[Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561)
 
 (12) The Land Transport Rule specified in Part [8](#DLM353712) of the Schedule is amended in the manner indicated in that Part of the Schedule.
 
@@ -2566,7 +2616,7 @@ s [95(5)-(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 <a id="DLM353509"></a>
 
-### 1 Acts amended when Act receives Royal assent
+### Part 1 Acts amended when Act receives Royal assent
 
 <a id="DLM353510"></a>
 
@@ -2644,7 +2694,7 @@ Repeal paragraph (d) of the definition of **vehicle** in section [2(1)](https://
 
 <a id="DLM353519"></a>
 
-### 2 Acts amended when specified by Order in Council
+### Part 2 Acts amended when specified by Order in Council
 
 <a id="DLM353520"></a>
 
@@ -2682,7 +2732,7 @@ Omit from the definition of the terms **passenger service vehicle** and **small 
 
 <a id="DLM353526"></a>
 
-### 3 Regulations amended when Act receives Royal assent
+### Part 3 Regulations amended when Act receives Royal assent
 
 <a id="DLM353527"></a>
 
@@ -2756,7 +2806,7 @@ Revoke regulation [54A](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <a id="DLM353539"></a>
 
-### 4 Regulations amended when specified by Order in Council
+### Part 4 Regulations amended when specified by Order in Council
 
 <a id="DLM353540"></a>
 
@@ -2803,7 +2853,7 @@ Omit from the definition of **small passenger service vehicle** in regulation [2
 
 <a id="DLM353545"></a>
 
-### 5 Regulations amended on 16 January 2006 or on earlier date specified by Order in Council
+### Part 5 Regulations amended on 16 January 2006 or on earlier date specified by Order in Council
 
 <a id="DLM353546"></a>
 
@@ -2883,7 +2933,7 @@ Omit from clause [13(a)](../../../secondary-legislation/pco-drafted/1999/99-land
 
 <a id="DLM353551"></a>
 
-### 6 Land Transport Rules amended when Act receives Royal assent
+### Part 6 Land Transport Rules amended when Act receives Royal assent
 
 <a id="DLM353552"></a>
 
@@ -3284,7 +3334,7 @@ Add to the definition of **motor vehicle** in Part 2:
 
 <a id="DLM353707"></a>
 
-### 7 Land Transport Rules amended when specified by Order in Council
+### Part 7 Land Transport Rules amended when specified by Order in Council
 
 <a id="DLM353708"></a>
 
@@ -3339,7 +3389,7 @@ Add to clause [93](../../../secondary-legislation/pco-drafted/1999/100-land-tran
 
 <a id="DLM353712"></a>
 
-### 8 Land Transport Rules amended on 16 January 2006 or on earlier date specified in Order in Council
+### Part 8 Land Transport Rules amended on 16 January 2006 or on earlier date specified in Order in Council
 
 <a id="DLM353713"></a>
 
@@ -3387,10 +3437,16 @@ Insert, after clause [67](../../../secondary-legislation/pco-drafted/1999/100-la
 
 Revoke Schedule [5](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM282252).
 
-**Legislative history**
+**Notes**
 
-22 June 2004 Introduction (Bill 112-1)
+### 1 General
 
-29 June 2004 First reading and referral to Transport and Industrial Relations Committee
+This is an eprint of the Land Transport Amendment Act 2005. It incorporates all the amendments to the Land Transport Amendment Act 2005 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-14 June 2005 Second reading, committee of the whole House, third reading
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Amendment Act 2005 Commencement Order 2007 (SR 2007/232): [clause 2](../../../secondary-legislation/pco-drafted/2007/232-land-transport-amendment-act-2005-commencement-order-2007.md#DLM445709)
