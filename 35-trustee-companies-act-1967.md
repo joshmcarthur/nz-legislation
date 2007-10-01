@@ -9,9 +9,15 @@ assent: "1967-10-26"
 
 # Trustee Companies Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 26 October 1967
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -80,7 +86,7 @@ In this Act, unless the context otherwise requires,—
 
 **Person** includes a corporation sole, and also a body of persons, whether corporate or unincorporate
 
-**portfolio investment entity**
+**portfolio investment entity** means a portfolio investment entity within the meaning of the Income Tax Act 2004
 
 **Secretary**,—
 
@@ -116,6 +122,12 @@ In this Act, unless the context otherwise requires,—
 - Trustee company Act: this definition was amended, as from 1 September 1991, by section [16(2)](../../private/1991/2-new-zealand-permanent-trustees-limited-act-1991.md#DLM115327) New Zealand Permanent Trustees Limited Act 1991 (1991 No 2(P)) by substituting the words “New Zealand Permanent Trustees Limited Act 1991” for the words “East Coast Permanent Trustees Limited Act 1962”. *See* section [19(4)](../../private/1989/1-pgg-trust-limited-act-1989.md#DLM113787) of that Act as to the transitional provisions.
 - Trustee company Act: this definition was amended, as from 1 May 2002, by section [20(2)](../../private/2002/2-tower-trust-limited-act-2002.md#DLM121358) TOWER Trust Limited Act 2002 (2002 No 2(P)), by substituting the words “TOWER Trust Limited Act 2002” for the words “Trustees, Executors, and Agency Company Act 1882”.
 - Trustee company Act: this definition was amended, as from 1 July 2006, by section [10(3)](../../private/2006/2-trustees-executors-limited-amendment-act-2006.md#DLM123111) Trustees Executors Limited Amendment Act 2006 (2006 No 2(P)) by substituting the words “Trustees Executors Limited Act 2002” for the words “TOWER Trust Limited Act 2002”.
+
+</details>
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **portfolio investment entity**: inserted, on 1 October 2007, by [section 243](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401911) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -719,11 +731,17 @@ Subject to the provisions of this Part of this Act, a trustee company may exerci
 
 1960 No 98 s 7
 
-<a id="DLM381707"></a>
+<a id="DLM1096111"></a>
 
 #### 33B Powers of trustee company or manager to adjust interest in trust property of Fund that is portfolio investment entity
 
-*\[Not-in-force\]*
+Where any investments and funds comprising a Group Investment Fund are employed in an activity that the trustee company is empowered or authorised to carry on as a portfolio investment entity, the trustee company or the manager of the Fund may adjust the interests of the beneficiaries in the property in the way required by section HL 7 of the Income Tax Act 2004 despite any other provision in this Act or in any instrument creating the trust under which the investments and funds are held.
+
+<details><summary>Amendment history</summary>
+
+- Section 33B: inserted, on 1 October 2007, by [section 244](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401914) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM381708"></a>
 
@@ -1065,3 +1083,17 @@ Section [48](#DLM381749)
 - Schedule 3 was amended, as from 1 September 1991, by section 17(b) New Zealand Permanent Trustees Limited Act 1991 (1991 No 2)(P) by omitting so much as relates to the East Coast Permanent Trustees Limited Act 1962.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Trustee Companies Act 1967. It incorporates all the amendments to the Trustee Companies Act 1967 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections [243](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401911) and [244](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401914)
