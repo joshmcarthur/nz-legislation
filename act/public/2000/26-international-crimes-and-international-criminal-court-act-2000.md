@@ -9,9 +9,15 @@ assent: "2000-09-06"
 
 # International Crimes and International Criminal Court Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 6 September 2000
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Foreign Affairs and Trade and the Ministry of Justice.
 
@@ -110,7 +116,7 @@ The purpose of this Act is—
 
 - (a) subject to a suspended sentence of imprisonment imposed under the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) that has not been activated; or
 - (b) on parole, home detention, or compassionate release, or is subject to release conditions, under Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631); or
-- (ba) *\[Not-in-force\]*
+- (ba) subject to a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; or
 - (c) *\[Repealed\]*
 - (d) subject to a community-based sentence (within the meaning of section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)).
 
@@ -125,6 +131,7 @@ The purpose of this Act is—
 <details><summary>Amendment history</summary>
 
 - Subsection (2)(b) was substituted, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
+- Section 4(2)(ba): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (2)(c) was repealed, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
 - Subsection (2)(d) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9) by substituting “section 4(1) of the Sentencing Act 2002” for “section 2 of the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 
@@ -5588,16 +5595,16 @@ IN WITNESS WHEREOF, the undersigned, being duly authorized thereto by their resp
 
 DONE at Rome, this 17th day of July 1998.
 
-**Legislative history**
+**Notes**
 
-29 May 2000 Introduction (Bill 34-1)
+### 1 General
 
-13 June 2000 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is an eprint of the International Crimes and International Criminal Court Act 2000. It incorporates all the amendments to the International Crimes and International Criminal Court Act 2000 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-8 August 2000 Reported from Foreign Affairs, Defence and Trade Committee (Bill 34-2)
+### 2 About this eprint
 
-17 August 2000 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-22, 24 August 2000 Committee of the whole House
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-5 September 2000 Third reading
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
