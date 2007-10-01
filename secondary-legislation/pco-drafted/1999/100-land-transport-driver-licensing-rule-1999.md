@@ -2,6 +2,7 @@
 title: "Land Transport (Driver Licensing) Rule 1999"
 work: "secondary-legislation/pco-drafted/1999/100"
 number: "SR 1999/100"
+made: "1999-03-31"
 gazetted: "1999-04-01"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This rule is administered in the Ministry of Transport.
 
@@ -109,7 +116,7 @@ PURSUANT to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 </details>
 
-**Driver identification card** means a card issued under section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+**Driver identification card** means a card issued under the regulations or the rules made under the Act
 
 **Endorsement** means an endorsement specified in Schedule [4](#DLM282250)
 
@@ -247,9 +254,9 @@ PURSUANT to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - (a) The carriage of passengers on any road for hire or reward by means of a motor vehicle; and includes the letting on hire of a vehicle by a person who drives the vehicle or provides a driver for the vehicle if, during the hiring, the vehicle is used for the carriage of passengers; and
 - (b) The carriage of passengers on any road, whether or not for hire or reward, by means of a large passenger service vehicle;—
 
-but does not include any service specified as an exempt service in Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of Schedule 1 of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) or in regulations referred to in that Part
+but does not include any service specified as an exempt service in the Act or in regulations or rules made under the Act
 
-**Passenger service vehicle** means a vehicle used or available for use in a passenger service for the carriage of passengers; but does not include a vehicle specified as an exempt vehicle in Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of Schedule 1 of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) or in regulations referred to in that Part
+**Passenger service vehicle** means a vehicle used or available for use in a passenger service for the carriage of passengers; but does not include a vehicle specified as an exempt vehicle in the Act or in regulations or rules made under the Act
 
 **pivot steer vehicle** means a vehicle with a chassis that is split into 2 dependent parts connected by a permanent steering pivot
 
@@ -401,11 +408,20 @@ but does not include any service specified as an exempt service in Part [1](http
   - (ii) The towing or carrying vehicle is not designed or adapted for the purpose of towing or carrying motor vehicles; or
 - (c) The towing or carrying of a vehicle by a person who owns the vehicle; or
 - (d) Any service where the Director has, in writing, notified the operator that the nature of the service is such that the carriage of vehicles should be treated as the carriage of goods; or
-- (e) Any service specified as an exempt service in Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of Schedule 1 of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) or in regulations referred to in that Part:
+- (e) any service specified as an exempt service in the Act or in the regulations or rules made under the Act
 
 **Vehicle recovery service vehicle** means a vehicle used in a vehicle recovery service for towing or carrying on a road any motor vehicle; but does not include a vehicle that is not designed or adapted for the purpose of towing or carrying motor vehicles.
 
 (2) For the of this rule, in a year that is not a leap year, birthdays and other dates that would otherwise occur on 29 February are deemed to occur on 28 February.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2(1) **driver identification card**: substituted, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 2(1) **passenger service**: amended, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 2(1) **passenger service vehicle**: amended, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 2(1) **vehicle recovery service** paragraph (e): substituted, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+
+</details>
 
 <a id="DLM281314"></a>
 
@@ -896,9 +912,7 @@ The holder of a driving instructor endorsement must—
 (1) A person must hold a passenger endorsement if that person drives—
 
 - (a) A motor vehicle that is operated in a passenger service; or
-- (b) A motor vehicle not being operated in a passenger service but which is carrying a passenger or passengers if—
-  - (i) the carriage of passengers is made using a vehicle provided by a passenger; and
-  - (ii) the driver is paid for the carriage.
+- (b) *\[Revoked\]*
 
 (2) Despite subclause [(1)](#DLM281374), a passenger endorsement is not required if the transport is provided in any of the following situations:
 
@@ -925,6 +939,7 @@ The holder of a driving instructor endorsement must—
 
 <details><summary>Amendment history</summary>
 
+- Clause 26(1)(b): revoked, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Subclause (1)(b)(i) and (ii) were substituted, as from 1 June 2006, by clause [12(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (2)(f) was substituted, as from 1 June 2006, by clause [12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (2)(g) and (h) were inserted, as from 1 June 2006, by clause [12(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375697) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
@@ -1056,29 +1071,22 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 #### 35 Criteria and procedure in relation to fit and proper person test
 
-(1) In determining whether the applicant for, or the holder of, an endorsement specified in column 1 of the table to this subclause is a fit and proper person for the purposes of this rule, the Director may have regard to, and give such relative weight as the Director thinks fit, to the criteria in section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) set out in column 2 of the table to this subclause in relation to that type of endorsement.
+(1) In determining whether the applicant for, or the holder of, an endorsement specified in column 1 of the table to this subclause is a fit and proper person for the purposes of this rule, the Director may consider, and give such relative weight as the Director thinks fit to, the criteria in subpart 2 of [Part 4A](../../../act/public/1998/110-land-transport-act-1998.md#DLM434587) of the Act set out in column 2 of the table to this subclause in relation to that type of endorsement.
 
-**Table to Clause [35(1)](#DLM281504)**
+**Table to clause 35(1)**
 
-| Type of endorsement | Criteria in section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) |
+|  |  |
 | --- | --- |
-| Driving instructor | 24(1) |
-|  | 24(2)(a) |
-|  | 24(2)(d) |
-|  | 24(3) |
-| Passenger | 24(1) |
-|  | 24(2)(a) (in the case of a person who is driving or intends to drive small passenger vehicles) |
-|  | 24(2)(b) (in the case of a person who is driving or intends to drive large passenger service vehicles) |
-|  | 24(2)(d) |
-|  | 24(3) |
-| Testing officer | 24(1) |
-|  | 24(2)(a) |
-|  | 24(2)(d) |
-|  | 24(3) |
-| Vehicle recovery | 24(1) |
-|  | 24(2)(a) |
-|  | 24(2)(d) |
-|  | 24(3) |
+| **Type of endorsement** | **Criteria in subpart 2 of [Part 4A](../../../act/public/1998/110-land-transport-act-1998.md#DLM434587) of Act** |
+| Driving instructor | [section 30C](../../../act/public/1998/110-land-transport-act-1998.md#DLM434593) |
+|  | [section 30D](../../../act/public/1998/110-land-transport-act-1998.md#DLM434594) |
+| Passenger | [section 30C](../../../act/public/1998/110-land-transport-act-1998.md#DLM434593) |
+|  | [section 30D](../../../act/public/1998/110-land-transport-act-1998.md#DLM434594) (in the case of a person who is driving or intends to drive small passenger service vehicles) |
+|  | [section 30E](../../../act/public/1998/110-land-transport-act-1998.md#DLM434595) (in the case of a person who is driving or intends to drive large passenger service vehicles) |
+| Testing officer | [section 30C](../../../act/public/1998/110-land-transport-act-1998.md#DLM434593) |
+|  | [section 30D](../../../act/public/1998/110-land-transport-act-1998.md#DLM434594) |
+| Vehicle recovery | [section 30C](../../../act/public/1998/110-land-transport-act-1998.md#DLM434593) |
+|  | [section 30D](../../../act/public/1998/110-land-transport-act-1998.md#DLM434594) |
 
 (2) The Director may, for the purpose of determining whether or not a person is a fit and proper person for the purposes of this rule,—
 
@@ -1093,6 +1101,7 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 <details><summary>Amendment history</summary>
 
+- Clause 35(1): substituted, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Subclause (1) was amended, as from 4 October 1999, by clause [13](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293681) Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302) by inserting the words “, or the holder of,”.
 
 </details>
@@ -2173,7 +2182,8 @@ the replacement licence may be issued with an expiry date that is 10 years after
   - (i) Should not be permitted to drive motor vehicles of a specified class or classes; or
   - (ii) Should only be permitted to drive motor vehicles subject to such limitations as may be warranted by the mental or physical condition of the licence holder; or
 - (e) The person is the holder of a driving instructor endorsement and fails to comply with clause [25](#DLM281371); or
-- (f) The person holds a testing officer endorsement and fails to comply with clause [32](#DLM281396).
+- (f) The person holds a testing officer endorsement and fails to comply with clause [32](#DLM281396); or
+- (g) the person is the holder of a passenger endorsement and has been prohibited from holding or obtaining a passenger endorsement under [section 29A](../../../act/public/1998/110-land-transport-act-1998.md#DLM434566) of the Act.
 
 (2) The Director may, if he or she considers it appropriate to do so, issue 1 or more of the following notices to a person to whom this clause applies:
 
@@ -2197,6 +2207,8 @@ the replacement licence may be issued with an expiry date that is 10 years after
 
 - Subclause (1)(b) was substituted, as from 1 June 2006, by clause [32](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376125) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Subclause (1)(d) was amended, as from 18 September 2004, by section [175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” wherever it occured. *See* sections [178 to 227](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Clause 82(1)(f): amended, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Clause 82(1)(g): added, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -2478,12 +2490,14 @@ The Director may approve the following courses:
   - (viii) A wheels endorsement:
 - (c) Courses assessing the driving competency of the holder of a Class 2L, 3L, 4L, or 5L licence for the purpose of waiving the requirements for that person to hold the licence for 6 months and to pass a full licence test:
 - (d) Driving improvement courses for the purposes of section [92(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435016) of the Act:
-- (e) Dangerous goods courses for the purposes of section [92(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435016) of the Act.
-- (f) courses assessing the driving experience, knowledge, and skills of a person 25 years of age or over and holding a Class 2, 3, or 4 driver licence, for the purpose of waiving the requirement for that person to hold the licence for at least 3 months.
+- (e) Dangerous goods courses for the purposes of section [92(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435016) of the Act:
+- (f) courses assessing the driving experience, knowledge, and skills of a person 25 years of age or over and holding a Class 2, 3, or 4 driver licence, for the purpose of waiving the requirement for that person to hold the licence for at least 3 months:
+- (f) work time and fatigue management courses for the purposes of [Part 4B](../../../act/public/1998/110-land-transport-act-1998.md#DLM434620) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Paragraph (f) was inserted, as from 1 June 2006, by clause [37](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376136) Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 93 second paragraph (f): added, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
 
@@ -3471,3 +3485,17 @@ This rule is an ordinary rule made under the [Land Transport Act 1998](../../../
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 April 1999.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transport (Driver Licensing) Rule 1999. It incorporates all the amendments to the Land Transport (Driver Licensing) Rule 1999 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Amendment Act 2005 (2005 No 77): [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
