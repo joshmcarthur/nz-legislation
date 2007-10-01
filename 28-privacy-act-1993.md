@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2007
+**Version as at:** 1 October 2007
 
 **Assent:** 17 May 1993
 
@@ -3358,12 +3358,25 @@ Sections [111](#DLM298400), [113](#DLM298402)
 <details><summary>Amendment history</summary>
 
 - Schedule 5 *Ministry of Justice records* Suspended sentences:repealed, on 20 September 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Medical details paragraph (a): amended, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule 5 *Police records* Medical details paragraph (b): amended, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Schedule 5 *Police records* Vehicles of interest: amended, on 20 September 2007, by [section 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Wanted persons paragraph (a): amended, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Schedule 5 *Police records* Wanted persons: amended, on 20 September 2007, by [section 4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Protection orders: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Schedule 5 *Police records* Protection orders: amended, on 20 September 2007, by [section 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Protection orders paragraph (a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Schedule 5 *Police records* Protection orders paragraph (b): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Schedule 5 *Police records* Protection orders paragraph (c): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Schedule 5 *Police records* Protection orders paragraph (d): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Schedule 5 *Police records* Restraining orders: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Schedule 5 *Police records* Restraining orders: amended, on 20 September 2007, by [section 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Restraining orders paragraph (a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Schedule 5 *Police records* Restraining orders paragraph (b): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Schedule 5 *Police records* Restraining orders paragraph (d): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Schedule 5 *Ministry of Transport records* Motor vehicles register: amended, on 20 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
 - Schedule 5 *Ministry of Transport records* Road user charges: amended, on 20 September 2007, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Department of Corrections records* Community-based sentences and conditions of release: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Schedule 5 *Department of Corrections records* Records of prisoners: substituted, on 20 September 2007, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) of the Privacy Amendment Act 2007 (2007 No 73).
 - Schedule 5 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by omitting “Transport” wherever it occurs in the third column and substituting “Land Transport Safety Authority of New Zealand.”
 - Schedule 5 was amended, as from 20 August 1993, by the same provision by omitting the heading “Ministry of Transport Records” and substituting the heading “Land Transport Safety Authority Records”, and by omitting from the second column of Schedule 5 “Ministry of Transport” where they occur in the part relating to Ministry of Transport Records, and substituting “Land Transport Safety Authority of New Zealand”.
@@ -3482,8 +3495,8 @@ Sections [111](#DLM298400), [113](#DLM298402)
 |  |  | (b) obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned). |
 | Victim identity | The name, sex, date of birth, address, and telephone number of persons who are the victims of a criminal offence in respect of which another person has been charged | Ministry of Justice (access is limited to identity details for the purpose of providing assistance to victims in accordance with the Criminal justice Act 1985, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), and the [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820)) |
 | Medical details | An indicator to identify persons who are or have been special patients under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or any former Act and the hospitals at which those persons are or have been detained as special patients, or as committed patients, or as patients within the meaning of that Act) | Land Transport New Zealand (access is limited to obtaining information for the purposes of— |
-|  |  | (a) Section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); or |
-|  |  | (b) Section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)) |
+|  |  | (a) subpart 2 of [Part 4A](../1998/110-land-transport-act-1998.md#DLM434587) of the Land Transport Act 1998; or |
+|  |  | (b) [section 19](../1998/110-land-transport-act-1998.md#DLM434536) of the Land Transport Act 1998) |
 |  |  |  |
 |  |  | Department of Corrections |
 |  |  | Ministry of Justice |
@@ -3494,7 +3507,7 @@ Sections [111](#DLM298400), [113](#DLM298402)
 |  |  |  |
 | Wanted persons | Particulars concerning persons wanted for arrest | Land Transport New Zealand |
 |  |  | Ministry of Justice (access is limited to obtaining information for the purposes of— |
-|  |  | (a) Section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md): |
+|  |  | (a) subpart 2 of [Part 4A](../1998/110-land-transport-act-1998.md#DLM434587) of the Land Transport Act 1998: |
 |  |  | (b) Carrying out the functions conferred on the Authority by [section 69(1)](../2003/118-land-transport-management-act-2003.md#DLM227588) of the Land Transport Management Act 2003: |
 |  |  | (c) Carrying out the functions conferred on the Authority by the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |
 |  |  | Department for Courts (access is limited to persons wanted in connection with fines enforcement) |
@@ -3502,15 +3515,17 @@ Sections [111](#DLM298400), [113](#DLM298402)
 |  |  | Ministry of Justice (access is limited to persons required to be located in connection with fines enforcement) |
 | Firearms licences | Particulars of persons authorised to possess firearms in accordance with the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) | Ministry of Justice (access is limited to identity details of persons who possess firearms, where that information is required for the purpose of serving orders made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)) |
 | Protection orders | Details of protection | Department of Corrections orders made under the (access is limited to Domestic Violence Act obtaining information 1995 about any offender who is subject to a protection order while also subject to— |
-|  |  | (a) a full-time custodial sentence (including while released on parole); or |
-|  |  | (b) a sentence of supervision or community work; or |
-|  |  | (c) a non-association order. |
-|  |  | Access is for the purpose of managing the offender's sentence in a manner consistent with any protection order.) |
+|  |  | (a) a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or |
+|  |  | (b) a sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; or |
+|  |  | (c) a non-association order; or |
+|  |  | (d) a sentence of home detention (including while subject to post-detention conditions). |
+|  |  | Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any protection order.) |
 | Restraining orders | Details of restraining orders made under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) | Department of Corrections (access is limited to obtaining information about any offender who is subject to a restraining order while also subject to— |
-|  |  | (a) a full-time custodial sentence (including while released on parole); or |
-|  |  | (b) a sentence of supervision or community work; or |
+|  |  | (a) a full-time custodial sentence (including while released on parole or subject to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or |
+|  |  | (b) a sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; or |
 |  |  | (c) a non-association order. |
-|  |  | Access is for the purpose of managing the offender's sentence in a manner consistent with any restraining order.) |
+|  |  | (d) a sentence of home detention (including while subject to post-detention conditions). |
+|  |  | Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any restraining order.) |
 
 <a id="DLM299166"></a>
 
@@ -3557,7 +3572,7 @@ Sections [111](#DLM298400), [113](#DLM298402)
 
 | Subject | Description | Access Available to |
 | --- | --- | --- |
-| Community-based sentences and conditions of release | Particulars of persons (a) released on probation or parole, or released on conditions under Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), or sentenced to community service, periodic detention, supervision, or a community programme; or (b) released on parole, home detention, or compassionate release under subpart 2 of Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or sentenced to supervision or community work. | Police (access is limited to— |
+| Community-based sentences, sentences of home detention, and conditions of release | Particulars of persons (a) released on probation or parole, or released on conditions under Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), or sentenced to community service, periodic detention, supervision, or a community programme; or (b) released on parole, home detention, or compassionate release under subpart 2 of Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or sentenced to supervision, intensive supervision, community work, community detention, or home detention. | Police (access is limited to— |
 | (a) the person's area of reporting: |  |  |
 | (b) in the case of a person released from a prison, the conditions of the person's release (whether imposed on release or imposed or varied subsequently, and including any direction issued to that person by a probation officer) |  |  |
 |  |  |  |
@@ -3637,7 +3652,7 @@ Section [129(3)](#DLM298439)
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3648,3 +3663,7 @@ This eprint has not been officialised. For more information about officialisatio
 [Privacy Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) (2007 No 73)
 
 Building Societies Amendment Act 2007 (2007 No 43): [section 8(2)](../2007/43-building-societies-amendment-act-2007.md#DLM968068)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
+
+Land Transport Amendment Act 2005 (2005 No 77): [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
