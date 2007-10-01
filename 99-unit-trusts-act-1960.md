@@ -9,9 +9,15 @@ assent: "1960-10-25"
 
 # Unit Trusts Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 25 October 1960
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -85,7 +91,7 @@ An Act to provide for regulating the operations of unit trusts
 
 </details>
 
-**portfolio investment entity**
+**portfolio investment entity** means a portfolio investment entity within the meaning of the Income Tax Act 2004
 
 **Registrar** means the Registrar of Companies; and includes the Deputy Registrar of Companies
 
@@ -137,6 +143,12 @@ An Act to provide for regulating the operations of unit trusts
 </details>
 
 (2) Section 63 of the Companies Act 1955 shall apply to interests in a unit trust as if they were shares.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **portfolio investment entity**: inserted, on 1 October 2007, by [section 246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM325421"></a>
 
@@ -367,11 +379,19 @@ in respect of the trust, together with a summary of any amendments of the trust 
 
 </details>
 
-<a id="DLM325459"></a>
+<a id="DLM1096804"></a>
 
 #### 12A Implied provision in trust deed of portfolio investment entity
 
-*\[Not-in-force\]*
+(1) The provision in subsection (2) shall be implied in every trust deed relating to a unit trust for which the trustee is a portfolio investment entity, notwithstanding anything to the contrary in the deed.
+
+(2) Where any money, investments or other property of the unit trust is employed in an activity carried on as a portfolio investment entity, the manager may adjust the interests in the unit trust of the beneficiaries in the way required by section HL 7 of the Income Tax Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 12A: inserted, on 1 October 2007, by [section 247](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401921) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM325460"></a>
 
@@ -750,3 +770,17 @@ The names and the date of commencement of operation of any other unit trusts con
 #### 20
 
 If the statement by the manager of the unit trust is issued after any date on which the manager is required to file a statement under paragraph [(b)](#DLM325471) of subsection (1) of section 20 of this Act with the District Registrar, the statement by the manager shall set out the particulars required to be set out in the last statement required to be so filed under that paragraph.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Unit Trusts Act 1960. It incorporates all the amendments to the Unit Trusts Act 1960 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918), [247](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401921)
