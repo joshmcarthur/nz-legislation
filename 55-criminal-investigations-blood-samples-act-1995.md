@@ -9,11 +9,17 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 24 October 1995
 
-This Act is administered in the Ministry of Justice
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
@@ -190,14 +196,6 @@ and **convicted** has a corresponding meaning
 
 **Forensic comparison** means the comparison of a DNA profile stored in a DNA profile databank with another DNA profile, where that comparison is undertaken for the purpose of confirming or disproving the involvement of any person in the commission of an offence
 
-**home detention** has the same meaning as in section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)
-
-<details><summary>Amendment history</summary>
-
-- home detention: this definition was inserted, as from 15 April 2004, by section [5(6)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
-
-</details>
-
 **independent adult**, in relation to a suspect under the age of 17 years who has consented to the taking of a bodily sample as a result of a suspect request or a Part [2A](#DLM369225) request and who has elected to take a buccal sample himself or herself, means,—
 
 - (a) if a parent or other person having the care of the suspect is present under section [50(1)(b)](#DLM369558), that parent or person; or
@@ -336,6 +334,13 @@ whichever is the later
 
 (3) *\[Not-in-force\]*
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **home detention**: repealed, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- home detention: this definition was inserted, as from 15 April 2004, by section [5(6)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
+
+</details>
+
 <a id="DLM369020"></a>
 
 #### 3 Act to bind the Crown
@@ -395,7 +400,7 @@ This Act binds the Crown.
 (3) To avoid doubt, a person is not detained under a sentence of imprisonment under subsection [(1)](#DLM369024) if he or she has been convicted of a relevant offence and in relation to that offence he or she is—
 
 - (a) serving a sentence of imprisonment by way of home detention; or
-- (ab) *\[Not-in-force\]*
+- (ab) subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002
 - (b) detained in a prison subject to an interim recall order.
 
 <details><summary>Amendment history</summary>
@@ -404,6 +409,7 @@ This Act binds the Crown.
 - Subsection (1)(a) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Subsection (1)(c) was substituted, as from 1 September 2004, by section [50(3)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224533) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261165) [Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261160) (SR 2004/147).
 - Subsection (1)(d) was inserted, as from 1 September 2004, by section [50(3)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224533) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261165) [Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261160) (SR 2004/147).
+- Section 4A(3)(ab): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3)(b) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
 </details>
@@ -1024,18 +1030,21 @@ the Judge shall, where possible, appoint that lawyer under this section to repre
 
 (3) If a Judge believes good reasons exist why the respondent must attend to give a bodily sample at the place, on the date, or at the place and on the date specified in the suspect compulsion order or juvenile compulsion order, the Judge may include the condition that the respondent must attend to give the sample at the place, on the date, or at the place and on the date specified in the order.
 
-(4) If a respondent is serving a sentence by way of home detention, a suspect compulsion order or juvenile compulsion order must include the following conditions:
+(4) If a respondent is serving a sentence of imprisonment by way of home detention or a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 or is on parole subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002, a suspect compulsion order or juvenile compulsion order must include the following conditions:
 
-- (a) that the respondent must give a bodily sample at the residence at which the respondent is detained; and
+- (a) that the respondent must give a bodily sample at the residence at which the respondent is detained or is required to remain; and
 - (b) that the respondent and a member of the police may not agree to vary the place at which the person is to give the sample, but may agree to vary the date on which the person is to give the sample to a date earlier than the date specified in the order unless a Judge has included a condition in the order under subsection [(3)](#DLM369221) requiring the person to attend to give the sample on the date specified in the order.
 
-(5) Despite subsection [(4)(a)](#DLM369221), a Judge may include a condition in a suspect compulsion order or juvenile compulsion order that a respondent serving a sentence by way of home detention give a sample at a place other than the residence at which the person is detained, if the Judge is of the view that it is necessary to do so on account of the respondent's state of health.
+(5) Despite subsection (4)(a), a Judge may include a condition in a suspect compulsion order or juvenile compulsion order that a respondent give a sample at a place other than the residence at which the person is detained or is required to remain, if the Judge is of the view that it is necessary to do so on account of the respondent's state of health.
 
 (6) A condition included in a suspect compulsion order or juvenile compulsion order under any of subsections [(2) to (5)](#DLM369221) is subject to any condition included in the order under subsection [(1)](#DLM369221).
 
 <details><summary>Amendment history</summary>
 
 - Sections 24A and 24B were inserted, as from 15 April 2004, by section [18](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221496) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
+- Section 24A(4): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 24A(4)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 24A(5): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -1647,18 +1656,21 @@ Where subsection [(4)(c)](#DLM369280) or subsection [(6)(b)](#DLM369280) of sect
 - (k) a summary of the provisions of section [27](#DLM369249) relating to the use of any DNA profile obtained from the sample:
 - (l) any other particulars that may be prescribed.
 
-(3) If a databank compulsion notice is issued in relation to a person who is serving a sentence by way of home detention, the notice must contain—
+(3) If a databank compulsion notice is issued in relation to a person who is serving a sentence of imprisonment by way of home detention or a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002, or is on parole subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002, the notice must contain—
 
 - (a) the particulars in subsection [(2)(a)](#DLM369288) and [(d) to (l)](#DLM369288); but
 - (b) instead of the particulars in subsection [(2)(b)](#DLM369288) and [(c)](#DLM369288), the following particulars:
-  - (i) a statement that the person must give a bodily sample at the residence at which the person is detained; and
+  - (i) a statement that the person must give a bodily sample at the residence at which the person is detained or is required to remain; and
   - (ii) a statement that the person and a member of the police may not agree to vary the place at which the sample is to be given, but may agree to vary the date on which the person is to attend to give the sample to a date earlier than the date specified in the notice.
 
-(4) Despite subsection [(3)(b)(i)](#DLM369288), a commissioned officer of the police may state in a databank compulsion notice that a person serving a sentence by way of home detention may give a bodily sample at a place other than the residence at which the person is detained, if the commissioned officer of the police issuing the notice is of the view that it is necessary to do so on account of the person's health.
+(4) Despite subsection (3)(b)(i), a commissioned officer of the police may state in a databank compulsion notice that a person may give a bodily sample at a place other than the residence at which the person is detained or is required to remain, if the commissioned officer of the police issuing the notice is of the view that it is necessary to do so on account of the person's health.
 
 <details><summary>Amendment history</summary>
 
 - Sections 39A to 39D were inserted, as from 15 April 2004, by section [23](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222113) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
+- Section 39A(3): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 39A(3)(b)(i): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 39A(4): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -1686,7 +1698,7 @@ Where subsection [(4)(c)](#DLM369280) or subsection [(6)(b)](#DLM369280) of sect
 
 (1) A commissioned officer of the police who issues a databank compulsion notice must specify in the notice the place where and the date on which the person to whom the notice relates is to attend to give a bodily sample.
 
-(2) If a person to whom a databank compulsion notice relates is serving a sentence by way of home detention, the place the commissioned officer of the police must specify under subsection [(1)](#DLM369292) must be the residence at which the person is detained, unless the commissioned officer of the police is of the view that it is necessary for the person to give the sample at another place on account of the person's state of health.
+(2) If a person to whom a databank compulsion notice relates is serving a sentence of imprisonment by way of home detention or a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002, or is on parole subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002, the place the commissioned officer of the police must specify under subsection (1) must be the residence at which the person is detained or is required to remain, unless the commissioned officer of the police is of the view that it is necessary for the person to give the sample at another place on account of the person's state of health.
 
 (3) If a person to whom a databank compulsion notice relates is not detained under a sentence of imprisonment for the relevant offence in relation to which the notice is issued at the time the notice is served, the date specified in the notice under subsection [(1)](#DLM369292)—
 
@@ -1703,6 +1715,7 @@ Where subsection [(4)(c)](#DLM369280) or subsection [(6)(b)](#DLM369280) of sect
 <details><summary>Amendment history</summary>
 
 - Sections 39A to 39D were inserted, as from 15 April 2004, by section [23](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222113) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
+- Section 39C(2): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -2178,23 +2191,23 @@ Where subsection [(4)(c)](#DLM369280) or subsection [(6)(b)](#DLM369280) of sect
 
 <a id="DLM369545"></a>
 
-#### 46A Home detainee to attend to give bodily sample
+#### 46A Person detained or required to remain at residence to attend to give bodily sample
 
-(1) An agreement reached, under section [24A(4)(b)](#DLM369221) or section [39A(3)(b)(ii)](#DLM369288), between a person serving a sentence by way of home detention and a member of the police to vary the date on which a bodily sample is to be taken pursuant to a compulsion order or databank compulsion notice is of no effect unless it has been approved by the probation officer supervising the person who is serving his or her sentence by way of home detention.
+(1) An agreement reached, under [section 24A(4)(b)](#DLM369221) or [section 39A(3)(b)(ii)](#DLM369288), between a person serving a sentence of imprisonment by way of home detention or a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002, or on parole subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002, and a member of the police to vary the date on which a bodily sample is to be taken, pursuant to a compulsion order or databank compulsion notice, is of no effect unless it has been approved by the probation officer supervising that person.
 
-(2) Subsection [(3)](#DLM369545) applies if—
+(2) Subsection (3) applies if—
 
-- (a) a condition is included in a suspect compulsion order or juvenile compulsion order under section [24A(5)](#DLM369221); or
-- (b) a statement is included in a databank compulsion notice under section [39A(4)](#DLM369288).
+- (a) a condition is included in a suspect compulsion order or juvenile compulsion order under [section 24A(5)](#DLM369221); or
+- (b) a statement is included in a databank compulsion notice under [section 39A(4)](#DLM369288).
 
 (3) If this subsection applies,—
 
-- (a) the police must, as soon as is practicable, give the Department of Corrections notice of the need for the home detainee to leave his or her place of detention for the purposes of having a bodily sample taken pursuant to a compulsion order or databank compulsion notice; and
-- (b) section [46(5)](#DLM369538) and [(6)](#DLM369538) applies with all necessary modifications.
+- (a) the police must, as soon as practicable, give the Department of Corrections notice of the need for the person to leave the place where he or she is detained or required to remain for the purposes of having a bodily sample taken pursuant to a compulsion order or databank compulsion notice; and
+- (b) [section 46(5) and (6)](#DLM369538) applies with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 46A was inserted, as from 15 April 2004, by section [24(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222135) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
+- Section 46A: substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -3282,3 +3295,17 @@ s [2](#DLM368913)
 - Part 2 was amended, as from 20 May 2005, by section [10](../2005/41-crimes-amendment-act-2005.md#DLM346419) Crimes Amendment Act 2005 (2005 No 41) by inserting after item relating to section 302 the items relating to the Crimes Act 1961 (before commencement of the Crimes Amendment Act 2005).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Criminal Investigations (Bodily Samples) Act 1995. It incorporates all the amendments to the Criminal Investigations (Bodily Samples) Act 1995 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
