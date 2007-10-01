@@ -2,6 +2,7 @@
 title: "Fisheries (South-East Area Commercial Fishing) Regulations 1986"
 work: "secondary-legislation/pco-drafted/1986/219"
 number: "SR 1986/219"
+made: "1986-09-02"
 gazetted: "1986-09-04"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Agriculture and Fisheries.
 
@@ -894,6 +901,20 @@ No commercial fisher shall use a set net in those waters lying within an area bo
 
 </details>
 
+<a id="DLM1092701"></a>
+
+#### 3F Unattended set nets in East Otago taiapure
+
+(1) A commercial fisher who uses a set net in East Otago taiapure must, at all times, remain in the immediate vicinity of the set net.
+
+(2) In this regulation, **East Otago taiapure** means the area described in the [Schedule](../1999/210-fisheries-east-otago-taiapure-order-1999.md#DLM288988) to the Fisheries (East Otago Taiapure) Order 1999.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3F: inserted, on 1 October 2007, by [regulation 4](../2007/249-fisheries-south-east-area-commercial-fishing-amendment-regulations-2007.md#DLM972123) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2007 (SR 2007/249).
+
+</details>
+
 <a id="DLM110341"></a>
 
 #### 4 Trawling prohibited
@@ -975,8 +996,8 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
   - (i) the latitudes 42°42′S and 42°45′S; and
   - (ii) the longitudes 179°51′W and 179°55′W:
 - (d) the area located in fisheries management area 4 that is bounded by—
-  - (i) the latitudes 44°06′S and 44°09′S; and
-  - (ii) the longitudes 174°40′W and 174°52′W:
+  - (i) the latitudes 44°11'S and 44°07'S; and
+  - (ii) the longitudes 174°48'W and 174°39'W:
 - (e) the area located in fisheries management area 4 that is bounded by—
   - (i) the latitudes 44°33′S and 44°56′S; and
   - (ii) the longitudes 173°57′W and 174°25′W.
@@ -984,6 +1005,7 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 <details><summary>Amendment history</summary>
 
 - Regulation 4C was inserted, as from 10 May 2001, by regulation [3](../2001/67-fisheries-south-east-area-commercial-fishing-amendment-regulations-2001.md#DLM24823) Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2001 (SR 2001/67).
+- Regulation 4C(2)(d): substituted, on 1 October 2007, by [regulation 5](../2007/249-fisheries-south-east-area-commercial-fishing-amendment-regulations-2007.md#DLM972126) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2007 (SR 2007/249).
 
 </details>
 
@@ -1866,12 +1888,13 @@ No commercial fisher may—
 
 #### 12 Offences
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of the regulations [3(3)](#DLM110319), [3E](#DLM110338), [4B(4)](#DLM110348), [7(e)](#DLM110384), [10AA](#DLM110714), [10C](#DLM110722), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of the regulations [3(3)](#DLM110319), [3E](#DLM110338), [3F,](#DLM1092701) [4B(4)](#DLM110348), [7(e)](#DLM110384), [10AA](#DLM110714), [10C](#DLM110722), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040).
 
 (2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations [2A](#DLM110305), [2B](#DLM110310), [2C](#DLM110316), [3(1)](#DLM110319), [(2)](#DLM110319), or [(4)](#DLM110319), [3A](#DLM110324), [3C](#DLM110332), [3D](#DLM110335), [4](#DLM110341), [4A](#DLM110344), [4B(1)](#DLM110348), [4C](#DLM110355),[5 to 5B](#DLM110358), [6](#DLM110372), [6A](#DLM110380), [7(a) to (d)](#DLM110384), [7A](#DLM110391), [8](#DLM110394) to [8B](#DLM110700), [10](#DLM110705), [10A](#DLM110707), [10B](#DLM110720), [11A](#DLM110737), , [11D to 11F](#DLM110763), [11H(2)](#DLM110779) and [(3)](#DLM110779), [11J](#DLM110790), [11L to 11O](#DLM111016), [11P(2)](#DLM111040), or [11Q](#DLM111046).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 12(1): amended, on 1 October 2007, by [regulation 6](../2007/249-fisheries-south-east-area-commercial-fishing-amendment-regulations-2007.md#DLM972127) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2007 (SR 2007/249).
 - Subclause (1) was amended by regulation 5 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 8 (SR 1989/322) by inserting the words “, or regulations 11A to 11M”.
 - Subclause (1) was amended by regulation 3 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1994/28) by substituting the expression “4 to 8A” for the expression “4 to 8”.
 - Subclause (1) was amended, as from 1 October 1995, by regulation [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) Fisheries Amendment Act 1995 (1995 No 51) by inserting the words “or regulations 10A to 10C”.
@@ -1913,3 +1936,17 @@ These regulations should be considered in conjunction with the Fisheries (Commer
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 4 September 1986.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (South-East Area Commercial Fishing) Regulations 1986 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2007](../2007/249-fisheries-south-east-area-commercial-fishing-amendment-regulations-2007.md#DLM972114) (SR 2007/249)
