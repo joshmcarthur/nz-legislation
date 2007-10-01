@@ -9,9 +9,15 @@ assent: "1975-09-19"
 
 # Fire Service Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 19 September 1975
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Internal Affairs.
 
@@ -1458,7 +1464,7 @@ Provided that, in the case of a person to whom paragraph [(b)](#DLM433195) of th
 - (e) providing early childhood facilities (other than in a household unit):
 - (f) providing nursing, medical, or geriatric care (other than in a household unit):
 - (g) providing specialised care for persons with disabilities (other than in a household unit):
-- (h) providing accommodation for persons under lawful detention (not being persons subject to home detention).
+- (h) providing accommodation for persons under lawful detention (not being persons serving a sentence of home detention, or community detention, or serving a sentence of imprisonment on home detention, or on parole subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002).
 
 (2) However, in sections [21B to 21H](#DLM433225), **relevant building** does not include—
 
@@ -1468,6 +1474,7 @@ Provided that, in the case of a person to whom paragraph [(b)](#DLM433195) of th
 <details><summary>Amendment history</summary>
 
 - Section 21A was inserted, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
+- Section 21A(1)(h): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3) was amended, as from 2 September 1996, by section 4(a) Fire Service Amendment Act 1996 (1996 No 122) by inserting the words “or section 47A of the Building Act 1991”.
 - Subsection (3) was amended, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72) by substituting the words “or section 118 of the Building Act 2004” for the words “or section 47A of the Building Act 1991”. *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
 - Subsection (8)(a) was amended, as from 2 September 1996, by section 4(b) Fire Service Amendment Act 1996 (1996 No 122) by substituting the words “at intervals of not more than 6 months” for the words “at not less than 6-monthly intervals”.
@@ -4189,3 +4196,17 @@ Any offshore installation for petroleum mining operations as defined in the Petr
 #### 21
 
 Any pipeline, electricity cable, or telecommunications cable which is located on the sea floor.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fire Service Act 1975. It incorporates all the amendments to the Fire Service Act 1975 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
