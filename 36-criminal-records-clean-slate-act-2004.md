@@ -9,9 +9,17 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 16 May 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -110,7 +118,7 @@ In this Act, unless the context otherwise requires,—
 - (a) an agency that holds or has access to information described in Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
 - (b) the Department of Labour, the Inland Revenue Department, and the New Zealand Customs Service
 
-**non-custodial sentence** includes, but is not limited to, a community-based sentence, a sentence of a fine or reparation, a suspended sentence of imprisonment, and a specified order
+**non-custodial sentence** includes, but is not limited to, a community-based sentence, a sentence of home detention, a sentence of a fine or reparation, a suspended sentence of imprisonment, and a specified order
 
 **offence** means any act or omission for which a person may be punished under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) or any other enactment, whether on conviction on indictment or on summary conviction
 
@@ -213,6 +221,12 @@ In this Act, unless the context otherwise requires,—
 - (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of vehicles or parking places or transport stations
 
 **use** in relation to a criminal record, means to make a decision in relation to the record, or take any action in reliance on the record.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **non-custodial sentence**: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
 
 <a id="DLM280896"></a>
 
@@ -502,16 +516,16 @@ The clean slate scheme applies—
 - (a) to an answer given on or after the commencement of this Act by an eligible individual to a question asked about his or her criminal record before the commencement of this Act; and
 - (b) to a response given on or after the commencement of this Act to a request made before the commencement of this Act for the disclosure of an individual's criminal record or information about an individual's criminal record if, on the commencement of this Act, the individual to whom the request relates has become an eligible individual.
 
-**Legislative history**
+**Notes**
 
-11 December 2001 Introduction (Bill 183-1)
+### 1 General
 
-2 May 2002 First reading and referral to Justice and Electoral Committee
+This is an eprint of the Criminal Records (Clean Slate) Act 2004. It incorporates all the amendments to the Criminal Records (Clean Slate) Act 2004 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-25 July 2003 Reported from Justice and Electoral Committee (Bill 183-2)
+### 2 About this eprint
 
-2 December 2003 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-4 May 2004 Committee of the whole House (Bill 183-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-11 May 2004 Third reading
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
