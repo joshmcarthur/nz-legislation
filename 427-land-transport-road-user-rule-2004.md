@@ -2,6 +2,7 @@
 title: "Land Transport (Road User) Rule 2004"
 work: "secondary-legislation/pco-drafted/2004/427"
 number: "SR 2004/427"
+made: "2004-12-06"
 gazetted: "2004-12-16"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This rule is administered in the Ministry of Transport.
 
@@ -389,6 +396,8 @@ In this rule, unless the context otherwise requires,—
 
 **school crossing point** means a school crossing point established in accordance with clause 8.4 of Land Transport Rule 54002: Traffic Control Devices 2004
 
+**service brake** means a brake for intermittent use that is designed for the purpose of slowing down and stopping a vehicle
+
 **shared zone** means a length of roadway intended to be used by pedestrians and vehicles
 
 **signalling device** means a vehicle lamp by means of which the driver can indicate the driver's manoeuvring intentions; and includes a stop lamp and a direction-indicator lamp
@@ -399,7 +408,7 @@ In this rule, unless the context otherwise requires,—
 
 **static roll threshold compliance certificate** means the document referred to in paragraph 3.6(1)(b) of Land Transport Rule 41001: Vehicle Dimensions and Mass 2002
 
-**stop lamp** means a lamp that is designed to operate when the brake pedal is depressed
+**stop lamp** means a lamp that is designed to operate when the service brake is activated
 
 **traction engine** means a vehicle that—
 
@@ -482,6 +491,13 @@ In this rule, unless the context otherwise requires,—
 - (a) a scene lamp; and
 - (b) a spot lamp; and
 - (c) an alley lamp.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1.6 **service brake**: inserted, on 1 October 2007, by [clause 6(1)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 1.6 **stop lamp**: substituted, on 1 October 2007, by [clause 6(2)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+
+</details>
 
 <a id="DLM303037"></a>
 
@@ -982,17 +998,33 @@ A driver must make way, by stopping if necessary, as soon as practicable with sa
 
 #### 4.2 Giving way where vehicles are controlled by same type of sign or in absence of signs
 
-(1) This clause applies if a driver is approaching or entering an intersection on a roadway where—
+(1) This clause applies if—
 
-- (a) neither the vehicles moving in the direction in which the driver is travelling, nor the vehicles approaching from another direction, are controlled by a stop sign or a give-way sign at or near the intersection; or
-- (b) both the vehicles moving in the direction in which the driver is travelling, and the vehicles approaching from another direction, are controlled by a stop sign at or near the intersection; or
-- (c) both the vehicles moving in the direction in which the driver is travelling, and the vehicles approaching from another direction, are controlled by a give-way sign at or near the intersection.
+- (a) neither the vehicles moving in the direction in which a driver is travelling, nor the vehicles approaching from another direction, are controlled by a stop sign or a give-way sign; or
+- (b) both the vehicles moving in the direction in which a driver is travelling, and the vehicles approaching from another direction, are controlled by a stop sign at or near an intersection; or
+- (c) both the vehicles moving in the direction in which a driver is travelling, and the vehicles approaching from another direction, are controlled by a give-way sign at or near an intersection.
 
-(2) A driver turning or about to turn must give way to any vehicle not making a turn, and a driver turning or about to turn to his or her left must give way to any vehicle approaching from the opposite direction and lawfully turning or about to turn to its right.
+(2) A driver changing lanes or about to change lanes, or turning or about to turn, must give way to any vehicle not changing lanes, or not making a turn.
+
+(2A) A driver turning or about to turn to his or her left must give way to any vehicle approaching from the opposite direction and lawfully turning or about to turn to its right.
 
 (3) A driver approaching or crossing an intersection must give way to any vehicle approaching or crossing the intersection from his or her right.
 
 [SR 1976/227](../1976/227-traffic-regulations-1976.md#DLM50037) r [9(3)](../1976/227-traffic-regulations-1976.md#DLM50848), [(4)](../1976/227-traffic-regulations-1976.md#DLM50830)
+
+<details><summary>Amendment history</summary>
+
+- Clause 4.2(1): amended, on 1 October 2007, by [clause 7(1)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1)(a): amended, on 1 October 2007, by [clause 7(2)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1)(a): amended, on 1 October 2007, by [clause 7(3)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1)(b): amended, on 1 October 2007, by [clause 7(4)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1)(b): amended, on 1 October 2007, by [clause 7(5)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1)(c): amended, on 1 October 2007, by [clause 7(6)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(1)(c): amended, on 1 October 2007, by [clause 7(7)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(2): substituted, on 1 October 2007, by [clause 7(8)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 4.2(2A): inserted, on 1 October 2007, by [clause 7(8)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+
+</details>
 
 <a id="DLM303077"></a>
 
@@ -1837,7 +1869,7 @@ A driver must not operate a motor vehicle on a road unless that motor vehicle ha
 - (f) an amber beacon fitted to a vehicle operated in accordance with a traffic management plan approved by a road controlling authority; or
 - (g) an amber beacon fitted to a vehicle for use when the vehicle is stationary or being driven slowly and the operation of the beacon is necessary to warn other road users of a hazard due to the presence of the vehicle or of persons carrying out a lawful activity on the road in the vicinity of the vehicle.
 
-(2) A device that allows dipped beam headlamps to flash alternately may be used by—
+(2) A device that allows headlamps to flash alternately may be used by—
 
 - (a) an emergency vehicle being operated in an emergency:
 - (b) a pilot vehicle being operated in compliance with Land Transport Rule 41001: Vehicle Dimensions and Mass 2002.
@@ -1845,6 +1877,12 @@ A driver must not operate a motor vehicle on a road unless that motor vehicle ha
 (3) The device referred to in subclause (2) may not be used during the hours of darkness.
 
 [SR 1976/227](../1976/227-traffic-regulations-1976.md#DLM50037) r [67](../1976/227-traffic-regulations-1976.md#DLM51568)
+
+<details><summary>Amendment history</summary>
+
+- Clause 8.5(2): amended, on 1 October 2007, by [clause 8](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971938) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+
+</details>
 
 <a id="DLM303650"></a>
 
@@ -1870,9 +1908,15 @@ The direction-indicator lamps on a motor vehicle may be flashed simultaneously a
 
 (2) A driver must not park or leave any goods vehicle that is a heavy motor vehicle or a vehicle fitted with a flat deck or tray for the carnage of goods (whether or not it is equipped with sideboards or tail boards) on any roadway during the hours of darkness unless it displays a rearward-facing position lamp that is visible.
 
-(3) The driver of a motor vehicle that is standing or has stopped on a road for a temporary purpose (for example, to enable the driver to read a map) must use either the forward-facing position lamp or lamps, or the dipped-beam headlamp or lamps.
+(3) The driver of a motor vehicle that is standing or has stopped on a road for a temporary purpose during the hours of darkness (for example, to enable the driver to read a map) must use either the forward-facing position lamp or lamps, or the dipped-beam headlamp or lamps.
 
 [SR 1976/227](../1976/227-traffic-regulations-1976.md#DLM50037) r [37(4)](../1976/227-traffic-regulations-1976.md#DLM51093), [(5)](../1976/227-traffic-regulations-1976.md#DLM51093)
+
+<details><summary>Amendment history</summary>
+
+- Clause 8.7(3): amended, on 1 October 2007, by [clause 9](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971939) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+
+</details>
 
 <a id="DLM303652"></a>
 
@@ -2383,3 +2427,17 @@ Part [11](#DLM303665) sets out the requirements for particular road users includ
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 16 December 2004.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transport (Road User) Rule 2004. It incorporates all the amendments to the Land Transport (Road User) Rule 2004 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport (Road User) Amendment Rule 2007 (SR 2007/240)
