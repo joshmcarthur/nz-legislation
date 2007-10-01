@@ -9,9 +9,17 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 3 June 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Department of Corrections.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -213,9 +221,13 @@ This Act is the Corrections Act 2004.
 
 - (a) a prisoner:
 - (b) a person who is subject to a community-based sentence:
+- (a) a prisoner:
+- (b) a person who is subject to a community-based sentence:
+- (c) a person who is subject to a sentence of home detention:
+- (d) a person who is serving a sentence of imprisonment on home detention:
+- (e) a person who is subject to conditions under the Parole Act 2002 or under [section 80N](../2002/9-sentencing-act-2002.md#DLM136414) or [93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002
 - (c) a person who is on home detention:
 - (d) a person who is subject to conditions under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or under section [93](../2002/9-sentencing-act-2002.md#DLM136469) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)
-- (e) *\[Not-in-force\]*
 
 **Police Complaints Authority** includes any employee of the Authority
 
@@ -345,6 +357,11 @@ This Act is the Corrections Act 2004.
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 15 December 2005, by section [3](../2005/97-corrections-amendment-act-2005.md#DLM361178) Corrections Amendment Act 2005 (2005 No 97) by substituting “Act” for “section” where it first appears.
+- Section 3(1) **person under control or supervision** second paragraph (a): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) **person under control or supervision** second paragraph (b): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) **person under control or supervision** first paragraph (c): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) **person under control or supervision** first paragraph (d): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) **person under control or supervision** paragraph (e): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -362,12 +379,18 @@ This Act binds the Crown.
 
 (1) The purpose of the corrections system is to improve public safety and contribute to the maintenance of a just society by—
 
-- (a) ensuring that the community-based and custodial sentences and related orders that are imposed by the courts and the New Zealand Parole Board are administered in a safe, secure, humane, and effective manner; and
+- (a) ensuring that the community-based sentences, sentences of home detention, and custodial sentences and related orders that are imposed by the courts and the New Zealand Parole Board are administered in a safe, secure, humane, and effective manner; and
 - (b) providing for corrections facilities to be operated in accordance with rules set out in this Act and regulations made under this Act that are based, amongst other matters, on the United Nations Standard Minimum Rules for the Treatment of Prisoners; and
 - (c) assisting in the rehabilitation of offenders and their reintegration into the community, where appropriate, and so far as is reasonable and practicable in the circumstances and within the resources available, through the provision of programmes and other interventions; and
 - (d) providing information to the courts and the New Zealand Parole Board to assist them in decision-making.
 
 (2) Subsection [(1)](#DLM295298) does not affect the application or operation of any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
 
 <a id="DLM295299"></a>
 
@@ -432,7 +455,7 @@ This Act binds the Crown.
 
 - (a) ensuring that the corrections system operates in accordance with the purposes set out in section [5](#DLM295298) and the principles set out in section [6](#DLM295299):
 - (b) ensuring the safe custody and welfare of prisoners (other than prisoners detained in police jails or in institutions that are not corrections prisons):
-- (c) ensuring the welfare of offenders on home detention or subject to community-based sentences or conditions imposed under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) during periods while, in the presence of any employee of the department, those offenders carry out their sentences or undergo any supervision forming part of the conditions to which they are subject:
+- (c) ensuring the welfare of offenders serving a sentence of imprisonment on home detention, or subject to community-based sentences or sentences of home detention or conditions imposed under the Parole Act 2002 or Sentencing Act 2002, during periods while, in the presence of any employee of the department, those offenders carry out their sentences or undergo any supervision forming part of the conditions to which they are subject:
 - (d) exercising the powers conferred by section [62](#DLM295478) (which relates to the temporary release or removal of prisoners):
 - (e) visiting and inspecting any prison, community work centre, or probation office and, at his or her discretion, interviewing any person under control or supervision:
 - (f) inquiring into the treatment and conduct of persons under control or supervision:
@@ -453,6 +476,12 @@ This Act binds the Crown.
 (3) The chief executive must comply with any general direction given by the Minister under section [7(2)](#DLM295403).
 
 1954 No 51 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1)(c): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
 
 <a id="DLM295405"></a>
 
@@ -710,7 +739,13 @@ If, in accordance with section [9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 1954 No 51 s 8B
 
-### Persons with powers and functions in relation to administration of community-based sentences, conditions of release, parole, or home detention
+### Persons with powers and functions in relation to administration of community-based sentences, sentences of home detention, conditions of release, parole, or sentences of imprisonment served on home detention
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
 
 <a id="DLM295423"></a>
 
@@ -738,12 +773,12 @@ If, in accordance with section [9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 (1) It is the function of every probation officer—
 
-- (a) to supervise all persons placed under the officer's supervision under a sentence of supervision or while on home detention under subpart [2](../2002/10-parole-act-2002.md#DLM138435) of Part 1 of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), and to ensure that the conditions of the sentence or of the release are complied with:
+- (a) to supervise all persons placed under the officer's supervision under a sentence of supervision or intensive supervision or community detention or home detention, or while serving a sentence of imprisonment on home detention, and to ensure that the conditions of the sentence or of the release are complied with:
 - (ab) to supervise all persons placed under the officer's supervision under an extended supervision order made under Part [1A](../2002/10-parole-act-2002.md#DLM139601) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), and to ensure that the conditions of the order are complied with:
 - (ac) to supervise all offenders released on parole and to ensure that the conditions of parole are complied with:
 - (ad) to supervise offenders released on compassionate release under section [41](../2002/10-parole-act-2002.md#DLM138832) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) and to ensure that the conditions of release (if any) are complied with:
-- (b) to arrange and administer the sentences of supervision and community work referred to the officer for that administration, and to ensure that the sentences are carried out:
-- (c) to co-ordinate and arrange community involvement (including the use of volunteers) in the administration of any particular community-based sentence, or any particular release under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), where appropriate and in accordance with any instructions issued by a controlling officer:
+- (b) to arrange and administer community-based sentences and sentences of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 referred to the officer for that administration, and to ensure that the sentences are carried out:
+- (c) to co-ordinate and arrange community involvement (including the use of volunteers) in the administration of any particular community-based sentence or sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002, or any particular release under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), where appropriate and in accordance with any instructions issued by a controlling officer:
 - (d) to arrange, provide, and monitor rehabilitative and reintegrative programmes or related services for offenders, where appropriate, if directed to do so by a controlling officer:
 - (e) to provide all the reports and information that a court, the New Zealand Parole Board, or a prison manager may require under any enactment:
 - (f) to perform any other function that is prescribed by or under this Act or any other enactment.
@@ -761,8 +796,11 @@ If, in accordance with section [9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1)(a): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1)(ab) was inserted, as from 8 July 2004, by section [14(3)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Subsection (1)(ac) and (ad) were inserted, as from 15 December 2005, by section [4](../2005/97-corrections-amendment-act-2005.md#DLM361179) Corrections Amendment Act 2005 (2005 No 97).
+- Section 25(1)(b): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 25(1)(c): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -780,7 +818,7 @@ A probation officer may delegate, in writing, to any suitably trained employee o
 
 (1) The chief executive must appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a controlling officer for each probation area.
 
-(2) A controlling officer must oversee the administration of all community-based sentences being served in his or her probation area and is responsible for probation officers and community work centres in that area.
+(2) A controlling officer must oversee the administration of all community-based sentences or sentences of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 being served in his or her probation area and is responsible for probation officers and community work centres in that area.
 
 (3) Subject to any directions given by the chief executive, a controlling officer may delegate, in writing, to any probation officer or to any other officer or employee of the department all or any of his or her powers and functions as a controlling officer in respect of his or her probation area.
 
@@ -791,6 +829,12 @@ A probation officer may delegate, in writing, to any suitably trained employee o
 (6) A controlling officer has and may exercise all the powers of a probation officer in respect of his or her probation area.
 
 [1985 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) s [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(2): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
 
 ### General
 
@@ -914,7 +958,7 @@ The chief executive must appoint as many suitable employees of the department as
 
 #### 34 Detention of prisoners
 
-(1) A person who is sentenced to imprisonment (other than a person who is on home detention) must serve the sentence in a corrections prison.
+(1) A person who is sentenced to imprisonment (other than a person who is serving a sentence of imprisonment on home detention) must serve the sentence in a corrections prison.
 
 (2) Despite subsection [(1)](#DLM295439), any person sentenced to imprisonment may be detained in a police jail on 1 or more occasions for a period not exceeding—
 
@@ -945,6 +989,12 @@ a period of detention not exceeding 14 days after the date on which the Visiting
 (7) In this section, references to persons sentenced to imprisonment include references to persons committed to prison or otherwise liable to be detained in custody, except for the purposes of any remand pending or during trial or sentence.
 
 1954 No 51 s 12
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
 
 <a id="DLM295441"></a>
 
@@ -3214,7 +3264,11 @@ A person who is or was under control or supervision may, at any time, seek assis
 - (a) any person within the prison (including any police station to which section [36](#DLM295442) applies), community work centre, or probation office, or to any person at any other place (including a dwellinghouse) at which the complainant is or was detained or required to attend, work, or live; and
 - (b) any contractor, security contractor, or other person who is or has been responsible for—
   - (i) the supervision or oversight of a complainant while the complainant carries or carried out his or her sentence or order; or
-  - (ii) the monitoring of a complainant while the complainant is or was on home detention; or
+  - (ii) the monitoring of a complainant while the complainant is or was—
+    - (A) serving a sentence of imprisonment by way of home detention:
+    - (B) serving a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002:
+    - (C) serving a sentence of community detention:
+    - (D) on parole subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002; or
   - (iii) the performance of any escort or courtroom custodial duties in relation to the complainant; and
 - (c) any records held by an employee of the department or any other person referred to in paragraph [(a)](#DLM296537) or paragraph [(b)](#DLM296537) that are relevant to the complaint (other than personnel records relating to a member or members of the police).
 
@@ -3225,11 +3279,17 @@ A person who is or was under control or supervision may, at any time, seek assis
 
 (4) An inspector must keep records of every complaint that the inspector receives and deals with.
 
+<details><summary>Amendment history</summary>
+
+- Section 156(2)(b)(ii): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
+
 <a id="DLM296538"></a>
 
 #### 157 Powers of entry and access by inspectors of corrections
 
-(1) For the purpose of performing any functions as an inspector, an inspector of corrections may, at any time, enter a prison (including any police station to which section [36](#DLM295442) applies), community work centre, probation office, or any other place (including a dwellinghouse) at which a person under control or supervision is or was detained or required to attend, work, live, or from which home detention is or was monitored, and gain access to—
+(1) For the purpose of performing any functions as an inspector, an inspector of corrections may, at any time, enter a prison (including any police station to which section [36](#DLM295442) applies), community work centre, probation office, or any other place (including a dwellinghouse) at which a person under control or supervision is or was detained or required to attend, work, live, or from which his or her sentence or any condition of that sentence is or was monitored, and gain access to—
 
 - (a) all parts of that place:
 - (b) all persons under control or supervision in that place:
@@ -3246,6 +3306,12 @@ A person who is or was under control or supervision may, at any time, seek assis
 - (a) must not enter a dwellinghouse without the consent of any person who appears to be the occupier of that dwellinghouse:
 - (b) must not enter any part of a place at which a person under control or supervision is required to live, work, or attend (other than the actual part of the place in or at which the person is required to live, work, or attend) without the consent of the person who appears to be the occupier of that place:
 - (c) must not enter a vehicle that is not owned or leased by the department, unless the owner or driver of the vehicle consents to that entry.
+
+<details><summary>Amendment history</summary>
+
+- Section 157(1): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
 
 <a id="DLM296539"></a>
 
@@ -3623,7 +3689,7 @@ No person is deemed to be employed in the service of the Crown for the purposes 
 (2) For the purpose of this section, the chief executive may from time to time, in accordance with arrangements in writing made from time to time between the chief executive and the chief executive of the Department of Labour,—
 
 - (a) supply to the chief executive of the Department of Labour the information specified in subsection [(3)](#DLM296574) in respect of persons who have been sentenced to imprisonment:
-- (ab) *\[Not-in-force\]*
+- (ab) if the chief executive is authorised by regulations made under this Act to do so, supply to the chief executive of the Department of Labour the information specified in subsection (3) in respect of persons who have received a sentence of home detention:
 - (b) if the chief executive is authorised by regulations made under this Act to do so, supply to the chief executive of the Department of Labour the information specified in subsection [(3)](#DLM296574) in respect of persons who have received a community-based sentence.
 
 (3) The information referred to in subsection [(2)](#DLM296574) is as follows:
@@ -3637,6 +3703,12 @@ No person is deemed to be employed in the service of the Crown for the purposes 
 
 (6) In this section **identifying information** in relation to any person includes the person's full name, date and place of birth, gender, location, citizenship, unique identifying number used by the department, and any known alias.
 
+<details><summary>Amendment history</summary>
+
+- Section 181(2)(ab): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
+
 <a id="DLM296576"></a>
 
 #### 182 Offender information may be disclosed to facilitate monitoring of certain offenders
@@ -3644,7 +3716,7 @@ No person is deemed to be employed in the service of the Crown for the purposes 
 (1) The purpose of this section is—
 
 - (a) to facilitate the disclosure of information by the department to the Commissioner of Police, to assist the monitoring of compliance by persons on temporary release with the conditions of their temporary release:
-- (b) to facilitate the disclosure of information to both the department and the police, to assist the monitoring of compliance of highest-risk offenders with their conditions of release or detention on home detention, as the case may require.
+- (b) to facilitate the disclosure of information to both the department and the police, to assist the monitoring of compliance of highest-risk offenders with their conditions of release or detention on home detention (when serving a sentence of imprisonment on home detention), as the case may require.
 
 (2) For the purpose of this section, the chief executive may, from time to time, in accordance with arrangements made from time to time between the Commissioner of Police and the chief executive, supply the information specified in subsection [(3)](#DLM296576) to any member of the police.
 
@@ -3653,16 +3725,24 @@ No person is deemed to be employed in the service of the Crown for the purposes 
 - (a) in the case of any person released on temporary release under section [62](#DLM295478)—
   - (i) the date of temporary release of the person, and the place from which the person was released:
   - (ii) the conditions of the person's temporary release (whether imposed on release or imposed subsequently):
-- (b) in the case of a highest-risk offender who is on home detention or is released under subpart [2](../2002/10-parole-act-2002.md#DLM138435) of Part 1 of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631)—
+- (b) in the case of a highest-risk offender who is serving a sentence of imprisonment on home detention or is released under subpart [2](../2002/10-parole-act-2002.md#DLM138435) of Part 1 of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631)—
   - (i) details of the offender's identity:
   - (ii) recent photographs of the offender:
   - (iii) details of the acquisition, or removal by or from the offender, of tattoos, scars, or deformities while the offender was in prison.
 
-(4) The Commissioner of Police may from time to time, in accordance with arrangements made from time to time between the Commissioner and the chief executive, supply the chief executive or any employee of the chief executive with details of any contact between the police and a highest-risk offender, while that person is subject to conditions of release or detention on home detention.
+(4) The Commissioner of Police may from time to time, in accordance with arrangements made from time to time between the Commissioner and the chief executive, supply the chief executive or any employee of the chief executive with details of any contact between the police and a highest-risk offender, while that person is subject to conditions of release or detention on home detention (when serving a sentence of imprisonment on home detention).
 
 (5) Information supplied under subsection [(2)](#DLM296576) or subsection [(4)](#DLM296576) may be supplied in any form that is determined by agreement between the Commissioner of Police and the chief executive.
 
 (6) In this section **highest-risk offender** means any offender whom the chief executive considers, having regard, amongst other matters, to the nature and seriousness of his or her offending, to be included in the class of offenders who pose the highest risk to public safety.
+
+<details><summary>Amendment history</summary>
+
+- Section 182(1)(b): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182(3)(b): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182(4): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
 
 ### Information sharing about child sex offenders
 
@@ -3676,7 +3756,7 @@ No person is deemed to be employed in the service of the Crown for the purposes 
 
 (3) The purposes for which personal information about a child sex offender may be disclosed under an information sharing agreement between specified agencies are:—
 
-- (a) to monitor compliance by the child sex offender with his or her release conditions, detention conditions, conditions of a sentence of supervision, or conditions of an extended supervision order:
+- (a) to monitor compliance by the child sex offender with his or her release conditions (including conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, or conditions of an extended supervision order:
 - (b) to manage the risk that the offender may commit further sexual offences against children:
 - (c) to identify any increased risk that the offender may breach his or her conditions or will commit further sexual offences against children:
 - (d) to facilitate the reintegration of the offender into the community.
@@ -3684,6 +3764,7 @@ No person is deemed to be employed in the service of the Crown for the purposes 
 <details><summary>Amendment history</summary>
 
 - Section 182A and preceding heading were inserted, as from 8 July 2004, by section [14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67)
+- Section 182A(3)(a): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -3695,16 +3776,18 @@ No person is deemed to be employed in the service of the Crown for the purposes 
 
 - (a) has been convicted of a relevant offence as defined in section [107B(1)](../2002/10-parole-act-2002.md#DLM139607) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) (other than where the offence is one referred to in section [107B(3)](../2002/10-parole-act-2002.md#DLM139607) (pornography offences)); and
 - (b) whose sentence for the relevant offence has not been quashed or otherwise set aside; and
-- (c) who is subject to release conditions, detention conditions, a sentence of supervision, or an extended supervision order.
+- (c) who is subject to release conditions (including conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, or conditions of an extended supervision order.
 
 (2) However, a person is not a child sex offender for the purposes of section [182A](#DLM296579) if,—
 
-- (a) since his or her latest conviction for a relevant offence, the offender has had a period during which he or she was not subject to any sentence for an offence and was not subject to release conditions of any sort; and
+- (a) since his or her latest conviction for a relevant offence, the offender has had a period during which he or she was not subject to any sentence for an offence and was not subject to release or post-detention conditions of any sort; and
 - (b) the offender is not subject to an extended supervision order.
 
 <details><summary>Amendment history</summary>
 
 - Section 182B was inserted, as from 8 July 2004, by section [14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67)
+- Section 182B(1)(c): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182B(2)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -5625,14 +5708,16 @@ So much of the Schedule as relates to the Penal Institutions Act 1954.
 
 ###### Penal Institutions Regulations 2000 (SR 2000/81)
 
-**Legislative history**
+**Notes**
 
-6 March 2003 Introduction (Bill 34-1)
+### 1 General
 
-1 April 2003 First reading and referral to Law and Order Committee
+This is an eprint of the Corrections Act 2004. It incorporates all the amendments to the Corrections Act 2004 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-11 December 2003 Reported from Law and Order Committee
+### 2 About this eprint
 
-4 May 2004 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-18, 20 May 2004 Committee of the whole House (Bill 34-2)26 May 2004 Third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
