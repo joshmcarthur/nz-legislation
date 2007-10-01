@@ -9,11 +9,17 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 1 November 1961
 
-This Act is administered in the Ministry of Justice
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Justice.
 
 An Act to consolidate and amend the Crimes Act 1908 and certain other enactments of the Parliament of New Zealand relating to crimes and other offences
 
@@ -877,28 +883,35 @@ Where a constable or bailiff makes a report as mentioned in section [19C](#DLM32
 
 <a id="DLM328203"></a>
 
-#### 19DA Community work for non-payment of fine
+#### 19DA Community work, community detention, and home detention for non-payment of fine
 
 (1) In any case where, under section [19D](#DLM328200) of this Act, an order may be made for the imprisonment of any person in respect of the non-payment of any fine or other sum of money, the Judge may issue a summons to that person, or, whether or not a summons has been issued or served, may issue a warrant to arrest that person and bring him before the High Court.
 
-(2) On the appearance of that person before the Court, the Court may, in its discretion, after considering the report referred to in section [19D](#DLM328200), and after taking into account any other fines and any amount of reparation owing by that person, sentence that person to community work in accordance with the relevant provisions of Part [2](../2002/9-sentencing-act-2002.md#DLM135593) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
+(2) On the appearance of that person before the Court, the Court may, in its discretion, after considering the report referred to in section [19D](#DLM328200), and after taking into account any other fines and any amount of reparation owing by that person, sentence that person to community work, community detention, or home detention in accordance with the relevant provisions of Part [2](../2002/9-sentencing-act-2002.md#DLM135593) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
 
-(3) A sentence of community work may be imposed under this section, even though none of the offences in respect of which the fines were imposed was punishable by imprisonment.
+(3) A sentence of community work, community detention, or home detention may be imposed under this section, even though none of the offences in respect of which the fines were imposed was punishable by imprisonment.
 
-(4) If any person is sentenced to community work under this section for the non-payment of the whole or any part of a fine or other sum of money, that fine or part of a fine or other sum of money is deemed to be remitted.
+(4) If any person is sentenced to community work, community detention, or home detention under this section for the non-payment of the whole or any part of a fine or other sum of money, that fine or part of a fine or other sum of money is deemed to be remitted.
 
-(5) If the Court sentences any person to community work under this section, that person has the same right of appeal to the Court of Appeal against the sentence as the person would have had if the sentence had been imposed by the High Court after his or her conviction in the High Court.
+(5) If the Court sentences any person to community work, community detention, or home detention under this section, that person has the same right of appeal to the Court of Appeal against the sentence as the person would have had if the sentence had been imposed by the High Court after his or her conviction in the High Court.
 
-(6) If the Court of Appeal quashes the sentence of community work on appeal, it must, at the same time, direct that the case be remitted to the High Court to be dealt with under section [19D](#DLM328200).
+(6) If the Court of Appeal quashes the sentence of community work, community detention, or home detention on appeal, it must, at the same time, direct that the case be remitted to the High Court to be dealt with under section [19D](#DLM328200).
 
-(7) If, on appeal from the Court of Appeal, the Supreme Court quashes the sentence of community work, it must, at the same time, direct that the case be remitted to the High Court to be dealt with under section [19D](#DLM328200).
+(7) If, on appeal from the Court of Appeal, the Supreme Court quashes the sentence of community work, community detention, or home detention, it must, at the same time, direct that the case be remitted to the High Court to be dealt with under section [19D](#DLM328200).
 
 <details><summary>Amendment history</summary>
 
 - Section 19DA was inserted, as from 1 October 1985, by section 5 Crimes Amendment Act (No 2) 1985 (1985 No 121).
+- Section 19DA heading: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - The heading was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9) by substituting “Community work” for “Community service or periodic detention”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 19DA(2): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 19DA(3): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 19DA(4): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 19DA(5): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 19DA(6): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsections (2) to (6) were substituted, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 - Subsection (7) was inserted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 19DA(7): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -10733,13 +10746,13 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 
 (2) *\[Repealed\]*
 
-(3) Where on any conviction to which any appeal relates the Court has sentenced the accused to supervision, the term of the sentence shall cease to run on the day on which notice of appeal or of application for leave to appeal is given.
+(3) Where on any conviction to which any appeal relates the Court has sentenced the accused to supervision, intensive supervision, community detention, or home detention, the term of the sentence shall cease to run on the day on which notice of appeal or of application for leave to appeal is given.
 
 (4) If in any case to which subsection [(3)](#DLM332144) of this section applies—
 
 - (a) The appeal is dismissed or is deemed pursuant to rules of Court to be dismissed; or
 - (b) Leave to appeal is refused; or
-- (c) When the appeal is determined neither the sentence of supervision nor the conviction on which it was made is set aside—
+- (c) When the appeal is determined neither the sentence nor the conviction on which it was made is set aside—
 
 the term of the sentence as specified by the High Court or as varied by the Court of Appeal or the Supreme Court, as the case may be, shall be resumed from the date of such dismissal, refusal, or determination.
 
@@ -10780,9 +10793,11 @@ the period of non-association as specified by the High Court or as varied by the
 <details><summary>Amendment history</summary>
 
 - Subsection (2) was repealed, as from 26 December 1989, by section [3(1)(a)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579) Abolition of the Death Penalty Act 1989 (1989 No 119).
+- Section 399(3): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3) was amended, as from 1 October 1985, by section 14(1) Crimes Amendment Act (No 2) 1985 (1985 No 121) by substituting the words “sentenced the accused to supervision, the term of the sentence” for the words “released the accused on probation, the term of probation”.
 - Subsection (4) was amended, as from 1 October 1985, by section 14(2)(b) Crimes Amendment Act (No 2) 1985 (1985 No 121) by substituting the words “the term of the sentence” for the words “the term of probation”.
 - Subsection (4) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by inserting the words “or the Supreme Court” after the words “Court of Appeal”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 399(4)(c): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (4)(c) was amended, as from 1 October 1985, by section 14(2)(a) Crimes Amendment Act (No 2) 1985 (1985 No 121) by substituting the words “the sentence of supervision” for the words “the decision to release the accused on probation”.
 - Subsections (4A) and (4B) were inserted, as from 5 November 1980, by section 29(2) Criminal Justice Amendment Act 1980 (1980 No 21).
 - Subsection (4A) was amended, as from 1 October 1985, by section 14(3) Crimes Amendment Act (No 2) 1985 (1985 No 121) by omitting the words “including any period of probation ordered as part of the sentence”.
@@ -11337,3 +11352,17 @@ s [312D(1)](#DLM330958)
 - Schedule 6 was repealed, as from 1 February 1998, by section [24](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418032) Crimes Amendment Act (No 2) 1997 (1997 No 93).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Crimes Act 1961 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
