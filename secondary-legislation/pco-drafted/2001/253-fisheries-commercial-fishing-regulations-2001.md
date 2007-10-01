@@ -2,6 +2,7 @@
 title: "Fisheries (Commercial Fishing) Regulations 2001"
 work: "secondary-legislation/pco-drafted/2001/253"
 number: "SR 2001/253"
+made: "2001-09-17"
 gazetted: "2001-09-20"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Fisheries.
 
@@ -254,6 +261,8 @@ In these regulations, unless the context otherwise requires,—
 
 **pipi** means a shellfish of the species *Paphies australis*
 
+**prawn killer** means a shellfish of the species *Ibacus alticrenatus*
+
 **purse seine net** or **lampara net** means a net that is operated from a vessel to encircle fish and that is drawn together at the bottom to enclose the fish
 
 **red cod** means a fish of the species *Pseudophycis bachus*
@@ -342,6 +351,12 @@ In these regulations, unless the context otherwise requires,—
 **yellow-eyed mullet** means a fish of the species *Aldrichetta forsteri* (also known as herring)
 
 **yellowfin tuna** means a fish of the species *Thunnus albacores*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **prawn killer**: inserted, on 1 October 2007, by [regulation 4](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972171) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
+
+</details>
 
 <a id="DLM77022"></a>
 
@@ -1489,14 +1504,16 @@ SR 1986/215 r 46
 
 (5) Subclause [(1)](#DLM78038) does not prohibit a commercial fisher from using for fishing or possessing on a vessel trawl nets with a mesh not less than 80 mm in the body of the net, and not less than 55 mm in the cod-end of the net, if the fisher—
 
-- (a) is fishing for or intends to fish for scampi; and
-- (b) has notified the chief executive in writing of the fisher's intention to fish for scampi in that fishing year.
+- (a) is fishing for or intends to fish for scampi or prawn killer; and
+- (b) has notified the chief executive in writing of the fisher's intention to fish for scampi or prawn killer in that fishing year.
 
 SR 1986/215 r 47
 
 <details><summary>Amendment history</summary>
 
 - Subclause (5) was inserted, as from 1 October 2004, by regulation [3](../2004/329-fisheries-commercial-fishing-amendment-regulations-no-3-2004.md#DLM290808) Fisheries (Commercial Fishing) Amendment Regulations (No 3) 2004 (SR 2004/329).
+- Regulation 71(5)(a): amended, on 1 October 2007, by [regulation 5](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972174) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
+- Regulation 71(5)(b): amended, on 1 October 2007, by [regulation 5](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972174) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
 
 </details>
 
@@ -1993,12 +2010,11 @@ No further fee is payable for the cancellation of the original boat authority or
 | (1) | The fee payable in respect of the grant of a type approval for an automatic location communicator must be calculated as follows: |  |
 |  | (a) labour supplied by the Ministry in respect of the approval must be charged at the rate of $50 per hour; and |  |
 |  | (b) the actual and reasonable costs of the Ministry for equipment and materials supplied or used in relation to the approval must be added to the amount payable under paragraph (a) |  |
-| (2) | The fee payable in respect of an application for the registration of an automatic location communicator— |  |
-|  | (a) for a 1-year term | 180 |
-|  | (b) for a term longer than 1 year (the fee is payable for each whole or part subsequent year for which the permit is issued) | 45 |
+| (2) | *\[Revoked\]* |  |
 
 <details><summary>Amendment history</summary>
 
+- Clause 16(2): revoked, on 1 October 2007, by [regulation 6](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972175) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (2007 No 252).
 - Subclause (2) was substituted, as from 1 April 2007, by regulation [8(2)](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM427102) Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
 
 </details>
@@ -2371,3 +2387,17 @@ These area-specific regulations remain in force.
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 September 2001.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Commercial Fishing) Regulations 2001. It incorporates all the amendments to the Fisheries (Commercial Fishing) Regulations 2001 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Commercial Fishing Amendment Regulations (No 2) 2007](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972162) (SR 2007/252)
