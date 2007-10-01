@@ -9,9 +9,15 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 25 September 1992
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -859,7 +865,7 @@ Mutual Assistance in Criminal Matters Act 1987 (Aust), ss 26, 27
 
 - (a) A prisoner; or
 - (b) on parole, home detention, or compassionate release, or is subject to release conditions, under Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631); or
-- (ba) *\[Not-in-force\]*
+- (ba) subject to a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; or
 - (c) *\[Repealed\]*
 - (d) At large pursuant to section [62](../2004/50-corrections-act-2004.md#DLM295478) of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848); or
 - (e) subject to a community-based sentence (within the meaning of section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)).
@@ -896,6 +902,7 @@ Mutual Assistance in Criminal Matters Act 1987 (Aust), s 26
 - Subsection (1) was amended, as from 18 June 2002, by section [8(2)](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146238) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23) by inserting “for either or both of the purposes specified in subsection (1A),” after “that country,”.
 - Subsection (1)(b) was substituted, as from 1 July 1994, by section 2 Mutual Assistance in Criminal Matters Amendment Act 1994 (1994 No 48).
 - Subsection (1)(b) was substituted, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
+- Section 38(1)(ba): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1)(c) was substituted, as from 1 July 1994, by section 2 Mutual Assistance in Criminal Matters Amendment Act 1994 (1994 No 48).
 - Subsection (1)(c) was repealed, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
 - Subsection (1)(d) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “section 62 of the Corrections Act 2004” for “section 21 of the Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
@@ -1682,3 +1689,17 @@ Section [24A](#DLM274080)
 - Schedules 1 and 2 were repealed, as from 18 June 2002, by section [14(1)](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146248) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Mutual Assistance in Criminal Matters Act 1992. It incorporates all the amendments to the Mutual Assistance in Criminal Matters Act 1992 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
