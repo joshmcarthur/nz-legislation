@@ -2,6 +2,7 @@
 title: "Auckland International Airport By-laws Approval Order 1989"
 work: "secondary-legislation/pco-drafted/1989/369"
 number: "SR 1989/369"
+made: "1989-11-27"
 gazetted: "1989-11-30"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1989-11-30"
 
 # Auckland International Airport By-laws Approval Order 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/369/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/369/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered in the Ministry of Transport.
 
@@ -96,7 +103,7 @@ In these by-laws, unless the context otherwise requires,—
 - (a) An aircraft that is based on the airport; or
 - (b) An aircraft operated by an air carrier licensed under any enactment governing the licensing of air services whose aircraft are entitled under a lease or licence to use an area of the airport:
 
-**Large passenger service vehicle** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+**Large passenger service vehicle** has the same meaning as in [section 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **Manoeuvring area** means that part of the airport used for the taking-off and landing of aircraft and the movement of aircraft associated with taking-off and landing; but does not include loading or unloading areas and areas set aside for aircraft maintenance
 
@@ -121,7 +128,7 @@ and **park** has a corresponding meaning
 
 **Restricted area** means the movement area and any other part of the airport to which entry by members of the public is prohibited or restricted pursuant to these by-laws; but does not include any area (other than the movement area) to which entry by members of the public is subject to payment of a fee or charge
 
-**Small passenger service vehicle** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+**Small passenger service vehicle** has the same meaning as in [section 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **Storage locker** means a device for the storage of goods provided by the Company at any part of the airport for hire by persons authorised to use that part of the airport
 
@@ -129,9 +136,16 @@ and **park** has a corresponding meaning
 
 **Visitors park** means an area made available by the Company for the parking of visitors' vehicles.
 
+<details><summary>Amendment history</summary>
+
+- Schedule cl 2 **large passenger service vehicle**: amended, on 1 October 2007, by [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Schedule cl 2 **small passenger service vehicle**: amended, on 1 October 2007, by [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+
+</details>
+
 <a id="DLM133906"></a>
 
-### 1 General
+### Part 1 General
 
 <a id="DLM133907"></a>
 
@@ -368,7 +382,7 @@ No person shall—
 
 <a id="DLM133924"></a>
 
-### 2 Roads and Motor Vehicles
+### Part 2 Roads and Motor Vehicles
 
 <a id="DLM133925"></a>
 
@@ -664,7 +678,7 @@ The driver or person in charge of a motor vehicle that is involved in an acciden
 
 <a id="DLM133950"></a>
 
-### 3 Aircraft Operation and Gate Position
+### Part 3 Aircraft Operation and Gate Position
 
 <a id="DLM133951"></a>
 
@@ -826,3 +840,17 @@ The order is deemed, under section [9(6)(b)](../../../act/public/1966/51-airport
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 30 November 1989.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Auckland International Airport By-laws Approval Order 1989. It incorporates all the amendments to the Auckland International Airport By-laws Approval Order 1989 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Amendment Act 2005 (2005 No 77): [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
