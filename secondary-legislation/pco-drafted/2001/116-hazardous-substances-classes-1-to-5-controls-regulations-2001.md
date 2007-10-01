@@ -2,6 +2,7 @@
 title: "Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001"
 work: "secondary-legislation/pco-drafted/2001/116"
 number: "SR 2001/116"
+made: "2001-05-28"
 gazetted: "2001-05-31"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry for the Environment.
 
@@ -237,7 +244,13 @@ where—
 
 (2) A person must not carry or convey any class 1, 2, 3, 4, or 5 substance on any passenger service vehicle, unless the quantities of substances per package within each hazard classification are less than or equal to those specified for the relevant classification in Schedule [1](#DLM38857).
 
-(3) In this regulation, **passenger service vehicle** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md).
+(3) In this regulation, **passenger service vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(3): amended, on 1 October 2007, by [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+
+</details>
 
 <a id="DLM36377"></a>
 
@@ -1610,7 +1623,10 @@ At any place containing class 2.1.1A, 2.1.1B, 2.1.2A, 3.1A, 3.1B, or 3.1C substa
 
 (3) Where electrical equipment is installed on a ship, vessel, or boat (other than a pleasure vessel containing connectible installations), the controls imposed on that electrical equipment under the Act are the same controls as are included in those parts of the Maritime Rules made under the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659) that relate to hazardous areas.
 
-(4) Where electrical equipment is installed on any train, locomotive, tram, or trolley bus, the controls imposed on that electrical equipment under the Act are the same controls as are included in those parts of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) or the [Railways Act 2005](../../../act/public/2005/37-railways-act-2005.md#DLM341567) or rules made under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) that relate to hazardous areas.
+(4) If electrical equipment is installed on any train, locomotive, tram, or trolley bus, the controls imposed on that electrical equipment under the Act are the same controls as are included in those parts of the following enactments that relate to hazardous areas:
+
+- (a) the Land Transport Act 1998 or the regulations or the rules made under that Act:
+- (b) the Transport Services Licensing Act 1989 or the regulations or the rules made under that Act.
 
 (5) Where any electrical equipment is installed on an aircraft that is under the jurisdiction of the Civil Aviation Rules, the controls imposed on that electrical equipment under the Act are the same controls as are included in those parts of the Civil Aviation Rules that relate to hazardous areas.
 
@@ -1622,6 +1638,7 @@ At any place containing class 2.1.1A, 2.1.1B, 2.1.2A, 3.1A, 3.1B, or 3.1C substa
 
 <details><summary>Amendment history</summary>
 
+- Regulation 59(4): substituted, on 1 October 2007, by [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Subclause (4) was amended, as from 20 July 2005, by section [103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “or the Railways Act 2005 or rules made under the Land Transport Act 1998” after the expression “Transport Services Licensing Act 1989”. *See* sections [105](../../../act/public/2005/37-railways-act-2005.md#DLM343103) to [111](../../../act/public/2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
 
 </details>
@@ -3713,3 +3730,17 @@ Part 5 deals particularly with class 5.1.1 and 5.1.2 substances, while part 6 ma
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 31 May 2001.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001. It incorporates all the amendments to the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Amendment Act 2005 (2005 No 77): [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
