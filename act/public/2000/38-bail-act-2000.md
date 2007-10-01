@@ -9,9 +9,17 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 10 October 2000
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -104,13 +112,15 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 
 #### 8 Consideration of just cause for continued detention
 
-(1) In considering whether there is just cause for continued detention, the court must take into account the following considerations:
+(1) In considering whether there is just cause for continued detention, the court must take into account—
 
-- (a) whether there is a risk that the defendant may fail to appear in court on the date to which the defendant has been remanded:
-- (b) whether there is a risk that the defendant may interfere with witnesses or other evidence:
-- (c) whether there is a risk that the defendant may offend while on bail.
+- (a) whether there is a real and significant risk that—
+  - (i) the defendant may fail to appear in court on the date to which the defendant has been remanded; or
+  - (ii) the defendant may interfere with witnesses or evidence; or
+  - (iii) the defendant may offend while on bail; and
+- (b) any matter that would make it unjust to detain the defendant.
 
-(2) In addition to the considerations in subsection [(1)](#DLM68904), when considering whether there is just cause for continued detention, the court may take into account—
+(2) In considering whether there is just cause for continued detention under subsection (1), the court may take into account the following:
 
 - (a) the nature of the offence with which the defendant is charged, and whether it is a grave or less serious one of its kind:
 - (b) the strength of the evidence and the probability of conviction or otherwise:
@@ -121,14 +131,17 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 - (g) the possibility of prejudice to the defence in the preparation of the defence if the defendant is remanded in custody:
 - (h) any other special matter that is relevant in the particular circumstances.
 
-(3) When considering an application for bail, any views of a victim of an offence of a kind referred to in section [29](../2002/39-victims-rights-act-2002.md#DLM157893) of the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), or of a parent or legal guardian of a victim of that kind, conveyed in accordance with section [30](../2002/39-victims-rights-act-2002.md#DLM157895) of that Act, must be taken into account.
+(3) For the avoidance of doubt, in considering whether there is just cause for continued detention under this section, a breach of bail conditions may only be taken into account under subsection (2)(e) in so far as it is relevant to whether there is a real and significant risk that the defendant may do any of the things set out in subsection (1)(a).
 
-(4) In deciding, in relation to a defendant charged with an offence against section [49(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section [49(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), whether or not to grant bail to the defendant or allow the defendant to go at large, the need to protect the victim of the alleged offence is the paramount consideration.
+(4) When considering an application for bail, the court must take into account any views of a victim of an offence of a kind referred to in [section 29](../2002/39-victims-rights-act-2002.md#DLM157893) of the Victims' Rights Act 2002, or of a parent or legal guardian of a victim of that kind, conveyed in accordance with [section 30](../2002/39-victims-rights-act-2002.md#DLM157895) of that Act.
+
+(5) In deciding, in relation to a defendant charged with an offence against [section 49(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, whether or not to grant bail to the defendant or allow the defendant to go at large, the court's paramount consideration is the need to protect the victim of the alleged offence.
 
 [1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [319(6)](../1961/43-crimes-act-1961.md#DLM331258)
 
 <details><summary>Amendment history</summary>
 
+- Section 8: substituted, on 1 October 2007, by [section 4](../2007/26-bail-amendment-act-2007.md#DLM410221) of the Bail Amendment Act 2007 (2007 No 26).
 - Subsection (3) was substituted, as from 17 December 2002, by section [53](../2002/39-victims-rights-act-2002.md#DLM158562) Victims' Rights Act 2002 (2002 No 39).
 
 </details>
@@ -469,14 +482,20 @@ This Part applies to any proceeding where a defendant is proceeded against summa
 
 (1) In any case referred to in section [46(1)](../1957/87-summary-proceedings-act-1957.md#DLM311662) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (which relates to dealing with a defendant on adjournment), the District Court may grant the defendant bail under this section for the period of the adjournment.
 
-(2) A Registrar may exercise the power conferred by subsection [(1)](#DLM68942) to grant bail if—
+(2) A Registrar may exercise the power conferred by subsection (1) to grant bail if—
 
-- (a) the informant does not oppose bail; and
-- (b) the offence with which the defendant has been charged—
+- (a) the informant does not oppose bail and the offence with which the defendant has been charged—
   - (i) is not punishable by imprisonment; or
-  - (ii) is punishable by a term of imprisonment of not more than 10 years.
+  - (ii) is punishable by a term of imprisonment of not more than 10 years; or
+- (b) the prosecution agrees.
 
 [1957 No 87](../1957/87-summary-proceedings-act-1957.md#DLM310742) s [46(1)(b)](../1957/87-summary-proceedings-act-1957.md#DLM311662), [(2)](../1957/87-summary-proceedings-act-1957.md#DLM311662)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(2): substituted, on 1 October 2007, by [section 5](../2007/26-bail-amendment-act-2007.md#DLM410223) of the Bail Amendment Act 2007 (2007 No 26).
+
+</details>
 
 <a id="DLM68943"></a>
 
@@ -724,16 +743,16 @@ A defendant commits an offence and is liable on summary conviction to imprisonme
 
 #### 39A Bail on deferment of sentence
 
-(1) This section applies if the start date of a sentence imposed on an offender following summary conviction is deferred under section [100](../2002/9-sentencing-act-2002.md#DLM136489) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) and the offender is not liable to be detained under any other sentence or order.
+(1) This section applies if the start date of a sentence imposed on an offender following summary conviction is deferred under [section 80W](../2002/9-sentencing-act-2002.md#DLM136423) or section [100](../2002/9-sentencing-act-2002.md#DLM136489) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) and the offender is not liable to be detained under any other sentence or order.
 
 (2) If this section applies, the court that defers the start date of the offender's sentence must grant the offender bail.
 
 (3) An offender who is granted bail under this section must be released on condition that the offender must,—
 
-- (a) if he or she has been given leave to apply for home detention,—
-  - (i) apply, within 2 weeks of the bail being granted, for home detention in accordance with section [33(1)](../2002/10-parole-act-2002.md#DLM138811) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631); and
-  - (ii) appear at any hearing by the New Zealand Parole Board of that application; and
-- (b) surrender himself or herself to the prison manager of the prison concerned at the expiry of the period of the deferral, being the period specified by the court or the period ending with the date on which the New Zealand Parole Board determines the application for home detention, whichever is sooner.
+- (a) if the sentence is deferred under [section 80W](../2002/9-sentencing-act-2002.md#DLM136423) of the Sentencing Act 2002,—
+  - (i) go to and remain at the home detention residence (as defined in [section 4](../2002/9-sentencing-act-2002.md#DLM135350) of that Act) at the expiry of the period of deferral specified by the court, unless absent in accordance with [section 80C(3)(a) or (b)](../2002/9-sentencing-act-2002.md#DLM136403) of that Act; and
+  - (ii) advise a probation officer as soon as possible of any change in circumstances affecting the availability or suitability of the home detention residence; or
+- (b) if the sentence is deferred under [section 100](../2002/9-sentencing-act-2002.md#DLM136489) of the Sentencing Act 2002, surrender himself or herself to the prison manager of the prison concerned at the expiry of the period of deferral specified by the court.
 
 (4) The provisions of sections [31 to 38](#DLM68947), and [41 to 44](#DLM68973), as far as they are applicable and with all necessary modifications, apply as if the offender were a defendant who had been granted bail.
 
@@ -742,6 +761,9 @@ A defendant commits an offence and is liable on summary conviction to imprisonme
 <details><summary>Amendment history</summary>
 
 - Section 39A was inserted, as from 7 July 2004, by section [22](../2004/68-sentencing-amendment-act-2004.md#DLM304806) Sentencing Amendment Act 2004 (2004 No 68).
+- Section 39A(1): amended, on 1 October 2007, by [section 6(1)](../2007/26-bail-amendment-act-2007.md#DLM410224) of the Bail Amendment Act 2007 (2007 No 26).
+- Section 39A(3)(a): substituted, on 1 October 2007, by [section 6(2)](../2007/26-bail-amendment-act-2007.md#DLM410224) of the Bail Amendment Act 2007 (2007 No 26).
+- Section 39A(3)(b): substituted, on 1 October 2007, by [section 6(2)](../2007/26-bail-amendment-act-2007.md#DLM410224) of the Bail Amendment Act 2007 (2007 No 26).
 - Subsection (3)(b) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “prison manager” for the word “Superintendent”.
 - Subsection (3)(b) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
@@ -1233,16 +1255,16 @@ If the jury finds the defendant guilty, or if the defendant pleads guilty, and i
 
 #### 65A Bail on deferment of sentence
 
-(1) This section applies if the start date of a sentence imposed on an offender following conviction on indictment is deferred under section [100](../2002/9-sentencing-act-2002.md#DLM136489) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) and the offender is not liable to be detained under any other sentence or order.
+(1) This section applies if the start date of a sentence imposed on an offender following conviction on indictment is deferred under [section 80W](../2002/9-sentencing-act-2002.md#DLM136423) or section [100](../2002/9-sentencing-act-2002.md#DLM136489) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) and the offender is not liable to be detained under any other sentence or order.
 
 (2) If this section applies, the court that defers the start date of the offender's sentence must grant the offender bail.
 
 (3) An offender who is granted bail under this section must be released on condition that the offender must,—
 
-- (a) if he or she has been given leave to apply for home detention,—
-  - (i) apply, within 2 weeks of the bail being granted, for home detention in accordance with section [33(1)](../2002/10-parole-act-2002.md#DLM138811) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631); and
-  - (ii) appear at any hearing by the New Zealand Parole Board of that application; and
-- (b) surrender himself or herself to the prison manager of the prison concerned at the expiry of the period of the deferral, being the period specified by the court or the period ending with the date on which the New Zealand Parole Board determines the application for home detention, whichever is sooner.
+- (a) if the sentence is deferred under [section 80W](../2002/9-sentencing-act-2002.md#DLM136423) of the Sentencing Act 2002,—
+  - (i) go to and remain at the home detention residence (as defined in [section 4](../2002/9-sentencing-act-2002.md#DLM135350) of that Act) at the expiry of the period of deferral specified by the court, unless absent in accordance with [section 80C(3)(a) or (b)](../2002/9-sentencing-act-2002.md#DLM136403) of that Act; and
+  - (ii) advise a probation officer as soon as possible of any change in circumstances affecting the availability or suitability of the home detention residence; or
+- (b) if the sentence is deferred under [section 100](../2002/9-sentencing-act-2002.md#DLM136489) of the Sentencing Act 2002, surrender himself or herself to the prison manager of the prison concerned at the expiry of the period of deferral specified by the court.
 
 (4) The following provisions, as far as they are applicable and with all necessary modifications, apply as if the offender were a defendant who had been granted bail:—
 
@@ -1256,6 +1278,9 @@ If the jury finds the defendant guilty, or if the defendant pleads guilty, and i
 <details><summary>Amendment history</summary>
 
 - Section 65A was inserted, as from 7 July 2004, by section [24](../2004/68-sentencing-amendment-act-2004.md#DLM304810) Sentencing Amendment Act 2004 (2004 No 68).
+- Section 65A(1): amended, on 1 October 2007, by [section 7(1)](../2007/26-bail-amendment-act-2007.md#DLM410225) of the Bail Amendment Act 2007 (2007 No 26).
+- Section 65A(3)(a): substituted, on 1 October 2007, by [section 7(2)](../2007/26-bail-amendment-act-2007.md#DLM410225) of the Bail Amendment Act 2007 (2007 No 26).
+- Section 65A(3)(b): substituted, on 1 October 2007, by [section 7(2)](../2007/26-bail-amendment-act-2007.md#DLM410225) of the Bail Amendment Act 2007 (2007 No 26).
 - Subsection (3)(b) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “prison manager” for the word “Superintendent”.
 - Subsection (3)(b) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
@@ -1971,14 +1996,16 @@ Repeal section 3.
 
 Repeal sections [13 to 16](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427945), and sections [26](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427962), [30](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427967), [31](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427969), [36(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427975), [36(3)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427975), and [37](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427977).
 
-**Legislative history**
+**Notes**
 
-1 June 1999 Introduction, first reading, second reading and referral to Justice and Law Reform Committee (Bill 300-1)
+### 1 General
 
-23 August 1999 Reported from Justice and Law Reform Committee (Bill 300-2)
+This is an eprint of the Bail Act 2000. It incorporates all the amendments to the Bail Act 2000 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-29 February 2000 Consideration of report
+### 2 About this eprint
 
-30 May, 3 October 2000 Committee of the whole House (Bill 300-3)
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-4 October 2000 Third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Bail Amendment Act 2007 (2007 No 26)](../2007/26-bail-amendment-act-2007.md#DLM410214)
