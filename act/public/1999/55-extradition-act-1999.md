@@ -9,9 +9,15 @@ assent: "1999-05-20"
 
 # Extradition Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 20 May 1999
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -117,7 +123,7 @@ but does not include New Zealand
 
 - (a) Subject to a suspended sentence of imprisonment that has not been activated; or
 - (b) on parole, home detention, or compassionate release, or is subject to release conditions, under Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631); or
-- (ba) *\[Not-in-force\]*
+- (ba) subject to a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; or
 - (c) *\[Repealed\]*
 - (d) At large under section [62](../2004/50-corrections-act-2004.md#DLM295478) of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848); or
 - (e) Subject to a community-based sentence (within the meaning of section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)).
@@ -128,6 +134,7 @@ but does not include New Zealand
 
 - Subsection (4) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “prison” for “penal institution”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Subsection (4)(b) was substituted, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767)[Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (2002/177).
+- Section 2(4)(ba): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (4)(c) was repealed, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767)[Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (2002/177).
 - Subsection (4)(d) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “under section 62 of the Corrections Act 2004” for the words “under section 21 of the Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Subsection (4)(e) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting the words “section 4(1) of the Sentencing Act 2002” for the words “section 2 of the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9) for the savings and transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
@@ -2805,3 +2812,17 @@ Section [111](#DLM27330)
 | 1998, No 14—The [Misuse of Drugs Amendment Act 1998](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425311) | By repealing section [9](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425325) and so much of Schedule [2](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425332) as relates to the Extradition Act 1965. |
 | 1998, No 36—The [Crimes (Internationally Protected Persons and Hostages) Amendment Act 1998](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426419) | By repealing sections [10](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426433) and [11](../1998/36-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md#DLM426435). |
 | 1998, No 76—The [District Courts Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) | By repealing so much of the Schedule as relates to the Extradition Act 1965 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Extradition Act 1999. It incorporates all the amendments to the Extradition Act 1999 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
