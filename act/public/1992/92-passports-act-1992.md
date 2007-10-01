@@ -9,9 +9,15 @@ assent: "1992-10-13"
 
 # Passports Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/92-passports-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/92-passports-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/92-passports-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/92/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/92-passports-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/92-passports-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/92-passports-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/92/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 13 October 1992
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Internal Affairs.
 
@@ -149,7 +155,7 @@ Except as provided in this Act, every New Zealand citizen is entitled as of righ
 - (a) Where the applicant has not attained the age of 16 years and has not produced the written consent of one of his or her parents or guardians to the issue of a passport to him or her:
 - (b) Where—
   - (i) There is in force a warrant issued in New Zealand for the arrest of the applicant; or
-  - (ii) the applicant is on bail or is subject to a community-based sentence under subpart [2](../2002/9-sentencing-act-2002.md#DLM136014) of Part 2 of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) or is released under subpart 2 of Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631); or
+  - (ii) the applicant is on bail or is subject to a community-based sentence under subpart [2](../2002/9-sentencing-act-2002.md#DLM136014) of Part 2 of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), or a sentence of home detention under [subpart 2A](../2002/9-sentencing-act-2002.md#DLM136400) of Part 2 of the Sentencing Act 2002, or is released under subpart 2 of Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631); or
   - (iii) the applicant is required by an order made by a New Zealand court to refrain from obtaining a passport or to surrender a passport; or
   - (iv) the applicant is subject to an order made by a New Zealand court that requires the applicant, or the effect of which requires the applicant, to remain in New Zealand; or
   - (v) the applicant is subject to a sentence imposed by a New Zealand court, the effect of which requires the applicant to remain in New Zealand:
@@ -173,6 +179,7 @@ Except as provided in this Act, every New Zealand citizen is entitled as of righ
 - Subsection (3)(d) was amended, as from 21 April 2005, by section [6(2)(b)](../2005/44-passports-amendment-act-2005.md#DLM347000) Passports Amendment Act 2005 (2005 No 44) by substituting “this Act” for “section 20 or section 21”.
 - Subsection (4) was inserted, as from 18 June 2002, by section [4(3)](../2002/24-passports-amendment-act-2002.md#DLM146273) Passports Amendment Act 2002 (2002 No 24).
 - Subsection (4) was amended, as from 21 April 2005, by section [6(3)](../2005/44-passports-amendment-act-2005.md#DLM347000) Passports Amendment Act 2005 (2005 No 44) by substituting “section 32A” for “section 32A(1)”.
+- Section 4(3)(b)(ii): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -713,7 +720,7 @@ An emergency travel document is valid for—
   - (i) on bail; or
   - (ii) subject to a community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
   - (iii) released under subpart 2 of Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631); or
-  - (iv) *\[Not-in-force\]*
+  - (iv) subject to a sentence of home detention under the Sentencing Act 2002
 - (e) the applicant is subject to—
   - (i) an order made by a New Zealand court that requires the applicant to remain in New Zealand, or the effect of which requires the applicant to remain in New Zealand; or
   - (ii) a sentence imposed by a New Zealand court, the effect of which requires the applicant to remain in New Zealand.
@@ -721,6 +728,7 @@ An emergency travel document is valid for—
 <details><summary>Amendment history</summary>
 
 - Sections 27A to 27G were inserted, as from 21 April 2005, by section [21](../2005/44-passports-amendment-act-2005.md#DLM347020) Passports Amendment Act 2005 (2005 No 44).
+- Section 27A(2)(d)(iv): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -1455,3 +1463,17 @@ Without limiting section 20A of the Acts Interpretation Act 1924, every passport
 #### 44 Validation of certain prescribed fees
 
 The imposition and recovery of fees under regulation 8 of the Passports Regulations 1981 in respect of a set of additional pages are hereby validated and deemed to have been lawfully imposed and recovered.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Passports Act 1992. It incorporates all the amendments to the Passports Act 1992 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
