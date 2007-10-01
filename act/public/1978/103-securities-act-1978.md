@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 October 2007
 
 **Assent:** 20 October 1978
 
@@ -469,9 +469,9 @@ but does not include any such policy, or a security referred to in paragraph (b)
 
 **Person** includes a corporation sole, a company or other body corporate (whether incorporated in New Zealand or elsewhere), an unincorporated body of persons, a public body, and a Government department
 
-**portfolio investment entity**
+**portfolio investment entity** means a portfolio investment entity within the meaning of the Income Tax Act 2004
 
-**portfolio investment interest**
+**portfolio investment interest** means a portfolio investment interest within the meaning of the Income Tax Act 2004
 
 **Prescribed** means prescribed by regulations made under the authority of this Act
 
@@ -719,6 +719,8 @@ and **written** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **portfolio investment entity**: inserted, on 1 October 2007, by [section 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2(1) **portfolio investment interest**: inserted, on 1 October 2007, by [section 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) **Registrar**: amended, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) of the Securities Amendment Act 2007 (2007 No 79).
 - Registrar: this definition was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Subsection (2) was inserted, as from 16 December 1982, by section 2(12) Securities Amendment Act 1982 (1982 No 147).
@@ -1040,9 +1042,9 @@ shall not constitute an offer of securities to the public.
 
 (4) Nothing in sections [6](#DLM27561), [33(3)](#DLM28187), [37](#DLM28302), [37A](#DLM28351), [38C to 38F](#DLM28807), [39 to 44](#DLM28821), and [45 to 53](#DLM28886) of this Act shall apply in respect of an interest in a contributory mortgage that is offered to the public for subscription by a contributory mortgage broker.
 
-(4A) *\[Not-in-force\]*
+(4A) Nothing in [sections 33](#DLM28187), [37](#DLM28302), and [37A(1)(a)](#DLM28351) of this Act shall apply in respect of an adjustment under [section HL 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 of the portfolio investor interest of an investor by a portfolio investment entity.
 
-(4B) *\[Not-in-force\]*
+(4B) The exemption in subsection (4A) does not apply if the portfolio investment entity has under [section HL 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 offered the investor a choice of the method of adjustment.
 
 (5) The Commission may, in its discretion and upon such terms and conditions (if any) as it thinks fit, by notice in the Gazette, exempt any person or class of persons or any transaction or class of transactions from compliance with any provision or provisions of—
 
@@ -1092,6 +1094,8 @@ and may in like manner vary or revoke any such exemption. Every such exemption s
 - Subsection (3)(f) was repealed, as from 9 October 1989, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
 - Subsection (4) was substituted, as from 1 September 1983, by section 5(5) Securities Amendment Act 1982 (1982 No 147).
 - Subsection (4) was amended, as from 1 October 1997, by section [6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100) by inserting the expression “38C to 38F”. *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
+- Section 5(4A): inserted, on 1 October 2007, by [section 233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 5(4B): inserted, on 1 October 2007, by [section 233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (5) was substituted, as from 21 December 1988, by section [43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) Securities Amendment Act 1988 (1988 No 234).
 - Subsection (5) was amended, as from 15 April 2004, by section [7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by inserting the words “or any transaction or class of transactions” after the words “person or class of persons”.
 - Subsection (5)(c) and (d) was repealed, as from 1 December 2002, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) Securities Amendment Act 2002 (2002 No 43).
@@ -6309,12 +6313,14 @@ Registration as a patent attorney under the [Patents Act 1953](https://github.co
 
 ### 1 General
 
-This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Securities Act 1978 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Securities Act 1978 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684), [233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689)
 
 [Securities Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) (2007 No 79)
