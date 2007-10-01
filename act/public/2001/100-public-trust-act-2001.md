@@ -9,9 +9,15 @@ assent: "2001-12-14"
 
 # Public Trust Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/100-public-trust-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/100-public-trust-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/100-public-trust-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/100/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/100-public-trust-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/100-public-trust-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/100-public-trust-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/100/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
 
 **Assent:** 14 December 2001
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in Public Trust.
 
@@ -104,7 +110,7 @@ In this Act, unless the context otherwise requires,—
 
 **owner**, in relation to any property, includes any person having an estate or interest in the property
 
-**portfolio investment entity**
+**portfolio investment entity** means a portfolio investment entity within the meaning of the Income Tax Act 2004
 
 **property** includes real and personal property, any estate or interest in real or personal property, any debt, any thing in action, and any other right or interest
 
@@ -131,6 +137,12 @@ In this Act, unless the context otherwise requires,—
 and **trustee** has a corresponding meaning.
 
 1957 No 36 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **portfolio investment entity**: inserted, on 1 October 2007, by [section 229](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401677) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM123457"></a>
 
@@ -1225,7 +1237,13 @@ Except as otherwise provided in section [61](#DLM123776) and sections [63 to 70]
 
 #### 72B Powers to adjust interest in trust property of Fund that is portfolio investment entity
 
-*\[Not-in-force\]*
+Where any investments and funds comprising a Group Investment Fund are employed in an activity that Public Trust is empowered or authorised to carry on as a portfolio investment entity, Public Trust may adjust the interests of the beneficiaries in the investments and funds in the way required by section HL 7 of the Income Tax Act 2004 despite any other provision in this Act
+
+<details><summary>Amendment history</summary>
+
+- Section 72B: inserted, on 1 October 2007, by [section 230](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401680) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
 
 <a id="DLM123792"></a>
 
@@ -3899,18 +3917,16 @@ Omit from the attestation part of forms [2](https://github.com/joshmcarthur/nz-l
 
 Omit from form [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/71-trust-estates-audit-regulations-1958.md) in the Schedule the words “by me” and substitute the words “by Public Trust”.
 
-**Legislative history**
+**Notes**
 
-5 December 2000 Introduction (Bill 92-1)
+### 1 General
 
-13 December 2000 First reading and referral to Finance and Expenditure Committee
+This is an eprint of the Public Trust Act 2001. It incorporates all the amendments to the Public Trust Act 2001 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-1 June 2001 Reported from Finance and Expenditure Committee (Bill 92-2)
+### 2 About this eprint
 
-10 October 2001 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-18 October, 13, 14, 27 November, 5 December 2001 Committee of the whole House (Bill 92-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-11 December 2001 Third reading
-
-14 December 2001 Royal assent
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 230](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401680), [231](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401683)
