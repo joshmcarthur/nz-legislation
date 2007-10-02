@@ -2,6 +2,7 @@
 title: "Takeovers Code (VTL Group Limited) Exemption Notice 2004"
 work: "secondary-legislation/pco-drafted/2004/392"
 number: "SR 2004/392"
+made: "2004-11-09"
 gazetted: "2004-11-11"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2004-11-11"
 
 # Takeovers Code (VTL Group Limited) Exemption Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/392-takeovers-code-vtl-group-limited-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/392-takeovers-code-vtl-group-limited-exemption-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/392-takeovers-code-vtl-group-limited-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/392/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/392-takeovers-code-vtl-group-limited-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/392-takeovers-code-vtl-group-limited-exemption-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/392-takeovers-code-vtl-group-limited-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/392/en/2007-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered by the Takeovers Panel.
+
+<details><summary>Amendment history</summary>
+
+- Takeovers Code (VTL Group Limited) Exemption Notice 2004: expired, on 2 October 2007, by [clause 3](#DLM298148).
+
+</details>
 
 Pursuant to section [45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508), the Takeovers Panel gives the following notice (to which is appended a statement of reasons of the Takeovers Panel).
 
@@ -32,6 +45,10 @@ This notice applies to acts or omissions occurring on or after 22 October 2004.
 #### 3 Expiry
 
 This notice expires on the close of 1 October 2007.
+
+2007-10-02
+
+[Takeovers Code (VTL Group Limited) Exemption Notice 2004](#DLM298142)
 
 <a id="DLM298149"></a>
 
@@ -145,3 +162,15 @@ The Takeovers Panel considers that the exemptions are consistent with the object
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 11 November 2004.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Takeovers Code (VTL Group Limited) Exemption Notice 2004. It incorporates all the amendments to the Takeovers Code (VTL Group Limited) Exemption Notice 2004 as at 2 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
