@@ -9,9 +9,15 @@ assent: "1968-12-18"
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2007-10-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 October 2007
 
 **Assent:** 18 December 1968
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Internal Affairs.
 
@@ -40,13 +46,19 @@ This Act may be cited as the Local Authorities (Members' Interests) Act 1968.
 - (a) Every local authority or public body of any of the classes for the time being specified in Part [1](#DLM390062) of Schedule 1 to this Act:
 - (b) Every local authority or public body for the time being referred to in Part [2](#DLM390522) of Schedule 1 to this Act:
 
-**partner**
+**partner**, in the phrase “spouse or partner”, means a civil union partner or a de facto partner.
 
 **Subcontract**, in relation to any contract made by a local authority, means a subcontract made with the contractor under that contract, or with another subcontractor, to do any work or perform any service or supply any goods or do any other act to which the head contract relates; and includes any subsidiary transaction relating to any such contract or subcontract; and **subcontractor** has a corresponding meaning.
 
 (2) For the purposes of this Act, a company shall be deemed to control another company if it owns 50 percent or more of the issued capital of that other company or is able to control the exercise of 50 percent or more of the total voting powers exercisable by all the members of that other company.
 
 (3) The Governor-General may from time to time, by Order in Council, amend Schedule [1](#DLM390061) to this Act by including therein the name of any class of local authorities or public bodies or the name of any specified local authority or public body.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **partner**: inserted, on 13 October 2007, by [section 4(1)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+
+</details>
 
 <a id="DLM390021"></a>
 
@@ -56,23 +68,23 @@ This Act may be cited as the Local Authorities (Members' Interests) Act 1968.
 
 (2) For the purposes of subsection [(1)](#DLM390021) of this section, a member of a local authority or of a committee thereof shall be deemed to be concerned or interested in a contract made by a local authority with an incorporated company, if—
 
-- (a) The member or his spouse singly or between them own, whether directly or through a nominee, 10 percent or more of the issued capital of the company or of any other company controlling that company; or
-- (b) The member or his spouse is a member of the company, and either of them is the managing director or the general manager (by whatever names they are called) of the company; or
-- (c) The member or his spouse is a member of a company controlling the company with which the contract is made and either of them is the managing director or the general manager (by whatever names they are called) of that controlling company; or
-- (d) The member or his spouse is the managing director or general manager (by whatever names they are called) of the company and either of them is a member of a company controlling that company:
+- (a) The member or his spouse or partner singly or between them own, whether directly or through a nominee, 10 percent or more of the issued capital of the company or of any other company controlling that company; or
+- (b) The member or his spouse or partner is a member of the company, and either of them is the managing director or the general manager (by whatever names they are called) of the company; or
+- (c) The member or his spouse or partner is a member of a company controlling the company with which the contract is made and either of them is the managing director or the general manager (by whatever names they are called) of that controlling company; or
+- (d) The member or his spouse or partner is the managing director or general manager (by whatever names they are called) of the company and either of them is a member of a company controlling that company:
 
-Provided that nothing in this subsection shall apply with respect to the spouse of any member where, at the time when the contract was entered into,—
+Provided that nothing in this subsection shall apply with respect to the spouse or partner of any member where, at the time when the contract was entered into,—
 
 - (i) *\[Repealed\]*
-- (ii) In any case to which paragraph [(a)](#DLM390021) of this subsection applies, the member did not know and had no reasonable opportunity of knowing that his spouse owned any part of the issued capital of the company or of any company controlling that company; or
-- (iii) In any case to which paragraph [(b)](#DLM390021) or paragraph [(c)](#DLM390021) or paragraph [(d)](#DLM390021) of this subsection applies, the member did not know and had no reasonable opportunity of knowing that his spouse was a member of the company or of the controlling company, as the case may be, or held any of the offices specified in any of those paragraphs.
+- (ii) In any case to which paragraph [(a)](#DLM390021) of this subsection applies, the member did not know and had no reasonable opportunity of knowing that his spouse or partner owned any part of the issued capital of the company or of any company controlling that company; or
+- (iii) In any case to which paragraph [(b)](#DLM390021) or paragraph [(c)](#DLM390021) or paragraph [(d)](#DLM390021) of this subsection applies, the member did not know and had no reasonable opportunity of knowing that his spouse or partner was a member of the company or of the controlling company, as the case may be, or held any of the offices specified in any of those paragraphs.
 
-(2A) For the purposes of subsection [(1)](#DLM390021) of this section, a member of a local authority or of a committee thereof shall be deemed to be concerned or interested in a contract made by the local authority in which his spouse is concerned or interested (not being a contract made with an incorporated company):
+(2A) For the purposes of subsection [(1)](#DLM390021) of this section, a member of a local authority or of a committee thereof shall be deemed to be concerned or interested in a contract made by the local authority in which his spouse or partner is concerned or interested (not being a contract made with an incorporated company):
 
-Provided that nothing in this subsection shall apply with respect to the spouse of any member where, at the time when the contract was entered into,—
+Provided that nothing in this subsection shall apply with respect to the spouse or partner of any member where, at the time when the contract was entered into,—
 
-- (a) The member and his spouse were living apart; or
-- (b) The member did not know and had no reasonable opportunity of knowing that his spouse was concerned or interested in the contract.
+- (a) The member and his spouse or partner were living apart; or
+- (b) The member did not know and had no reasonable opportunity of knowing that his spouse or partner was concerned or interested in the contract.
 
 (3) Notwithstanding anything in subsection [(1)](#DLM390021) of this section,—
 
@@ -104,14 +116,12 @@ Provided that nothing in this subsection shall apply with respect to the spouse 
 
 - (h) No person shall be disqualified under this section by virtue of his being concerned or interested in any contract as an administrator or a trustee of any estate or trust in which he is not a beneficiary, or as the manager appointed under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
 - (i) No person shall be disqualified under this section by virtue of his being concerned or interested in any agreement entered into pursuant to section 81 of the Noxious Plants Act 1978:
-- (j) No person who is a member of a community board is disqualified under this section by virtue of that person or that person's spouse being concerned or interested in any contract made by a territorial authority, if—
+- (j) No person who is a member of a community board is disqualified under this section by virtue of that person or that person's spouse or partner being concerned or interested in any contract made by a territorial authority, if—
   - (i) the contract, except for any preliminary work associated with it, is to be performed wholly outside the area under the jurisdiction of the community board of which that person is a member; and
   - (ii) the contract is one in which the community board has no jurisdiction or control or which has not been reported on to the territorial authority by the community board; and
-  - (iii) neither that person nor that person's spouse is also a member of the territorial authority that made the contract
+  - (iii) neither that person nor that person's spouse or partner is also a member of the territorial authority that made the contract
 
-(3A) Nothing in subsection [(3)(j)(iii)](#DLM390021) applies with respect to the spouse of a member where, at the time when the contract was entered into, the member and the member's spouse were living apart.
-
-(3A) Nothing in subsection [(3)(j)(iii)](#DLM390021) applies with respect to the spouse of a member where, at the time when the contract was entered into, the member and the member's spouse were living apart.
+(3A) Nothing in subsection [(3)(j)(iii)](#DLM390021) applies with respect to the spouse or partner of a member where, at the time when the contract was entered into, the member and the member's spouse or partner were living apart.
 
 (4) For the purposes of subsection [(3)(j)](#DLM390021), **territorial authority** has the same meaning as in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
@@ -121,10 +131,21 @@ Provided that nothing in this subsection shall apply with respect to the spouse 
 - Subsection (1) was amended, as from 26 October 1971, by section 2 Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40) by substituting the amounts “$2,000” and “$4,000” for the amounts “$1,000” and “$2,000”.
 - Subsection (1) was amended, as from 13 December 1979, by section 2(1)(a) and (b) Local Authorities (Members' Interests) Amendment Act 1979 (1979 No 97) by substituting the amounts “$5,000” and “$10,000” for the amounts “$2,000” and “$4,000” respectively.
 - Subsection (2) was substituted, as from 26 October 1971, by section 3 Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
+- Section 3(2)(a): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2)(b): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2)(c): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2)(d): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Subsection (2)(d) was inserted, as from 8 November 1974, by section 2(1) Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
+- Section 3(2) proviso: amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Subsection (2) proviso was amended, as from 8 November 1974, by section 2(2)(b) Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97) by substituting the words “any of those paragraphs” for the words “either of those paragraphs”.
 - Subsection (2) proviso paragraph (i) was repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84).
+- Section 3(2) proviso paragraph (ii): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2) proviso paragraph (iii): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2A): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Subsection (2A) was inserted, as from 26 October 1971, by section 3 Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
+- Section 3(2A) proviso: amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2A) proviso paragraph (a): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2A) proviso paragraph (b): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Subsection (3)(aa) was inserted, as from 5 November 1982, by section 3 Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 - Subsection (3)(ab) was renumbered (formerly (3)(aa)) by section 3 Local Authorities (Members' Interests) Amendment Act 1982) was inserted, as from 26 October 1971, by section 4(1) Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Subsection (3)(d)(vi) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “Part 32 of the Local Government Act 1974” for the words “Part 24 of the Municipal Corporations Act 1954 or Part 25 of the Counties Act 1956”.
@@ -132,10 +153,13 @@ Provided that nothing in this subsection shall apply with respect to the spouse 
 - Subsection (3)(e) was repealed, as from 5 November 1982, by section 4(1) Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 - In subsection (3)(i) the words “manager appointed under the Protection of Personal and Property Rights Act 1988” were substituted, as from 1 October 1988, for the words “manager of the estate of any mentally disordered person” pursuant to section [117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - In subsection (3)(i), a reference to section 81 of the Noxious Plants Act 1978 was substituted,as from 1 April 1979, for a reference to section 16A of the Nassella Tussock Act 1946 pursuant to section 119(1) Noxious Plants Act 1978 (1978 No 15).
+- Section 3(3)(j): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Subsection (3)(j) was inserted, as from 26 October 1971, by section 4(2) Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Subsection (3)(j) was amended, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59) by substituting the words “territorial authority” for the words “county council”.
 - Subsection (3)(j) was amended, as from 6 June 1989, by section [2(3)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) Local Government Amendment Act (No 2) 1989 (1989 No 29) by substituting the words “community board” for the words “community council”.
 - Subsection (3)(j) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 3(3)(j)(iii): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(3A): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Subsection (3A) was inserted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Subsection (4) was inserted, as from 1 April 1980, by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979 (1979 No 59).
 - Subsection (4) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
@@ -166,14 +190,14 @@ Every person commits an offence who does any act as a member of any local author
 
 (2) For the purposes of subsection [(1)](#DLM390047) of this section, where an incorporated company has, directly or indirectly, a pecuniary interest in a matter before the governing body of a local authority or before a committee thereof, a member of the local authority or, as the case may be, of the committee shall be deemed to have a pecuniary interest in the matter, if—
 
-- (a) The member or his spouse singly or between them own, whether directly or through a nominee, 10 percent or more of the issued capital of the company or of any other company controlling that company; or
-- (b) The member or his spouse is a member of the company, and either of them is the managing director or the general manager (by whatever names they are called) of the company; or
-- (c) The member or his spouse is a member of a company controlling the company having a pecuniary interest in the matter before the governing body of the local authority or, as the case may be, before the committee, and either the member or his spouse is the managing director or the general manager (by whatever names they are called) of that controlling company; or
-- (d) The member or his spouse is the managing director or general manager (by whatever names they are called) of the company having a pecuniary interest in the matter before the governing body of the local authority or, as the case may be, before the committee, and either of them is a member of a company controlling that company.
+- (a) The member or his spouse or partner singly or between them own, whether directly or through a nominee, 10 percent or more of the issued capital of the company or of any other company controlling that company; or
+- (b) The member or his spouse or partner is a member of the company, and either of them is the managing director or the general manager (by whatever names they are called) of the company; or
+- (c) The member or his spouse or partner is a member of a company controlling the company having a pecuniary interest in the matter before the governing body of the local authority or, as the case may be, before the committee, and either the member or his spouse or partner is the managing director or the general manager (by whatever names they are called) of that controlling company; or
+- (d) The member or his spouse or partner is the managing director or general manager (by whatever names they are called) of the company having a pecuniary interest in the matter before the governing body of the local authority or, as the case may be, before the committee, and either of them is a member of a company controlling that company.
 
-(2A) Where the spouse of a member of a local authority or of any committee thereof has, directly or indirectly, a pecuniary interest in a matter before the governing body of a local authority or before a committee thereof as the owner or one of the owners (otherwise than as a member of an incorporated company) of an estate or interest in any real or personal property or of any business or as a party to any contract or proposed contract with the local authority, the member shall, for the purposes of subsection [(1)](#DLM390047) of this section, be deemed to have a pecuniary interest in the matter.
+(2A) Where the spouse or partner of a member of a local authority or of any committee thereof has, directly or indirectly, a pecuniary interest in a matter before the governing body of a local authority or before a committee thereof as the owner or one of the owners (otherwise than as a member of an incorporated company) of an estate or interest in any real or personal property or of any business or as a party to any contract or proposed contract with the local authority, the member shall, for the purposes of subsection [(1)](#DLM390047) of this section, be deemed to have a pecuniary interest in the matter.
 
-(2B) Nothing in subsection [(2)](#DLM390047) or subsection [(2A)](#DLM390047) of this section shall apply with respect to the spouse of any member where, at the time when the member took part in the discussion of or, as the case may be, voted on the matter before the local authority or committee, the member and his spouse were living apart.
+(2B) Nothing in subsection [(2)](#DLM390047) or subsection [(2A)](#DLM390047) of this section shall apply with respect to the spouse or partner of any member where, at the time when the member took part in the discussion of or, as the case may be, voted on the matter before the local authority or committee, the member and his spouse or partner were living apart.
 
 (3) Nothing in subsection [(1)](#DLM390047) of this section shall apply with respect to any of the following matters:
 
@@ -211,7 +235,13 @@ shall be entitled to take part in the discussion before that body, or any commit
 
 - Subsection (1A) was inserted, as from 5 November 1982, by section 5 Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 - Subsections (2), (2A), and (2B) were substituted, as from 26 October 1971, by section 5 Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
+- Section 6(2)(a): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(2)(b): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(2)(c): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(2)(d): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Subsection (2)(d) was inserted, as from 8 November 1974, by section 3(1) Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
+- Section 6(2A): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(2B): amended, on 13 October 2007, by [section 4(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333777) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Subsection (3)(a) was substituted, as from 13 December 1979, by section 3 Local Authorities (Members' Interests) Amendment Act 1979 (1979 No 97).
 - In subsection (3)(e) the words “district plan under the Resource Management Act 1991” were substituted, as from 1 October 1991, for the words “district scheme under the Town and Country Planning Act 1977” pursuant to section [373(1)](../1991/69-resource-management-act-1991.md#DLM239827) Resource Management Act 1991 (1991 No 69).
 - Subsection (3)(ea) and (eb) was inserted, as from 8 November 1974, by section 3(2) Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
@@ -648,3 +678,17 @@ Section [9(2)](#DLM390059)
 | The Local Authorities (Members' Contracts) Order 1960 | 1960/181 |
 | The Local Authorities (Members' Contracts) Order 1963 | 1963/53 |
 | The Local Authorities (Members' Contracts) Order 1965 | 1965/130 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Local Authorities (Members’ Interests) Act 1968. It incorporates all the amendments to the Local Authorities (Members’ Interests) Act 19684 as at 13 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 4](../2005/3-relationships-statutory-references-act-2005.md#DLM333777)
