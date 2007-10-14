@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2007-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 14 October 2007
 
 **Assent:** 24 December 2002
 
@@ -478,7 +478,7 @@ The role of a local authority is to—
 <details><summary>Amendment history</summary>
 
 - Subsection (6)(c) was amended, as from 28 June 2006, by section [6](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373922) Local Government Act 2002 Amendment Act 2006 (2006 No 26) by adding the expression “; or”. *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
-- Subsection (6)(d) and (e) were inserted, as from 28 June 2006, by section [6](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373922) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
+- Subsection (6)(d) and (e) were added, as from 28 June 2006, by section [6](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373922) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
 
 </details>
 
@@ -967,7 +967,7 @@ A local authority must act in accordance with the following principles in relati
 
 - (a) the functions, responsibilities, and activities of the local authority; and
 - (b) any local legislation that confers powers on the local authority; and
-- (ba) *\[Not-in-force\]*
+- (ba) the bylaws of the local authority, including for each bylaw, its title, a general description of it, when it was made, and, if applicable, the date of its last review under [section 158](#DLM173410) or [159](#DLM173412); and
 - (c) the electoral system and the opportunity to change it; and
 - (d) representation arrangements, including the option of establishing Maori wards or constituencies, and the opportunity to change them; and
 - (e) members' roles and conduct (with specific reference to the applicable statutory requirements and code of conduct); and
@@ -984,6 +984,12 @@ A local authority must act in accordance with the following principles in relati
 (2) A local authority must comply with subsection [(1)](#DLM171856) within 6 months after each triennial general election of members of the local authority.
 
 (3) A local authority must update its governance statement as it considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1)(ba): inserted, on 14 October 2007, by [section 7](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373923) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+
+</details>
 
 ### Governing bodies and chief executives
 
@@ -1346,7 +1352,7 @@ A local authority must not lend money, or provide any other financial accommodat
 <details><summary>Amendment history</summary>
 
 - Subsections (2) and (3) were repealed, as from 7 July 2004, by section [4](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303195) Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Subsection (6) was inserted, as from 28 June 2006, by section [8](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373924) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
+- Subsection (6) was added, as from 28 June 2006, by section [8](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373924) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
 
 </details>
 
@@ -2387,7 +2393,7 @@ and **borrow** has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 28 June 2006, by section [12](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373929) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
+- Subsection (2) was added, as from 28 June 2006, by section [12](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373929) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
 
 </details>
 
@@ -3092,7 +3098,6 @@ Without limiting section [145](#DLM172978), a territorial authority may make byl
 <details><summary>Amendment history</summary>
 
 - Section 148(7): substituted, on 20 September 2007, by [section 5](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968412) of the Local Government Act 2002 Amendment Act 2007 (2007 No 69).
-- Subsection (7) was inserted, as from 7 July 2004, by section [15](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303918) Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
 </details>
 
@@ -3256,7 +3261,6 @@ Without limiting section [145](#DLM172978), a territorial authority may make byl
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a) was amended, as from 7 July 2004, by section [16](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303919) Local Government Act 2002 Amendment Act 2004 (2004 No 63) by inserting the words “or amendments to clarify meaning” after the words “editorial changes”.
 - Section 156 was substituted, as from 28 June 2006, by section [17](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373941) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
 
 </details>
@@ -4007,7 +4011,6 @@ A person who is supplied with reticulated water by, or on behalf of, a local aut
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(ba) was inserted, as from 7 July 2004, by section [19](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303922) Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Subsection (1)(ba) was substituted, as from 28 June 2006, by section [21](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373952) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
 
 </details>
@@ -4147,7 +4150,7 @@ In this subpart and Schedule [13](#DLM176090),—
 - Subsection (1)(b) was amended, as from 28 June 2006, by section [23(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) Local Government Act 2002 Amendment Act 2006 (2006 No 26) by substituting the expression “authority):” for the words “authority); and”. *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
 - Subsection (3) was inserted, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72). *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
 - Subsection (3) was substituted, as from 28 June 2006, by section [23(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
-- Subsections (4) and (5) were inserted, as from 28 June 2006, by section [23(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
+- Subsections (4) and (5) were added, as from 28 June 2006, by section [23(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
 
 </details>
 
@@ -4790,7 +4793,7 @@ Every person who fails to comply with a notice referred to in section [184(1)](#
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(d) was substituted, as from 28 June 2006, by section [24](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373961) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
-- Subsection (1)(e) was inserted, as from 28 June 2006, by section [24](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373961) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
+- Subsection (1)(e) was added, as from 28 June 2006, by section [24](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373961) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
 
 </details>
 
@@ -4891,7 +4894,7 @@ Every person who wilfully contravenes clause [11(2)](#DLM175661) of Schedule 7�
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 28 June 2006, by section [25](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373962) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
+- Subsection (2) was added, as from 28 June 2006, by section [25](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373962) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
 
 </details>
 
@@ -5610,7 +5613,7 @@ in respect of any proceedings to which subsection [(1)](#DLM174221) applies will
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was inserted, as from 28 June 2006, by section [26](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373963) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
+- Subsection (3) was added, as from 28 June 2006, by section [26](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373963) Local Government Act 2002 Amendment Act 2006 (2006 No 26). *See* section [31](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373973) of that Act as to the transitional provision for long-term council community plans for the period beginning on 1 July 2006.
 
 </details>
 
@@ -16732,7 +16735,7 @@ s [272](#DLM174098)
 
 ### 1 General
 
-This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 14 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -16741,3 +16744,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Local Government Act 2002 Amendment Act 2007](../2007/69-local-government-act-2002-amendment-act-2007.md#DLM968402) (2007 No 69)
+
+[Local Government Act 2002 Amendment Act 2006](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373909) (2006 No 26)
