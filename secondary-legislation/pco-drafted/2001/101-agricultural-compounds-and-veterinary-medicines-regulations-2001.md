@@ -1,19 +1,36 @@
 ---
-title: "Agricultural Compounds And Veterinary Medicines Regulations 2001"
+title: "Agricultural Compounds and Veterinary Medicines Regulations 2001"
 work: "secondary-legislation/pco-drafted/2001/101"
 number: "SR 2001/101"
+made: "2001-05-28"
 gazetted: "2001-05-31"
 ---
 
 <a id="DLM27749"></a>
 
-# Agricultural Compounds And Veterinary Medicines Regulations 2001
+# Agricultural Compounds and Veterinary Medicines Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/101/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/101-agricultural-compounds-and-veterinary-medicines-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/101/en/2007-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Agriculture and Forestry.
+**Version as at:** 18 October 2007
 
-PURSUANT to section [75](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415171) of the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576), Her Excellency the Governor-General, acting on the recommendation of the Minister of Agriculture and on the advice and with the consent of the Executive Council, makes the following regulations.
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 28th day of May 2001
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the New Zealand Food Safety Authority.
+
+Pursuant to [section 75](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415171) of the Agricultural Compounds and Veterinary Medicines Act 1997, Her Excellency the Governor-General, acting on the recommendation of the Minister of Agriculture and on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM27753"></a>
 
@@ -37,14 +54,7 @@ In these regulations, unless the context otherwise requires,—
 
 **animal material** means a live or dead animal, or any tissue or other natural material taken from a live or dead animal
 
-**antisapstain**
-
-<details><summary>Amendment history</summary>
-
-- antisapstain: this definition was inserted, as from 25 March 2004, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/17-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2004.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2004 (SR 2004/17).
-- antisapstain: this definition was revoked, as from 2 August 2007, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
-
-</details>
+**approved operating plan** means an operating plan approved under [section 28(2)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097) of the Act; and includes a code of practice deemed by [section 21(2)](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM970114) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 to be an operating plan approved under section 28(2) of the Act
 
 **compound feed** means a preparation of 2 or more feeds, or 1 or more feeds together with feed additives, intended for consumption by animals as a source of feed or nutrients to achieve a nutritional benefit
 
@@ -64,12 +74,6 @@ In these regulations, unless the context otherwise requires,—
 - (b) includes non-nutrient attributes of the materials used in fertiliser; but
 - (c) does not include substances that are plant growth regulators that modify the physiological functions of plants
 
-<details><summary>Amendment history</summary>
-
-- fertiliser: paragraph (a) of this definition was amended, as from 25 March 2004, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/17-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2004.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2004 (SR 2004/17) by substituting the words “biological compound or mix of substances or biological compounds” for the words “mix of substances”.
-
-</details>
-
 **fertiliser additive**—
 
 - (a) means a non-nutrient substance added to a fertiliser, or applied by itself to land or plants, that—
@@ -78,16 +82,9 @@ In these regulations, unless the context otherwise requires,—
   - (iii) modifies the physical characteristics of a fertiliser to make it more fit for its purpose; but
 - (b) does not include substances that are plant growth regulators that modify the physiological functions of plants
 
-<details><summary>Amendment history</summary>
-
-- fertiliser additive: this definition was amended, as from 2 August 2007, by regulation [4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181) by substituting “by itself to land or plants” for “to land by itself”.
-- fertiliser additive: this definition was amended, as from 2 August 2007, by regulation [4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181) by substituting “biological activity” for “the biological activity of soil”.
-
-</details>
-
 **food crops** means plants raised in an agricultural context (or parts of those plants) and used as food or for food production for humans
 
-**good manufacturing practice** means a code of good manufacturing practice in force under section [28](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097) of the Act
+**good manufacturing practice** means a practice that follows an approved operating plan
 
 **intra-ruminal device** means a device designed to be administered orally to a ruminant animal to provide prolonged and sustained release of nutrients or therapeutic or pharmacological substances or preparations
 
@@ -105,12 +102,6 @@ In these regulations, unless the context otherwise requires,—
 **nutritional preparation** means a compounded mix of nutrients or nutrients and feed additives
 
 **oral gastrointestinal-acting microflora-enhancing compound** means a substance ingested by an animal, or a preparation intended for oral administration to an animal, solely to modify the conditions of the animal's gastrointestinal tract to maintain or produce a normal or favourable microflora population
-
-<details><summary>Amendment history</summary>
-
-- oral gastrointestinal-acting microflora-enhancing compound: this definition was inserted, as from 2 August 2007, by regulation [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
-
-</details>
 
 **oral nutritional compound** means a substance ingested by an animal as feed, or a nutritional preparation intended for oral administration to an animal to achieve a nutritional benefit
 
@@ -132,29 +123,43 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- topical: this definition was inserted, as from 2 August 2007, by regulation [4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
+- Regulation 3 **antisapstain**: revoked, on 2 August 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
+- Regulation 3 **approved operating plan**: inserted, on 18 October 2007, by [section 57(1)](../../../act/public/2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970185) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Regulation 3 **fertiliser** paragraph (a): amended, on 25 March 2004, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/17-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2004.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2004 (SR 2004/17).
+- Regulation 3 **fertiliser additive** paragraph (a): amended, on 2 August 2007, by [regulation 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
+- Regulation 3 **fertiliser additive** paragraph (a)(ii): amended, on 2 August 2007, by [regulation 4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
+- Regulation 3 **good manufacturing practice**: substituted, on 18 October 2007, by [section 57(2)](../../../act/public/2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970185) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Regulation 3 **oral gastrointestinal-acting microflora-enhancing compound**: inserted, on 2 August 2007, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
+- Regulation 3 **topical**: added, on 2 August 2007, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
 
 </details>
 
 <a id="DLM28409"></a>
 
-#### 4 Agricultural compounds exempt from registration if applicable codes of practice complied with
+#### 4 Agricultural compounds exempt from registration if applicable approved operating plans complied with
 
-The compounds described in Schedule [1](#DLM28426) may be imported, manufactured, sold, or used as agricultural compounds without registration under section [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or section [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act if applicable codes of practice are complied with.
+The compounds described in [Schedule 1](#DLM28426) may be imported, manufactured, sold, or used as agricultural compounds without registration under [section 21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or [section 27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act if applicable approved operating plans are complied with.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 heading: amended, on 18 October 2007, by [section 57(3)(a)](../../../act/public/2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970185) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Regulation 4: amended, on 18 October 2007, by [section 57(3)(b)](../../../act/public/2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970185) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
+</details>
 
 <a id="DLM28410"></a>
 
 #### 5 Agricultural compounds exempt from registration if conditions complied with
 
-The compounds described in column 1 of Schedule [2](#DLM28444) may be imported, manufactured, sold, or used as agricultural compounds without registration under section [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or section [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act if the following are complied with:
+The compounds described in column 1 of [Schedule 2](#DLM28444) may be imported, manufactured, sold, or used as agricultural compounds without registration under [section 21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or [section 27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act if the following are complied with:
 
-- (a) regulation [6](#DLM28415); and
-- (b) any applicable conditions set out in column 2 of the schedule.
+- (a) [regulation 6](#DLM28415); and
+- (b) any applicable conditions set out in column 2 of the [schedule](#DLM28444).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5 was amended, as from 12 May 2005, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90) by substituting the expression “Schedule 2” for the words “Schedules 2 and 3”.
-- Paragraph (b) was amended, as from 12 May 2005, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90) by substituting the word “schedule” for the word “schedules”.
+- Regulation 5: amended, on 12 May 2005, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
+- Regulation 5(b): amended, on 12 May 2005, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
 
 </details>
 
@@ -162,16 +167,16 @@ The compounds described in column 1 of Schedule [2](#DLM28444) may be imported, 
 
 #### 5A Combined agricultural compounds exempt from registration
 
-(1) An agricultural compound is exempt from registration under section [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or section [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act if the agricultural compound is a combination of 2 or more agricultural compounds that are exempt from registration under these regulations.
+(1) An agricultural compound is exempt from registration under [section 21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or [section 27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act if the agricultural compound is a combination of 2 or more agricultural compounds that are exempt from registration under these regulations.
 
 (2) The combined agricultural compound is subject to any—
 
-- (a) conditions set out in column 2 of Schedule [2](#DLM28444); and
+- (a) conditions set out in column 2 of [Schedule 2](#DLM28444); and
 - (b) other provision of these regulations that applies to each agricultural compound that comprises the combined agricultural compound.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5A was inserted, as from 12 May 2005, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
+- Regulation 5A: inserted, on 12 May 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
 
 </details>
 
@@ -179,23 +184,23 @@ The compounds described in column 1 of Schedule [2](#DLM28444) may be imported, 
 
 #### 6 Information requirements
 
-The agricultural compounds described in column 1 of Schedule [2](#DLM28444) must not be supplied to users unless they are supplied with a label containing the following information:
+The agricultural compounds described in column 1 of [Schedule 2](#DLM28444) must not be supplied to users unless they are supplied with a label containing the following information:
 
 - (a) trade name, if any; and
 - (b) the name and address of the producer, if applicable; and
 - (c) the name and address of the manufacturer, if applicable; and
 - (d) ingredients; and
 - (e) directions for use; and
-- (f) any applicable information specified in Schedule [2](#DLM28444); and
-- (g) details of any precautions to be taken to prevent or manage the risks described in section [19](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415085) of the Act when using it, particularly potential hazards to animals treated with or exposed to it; and
+- (f) any applicable information specified in [Schedule 2](#DLM28444); and
+- (g) details of any precautions to be taken to prevent or manage the risks described in [section 19](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415085) of the Act when using it, particularly potential hazards to animals treated with or exposed to it; and
 - (h) batch number, if applicable; and
 - (i) date of manufacture, if applicable; and
 - (j) use by date or expiry date, if applicable.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6 was amended, as from 12 May 2005, by regulation [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90) by substituting the expression “Schedule 2” for the words “Schedules 2 and 3”.
-- Paragraph (f) was amended, as from 12 May 2005, by regulation [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90) by omitting the words “or Schedule 3”.
+- Regulation 6: amended, on 12 May 2005, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
+- Regulation 6(f): amended, on 12 May 2005, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
 
 </details>
 
@@ -205,7 +210,7 @@ The agricultural compounds described in column 1 of Schedule [2](#DLM28444) must
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7 was revoked, as from 12 May 2005, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
+- Regulation 7: revoked, on 12 May 2005, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
 
 </details>
 
@@ -215,17 +220,17 @@ The agricultural compounds described in column 1 of Schedule [2](#DLM28444) must
 
 #### 8 Oral nutritional compounds conditions
 
-Compounds (other than compounds used in intra-ruminal devices) may be imported, manufactured, sold, or used as oral nutritional compounds without registration under section [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or section [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act if the conditions in Schedule [4](#DLM28455) are complied with.
+Compounds (other than compounds used in intra-ruminal devices) may be imported, manufactured, sold, or used as oral nutritional compounds without registration under [section 21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or [section 27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act if the conditions in [Schedule 4](#DLM28455) are complied with.
 
 <a id="DLM28421"></a>
 
 #### 8A Oral gastrointestinal-acting microflora-enhancing compounds conditions
 
-Compounds may be imported, manufactured, sold, or used as oral gastrointestinal-acting microflora-enhancing compounds without registration under section [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act if the conditions in Schedule [4A](#DLM28459) are complied with.
+Compounds may be imported, manufactured, sold, or used as oral gastrointestinal-acting microflora-enhancing compounds without registration under [section 21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act if the conditions in [Schedule 4A](#DLM28459) are complied with.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8A was inserted, as from 2 August 2007, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
+- Regulation 8A: inserted, on 2 August 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
 
 </details>
 
@@ -233,266 +238,205 @@ Compounds may be imported, manufactured, sold, or used as oral gastrointestinal-
 
 #### 9 Fertiliser and fertiliser additive conditions
 
-Compounds may be imported, manufactured, sold, or used as fertiliser or fertiliser additives without registration under section [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or section [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act if the conditions in Schedule [5](#DLM28466) are complied with.
+Compounds may be imported, manufactured, sold, or used as fertiliser or fertiliser additives without registration under [section 21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) or [section 27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the Act if the conditions in [Schedule 5](#DLM28466) are complied with.
 
 <a id="DLM28424"></a>
 
 #### 10 Prohibition on use of certain agricultural compounds
 
-(1) The substances described in Schedule [8](#DLM28476) are prohibited from use as agricultural compounds or as ingredients in agricultural compounds.
+(1) The substances described in [Schedule 8](#DLM28476) are prohibited from use as agricultural compounds or as ingredients in agricultural compounds.
 
 (2) This regulation overrides anything to the contrary in any other regulation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10 was inserted, as from 23 September 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/248-agricultural-compounds-and-veterinary-medicines-amendment-regulations-no-2-2004.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations (No 2) 2004 (SR 2004/248).
+- Regulation 10: added, on 23 September 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/248-agricultural-compounds-and-veterinary-medicines-amendment-regulations-no-2-2004.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations (No 2) 2004 (SR 2004/248).
 
 </details>
 
 <a id="DLM28426"></a>
 
-## Schedule 1 Agricultural compounds exempt from registration under sections [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) and [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of Act if applicable codes of practice complied with
+## Schedule 1 Agricultural compounds exempt from registration under sections 21 and 27 of Act if applicable approved operating plans complied with
 
-r [4](#DLM28409)
+[r 4](#DLM28409)
 
 <details><summary>Amendment history</summary>
 
-- Clause 2 was revoked, as from 25 March 2004, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/17-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2004.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2004 (SR 2004/17).
-- Clauses 9A to 9C were inserted, as from 25 March 2004, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/17-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2004.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2004 (SR 2004/17).
-- Schedule 1 was substituted, as from 12 May 2005, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
-- Schedule 1 was substituted, as from 2 August 2007, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
+- Schedule 1: substituted, on 2 August 2007, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
+- Schedule 1 heading: amended, on 18 October 2007, by [section 57(4)(a)](../../../act/public/2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970185) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
 
-<a id="DLM28431"></a>
+- (1) Compounds (including homeopathic, herbal, chemical, and oral nutritional compounds) prepared by a person for use by the person as an agricultural compound on animals or plants owned by the person, or in any land, place, or water owned or occupied by the person.
 
-#### 1
+  The following compounds are excluded unless there is an applicable approved operating plan:
 
-Compounds (including homeopathic, herbal, chemical, and oral nutritional compounds) prepared by a person for use by the person as an agricultural compound on animals or plants owned by the person, or in any land, place, or water owned or occupied by the person.
+  - (a) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):
+  - (b) antibiotic active ingredients:
+  - (c) hormones:
+  - (d) substances that are prohibited by countries importing New Zealand primary produce:
+  - (e) vertebrate toxic agents.
+- (2) Homeopathic plant compounds used commercially.
+- (3) Non-medicated topical hoof preparations used solely to maintain or improve hoof condition.
+- (4) Non-medicated topical skin preparations used solely to maintain or improve skin condition.
+- (5) Non-absorbable masking agents used to disguise odours.
+- (6) Topical non-absorbable and non-solvent cleaning products, including non-medicated shampoos, soaps, tear-stain removers, and toothpaste.
+- (7) *In vitro* diagnostics used to confirm the presence or absence of disease or as an aid in the diagnosis of disease or abnormal conditions.
+- (8) Compounds used in the production of plant tissue cultures.
+- (9) Compounds (not containing biologically active ingredients) used to protect plant grafts or plant wounds.
+- (10) Vertebrate and invertebrate attractants and repellants that are not applied directly to animals or plants.
+- (11) Invertebrate mating disrupters that are not applied directly to animals or plants.
+- (12) Compounds used in the post-harvest treatment of wood-producing crops.
+- (13) A preparation of 2 or more ingredients if each ingredient is an agricultural compound described in this schedule and the combination of ingredients does not increase or change any of the risks described in [section 19](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415085) of the Act.
 
-The following compounds are excluded unless there is an applicable code of practice in force under section [28](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097) of the Act:
+<details><summary>Amendment history</summary>
 
-- (a) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):
-- (b) antibiotic active ingredients:
-- (c) hormones:
-- (d) substances that are prohibited by countries importing New Zealand primary produce:
-- (e) vertebrate toxic agents.
+- Schedule 1 item 1: amended, on 18 October 2007, by [section 57(4)(b)](../../../act/public/2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970185) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
-<a id="DLM28432"></a>
-
-#### 2
-
-Homeopathic plant compounds used commercially.
-
-<a id="DLM28433"></a>
-
-#### 3
-
-Non-medicated topical hoof preparations used solely to maintain or improve hoof condition.
-
-<a id="DLM28434"></a>
-
-#### 4
-
-Non-medicated topical skin preparations used solely to maintain or improve skin condition.
-
-<a id="DLM28435"></a>
-
-#### 5
-
-Non-absorbable masking agents used to disguise odours.
-
-<a id="DLM28436"></a>
-
-#### 6
-
-Topical non-absorbable and non-solvent cleaning products, including non-medicated shampoos, soaps, tear-stain removers, and toothpaste.
-
-<a id="DLM28437"></a>
-
-#### 7
-
-*In vitro* diagnostics used to confirm the presence or absence of disease or as an aid in the diagnosis of disease or abnormal conditions.
-
-<a id="DLM28438"></a>
-
-#### 8
-
-Compounds used in the production of plant tissue cultures.
-
-<a id="DLM28439"></a>
-
-#### 9
-
-Compounds (not containing biologically active ingredients) used to protect plant grafts or plant wounds.
-
-<a id="DLM28440"></a>
-
-#### 10
-
-Vertebrate and invertebrate attractants and repellants that are not applied directly to animals or plants.
-
-<a id="DLM28441"></a>
-
-#### 11
-
-Invertebrate mating disrupters that are not applied directly to animals or plants.
-
-<a id="DLM28442"></a>
-
-#### 12
-
-Compounds used in the post-harvest treatment of wood-producing crops.
-
-<a id="DLM28443"></a>
-
-#### 13
-
-A preparation of 2 or more ingredients if each ingredient is an agricultural compound described in this schedule and the combination of ingredients does not increase or change any of the risks described in section [19](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415085) of the Act.
+</details>
 
 <a id="DLM28444"></a>
 
-## Schedule 2 Agricultural compounds exempt from registration under sections [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) and [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of Act if conditions in column 2 and requirements in regulation [6](#DLM28415) complied with
+## Schedule 2 Agricultural compounds exempt from registration under sections 21 and 27 of Act if conditions in column 2 and requirements in regulation 6 complied with
 
-rr [5](#DLM28410), [5A](#DLM28413), [6](#DLM28415)
+[rr 5](#DLM28410), [5A](#DLM28413), [6](#DLM28415)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 was amended, as from 25 March 2004, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/17-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2004.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2004 (SR 2004/17) by inserting the item relating to a substance or biological compound or mix of substances or biological compounds.
-- Schedule 2 was substituted, as from 12 May 2005, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
-- Schedule 2 was substituted, as from 2 August 2007, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
+- Schedule 2: substituted, on 2 August 2007, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
 
 </details>
 
-| **Column 1**<br>**Agricultural compound** |  |  | **Column 2**<br>**Conditions** |  |
-| --- | --- | --- | --- | --- |
-| Oral and topical preparations— |  |  | If used as a veterinary medicine, the label information must— |  |
-| (a) | prepared by a process of solution, extraction, or titration of an active ingredient followed by strictly regimented serial dilution; and |  | (a) | identify the compound as a homeopathic preparation; and |
-| (b) | that do not claim to prevent, control, or cure a specific disease characterised by pain or distress in animals |  | (b) | include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
-| Oral and topical preparations— |  |  | If used as a veterinary medicine, the label information must— |  |
-| (a) | prepared from either any part of a plant or an unrefined extract from a plant, except a plant listed in Schedule [6](#DLM28470); and |  | (a) | identify the compound as a herbal preparation: and |
-| (b) | that do not claim to prevent, control, or cure a specific disease characterised by pain or distress in animals; and |  | (b) | include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
-| (c) | that do not claim to have pharmacological or anabolic effects, or to modify the physiological function of an animal |  |  | Must not be used on the teats of lactating animals if the milk of the animals is intended for human consumption |
-| Markers, paints, and dyes used as pigments or colourants for topical application to identify animals temporarily |  |  |  |  |
-| Over-the-counter first aid preparations, including general disinfectants, antiseptics, and sanitisers |  |  | Must not be used on the teats of lactating animals if the milk of the animals is intended for human consumption |  |
-| Preparations scheduled as pharmacy-only, prescription, or restricted medicines under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789), and used as veterinary medicines |  |  | Preparations must not be used on animals except under the direct care, authority, or prescription of a veterinarian |  |
-|  |  |  | The veterinarian must act in accordance with any applicable code of practice in force under section [28](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097) of the Act |  |
-| Preparations compounded and used by veterinarians |  |  | Preparations must not be used on animals except under the direct care, anthority, or prescription of a veterinarian |  |
-|  |  |  | The veterinarian must act in accordance with any applicable code of practice in force under section [28](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097) of the Act |  |
-| A substance or biological compound or a mix of substances or biological compounds (to which this schedule does not otherwise apply) to be used as a veterinary medicine |  |  | May be imported only if the Director-General is satisfied that— |  |
-| (a) | there is no equivalent veterinary medicine registered under the Act; and |  |  |  |
-|  |  |  | (b) | it is required to ensure the immediate welfare of animals |
-|  |  |  | Must not contain any substance or biological compound that is prohibited from use as an agricultural compound |  |
-|  |  |  | Must not be used on animals except under the direct care, authority, or prescription of a veterinarian |  |
-|  |  |  | The veterinarian must act in accordance with any applicable code of practice in force under section [28](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097) of the Act |  |
-| Topical preparations— |  |  | Must not be used on the teats of lactating animals if the milk of the animals is intended for human consumption |  |
-| (a) | containing ingredients not able to be absorbed through the skin; and |  |  |  |
-| (b) | used solely to treat minor injuries or to prevent dermatological abnormalities; and |  | Must be manufactured in accordance with good manufacturing practice |  |
-| (c) | that do not include any of the following ingredients: |  |  |  |
-|  | (i) | active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)): |  |  |
-|  | (ii) | antibiotic active ingredients: |  |  |
-|  | (iii) | hormones: |  |  |
-|  | (iv) | substances that are prohibited by countries importing New Zealand primary produce |  |  |
-| Topical hoof preparations— |  |  | Must be manufactured in accordance with good manufacturing practice |  |
-| (a) | containing ingredients that act only on the surface to which they are applied; and |  |  |  |
-| (b) | used solely to treat or prevent minor injuries or abnormalities of the surface of the hoof; and |  |  |  |
-| (c) | that do not include any of the following ingredients: |  |  |  |
-|  | (i) | active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)): |  |  |
-|  | (ii) | antibiotic active ingredients: |  |  |
-|  | (iii) | substances that are prohibited by countries importing New Zealand primary produce |  |  |
-| Non-medicated antidiarrhoeal preparations that— |  |  | Must be manufactured in accordance with good manufacturing practice |  |
-| (a) | are used solely as gastrointestinal adsorbent or protectant agents; and |  | The label information must include statements that— |  |
-| (b) | do not make claims in relation to binding any specific micro-organism or toxin |  | (a) | the preparation is suitable for use without veterinary advice only in the treatment of minor cases of diarrhoea; and |
-|  |  |  | (b) | the preparation will not treat dehydration; and |
-|  |  |  | (c) | if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
-| Non-medicated orally and rectally administered laxatives and lubricants |  |  | Must be manufactured in accordance with good manufacturing practice |  |
-|  |  |  | The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |  |
-| Non-medicated moist or dry poultice preparations that— |  |  | Must be manufactured in accordance with good manufacturing practice |  |
-| (a) | are used to treat or prevent inflammation, swelling, or pain solely by heating or cooling, or drawing fluid from, the affected area; and |  | The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |  |
-| (b) | are intended for use on intact skin or minor wounds |  |  |  |
-| Cauterising preparations used or applied superficially |  |  | Must be manufactured in accordance with good manufacturing practice |  |
-|  |  |  | The label must include a statement that, if the preparation fails to stop bleeding, the user should seek veterinary advice |  |
-| Urinary tract modifiers (acidifiers and alkalisers) that are oral preparations used solely for modification of urinary pH |  |  | Must not be used on animals from which animal material is intended to be used for the production of human food or human pharmaceutical products |  |
-|  |  |  | Must be manufactured in accordance with good manufacturing practice |  |
-|  |  |  | Must be packaged for sale in dosage-size packages (not in bulk or concentrated form) appropriate for the animals for which the agricultural compound is recommended |  |
-| Respiratory tract modifiers (expectorants and cough suppressants) that— |  |  | Must not be used on animals from which animal material is intended to be used for the production of human food or human pharmaceutical products |  |
-| (a) | have only a locally acting, superficial effect on the respiratory tract; and |  |  |  |
-| (b) | are given orally, applied topically to the nose, or inhaled; and |  | Must be manufactured in accordance with good manufacturing practice |  |
-| (c) | are used solely in companion animals to promote mucolysis, for cough suppression (by alleviating only irritation), and to relieve compromised airways and upper respiratory tract congestion |  | Must be packaged for sale in dosage-size packages (not in bulk or concentrated form) appropriate for the animals for which the agricultural compound is recommended |  |
-| Compounds used to extend animal semen or to be used as media for animal ova |  |  | An applicable code of practice must be in force under section [28](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097) of the Act and must be complied with |  |
-| Spray markers that are coloured indicators to show where liquid agri-chemicals have been applied to help prevent overlaps |  |  | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |  |
-| Plant compound adjuvants, including wetting and sticking agents, pH buffers, drift retardants, and water conditioners |  |  | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |  |
-| Repellants applied directly to plants and used solely to repel vertebrates or invertebrates |  |  | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |  |
-| Attractants applied directly to plants and used solely to attract vertebrates or invertebrates |  |  | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |  |
-| Mating disrupters applied directly to plants and used solely to interfere with the reproduction of invertebrates |  |  | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |  |
-| Anti-transpirants used solely to prevent drying of plants |  |  | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |  |
-| Frost protectants of a chemical nature used solely to prevent frost damage |  |  | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |  |
-| Sunblocks used solely to prevent or reduce sunburn in plants |  |  | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |  |
-| Plant compounds used solely— |  |  | The label must clearly state that the product must not be used on crops intended for consumption by humans or animals |  |
-| (a) | in home gardens or amenity horticulture; and |  |  |  |
-| (b) | on plants that are not intended to be used as food for humans or animals |  |  |  |
+| **Column 1**<br>**Agricultural compound** | **Column 2**<br>**Conditions** |
+| --- | --- |
+| Oral and topical preparations—<br>- (a) prepared by a process of solution, extraction, or titration of an active ingredient followed by strictly regimented serial dilution; and<br>- (b) that do not claim to prevent, control, or cure a specific disease characterised by pain or distress in animals | If used as a veterinary medicine, the label information must—<br>- (a) identify the compound as a homeopathic preparation; and<br>- (b) include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
+| Oral and topical preparations—<br>- (a) prepared from either any part of a plant or an unrefined extract from a plant, except a plant listed in [Schedule 6](#DLM28470); and<br>- (b) that do not claim to prevent, control, or cure a specific disease characterised by pain or distress in animals; and<br>- (c) that do not claim to have pharmacological or anabolic effects, or to modify the physiological function of an animal | If used as a veterinary medicine, the label information must—<br>- (a) identify the compound as a herbal preparation; and<br>- (b) include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice<br>Must not be used on the teats of lactating animals if the milk of the animals is intended for human consumption |
+| Markers, paints, and dyes used as pigments or colourants for topical application to identify animals temporarily |  |
+| Over-the-counter first aid preparations, including general disinfectants, antiseptics, and sanitisers | Must not be used on the teats of lactating animals if the milk of the animals is intended for human consumption |
+| Preparations scheduled as pharmacy-only, prescription, or restricted medicines under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789), and used as veterinary medicines | Preparations must not be used on animals except under the direct care, authority, or prescription of a veterinarian |
+|  | The veterinarian must act in accordance with any applicable approved operating plan |
+| Preparations compounded and used by veterinarians | Preparations must not be used on animals except under the direct care, anthority, or prescription of a veterinarian |
+|  | The veterinarian must act in accordance with any applicable approved operating plan |
+| A substance or biological compound or a mix of substances or biological compounds (to which this schedule does not otherwise apply) to be used as a veterinary medicine | May be imported only if the Director-General is satisfied that—<br>- (a) there is no equivalent veterinary medicine registered under the Act; and<br>- (b) it is required to ensure the immediate welfare of animals |
+|  | Must not contain any substance or biological compound that is prohibited from use as an agricultural compound |
+|  | Must not be used on animals except under the direct care, authority, or prescription of a veterinarian |
+|  | The veterinarian must act in accordance with any applicable approved operating plan |
+| Topical preparations—<br>- (a) containing ingredients not able to be absorbed through the skin; and<br>- (b) used solely to treat minor injuries or to prevent dermatological abnormalities; and<br>- (c) that do not include any of the following ingredients:<br>- (i) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):<br>- (ii) antibiotic active ingredients:<br>- (iii) hormones:<br>- (iv) substances that are prohibited by countries importing New Zealand primary produce | Must not be used on the teats of lactating animals if the milk of the animals is intended for human consumption<br>Must be manufactured in accordance with good manufacturing practice |
+| Topical hoof preparations—<br>- (a) containing ingredients that act only on the surface to which they are applied; and<br>- (b) used solely to treat or prevent minor injuries or abnormalities of the surface of the hoof; and<br>- (c) that do not include any of the following ingredients:<br>- (i) active ingredients that are prescription medicines or restricted medicines (as those terms are defined in the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)):<br>- (ii) antibiotic active ingredients:<br>- (iii) substances that are prohibited by countries importing New Zealand primary produce | Must be manufactured in accordance with good manufacturing practice |
+| Non-medicated antidiarrhoeal preparations that—<br>- (a) are used solely as gastrointestinal adsorbent or protectant agents; and<br>- (b) do not make claims in relation to binding any specific micro-organism or toxin | Must be manufactured in accordance with good manufacturing practice<br>The label information must include statements that—<br>- (a) the preparation is suitable for use without veterinary advice only in the treatment of minor cases of diarrhoea; and<br>- (b) the preparation will not treat dehydration; and<br>- (c) if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
+| Non-medicated orally and rectally administered laxatives and lubricants | Must be manufactured in accordance with good manufacturing practice<br>The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
+| Non-medicated moist or dry poultice preparations that—<br>- (a) are used to treat or prevent inflammation, swelling, or pain solely by heating or cooling, or drawing fluid from, the affected area; and<br>- (b) are intended for use on intact skin or minor wounds | Must be manufactured in accordance with good manufacturing practice<br>The label information must include a statement that, if the preparation fails to alleviate the condition being treated, the user should seek veterinary advice |
+| Cauterising preparations used or applied superficially | Must be manufactured in accordance with good manufacturing practice<br>The label must include a statement that, if the preparation fails to stop bleeding, the user should seek veterinary advice |
+| Urinary tract modifiers (acidifiers and alkalisers) that are oral preparations used solely for modification of urinary pH | Must not be used on animals from which animal material is intended to be used for the production of human food or human pharmaceutical products<br>Must be manufactured in accordance with good manufacturing practice<br>Must be packaged for sale in dosage-size packages (not in bulk or concentrated form) appropriate for the animals for which the agricultural compound is recommended |
+| Respiratory tract modifiers (expectorants and cough suppressants) that—<br>- (a) have only a locally acting, superficial effect on the respiratory tract; and<br>- (b) are given orally, applied topically to the nose, or inhaled; and<br>- (c) are used solely in companion animals to promote mucolysis, for cough suppression (by alleviating only irritation), and to relieve compromised airways and upper respiratory tract congestion | Must not be used on animals from which animal material is intended to be used for the production of human food or human pharmaceutical products<br>Must be manufactured in accordance with good manufacturing practice<br>Must be packaged for sale in dosage-size packages (not in bulk or concentrated form) appropriate for the animals for which the agricultural compound is recommended |
+| Compounds used to extend animal semen or to be used as media for animal ova | An applicable operating plan must have been approved and must be complied with |
+| Spray markers that are coloured indicators to show where liquid agri-chemicals have been applied to help prevent overlaps | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |
+| Plant compound adjuvants, including wetting and sticking agents, pH buffers, drift retardants, and water conditioners | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |
+| Repellants applied directly to plants and used solely to repel vertebrates or invertebrates | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |
+| Attractants applied directly to plants and used solely to attract vertebrates or invertebrates | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |
+| Mating disrupters applied directly to plants and used solely to interfere with the reproduction of invertebrates | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |
+| Anti-transpirants used solely to prevent drying of plants | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |
+| Frost protectants of a chemical nature used solely to prevent frost damage | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |
+| Sunblocks used solely to prevent or reduce sunburn in plants | Must not be used on food crops unless they do not produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment |
+| Plant compounds used solely—<br>- (a) in home gardens or amenity horticulture; and<br>- (b) on plants that are not intended to be used as food for humans or animals | The label must clearly state that the product must not be used on crops intended for consumption by humans or animals |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 18 October 2007, by [section 57(5)(a)](../../../act/public/2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970185) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Schedule 2: amended, on 18 October 2007, by [section 57(5)(b)](../../../act/public/2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970185) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
+</details>
 
 <a id="DLM28449"></a>
 
 ## Schedule 3 Ingredients excluded from topical preparations containing ingredients not able to be absorbed through skin and used solely to treat minor injuries or to prevent dermatological abnormalities
 
-Schedule [2](#DLM28444)
+[Schedule 2](#DLM28444)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 was amended, as from 25 March 2004, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/17-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2004.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2004 (SR 2004/17) by inserting the words “and the substance or substances are used in accordance with any relevant limitations specified in that Part of that schedule” after the words “described in Part B of Schedule 7” in each place where they occur.
-- Schedule 3 was amended, as from 25 March 2004, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/17-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2004.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2004 (SR 2004/17) by substituting the words “to repel vertebrates or invertebrates” for the words “for control by repelling invertebrates, birds, and other vertebrates” from column 1 of the ninth item relating to repellants.
-- Schedule 3 was amended, as from 25 March 2004, by regulation [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/17-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2004.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2004 (SR 2004/17) by inserting the items relating to attractants and mating disrupters after the ninth item relating to repellants.
-- Schedule 3 was substituted, as from 12 May 2005, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
-- Schedule 3 was revoked, as from 2 August 2007, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
+- Schedule 3: revoked, on 2 August 2007, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
 
 </details>
 
 <a id="DLM28455"></a>
 
-## Schedule 4 Oral nutritional compounds exempt from registration under sections [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) and [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of Act if following conditions complied with
+## Schedule 4 Oral nutritional compounds exempt from registration under sections 21 and 27 of Act if following conditions complied with
 
-r [8](#DLM28420)
+[r 8](#DLM28420)
 
 <details><summary>Amendment history</summary>
 
-- Clause 5 was amended, as from 25 March 2004, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/17-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2004.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2004 (SR 2004/17) by adding the words “and used in accordance with any relevant limitations specified in that Part of that schedule”.
-- Schedule 4 was substituted, as from 12 May 2005, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
+- Schedule 4: substituted, on 12 May 2005, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
 
 </details>
 
-- (1) They must be supplied with a label containing the following information:
-  - (a) trade name:
-  - (b) the name and address of the producer, if applicable:
-  - (c) the name and address of the manufacturer, if applicable:
-  - (d) ingredients:
-  - (e) directions for use, including the species, type, and class of animal intended to be used for:
-  - (f) details of any precautions to be taken to prevent or manage risks described in section [19](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415085) of the Act when being used, particularly potential hazards to animals fed with or exposed to them:
-  - (g) batch number, if applicable:
-  - (h) manufacturing date, if applicable:
-  - (i) use by date or expiry date, if applicable.
-- (2) They must be fit for the purpose of feeding to the species, type, and class of animal specified under clause [1(e)](#DLM28455).
-- (3) They are fit for their purpose only if they are used as recommended and do not do any of the following:
-  - (a) produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment:
-  - (b) result in toxic reactions causing pain or distress in the animal:
-  - (c) result in malnutrition causing pain or distress in the animal:
-  - (d) result in physical harm causing pain or distress in the animal:
-  - (e) contain pathogenic micro-organisms at levels that could cause disease resulting in pain and distress in the animal.
-- (4) Agricultural compounds that are therapeutic or pharmacological substances or preparations may be incorporated into oral nutritional compounds only if—
-  - (a) the agricultural compounds are registered under the Act; and
-  - (b) the incorporation of the agricultural compounds is consistent with any conditions of their registration.
-- (5) Feed additives may be used in oral nutritional compounds only if the feed additives are described in Schedule [7](#DLM28471) and used in accordance with any relevant limitations specified in that schedule.
-- (6) Oral nutritional compounds that are feed commodities are subject only to clauses [2](#DLM28455) and [3](#DLM28455). For the purposes of this clause, **feed commodities** means plants (or any part or parts of those plants) that are raised in an agricultural context and used as feed or for feed production for animals.
+<a id="DLM2538700"></a>
+
+#### 1
+
+They must be supplied with a label containing the following information:
+
+- (a) trade name:
+- (b) the name and address of the producer, if applicable:
+- (c) the name and address of the manufacturer, if applicable:
+- (d) ingredients:
+- (e) directions for use, including the species, type, and class of animal intended to be used for:
+- (f) details of any precautions to be taken to prevent or manage risks described in [section 19](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415085) of the Act when being used, particularly potential hazards to animals fed with or exposed to them:
+- (g) batch number, if applicable:
+- (h) manufacturing date, if applicable:
+- (i) use by date or expiry date, if applicable.
+
+<a id="DLM2538702"></a>
+
+#### 2
+
+They must be fit for the purpose of feeding to the species, type, and class of animal specified under [clause 1(e)](#DLM2538700).
+
+<a id="DLM2538704"></a>
+
+#### 3
+
+They are fit for their purpose only if they are used as recommended and do not do any of the following:
+
+- (a) produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment:
+- (b) result in toxic reactions causing pain or distress in the animal:
+- (c) result in malnutrition causing pain or distress in the animal:
+- (d) result in physical harm causing pain or distress in the animal:
+- (e) contain pathogenic micro-organisms at levels that could cause disease resulting in pain and distress in the animal.
+
+<a id="DLM2538706"></a>
+
+#### 4
+
+Agricultural compounds that are therapeutic or pharmacological substances or preparations may be incorporated into oral nutritional compounds only if—
+
+- (a) the agricultural compounds are registered under the Act; and
+- (b) the incorporation of the agricultural compounds is consistent with any conditions of their registration.
+
+<a id="DLM2538707"></a>
+
+#### 5
+
+Feed additives may be used in oral nutritional compounds only if the feed additives are described in [Schedule 7](#DLM28471) and used in accordance with any relevant limitations specified in that schedule.
+
+<a id="DLM2538708"></a>
+
+#### 6
+
+Oral nutritional compounds that are feed commodities are subject only to [clauses 2](#DLM2538702) and [3](#DLM2538704).
+
+For the purposes of this clause, **feed commodities** means plants (or any part or parts of those plants) that are raised in an agricultural context and used as feed or for feed production for animals.
 
 <a id="DLM28459"></a>
 
-## Schedule 4A Oral gastrointestinal-acting microflora-enhancing compounds exempt from registration under sections [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) and [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of Act if following conditions complied with
+## Schedule 4A Oral gastrointestinal-acting microflora-enhancing compounds exempt from registration under sections 21 and 27 of Act if following conditions complied with
 
-r [8A](#DLM28421)
+[r 8A](#DLM28421)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4A was inserted, as from 2 August 2007, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
+- Schedule 4A: inserted, on 2 August 2007, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
 
 </details>
 
@@ -507,7 +451,7 @@ The compounds must be supplied with a label containing the following information
 - (c) the name and address of the manufacturer, if applicable:
 - (d) ingredients:
 - (e) directions for use, including the species, type, and class of animal for which use is intended:
-- (f) details of any precautions to be taken to prevent or manage risks described in section [19](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415085) of the Act when being used, particularly potential hazards to animals fed with or exposed to them:
+- (f) details of any precautions to be taken to prevent or manage risks described in [section 19](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415085) of the Act when being used, particularly potential hazards to animals fed with or exposed to them:
 - (g) batch number, if applicable:
 - (h) manufacturing date, if applicable:
 - (i) use-by date or expiry date, if applicable.
@@ -516,7 +460,7 @@ The compounds must be supplied with a label containing the following information
 
 #### 2
 
-The compounds must be fit for the purpose of feeding or administering to the species, type, and class of animal specified under clause [1(e)](#DLM28461).
+The compounds must be fit for the purpose of feeding or administering to the species, type, and class of animal specified under [clause 1(e)](#DLM28461).
 
 <a id="DLM28463"></a>
 
@@ -542,53 +486,37 @@ The compounds must not make therapeutic or pharmacological claims to prevent, tr
 
 The compounds must contain only ingredients that—
 
-- (a) are described in Schedule [7](#DLM28471); and
+- (a) are described in [Schedule 7](#DLM28471); and
 - (b) comply with any relevant limitations specified in that schedule.
 
 <a id="DLM28466"></a>
 
-## Schedule 5 Fertiliser and fertiliser additives exempt from registration under sections [21](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) and [27](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of Act if following conditions complied with
+## Schedule 5 Fertiliser and fertiliser additives exempt from registration under sections 21 and 27 of Act if following conditions complied with
 
-r [9](#DLM28423)
+[r 9](#DLM28423)
 
-<a id="DLM28467"></a>
-
-#### 1
-
-They must be supplied with a label containing the following information:
-
-- (a) trade name:
-- (b) the name and address of the producer, if applicable:
-- (c) the name and address of the manufacturer, if applicable:
-- (d) batch number, if applicable:
-- (e) the order number, if applicable:
-- (f) the date of delivery, if applicable:
-- (g) nutrient content and modifying pH value, if applicable:
-- (h) details of any precautions to be taken to prevent or manage risks described in section [19](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415085) of the Act when being used, particularly potential hazards to animals exposed to them:
-- (i) directions for use.
-
-<a id="DLM28468"></a>
-
-#### 2
-
-They must be fit for the purpose specified in the directions for use.
-
-<a id="DLM28469"></a>
-
-#### 3
-
-They are fit for their purpose only if they are used as recommended and do not do any of the following:
-
-- (a) produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment:
-- (b) cause pain and distress in animals due to toxic reactions or physical damage:
-- (c) contain micro-organisms at pathogenic levels or any other plant or animal pest that is likely to promote disease or pest transmission:
-- (d) have a selenium content that would result in the application of selenium as sodium selenate at a rate exceeding 10 grams per hectare.
+- (1) They must be supplied with a label containing the following information:
+  - (a) trade name:
+  - (b) the name and address of the producer, if applicable:
+  - (c) the name and address of the manufacturer, if applicable:
+  - (d) batch number, if applicable:
+  - (e) the order number, if applicable:
+  - (f) the date of delivery, if applicable:
+  - (g) nutrient content and modifying pH value, if applicable:
+  - (h) details of any precautions to be taken to prevent or manage risks described in [section 19](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415085) of the Act when being used, particularly potential hazards to animals exposed to them:
+  - (i) directions for use.
+- (2) They must be fit for the purpose specified in the directions for use.
+- (3) They are fit for their purpose only if they are used as recommended and do not do any of the following:
+  - (a) produce residues in primary produce that fail to comply with applicable food residue standards set in or under any enactment:
+  - (b) cause pain and distress in animals due to toxic reactions or physical damage:
+  - (c) contain micro-organisms at pathogenic levels or any other plant or animal pest that is likely to promote disease or pest transmission:
+  - (d) have a selenium content that would result in the application of selenium as sodium selenate at a rate exceeding 10 grams per hectare.
 
 <a id="DLM28470"></a>
 
 ## Schedule 6 Plants not to be included in oral and topical preparations
 
-Schedule [2](#DLM28444)
+[Schedule 2](#DLM28444)
 
 Abrus precatorius seed and root
 
@@ -660,26 +588,28 @@ Virola sebifera (for external use)
 
 ## Schedule 7 Substances generally recognised as safe feed additives in oral nutritional compounds or safe ingredients in oral gastrointestinal-acting microflora-enhancing compounds
 
-Schedules [4](#DLM28455), [4A](#DLM28459)
+[Schedules 4](#DLM28455), [4A](#DLM28459)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 was substituted, as from 25 March 2004, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/17-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2004.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2004 (SR 2004/17).
-- Schedule 7 was substituted, as from 12 May 2005, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005 (SR 2005/90).
-- Schedule 7 was substituted, as from 2 August 2007, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
+- Schedule 7: substituted, on 2 August 2007, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007 (SR 2007/181).
 
 </details>
 
-*Interpretation*
+<a id="DLM2533402"></a>
+
+###### Interpretation
 
 A reference to a substance is to all forms of the substance unless a chemical abstract (CAS) number is specified or otherwise stated. Where the first column refers to an organism (including plants), the reference means the whole or any part or any extract of the organism.
 
-*General limitations*
+<a id="DLM2533403"></a>
+
+###### General limitations
 
 Each substance in this schedule is subject to the following limitations:
 
-- • that it is included in a trade name product formulated in accordance with good manufacturing practice; and
-- • that it is of an appropriate grade, and the amount added to the product must not exceed the amount reasonably required to accomplish the intended technical effect.
+- that it is included in a trade name product formulated in accordance with good manufacturing practice; and
+- that it is of an appropriate grade, and the amount added to the product must not exceed the amount reasonably required to accomplish the intended technical effect.
 
 | **Substance** | **Identification (CAS number)** | **Limitations** |
 | --- | --- | --- |
@@ -718,7 +648,7 @@ Each substance in this schedule is subject to the following limitations:
 | Astaxanthin | 472-61-7 |  |
 | *Bacillus licheniformis* | 68038-66-4 |  |
 | *Bacillus subtilis* | 68038-70-0 | Non-pathogenic strains |
-| *Baliospemum montanum* |  |  |
+| *Baliospermum montanum* |  |  |
 | Beeswax | 8012-89-3 |  |
 | Beetroot |  |  |
 | Bentonite | 1302-78-9 |  |
@@ -960,7 +890,7 @@ Each substance in this schedule is subject to the following limitations:
 | Phenylacetic acid | 103-82-2 |  |
 | Phosphoric acid | 7664-38-2 |  |
 | *Phyllanthus emblica* |  |  |
-| Phytase | 9001-89-2 | From the following sources: *Aspergillus niger* var, *A. olyzae* var, *Schizosaccharomyces pombe* |
+| Phytase | 9001-89-2 | From the following sources: *Aspergillus niger* var, *A. oryzae* var, *Schizosaccharomyces pombe* |
 | *Picrorhiza kurroa* |  |  |
 | *Piper longum* |  |  |
 | *Piper nigrum* |  |  |
@@ -1082,51 +1012,93 @@ Each substance in this schedule is subject to the following limitations:
 
 ## Schedule 8 Substances prohibited from use as agricultural compounds or as ingredients in agricultural compounds
 
-r [10](#DLM28424)
+[r 10](#DLM28424)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 was inserted, as from 23 September 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/248-agricultural-compounds-and-veterinary-medicines-amendment-regulations-no-2-2004.md) Agricultural Compounds and Veterinary Medicines Amendment Regulations (No 2) 2004 (SR 2004/248).
+- Schedule 8: added, on 23 September 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/248-agricultural-compounds-and-veterinary-medicines-amendment-regulations-no-2-2004.md) of the Agricultural Compounds and Veterinary Medicines Amendment Regulations (No 2) 2004 (SR 2004/248).
 
 </details>
 
-- Aldrin Chlordane
-- DDT including DDD (also known as TDE) and DDE
-- Dieldrin
-- Endrin
-- HCB (also known as hexachlorobenzene) except as an impurity in other active ingredients
-- HCH (also known as hexachlorocyclohexane or benzenehexachloride)
-- Heptachlor
-- Lindane
-- Mirex
-- Strychnine
+Aldrin
 
-Martin Bell,
+Chlordane
 
-for Clerk of the Executive Council.
+DDT including DDD (also known as TDE) and DDE
 
-<a id="DLM28479"></a>
+Dieldrin
 
-## Explanatory note
+Endrin
 
-*This note is not part of the regulations, but is intended to indicate their general effect.*
+HCB (also known as hexachlorobenzene) except as an impurity in other active ingredients
 
-These regulations, which come into force on 2 July 2001, exempt certain agricultural compounds from the registration requirements of sections 21 and 27 of the Agricultural Compounds and Veterinary Medicines Act 1997.
+HCH (also known as hexachlorocyclohexane or benzenehexachloride)
 
-*Schedule [1](#DLM28426)* lists agricultural compounds that are exempt from registration if applicable codes of practice are complied with.
+Heptachlor
 
-*Schedule [2](#DLM28444)* lists agricultural compounds that are exempt from registration if certain conditions are complied with.
+Lindane
 
-*Schedule [3](#DLM28449)* lists agricultural compounds that are exempt from registration if notification and information requirements are complied with.
+Mirex
 
-*Schedule [4](#DLM28455)* lists conditions that apply to oral nutritional compounds exempt from registration.
+Strychnine
 
-*Schedule [5](#DLM28466)* lists conditions that apply to fertiliser and fertiliser additives exempt from registration.
-
-*Schedule [6](#DLM28470)* lists plants that are not to be included in oral and topical preparations.
-
-*Schedule [7](#DLM28471)* lists substances that are generally recognised as safe feed additives in oral nutritional compounds and generally recognised as safe in plant compounds.
+Martin Bell,<br>Acting for Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 31 May 2001.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Agricultural Compounds and Veterinary Medicines Regulations 2001. The reprint incorporates all the amendments to the regulations as at 18 October 2007, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93): [section 57](../../../act/public/2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970185)
+
+[Agricultural Compounds and Veterinary Medicines Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/181-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2007.md) (SR 2007/181)
+
+[Agricultural Compounds and Veterinary Medicines Amendment Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/90-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2005.md) (SR 2005/90)
+
+[Agricultural Compounds and Veterinary Medicines Amendment Regulations (No 2) 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/248-agricultural-compounds-and-veterinary-medicines-amendment-regulations-no-2-2004.md) (SR 2004/248)
+
+[Agricultural Compounds and Veterinary Medicines Amendment Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/17-agricultural-compounds-and-veterinary-medicines-amendment-regulations-2004.md) (SR 2004/17)
