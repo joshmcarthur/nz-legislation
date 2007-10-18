@@ -9,9 +9,15 @@ assent: "1988-07-28"
 
 # Disputes Tribunals Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2007-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 October 2007
 
 **Assent:** 28 July 1988
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -457,7 +463,15 @@ shall be of no effect.
 
 (3) Subsection [(1)](#DLM133654) of this section does not apply where a cause of action has accrued, or is believed to have accrued, to a person and that person has agreed to the settlement or compromise of the claim based on that cause of action.
 
+(4) Despite subsection (2), a Tribunal does not have jurisdiction in respect of a claim if [section 11(1)](../1996/99-arbitration-act-1996.md#DLM405701) of the Arbitration Act 1996 applies.
+
 1976 No 35 s 13
+
+<details><summary>Amendment history</summary>
+
+- Section 16(4): added, on 18 October 2007, by [section 11](../2007/94-arbitration-amendment-act-2007.md#DLM970264) of the Arbitration Amendment Act 2007 (2007 No 94).
+
+</details>
 
 <a id="DLM133655"></a>
 
@@ -1747,3 +1761,17 @@ By omitting from section [43(8)](../1986/121-fair-trading-act-1986.md#DLM97304) 
 By repealing from Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) the item “Small Claims Tribunals”, and substituting the following item:
 
 > Disputes Tribunals established under the Disputes Tribunals Act 1988.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Disputes Tribunals Act 1988. It incorporates all the amendments to the Disputes Tribunals Act 1988 as at 18 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Arbitration Amendment Act 2007 (2007 No 94): [section 11](../2007/94-arbitration-amendment-act-2007.md#DLM970264)
