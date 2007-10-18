@@ -2,6 +2,7 @@
 title: "Agricultural Compounds and Veterinary Medicines (Transitional Provisions) Regulations 2002"
 work: "secondary-legislation/pco-drafted/2002/136"
 number: "SR 2002/136"
+made: "2002-05-27"
 gazetted: "2002-05-30"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2002-05-30"
 
 # Agricultural Compounds and Veterinary Medicines (Transitional Provisions) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/136-agricultural-compounds-and-veterinary-medicines-transitional-provisions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/136-agricultural-compounds-and-veterinary-medicines-transitional-provisions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/136-agricultural-compounds-and-veterinary-medicines-transitional-provisions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/136/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/136-agricultural-compounds-and-veterinary-medicines-transitional-provisions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/136-agricultural-compounds-and-veterinary-medicines-transitional-provisions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/136-agricultural-compounds-and-veterinary-medicines-transitional-provisions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/136/en/2007-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Agriculture and Forestry.
+
+<details><summary>Amendment history</summary>
+
+- Agricultural Compounds and Veterinary Medicines (Transitional Provisions) Regulations 2002: revoked, on 18 October 2007, by [section 56(a)](../../../act/public/2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970184) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
+</details>
 
 Pursuant to section [88](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415419) of the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -115,3 +128,17 @@ Certain confidential information relating to animal remedies and pesticides that
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 May 2002.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Agricultural Compounds and Veterinary Medicines (Transitional Provisions) Regulations 2002. It incorporates all the amendments to the Agricultural Compounds and Veterinary Medicines (Transitional Provisions) Regulations 2002 as at 18 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93): [section 56(a)](../../../act/public/2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970184)
