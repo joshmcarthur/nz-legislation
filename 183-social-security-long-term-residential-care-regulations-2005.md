@@ -2,6 +2,7 @@
 title: "Social Security (Long-term Residential Care) Regulations 2005"
 work: "secondary-legislation/pco-drafted/2005/183"
 number: "SR 2005/183"
+made: "2005-06-27"
 gazetted: "2005-06-30"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2005-06-30"
 
 # Social Security (Long-term Residential Care) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2007-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Social Development and the Ministry of Health.
 
@@ -280,9 +287,12 @@ For the purposes of section [147A](https://github.com/joshmcarthur/nz-legislatio
 - (f) any ex gratia payment made to the person, on or after 15 December 2006, by or on behalf of the Crown, and made because the person suffered a personal injury that is, or was caused by, hepatitis C infection contracted through the New Zealand blood supply.
 - (g) any ex gratia payment—
   - (i) made to the person, on or after 27 April 2007, by the Crown; and
-  - (ii) made in accordance with the MoU on measures related to veterans.
+  - (ii) made in accordance with the MoU on measures related to veterans:
+- (h) any compensation payment or ex gratia payment—
+  - (i) made to the person, on or after 26 October 2007, by or on behalf of the Crown; and
+  - (ii) made because the person is a former patient of the Lake Alice Psychiatric Hospital.
 
-(1A) The exemption in subclause [(1)(f)](#DLM336069) applies only in respect of the first 12 months after the payment concerned is made.
+(1A) The exemptions in subclause (1)(f) and (h) apply only in respect of the first 12 months after the payment concerned is made.
 
 (1B) In subclause [(1)(f)](#DLM336069), **Crown, New Zealand blood supply**, and **personal injury** have the meanings given to them by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/377-social-security-income-and-cash-assets-exemptions-personal-injury-from.md) of the [Social Security (Income and Cash Assets Exemptions: Personal Injury from Hepatitis C Infection Contracted Through New Zealand Blood Supply) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/377-social-security-income-and-cash-assets-exemptions-personal-injury-from.md)
 
@@ -305,7 +315,9 @@ For the purposes of section [147A](https://github.com/joshmcarthur/nz-legislatio
 - Subclause (1)(e) was inserted, as from 24 November 2006, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/349-social-security-long-term-residential-care-amendment-regulations-no-2-2006.md) Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2006 (SR 2006/349). *See* regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/349-social-security-long-term-residential-care-amendment-regulations-no-2-2006.md) of those Regulations which notes that paragraph (c) of the definition of exempt assets in clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Part 2 of Schedule 27 of the Social Security Act 1964 is not affected by this amendment.
 - Subclause (1)(f) was inserted, as from 15 December 2006, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/378-social-security-long-term-residential-care-amendment-regulations-no-3-2006.md) Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2006 (SR 2006/378).
 - Subclause (1)(g) was inserted, as from 27 April 2007, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/97-social-security-long-term-residential-care-amendment-regulations-no-2-2007.md) Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2007 (SR 2007/97).
+- Regulation 10(1)(h): added, on 26 October 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/323-social-security-long-term-residential-care-amendment-regulations-no-4-2007.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2007 (SR 2007/323).
 - Subclauses (1A) and (1B) were inserted, as from 15 December 2006, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/378-social-security-long-term-residential-care-amendment-regulations-no-3-2006.md) Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2006 (SR 2006/378).
+- Regulation 10(1A): amended, on 26 October 2007, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/323-social-security-long-term-residential-care-amendment-regulations-no-4-2007.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2007 (SR 2007/323).
 - Subclause (1C) was inserted, as from 27 April 2007, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/97-social-security-long-term-residential-care-amendment-regulations-no-2-2007.md) Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2007 (SR 2007/97).
 
 </details>
@@ -412,3 +424,17 @@ These regulations, which come into force on 1 July 2005, prescribe—
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 June 2005.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Social Security (Long-term Residential Care) Regulations 2005. It incorporates all the amendments to the Social Security (Long-term Residential Care) Regulations 2005 as at 26 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/323-social-security-long-term-residential-care-amendment-regulations-no-4-2007.md) (SR 2007/323)
