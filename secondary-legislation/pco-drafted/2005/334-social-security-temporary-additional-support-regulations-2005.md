@@ -2,6 +2,7 @@
 title: "Social Security (Temporary Additional Support) Regulations 2005"
 work: "secondary-legislation/pco-drafted/2005/334"
 number: "SR 2005/334"
+made: "2005-12-12"
 gazetted: "2005-12-15"
 ---
 
@@ -9,7 +10,11 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2007-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Social Development.
 
@@ -200,7 +205,10 @@ In these regulations, unless the context otherwise requires,—
   - (ii) made in accordance with the MoU on measures related to veterans; or
 - (f) for the first 12 months after the ex gratia payment concerned is made, any ex gratia payment—
   - (i) made to the person, on or after 15 December 2006, by or on behalf of the Crown; and
-  - (ii) made because the person suffered a personal injury that is, or was caused by, hepatitis C infection contracted through the New Zealand blood supply.
+  - (ii) made because the person suffered a personal injury that is, or was caused by, hepatitis C infection contracted through the New Zealand blood supply ; or
+- (g) for the first 12 months after the compensation or ex gratia payment concerned is made, any compensation payment or ex gratia payment—
+  - (i) made to the person, on or after 26 October 2007, by or on behalf of the Crown; and
+  - (ii) made because the person is a former patient of the Lake Alice Psychiatric Hospital.
 
 (3A) *\[Revoked\]*
 
@@ -212,6 +220,8 @@ In these regulations, unless the context otherwise requires,—
 - Subclause (3)(e) was inserted, as from 27 April 2007, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/96-social-security-temporary-additional-support-amendment-regulations-no-2-2007.md) Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2007 (SR 2007/96).
 - Subclause (3)(e) was amended, as from 29 June 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177) by adding “; or”.
 - Subclause (3)(f) was inserted, as from 29 June 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
+- Regulation 8(3)(h)(ii): amended, on 26 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/322-social-security-temporary-additional-support-amendment-regulations-no-4-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 4) 2007 (SR 2007/322).
+- Regulation 8(3)(g): added, on 26 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/322-social-security-temporary-additional-support-amendment-regulations-no-4-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 4) 2007 (SR 2007/322).
 - Subclause (3A) was inserted, as from 27 April 2007, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/96-social-security-temporary-additional-support-amendment-regulations-no-2-2007.md) Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2007 (SR 2007/96).
 - Subclause (3A) was revoked, as from 29 June 2007, by regulation [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
 
@@ -855,3 +865,17 @@ In general terms, these regulations—
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 15 December 2005.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Social Security (Temporary Additional Support) Regulations 2005. It incorporates all the amendments to the Social Security (Temporary Additional Support) Regulations 2005 as at 26 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Social Security (Temporary Additional Support) Amendment Regulations (No 4) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/322-social-security-temporary-additional-support-amendment-regulations-no-4-2007.md) (SR 2007/322)
