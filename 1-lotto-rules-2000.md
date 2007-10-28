@@ -2,6 +2,7 @@
 title: "Lotto Rules 2000"
 work: "secondary-legislation/pco-drafted/2001/1"
 number: "SR 2001/1"
+made: "2000-12-20"
 gazetted: "2001-01-11"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2001-01-11"
 
 # Lotto Rules 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/1/en/2007-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the New Zealand Lotteries Commission.
 
@@ -112,8 +119,8 @@ In these rules, unless the context otherwise requires,—
   - (i) the grid of numbers between 1 and 40 (inclusive) shown on a coupon for standard lotto; and
   - (ii) where more than 1 grid of numbers between 1 and 40 (inclusive) is shown on a coupon, each of those grids of numbers denoted by a letter of the alphabet on the coupon:
 - (b) in relation to lotto powerball,—
-  - (i) the grid of numbers between 1 and 8 (inclusive) shown on a coupon for lotto powerball; and
-  - (ii) where more than 1 grid of numbers between 1 and 8 (inclusive) is shown on a coupon, each of those grids of numbers denoted by a letter of the alphabet on the coupon:
+  - (i) the grid of numbers between 1 and 10 (inclusive) shown on a coupon for lotto powerball; and
+  - (ii) where more than 1 grid of numbers between 1 and 10 (inclusive) is shown on a coupon, each of those grids of numbers denoted by a letter of the alphabet on the coupon:
 - (c) in relation to lotto strike, the 4 lines of numbers that—
   - (i) are in a grid denoted by a letter of the alphabet on a coupon for lotto strike; and
   - (ii) in the case of each line, enable a player to select, either directly or by adding 2 numbers on the line, a number between 1 and 40 (inclusive)
@@ -175,16 +182,9 @@ In these rules, unless the context otherwise requires,—
   - (i) the lotto powerball selection with the lotto powerball winning number; and
   - (ii) the standard lotto selection with the standard lotto winning numbers
 
-**lotto powerball selection** means the selection of 1 number from a group of numbers between 1 and 8 (inclusive) made in conjunction with a standard lotto selection in accordance with these rules; and includes the number selected
+**lotto powerball selection** means the selection of 1 number from a group of numbers between 1 and 10 (inclusive) made in conjunction with a standard lotto selection in accordance with these rules; and includes the number selected
 
-**lotto powerball winning number** means the number drawn from a group of numbers between 1 and 8 (inclusive) after the standard lotto winning numbers and the bonus number have been drawn
-
-<details><summary>Amendment history</summary>
-
-- lotto powerball winning number: this definition was amended, as from 27 October 2002, by rule [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/350-lotto-amendment-rules-no-2-2002.md) Lotto Amendment Rules (No 2) 2002 (SR 2002/350) by substituting the words “bonus numbers” for the words “bonus number”.
-- lotto powerball winning number: this definition was substituted, as from 8 August 2004, by rule [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) Lotto Amendment Rules 2004 (SR 2004/232). *See* rule [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of those Rules as to the transitional provision.
-
-</details>
+**lotto powerball winning number** means the number drawn from a group of numbers between 1 and 10 (inclusive) after the standard lotto winning numbers and the bonus number have been drawn
 
 **lotto prize claim form** means the form supplied by the Commission to enable a player to claim prizes from the Commission
 
@@ -197,7 +197,7 @@ In these rules, unless the context otherwise requires,—
 **lucky dip selection** means,—
 
 - (a) in relation to standard lotto, 6 different numbers that are chosen from the numbers between 1 and 40 (inclusive) on a random basis by the Commission's computer system:
-- (b) in relation to lotto powerball, a number chosen from the numbers between 1 and 8 (inclusive) on a random basis by the Commission's computer system:
+- (b) in relation to lotto powerball, a number chosen from the numbers between 1 and 10 (inclusive) on a random basis by the Commission's computer system:
 - (c) in relation to lotto strike, 4 different numbers that are chosen from the numbers between 1 and 40 (inclusive) on a random basis by the Commission's computer system
 
 **mail order retailer** means any retailer appointed by the Commission as a mail order selling agent for 1 or more forms of lotto
@@ -211,7 +211,7 @@ In these rules, unless the context otherwise requires,—
 - (a) in relation to standard lotto,—
   - (i) 6 different numbers chosen by a player on a board for standard lotto; or
   - (ii) 5, 7, 8, 9, 10, 11, 12, 13, 14, or 15 different numbers, being a combo selection, chosen by a player on a board for standard lotto:
-- (b) in relation to lotto powerball, a number between 1 and 8 (inclusive) chosen by a player on a board for lotto powerball:
+- (b) in relation to lotto powerball, a number between 1 and 10 (inclusive) chosen by a player on a board for lotto powerball:
 - (c) in relation to lotto strike, 4 different numbers chosen by a player on a board for lotto strike
 
 **players' agent** means an agent approved by the Commission to undertake, on behalf of players, the services described in rule [27](#DLM19708)
@@ -263,6 +263,19 @@ In these rules, unless the context otherwise requires,—
   - (i) the lotto powerball selection correctly matches the lotto powerball winning number in that game; and
   - (ii) the standard lotto selection (that the lotto powerball selection has been issued in conjunction with) correctly matches standard lotto winning numbers in that game:
 - (c) a lotto strike selection recorded on a ticket that correctly matches lotto strike winning numbers in that game.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3 **board** paragraph (b)(i): amended, on 28 October 2007, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
+- Rule 3 **board** paragraph (b)(ii): amended, on 28 October 2007, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
+- Rule 3 **lotto powerball selection**: amended, on 28 October 2007, by [rule 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
+- lotto powerball winning number: this definition was substituted, as from 8 August 2004, by rule [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) Lotto Amendment Rules 2004 (SR 2004/232). *See* rule [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of those Rules as to the transitional provision.
+- Rule 3 **lotto powerball winning number**: amended, on 28 October 2007, by [rule 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
+- lotto powerball winning number: this definition was amended, as from 27 October 2002, by rule [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/350-lotto-amendment-rules-no-2-2002.md) Lotto Amendment Rules (No 2) 2002 (SR 2002/350) by substituting the words “bonus numbers” for the words “bonus number”.
+- Rule 3 **lucky dip selection** paragraph (b): amended, on 28 October 2007, by [rule 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
+- Rule 3 **player selection** paragraph (b): amended, on 28 October 2007, by [rule 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
+
+</details>
 
 <a id="DLM19573"></a>
 
@@ -753,12 +766,18 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 (1) The prize pool for a game of lotto powerball must be determined by the Commission, but must be an amount of not less than 60% of the turnover for the game.
 
-(2) The Commission may, if it thinks fit, set aside from out of the prize pool for each game of lotto powerball an amount, up to a maximum amount of 3% of the ticket sales for the game, to be paid into the prize reserve fund under rule [37(1)(a)](#DLM19765).
+(2) The Commission may, if it thinks fit, set aside from out of the prize pool for each game of lotto powerball an amount, up to a maximum amount of 5% of the ticket sales for the game, to be paid into the prize reserve fund under rule [37(1)(a)](#DLM19765).
 
 (3) The available prize pool for a game of lotto powerball therefore comprises—
 
 - (a) the prize pool for that game as determined by the Commission under subclause [(1)](#DLM19738), less any amount set aside for the prize reserve fund; and
 - (b) any additional amounts included in the prize pool under rule [33(3)](#DLM19739).
+
+<details><summary>Amendment history</summary>
+
+- Rule 32(2): amended, on 28 October 2007, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
+
+</details>
 
 <a id="DLM19739"></a>
 
@@ -785,14 +804,14 @@ Drawings must be conducted in accordance with the Act at times and places, and i
   - (i) a lotto powerball selection that correctly matches the lotto powerball winning number drawn in that game; and
   - (ii) a standard lotto selection it has been issued in conjunction with that correctly matches, in any order, 3 of the 6 standard lotto winning numbers drawn in that game plus the bonus number drawn in that game.
 
-(2) The prize pool for a game of lotto powerball determined in accordance with rule [32(1)](#DLM19738), less any amount set aside for the prize reserve fund under rule [32(2)](#DLM19738), must be allocated between the prize divisions as follows:
+(2) The prize pool for a game of lotto powerball determined in accordance with [rule 32(1)](#DLM19738), less any amount set aside for the prize reserve fund under rule 32(2), must be allocated between the prize divisions as follows:
 
-- (a) division one, 80%:
-- (b) division two, 3.1%:
-- (c) division three, 3.2%:
-- (d) division four, 0.8%:
-- (e) division five, 6.5%:
-- (f) division six, 6.4%.
+- (a) division one, 83.4%:
+- (b) division two, 2.6%:
+- (c) division three, 2.6%:
+- (d) division four, 0.7%:
+- (e) division five, 5.4%:
+- (f) division six, 5.3%.
 
 (3) There must also be included in the available prize pool or, as applicable, in a particular division or divisions of the available prize pool,—
 
@@ -809,8 +828,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 - Subclause (1)(b)(ii) was substituted, as from 8 August 2004, by rule [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) Lotto Amendment Rules 2004 (SR 2004/232). *See* rule [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of those Rules as to the transitional provision.
 - Subclause (1)(d)(ii) was substituted, as from 8 August 2004, by rule [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) Lotto Amendment Rules 2004 (SR 2004/232). *See* rule [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of those Rules as to the transitional provision.
 - Subclause (1)(f)(ii) was amended, as from 8 August 2004, by rule [8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) Lotto Amendment Rules 2004 (SR 2004/232) by substituting the words “the bonus number” for the words “1 of the bonus numbers”. *See* rule [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of those Rules as to the transitional provision.
-- Subclause (2) was substituted, as from 27 October 2002, by rule [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/350-lotto-amendment-rules-no-2-2002.md) Lotto Amendment Rules (No 2) 2002 (SR 2002/350).
-- Subclause (2) was substituted, as from 8 August 2004, by rule [8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) Lotto Amendment Rules 2004 (SR 2004/232). *See* rule [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of those Rules as to the transitional provision.
+- Rule 33(2): substituted, on 28 October 2007, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
 
 </details>
 
@@ -952,7 +970,7 @@ If there is no division one winning selection in a game of lotto powerball on a 
 - (c) prize money unclaimed after 12 months from the date of the drawing as a result of which the prize was won; and
 - (d) those sums of money that are permitted or required, by rules made under section 90 of the Act, to be paid into the prize reserve fund.
 
-(2) The Commission may allocate from the prize reserve fund any sum of money that it sees fit—
+(2) The Commission may, either before or after a drawing, allocate from the prize reserve fund any sum of money that it sees fit—
 
 - (a) to the total available prize pool for any game; or
 - (b) to a particular prize allocation for a prize division or divisions of any game (other than a prize division that has a fixed prize); or
@@ -965,6 +983,7 @@ If there is no division one winning selection in a game of lotto powerball on a 
 <details><summary>Amendment history</summary>
 
 - Subclause (1)(a) was substituted, as from 1 July 2002, by rule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/189-lotto-amendment-rules-2002.md) Lotto Amendment Rules 2002 (SR 2002/189).
+- Rule 37(2): amended, on 28 October 2007, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
 - Subclause (2A) was inserted, as from 27 October 2002, by rule [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/350-lotto-amendment-rules-no-2-2002.md) Lotto Amendment Rules (No 2) 2002 (SR 2002/350).
 - Subclause (2A) was revoked, as from 8 August 2004, by rule [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) Lotto Amendment Rules 2004 (SR 2004/232). *See* rule [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of those Rules as to the transitional provision.
 
@@ -1351,3 +1370,17 @@ The main changes the rules make are—
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 11 January 2001
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Lotto Rules 2000. It incorporates all the amendments to the Lotto Rules 2000 as at 28 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Lotto Amendment Rules 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) (SR 2007/284)
