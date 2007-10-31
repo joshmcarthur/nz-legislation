@@ -10,7 +10,13 @@ gazetted: "1992-06-11"
 
 # Building Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2007-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Internal Affairs.
 
@@ -205,6 +211,8 @@ In this building code unless the context otherwise requires, words shall have th
 
 **Amenity** means an attribute of a *building* which contributes to the health, physical independence, and well being of the *building's* users but which is not associated with disease or a specific illness.
 
+**approved temperature data** means the temperature data contained in A I Tomlinson and J Sansom, Temperature Normals for New Zealand for the period 1961 to 1990 (NIWA, ISBN 0478083343)
+
 **Building** has the meaning ascribed to it by section 3 of the Act as follows
 
 meaning of *building*—
@@ -252,24 +260,42 @@ meaning of *building*—
 
 **Building height** The vertical distance between the floor level of the lowest *final exit* from the *building*; and the highest floor level containing or supporting any **purpose group** other than IE, IA or ID, or penthouses used to enclose stairways, liftshafts or machinery rooms located on or within the roof.
 
-**building performance index**, in relation to a *building*, means the energy from a network utility operator or a depletable resource (measured in kilowatt-hours per square metre of floor area and per *degree-day*, and calculated using the Building Research Association of New Zealand's *Annual Loss Factor Design Manual 1990* or some other method that can be correlated with that manual) needed to maintain the *building* at a constant internal temperature for the period from 1 May to the close of 31 August under the following standard conditions
+**building performance index (BPI)**, in relation to a *building*, means the *heating energy* of the *building* divided by the product of the *heating degrees total* and the sum of the *floor area* and the *total wall area*, and so is calculated in accordance with the following formula
 
-- (a) a continuous temperature of 20°C throughout the *building*:
-- (b) an air change rate of 1 change per hour or the actual air leakage rate, whichever is the greater:
-- (c) a heat emission contribution arising from internal heat sources for that period of 1000 kWh for the first 50 m<sup>2</sup> of floor area, and 10 kWh for every additional square metre of floor area:
-- (d) no allowance for—
-  - (i) carpets; or
-  - (ii) blinds, curtains, or drapes, on windows:
-- (e) windows to have a shading coefficient of 0.6 (made up of 0.8 for windows and recesses and 0.75 for site shading)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1, clause A2, of the original definition of building performance index, was amended, as from 22 December 1994, by regulation 3(2) Building Regulations 1992, Amendment No 1 (SR 1994/263) by substituting the words “constant internal temperature” for the words “constant interal temperature” and by substituting the words “degree-day” in italics for the words “degree-day”, and by substituting the expression “kWh” for the expression “Kwh”.
-- building performance index: this definition was substituted as from 29 December 2000, by regulation 3(2) Building Amendment Regulations 2000 (SR 2000/119).
-
-</details>
+![formula for calculating bpi](150-building-regulations-1992/buildingsch1cla2.jpg) bpi = heating energy / heating degrees total x floor area + total wall area
 
 **Building work** Work for or in connection with the construction, alteration, demolition, or removal of a *building*; and includes sitework.
+
+**climate zone 1** means—
+
+- (a) all areas that at the close of 30 October 2007 were within the district of one of the following territorial authorities:
+  - (i) Far North District Council:
+  - (ii) Whangarei District Council:
+  - (iii) Kaipara District Council:
+  - (iv) Rodney District Council:
+  - (v) Auckland City Council:
+  - (vi) North Shore City Council:
+  - (vii) Waitakere City Council:
+  - (viii) Manukau City Council:
+  - (ix) Papakura District Council:
+  - (x) Franklin District Council:
+  - (xi) Thames-Coromandel District Council; and
+- (b) all areas in those islands situated in the South Pacific Ocean lying between the 177th and 180th degrees of west longitude and between the 29th and 32nd parallels of south latitude, commonly known as the Kermadec Group; and
+- (c) all areas in other land territories, islands, and islets lying north of the 42nd parallel of south latitude and within the internal waters of New Zealand (as defined by [section 4](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
+
+**climate zone 2** means all areas that at the close of 30 October 2007—
+
+- (a) were in any land territories, islands, and islets lying within the internal waters of New Zealand (as defined by [section 4](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977); and
+- (b) did not fall within *climate zone 1* or *climate zone 3*
+
+**climate zone 3** means—
+
+- (a) all areas in the North Island that at the close of 30 October 2007 were within the districts of one of the following territorial authorities:
+  - (i) Taupo District Council:
+  - (ii) Ruapehu District Council; and
+- (b) all areas north of 39°50′ south latitude that at the close of 30 October 2007 were within the district of the Rangitikei District Council; and
+- (c) all areas in the South Island; and
+- (d) the Chatham Islands, Stewart Island, and all other land territories, islands, and islets lying between the 162nd degree of east longitude and the 173rd degree of west longitude and between the 42nd and 53rd parallels of south latitude
 
 **Code compliance certificate** means a certificate to that effect issued by a *territorial authority* or a *building certifier* pursuant to section 43 of the Act.
 
@@ -353,6 +379,8 @@ meaning of *building*—
 
 **Fixture** An article intended to remain permanently attached to and form part of a *building*.
 
+**floor area**, in relation to a *building*, means the floor area (expressed in square metres) of all interior spaces used for activities normally associated with domestic living
+
 **Foul water** The discharge from any *sanitary fixtures* or *sanitary appliances*.
 
 **Foul water drainage system** *Drains* joints and fittings normally laid underground and used specifically for the conveyance of water from the *plumbing system* to an *outfall*.
@@ -364,6 +392,25 @@ meaning of *building*—
 **Hazardous** Creating an unreasonable risk to people of bodily injury or deterioration of health.
 
 **Hazardous substance** Has the meaning ascribed to it by the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md).
+
+**heating degrees**, in relation to a location and a heating month, means the degrees obtained by subtracting from a base temperature of 14°C the mean (calculated using the approved temperature data) of the outdoor temperatures at that location during that month
+
+**heating degrees total**, in relation to a location and a year, means whichever is the greater of the following
+
+- (a) the value of 12; and
+- (b) the sum of all the heating degrees (calculated using the approved temperature data) for all of the heating months of the year
+
+**heating energy**, in relation to a *building*, means the energy from a *network utility operator* or a depletable resource (expressed in kilowatt-hours, and calculated using the Building Research Association of New Zealand's *ALF 3*, The 'Annual Loss Factor Method', A design tool for energy efficient houses (3rd edition, April 2000) or some other method that can be correlated with that manual) needed to maintain the building at all times within a year at a constant internal temperature under the following standard conditions
+
+- (a) a continuous temperature of 20°C throughout the building:
+- (b) an air change rate of 1 change per hour or the actual air leakage rate, whichever is the greater:
+- (c) a heat emission contribution arising from internal heat sources for any period in the year of 1000 kilowatt-hours for the first 50 m<sup>2</sup> of *floor area*, and 10 kilowatt-hours for every additional square metre of *floor area*:
+- (d) no allowance for—
+  - (i) carpets; or
+  - (ii) blinds, curtains, or drapes, on windows:
+- (e) windows to have a shading coefficient of 0.6 (made up of 0.8 for windows and recesses and 0.75 for site shading)
+
+**heating month**, in relation to a location, means a month in which a base temperature of 14°C is greater than the mean (calculated using the approved temperature data) of the outdoor temperatures at that location during that month
 
 **Household unit** means any *building* or group of *buildings*, or part of any *building* or group of *buildings*, used or intended to be used solely or principally for residential purposes and occupied or intended to be occupied exclusively as the home or residence of not more than one household; but does not include a hostel or boardinghouse or other specialised accommodation.
 
@@ -397,6 +444,16 @@ meaning of *building*—
 </details>
 
 **Occupied space** Any space within a *building* in which a person will be present from time to time during the *intended use* of the *building*.
+
+**old measure building performance index**, in relation to a *building*, means the energy from a *network utility operator* or a depletable resource (measured in kilowatt-hours per square metre of *floor area* and per *degree-day*, and calculated using the Building Research Association of New Zealand's Annual Loss Factor Design Manual 1990 or some other method that can be correlated with that manual) needed to maintain the *building* at a constant internal temperature for the period from 1 May to the close of 31 August under the following standard conditions
+
+- (a) a continuous temperature of 20°C throughout the *building*:
+- (b) an air change rate of 1 change per hour or the actual air leakage rate, whichever is the greater:
+- (c) a heat emission contribution arising from internal heat sources for that period of 1000 kilowatt-hours for the first 50 m<sup>2</sup> of *floor area*, and 10 kilowatt-hours for every additional square metre of *floor area*:
+- (d) no allowance for—
+  - (i) carpets; or
+  - (ii) blinds, curtains, or drapes, on windows:
+- (e) windows to have a shading coefficient of 0.6 (made up of 0.8 for windows and recesses and 0.75 for site shading)
 
 **Open path** That part of an *escape route* (including dead ends) not protected by *fire* or *smoke separations*, and which terminates at a *final exit* or *exitway*.
 
@@ -513,12 +570,19 @@ and includes any road.
 
 </details>
 
+**total wall area**, in relation to a *building*, means the sum (expressed in square metres) of the following
+
+- (a) the *wall area* of the *building*; and
+- (b) the area (expressed in square metres) of all vertical glazing in *external walls* of the *building*
+
 **Travel distance** The length of the *escape route* as a whole or the individual lengths of its parts, namely: (a) *open paths*; (b) *protected paths*; and (c) *safe paths*.
 
 **Unprotected area** In relation to an *external wall* of a *building* means
 
 - (a) Any part of the *external wall* which has less than the required *FRR*. For example, a non *fire* rated window, door or other opening, or sheet metal.
 - (b) Any part of the *external wall* which has combustible material more than 1.0mm thick attached or applied to its external face, whether for cladding or any other purpose.
+
+**wall area**, in relation to a *building*, means the area (expressed in square metres) of internally exposed external walls, including any door openings, of the *building*
 
 **warm location** means a location in New Zealand where the *degree-day total* is less than 920.
 
@@ -535,6 +599,25 @@ and includes any road.
 <details><summary>Amendment history</summary>
 
 - Schedule 1, clause A2, the definition of water supply system was amended, as from 22 December 1994, by regulation 3(2)(e) and (f) Building Regulations 1992, Amendment No 1 (SR 1994/263) by substituting the words “intended to be” for the words “intended tube”, and by substituting the words “within a building” for the words “with a building”.
+
+</details>
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause A2 **approved temperature data**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **building performance index**: revoked, on 31 October 2007, by [regulation 4(1)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **building performance index (BPI)**: inserted, on 31 October 2007, by [regulation 4(1)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **climate zone 1**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **climate zone 2**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **climate zone 3**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **floor area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **heating degrees**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **heating degrees total**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **heating energy**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **heating month**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **old measure building performance index**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **total wall area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **wall area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 
 </details>
 
@@ -1656,9 +1739,11 @@ and includes any road.
 | **H1.3.1** The *building* envelope enclosing spaces where the temperature or humidity (or both) are modified must be constructed to— |  |
 | (a) provide *adequate thermal resistance*; and |  |
 | (b) limit uncontrollable airflow. |  |
-| **H1.3.2** *Buildings* must be *constructed* to ensure that the *building performance index* does not exceed: | Performance H1.3.2 applies only to *housing*. |
-| (a) 0.13 kWh in a *warm location*; and |  |
-| (b) 0.12 kWh in a *cool location*. |  |
+| **H1.3.2A** *Buildings* must be constructed to ensure that,— | Performance H1.3.2A applies only to *Housing*. |
+| (a) if they are *buildings* in *climate zone 3*, their *building performance index* does not exceed 1.55; and |  |
+| (b) if they are *buildings* in *climate zone 1* or in *climate zone 2* and are in a warm location, their old measure *building performance index* does not exceed 0.13; and |  |
+| (c) if they are *buildings* in *climate zone 1* or *climate zone 2* and are in a *cool location*, their *old measure building performance index* does not exceed 0.12. |  |
+| **H1.3.2B** For the purposes of performance H1.3.2A, a *building* partly in *climate zone 3* and partly in *climate zone 2* must be treated as if it were a building in *climate zone 2*. |  |
 | **H1.3.3** Account must be taken of physical conditions likely to affect energy performance of *buildings*, including— |  |
 | (a) the thermal mass of *building elements*; and |  |
 | (b) the building orientation and shape; and |  |
@@ -1676,6 +1761,9 @@ and includes any road.
 <details><summary>Amendment history</summary>
 
 - Clause H1 was substituted, as from 29 December 2000, by regulation 5 Building Amendment Regulations 2000 (SR 2000/119).
+- Schedule 1 clause H1.3.2: revoked, on 31 October 2007, by [regulation 5](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445359) of the Building Amendment Regulations (No 2) 2007 (2007/226).
+- Schedule 1 clause H1.3.2A: inserted, on 31 October 2007, by [regulation 5](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445359) of the Building Amendment Regulations (No 2) 2007 (2007/226).
+- Schedule 1 clause H1.3.2B: inserted, on 31 October 2007, by [regulation 5](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445359) of the Building Amendment Regulations (No 2) 2007 (2007/226).
 
 </details>
 
@@ -1697,3 +1785,71 @@ These regulations, which come into force on 1 July 1992,—
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 11 June 1992.
+
+**Building Amendment Regulations (No 2) 2007**
+
+Dame Sian Elias, Adinistrator of the Government
+
+**Order in Council**
+
+At Wellington this 13th day of August 2007
+
+The Right Hon. Helen Clark presiding in Council
+
+Pursuant to [section 400](../../../act/public/2004/72-building-act-2004.md#DLM309067) of the Building Act 2004, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister (as defined by [section 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) of that Act) made, as required by [section 403(2)](../../../act/public/2004/72-building-act-2004.md#DLM309071) of that Act, after he or she became satisfied that the chief executive (as so defined) has consulted in accordance with [section 403(3)](../../../act/public/2004/72-building-act-2004.md#DLM309071) and [(4)](../../../act/public/2004/72-building-act-2004.md#DLM309071) of that Act, makes the following regulations.
+
+<a id="DLM445327"></a>
+
+#### 1 Title
+
+These regulations are the Building Amendment Regulations (No 2) 2007.
+
+<a id="DLM445328"></a>
+
+#### 2 Commencement
+
+(1) These regulations (other than regulations [6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) and [7](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363)) come into force on 31 October 2007.
+
+(2) Regulation [6](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445361) comes into force on 30 June 2008.
+
+(3) Regulation [7](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) comes into force on 30 September 2008.
+
+<a id="DLM445365"></a>
+
+#### 8 Saving: building work not affected by amendments
+
+(1) The building code set out in [Schedule 1](#DLM162576) of the principal regulations applies to the following building work as if these regulations had not been made:
+
+- (a) building work that is in climate zone 1, climate zone 2, or climate zone 3, is building work for which a building consent is required, and is covered by an application—
+  - (i) for a building consent or a certificate of acceptance; and
+  - (ii) made before the close of 30 October 2007:
+- (b) building work that is in climate zone 1 or climate zone 2, is building work for which a building consent is required, and is covered by an application—
+  - (i) for a building consent or a certificate of acceptance; and
+  - (ii) made after the close of 30 October 2007 and before the close of 29 June 2008:
+- (c) building work that is in climate zone 1, is building work for which a building consent is required, and is covered by an application—
+  - (i) for a building consent or a certificate of acceptance; and
+  - (ii) made after the close of 29 June 2008 and before the close of 29 September 2008.
+
+(2) For the purpose of [subclause (1)(b)](#DLM162576), building work partly in climate zone 3 and partly in climate zone 2 must be treated as if it were building work in climate zone 2.
+
+(3) For the purpose of [subclause (1)(c)](#DLM162576), building work partly in climate zone 2 and partly in climate zone 1 must be treated as if it were building work in climate zone 1.
+
+Diane Morcom,
+
+Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 16 August 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Building Regulations 1992. It incorporates all the amendments to the Building Regulations 1992 as at 31 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Building Amendment Regulations (No 2) 2007 (SR 2007/226): [regulations 4](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330), [5](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445359), [8](#DLM445365)
