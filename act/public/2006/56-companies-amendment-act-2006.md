@@ -9,9 +9,15 @@ assent: "2006-11-07"
 
 # Companies Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/56-companies-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/56-companies-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/56-companies-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/56/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/56-companies-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/56-companies-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/56-companies-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/56/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2007
 
 **Assent:** 7 November 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Economic Development.
 
@@ -28,6 +34,12 @@ This Act is the Companies Amendment Act 2006.
 #### 2 Commencement
 
 This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Companies Amendment Act 2006 brought into force, on 1 November 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973490) of the Companies Amendment Act 2006 Commencement Order 2007 (SR 2007/297).
+
+</details>
 
 <a id="DLM387952"></a>
 
@@ -1221,7 +1233,7 @@ The following Part is inserted after Part [15](../1993/105-companies-act-1993.md
 > (2) In the interim period, in so far as a person would be bound by the deed if it had already been executed, that person—
 >
 > - (a) must not do anything inconsistent with the deed, except with the permission of the Court; and
-> - (b) must not take a step that is prohibited under section 239ACQ.
+> - (b) must not take a step that is prohibited under section 239ACU.
 >
 > Corporations Act 2001 (Australia) s 444C
 >
@@ -3024,8 +3036,16 @@ Paragraph (a) of the definition of **insolvency** in section 156L: insert after 
 
 Paragraph (a)(iv) of the definition of **insolvency** in section 156L: insert “voluntary administration,” after “winding up,”.
 
-**Legislative history**
+**Notes**
 
-24 October 2006 Divided from Insolvency Law Reform Bill (Bill 14-2) as Bill 14-3B
+### 1 General
 
-26 October 2006 Third reading
+This is an eprint of the Companies Amendment Act 2006. It incorporates all the amendments to the Companies Amendment Act 2006 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Companies Amendment Act 2006 Commencement Order 2007 (SR 2007/297)](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973483)
