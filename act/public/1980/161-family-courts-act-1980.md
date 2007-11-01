@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Courts Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 November 2007
 
 **Assent:** 21 January 1981
 
@@ -179,6 +179,7 @@ Every District Court shall have a division, to be known as the Family Court.
 - (ga) The [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (gb) The [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703):
 - (gc) The [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745):
+- (gd) the Wills Act 2007:
 - (gd) the Civil Union Act 2004:
 - (h) Any other enactment for the time being in force.
 
@@ -195,7 +196,8 @@ Every District Court shall have a division, to be known as the Family Court.
 - Subsection (1)(g) was substituted, as from 1 July 1992, by section [247](../1991/142-child-support-act-1991.md#DLM257709) Child Support Act 1991 (1991 No 142).
 - Subsection (1)(ga) was inserted, as from 1 November 1989, by section [449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091) Children, Young Persons, and Their Families Act 1989 (1989 No 24).
 - Subsection (1)(gb) and (gc) was inserted, as from 1 July 1992, by section 2(1) Family Courts Amendment Act 1991 (1991 No 66).
-- Section 11(1)(gd): inserted, on 20 September 2007, by [section 4](../2007/56-family-courts-amendment-act-2007.md#DLM968268) of the Family Courts Amendment Act 2007 (2007 No 56).
+- First section 11(1)(gd): inserted, on 1 November 2007, by [section 41](../2007/36-wills-act-2007.md#DLM413569) of the Wills Amendment Act 2007 (2007 No 36).
+- Second section 11(1)(gd): inserted, on 20 September 2007, by [section 4](../2007/56-family-courts-amendment-act-2007.md#DLM968268) of the Family Courts Amendment Act 2007 (2007 No 56).
 - Subsection (1A) was inserted, as from 1 July 1992, by 2(2) Family Courts Amendment Act 1991 (1991 No 66).
 - Subsection (1A) was repealed, as from 1 February 2002, by section [64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) Property (Relationships) Amendment Act 2001 (2001 No 5).
 
@@ -354,5 +356,7 @@ This is an eprint of the Family Courts Act 1980. It incorporates all the amendme
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
 
 [Family Courts Amendment Act 2007](../2007/56-family-courts-amendment-act-2007.md#DLM968261) (2007 No 56)
