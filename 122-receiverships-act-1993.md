@@ -9,9 +9,15 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2007
 
 **Assent:** 28 September 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -104,7 +110,7 @@ but does not include a receiver
 
 **Overseas company** means a company incorporated outside New Zealand
 
-**Preferential claims** means the claims referred to in Schedule [7](105-companies-act-1993.md#DLM323545) to the [Companies Act 1993](105-companies-act-1993.md#DLM319569) (except clause [1](105-companies-act-1993.md#DLM323289) of that Schedule)
+**Preferential claims** means the claims referred to in Schedule [7](105-companies-act-1993.md#DLM323545) to the [Companies Act 1993](105-companies-act-1993.md#DLM319569) (except [clause 1(1)](105-companies-act-1993.md#DLM323546) of that Schedule)
 
 **proceeds** has the same meaning as in section 16(1) of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599)
 
@@ -170,6 +176,12 @@ whether or not the person appointed is empowered to sell any of the property in 
 </details>
 
 (2) In this Act, unless the context otherwise requires, a reference to a person by whom, or in whose interests, a receiver was appointed, as the case may be, includes a reference to a person to whom the rights and interests under any deed or agreement by or under which the receiver was appointed have been transferred or assigned.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **preferential claims**: amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM327704"></a>
 
@@ -614,25 +626,28 @@ must report that fact to the Registrar.
 (1) This section applies to a receiver of the property of a grantor that is a company, other than a company in liquidation at the time of the receiver's appointment, and who was appointed under a security agreement that created or provided for a security interest that—
 
 - (a) is over all or any part of the company's accounts receivable and inventory or all or any part of either of them; and
-- (b) is not a purchase money security interest; and
-- (c) does not arise from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
+- (b) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
+- (c) is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time of the receiver's appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
 
 (2) A receiver to whom this section applies must apply accounts receivable and inventory that are subject to the security interest or their proceeds—
 
-- (a) First, to reimburse the receiver for his or her expenses and remuneration; and
-- (b) Secondly, to pay preferential claims to the extent and in the order of priority specified in Schedule [7](105-companies-act-1993.md#DLM323545) (except clauses [1](105-companies-act-1993.md#DLM323546) and [9(b)](105-companies-act-1993.md#DLM323571) ) to the [Companies Act 1993](105-companies-act-1993.md#DLM319569)—
+- (a) first, to reimburse the receiver for his or her expenses and remuneration; and
+- (b) secondly, to pay the claims of any person who has—
+  - (i) a purchase money security interest over all or any of those assets, that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999:
+  - (ii) a security interest over all or any of those assets, that has been perfected under the Personal Property Securities Act 1999 at the time of the receiver's appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+- (c) thirdly, to pay preferential claims to the extent and in the order of priority specified in [Schedule 7](105-companies-act-1993.md#DLM323545) (except [clauses 1(1)](105-companies-act-1993.md#DLM323546) and [2(1)(b)](105-companies-act-1993.md#DLM323547)) of the Companies Act 1993.
 
-before paying from those assets any claim of the person entitled to the security interest.
-
-(2A) *\[Not-in-force\]*
+(2A) The receiver must apply the accounts receivable and inventory as set out in subsection (2) before paying the claims of any person under a security interest, other than a security interest referred to in subsection (2)(b).
 
 (3) In the application of Schedule [7](105-companies-act-1993.md#DLM323545) to the [Companies Act 1993](105-companies-act-1993.md#DLM319569) in accordance with subsection [(2)](#DLM327741) of this section,—
 
 - (a) References to a liquidator are to be read as references to a receiver:
 - (b) References to the commencement of the liquidation are to be read as references to the appointment of the receiver:
 - (c) References to a company being put into or being in liquidation are to be read as references to the company being put into or being in receivership.
-- (d) *\[Not-in-force\]*
-- (e) *\[Not-in-force\]*
+- (d) the reference to a period of 4 months before the commencement of the liquidation in [clause 1(2)(a)](105-companies-act-1993.md#DLM323546) is to be read as a reference to a period beginning 4 months before the date of appointment of the receiver and ending either—
+  - (i) 14 days after the date of appointment of the receiver; or
+  - (ii) if notice of the termination of that employee's employment is lawfully given to the employee within 14 days after the date of appointment of the receiver or by any later date to which the period for giving notice is extended under [section 32(3)](#DLM327758) of the Receiverships Act 1993, on the day on which the contract of employment is terminated:
+- (e) the reference to before, or because of, the commencement of the liquidation in [clause 1(2)(b)](105-companies-act-1993.md#DLM323546) and (c) is to be read as a reference to before the expiry of 14 days after the date of appointment of the receiver, or because notice of the termination of that employee's employment is lawfully given to the employee within 14 days after the date of appointment of the receiver or by any later date to which the period for giving notice is extended under [section 32(3)](#DLM327758) of the Receiverships Act 1993.
 
 (4) Nothing in this section applies in relation to a grantor in respect of whose property a receiver was appointed before the commencement of this Act and the provisions of section 101 of the Companies Act 1955 shall continue to apply in relation to that grantor notwithstanding the repeal of that section by this Act.
 
@@ -641,9 +656,15 @@ before paying from those assets any claim of the person entitled to the security
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was substituted, as from 1 May 2002, by section [5(1)](../2001/24-receiverships-amendment-act-2001.md#DLM91098) Receiverships Amendment Act 2001 (2001 No 24). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115729) [Receiverships Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115724) (SR 2002/62).
+- Section 30(1)(b): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(1)(c): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(2): substituted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (2) was amended, as from 1 May 2002, by section [5(2)(a)](../2001/24-receiverships-amendment-act-2001.md#DLM91098) Receiverships Amendment Act 2001 (2001 No 24) by substituting the words “accounts receivable and inventory that are subject to the security interest or their proceeds” for the words “property that is subject to the security interest”.
 - Subsection (2) was amended, as from 1 May 2002, by section [5(2)(b)](../2001/24-receiverships-amendment-act-2001.md#DLM91098) Receiverships Amendment Act 2001 (2001 No 24) by inserting the words “from those assets” before the words “any claim”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115729) [Receiverships Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115724) (SR 2002/62).
 - Subsection (2) was amended, as from 1 May 2002, by section [5(2)(c)](../2001/24-receiverships-amendment-act-2001.md#DLM91098) Receiverships Amendment Act 2001 (2001 No 24) by inserting the word “interest” after the word “security”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115729) [Receiverships Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115724) (SR 2002/62).
+- Section 30(2A): inserted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(3)(d): added, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(3)(e): added, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (5) was inserted, as from 1 May 2002, by section [5(3)](../2001/24-receiverships-amendment-act-2001.md#DLM91098) Receiverships Amendment Act 2001 (2001 No 24). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115729) [Receiverships Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115724) (SR 2002/62).
 
 </details>
@@ -1313,3 +1334,17 @@ Section [41](#DLM327788) does not apply.
 Copies of the documents required by sections [8(3)](#DLM327714), [11(4)](#DLM327717), [28(1)](#DLM327735), and [29(1)](#DLM327740) to be sent to the Registrar must be sent to the Secretary for Local Government and to the Controller and Auditor-General.
 
 [1974 No 123](../1974/66-local-government-act-1974.md#DLM415531) s [122ZM(2)(t)](../1974/66-local-government-act-1974.md#DLM418725)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Receiverships Act 1993. It incorporates all the amendments to the Receiverships Act 1993 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
