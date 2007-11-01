@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 November 2007
 
 **Assent:** 20 December 1989
 
@@ -349,16 +349,10 @@ An Act to consolidate and amend the law constituting and relating to the Reserve
 - (b) does not include a right to vote that is exercisable only in 1 or more of the following circumstances:
   - (i) during a period in which a payment or distribution (or part of a payment or distribution) in respect of the security that confers the voting right is in arrears or some other default exists:
   - (ii) on a proposal that affects rights attached to the security that confers the voting right:
-  - (iii) on a proposal to put the body into liquidation:
+  - (iii) on a proposal to put the body into liquidation or voluntary administration:
   - (iv) on a proposal for the disposal of the whole, or a material part, of the property, business, or undertaking of the body:
-  - (v) during the liquidation, receivership, bankruptcy, or statutory management of the body; and
+  - (v) during the liquidation, receivership, voluntary administration, bankruptcy, or statutory management of the body; and
 - (c) does not include a right to vote that is exercisable only for a special, immaterial, or remote matter that is inconsequential to the control of the body
-
-<details><summary>Amendment history</summary>
-
-- voting right: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
-
-</details>
 
 **voting security**, in relation to any body, means a specified security that confers a voting right.
 
@@ -391,6 +385,9 @@ An Act to consolidate and amend the law constituting and relating to the Reserve
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **voting right** paragraph (b)(iii): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 2(1) **voting right** paragraph (b)(v): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- voting right: this definition was inserted, as from 21 August 2003, by section [3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 - Subsection (2) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Subsection (2) was substituted, as from 21 August 2003, by section [3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 - Subsections (3) and (4) were inserted, as from 21 August 2003, by section [3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
@@ -3594,7 +3591,7 @@ Subject to section [142](#DLM201511) of this Act, every statutory manager of a r
 
 - (a) Commence or continue any action or other proceedings, including proceedings by way of counterclaim, against that registered bank:
 - (b) Issue any execution, attach any debt, or otherwise enforce or seek to enforce any judgment or order obtained in respect of that registered bank:
-- (c) Take any steps to put that registered bank into liquidation:
+- (c) Take any steps to put that registered bank into liquidation or voluntary administration:
 - (d) Foreclose, enter into possession, sell, or appoint a receiver of the property of that registered bank or property in respect of which the registered bank has an equity of redemption:
 - (e) Exercise or continue any power or rights under, or in pursuance of, any mortgage, charge, debenture, instrument, or other security over the property of that registered bank:
 - (f) Claim or recover, pursuant to any retention of title clause, hire purchase agreement, mortgage, lease, or security, any property in the possession of the registered bank:
@@ -3633,6 +3630,7 @@ Subject to section [142](#DLM201511) of this Act, every statutory manager of a r
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(c) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 122(1)(c): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (5) was amended, as from 26 April 1999, by section [3(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23516) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “, and the time at which,”.
 - Subsection (5) was substituted, as from 21 August 2003, by section [35(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 - Subsection (6) was amended, as from 26 April 1999, by section [3(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23516) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “, and the time at which,”.
@@ -4061,20 +4059,23 @@ the Court may, if it thinks fit, make an order—
 
 #### 143 Prior winding up, liquidation, or receivership to cease
 
-(1) Where a registered bank, or any subsidiary or associated person of a registered bank, becomes subject to statutory management, and that registered bank, subsidiary, or associated person is already being wound up or is already in liquidation or receivership,—
+(1) Where a registered bank, or any subsidiary or associated person of a registered bank, becomes subject to statutory management, and that registered bank, subsidiary, or associated person is already being wound up or is already in liquidation, receivership, or voluntary administration,—
 
-- (a) The winding up or liquidation or receivership of that registered bank, subsidiary, or associated person shall, for so long as it continues to be subject to statutory management, cease; and
-- (b) The person appointed as liquidator or receiver shall be discharged.
+- (a) the winding up, liquidation, receivership, or voluntary administration of that registered bank, subsidiary, or associated person must, for so long as it continues to be subject to statutory management, cease; and
+- (b) the person appointed as liquidator, receiver, or administrator must be discharged.
 
-(2) Where the statutory management of any registered bank, subsidiary, or associated person referred to in subsection [(1)](#DLM201512) of this section is terminated by, or as the result of the making of, an Order in Council under section [144(1)](#DLM201516) of this Act, the liquidation or receivership of that registered bank, subsidiary, or associated person shall, unless the Order in Council terminating the statutory management otherwise provides, and subject to such terms and conditions as the order may specify, revive as if it had not ceased by reason of this section.
+(2) Where the statutory management of any registered bank, subsidiary, or associated person referred to in subsection [(1)](#DLM201512) of this section is terminated by, or as the result of the making of, an Order in Council under section [144(1)](#DLM201516) of this Act, the liquidation or receivership or voluntary administration of that registered bank, subsidiary, or associated person shall, unless the Order in Council terminating the statutory management otherwise provides, and subject to such terms and conditions as the order may specify, revive as if it had not ceased by reason of this section.
 
-(3) Where any liquidation or receivership revives pursuant to subsection [(2)](#DLM201512) of this section, the person specified in the order as such shall be the liquidator or receiver of that registered bank, subsidiary, or associated person for the time being.
+(3) Where any liquidation, receivership, or voluntary administration revives under subsection (2), the person specified in the order as such must be the liquidator, receiver, or administrator of that registered bank, subsidiary, or associated person for the time being.
 
 [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [61](11-corporations-investigation-and-management-act-1989.md#DLM145303)
 
 <details><summary>Amendment history</summary>
 
+- Section 143(1): substituted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (1) was substituted, as from 1 July 1994, by section [6](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327478) Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 143(2): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 143(3): substituted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -4739,10 +4740,10 @@ In this Part, unless the context otherwise requires,—
 
 - (a) in the case of a company or other body corporate,—
   - (i) liquidation under Part [16](../1993/105-companies-act-1993.md#DLM321666) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
-  - (ia) *\[Not-in-force\]*
+  - (ia) voluntary administration under [Part 15A](../1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993; or
   - (ii) statutory management under Part [3](11-corporations-investigation-and-management-act-1989.md#DLM144941) of the [Corporations (Investigation and Management) Act 1989](11-corporations-investigation-and-management-act-1989.md#DLM144263); or
   - (iii) statutory management under Part [5](#DLM200324); or
-  - (iv) liquidation, winding up, statutory management, or other similar process under any other enactment or rule of law (whether of New Zealand or of another country); and
+  - (iv) liquidation, winding up, voluntary administration, statutory management, or other similar process under any other enactment or rule of law (whether of New Zealand or of another country); and
 - (b) in the case of an individual, being adjudged a bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or any corresponding enactment (whether of New Zealand or of another country)
 
 **netted balance** means any amount calculated under the netting provisions of the rules of a designated payment system as the net debit payable by, or on behalf of, a participant in the designated payment system to, or on behalf of, another participant in that system for all or any claims or obligations to which those rules apply
@@ -4781,6 +4782,8 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 156L **insolvency** paragraph (a)(ia): inserted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 156L **insolvency** paragraph (a)(iv): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 
 </details>
@@ -5926,7 +5929,7 @@ Section [186(1)](#DLM202446)
 
 ### 1 General
 
-This is an eprint of the Reserve Bank of New Zealand Act 1989. It incorporates all the amendments to the Reserve Bank of New Zealand Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Reserve Bank of New Zealand Act 1989. It incorporates all the amendments to the Reserve Bank of New Zealand Act 1989 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -5935,3 +5938,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Reserve Bank of New Zealand Amendment Act 2007](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968494) (2007 No 76)
+
+Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
