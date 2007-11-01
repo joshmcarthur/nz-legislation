@@ -9,9 +9,9 @@ assent: "1988-03-12"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2007-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2007
+**Version as at:** 1 November 2007
 
 **Assent:** 12 March 1988
 
@@ -1033,13 +1033,26 @@ A manager shall cease to hold office as manager under this Part of this Act—
 - (b) Attested and subscribed by those witnesses in the presence of the manager; and
 - (c) Sealed with the seal of the Court.
 
-(5) Any testamentary disposition authorised and executed in accordance with this section shall be valid notwithstanding section [10](../../imperial/1837/26-wills-act-1837-uk.md#DLM11589) of the [Wills Act 1837](../../imperial/1837/26-wills-act-1837-uk.md#DLM11561) (UK), and shall have the same effect for all purposes as it would have had if the person to whom the testamentary disposition relates had had testamentary capacity and had executed the testamentary disposition in the manner required by that section.
+(5) The following provisions apply to a testamentary disposition authorised and executed under this section:
+
+- (a) it is valid despite—
+  - (i) [section 11](../2007/36-wills-act-2007.md#DLM413519) of the Wills Act 2007; and
+  - (ii) [sections 9](../../imperial/1837/26-wills-act-1837-uk.md#DLM11588) and [10](../../imperial/1837/26-wills-act-1837-uk.md#DLM11589) of the Wills Act 1837 of the United Kingdom Parliament; and
+- (b) it has the same effect for all purposes as it would have had if the person subject to the property order—
+  - (i) had had testamentary capacity; and
+  - (ii) had executed the testamentary disposition in the manner required by the applicable section.
 
 (6) The [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703), the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745), and all other enactments and rules of law relating to the estates of deceased persons shall apply in respect of any testamentary disposition executed under this section as if the person to whom it relates had had testamentary capacity and had executed the testamentary disposition in accordance with law.
 
 (7) Notwithstanding paragraph [(c)](#DLM127063) of subsection (4) of this section, a testamentary disposition that is signed in accordance with paragraph [(a)](#DLM127063) of that subsection, and attested and subscribed in accordance with paragraph [(b)](#DLM127063) of that subsection, shall be valid notwithstanding that the person to whom the testamentary disposition relates dies before it is sealed with the seal of the Court so long as the terms of the testamentary disposition accord with the directions of the Court.
 
 (8) A testamentary disposition authorised and executed in accordance with this section shall continue to have effect, until it is revoked, notwithstanding that the person to whom it relates has ceased to be subject to a property order.
+
+<details><summary>Amendment history</summary>
+
+- Section 55(5): substituted, on 1 November 2007, by [section 41](../2007/36-wills-act-2007.md#DLM413569) of the Wills Act 2007 (2007 No 36).
+
+</details>
 
 <a id="DLM127064"></a>
 
@@ -2499,7 +2512,7 @@ Section [116](#DLM128107)
 
 ### 1 General
 
-This is an eprint of the Protection of Personal and Property Rights Act 1988. It incorporates all the amendments to the Protection of Personal and Property Rights Act 1988 as at 26 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Protection of Personal and Property Rights Act 1988. It incorporates all the amendments to the Protection of Personal and Property Rights Act 1988 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -2508,3 +2521,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90): [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956)
+
+Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
