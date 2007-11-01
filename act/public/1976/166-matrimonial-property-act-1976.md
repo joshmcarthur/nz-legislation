@@ -9,9 +9,15 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2007
 
 **Assent:** 14 December 1976
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -3844,7 +3850,7 @@ A surviving spouse or partner may not apply under this Act for a division of the
 
 A surviving spouse or civil union partner may apply under this Act for a division of the relationship property without having first chosen option A if he or she is in 1 of the following situations:
 
-- (a) a separation order is in force in relation to the marriage or civil union and the deceased spouse or civil union partner dies intestate:
+- (a) a separation order is in force in relation to the marriage or civil union when the deceased spouse or civil union partner dies:
 - (b) the marriage was ended while both spouses were alive by a legal process that occurred within or outside New Zealand:
 - (c) the civil union was ended while both civil union partners were alive by a legal process that occurs within New Zealand.
 
@@ -3852,6 +3858,7 @@ A surviving spouse or civil union partner may apply under this Act for a divisio
 
 - Sections 55 to 57 were repealed, and new Part 8 (comprising sections 55 to 95) and Part 9 (comprising sections 96 to 99) were inserted, as from 1 February 2002, by section [61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) Property (Relationships) Amendment Act 2001 (2001 No 5). *See* Part [9](#DLM442115) of this Act as to the transitional and saving provisions.
 - Section 64 was substituted, as from 26 April 2005, by section [3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 64(a): amended, on 1 November 2007, by [section 41](../2007/36-wills-act-2007.md#DLM413569) of the Wills Act 2007 (2007 No 36).
 
 </details>
 
@@ -4711,3 +4718,17 @@ Section [57](#DLM441951)
 - Schedules 1, 2, and 3 were repealed, as from 1 February 2002, by section [62](../2001/5-property-relationships-amendment-act-2001.md#DLM87568) Property (Relationships) Amendment Act 2001 (2001 No 5). *See* Part [9](#DLM442115) of this Act as to the transitional and saving provisions.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Property (Relationships) Act 1976. It incorporates all the amendments to the Property (Relationships) Act 1976 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
