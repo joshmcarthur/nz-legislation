@@ -9,9 +9,9 @@ assent: "2001-12-14"
 
 # Public Trust Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/100-public-trust-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/100-public-trust-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/100-public-trust-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/100/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/100-public-trust-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/100-public-trust-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/100-public-trust-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/100/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 November 2007
 
 **Assent:** 14 December 2001
 
@@ -1237,7 +1237,7 @@ Except as otherwise provided in section [61](#DLM123776) and sections [63 to 70]
 
 #### 72B Powers to adjust interest in trust property of Fund that is portfolio investment entity
 
-Where any investments and funds comprising a Group Investment Fund are employed in an activity that Public Trust is empowered or authorised to carry on as a portfolio investment entity, Public Trust may adjust the interests of the beneficiaries in the investments and funds in the way required by section HL 7 of the Income Tax Act 2004 despite any other provision in this Act
+Where any investments and funds comprising a Group Investment Fund are employed in an activity that Public Trust is empowered or authorised to carry on as a portfolio investment entity, Public Trust may adjust the interests of the beneficiaries in the investments and funds in the way required by [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 despite any other provision in this Act
 
 <details><summary>Amendment history</summary>
 
@@ -1685,9 +1685,15 @@ Nothing in this Part restricts the operation of—
 - (a) as soon as practicable file a memorandum stating that fact, in the registry of the High Court in which the election was filed; and
 - (b) then proceed in the ordinary manner to obtain a grant of administration in New Zealand (for which purpose Public Trust may uplift from the Court any will or exemplification filed with the election).
 
-(8) An election may be filed under this section in respect of an informal will made in writing in accordance with the provisions of the [Wills Amendment Act 1955](../1955/94-wills-amendment-act-1955.md#DLM293352). This section does not however apply to any other informal will within the meaning of that Act.
+(8) An election may be filed under this section relating to a written informal will to which [subpart 3](../2007/36-wills-act-2007.md#DLM413545) of Part 2 of the Wills Act 2007 or the Wills Amendment Act 1955 applies. This section does not apply to any other informal will.
 
 1957 No 36 s 72
+
+<details><summary>Amendment history</summary>
+
+- Section 93(8): substituted, on 1 November 2007, by [section 41](../2007/36-wills-act-2007.md#DLM413569) of the Wills Act 2007 (2007 No 36).
+
+</details>
 
 <a id="DLM124017"></a>
 
@@ -3921,7 +3927,7 @@ Omit from form [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 ### 1 General
 
-This is an eprint of the Public Trust Act 2001. It incorporates all the amendments to the Public Trust Act 2001 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Public Trust Act 2001. It incorporates all the amendments to the Public Trust Act 2001 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3930,3 +3936,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 230](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401680), [231](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401683)
+
+Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
