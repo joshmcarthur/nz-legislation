@@ -9,9 +9,15 @@ assent: "1988-07-28"
 
 # Imperial Laws Application Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/112-imperial-laws-application-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/112/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/112-imperial-laws-application-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/112-imperial-laws-application-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/112/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2007
 
 **Assent:** 28 July 1988
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -210,11 +216,13 @@ Section [3(1)](#DLM135084)
 - (1750) 24 Geo 2, c 23—The [Calendar (New Style) Act 1750](../../imperial/1751/23-calendar-new-style-act-1751.md#DLM11191): the Title Preamble, section [1](../../imperial/1751/23-calendar-new-style-act-1751.md#DLM11198) \[omitting the words “in Europe, Asia, Africa, and America”, and all the words after “bear date according to the said new method of supputation”\], and section [2](../../imperial/1751/23-calendar-new-style-act-1751.md#DLM11199).
 - (1774) 14 Geo 3, c 78—The [Fires Prevention (Metropolis) Act 1774](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1774/78-fires-prevention-metropolis-act-1774.md): section [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1774/78-fires-prevention-metropolis-act-1774.md), and section [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1774/78-fires-prevention-metropolis-act-1774.md) \[as amended by the [Statute Law Revision Act 1861](../../imperial/1861/101-statute-law-revision-act-1861.md#DLM11876) (24 and 25 Vict, c 101)\].
 - (1828) 9 Geo 4, c 14—The [Statute of Frauds Amendment Act 1828](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1828/14-statute-of-frauds-amendment-act-1828.md): section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1828/14-statute-of-frauds-amendment-act-1828.md).
-- (1837) 7 Will 4 and 1 Vict, c 26—The [Wills Act 1837](../../imperial/1837/26-wills-act-1837-uk.md#DLM11561): sections [1](../../imperial/1837/26-wills-act-1837-uk.md#DLM11566), [3](../../imperial/1837/26-wills-act-1837-uk.md#DLM11579), [6](../../imperial/1837/26-wills-act-1837-uk.md#DLM11584), [9](../../imperial/1837/26-wills-act-1837-uk.md#DLM11588), [10](../../imperial/1837/26-wills-act-1837-uk.md#DLM11589), [13 to 31](../../imperial/1837/26-wills-act-1837-uk.md#DLM11593), and [33](../../imperial/1837/26-wills-act-1837-uk.md#DLM11818).
-- (1852) 15 and 16 Vict, c 24—The [Wills Act Amendment Act 1852](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11852): sections [1](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11858), [3](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11861), and [4](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11865).
+- (1837) 7 Will 4 and 1 Vict, c 26—The Wills Act 1837: sections [1](../../imperial/1837/26-wills-act-1837-uk.md#DLM11566), [3](../../imperial/1837/26-wills-act-1837-uk.md#DLM11579), [6](../../imperial/1837/26-wills-act-1837-uk.md#DLM11584), [9](../../imperial/1837/26-wills-act-1837-uk.md#DLM11588), [10](../../imperial/1837/26-wills-act-1837-uk.md#DLM11589), [13 to 31](../../imperial/1837/26-wills-act-1837-uk.md#DLM11593), and [33](../../imperial/1837/26-wills-act-1837-uk.md#DLM11818), for persons who die before 1 November 2007..
+- (1852) 15 and 16 Vict, c 24—The Wills Act Amendment Act 1852: sections [1](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11858), [3](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11861), and [4](../../imperial/1852/24-wills-act-amendment-act-1852-uk.md#DLM11865), for persons who die before 1 November 2007..
 
 <details><summary>Amendment history</summary>
 
+- Schedule  *Other enactments* **Wills Act 1837**: amended, on 1 November 2007, by [section 39(1)](../2007/36-wills-act-2007.md#DLM413567) of the  Wills Act 2007 (2007 No 36).
+- Schedule  *Other enactments* **Wills Act Amendment Act 1852**: amended, on 1 November 2007, by [section 39(2)](../2007/36-wills-act-2007.md#DLM413567) of the  Wills Act 2007 (2007 No 36).
 - Items relating to the Fugitive Offenders Act 1881 and the Fugitive Offenders (Protected States) Act 1915 were repealed, as from 1 September 1999, by section [111](../1999/55-extradition-act-1999.md#DLM27330) Extradition Act 1999 (1999 No 55).
 
 </details>
@@ -266,3 +274,17 @@ Section [3(1)](#DLM135084)
 ###### Order in Council relating to fugitive offenders
 
 - 1925 No 1031—Order in Council applying Part 2 of the Fugitive Offenders Act 1881 to New Zealand (SR & O and SI Rev 1948, Vol IX, 534; Gaz 1926, Vol 1, p 77).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Imperial Laws Application Act 1988. It incorporates all the amendments to the Imperial Laws Application Act 1988 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Wills Act 2007 (2007 No 36): [section 39(1) and (2)](../2007/36-wills-act-2007.md#DLM413567)
