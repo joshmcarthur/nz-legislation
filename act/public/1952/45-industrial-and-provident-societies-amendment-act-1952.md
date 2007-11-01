@@ -9,9 +9,15 @@ assent: "1952-10-22"
 
 # Industrial and Provident Societies Amendment Act 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/45-industrial-and-provident-societies-amendment-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/45-industrial-and-provident-societies-amendment-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/45-industrial-and-provident-societies-amendment-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/45/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/45-industrial-and-provident-societies-amendment-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/45-industrial-and-provident-societies-amendment-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/45-industrial-and-provident-societies-amendment-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/45/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2007
 
 **Assent:** 22 October 1952
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Justice.
 
@@ -142,11 +148,11 @@ A contract with a registered society to take up and pay for any debentures of th
 (1) The debts that in every liquidation are under the provisions of Part [16](../1993/105-companies-act-1993.md#DLM321666) and Schedule [7](../1993/105-companies-act-1993.md#DLM323545) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) relating to preferential payments to be paid in priority to all other debts must, if a registered society is not in liquidation at the time, be paid in priority to any claim for principal or interest in respect of the security interest, out of—
 
 - (a) any accounts receivable and inventory (or their proceeds) coming into the hands of the receiver who is appointed on behalf of persons who have, over those assets, a security interest that—
-  - (i) is not a purchase money security interest; and
-  - (ii) does not arise from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); or
+  - (i) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
+  - (ii) is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time of the receiver's appointment, or at the time at which possession of the property was taken, as the case may be, and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); or
 - (b) any accounts receivable or inventory (or their proceeds) coming into the hands of any other person who has taken possession of all or any part of the society's property by or on behalf of the persons who have that security interest.
 
-(2) In the application of clause [2(b)](../1993/105-companies-act-1993.md#DLM323547) of Schedule 7 to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the reference to holiday pay becoming payable on the termination of employment before or by reason of the commencement of the liquidation shall be construed as a reference to holiday pay becoming payable on the termination of employment before or by reason of the appointment of the receiver or the taking possession of the property.
+(2) In the application of [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) of the Companies Act 1993, references to the commencement of the liquidation must be read as a reference to the appointment of the receiver or the taking possession of the property, as the case may be.
 
 (3) The periods of time referred to in Part [16](../1993/105-companies-act-1993.md#DLM321666) of, and Schedule [7](../1993/105-companies-act-1993.md#DLM323545) to, the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) shall be taken from the date of the appointment of the receiver or on which possession of the property was taken, as the case may be.
 
@@ -162,7 +168,9 @@ A contract with a registered society to take up and pay for any debentures of th
 
 - The original subsection (1) was amended, as from 1 July 1994, by section [4(1)](../1993/115-industrial-and-provident-societies-amendment-act-1993.md#DLM327466) Industrial and Provident Societies Amendment Act 1993 (1993 No 115) by substituting the words “liquidation, the debts which in every liquidation are under the Provisions of Part 16 of, and Schedule 7, to the Companies Act 1993” for the words “course of being wound up, the debts which in every winding up are under the provisions of Part 6 of the Companies Act 1955”.
 - Subsection (1) was substituted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) (1999 No 126) for transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/63-personal-property-securities-amendment-act-commencement-order-2002.md#DLM115737) [Personal Property Securities Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/63-personal-property-securities-amendment-act-commencement-order-2002.md#DLM115732) (SR 2002/63).
-- Subsection (2) was substituted, as from 1 July 1994, by section [4(2)](../1993/115-industrial-and-provident-societies-amendment-act-1993.md#DLM327466) Industrial and Provident Societies Amendment Act 1993 (1993 No 115).
+- Section 13(1)(a)(i): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 13(1)(a)(ii): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 13(2): substituted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (3) was substituted, as from 1 July 1994, by section [4(3)](../1993/115-industrial-and-provident-societies-amendment-act-1993.md#DLM327466) Industrial and Provident Societies Amendment Act 1993 (1993 No 115).
 - Subsection (5) was inserted, as from 14 October 1981, by section 6(2) Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
 - Subsection (5) was substituted, and subsection (6) was inserted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) (1999 No 126) for transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/63-personal-property-securities-amendment-act-commencement-order-2002.md#DLM115737) [Personal Property Securities Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/63-personal-property-securities-amendment-act-commencement-order-2002.md#DLM115732) (SR 2002/63).
@@ -382,3 +390,17 @@ A contract with a registered society to take up and pay for any debentures of th
 </details>
 
 *\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Industrial and Provident Societies Amendment Act 1952. It incorporates all the amendments to the Industrial and Provident Societies Amendment Act 1952 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
