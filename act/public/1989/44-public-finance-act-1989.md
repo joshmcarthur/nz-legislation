@@ -9,9 +9,15 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2007
 
 **Assent:** 26 July 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Treasury.
 
@@ -5042,6 +5048,31 @@ ss [3A](#DLM161247), [45M](#DLM162721), [45N](#DLM162723)
 <details><summary>Amendment history</summary>
 
 - Schedule 4 was inserted, as from 21 December 1992, by section [41](../1992/142-public-finance-amendment-act-1992.md#DLM289848) Public Finance Amendment Act 1992 (1992 No 142).
+
+</details>
+
+NOTE: A tick alongside the name of an organisation means that the section of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears above the tick applies to that organisation.
+
+| Name or description of organisation | SOI<br>139 | Annual report<br>150 | SSP<br>153 | Securities<br>161 | Borrowing<br>162 | Guarantees<br>163 | Derivatives<br>164 | Surplus<br>165 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |
+| Asia New Zealand Foundation |  |  | ✓ |  |  |  |  |  |
+| New Zealand Fish and Game Council and Fish and Game Councils |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |  |
+| Leadership Development Centre Trust |  |  | ✓ |  |  |  |  |  |
+| New Zealand Lottery Grants Board |  |  |  |  |  |  |  |  |
+| New Zealand Game Bird Habitat Trust Board |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |  |
+| New Zealand Government Property Corporation |  |  |  |  |  |  |  | ✓ |
+| Ngai Tahu Ancillary Claims Trust |  |  |  |  |  |  |  |  |
+| Pacific Co-operation Foundation |  |  | ✓ |  |  |  |  |  |
+| Pacific Island Business Development Trust |  |  | ✓ |  |  |  |  |  |
+| Research and Education Advanced Network New Zealand Limited | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  |
+| Reserves Boards as defined in section 2 of the Reserves Act 1977 |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |  |
+| Road Safety Trust |  |  |  |  |  |  |  |  |
+| Sentencing Council |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Transferee companies under the New Zealand Railways Corporation Restructuring Act 1990 in which the Crown holds 50% or more of the issued ordinary shares | ✓ | ✓ |  |  |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
 - Accident Compensation Corporation: inserted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
 - Accident Rehabilitation and Compensation Insurance Corporation: omitted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
 - Accounting Standards Review Board: inserted, as from 1 July 1994, by section [48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106).
@@ -5125,6 +5156,7 @@ ss [3A](#DLM161247), [45M](#DLM162721), [45N](#DLM162723)
 - 1993 Suffrage Centennial Year Trust: omitted, as from 1 July 1994, by section 51(1) Public Finance Amendment Act 1994 (1994 No 18).
 - The Retirement Commissioner: inserted, as from 1 April 1994, by section 21 Retirement Income Act 1993 (1993 No 148).
 - Residual Health Management Unit: inserted, as from 1 July 1993, by section [27(3)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295169) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Schedule 4 Sentencing Council: inserted, on 1 November 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md) of the Sentencing Council Act 2007 (2007 No 25).
 - Skill New Zealand this item was substituted for “Education and Training Support Agency”, as from 1 August 2000, by clause [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 - Skill New Zealand: this item was omitted, as from 1 January 2003, by section [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Social Workers Registration Board: this item was inserted, as from 1 November 2003, by section [149](../2003/17-social-workers-registration-act-2003.md#DLM190655) Social Workers Registration Act 2003 (2003 No 17). *See* clause [3(1)](../../../secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md#DLM211963) [Social Workers Registration Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md#DLM211956) (SR 2003/250).
@@ -5149,25 +5181,6 @@ ss [3A](#DLM161247), [45M](#DLM162721), [45N](#DLM162723)
 - Research and Education Advanced Network New Zealand Limited: this item was inserted, as from 11 May 2006, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) Public Finance (Research and Education Advanced Network New Zealand Limited) Order 2006 (SR 2006/96).
 
 </details>
-
-NOTE: A tick alongside the name of an organisation means that the section of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears above the tick applies to that organisation.
-
-| Name or description of organisation | SOI<br>139 | Annual report<br>150 | SSP<br>153 | Securities<br>161 | Borrowing<br>162 | Guarantees<br>163 | Derivatives<br>164 | Surplus<br>165 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |
-| Asia New Zealand Foundation |  |  | ✓ |  |  |  |  |  |
-| New Zealand Fish and Game Council and Fish and Game Councils |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |  |
-| Leadership Development Centre Trust |  |  | ✓ |  |  |  |  |  |
-| New Zealand Lottery Grants Board |  |  |  |  |  |  |  |  |
-| New Zealand Game Bird Habitat Trust Board |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |  |
-| New Zealand Government Property Corporation |  |  |  |  |  |  |  | ✓ |
-| Ngai Tahu Ancillary Claims Trust |  |  |  |  |  |  |  |  |
-| Pacific Co-operation Foundation |  |  | ✓ |  |  |  |  |  |
-| Pacific Island Business Development Trust |  |  | ✓ |  |  |  |  |  |
-| Research and Education Advanced Network New Zealand Limited | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  |
-| Reserves Boards as defined in section 2 of the Reserves Act 1977 |  |  | ✓ | ✓ | ✓ | ✓ | ✓ |  |
-| Road Safety Trust |  |  |  |  |  |  |  |  |
-| Transferee companies under the New Zealand Railways Corporation Restructuring Act 1990 in which the Crown holds 50% or more of the issued ordinary shares | ✓ | ✓ |  |  |  |  |  |  |
 
 <a id="DLM163652"></a>
 
@@ -5410,3 +5423,17 @@ Section [16](#DLM161621)
 - Schedules 5 to 7 were repealed, as from 25 January 2005, by section [31](../2004/113-public-finance-amendment-act-2004.md#DLM328859) Public Finance Amendment Act 2004 (2004 No 113). *See* sections [32 to 36](../2004/113-public-finance-amendment-act-2004.md#DLM328861) of that Act as to the transitional provisions.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Public Finance Act 1989 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Council Act 2007 (2007 No 25): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md)
