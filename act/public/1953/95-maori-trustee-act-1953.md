@@ -9,9 +9,15 @@ assent: "1953-11-26"
 
 # Maori Trustee Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/95-maori-trustee-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/95-maori-trustee-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/95-maori-trustee-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/95/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/95-maori-trustee-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/95-maori-trustee-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/95-maori-trustee-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/95/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2007
 
 **Assent:** 26 November 1953
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to consolidate and amend certain provisions of the law relating to the Maori Trustee
 
@@ -228,7 +234,7 @@ Provided also that the Maori Trustee may sell, without obtaining an order of a J
 
 (6) If after filing any such election as aforesaid the gross value of the property situated in New Zealand to be administered is found to exceed the sum of $60,000, the Maori Trustee shall, as soon as practicable thereafter, file in the registry of the High Court in which the election to administer was filed a memorandum under seal stating the fact; and shall thereupon proceed in the ordinary manner to obtain a grant of administration in New Zealand; and for that purpose may uplift from the Court any will or exemplification filed with the election.
 
-(7) An election may be filed under this section in respect of any informal will made in writing in accordance with the provisions of the [Wills Amendment Act 1955](../1955/94-wills-amendment-act-1955.md#DLM293352). Nothing in this section shall apply to any other informal will within the meaning of that Act.
+(7) An election may be filed under this section relating to a written informal will to which [subpart 3](../2007/36-wills-act-2007.md#DLM413545) of [Part 2](../2007/36-wills-act-2007.md#DLM413514) of the Wills Act 2007 or the Wills Amendment Act 1955 applies. This section does not apply to any other informal will.
 
 <details><summary>Amendment history</summary>
 
@@ -238,6 +244,7 @@ Provided also that the Maori Trustee may sell, without obtaining an order of a J
 - Subsection (6) was amended by section [7](../1971/151-maori-purposes-act-1971.md#DLM405533) of the Maori Purposes Act 1971 and by section [3(1)(b)](../1978/70-maori-purposes-act-1978.md#DLM24076) of the Maori Purposes Act 1978.
 - Subsection (6) was amended by section [15(1)(b)](../1982/124-maori-purposes-act-1982.md#DLM63946) of 1982 No 124. Omit the expression “$20,000” and substitute “$60,000”.
 - The words “Supreme Court” have been changed to “High Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 12A(7): substituted, on 1 November 2007, by [section 41](../2007/36-wills-act-2007.md#DLM413569) of the Wills Act 2007 (2007 No 36).
 
 </details>
 
@@ -1461,3 +1468,17 @@ Section [53(1)](#DLM282964)
 - 1951, No 75—The [Maori Purposes Act 1951](../1951/75-maori-purposes-act-1951.md#DLM264192): Section [4](../1951/75-maori-purposes-act-1951.md#DLM264502).
 - 1952, No 70—The [Maori Purposes Act 1952](../1952/70-maori-purposes-act-1952.md#DLM275619): Section [5](../1952/70-maori-purposes-act-1952.md#DLM275631).
 - 1953, No 34—The Maori Trust Leases Renewal Act 1953.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Maori Trustee Act 1953. It incorporates all the amendments to the Maori Trustee Act 1953 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
