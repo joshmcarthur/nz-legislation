@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 November 2007
 
 **Assent:** 22 March 1989
 
@@ -690,7 +690,7 @@ The Securities Commission shall not make a recommendation under section [38](#DL
 
 - (a) Commence or continue any action or other proceedings, including proceedings by way of counterclaim, against that corporation:
 - (b) Issue any execution, attach any debt, or otherwise enforce or seek to enforce any judgment or order obtained in respect of that corporation:
-- (c) Apply or resolve to put the corporation into liquidation:
+- (c) Apply or resolve to put the corporation into liquidation or voluntary administration:
 - (d) Foreclose, enter into possession, sell, or appoint a receiver of the property of that corporation, or property in respect of which the corporation has an equity of redemption:
 - (e) Exercise or continue any power or rights under, or in pursuance of, any mortgage, charge, debenture, instrument, or other security over the property of that corporation:
 - (f) Claim or recover, pursuant to any retention of title clause, hire purchase agreement, mortgage, lease, or security, any property in the possession of the corporation:
@@ -729,6 +729,7 @@ The Securities Commission shall not make a recommendation under section [38](#DL
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(c) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 42(1)(c): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsections (5) and (6) were amended, as from 26 April 1999, by section [3(1)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22795) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20) by inserting the words “, and the time at which,”.
 - Subsection (7) was inserted, as from 26 April 1999, by section [3(2)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22795) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Subsections (8) and (9) were inserted, as from 21 August 2003, by section [48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -1401,7 +1402,7 @@ Section [73](#DLM145341)
 
 ### 1 General
 
-This is an eprint of the Corporations (Investigation and Management) Act 1989. It incorporates all the amendments to the Corporations (Investigation and Management) Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Corporations (Investigation and Management) Act 1989. It incorporates all the amendments to the Corporations (Investigation and Management) Act 1989 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1410,3 +1411,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Corporations (Investigation and Management) Amendment Act 2007 (2007 No 50)](../2007/50-corporations-investigation-and-management-amendment-act-2007.md#DLM968172)
+
+Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
