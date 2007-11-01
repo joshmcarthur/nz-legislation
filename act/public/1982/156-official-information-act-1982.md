@@ -9,9 +9,15 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2007
 
 **Assent:** 17 December 1982
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -1625,6 +1631,7 @@ Section [2(1)](#DLM64790)
 - Regional Co-ordinating Committees established under section 22 of the Noxious Plants Act 1978: this item was omitted, as from 1 January 2003, by clause [3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Related companies of State enterprises (within the meaning of section 2(1A) of this Act): this item was inserted, as from 10 April 1992, by section 3 Official Information Amendment Act 1992 (1992 No 24).
 - Remuneration Authority: this item was inserted, as from 1 April 2003, by section [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Schedule 1 Sentencing Council: inserted, on 1 November 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md) of the Sentencing Council Act 2007 (2007 No 25).
 - Shipping Corporation of New Zealand Limited: this item was omitted, as from 13 April 1989, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/154-shipping-corporation-of-new-zealand-act-repeal-act-1988.md) Shipping Corporation of New Zealand Act Repeal Act 1988 (1988 No 154).
 - Solid Energy New Zealand Limited: this item was inserted, as from 24 October 1997, by clause [3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 - Special Education Service Board: this item was inserted, as from 1 October 1989, by section [142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
@@ -1723,6 +1730,7 @@ Section [2(1)](#DLM64790)
 - Reserve Bank of New Zealand
 - Rural Electrical Reticulation Council
 - Securities Commission
+- Sentencing Council
 - Solid Energy New Zealand Limited
 - Survey Board of New Zealand
 - Takeovers Panel
@@ -1770,3 +1778,17 @@ Section [50](#DLM65915)
 - This Schedule was amended, as from 1 July 1993, by section [9(2)](../1993/36-official-information-amendment-act-1993.md#DLM299194) Official Information Amendment Act 1993 (1993 No 36) by omitting so much as relates to the Wanganui Computer Centre Act 1976.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Official Information Act 1982. It incorporates all the amendments to the Official Information Act 1982 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sentencing Council Act 207 (2007 No 25): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md)
