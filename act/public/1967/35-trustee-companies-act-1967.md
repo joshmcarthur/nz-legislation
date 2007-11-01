@@ -9,9 +9,9 @@ assent: "1967-10-26"
 
 # Trustee Companies Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 November 2007
 
 **Assent:** 26 October 1967
 
@@ -787,7 +787,7 @@ Except as otherwise expressly provided in this Part of this Act, nothing in this
 
 (7) If after filing any such election as aforesaid the gross value of the property situated in New Zealand to be administered is found to exceed the sum of $150,000, or such higher amount as is prescribed by regulations,, the trustee company shall as soon as practicable thereafter file in the registry of the High Court in which the election to administer was filed a memorandum under the seal of the company or of a local or special Board of Directors of the company stating the fact; and shall thereupon proceed in the ordinary manner to obtain a grant of administration in New Zealand; and for that purpose may uplift from the Court any will or exemplification filed with the election.
 
-(8) An election may be filed under this section in respect of any informal will made in writing in accordance with the provisions of the [Wills Amendment Act 1955](../1955/94-wills-amendment-act-1955.md#DLM293352). Nothing in this section shall apply to any other informal will within the meaning of that Act.
+(8) An election may be filed under this section relating to a written informal will to which [subpart 3](../2007/36-wills-act-2007.md#DLM413545) of Part 2 of the Wills Act 2007 or the Wills Amendment Act 1955 applies. This section does not apply to any other informal will.
 
 1957 No 36 s 72
 
@@ -798,6 +798,7 @@ Except as otherwise expressly provided in this Part of this Act, nothing in this
 - The words “High Court” referred to in subsections (1), (6), and (7) were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 - Subsection (7) was amended, as from 30 November 1979, by section 4(1)(b) Trustee Companies Amendment Act 1979 (1979 No 51) by substituting the expression “$20,000” for the expression “$10,000”. This amount was further increased, as from 7 October 1983, to “$60,00” by section 2(1)(b) Trustee Companies Amendment Act 1983 (1983 No 25), and to “$120,000”, as from 19 March 1990, by section 3(1)(b) Trustee Companies Amendment Act 1990 (1990 No 16).
 - Subsection (7) was amended, as from 27 November 2002, by section [6(2)](../2002/48-trustee-companies-amendment-act-2002.md#DLM164233) Trustee Companies Amendment Act 2002 (2002 No 48) by substituting the words “$150,000, or such higher amount as is prescribed by regulations,” for the expression “$120,000”.
+- Section 36(8): substituted, on 1 November 2007, by [section 41](../2007/36-wills-act-2007.md#DLM413569) of the Wills Act 2007 (2007 No 36).
 
 </details>
 
@@ -1088,12 +1089,14 @@ Section [48](#DLM381749)
 
 ### 1 General
 
-This is an eprint of the Trustee Companies Act 1967. It incorporates all the amendments to the Trustee Companies Act 1967 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Trustee Companies Act 1967. It incorporates all the amendments to the Trustee Companies Act 1967 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections [243](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401911) and [244](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401914)
