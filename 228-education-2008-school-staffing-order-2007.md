@@ -10,7 +10,13 @@ gazetted: "2007-08-23"
 
 # Education (2008 School Staffing) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/228/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/228/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered by the Ministry of Education.
 
@@ -398,11 +404,18 @@ The Board of a high school or an area school must not employ a part-time teacher
 (3) The number referred to in subclause [(1)](#DLM445543) is calculated for an area school by—
 
 - (a) adding, in FTTEs,—
-  - (i) the sum which is the item in clause [45(2)(c)](#DLM445581) (relating to calculation of the curriculum delivery allowance); and
-  - (ii) the number which is the item obtained by the calculation in whichever of clause [45(2)(d)](#DLM445581) or [(e)](#DLM445581) applies to the school; and
+  - (i) the sum which is the item in [clause 45(2)(f)](#DLM445581) (relating to calculation of the curriculum delivery allowance); and
+  - (ii) the number which is the item obtained by the calculation in whichever of [clause 45(2)(g) or (h)](#DLM445581) applies to the school; and
   - (iii) the additional guidance allowance calculated in accordance with clause [48](#DLM445585); and
 - (b) multiplying the resulting sum by 0.6; and
 - (c) if the resulting product is not a whole number, correcting it to the nearest whole number.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20(3)(a)(i): amended, on 1 November 2007, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+- Clause 20(3)(a)(ii): amended, on 1 November 2007, by [clause 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+
+</details>
 
 ### Principals
 
@@ -707,58 +720,92 @@ A school's formula-generated staffing allowance (in FTTEs) is the sum of—
 
 (2) The items are, in relation to a school,—
 
-- (a) if it has a primary roll and the calculation is being made as at a date in the period beginning on the first day of the 2008 school year and ending on 22 April 2008, the greater of 1 and the sum of—
+- (a) if it is a primary school, an intermediate school (other than a restricted composite school), or a special school and the calculation is being made as at a date in the period beginning on the first day of the 2008 school year and ending on 22 April 2008, the greater of 1 and the sum of—
+  - (i) the number of students in years 1 to 3 on its Maori-medium roll divided by 18; and
+  - (ii) the number of any students in years 1 to 3 on its non-Maori-medium roll divided by 23; and
+  - (iii) the number of any students in years 4 to 8 on its Maori-medium roll divided by 18; and
+  - (iv) the number of any students in years 4 to 8 on its non-Maori-medium roll divided by 29:
+- (b) if it is a primary school, an intermediate school (other than a restricted composite school), or a special school and the calculation is being made as at a date in the period beginning on 23 April 2008 and ending at the end of the 2008 school year, the greater of 1 and the sum of—
+  - (i) the number of any students in years 0 and 1 on its Maori-medium roll divided by 18; and
+  - (ii) the number of any students in years 0 and 1 on its non-Maori-medium roll divided by 18; and
+  - (iii) the number of any students in years 2 and 3 on its Maori-medium roll divided by 18; and
+  - (iv) the number of any students in years 2 and 3 on its non-Maori-medium roll divided by 23; and
+  - (v) the number of any students in years 4 to 8 on its Maori-medium roll divided by 18; and
+  - (vi) the number of any students in years 4 to 8 on its non-Maori-medium roll divided by 29:
+- (c) if it is a high school, an area school, or a restricted composite school and the calculation is being made as at a date in the period beginning on the first day of the 2008 school year and ending on 22 April 2008, the greater of 1 and the sum of—
   - (i) the number of any students in years 1 to 3 on its Maori-medium roll divided by 20; and
   - (ii) the number of any students in years 1 to 3 on its non-Maori-medium roll divided by 23; and
   - (iii) the number of any students in years 4 to 8 on its Maori-medium roll divided by 20; and
   - (iv) the number of any students in years 4 to 8 on its non-Maori-medium roll divided by 29:
-- (b) if it has a primary roll and the calculation is being made as at a date in the period beginning on 23 April 2008 and ending at the end of the 2008 school year, the greater of 1 and the sum of—
+- (d) if it is a high school, an area school, or a restricted composite school and the calculation is being made as at a date in the period beginning on 23 April 2008 and ending at the end of the 2008 school year, the greater of 1 and the sum of—
   - (i) the number of any students in years 0 and 1 on its Maori-medium roll divided by 18; and
   - (ii) the number of any students in years 0 and 1 on its non-Maori-medium roll divided by 18; and
   - (iii) the number of any students in years 2 and 3 on its Maori-medium roll divided by 20; and
   - (iv) the number of any students in years 2 and 3 on its non-Maori-medium roll divided by 23; and
   - (v) the number of any students in years 4 to 8 on its Maori-medium roll divided by 20; and
   - (vi) the number of any students in years 4 to 8 on its non-Maori-medium roll divided by 29:
-- (c) the sum of—
+- (e) if it is a special school, the sum of—
+  - (i) the number of any students in years 9 and 10 on its Maori-medium roll divided by 18; and
+  - (ii) the number of any students in years 9 and 10 on its non-Maori-medium roll divided by 23.5; and
+  - (iii) the number of any year 11 students on its Maori-medium roll divided by 18; and
+  - (iv) the number of any year 11 students on its nonMaori-medium roll divided by 23; and
+  - (v) the number of any year 12 students on its Maori-medium roll divided by 18; and
+  - (vi) the number of any year 12 students on its nonMaori-medium roll divided by 18; and
+  - (vii) the number of any students of year 13 or above on its Maori-medium roll divided by 17; and
+  - (viii) the number of any students of year 13 and above on its non-Maori-medium roll divided by 17:
+- (f) if it is a high school, an area school, or a restricted composite school, the sum of—
   - (i) the number of any students in years 9 and 10 on its Maori-medium roll divided by 20; and
   - (ii) the number of any students in years 9 and 10 on its non-Maori-medium roll divided by 23.5; and
   - (iii) the number of any year 11 students on its Maori-medium roll divided by 20; and
-  - (iv) the number of any year 11 students on its non-Maori-medium roll divided by 23; and
+  - (iv) the number of any year 11 students on its nonMaori-medium roll divided by 23; and
   - (v) the number of any year 12 students on its Maori-medium roll divided by 18; and
-  - (vi) the number of any year 12 students on its non-Maori-medium roll divided by 18; and
+  - (vi) the number of any year 12 students on its nonMaori-medium roll divided by 18; and
   - (vii) the number of any students of year 13 or above on its Maori-medium roll divided by 17; and
-  - (viii) the number of any students of year 13 or above on its non-Maori-medium roll divided by 17:
-- (d) if it has a secondary roll and that roll is 200 or less, the number obtained by—
+  - (viii) the number of any students of year 13 and above on its non-Maori-medium roll divided by 17:
+- (g) if it has a secondary roll and that roll is 200 or less, the number obtained by—
   - (i) multiplying that roll by 0.0035; and
   - (ii) adding 0.5 to the resulting product; and
   - (iii) multiplying the resulting sum by the number of levels of full-time secondary students (to a maximum of 5) on its secondary roll:
-- (e) if its secondary roll is greater than 200, the product of 1.2 and the number of levels of full-time secondary students (to a maximum of 5) on its secondary roll:
-- (f) the quotient obtained by dividing its specialist instruction roll (if any) by 120.
+- (h) if its secondary roll is greater than 200, the product of 1.2 and the number of levels of full-time secondary students (to a maximum of 5) on its secondary roll:
+- (i) the quotient obtained by dividing its specialist instruction roll (if any) by 120.
 
 (3) In this clause and clause [48](#DLM445585), **number of levels of full-time secondary students** means the number of years from years 9 to 13 at which the number of students enrolled in that year is greater than 0, where the roll for year 13 is taken as the sum of the rolls for years 13 to 15.
 
 (4) This clause is subject to clause [46](#DLM445583).
 
+<details><summary>Amendment history</summary>
+
+- Clause 45(2): substituted, on 1 November 2007, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+
+</details>
+
 <a id="DLM445583"></a>
 
 #### 46 Adjustments to calculation of curriculum delivery allowance for any school with primary roll
 
-(1) For a school with a primary roll of 176 or greater, if the sum referred to in clause [45(2)(a)](#DLM445581) or, as the case may be, clause [45(2)(b)](#DLM445581) is less than 7, the sum must be replaced by 7.
+(1) For a school with a primary roll of 176 or greater, if the sum referred to in clause [45(2)(a)](#DLM445581) or, as the case may be, [clause 45(2)(b), 45(2)(c), or 45(2)(d)](#DLM445581) is less than 7, the sum must be replaced by 7.
 
-(2) For a school that has a primary roll that is less than 176, if the sum referred to in clause [45(2)(a)](#DLM445581) or, as the case may be, clause [45(2)(b)](#DLM445581) does not result in a quotient of 25 or smaller when the school's primary roll is divided by the sum's integer value, the sum must be increased to the first whole number that will ensure that the quotient so obtained is 25 or smaller.
+(2) For a school that has a primary roll that is less than 176, if the sum referred to in clause [45(2)(a)](#DLM445581) or, as the case may be, [clause 45(2)(b), 45(2)(c), or 45(2)(d)](#DLM445581) does not result in a quotient of 25 or smaller when the school's primary roll is divided by the sum's integer value, the sum must be increased to the first whole number that will ensure that the quotient so obtained is 25 or smaller.
+
+<details><summary>Amendment history</summary>
+
+- Clause 46(1): amended, on 1 November 2007, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+- Clause 46(2): amended, on 1 November 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+
+</details>
 
 <a id="DLM445584"></a>
 
 #### 47 Management time allowance
 
-(1) A school's management time allowance (in FTTEs) is the sum obtained by adding each of the items in subclause [(2)](#DLM445584) that apply to the school to the number in subclause [(3)](#DLM445584) or [(4)](#DLM445584) that applies to the school and, if the resulting sum is not exactly divisible by 0.1, rounding it down to 1 decimal place.
+(1) A school's management time allowance (in FTTEs) is the sum obtained by adding each of the items in subclause [(2)](#DLM445584) that apply to the school to the number in subclause (3), (4), or (5) that applies to the school and, if the resulting sum is not exactly divisible by 0.1, rounding it down to 1 decimal place.
 
 (2) The items are, in relation to a school,—
 
 - (a) the product of 0.0003 and its weighted roll:
 - (b) the product of 0.017 and the square root of its weighted roll.
 
-(3) The number is, in relation to a primary school, special school, or intermediate school that is not a restricted composite school,—
+(3) The number is, in relation to a primary school, in the period beginning on the first day of the 2008 school year and ending on 1 July 2008,—
 
 - (a) 0.2, if the school's roll is 28 or less; or
 - (b) 0.3, if the school's roll is 29 or more but less than 61; or
@@ -767,7 +814,7 @@ A school's formula-generated staffing allowance (in FTTEs) is the sum of—
 - (e) 0.6, if the school's roll is 124 or more but less than 156; or
 - (f) 0.7, if the school's roll is 156 or more.
 
-(4) The number is, in relation to a high school, area school or restricted composite school,—
+(4) The number is, in relation to a primary school, in the period beginning on 2 July 2008 and ending at the end of the 2008 school year,—
 
 - (a) 0.2, if the school's roll is 28 or less; or
 - (b) 0.3, if the school's roll is 29 or more but less than 61; or
@@ -779,7 +826,29 @@ A school's formula-generated staffing allowance (in FTTEs) is the sum of—
 - (h) 0.9, if the school's roll is 219 or more but less than 250; or
 - (i) 1.0, if the school's roll is 250 or more.
 
-(5) For the purposes of the calculation in subclause [(4)](#DLM445584), a restricted composite school's roll is the sum of the number of students, if any, enrolled in years 7 to 10 at the school.
+(5) The number is, in relation to any school other than a primary school,—
+
+- (a) 0.2, if the school's roll is 28 or less; or
+- (b) 0.3, if the school's roll is 29 or more but less than 61; or
+- (c) 0.4, if the school's roll is 61 or more but less than 93; or
+- (d) 0.5, if the school's roll is 93 or more but less than 124; or
+- (e) 0.6, if the school's roll is 124 or more but less than 156; or
+- (f) 0.7, if the school's roll is 156 or more but less than 187; or
+- (g) 0.8, if the school's roll is 187 or more but less than 219; or
+- (h) 0.9, if the school's roll is 219 or more but less than 250; or
+- (i) 1.0, if the school's roll is 250 or more.
+
+(6) For the purposes of the calculation in subclause (5), a restricted composite school's roll is the sum of the number of students, if any, enrolled in years 7 to 10 at the school.
+
+<details><summary>Amendment history</summary>
+
+- Clause 47(1): amended, on 1 November 2007, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+- Clause 47(3): substituted, on 1 November 2007, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+- Clause 47(4): substituted, on 1 November 2007, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+- Clause 47(5): substituted, on 1 November 2007, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+- Clause 47(6): added, on 1 November 2007, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+
+</details>
 
 <a id="DLM445585"></a>
 
@@ -1355,3 +1424,17 @@ The changes (other than minor drafting changes) from the order relating to the 2
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 23 August 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Education (2008 School Staffing) Order 2007. It incorporates all the amendments to the Education (2008 School Staffing) Order 2007 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Education (2008 School Staffing) Amendment Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) (SR 2007/312)
