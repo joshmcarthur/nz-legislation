@@ -9,9 +9,15 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2007
 
 **Assent:** 4 August 1908
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice and the Department of Courts.
 
@@ -13542,24 +13548,42 @@ The Court may, by interlocutory order,
 
 <a id="DLM152820"></a>
 
-#### 428 Case management conferences for proceedings on standard track
+#### 428 Case management and pre-trial conferences for proceedings on standard track
 
 (1) Unless the Court otherwise directs, the following provisions apply to the convening of case management conferences for a proceeding on the standard track:
 
-- (a) a case management conference must be held within 35 working days after the commencement of the proceeding:
-- (b) if a second case management conference is required, it must be held within 75 working days after the commencement of the proceeding.
+- (a) a first case management conference must be held within 35 working days after the commencement of the proceeding:
+- (b) a second case management conference must be held within 75 working days after the commencement of the proceeding:
+- (c) a pre-trial conference must be held on a date arranged by the Registrar in accordance with subclause (6).
 
-(2) Following the commencement of a proceeding on the standard track,
+(2) Following the commencement of a proceeding on the standard track,—
 
-- (a) the Registrar must make arrangements for a case management conference to be held in accordance with subclause [(1)(a)](#DLM152820); and
+- (a) the Registrar must make arrangements for a case management conference to be held in accordance with subclause (1)(a); and
 - (b) the plaintiff must, as soon as practicable after being notified of the date of the case management conference, give notice of that date to every other party.
 
 (3) The Registrar must make arrangements to ensure that, within 25 working days after a proceeding is moved to the standard track from the swift track, a case management conference is held for the proceeding.
 
 (4) Unless the Court otherwise directs, the first case management conference that is held for a proceeding must be conducted by telephone or video link.
 
+(5) At the second case management conference, the presiding Judge or Associate Judge must—
+
+- (a) issue directions for the trial; and
+- (b) fix a date for the holding of the pre-trial conference.
+
+(6) The date referred to in subclause (5)(b) must be as close as practicable to the date that is 10 working days after the date specified by these rules or directed by the Court for service of the first written statements of evidence proposed to be called at the trial.
+
+(7) The Registrar must—
+
+- (a) make arrangements for the pre-trial conference to be held; and
+- (b) at least 10 working days before the date fixed for the pre-trial conference, remind the parties or their counsel of that date.
+
+(8) At the pre-trial conference the parties must be prepared to discuss with the presiding Judge the matters listed in [Schedule 7](#DLM1104602).
+
+(9) Counsel must file and serve 2 working days before the pre-trial conference a memorandum which addresses each of the items in [Schedule 7](#DLM1104602), or, alternatively, a joint memorandum.
+
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 428: substituted, on 1 November 2007, by [rule 4](../../../secondary-legislation/pco-drafted/2007/314-high-court-amendment-rules-no-3-2007.md#DLM974162) of the High Court Amendment Rules (No 3) 2007 (SR 2007/314).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Rules 425 to 438 were substituted, as from 24 November 2003, by rule [7](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM218333) High Court Amendment Rules 2003 (SR 2003/280). *See* rule [19](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219215) of those Rules as to the transitional provisions.
 
@@ -15472,6 +15496,7 @@ SR 1956/216 r 10
   - (iv) Sections 13 and 45 of the Chattels Transfer Act 1924:
   - (v) sections 108, 209J(1)(d), 209O(1)(c), 209O(2)(c), 209R, 264, 268(2), 269, and 273 of the Companies Act 1955:
   - (vi) sections [228(1)(d)](../1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../1993/105-companies-act-1993.md#DLM321176), [233(2)(c)](../1993/105-companies-act-1993.md#DLM321176), [236](../1993/105-companies-act-1993.md#DLM321187), [290](../1993/105-companies-act-1993.md#DLM321971), [294(2)](../1993/105-companies-act-1993.md#DLM322302), [295](../1993/105-companies-act-1993.md#DLM322303), and [299](../1993/105-companies-act-1993.md#DLM322321) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+  - (via) [section 239L](../1993/105-companies-act-1993.md#DLM321505) of the Companies Act 1993 (application for the appointment of an administrator by the Court in a voluntary administration):
   - (vii) Sections [58](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144994) and [59](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144995) of the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263):
   - (viiaa) *\[Not-in-force\]*
   - (viia) section [166E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
@@ -15494,6 +15519,8 @@ SR 1956/216 r 10
   - (xxia) section [47E](../2002/34-terrorism-suppression-act-2002.md#DLM153309) of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
   - (xxii) Section [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md):
   - (xxiii) the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276) (other than article [35](../1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1, and clause [5](../1996/99-arbitration-act-1996.md#DLM405767) of Schedule 2, of that Act):
+  - (xxiv) [sections 206](../2006/55-insolvency-act-2006.md#DLM386967) and [207](../2006/55-insolvency-act-2006.md#DLM386968) of the Insolvency Act 2006:
+  - (xxv) article 15(1) of chapter 3 of [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Insolvency (Cross-border) Act 2006 (application for recognition of foreign proceedings):
 - (b) Any originating proceeding for contempt of Court:
 - (c) Any originating proceeding for relief against forfeiture for non-payment of rent:
 - (d) Any application for directions by
@@ -15529,6 +15556,7 @@ SR 1956/216 r 10
 - Rule 458D was substituted, as from 1 November 1994, by rule [4(1)](../../../secondary-legislation/pco-drafted/1994/211-high-court-amendment-rules-no-2-1994.md#DLM196064) High Court Amendment Rules (No 2) 1994 (SR 1994/211).
 - Subclause (1)(a)(v) was substituted, as from 1 August 2000, by rule [9(1)](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5141) High Court Amendment Rules 2000 (SR 2000/109). *See* rule [23](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5300) of those Rules which states that this amendment applies only in relation to notices served under section 268(1) Companies Act 1955 or section [294(1)](../1993/105-companies-act-1993.md#DLM322302) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as the case may be) after 1 August 2000.
 - Subclause (1)(a)(vi) was substituted, as from 1 August 2000, by rule [9(1)](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5141) High Court Amendment Rules 2000 (SR 2000/109). *See* rule [23](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5300) of those Rules which states that this amendment applies only in relation to notices served under section 268(1) Companies Act 1955 or section [294(1)](../1993/105-companies-act-1993.md#DLM322302) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as the case may be) after 1 August 2000.
+- Schedule 2 rule 458D(1)(a)(via): inserted, on 1 November 2007, by [rule 4(1)](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974341) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Subclause (1)(a)(viia) was inserted, as from 1 November 2004, by rule [17(1)](../../../secondary-legislation/pco-drafted/2004/320-high-court-amendment-rules-2004.md#DLM288578) High Court Amendment Rules 2004 (SR 2004/320).
 - Subclause (1)(a)(viii) was substituted, as from 24 November 2003, by rule [18](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219214) High Court Amendment Rules 2003 (SR 2003/280). *See* rule [19](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219215) of those Rules as to the transitional provisions.
 - Subclause (1)(a)(viiia) was inserted, as from 1 July 2002, by rule [9](../../../secondary-legislation/pco-drafted/2002/132-high-court-amendment-rules-2002.md#DLM126749) High Court Amendment Rules 2002 (SR 2002/132).
@@ -15537,6 +15565,8 @@ SR 1956/216 r 10
 - Subclause (1)(a)(xvia) was inserted, as from 1 November 2004, by rule [17(3)](../../../secondary-legislation/pco-drafted/2004/320-high-court-amendment-rules-2004.md#DLM288578) High Court Amendment Rules 2004 (SR 2004/320).
 - Subclause (1)(a)(xxia) was inserted, as from 1 November 2004, by rule [17(4)](../../../secondary-legislation/pco-drafted/2004/320-high-court-amendment-rules-2004.md#DLM288578) High Court Amendment Rules 2004 (SR 2004/320).
 - Subclause (1)(a)(xxiii) was inserted, as from 1 August 2000, by rule [9(2)](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5141) High Court Amendment Rules 2000 (SR 2000/109). *See* rule [23](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5300) of those Rules which states that this amendment applies only in relation to notices served under section 268(1) Companies Act 1955 or section [294(1)](../1993/105-companies-act-1993.md#DLM322302) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as the case may be) after 1 August 2000. *See* also rule [24](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5302) of those Rules which states that, unless the Court directs otherwise, this amendment does not apply in respect of any application referred to in rule [878](#DLM159002) High Court Rules that is made to the Court before 1 August 2000.
+- Schedule 2 rule 458D(1)(a)(xxiv): added, on 1 November 2007, by [rule 4(2)](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974341) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
+- Schedule 2 rule 458D(1)(a)(xxv): added, on 1 November 2007, by [rule 4(2)](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974341) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Subclause (1)(da) was inserted, as from 1 April 1995, by rule [4](../../../secondary-legislation/pco-drafted/1995/63-high-court-amendment-rules-1995.md#DLM199681) High Court Amendment Rules 1995 (SR 1995/63).
 - Subclause (5) was inserted, as from 1 August 2000, by rule [9(3)](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5141) High Court Amendment Rules 2000 (SR 2000/109). *See* rule [23](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5300) of those Rules which states that this amendment applies only in relation to notices served under section 268(1) Companies Act 1955 or section [294(1)](../1993/105-companies-act-1993.md#DLM322302) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as the case may be) after 1 August 2000. *See* also rule [24](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5302) of those Rules which states that, unless the Court directs otherwise, this amendment does not apply in respect of any application referred to in rule [878](#DLM159002) High Court Rules that is made to the Court before 1 August 2000.
 - Subclause (6) was inserted, as from 1 November 2004, by rule [17(5)](../../../secondary-legislation/pco-drafted/2004/320-high-court-amendment-rules-2004.md#DLM288578) High Court Amendment Rules 2004 (SR 2004/320).
@@ -19313,20 +19343,45 @@ When an application is made to the Court to remove a person from a public office
 
 </details>
 
-### General provisions
-
-<a id="DLM155603"></a>
-
-#### 632 *Ex parte* application
-
-(1) Subject to rule [633](#DLM155608), every application for probate of the will or letters of administration of the estate of any deceased person shall be made by *ex parte* application and, subject to the provisions of this Part, the provisions of rules [237](#DLM150223) and [240](#DLM150234) relating to *ex parte* applications shall apply accordingly.
-
-(2) *\[Repealed\]*
-
-1908 No 89 Schedule 2 r 518; *Gazette*, 1909, p 644
+### General
 
 <details><summary>Amendment history</summary>
 
+- Heading: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
+
+</details>
+
+<a id="DLM155603"></a>
+
+#### 632 Definitions for rules 632 to 664
+
+For the purposes of [rules 632 to 664](#DLM155603),—
+
+**administration**—
+
+- (a) means probate of a deceased's will; and
+- (b) includes letters of administration of a deceased's estate, granted with or without a will annexed, for general, special, or limited purposes; and
+- (c) for Public Trust or the Maori Trustee or a trustee company as defined in the Trustee Companies Act 1967, includes—
+  - (i) an order to administer; and
+  - (ii) an election to administer
+
+**administrator**—
+
+- (a) means a person to whom administration is granted; and
+- (b) includes Public Trust or the Maori Trustee or a trustee company as defined in the Trustee Companies Act 1967 treated as an executor or administrator because it has filed an election to administer
+
+**executed**,—
+
+- (a) for a will made on or after 1 November 2007, means signed and witnessed as described in [section 11(3)](../2007/36-wills-act-2007.md#DLM413519) and (4) of the Wills Act 2007; and
+- (b) for a will made before 1 November 2007, means signed and witnessed as described in [section 11(3)](../2007/36-wills-act-2007.md#DLM413519) and (4), as modified by [section 40(2)(i)](../2007/36-wills-act-2007.md#DLM413568), of the Wills Act 2007
+
+**grant** means a grant of administration
+
+**will** is defined in the Wills Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 632: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Subclause (1) was amended, as from 24 November 2003, by rule [18](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219214) High Court Amendment Rules 2003 (SR 2003/280) by substituting the words “rules 237 and 240” for the words “rules 234 to 237”. *See* rule [19](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219215) of those Rules as to the transitional provisions.
 - Subclause (2) was inserted, as from 1 January 1986, by rule [19](../../../secondary-legislation/pco-drafted/1985/328-high-court-amendment-rules-1985.md#DLM103943) High Court Amendment Rules 1985 (SR 1985/328).
@@ -19336,43 +19391,62 @@ When an application is made to the Court to remove a person from a public office
 
 <a id="DLM155608"></a>
 
-#### 633 Application in solemn form
+#### 633 Kinds of applications for grants
 
-Where the applicant elects or is ordered to make the application in solemn form, the application shall be made by statement of claim in accordance with Part [2](#DLM148572).
+An application for a grant is made by—
 
-1908 No 89 Schedule 2 r 531Q; *Gazette*, 1909, p 644
+- (a) an application without notice under [rule 634](#DLM155610); or
+- (b) an application in solemn form under [rule 636](#DLM155618).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 633: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+
+</details>
+
+### Applications without notice
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 
 </details>
 
 <a id="DLM155610"></a>
 
-#### 634 Procedure in uncontested applications
+#### 634 Applications without notice
 
-(1) Where application for a grant is made under rule [632](#DLM155603)
+(1) This rule applies to an application without notice.
 
-- (a) Rule [41(1)](#DLM147964) (relating to warrants to act) shall not apply; and
-- (aa) The heading of the application shall follow that prescribed for form [51](#DLM159985); and
-- (b) A solicitor or counsel may give the certificate required by rule [240(2)](#DLM150234) notwithstanding that he is one of the attesting witnesses to the will of which administration is sought or any codicil thereto, or is named in the will or codicil as executor, or is an executor according to the tenor of the will or codicil; and
-- (c) *\[Repealed\]*
-- (d) The facts necessary to prove the validity of any will or codicil in respect of which probate is sought and the entitlement of the applicant to the grant of administration shall be proved by affidavit in form [51](#DLM159985) or form [52](#DLM159994) or form [53](#DLM160206) or form [54](#DLM160228) or form [55](#DLM160245) or form [56](#DLM160261) or such other form as may be appropriate.
+(2) [Rule 41](#DLM147964) does not apply to the application.
 
-(2) If
+(3) The application is headed in the same way as [form 51](#DLM159985).
 
-- (a) The applicant has knowledge of a will later than that which the applicant propounds but has reason to believe that the later will is invalid; or
-- (b) The applicant seeks a grant of administration on intestacy and has knowledge of any will but has reason to believe that the will is invalid,
+(4) A lawyer may give the certificate required by [rule 240(2)](#DLM150234), even though he or she—
 
-the applicant may, subject to subclause [(3)](#DLM155610), apply for a grant under rule [632](#DLM155603) upon proof that notice in writing of the applicant's intention to apply has been given to the executor named in the later will or the will and that, one month having elapsed after the service of the notice, no application for a grant has been made by that executor and no caveat has been lodged against a grant of administration.
+- (a) is one of the witnesses to the will that the application is about; or
+- (b) is named as an executor in the will; or
+- (c) is an executor of the will according to its tenor.
 
-(3) In any case to which subclause [(2)](#DLM155610) applies, the Court may direct that the applicant apply for an order under section [53](../1969/52-administration-act-1969.md#DLM392889) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) and may defer dealing with the application for a grant pending the determination of the application under that section.
+(5) If the applicant knew the deceased or knows about the deceased's death personally, the applicant must file an affidavit in whichever is appropriate of [forms 51 to 56](#DLM159985) to prove the deceased's death.
 
-1908 No 89 Schedule 2 r 518; *Gazette*, 1909, p 644
+(6) If the applicant did not know the deceased and does not know about the deceased's death personally,—
+
+- (a) paragraphs 1 and 2 of [forms 51 to 56](#DLM159985) must be omitted; and
+- (b) another person must swear an affidavit proving the deceased's death, in the form of paragraphs 1 and 2 of [form 51](#DLM159985).
+
+(7) If the application is for a grant of probate or a grant of letters of administration with the will annexed, the applicant must file an affidavit in [form 51](#DLM159985) or [52](#DLM159994) to prove the validity of the will that the application is about.
+
+(8) The procedure for dealing with the application is the same as for an *ex parte* application under [rules 237](#DLM150223) and [240](#DLM150234), subject to [rules 632 to 664](#DLM155603).
+
+(9) A form presented for filing under this rule is not invalid just because it contains minor differences from a prescribed form as long as the form still has the same effect and is not misleading.
+
+1908 No 89 Schedule 2 rr 632, 634(1), 635, 636 (pre-1 November 2007); 1999 No 85 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 634: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Subclause (1)(aa) was inserted, as from 1 January 1987, by rule 9 High Court Amendment Rules 1986 (SR 1986/228).
 - Subclause (1)(b) was amended, as from 24 November 2003, by rule [18](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219214) High Court Amendment Rules 2003 (SR 2003/280) by substituting the expression “rule 240(2)” for the expression “rule 237(1)”. *See* rule [19](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219215) of those Rules as to the transitional provisions.
@@ -19382,138 +19456,271 @@ the applicant may, subject to subclause [(3)](#DLM155610), apply for a grant und
 
 <a id="DLM155615"></a>
 
-#### 635 Affidavit of death
+#### 635 Restrictions if possibly invalid will exists
 
-If the deponent does not prove the death of the deceased person, paragraphs 1 and 2 of form [51](#DLM159985) shall be omitted and the death of the deceased person shall be proved by some other person by an affidavit in the form of paragraphs 1 and 2 of form [51](#DLM159985).
+(1) This rule applies if the applicant—
 
-1908 No 89 Schedule 2 r 518; *Gazette*, 1909, p 644.
+- (a) knows of a will later than the will that the application is about;
+- (b) and has reason to believe that the later will is invalid.
+
+(2) This rule also applies if the applicant—
+
+- (a) seeks a grant because the deceased was intestate; and
+- (b) knows of a will; and
+- (c) has reason to believe that the will is invalid.
+
+(3) The applicant may make an application under [rule 634](#DLM155610) containing proof that—
+
+- (a) the applicant has given the executor named in the will written or electronic notice of the applicant's intention to apply; and
+- (b) the executor has not applied for a grant within 1 month after service of the notice; and
+- (c) a caveat has not been lodged against a grant within 1 month after service of the notice.
+
+(4) The Court—
+
+- (a) may direct the applicant to apply for an order under [section 53](../1969/52-administration-act-1969.md#DLM392889) of the Administration Act 1969; and
+- (b) must defer dealing with the application under [rule 634](#DLM155610) until the application under [section 53](../1969/52-administration-act-1969.md#DLM392889) has been determined.
+
+1908 No 89 Schedule 2 r 634(2), (3) (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 635: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Rule 635 was amended, as from 1 January 1987, by rule 10 High Court Amendment Rules 1986 (SR 1986/228) by substituting the words “does not” for the words “is unable to”.
 
 </details>
 
-<a id="DLM155618"></a>
-
-#### 636 Disposal of *ex parte* application
-
-Every application made under rule [632](#DLM155603) shall be disposed of in the same manner as an *ex parte* application.
+### Applications in solemn form
 
 <details><summary>Amendment history</summary>
 
+- Heading: inserted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
+
+</details>
+
+<a id="DLM155618"></a>
+
+#### 636 Applications in solemn form
+
+(1) This rule applies to an application in solemn form.
+
+(2) An application is made in solemn form if—
+
+- (a) the applicant chooses to apply in that way; or
+- (b) the applicant is ordered to apply in that way.
+
+(3) [Part 2](#DLM148572) applies to the application.
+
+(4) The procedure for dealing with the application is the same as for an ordinary proceeding, subject to [rules 632 to 664](#DLM155603).
+
+1908 No 89 Schedule 2 rr 633, 638 (pre-1 November 2007)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 636: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155620"></a>
 
-#### 637 Grant in common form
+#### 637 Respondents and additional parties
 
-Where the application for a grant is made under rule [632](#DLM155603), the grant shall be in common form, in form [57](#DLM148163) or form [58](#DLM148165) or form [59](#DLM148167), as may be appropriate.
+(1) The applicant may apply to the Court for directions as to the persons to be named as respondents to an application under [rule 636](#DLM155618).
+
+(2) If the applicant does not apply, or if the Court does not give directions, the applicant must name as respondents—
+
+- (a) the person who may be entitled to a grant if the applicant does not obtain the grant; and
+- (b) all persons who have lodged caveats under [rule 641](#DLM155628).
+
+(3) A person interested in the result of an application under [rule 636](#DLM155618) may apply to the Court to be added as a party.
+
+(4) If the Court is satisfied that the interests of the person are not already adequately represented, it may—
+
+- (a) order that the person be added; and
+- (b) impose conditions on the order, if necessary; and
+- (c) give directions as to the part that the person is to take in the hearing of the application.
+
+1908 No 89 Schedule 2 rr 639, 640 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 637: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155622"></a>
 
-#### 638 Procedure in contested applications
+#### 638 Compromises
 
-Where the application for a grant is made under rule [633](#DLM155608), the procedure shall, subject to the provisions of this Part, be the same as in an ordinary proceeding and the grant shall be in solemn form.
+(1) This rule applies if an application under [rule 636](#DLM155618) is the subject of a compromise, whether or not a statement of defence has been filed.
 
-1908 No 89 Schedule 2 r 531R; *Gazette*, 1909, p 644
+(2) The Court may direct—
+
+- (a) that the application is to be treated as an application under [rule 634](#DLM155610); and
+- (b) that evidence on the application may be given by affidavit.
+
+1908 No 89 Schedule 2 r 642 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 638: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155624"></a>
 
-#### 639 Defendants to contested applications
+#### 639 Pleadings
 
-(1) In any proceeding under rule [638](#DLM155622), the plaintiff shall, subject to any directions of the Court under subclause [(2)](#DLM155624), name as defendants
+(1) This rule applies to an application under [rule 636](#DLM155618) in which a pleading states that the will that the application is about is invalid.
 
-- (a) The caveator (if any); and
-- (b) The person who may be entitled to a grant of probate or letters of administration should the plaintiff fail in his proceeding.
+(2) This rule also applies to an application under [rule 636](#DLM155618) in which a pleading states that a will that is the subject of a grant obtained by way of an application without notice is invalid.
 
-(2) The plaintiff may apply to the Court for directions as to the persons to be named as defendants to any proceeding under this rule.
+(3) The pleading must state the substance of the case against validity.
+
+(4) If the allegation is that the will's execution was not valid, the pleading must state the facts on which the allegation is based.
+
+(5) If the allegation is that the will-maker did not have testamentary capacity when the will was executed, the pleading must state whether the incapacity lay in—
+
+- (a) the will-maker's lack of ability to comprehend or recollect the extent of his or her estate; or
+- (b) the will-maker's lack of ability to comprehend or recollect the claims of persons excluded from participating in his or her estate; or
+- (c) the will-maker's insane delusions about the persons who have claims on his or her estate; or
+- (d) some other specified incapacity.
+
+1908 No 89 Schedule 2 r 641 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 639: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+
+</details>
+
+### Filing and lodging
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 
 </details>
 
 <a id="DLM155626"></a>
 
-#### 640 Additional parties to contested applications
+#### 640 Where application is filed
 
-Any person claiming to be interested in the result of any proceeding under rule [638](#DLM155622) may apply to the Court to be added as a party and the Court, if satisfied that the interests of that person are not already adequately represented,
+(1) This rule applies to an application, and all other documents, filed under [rules 632 to 664](#DLM155603).
 
-- (a) May order that that person be added accordingly on such terms as to costs or otherwise as it thinks fit; and
-- (b) May give such directions as to the part to be taken in the proceeding by the party to be added as it shall deem necessary.
+(2) If the deceased resided in New Zealand when he or she died, the application and documents must be filed in the office of the Court nearest, by the most practicable route, to the place where he or she resided at death.
+
+(3) If the deceased did not reside in New Zealand when he or she died and his or her property is situated in only 1 place in New Zealand, the application and documents must be filed in the office of the Court nearest, by the most practicable route, to the place where his or her property is situated.
+
+(4) If the deceased did not reside in New Zealand when he or she died and his or her property is situated in more than 1 place in New Zealand, the application and documents must be filed in the office of the Court in Wellington or an office specified under subclause (6).
+
+(5) If the deceased did not reside in New Zealand when he or she died and left no property in New Zealand, the application and documents must be filed in the office of the Court in Wellington or an office specified under subclause (6).
+
+(6) If subclause (4) or (5) applies,—
+
+- (a) the applicant may make an interlocutory application for an order specifying the office of the Court in which the application and documents are to be filed; and
+- (b) the Court may make an order specifying the office.
+
+(7) If an application or a document is filed in the wrong office of the Court, the Court may order the transfer of the application or document to the right office.
+
+1908 No 89 Schedule 2 r 643 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 640: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155628"></a>
 
-#### 641 Pleadings in contested applications
+#### 641 Where caveat is lodged
 
-(1) In a proceeding under rule [638](#DLM155622) or under rule [650](#DLM155649) the substance of the case against the validity
+(1) This rule applies to a caveat under [section 60](../1969/52-administration-act-1969.md#DLM393001) of the Administration Act 1969.
 
-- (a) Of any will propounded; or
-- (b) Of any will of which probate or letters of administration with the will annexed has been granted on an uncontested application,
+(2) The caveat must be in [form 60](#DLM160289).
 
-shall be stated in the pleading that asserts the invalidity.
+(3) The caveat must be lodged with the Registrar in the office in which the application is required to be filed under [rule 640](#DLM155626).
 
-(2) In particular, it shall not be sufficient to allege merely that the will was not validly executed, or was not executed in the manner prescribed by law, without alleging the facts upon which the plea is founded.
-
-(3) Nor shall it be sufficient to allege merely that at the time when the will was executed the testator did not have testamentary capacity, without specifying whether the incapacity consisted in lack of ability to comprehend or recollect the extent of his property and the claims of persons excluded from participation therein or in insane delusions affecting persons having claims on his bounty, or otherwise specifying the nature of the incapacity.
+1908 No 89 Schedule 2 r 644 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 641: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+
+</details>
+
+### Rules that apply whether or not will advanced and relied on
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 
 </details>
 
 <a id="DLM155630"></a>
 
-#### 642 Compromise of contested application
+#### 642 Evidence of death
 
-Where any proceeding under rule [638](#DLM155622) becomes the subject of a compromise (whether or not a statement of defence has been filed), the Court may direct that the proceeding be treated as an application for a grant in common form under rule [634](#DLM155610) and that evidence thereon may be given by affidavit.
+(1) The Court may accept any evidence that satisfies it of the death of a person whose estate is the subject of an application for a grant, unless no dead body has been identified as that of the person.
+
+(2) If no dead body has been identified as that of the person, the applicant must apply for leave to swear death.
+
+(3) The applicant applies by—
+
+- (a) making an interlocutory application before filing an application for a grant; or
+- (b) incorporating the application for leave to swear death in an application without notice under [rule 634](#DLM155610).
+
+(4) The applicant must file affidavits stating—
+
+- (a) the circumstances under which the application is made; and
+- (b) the facts from which the Court is invited to infer death; and
+- (c) whether or not the person's life was insured and, if it was, the name and address of the insurer.
+
+(5) If the person's life was insured,—
+
+- (a) the applicant must serve notice of the application and copies of the affidavits on the insurer; and
+- (b) the insurer is treated as a party to the application for the purposes of [rules 234 to 277](#DLM150203).
+
+(6) The Court may make an order that the person is presumed to be dead for the purposes of the grant.
+
+(7) The Court may accept any evidence that satisfies it of the death of a person who, if alive, would have been entitled to a grant.
+
+1908 No 89 Schedule 2 rr 645, 646 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 642: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155632"></a>
 
-#### 643 Place of filing application
+#### 643 Sale of perishable property
 
-(1) Every application for a grant and all other documents filed in a proceeding under this Part shall, if the deceased person was resident in New Zealand at the time of his death, be filed in the registry nearest to the place where the deceased resided at the time of his death.
+(1) This rule applies if—
 
-(2) If the deceased was not resident in New Zealand at the time of his death, the application for a grant and other documents shall be filed in the registry nearest to the place where the property of the deceased is situated, and, if such property is situated in more than one place in New Zealand or if the deceased left no property in New Zealand, then in the registry at the City of Wellington, or in such other registry as the Court may, on interlocutory application made before the filing, direct.
+- (a) a deceased leaves perishable property; and
+- (b) the property's value may be greatly diminished before the Court can make a grant.
 
-(3) Where an order is made under subclause [(2)](#DLM155632), notice of that order shall be sent by the Registrar of the Court in which the order is made to the Registrar at Wellington.
+(2) A person interested in the deceased's estate may apply to the Court for an order—
 
-(4) If the application for a grant is filed in a wrong registry, the Court may order that the application, and all other documents filed in the proceeding, be transferred to the proper registry.
+- (a) authorising a named person to sell the property; and
+- (b) directing the payment of the proceeds to the Registrar for the deceased's estate.
 
-1908 No 89 Schedule 2 r 517(1)-(2); SR 1975/140 r 9(1)
+(3) The Court may make the order.
+
+1908 No 89 Schedule 2 r 649 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 643: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Subclause (2) was amended, as from 1 October 2001, by rule [11](../../../secondary-legislation/pco-drafted/2001/220-high-court-amendment-rules-2001.md#DLM68432) High Court Amendment Rules 2001 (SR 2001/220) by inserting, after the words “New Zealand” in the second place where they appear, the words “or if the deceased left no property in New Zealand”.
 - Subclause (4) was inserted, as from 1 January 1986, by rule [20](../../../secondary-legislation/pco-drafted/1985/328-high-court-amendment-rules-1985.md#DLM103944) High Court Amendment Rules 1985 (SR 1985/328).
@@ -19522,160 +19729,210 @@ Where any proceeding under rule [638](#DLM155622) becomes the subject of a compr
 
 <a id="DLM155636"></a>
 
-#### 644 Place for lodging caveat
+#### 644 Registrars may make some orders
 
-A caveat, under section [60](../1969/52-administration-act-1969.md#DLM393001) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629), against any application for a grant of probate or letters of administration
+(1) This rule applies to the following registrars:
 
-- (a) Shall be in form [60](#DLM160289); and
-- (b) Shall be lodged with the Registrar at the registry at which the application is required to be filed pursuant to rule [643](#DLM155632).
+- (a) all Registrars; and
+- (b) all Senior Deputy Registrars in the Auckland office; and
+- (c) no other deputy registrars.
+
+(2) The registrars have the powers of the Court under—
+
+- (a) [sections 5 to 9A](../1969/52-administration-act-1969.md#DLM392690) and [sections 12](../1969/52-administration-act-1969.md#DLM392812), [19](../1969/52-administration-act-1969.md#DLM392828), [21](../1969/52-administration-act-1969.md#DLM392831), [44](../1969/52-administration-act-1969.md#DLM392866), and [61(a)(ii)](../1969/52-administration-act-1969.md#DLM393004) of the Administration Act 1969; and
+- (b) [section 380(4)(c)(iii)](../2006/55-insolvency-act-2006.md#DLM387747) of the Insolvency Act 2006; and
+- (c) [section 154(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Insolvency Act 1967; and
+- (d) [section 76](../2001/100-public-trust-act-2001.md#DLM123797) of the Public Trust Act 2001; and
+- (e) [section 35(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956; and
+- (f) [section 8(1)](../1967/35-trustee-companies-act-1967.md#DLM381456) of the Trustee Companies Act 1967; and
+- (g) [rule 640(6)(b)](#DLM155626); and
+- (h) [rule 642(6)](#DLM155630), if an unopposed application has been made under rule 642(3); and
+- (i) [rule 643(3)](#DLM155632); and
+- (j) [rule 659(2)](#DLM155679); and
+- (k) [rule 660(1)](#DLM155681) to (4); and
+- (l) [rule 664(2)](#DLM155689).
+
+(3) [Rules 272 to 276](#DLM150668) apply to a registrar acting under subclause (2). For this purpose, references in them to “[rule 270](#DLM150657) or [rule 271](#DLM150661)” must be read as references to “rule 644(2)”.
+
+1908 No 89 Schedule 2 r 651 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 644: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+
+</details>
+
+### Rules that apply when will advanced and relied on
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 
 </details>
 
 <a id="DLM155638"></a>
 
-#### 645 Evidence of death
+#### 645 Application of rules 646 to 658
 
-(1) Subject to rule [646](#DLM155640), the Court may accept any evidence which satisfies it of the death of a person in respect of whose will or estate a grant of administration is sought. A certified copy of the entry in the Register of Deaths relating to such person may be accepted as such evidence.
+[Rules 646 to 658](#DLM155640) apply to every case in which a will is advanced and relied on—
 
-(2) The provisions of subclause [(1)](#DLM155638) shall apply to proof of the death of any person who, were he alive, would have been entitled to a grant of administration.
+- (a) for a grant of probate; or
+- (b) for a grant of letters of administration with the will annexed.
 
-1908 No 89 Schedule 2 r 518; *Gazette*, 1909, p 644
+1908 No 89 Schedule 2 r 654 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 645: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155640"></a>
 
-#### 646 Absence of identified dead body
+#### 646 Evidence as to execution
 
-(1) Where no dead body has been identified as that of the person in respect of whose will or estate a grant of administration is sought, the applicant shall apply to the Court for an order that that person be presumed for the purposes of the grant to be dead.
+(1) A person who knows the relevant facts personally may provide the evidence required by [rules 647 to 658](#DLM155643).
 
-(2) In support of an application under subclause [(1)](#DLM155640), the applicant shall file affidavits deposing
+(2) If the evidence relates to the fact, date, manner, or circumstances of the execution of a will, the person providing the evidence must be—
 
-- (a) To the circumstances under which the application is made; and
-- (b) To the facts from which the Court is invited to infer death; and
-- (c) Whether or not the life of the person alleged to be dead was insured and, if it was, the name and address of the insurer.
+- (a) an attesting witness; or
+- (b) a person present when the will was executed.
 
-(3) Where the life of the person alleged to be dead was insured, notice of the application under this rule and copies of the supporting affidavits shall be served on the insurer. For the purposes of rules [234 to 277](#DLM150203), the insurer shall be deemed to be a party to the application.
+(3) If the authenticity of the signature of the will-maker or an attesting witness is in doubt, the Court may accept evidence from any appropriate person to prove that the signature is in the handwriting of the will-maker or the attesting witness.
 
-(4) An application under this rule shall be made either by interlocutory application before an application for a grant of administration is filed, or by incorporation in an *ex parte* application under rule [632](#DLM155603).
+(4) If the application is unopposed, evidence given under this rule must be given by affidavit. [Form 62](#DLM160296) may be used.
 
-(5) An application under this rule shall be deemed to be an application for **leave to swear death** where that expression is used in any statute or regulation.
-
-1908 No 89 Schedule 2 r 531CC; *Gazette*, 1921, p 1123
+1908 No 89 Schedule 2 r 664 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 646: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155643"></a>
 
-#### 647 Grant to attorney
+#### 647 Valid execution
 
-(1) Probate, letters of administration, or letters of administration with the will annexed may be granted to the lawfully constituted attorney of any person entitled thereto who is residing out of New Zealand.
+(1) For wills made on or after 1 November 2007, each of the following is evidence that a will's execution was valid:
 
-(2) The grant shall be for the use and benefit of that person.
+- (a) a clause, in the will, consisting of a statement describing the actions complying with [section 11(3)](../2007/36-wills-act-2007.md#DLM413519) and (4) of the Wills Act 2007:
+- (b) evidence given under [rule 646](#DLM155640) satisfying the Court that the will complies with [section 11(3)](../2007/36-wills-act-2007.md#DLM413519) and (4) of the Wills Act 2007:
+- (c) an order made under [section 14](../2007/36-wills-act-2007.md#DLM413522) of the Wills Act 2007.
 
-(3) The grant may be limited until that person obtains a grant or in such other way as the Court directs.
+(2) For wills made before 1 November 2007, each of the following is evidence that a will's execution was valid:
 
-(4) Notwithstanding subclause [(1)](#DLM155643), where the person so entitled is one of 2 or more executors, the grant shall not be made to that person's attorney without notice to the other executors, unless the Court dispenses with that notice.
+- (a) an attestation clause, in the will, consisting of a recital describing the actions complying with [section 11(3)](../2007/36-wills-act-2007.md#DLM413519) and (4), as modified by [section 40(2)(i)](../2007/36-wills-act-2007.md#DLM413568), of the Wills Act 2007:
+- (b) evidence given under [rule 646](#DLM155640) satisfying the Court that the will complies with [section 11(3)](../2007/36-wills-act-2007.md#DLM413519) and (4), as modified by [section 40(2)(i)](../2007/36-wills-act-2007.md#DLM413568), of the Wills Act 2007.
 
-1908 No 89 Schedule 2 r 531E; *Gazette*, 1909, p 644
+1908 No 89 Schedule 2 r 657 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 647: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155645"></a>
 
-#### 648 Time for issuing probate and letters of administration
+#### 648 Doubt as to will-maker's understanding
 
-Except by direction of the Court,
+(1) This rule applies if—
 
-- (a) No probate or letters of administration with the will annexed shall issue out of the registry until after the lapse of 7 days from the death of the deceased; and
-- (b) No letters of administration shall issue out of the registry until after the lapse of 14 days from the death of the deceased.
+- (a) a person directed by the will-maker signed the will-maker's will in the will-maker's presence; and
+- (b) the will does not state that the will-maker read over the will and thoroughly understood it before the will-maker directed the person to sign it.
 
-1908 No 89 Schedule 2 rr 531A, 531H; *Gazette*, 1909, p 644
+(2) This rule also applies if—
+
+- (a) the will-maker—
+  - (i) was blind; or
+  - (ii) was illiterate; or
+  - (iii) signed the will by mark; and
+- (b) the will does not state that the will was read over to and thoroughly understood by the will-maker before the will-maker signed it.
+
+(3) This rule also applies if the Court is doubtful for any other reason whether or not the will-maker, at the time the will was signed,—
+
+- (a) thoroughly understood the will; or
+- (b) had full knowledge of its contents.
+
+(4) Evidence must be given under [rule 646](#DLM155640) satisfying the Court that the will-maker, at the time the will was signed,—
+
+- (a) thoroughly understood the will; or
+- (b) had full knowledge of its contents.
+
+1908 No 89 Schedule 2 r 658 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 648: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155647"></a>
 
-#### 649 Sale of perishable property
+#### 649 Doubt as to originality of signature
 
-If
+(1) This rule applies if it appears to the Court, when it inspects a will, that a signature on it—
 
-- (a) Any deceased person leaves property of a perishable nature; and
-- (b) The value of the property may be greatly diminished before probate or letters of administration can be granted,
+- (a) may not be an original signature; or
+- (b) may be a reproduction of the original signature.
 
-the Court may, upon application by any person interested, make an order authorising the sale of the property by some person therein named, and may direct the proceeds to be paid to the Registrar on account of the estate of the deceased.
+(2) The Court may require evidence to prove whether or not the signature is an original signature.
 
-1908 No 89 Schedule 2 r 531N; *Gazette*, 1909, p 644
+1908 No 89 Schedule 2 r 662(3) (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 649: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155649"></a>
 
-#### 650 Recall of grant
+#### 650 Doubt as to date
 
-(1) Where a grant of administration has been made in common form, an order for the recall of the grant may be made upon an interlocutory application if
+If there is doubt as to the date on which a will was executed, the Court may require evidence to prove the date.
 
-- (a) That application is uncontested; and
-- (b) One of the following circumstances applies
-  - (i) The grant was made upon the footing that the deceased died intestate and a will has been discovered; or
-  - (ii) A will later in date to that of which probate was granted has been discovered; or
-  - (iii) The person to whom the grant was made applies for or consents to the recall.
-
-(2) In all other cases application to recall a grant of administration shall be made in a proceeding brought for the purpose.
-
-1908 No 89 Schedule 2 r 531T; *Gazette*, 1909, p 644; SR 1969/184 r 5
+1908 No 89 Schedule 2 r 661 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 650: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155651"></a>
 
-#### 651 Powers of certain Registrars to make grant, etc
+#### 651 Changes
 
-(1) Every Registrar, and any Deputy Registrar who is for the time being designated as a Senior Deputy Registrar at the Auckland registry, shall have the jurisdiction and powers of the Court in Chambers conferred by the following enactments, namely:
+(1) This rule applies if—
 
-- (a) Sections [5 to 9](../1969/52-administration-act-1969.md#DLM392690) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629):
-- (b) Section [35(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), and section [154(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md):
-- (c) Section 44(1) of the Public Trust Office Act 1957, and section [8(1)](../1967/35-trustee-companies-act-1967.md#DLM381456) of the [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179):
-- (d) Rule [643](#DLM155632):
-- (e) Rule [646](#DLM155640) in respect of any unopposed application under subclause [(1)](#DLM155640):
-- (f) Rule [649](#DLM155647).
+- (a) a change appears on a will; and
+- (b) the change is of practical importance; and
+- (c) the change was not made,—
+  - (i) for a will made on or after 1 November 2007, by a means described in [section 15](../2007/36-wills-act-2007.md#DLM413524) of the Wills Act 2007; or
+  - (ii) for a will made before 1 November 2007, by a means described in [section 15](../2007/36-wills-act-2007.md#DLM413524), as modified by [section 40(2)(1)](../2007/36-wills-act-2007.md#DLM413568), of the Wills Act 2007.
 
-(2) The provisions of rules [272 to 275](#DLM150668) shall apply to the exercise of the jurisdiction conferred by this rule.
+(2) The Court may require evidence to prove whether or not the change was present when the will was executed.
 
-(3) Any party to a proceeding or intended proceeding who is affected by any decision of a Registrar in the exercise of his jurisdiction under this rule may apply to the Court by interlocutory application to review that decision, and the Court may make such order thereon as may be just.
+(3) The Court may give directions as to the form in which the will is to be proved.
 
-1908 No 89 Schedule 2 r 426H(1)(a)-(c), (2), (3), (4); SR 1977/330 r 3(1)
+(4) Words that have been changed form part of a will as proved if the change does not obliterate the words in such a way as to prevent their effect being apparent.
+
+(5) Subclause (4) applies even though there is no satisfactory evidence that the words were changed before the will was executed.
+
+1908 No 89 Schedule 2 r 659 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 651: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Subclause (1) was amended, as from 1 January 1989, by rule 20 High Court Amendment Rules (No 2) 1988 (SR 1988/269) by inserting the word “Napier,”.
 - Subclause (1) was amended, as from 1 June 1990, by rule 12 High Court Amendment Rules 1990 (SR 1990/66) by substituting the words “Every Registrar, and the Deputy Registrar who is for the time being designated as the Senior Deputy Registrar at the registry of Auckland,” for the words “The Registrars (not being Deputy Registrars) for the time being exercising their office at the registries of Auckland, Hamilton, Rotorua, Napier, Palmerston North, Wellington, Christchurch, and Dunedin”.
@@ -19685,110 +19942,104 @@ the Court may, upon application by any person interested, make an order authoris
 
 <a id="DLM155656"></a>
 
-#### 652 Inventory or account filed by executor or administrator
+#### 652 Revocations or revivals by other document
 
-(1) Every executor or administrator shall, within such period after the service on him of an order in that behalf as the Court may on application direct, or (where no such order has been made) may at any time if he so desires, file in the registry in which probate or letters of administration have been granted a true and perfect inventory of the estate of the deceased.
+(1) This rule applies if—
 
-(2) Every executor or administrator shall, within such period after the service on him of an order in that behalf as the Court on application may direct, or (where no such order has been made) may at any time if he so desires, file in the registry in which probate or letters of administration have been granted, a true and perfect account of the estate of the deceased which account shall
+- (a) it appears to the Court, when it inspects a will, that some other document has been attached to it; or
+- (b) a will contains a reference to another document in terms suggesting that it ought to be incorporated in the will.
 
-- (a) Set forth the dates and particulars of all receipts and disbursements; and
-- (b) Show which of the receipts and disbursements were, in his opinion, on account of capital and on account of income respectively.
+(2) The Court may require the other document to be produced or its non-production to be explained.
 
-(3) Every inventory and account filed pursuant to this rule shall be verified by affidavit.
+(3) The Court may require evidence as to—
 
-(4) Every account filed pursuant to an order of the Court shall be brought down to the date of service of the order or such other date as may be specified in the order.
+- (a) the attaching or incorporation of the document; and
+- (b) when it came into existence.
 
-(5) Every account filed otherwise than pursuant to an order of the Court shall show the date to which it is brought down.
-
-(6) Notice of every application for an order under this rule shall be given to the executor or administrator affected.
-
-(7) An application for an order under this rule may be made by any person interested in the estate of the deceased.
-
-(8) No application for an order under this rule shall be made more than 3 years after the grant by which the executor or administrator was appointed.
-
-1908 No 89 Schedule 2 r 531O; SR 1940/182 r 3; SR 1954/155 r 2(1)
+1908 No 89 Schedule 2 r 660 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 652: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155658"></a>
 
-#### 653 Administration of overseas assets
+#### 653 Revocation
 
-(1) For the purposes of administration of overseas assets, the Court may, at the request of the administrator,
+(1) This rule applies if it appears to the Court that,—
 
-- (a) Seal an exemplification of administration in form [61](#DLM160293); or
-- (b) Seal a duplicate of the grant; or
-- (c) Seal and certify a copy (including a photocopy) of the original grant.
+- (a) for a will made on or after 1 November 2007, one of the means of revocation described in [section 16](../2007/36-wills-act-2007.md#DLM413525) of the Wills Act 2007 may have been used; or
+- (b) for a will made before 1 November 2007, one of the means of revocation described in [section 16](../2007/36-wills-act-2007.md#DLM413525), as modified by [section 40(2)(m)](../2007/36-wills-act-2007.md#DLM413568) and (n), of the Wills Act 2007 may have been used.
 
-(2) The procedure laid down in section [43](../1968/35-estate-and-gift-duties-act-1968.md#DLM386706) of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) (as in force before its repeal by the [Estate Duty Repeal Act 1999](../1999/64-estate-duty-repeal-act-1999.md#DLM30070)) shall be followed in respect of any such exemplification, duplicate, or copy grant as if it were an administration.
+(2) The applicant must satisfy the Court that the will has not been revoked.
 
-(3) An administrator requesting a sealed duplicate of the grant or a sealed and certified copy of the original grant, in terms of subclause [(1)](#DLM155658), shall verify by affidavit the purpose for which it is required.
+1908 No 89 Schedule 2 r 663 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 653: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Subclause (2) was amended, as from 24 May 1999, by section [15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) Estate Duty Abolition Act 1999 (1999 No 64) by inserting the words “(as in force before its repeal by the Estate Duty Repeal Act 1999)”.
 
 </details>
 
-### Applications where will propounded
-
 <a id="DLM155662"></a>
 
-#### 654 Application of rules 655 to 664
+#### 654 Duplicate wills
 
-(1) The provisions of rules [655 to 664](#DLM148158) apply to every case in which a will is propounded either for probate or for letters of administration with the will annexed.
+(1) This rule applies if more than 1 copy of a will has been executed.
 
-(2) References in subclause [(1)](#DLM155662) of this rule and in rules [655 to 664](#DLM155664) to wills apply also (with all necessary modifications) to codicils.
+(2) All executed copies must be produced to the Court, or accounted for to its satisfaction, to exclude an inference of revocation.
 
-1908 No 89 Schedule 2 r 531; *Gazette*, 1909, p 646
+(3) If the Court doubts whether subclause (2) has been complied with, it may require evidence to prove that it was.
+
+1908 No 89 Schedule 2 r 662(1), (2) (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 654: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+
+</details>
+
+### Grant with will annexed
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 
 </details>
 
 <a id="DLM155664"></a>
 
-#### 655 Conditions of, and order of priority for, grant of administration with will annexed
+#### 655 Circumstances in which grant may be made
 
-(1) Where there is a will, but
+(1) This rule applies if a will exists but does not appoint an executor.
 
-- (a) No executor has been appointed by the will; or
-- (b) The executor appointed by the will
-  - (i) Has died in the lifetime of the testator; or
-  - (ii) Has survived the testator but has died without proving the will; or
-  - (iii) Has renounced probate of the will; or
-  - (iv) Is incompetent by reason of the executor's mental disorder, or other disability; or
-- (c) The appointment of the executor as executor is null and void by virtue of section [2](../1977/55-wills-amendment-act-1977.md#DLM443678) of the [Wills Amendment Act 1977](../1977/55-wills-amendment-act-1977.md#DLM443672),
+(2) This rule also applies if a will exists but appoints an executor who—
 
-letters of administration with the will annexed may be granted to the person entitled thereto in accordance with the order of priority set out in subclause [(2)](#DLM155664).
+- (a) has died during the will-maker's life; or
+- (b) has survived the will-maker but has died without obtaining a grant; or
+- (c) has renounced probate of the will; or
+- (d) is a former spouse or former civil union partner of the will-maker whose appointment is void under [section 19](../2007/36-wills-act-2007.md#DLM413529) of the Wills Act 2007, for a will made on or after 1 November 2007; or
+- (e) is a former spouse of the will-maker whose appointment is void under [section 19](../2007/36-wills-act-2007.md#DLM413529), as modified by [section 40(2)(q)](../2007/36-wills-act-2007.md#DLM413568), of the Wills Act 2007, for a will made before 1 November 2007; or
+- (f) is incapable of acting as an executor but does not have an attorney for the purposes of [section 9A](../1969/52-administration-act-1969.md#DLM392697) of the Administration Act 1969.
 
-(2) The order of priority referred to in subclause [(1)](#DLM155664) is as follows:
+(3) This rule also applies if—
 
-- (a) First, any residuary beneficiary holding in trust for any other person:
-- (b) Second, any residuary beneficiary for life:
-- (c) Third, the ultimate residuary beneficiary, or, where the residue is not wholly disposed of by the will, any person entitled to a share in the residue not so disposed of (including the Attorney-General when claiming such residue as *bona vacantia* on behalf of the Crown) or the personal representative of any such person:
+- (a) [section 19](../1969/52-administration-act-1969.md#DLM392828) of the Administration Act 1969 applies to an executor; and
+- (b) no one entitled to apply for an order nisi under the section has done so within 4 months after the willmaker's death.
 
-  Provided that where the residue is not in terms wholly disposed of, the Court may, if satisfied that the testator has nevertheless disposed of the whole or substantially the whole of the estate as ascertained at the time of the application for the grant, make the grant to any beneficiary entitled to, or to a share in, the estate so disposed of, without regard to the persons entitled to share in any residue not disposed of by the will:
+(4) The Court may grant letters of administration with the will annexed to the person entitled to them according to the priority in [rule 656](#DLM155667).
 
-- (d) Fourth, any specific beneficiary or any creditor, or the personal representative of any such person, or, where the estate is not wholly disposed of by the will, any person who, notwithstanding that the amount of the estate is such that he has no immediate beneficial interest therein, may have a beneficial interest in the event of an accretion thereto:
-- (e) Fifth, any beneficiary, whether residuary or specific, entitled on the happening of any contingency:
-- (f) Sixth, any person having no interest under the will who would be entitled to a grant if the deceased had died wholly intestate.
-
-(3) Where, in any case to which section [19(1)](../1969/52-administration-act-1969.md#DLM392828) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) applies, no application for an order *nisi* in terms of that section is made by an executor or by the Public Trustee or by the Maori Trustee within 4 months from the death of the testator, letters of administration with the will annexed may be granted to the person entitled thereto in accordance with the order of priority set out in subclause [(2)](#DLM155664).
-
-(4) Persons who are entitled to the grant and who are members of the class specified in paragraph [(c)](#DLM155664) or paragraph [(d)](#DLM155664) or paragraph [(e)](#DLM155664) of subclause (2) shall be entitled to the grant in order of priority in their class according to the value of their respective interests or the amounts of their respective debts.
-
-1908 No 89 Schedule 2 r 531J; *Gazette*, 1909, p 644
+1908 No 89 Schedule 2 r 655(1), (3) (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 655: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Subclause (1)(b)(iv) was amended, as from 1 June 1990, by rule 13 High Court Amendment Rules 1990 (SR 1990/66) by omitting the word “minority,”.
 
@@ -19796,24 +20047,42 @@ letters of administration with the will annexed may be granted to the person ent
 
 <a id="DLM155667"></a>
 
-#### 656 Justification of entitlement to grant of letters of administration with will annexed
+#### 656 Priority of potential administrators for purposes of rule 655(4)
 
-(1) Where application is made for a grant of letters of administration with the will annexed and persons other than the applicant would (if living and competent and not disqualified) have under rule [655(2)](#DLM155664) a priority that is higher than, or equal to, that of the applicant, the applicant
+(1) The first in priority is a residuary beneficiary holding in trust for any other person.
 
-- (a) Shall adduce proof to the satisfaction of the Court
-  - (i) That such persons are dead or incompetent or disqualified; or
-  - (ii) That notice of the intended application has been given to them; or
-- (b) Shall file their consents in writing, duly verified by affidavit.
+(2) The second in priority is a residuary beneficiary for life.
 
-(2) Notwithstanding subclause [(1)](#DLM155667), the Court may, in its discretion, on such conditions (if any) as it thinks fit, dispense with the giving of notice to, or the obtaining of the consent of, any person who, at the time of the application,
+(3) The third in priority is,—
 
-- (a) Is beyond the jurisdiction of the Court; or
-- (b) Cannot be found.
+- (a) if the will disposes of the whole residue, the ultimate residuary beneficiary; or
+- (b) if the will does not dispose of the whole residue but the Court is satisfied that it disposes of the whole or substantially the whole of the estate as ascertained by the time the application for the grant is made,—
+  - (i) a beneficiary entitled to the estate; or
+  - (ii) a beneficiary entitled to a share in the estate; or
+- (c) if the will does not dispose of the whole residue and the Court is not satisfied that it disposes of the whole or substantially the whole of the estate as ascertained by the time the application for the grant is made,—
+  - (i) a person entitled to a share in the residue not disposed of or the person's personal representative; or
+  - (ii) the Attorney-General, if entitled to claim the residue as bona vacantia on behalf of the Crown.
 
-1908 No 89 Schedule 2 rr 531D, 531I; *Gazette*, 1909, p 644; *Gazette*, 1912, p 2657
+(4) The fourth in priority is—
+
+- (a) a specific beneficiary or the beneficiary's personal representative; or
+- (b) a creditor or the creditor's personal representative; or
+- (c) if the will does not dispose of the whole estate, a person who has no immediate beneficial interest in the estate because of its small amount but may have a beneficial interest if the estate increases.
+
+(5) The fifth in priority is a specific or residuary beneficiary who is entitled on the happening of a contingency.
+
+(6) The sixth in priority is a person who—
+
+- (a) has no interest under the will; and
+- (b) would be entitled to a grant if the deceased had died wholly intestate.
+
+(7) Persons who are third, fourth, or fifth in priority, and are entitled to the grant, are entitled to the grant in order of priority in their class according to the value of their interests or the amounts of their debts.
+
+1908 No 89 Schedule 2 r 655(2), (4) (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 656: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Subclause (1) was amended, as from 1 February 2002, by rule [11(a)](../../../secondary-legislation/pco-drafted/2001/382-high-court-amendment-rules-no-2-2001.md#DLM98512) High Court Amendment Rules (No 2) 2001 (SR 2001/382), by inserting the words “and not disqualified” after the word “competent”.
 - Subclause (1) was amended, as from 1 February 2002, by rule [11(b)](../../../secondary-legislation/pco-drafted/2001/382-high-court-amendment-rules-no-2-2001.md#DLM98512) High Court Amendment Rules (No 2) 2001 (SR 2001/382) by inserting the words “or disqualified” after the word “incompetent”.
@@ -19824,155 +20093,243 @@ letters of administration with the will annexed may be granted to the person ent
 
 #### 656A Grant of letters of administration with will annexed during minority of executor
 
-Where a person who is the sole executor of a will is at the date of the testator's death a minor who is not entitled to a grant of probate under section [9(3)](../1969/52-administration-act-1969.md#DLM392695) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629), administration with the will annexed may be granted to such person as the Court thinks fit, until the minor becomes entitled to and obtains a grant of probate.
-
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Rule 656A: revoked, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Rule 656A was inserted, as from 1 June 1990, by rule 14 High Court Amendment Rules 1990 (SR 1990/66).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM155674"></a>
 
-#### 657 Due execution
+#### 657 Proving entitlement to grant
 
-(1) Where
+(1) This rule applies if—
 
-- (a) A will contains no attestation clause, or no sufficient attestation clause; or
-- (b) It appears to the Court that there is some doubt as to the due execution of the will,
+- (a) an applicant applies for a grant of letters of administration with the will annexed; and
+- (b) [rule 656](#DLM155667) would give persons other than the applicant a priority that is higher than, or equal to, that of the applicant.
 
-evidence satisfying the Court that it was duly executed shall be given in accordance with rule [664](#DLM155689).
+(2) The applicant must—
 
-(2) The Court may accept as a sufficient attestation clause a recital in the will that the will was signed by the testator in the presence of the attesting witnesses and attested by them in the testator's presence.
+- (a) satisfy the Court that all the persons are dead, incompetent, or disqualified; or
+- (b) satisfy the Court that the applicant has given all the persons notice of the intended application; or
+- (c) attach the written consents of all the persons to an affidavit in [form 52](#DLM159994).
 
-1908 No 89 Schedule 2 r 519; *Gazette*, 1909, p 644
+(3) The Court may excuse the applicant from giving notice to, or obtaining the consent of, a person who, at the time of the application,—
+
+- (a) is beyond the jurisdiction of the Court; or
+- (b) cannot be found.
+
+(4) The Court may impose conditions under subclause (3).
+
+1908 No 89 Schedule 2 r 656 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 657: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155676"></a>
 
-#### 658 Testator blind, illiterate, etc
+#### 658 Grant while executor is minor
 
-If
+(1) This rule applies if a person is, when the Court grants letters of administration with the will annexed—
 
-- (a) The will has been signed by the testator by mark or by some other person by direction of the testator and it is not certified in the attestation clause that the will was read over and understood by the testator before the testator signed it; or
-- (b) It appears that the testator was blind or illiterate and it is not certified in the attestation clause that the will was read over to and understood by the testator before he signed it; or
-- (c) For any other reason the Court is doubtful whether or not the testator had knowledge of the contents of the will at the time of its execution or had, at that time, full possession of his mental faculties,
+- (a) the sole executor of the will; and
+- (b) a minor; and
+- (c) not entitled to a grant under [section 9(3)](../1969/52-administration-act-1969.md#DLM392695) of the Administration Act 1969.
 
-evidence satisfying the Court that the testator had that knowledge or full possession of his mental faculties shall be given in accordance with rule [664](#DLM155689).
+(2) The Court may grant letters of administration with the will annexed to any appropriate person.
+
+(3) The person is entitled to the grant until the minor becomes entitled to and obtains a grant.
+
+1908 No 89 Schedule 2 r 656A (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 658: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Rule 658 was substituted, as from 1 January 1986, by rule [21](../../../secondary-legislation/pco-drafted/1985/328-high-court-amendment-rules-1985.md#DLM103945) High Court Amendment Rules 1985 (SR 1985/328).
 
 </details>
 
-<a id="DLM155679"></a>
-
-#### 659 Alterations to will
-
-(1) Where there appears in a will any obliteration, interlineation, or other alteration which is not authenticated
-
-- (a) In the manner prescribed by section [21](../../imperial/1837/26-wills-act-1837-uk.md#DLM11805) of the [Wills Act 1837](../../imperial/1837/26-wills-act-1837-uk.md#DLM11561); or
-- (b) By the re-execution of the will; or
-- (c) By the execution of a codicil,
-
-the Court may require evidence to show whether the alteration was present at the time when the will was executed and may give directions as to the form in which the will is to be proved, unless it considers that the alteration is of no practical importance.
-
-(2) If no satisfactory evidence can be adduced that the alterations were made before the will was executed and if the words that have been altered be not entirely effaced but can upon examination of the will be ascertained, they shall form part of the will as proved.
-
-1908 No 89 Schedule 2 rr 524-527; *Gazette*, 1909, p 644; SR 1954/155 r 2(1)
+### Grants
 
 <details><summary>Amendment history</summary>
 
+- Heading: inserted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
+
+</details>
+
+<a id="DLM155679"></a>
+
+#### 659 Time for making grant
+
+(1) The following time limits apply to the making of a grant:
+
+- (a) for probate or letters of administration with the will annexed, no earlier than 7 days from the date of the will-maker's death; and
+- (b) for other letters of administration, no earlier than 14 days from the date of the deceased's death.
+
+(2) If the applicant for the grant applies for the shortening of a time limit, the Court may shorten it.
+
+1908 No 89 Schedule 2 r 648 (pre-1 November 2007)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 659: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155681"></a>
 
-#### 660 Indication of or reference to another document
+#### 660 Grants to attorneys
 
-Where
+(1) The Court may make a grant to the lawfully constituted attorney of a person who—
 
-- (a) On inspection of a will it appears to the Court that some other document has been attached thereto; or
-- (b) A will contains a reference to another document in such terms as to suggest that it ought to be incorporated in the will,
+- (a) is entitled to the grant; and
+- (b) does not reside in New Zealand.
 
-the Court may require the other document to be produced, or its non-production to be accounted for, and may require such evidence as to the attaching or incorporation of the document and the time when it came into existence as the Court may think fit.
+(2) The Court may make a grant to the holder of an enduring power of attorney for a donor to whom [section 9A](../1969/52-administration-act-1969.md#DLM392697) of the Administration Act 1969 applies.
 
-1908 No 89 Schedule 2 rr 529-530; *Gazette*, 1909, p 644
+(3) If the person or the donor is 1 of 2 or more executors, the Court may make the grant to the attorney or the holder only after—
+
+- (a) the attorney or the holder has given notice to the other executors; or
+- (b) the Court has dispensed with notice.
+
+(4) The Court may limit the grant in any way.
+
+(5) A grant under [section 9A](../1969/52-administration-act-1969.md#DLM392697) of the Administration Act 1969 must convey the effect of [sections 9A(6)](#DLM145586) and 9B(2) of the Act.
+
+(6) The grant is for the use and benefit of the person or donor.
+
+1908 No 89 Schedule 2 r 647 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 660: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155683"></a>
 
-#### 661 Doubt as to date
+#### 661 Common or solemn form
 
-Where there is doubt as to the date on which a will was executed, the Court may require such evidence as it thinks necessary to establish the date.
+(1) A grant on an application under [rule 634](#DLM155610) must be in common form in whichever is appropriate of [forms 57](#DLM160277), [58](#DLM160281), and [59](#DLM160285).
+
+(2) A grant on an application under [rule 636](#DLM155618) must be in solemn form.
+
+1908 No 89 Schedule 2 rr 637, 638 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 661: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
+
+</details>
+
+### After grant made
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 
 </details>
 
 <a id="DLM155685"></a>
 
-#### 662 Duplicate wills
+#### 662 Inventory and account filed by administrator
 
-(1) Where more than one copy of a will has been executed, all executed copies shall be produced to the Court or accounted for to its satisfaction so as to exclude an inference of revocation.
+(1) A person interested in a deceased's estate may apply for an order that the estate's administrator file the following documents:
 
-(2) If it appears doubtful to the Court whether subclause [(1)](#DLM155685) has been complied with, it may require such evidence as it thinks necessary to dispel the doubt.
+- (a) an accurate inventory of the estate; and
+- (b) an account of the estate that—
+  - (i) is accurate; and
+  - (ii) states the dates and details of all receipts and disbursements; and
+  - (iii) states which of the receipts and disbursements were on capital account and which on revenue account.
 
-(3) If on inspection of a will it appears to the Court that any signature thereon
+(2) The applicant must—
 
-- (a) May not be an original signature; or
-- (b) May be a reproduction of the original signature,
+- (a) make the application within 3 years after the date of the grant appointing the administrator; and
+- (b) serve the administrator with notice of the application.
 
-it may require such evidence as it thinks necessary to establish whether the signature is an original signature
+(3) If the Court makes an order,—
+
+- (a) the administrator must file the documents within the period after the service of the order that the Court specifies; and
+- (b) the account must be current to—
+  - (i) the date of service of the order; or
+  - (ii) another date specified in the order.
+
+(4) If no one makes an application, or if the Court does not make an order,—
+
+- (a) the administrator may file the documents if he or she wishes to do so and at any time he or she wishes; and
+- (b) the account must state the date to which it is current.
+
+(5) The administrator must file an affidavit verifying the documents.
+
+(6) The administrator must file the documents in the office of the Court in which the grant was made.
+
+1908 No 89 Schedule 2 r 652 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 662: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155687"></a>
 
-#### 663 Attempted revocation
+#### 663 Administration of overseas assets
 
-Any appearance of attempted revocation of a will by burning, tearing, or otherwise, and every other circumstance leading to a presumption of revocation by the testator, shall be accounted for to the satisfaction of the Court.
+(1) An administrator administering overseas assets may request the Court to seal an exemplification of administration in [form 61](#DLM160293)
+
+(2) Alternatively, an administrator administering overseas assets may request the Court to—
+
+- (a) seal a duplicate of the grant; or
+- (b) seal and certify a copy or photocopy of the grant.
+
+(3) The administrator must file an affidavit as to the purpose for which the duplicate, copy, or photocopy is required.
+
+1908 No 89 Schedule 2 r 653 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 663: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM155689"></a>
 
-#### 664 Evidence as to due execution, etc
+#### 664 Recall of grant
 
-(1) Evidence required pursuant to any provision of rules [657 to 663](#DLM155674) may be furnished by any person having personal knowledge of the relevant facts; but, where such evidence relates to the fact, date, manner, or circumstances of execution of a will, the deponent shall be an attesting witness or other person present when the will was executed, if such be available and able to depose thereto.
+(1) If a grant is made in common form, a person may make an interlocutory application for an order for the recall of the grant.
 
-(2) Notwithstanding subclause [(1)](#DLM155689), where the authenticity of the signature of the testator or an attesting witness is in doubt, the Court may accept evidence from any person it may think fit to show that the signature is in the handwriting of the testator or the attesting witness, as the case may be.
+(2) The Court may make an order recalling the grant only if—
 
-(3) In the case of an uncontested application for probate, any evidence given pursuant to subclause [(1)](#DLM155689) or subclause [(2)](#DLM155689) shall be given by affidavit. Form [62](#DLM160296) may be used.
+- (a) the application is unopposed; and
+- (b) one of the following circumstances exists:
+  - (i) the grant was made on the basis that the deceased died intestate and a will has been found; or
+  - (ii) a will has been found with a date later than that of the will of which probate was granted; or
+  - (iii) the person to whom the grant was made applies for the recall; or
+  - (iv) the person to whom the grant was made consents to the recall.
 
-1908 No 89 Schedule 2 r 523; *Gazette*, 1909, p 644
+(3) If subclause (2) is not satisfied, a person wishing to apply for an order for the recall of the grant must bring proceedings.
+
+(4) [Rule 639](#DLM155624) applies to an application under subclause (1) and the proceedings referred to in subclause (3).
+
+1908 No 89 Schedule 2 r 650 (pre-1 November 2007)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 664: substituted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974068) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
@@ -21295,6 +21652,63 @@ A notice under section 268(1) of the Companies Act 1955 or section [294(1)](../1
 <details><summary>Amendment history</summary>
 
 - Rule 700ZK was inserted, as from 1 August 2000, by rule [18](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5153) High Court Amendment Rules 2000 (SR 2000/109). *See* rule [23](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5300) of those Rules which states that this amendment applies only in relation to notices served under section 268(1) Companies Act 1955 or section [294(1)](../1993/105-companies-act-1993.md#DLM322302) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as the case may be) after 1 August 2000.
+
+</details>
+
+<a id="DLM1111207"></a>
+
+## Part 9B Voluntary administration
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 9B: inserted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974342) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
+
+</details>
+
+<a id="DLM1111208"></a>
+
+#### 700ZL Appointment of administrator under section 239L of Companies Act 1993
+
+An application by a creditor, the liquidator (if the company is in liquidation), or the Registrar of Companies for the appointment by the Court of an administrator under [section 239L](../1993/105-companies-act-1993.md#DLM321505) of the Companies Act 1993 (inserted by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006) must be made by originating application under [Part 4A](#DLM153935) of these rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 700ZL: inserted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974342) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
+
+</details>
+
+<a id="DLM1111209"></a>
+
+#### 700ZM Applications in course of administration
+
+(1) An application to the Court by the administrator or other person entitled to apply to the Court under [Part 15A](../1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993 must be made by originating application under [Part 4A](#DLM153935) of these rules.
+
+(2) If an application in relation to a company has been made to the Court under subclause (1), any further application in relation to the voluntary administration of that company may be made by interlocutory application under [Part 3](#DLM149999) of these rules.
+
+(3) Subclause (1) is subject to subclause (2).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 700ZM: inserted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974342) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
+
+</details>
+
+<a id="DLM1111210"></a>
+
+#### 700ZN Proper office of Court
+
+(1) The proper office of the Court for the purpose of filing an originating application under [rule 700ZL](#DLM1111208) is—
+
+- (a) the office of the Court in the town where, or the office of the Court in the town nearest to where, the company's registered office is situated; or
+- (b) if the company does not have a registered office, the office of the Court in the town where, or the office of the Court in the town nearest to where, the principal or last known place of business is or was situated.
+
+(2) If it appears to the Court on application to it that the originating application has been filed in the wrong office of the Court, or that any other office of the Court would be more convenient to all parties affected, it may direct that the originating application and any documents filed in relation to that application be filed in, or transferred to, the proper office or the other office of the Court.
+
+(3) This rule overrides [rule 107](#DLM148905).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 700ZN: inserted, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974342) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 
 </details>
 
@@ -27997,18 +28411,25 @@ Rule [620](#DLM155160)
 
 <a id="DLM159985"></a>
 
-### 51 Affidavit to Lead Grant of Probate
+### 51 Affidavit for obtaining grant of probate
 
-r [634(1)(d)](#DLM155610)
+[r 634(5)-(7)](#DLM155610)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.51_gph.1806_v2.jpg)
+![Form 51 Affidavit for obtaining grant of probate](89-judicature-act-1908/judicaturesch2sch1form51a.jpg) (Endorsement) In the High Court of New Zealand \[Name of registry\] Registry No: \[number of proceeding\] In the estate of \[full name, place, occupation\] (deceased). I/We\*, \[full name, place of residence, occupation, of deponent or each deponent\], swear/severally swear\*/I/We\*, \[full name of deponent or each deponent\], of \[place of residence of deponent or each deponent\], solemnly and sincerely affirm/severally solemnly and sincerely affirm\*— \*Select one. 1 The deceased (whom I/we\* knew) died at \[place, country\] on or about \[date\]. \*Select one. 2 For this paragraph, select the first of the following statements that applies. Statement A I was/We were\* present when the deceased died. \*Select one. Statement B I/We\* attended the deceased’s funeral. \*Select one. Statement C I/We\* saw the deceased’s dead body. \*Select one. Statement D The deceased is the person named \[full name\] in the death certificate that is attached and marked “A”. If the applicant or applicants for the grant did not know the deceased and does or do not know about the deceased’s death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased or knows or know about the deceased’s death personally. 3 When the deceased died, he or she resided at \[place, country\]. 4 The nearest registry of this Court to the place stated in paragraph 3, by the most practicable route, is \[name of registry\]. If the deceased did not reside in New Zealand when he or she died, rule 640(3) to (7) apply. 5 The deceased left a last will dated \[date\]. I/We\* believe the document dated \[date\] and marked “\[specify\]” now produced and shown to me/us\* is the deceased’s last will. \*Select one. 6 Include this paragraph only if there is a separate document associated with the will. There is a separate document associated with the will. I/We\* believe the document dated \[date\] and marked “\[specify\]” now produced and shown to me/us\* is the separate document. \*Select one. 7 For this paragraph, select the statement that applies. Statement A I am the executor/We are the executors\* named in the will. \*Select one. Statement B I am one/We are some\* of the executors named in the will. \*Select one. Statement C I am the/an\* executor/We are the/some of the\* executors of the will according to its tenor. \*Select one. 8 Include this paragraph only if it applies. Select the statement that applies. Statement A The deceased’s will was made on or after 1 November 2007. I am the deceased’s surviving spouse/surviving civil union partner\*. When the deceased died, no order, decree, or enactment was in force between the deceased and myself providing for our separation or the dissolution of our marriage/civil union\*. \*Select one. Statement B The deceased’s will was made before 1 November 2007. I am the deceased’s surviving spouse. When the deceased died, no order, decree, or enactment was in force between the deceased and myself providing for the dissolution of our marriage. Statement C The deceased’s will was made on or after 1 November 2007. I am the deceased’s former spouse/former civil union partner\*. When the deceased died, a \[state the details of the order, decree, or enactment in force between the parties providing for their separation or the dissolution of their marriage or civil union\] was in force. However, my appointment as executor is not void under section 19 of the Wills Act 2007 because \[state why\]. \*Select one. Statement D The deceased’s will was made before 1 November 2007. I am the deceased’s former spouse. When the deceased died, a \[state the details of the order, decree, or enactment in force between the parties providing for the dissolution of their marriage\] was in force. However, my appointment as executor is not void under section 19, as modified by section 40(2)(q), of the Wills Act 2007 because \[state why\]. 9 Include this paragraph only if it applies. Select the statement that applies. Statement A \[Full name\], the other executor named in the will, died at \[place, country\] on or about \[date\]. Statement B \[Full name\], the other executor named in the will, renounced probate of the will by the renunciation document dated \[date\] that is attached and marked “\[specify\]”. Statement C The deceased’s will was made on or after 1 November 2007. \[Full name\], the other executor named in the will, is the deceased’s former spouse/former civil union partner\*. Section 19 of the Wills Act 2007 makes the appointment void. The relevant document in force when the deceased died was \[state the details of the order, decree, or enactment in force between the parties providing for their separation or the dissolution of their marriage or civil union\]. A certified/sealed\* copy of the document is attached and marked “\[specify\]”. \*Select one. Statement D The deceased’s will was made before 1 November 2007. \[Full name\], the other executor named in the will, is the deceased’s former spouse. Section 19, as modified by section 40(2)(q), of the Wills Act 2007 makes the appointment void. The relevant document in force when the deceased died was \[state the details of the order, decree, or enactment in force between the parties providing for the dissolution of their marriage\]. A certified/sealed\* copy of the document is attached and marked “\[specify\]”. \*Select one. Statement E \[Full name\], the other executor named in the will, does not join in the application because he/she\* is incapable of acting as an executor because \[state why\]. \*Select one. Statement F \[Full name\], the other executor named in the will, does not join in the application because he/she\* is overseas at present. His/her\* current address is \[address\]. I/We\* gave notice to him/her\* of his/her\* appointment as executor under the will and of my/our\* intention to make the application. A copy of the notice/An acknowledgment of the notice\* is attached and marked “\[specify\]”. \*Select one. Statement G \[Full name\], the other executor named in the will, does not join in the application because he/she\* is 19 years old and is not, and never has been, married and is not, and never has been, in a civil union/is 18 years old and is not, and never has been, married and is not, and never has been, in a civil union/is not yet 18 years old\*. He/she\* was born on \[date\]. \*Select one. Statement H \[If the applicant or applicants is or are the executor or executors according to the tenor of the will, state the facts proving this.\] 10 If you selected statement A for paragraph 9, for this paragraph select the first of the following statements that applies. Statement A I was/We were\* present when the other executor died. \*Select one. Statement B I/We\* attended the other executor’s funeral. \*Select one. Statement C I/We\* saw the other executor’s dead body. \*Select one. Statement D The other executor is the person named \[full name\] in the death certificate that is attached and marked “\[specify\]”. 11 I/We\* will faithfully execute the will of which probate is granted in accordance with the law. If the Court requires me/us\* to, I/we\* will file in the Court and verify by affidavit— (a) an accurate inventory of the deceased’s estate; and (b) an account of the deceased’s estate that— (i) is accurate; and (ii) states the dates and details of all receipts and disbursements; and (iii) states which of the receipts and disbursements were on capital account and which on revenue account. \*Select one. Sworn\* at: \[place, date\] Before me: \[name, signature\] Affirmed\* at this day of 20 before me: \*Select one. (A solicitor of the High Court of New Zealand/Registrar/Deputy Registrar\*/High/District\* Court/Justice of the Peace\*) \*Select one.
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.51_gph.1807_v2.jpg)
+![Form 51 Affidavit for obtaining grant of probate](89-judicature-act-1908/judicaturesch2sch1form51b.jpg)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.51_gph.1808_v2.jpg)
+![Form 51 Affidavit for obtaining grant of probate](89-judicature-act-1908/judicaturesch2sch1form51c.jpg)
+
+![Form 51 Affidavit for obtaining grant of probate](89-judicature-act-1908/judicaturesch2sch1form51d.jpg)
+
+![Form 51 Affidavit for obtaining grant of probate](89-judicature-act-1908/judicaturesch2sch1form51e.jpg)
+
+![Form 51 Affidavit for obtaining grant of probate](89-judicature-act-1908/judicaturesch2sch1form51f.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 51: substituted, on 1 November 2007, by [rule 8](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974124) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Paragraphs 1 and 8 were substituted, as from 1 January 1986, by rule [24](../../../secondary-legislation/pco-drafted/1985/328-high-court-amendment-rules-1985.md#DLM103949) High Court Amendment Rules 1985 (SR 1985/328).
 - Paragraph 9 was amended, as from 1 January 1986, by rule [24(3)](../../../secondary-legislation/pco-drafted/1985/328-high-court-amendment-rules-1985.md#DLM103949) High Court Amendment Rules 1985 (SR 1985/328) by substituting the words “a former spouse” for the words “the widow (or the widower or a former spouse)”.
@@ -28019,20 +28440,25 @@ r [634(1)(d)](#DLM155610)
 
 <a id="DLM159994"></a>
 
-### 52 Affidavit to Lead Grant of Administration With Will Annexed
+### 52 Affidavit for obtaining grant of letters of administration with will annexed
 
-r [634(1)(d)](#DLM155610)
+[r 634(5)-(7)](#DLM155610)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.52_gph.1810_v5.jpg)
+![Form 52 Affidavit for obtaining grant of letters of administration with will annexed](89-judicature-act-1908/judicaturesch2sch1form52a.jpg) (Endorsement) In the High Court of New Zealand \[Name of registry\] Registry No: \[number of proceeding\] In the estate of \[full name, place, occupation\] (deceased). I/We\*, \[full name, place of residence, occupation, of deponent or each deponent\], swear/severally swear\*/I/We\*, \[full name of deponent or each deponent\], of \[place of residence of deponent or each deponent\], solemnly and sincerely affirm/severally solemnly and sincerely affirm\*— \*Select one. 1 The deceased (whom I/we\* knew) died at \[place, country\] on or about \[date\]. \*Select one. 2 For this paragraph, select the first of the following statements that applies. Statement A I was/We were\* present when the deceased died. \*Select one. Statement B I/We\* attended the deceased’s funeral. \*Select one. Statement C I/We\* saw the deceased’s dead body. \*Select one. Statement D The deceased is the person named \[full name\] in the death certificate that is attached and marked “A”. If the applicant or applicants for the grant did not know the deceased and does or do not know about the deceased’s death personally, replace paragraphs 1 and 2 with an affidavit in the form of those paragraphs made by a person or persons who knew the deceased or knows or know about the deceased’s death personally. 3 When the deceased died, he or she resided at \[place, country\]. 4 The nearest registry of this Court to the place stated in paragraph 3, by the most practicable route, is \[name of registry\]. If the deceased did not reside in New Zealand when he or she died, rule 640(3) to (7) apply. 5 The deceased left a last will dated \[date\]. I/We\* believe the document dated \[date\] and marked “\[specify\]” now produced and shown to me/us\* is the deceased’s last will. \*Select one. 6 Include this paragraph only if there is a separate document associated with the will. There is a separate document associated with the will. I/We\* believe the document dated \[date\] and marked “\[specify\]” now produced and shown to me/us\* is the separate document. \*Select one. 7 For this paragraph, select the statement that applies. Statement A No executor is named in the will. Statement B \[Full name\], the sole executor named in the will, died at \[place, country\] on or about \[date\]. Statement C \[Full name\], the sole executor named in the will, renounced probate of the will by the renunciation document dated \[date\] that is attached and marked “\[specify\]”. Statement D The deceased’s will was made on or after 1 November 2007. \[Full name\], the sole executor named in the will, is the deceased’s former spouse/former civil union partner\*. Section 19 of the Wills Act 2007 makes the appointment void. The relevant document in force when the deceased died was \[state the details of the order, decree, or enactment in force between the parties providing for their separation or the dissolution of their marriage or civil union\]. A certified/sealed\* copy of the document is attached and marked “\[specify\]”. \*Select one. Statement E The deceased’s will was made before 1 November 2007. \[Full name\], the sole executor named in the will, is the deceased’s former spouse. Section 19, as modified by section 40(2)(q), of the Wills Act 2007 makes the appointment void. The relevant document in force when the deceased died was \[state the details of the order, decree, or enactment in force between the parties providing for the dissolution of their marriage\]. A certified/sealed\* copy of the document is attached and marked “\[specify\]”. \*Select one. Statement F \[Full name\], the sole executor named in the will, is incapable of acting as an executor because \[state why\]. Statement G \[Full name\], the sole executor named in the will, is 19 years old and is not, and never has been, married and is not, and never has been, in a civil union/is 18 years old and is not, and never has been, married and is not, and never has been, in a civil union/is not yet 18 years old\*. He/she\* was born on \[date\]. \*Select one. Statement H \[Full name\], an executor named in the will, is an executor to whom section 19 of the Administration Act 1969 applies. No one entitled to apply for an order nisi under the section has done so within 4 months after the will-maker’s death. 8 If you selected statement B for paragraph 7, for this paragraph select the first of the following statements that applies. Statement A I was/We were\* present when the sole executor died. \*Select one. Statement B I/We\* attended the sole executor’s funeral. \*Select one. Statement C I/We\* saw the sole executor’s dead body. \*Select one. Statement D The sole executor is the person named \[full name\] in the death certificate attached and marked “\[specify\]”. 9 I am/We are\* \[state the facts showing the applicant’s or applicants’ right to the grant in terms of rules 655 and 656 or 658. Attach any consent given by any other person whose priority is higher than, or equal to, that of the applicant or applicants.\]. \*Select one. 10 Omit this paragraph if it does not apply. No child of the deceased died before the deceased leaving issue entitled to share under the will. 11 Omit this paragraph if it does not apply. I am the deceased’s surviving spouse/surviving civil union partner/surviving de facto partner/former spouse/former civil union partner/former de facto partner\*. I am still a beneficiary under the will. I have not ceased to be a beneficiary under the will under section 19 of the Wills Act 2007 \[if the will was made on or after 1 November 2007\]/section 19, as modified by section 40(2)(q), of the Wills Act 2007 \[if the will was made before 1 November 2007\]\*. I have not ceased to be a beneficiary under the will under section 61 of the Property (Relationships) Act 1976. I chose option B under section 61. I lodged a notice of choice of option under section 65(2)(c) in this Court on \[date\]. A copy is attached and marked “\[specify\]”. \*Select one. Omit paragraphs 12 and 13 when a trustee corporation within the meaning of section 2 of the Administration Act 1969 applies for the grant, either alone or jointly with another person. 12 For this paragraph, select the statement that applies. Statement A I/We\* have made reasonable inquiries for the purposes of section 5A(1)(a) of the Status of Children Act 1969 as to the existence of a parent or child of the deceased, in addition to those I/we\* already know, who could claim an interest in the deceased’s estate/part of the deceased’s estate\* only because of the Status of Children Act 1969 and the deceased’s will. The inquiries included those required by section 5A(2) of the Status of Children Act 1969. The nature of the inquiries was \[specify\]. \*Select one. Statement B No useful purpose would be served by making the inquiries specified in section 5A(1)(a) of the Status of Children Act 1969 because \[state why\]. Statement C Making the inquiries specified in section 5A(1)(a) of the Status of Children Act 1969 would unduly delay a grant of administration because \[state why\]. Statement D Getting in or preserving the assets of the deceased’s estate requires the making of an immediate grant of administration because \[state why\]. 13 If you selected statement A for paragraph 12, for this paragraph select the statement that applies. Statement A The result of my/our\* inquiries was that I/we\* did not discover any such parent or child. \*Select one. Statement B The result of my/our\* inquiries was that I/we\* discovered \[full names and the relationship of those discovered. In the case of children, also state their ages\]. They are children to whom neither section 16(2)(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies. \*Select one. 14 To the best of my/our\* knowledge, information, and belief, the gross value of the deceased’s estate does not exceed $ \[amount\]. \*Select one. 15 I/We\* will faithfully execute the will annexed to the letters of administration in accordance with the law. If the Court requires me/us\* to, I/we\* will file in the Court and verify by affidavit— (a) an accurate inventory of the deceased’s estate; and (b) an account of the deceased’s estate that— (i) is accurate; and (ii) states the dates and details of all receipts and disbursements; and (iii) states which of the receipts and disbursements were on capital account and which on revenue account. \*Select one. Sworn\* at: \[place, date\] Before me: \[name, signature\] Affirmed\* at this day of 20 before me: \*Select one. (A solicitor of the High Court of New Zealand/Registrar/Deputy Registrar\*/High/District\* Court/Justice of the Peace\*) \*Select one.
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.52_gph.1811_v6.jpg)
+![Form 52 Affidavit for obtaining grant of letters of administration with will annexed](89-judicature-act-1908/judicaturesch2sch1form52b.jpg)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.52_gph.1812_v5.jpg)
+![Form 52 Affidavit for obtaining grant of letters of administration with will annexed](89-judicature-act-1908/judicaturesch2sch1form52c.jpg)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.1_frm.52_gph.2599_v1.jpg)
+![Form 52 Affidavit for obtaining grant of letters of administration with will annexed](89-judicature-act-1908/judicaturesch2sch1form52d.jpg)
+
+![Form 52 Affidavit for obtaining grant of letters of administration with will annexed](89-judicature-act-1908/judicaturesch2sch1form52e.jpg)
+
+![Form 52 Affidavit for obtaining grant of letters of administration with will annexed](89-judicature-act-1908/judicaturesch2sch1form52f.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 52: substituted, on 1 November 2007, by [rule 8](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974124) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Form 52 was amended, as from 1 April 1994, by rule 24(2) High Court Amendment Rules 1993 (SR 1993/420) by inserting between the intitulement and the body of the Form the word “(Endorsement)”.
 - Paragraph 7 was amended, as from 1 January 1986, by rule [25](../../../secondary-legislation/pco-drafted/1985/328-high-court-amendment-rules-1985.md#DLM103954) High Court Amendment Rules 1985 (SR 1985/328) by substituting the words “a former spouse” for the words “the widow (or the widower or a former spouse)”.
@@ -28172,14 +28598,15 @@ r [634(1)(d)](#DLM155610)
 
 <a id="DLM160277"></a>
 
-### 57 Probate in Common Form
+### 57 Probate in common form
 
-Rule [637](#DLM155620)
+[r 661(1)](#DLM155683)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.57_gph.1831_v1.jpg)
+![Form 57 Probate in common form](89-judicature-act-1908/judicaturesch2sch1form57.jpg) In the High Court of New Zealand \[Name of registry\] Registry No: \[number of proceeding\] In the estate of \[full name, place, occupation\] (deceased). 1 For this paragraph, select the statement that applies. Statement A On \[date\] the last will of the deceased, \[full name\], who died on or about \[date\], was proved before the Honourable Justice \[name\]. A copy is attached. Statement B On \[date\] the last will of the deceased, \[full name\], who died on or about \[date\], was proved in Chambers before Registrar/Senior Deputy Registrar\* \[name, place\], acting under rule 644 of the High Court Rules. A copy is attached. \*Select one. 2 This probate document appoints \[full name, place of residence, occupation, of executor or each executor\], the executor/executors\* named in the will, as the administrator/administrators\* of the deceased’s estate. \*Select one. 3 Omit this paragraph if it does not apply. The Court reserves the power to grant probate to \[full name or full names\], the other executor/executors\* named in the will, if they appear before this Court and apply. \*Select one. Dated: (Registrar/Deputy Registrar) \[Seal of the High Court\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 57: substituted, on 1 November 2007, by [rule 8](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974124) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Form 57 was amended, as from 1 January 1986, by rule [30](../../../secondary-legislation/pco-drafted/1985/328-high-court-amendment-rules-1985.md#DLM103959) High Court Amendment Rules 1985 (SR 1985/328) by inserting the words “of \[Place\], \[Occupation\],”.
 
@@ -28187,14 +28614,15 @@ Rule [637](#DLM155620)
 
 <a id="DLM160281"></a>
 
-### 58 Letters of Administration With Will Annexed
+### 58 Letters of administration with will annexed
 
-Rule [637](#DLM155620)
+[r 661(1)](#DLM155683)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.58_gph.1833_v2.jpg)
+![Form 58 Letters of administration with will annexed](89-judicature-act-1908/judicaturesch2sch1form58.jpg) In the High Court of New Zealand \[Name of registry\] Registry No: \[number of proceeding\] In the estate of \[full name, place, occupation\] (deceased). To \[full name, place of residence, occupation\] \[State circumstance in rule 656 that allowed grant of administration.\] 1 The deceased, \[full name\], died on or about \[date\], leaving a will. A copy is attached. 2 For this paragraph, select the statement that applies. Statement A On \[date\] the will was proved before the Honourable Justice \[name\]. Statement B On \[date\] the will was proved in Chambers before Registrar/Senior Deputy Registrar\* \[name, place\], acting under rule 644 of the High Court Rules. \*Select one. 3 The circumstance in rule 655(1) to (3) that allowed the grant of administration was \[specify\]. 4 These letters of administration authorise you— (a) to administer the deceased’s estate; and (b) to demand and recover whatever debts may belong to the deceased’s estate; and (c) to pay whatever debts the deceased owed; and (d) to pay the legacies contained in the will to the extent that the estate allows. 5 You are appointed as the administrator with the will annexed of all the deceased’s estate. Dated: (Registrar/Deputy Registrar) \[Seal of the High Court\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 58: substituted, on 1 November 2007, by [rule 8](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974124) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Form 58 was amended, as from 1 February 2002, by rule [13(14)](../../../secondary-legislation/pco-drafted/2001/382-high-court-amendment-rules-no-2-2001.md#DLM98514) High Court Amendment Rules (No 2) 2001 (SR 2001/382), by inserting the words “or surviving de facto partner” after the word “widower”.
 
@@ -28204,12 +28632,14 @@ Rule [637](#DLM155620)
 
 ### 59 Letters of Administration on Intestacy
 
-Rule [637](#DLM155620)
+[r 661(1)](#DLM155683)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.59_gph.1834_v3.jpg)
+![Form 59 Letters of Administration on Intestacy](89-judicature-act-1908/judicaturesch2sch1form59.jpg) In the High Court of New Zealand Registry No In the estate of \[full name\], of \[Place\], \[Occupation\], deceased TO, \[Full name\], widow (or widower or surviving de facto partner or show other relationship) of \[Full name\], deceased \[or as the case may be\]. WHEREAS the above-named \[Full name\] died intestate on or about the day of 19 : You are hereby fully empowered and authorised— (a) To administer the estate of the above-named deceased; and (b) To demand and recover whatever debts may belong to the estate of the above-named deceased; and (c) To pay whatever debts the above-named deceased owed, so far as the estate extends; and You are therefore hereby constituted administratrix (or administrator) of all the estate of the above-named deceased. This grant was made this day by the Honourable Mr Justice \[Surname\] \[or, where the grant is made by a Registrar acting under rule 644 by Mr Registrar \[Surname\] in Chambers at \[Place\], acting under rule 644 of the High Court Rules\]. Given under the Seal of the High Court of New Zealand \[\[at \]\] this day of 19 . (Deputy) Registrar
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 59 heading: amended, on 1 November 2007, by [rule 7(2)](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974123) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
+- Schedule 2 schedule 1 form 59: amended, on 1 November 2007, by [rule 7(3)](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974123) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Form 59 was amended, as from 1 February 2002, by rule [13(14)](../../../secondary-legislation/pco-drafted/2001/382-high-court-amendment-rules-no-2-2001.md#DLM98514) High Court Amendment Rules (No 2) 2001 (SR 2001/382), by inserting the words “or surviving de facto partner” after the word “widower”.
 
@@ -28232,30 +28662,36 @@ Rule [644](#DLM155636)
 
 <a id="DLM160293"></a>
 
-### 61 Exemplification of Probate or Letters of Administration (With Will Annexed)
+### 61 Exemplification of probate or letters of administration
 
-Rule [653(1)(a)](#DLM155658)
+[r 663(1)](#DLM155687)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.61_gph.1836_v2.jpg)
+![Form 61 Exemplification of probate or letters of administration](89-judicature-act-1908/judicaturesch2sch1form61a.jpg) In the High Court of New Zealand \[Name of registry\] Registry No: \[number of proceeding\] In the estate of \[full name, place, occupation\] (deceased). 1 This document certifies a record in the \[name of registry\] Registry of the High Court of New Zealand, which is a Court of Record. The record is that on \[date\]— Select the statement that applies. Statement A the last will of \[full name, place, occupation\], who died at \[place\] on or about \[date\], was proved by, and probate was granted to, \[full name, place of residence, of executor or each executor\], the named executor/executors\*. \*Select one. Statement B letters of administration with will annexed of the estate of \[full name, place, occupation\], who died at \[place\] on or about \[date\], were granted to \[full name, place of residence\] as \[state circumstance in rule 656 that allowed grant of administration\]. Statement C letters of administration of the estate of \[full name, place, occupation\], who died at \[place\] on or about \[date\], were granted to \[full name, place of residence\]. 2 For this paragraph, select the statement that applies. Statement A The probate is on record in the office of that Registry. Statement B The letters of administration with will annexed/letters of administration\* are on record in the office of that Registry. \*Select one. 3 Omit this paragraph if the exemplification relates only to letters of administration on intestacy. The text of the will is shown by the copy/copies\* of it attached and endorsed on each page with the seal of the High Court of New Zealand. \*Select one. 4 Omit this paragraph if the exemplification relates only to letters of administration on intestacy. The sealing of this document is evidence of the acceptance by this Court of the authenticity of the wording of the will. Dated: (Registrar/Deputy Registrar) \[Seal of the High Court\]
+
+![Form 61 Exemplification of probate or letters of administration](89-judicature-act-1908/judicaturesch2sch1form61b.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 61: substituted, on 1 November 2007, by [rule 8](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974124) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
 <a id="DLM160296"></a>
 
-### 62 Affidavit of Due Execution, Etc
+### 62 Affidavit of valid execution
 
-Rule [664(3)](#DLM155689)
+[r 646(4)](#DLM155640)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.62_gph.1837_v2.jpg)
+![Form 62 Affidavit of valid execution](89-judicature-act-1908/judicaturesch2sch1form62a.jpg) In the High Court of New Zealand \[Name of registry\] Registry No: \[number of proceeding\] In the estate of \[full name, place, occupation\] (deceased). I, \[full name, place of residence, occupation\], swear/I, \[full name, occupation\], of \[place of residence\], solemnly and sincerely affirm\*— \*Select one. 1 I am one of the witnesses to/I was present at the signing of\* the last will of the deceased, \[full name, place\]. The last will is the document marked “A” now produced and shown to me. \*Select one. 2 For this paragraph, select the statement that applies. Statement A The deceased made his/her\* will on or after 1 November 2007. The deceased signed the will on \[date\] by signing his/her\* name as it now appears on the will, intending the signing to be a valid signing of his/her\* will. \*Select one. Statement B The deceased made his/her\* will on or after 1 November 2007. The deceased acknowledged that a person directed by the deceased signed the will on \[date\] in the deceased’s presence, intending the signing to be a valid signing of the deceased’s will. \*Select one. Statement C The deceased made his/her\* will before 1 November 2007. The deceased signed the will on \[date\] by signing his/her\* name on the last page as it now appears on the will, intending the signing to be a valid signing of his/her\* will. \*Select one. Statement D The deceased made his/her\* will before 1 November 2007. The deceased acknowledged that a person directed by the deceased signed the will on \[date\] on the last page in the deceased’s presence, intending the signing to be a valid signing of the deceased’s will. \*Select one. 3 For this paragraph, select statement A if you selected statement A or B for paragraph 2 or statement B if you selected statement C or D for paragraph 2. Statement A The signing referred to in paragraph 2 was completed in my presence and in the presence of \[full name, place of residence, occupation, of each witness\] and both of us/they\* then signed the will as witnesses in the presence of each other and in the presence of the deceased. \*Select one. Statement B The signing referred to in paragraph 2 was completed in my presence and in the presence of \[full name, place of residence, occupation, of each witness\] and both of us/they\* then signed the last page of the will as witnesses in the presence of each other and in the presence of the deceased. \*Select one. 4 Include this paragraph only if there is a change on the will. Select the statement that applies. Statement A The change on the will was executed by \[describe the actions complying with section 15(a) or (b) of the Wills Act 2007\]. Statement B The change on the will was made by the obliteration of words in the will in such a way as to prevent their effect being apparent. The deceased indicated his/her\* consent to the obliteration by \[describe the actions by which the deceased indicated consent to the obliteration\]. \*Select one. 5 Include this paragraph only if it must be proved that the deceased knew the contents of the will or a separate document. Before the deceased signed the will/separate document\*, I read/\[full name\] in my presence read\* the will/separate document\* to the deceased and the deceased seemed to understand it thoroughly/seemed to have full knowledge of its contents\*. \*Select one. Sworn\* at: \[place, date\] Before me: \[name, signature\] Affirmed\* at this day of 20 before me: \*Select one. (A solicitor of the High Court of New Zealand/Registrar/Deputy Registrar\*/High/District\* Court/Justice of the Peace\*) \*Select one.
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.62_gph.1838_v2.jpg)
+![Form 62 Affidavit of valid execution](89-judicature-act-1908/judicaturesch2sch1form62b.jpg)
+
+![Form 62 Affidavit of valid execution](89-judicature-act-1908/judicaturesch2sch1form62c.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 62: substituted, on 1 November 2007, by [rule 8](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974124) of the High Court Amendment (Wills Act 2007) Rules 2007 (SR 2007/313).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
@@ -29864,6 +30300,32 @@ r [430](#DLM152826)
 - (12) If the appeal is to be heard by a single Judge, 1 copy of each document must be filed.
 - (13) If the appeal is to be heard by a full Court, 2 copies of each document must be filed.
 
+<a id="DLM1104602"></a>
+
+## Schedule 7 Matters for consideration at pre-trial conference for proceedings on standard track
+
+r 428
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 7: added, on 1 November 2007, by [rule 5](../../../secondary-legislation/pco-drafted/2007/314-high-court-amendment-rules-no-3-2007.md#DLM974164) of the High Court Amendment Rules (No 3) 2007 (SR 2007/314).
+
+</details>
+
+The agenda for each pre-trial conference must include—
+
+- (a) a review of timetable compliance; and
+- (b) a review of the time required for the hearing; and
+- (c) agreement on relevant facts not in dispute; and
+- (d) identification of the issues requiring resolution at trial; and
+- (e) openings to include—
+  - (i) a summary of the plaintiff's or the defendant's claim:
+  - (ii) chronology:
+  - (iii) an issues statement:
+  - (iv) a summary of legal principles with reference to directly relevant authorities; and
+- (f) a bundle of documents; and
+- (g) any other issues raised by a party that should be dealt with before the trial.
+
 <a id="DLM160974"></a>
 
 ## Schedule 3 Rules of the Court of Appeal
@@ -29875,3 +30337,85 @@ Section [71](#DLM147340)
 - Schedule 3 was repealed, as from 21 October 1974, by section 4(2)(a) of the Judicature Amendment Act 1974 (1974 No 57).
 
 </details>
+
+**High Court Amendment (Wills Act 2007) Rules 2007**
+
+At Wellington this 15th day of October 2007
+
+Pursuant to [section 51C](#DLM146607) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+
+<a id="DLM974064"></a>
+
+#### 1 Title
+
+These rules are the High Court Amendment (Wills Act 2007) Rules 2007.
+
+<a id="DLM974065"></a>
+
+#### 2 Commencement
+
+These rules come into force on 1 November 2007.
+
+<a id="DLM974067"></a>
+
+#### 4 Wills to which these rules apply
+
+(1) These rules apply to the wills of persons who die on or after 1 November 2007.
+
+(2) These rules do not apply to the wills of persons who die before 1 November 2007, except [rule 6](#DLM974121), which does apply to the wills of persons who die before 1 November 2007.
+
+(3) The High Court Rules set out in Schedule 2 of the Judicature Act 1908 before their amendment by these rules, except for the amendment in [rule 6](#DLM974121), apply to the wills of persons who die before 1 November 2007.
+
+<a id="DLM974121"></a>
+
+#### 6 Rule 651 substituted
+
+Rule 651 is revoked and the following rule substituted:
+
+> #### 651 Registrars may make some orders
+>
+> (1) This rule applies to the following registrars:
+>
+> - (a) all Registrars; and
+> - (b) all Senior Deputy Registrars in the Auckland office; and
+> - (c) no other deputy registrars.
+>
+> (2) The registrars have the powers of the Court under—
+>
+> - (a) [sections 5 to 9A](../1969/52-administration-act-1969.md#DLM392690) and [sections 12](../1969/52-administration-act-1969.md#DLM392812), [19](../1969/52-administration-act-1969.md#DLM392828), [21](../1969/52-administration-act-1969.md#DLM392831), [44](../1969/52-administration-act-1969.md#DLM392866), and [61(a)(ii)](../1969/52-administration-act-1969.md#DLM393004) of the Administration Act 1969; and
+> - (b) [section 154(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Insolvency Act 1967; and
+> - (c) [section 76](../2001/100-public-trust-act-2001.md#DLM123797) of the Public Trust Act 2001; and
+> - (d) [section 35(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956; and
+> - (e) [section 8(1)](../1967/35-trustee-companies-act-1967.md#DLM381456) of the Trustee Companies Act 1967; and
+> - (f) [rule 643(2)](#DLM155632); and
+> - (g) [rule 646(1)](#DLM155640), if an unopposed application has been made; and
+> - (h) [rule 647](#DLM155643); and
+> - (i) [rule 648](#DLM155645); and
+> - (j) [rule 649](#DLM155647); and
+> - (k) [rule 650(1)](#DLM155649).
+>
+> (3) [Rules 272 to 276](#DLM150668) apply to a registrar acting under subclause (2). For this purpose, references in them to “[rule 270](#DLM150657) or [rule 271](#DLM150661)” must be read as references to “rule 651(2)”.
+
+Diane Morcom,
+
+Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 18 October 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Judicature Act 1908 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[High Court Amendment Rules (No 4) 2007](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974332) (SR 2007/325)
+
+[High Court Amendment Rules (No 3) 2007](../../../secondary-legislation/pco-drafted/2007/314-high-court-amendment-rules-no-3-2007.md#DLM974153) (SR 2007/314)
+
+[High Court Amendment (Wills Act 2007) Rules 2007](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974058) (SR 2007/313)
