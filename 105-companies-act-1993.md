@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 November 2007
 
 **Assent:** 28 September 1993
 
@@ -155,7 +155,7 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **Property** means property of every kind whether tangible or intangible, real or personal, corporeal or incorporeal, and includes rights, interests, and claims of every kind in relation to property however they arise
 
-**receiver**
+**receiver** has the same meaning as in [section 2(1)](122-receiverships-act-1993.md#DLM327646) of the Receiverships Act 1993
 
 **Records** means the documents required to be kept by a company under section [189(1)](#DLM320862) of this Act
 
@@ -199,13 +199,7 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **Special resolution** means a resolution approved by a majority of 75 percent or, if a higher majority is required by the constitution, that higher majority, of the votes of those shareholders entitled to vote and voting on the question
 
-**Spouse**
-
-<details><summary>Amendment history</summary>
-
-- Spouse: this definition was repealed, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
-
-</details>
+**spouse**, in relation to a person (**A**), includes a person with whom A has a de facto relationship (whether that person is of the same or a different sex) and a civil union partner
 
 **Subsidiary** has the meaning set out in section [5](#DLM319999) of this Act
 
@@ -244,6 +238,8 @@ and **related company** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **receiver**: inserted, on 1 November 2007, by [section 4(1)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 2(1) **spouse**: inserted, on 1 November 2007, by [section 4(2)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (3)(b) was amended, as from 15 April 2004, by section [3](../2004/24-companies-amendment-act-no-2-2004.md#DLM244126) Companies Amendment Act (No 2) 2004 (2004 No 24) by substituting the expression “capital,” for the word “capital”.
 
 </details>
@@ -2621,12 +2617,12 @@ are,—
 (1) In this Act, **director**, in relation to a company, includes—
 
 - (a) A person occupying the position of director of the company by whatever name called; and
-- (b) For the purposes of sections [131](#DLM320657) to [141](#DLM320676), [145 to 149](#DLM320680), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [383](#DLM323252), [385](#DLM323259), and clause [12(ab)](#DLM323578) of Schedule 7,—
+- (b) For the purposes of sections [131](#DLM320657) to [141](#DLM320676), [145 to 149](#DLM320680), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [383](#DLM323252), [385](#DLM323259), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323554) of Schedule 7,—
   - (i) A person in accordance with whose directions or instructions a person referred to in paragraph [(a)](#DLM320630) of this subsection may be required or is accustomed to act; and
   - (ii) A person in accordance with whose directions or instructions the board of the company may be required or is accustomed to act; and
   - (iii) A person who exercises or who is entitled to exercise or who controls or who is entitled to control the exercise of powers which, apart from the constitution of the company, would fall to be exercised by the board; and
-- (c) For the purposes of sections [131](#DLM320657) to [149](#DLM320686), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [383](#DLM323252), [385](#DLM323259), and clause [12(ab)](#DLM323578) of Schedule 7, a person to whom a power or duty of the board has been directly delegated by the board with that person's consent or acquiescence, or who exercises the power or duty with the consent or acquiescence of the board; and
-- (d) For the purposes of sections [145 to 149](#DLM320680), and clause [12(ab)](#DLM323578) of Schedule 7 of this Act, a person in accordance with whose directions or instructions a person referred to in paragraphs [(a) to (c)](#DLM320630) of this subsection may be required or is accustomed to act in respect of his or her duties and powers as a director.
+- (c) For the purposes of sections [131](#DLM320657) to [149](#DLM320686), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [383](#DLM323252), [385](#DLM323259), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323554) of Schedule 7, a person to whom a power or duty of the board has been directly delegated by the board with that person's consent or acquiescence, or who exercises the power or duty with the consent or acquiescence of the board; and
+- (d) For the purposes of sections [145 to 149](#DLM320680), and clause [clause 3(4)(b)](#DLM323554) of Schedule 7 of this Act, a person in accordance with whose directions or instructions a person referred to in paragraphs [(a) to (c)](#DLM320630) of this subsection may be required or is accustomed to act in respect of his or her duties and powers as a director.
 
 (1A) In this Act, **director**, in relation to a company, does not include a receiver.
 
@@ -2643,10 +2639,13 @@ as the case may be, is deemed, in relation to making any such decision, to be a 
 
 <details><summary>Amendment history</summary>
 
+- Section 126(1)(b): amended, on 1 November 2007, by [section 36(1)](../2006/56-companies-amendment-act-2006.md#DLM389291) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (1)(b) was amended, as from 3 May 2001, by section [9](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90184) Companies Act 1993 Amendment Act 2001 (2001 No 18) by substituting the expression “301, 383, and 385” for the expression “and 301 of this Act”.
 - Subsection (1)(b) was amended, as from 29 May 2004, by section [3(1)](../2004/10-companies-amendment-act-2004.md#DLM240257) Companies Amendment Act 2004 (2004 No 10) by substituting the words “385, and clause 12(ab) of Schedule 7” for the expression “and 385”.
+- Section 126(1)(c): amended, on 1 November 2007, by [section 36(2)](../2006/56-companies-amendment-act-2006.md#DLM389291) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (1)(c) was amended, as from 3 May 2001, by section [9](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90184) Companies Act 1993 Amendment Act 2001 (2001 No 18) by substituting the expression “301, 383, and 385” for the expression “and 301 of this Act”.
 - Subsection (1)(c) was amended, as from 29 May 2004, by section [3(2)](../2004/10-companies-amendment-act-2004.md#DLM240257) Companies Amendment Act 2004 (2004 No 10) by substituting the words “385, and clause 12(ab) of Schedule 7” for the expression “and 385”.
+- Section 126(1)(d): amended, on 1 November 2007, by [section 36(3)](../2006/56-companies-amendment-act-2006.md#DLM389291) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (1)(d) was amended, as from 29 May 2004, by section [3(3)](../2004/10-companies-amendment-act-2004.md#DLM240257) Companies Amendment Act 2004 (2004 No 10) by inserting the words “, and clause 12(ab) of Schedule 7” after the expression “149”.
 - Subsection (1A) was inserted, as from 1 July 1994, by section 16 Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
@@ -4708,7 +4707,7 @@ shall, in the absence of evidence to the contrary, be sufficient evidence that t
 
 In this Part of this Act, unless the context otherwise requires,—
 
-**company**
+**company** includes an overseas company registered under [Part 18](#DLM322860)
 
 **Compromise** means a compromise between a company and its creditors, including a compromise—
 
@@ -4728,6 +4727,12 @@ In this Part of this Act, unless the context otherwise requires,—
 </details>
 
 **Proponent** means a person referred to in section [228](#DLM321171) of this Act who proposed a compromise in accordance with this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 227 **company**: inserted, on 1 November 2007, by [section 5](../2006/56-companies-amendment-act-2006.md#DLM387959) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321171"></a>
 
@@ -4930,1005 +4935,3257 @@ The provisions of section [233](#DLM321176) of this Act shall apply with such mo
 
 ## Part 15A Voluntary administration
 
+<details><summary>Amendment history</summary>
+
+- Part 15A: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321192"></a>
 
 ### Subpart 1 Preliminary
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321193"></a>
 
 #### 239A Objects of this Part
 
-*\[Not-in-force\]*
+The objects of this Part are to provide for the business, property, and affairs of an insolvent company, or a company that may in the future become insolvent, to be administered in a way that—
+
+- (a) maximises the chances of the company, or as much as possible of its business, continuing in existence; or
+- (b) if it is not possible for the company or its business to continue in existence, results in a better return for the company's creditors and shareholders than would result from an immediate liquidation of the company.
+
+Corporations Act 2001 (Australia) s 435A
+
+<details><summary>Amendment history</summary>
+
+- Section 239A: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321194"></a>
 
 #### 239B Interpretation of some key terms
 
-*\[Not-in-force\]*
+The following are some key terms used in this Part and their meanings:
+
+**administrator** means the person who is appointed the administrator of the company in administration
+
+**deed administrator**, who may or may not be the same person as the administrator, is the person who is appointed the administrator of the deed of company arrangement
+
+**deed of company arrangement** means the deed that is executed by the company and its creditors providing for payments towards the creditors' debts
+
+**watershed meeting** means the creditors' meeting called by the administrator to decide the future of the company and, in particular, whether the company and the deed administrator should execute a deed of company arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Section 239B: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321195"></a>
 
 #### 239C Interpretation of other terms
 
-*\[Not-in-force\]*
+In this Part, unless the context otherwise requires,—
+
+**company** includes an overseas company
+
+**convening period** has the meaning given to it in [section 239AT(2)](#DLM321545)
+
+**creditor** includes—
+
+- (a) a person who, in a liquidation, would be entitled to claim in accordance with [section 303](#DLM322326) that a debt is owing to that person by the company; and
+- (b) a secured creditor
+
+**enforcement process**, in relation to property, means—
+
+- (a) execution against that property; or
+- (b) any other enforcement process in relation to that property that involves a court or a sheriff
+
+**insolvent** means, in relation to a company, that the company is unable to pay its debts
+
+**sheriff** includes a person charged with the execution of a writ or other enforcement process.
+
+<details><summary>Amendment history</summary>
+
+- Section 239C: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321196"></a>
 
 #### 239D When administration begins
 
-*\[Not-in-force\]*
+The administration of a company begins when an administrator is appointed under this Part.
+
+Corporations Act 2001 (Australia), s 435C(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 239D: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321197"></a>
 
 #### 239E When administration ends
 
-*\[Not-in-force\]*
+(1) The administration of a company ends when—
+
+- (a) a deed of company arrangement is executed by both the company and the deed administrator; or
+- (b) the company's creditors resolve that the administration should end; or
+- (c) the company's creditors appoint a liquidator by a resolution passed at the watershed meeting.
+
+(2) However, the administration of a company may also end in the following instances:
+
+- (a) if the Court orders that the administration end, for example because the Court is satisfied that the company is solvent, the administration ends on the date specified in the order or, if no date is specified, when the order is made; or
+- (b) if the convening period expires without the watershed meeting having been convened or without an application having been made to extend the convening period, the administration ends at the end of that period; or
+- (c) if an application has been made to extend the convening period, which has expired after the application was made, the administration ends when the application is refused or otherwise disposed of without the convening period being extended; or
+- (d) if the watershed meeting ends without a resolution that the company execute a deed of company arrangement, the administration ends at the end of that meeting; or
+- (e) if the company fails to execute a proposed deed of company arrangement within the time allowed by [section 239ACO](#DLM321597) or [239ACP](#DLM321598), the administration ends when that time expires; or
+- (f) if the Court appoints a liquidator or an interim liquidator, the administration ends at the time when the order is made.
+
+Corporations Act 2001 (Australia) s 435C(2), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 239E: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321198"></a>
 
 ### Subpart 2 Appointment of administrator
 
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321199"></a>
 
 #### 239F Who may be appointed administrator
 
-*\[Not-in-force\]*
+(1) A natural person who is not disqualified under subsection (2) may be appointed an administrator of a company.
+
+(2) Unless the Court orders otherwise, a person is disqualified from appointment as an administrator if that person—
+
+- (a) is disqualified under [section 280(1)](#DLM321952) from being appointed or acting as a liquidator of the company; or
+- (b) is prohibited from being an administrator by an order made under [section 239ADV](#DLM321634).
+
+<details><summary>Amendment history</summary>
+
+- Section 239F: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321500"></a>
 
 #### 239G Administrator must consent in writing
 
-*\[Not-in-force\]*
+A person must not be appointed the administrator of a company unless that person has consented in writing and has not withdrawn the consent at the time of appointment.
+
+Corporations Act 2001 (Australia) s 448A
+
+<details><summary>Amendment history</summary>
+
+- Section 239G: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321501"></a>
 
 #### 239H Who may appoint administrator
 
-*\[Not-in-force\]*
+(1) An administrator may be appointed to a company by—
+
+- (a) the company (*see* [section 239I](#DLM321502)); or
+- (b) if the company is in liquidation, the liquidator (*see* [section 239J](#DLM321503)); or
+- (c) if an interim liquidator has been appointed, the interim liquidator (*see* [section 239J](#DLM321503)); or
+- (d) a secured creditor holding a charge over the whole, or substantially the whole, of the company's property (*see* [section 239K](#DLM321504)); or
+- (e) the Court (*see* [section 239L](#DLM321505)).
+
+(2) If the company is already in administration, an administrator may be appointed only by—
+
+- (a) the Court; or
+- (b) the creditors, as a replacement administrator for an administrator that the creditors have removed; or
+- (c) the appointor of the first administrator, if that administrator has died, resigned, or become disqualified.
+
+Corporations Act 2001 (Australia) s 436D
+
+<details><summary>Amendment history</summary>
+
+- Section 239H: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321502"></a>
 
 #### 239I Appointment by company
 
-*\[Not-in-force\]*
+(1) A company may appoint an administrator if the board of the company has resolved that,—
+
+- (a) in the opinion of the directors voting for the resolution, the company is insolvent or may become insolvent; and
+- (b) an administrator of the company should be appointed.
+
+(2) The appointment must be in writing and must state the date of the appointment.
+
+(3) The company must not appoint an administrator if the company is already in liquidation.
+
+(4) If an application has been filed for the appointment of a liquidator of the company by the Court under [section 241(2)(c)](#DLM321678), the company may only appoint an administrator if the administrator is appointed within 10 working days after service on the company of the application.
+
+(5) Subsection (4) does not apply once the application has been finally disposed of.
+
+Corporations Act 2001 (Australia) s 436A
+
+<details><summary>Amendment history</summary>
+
+- Section 239I: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321503"></a>
 
 #### 239J Appointment by liquidator or interim liquidator
 
-*\[Not-in-force\]*
+(1) The liquidator or interim liquidator of a company may appoint an administrator if he or she thinks that the company is insolvent or is likely to become insolvent.
+
+(2) The appointment must be in writing and must state the date of the appointment.
+
+(3) The liquidator or interim liquidator may appoint himself or herself administrator if he or she first obtains—
+
+- (a) the permission of the Court; or
+- (b) in the case of a liquidator but not an interim liquidator, the approval of the company's creditors in the form of a resolution passed at a meeting of the creditors.
+
+(4) A liquidator or interim liquidator must not appoint as administrator a person who is the liquidator's or interim liquidator's business or professional partner, employer, or employee, unless the appointment has been approved by the company's creditors in the form of a resolution passed at a creditors' meeting.
+
+(5) An administrator who is appointed to a company already in liquidation may apply to the Court for an order under [section 250](#DLM321699) terminating the liquidation.
+
+Corporations Act 2001 (Australia) s 436B
+
+<details><summary>Amendment history</summary>
+
+- Section 239J: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321504"></a>
 
 #### 239K Appointment by secured creditor
 
-*\[Not-in-force\]*
+(1) A person who holds a charge over the whole, or substantially the whole, of a company's property may appoint an administrator if the charge has become, and is still, enforceable.
+
+(2) The appointment must be in writing and must state the date of the appointment.
+
+(3) A secured creditor must not appoint an administrator if the company is already in liquidation.
+
+Corporations Act 2001 (Australia) s 436C
+
+<details><summary>Amendment history</summary>
+
+- Section 239K: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321505"></a>
 
 #### 239L Appointment by Court
 
-*\[Not-in-force\]*
+(1) The Court may appoint an administrator on the application of a creditor, the liquidator (if the company is in liquidation), or the Registrar.
+
+(2) The Court may appoint an administrator if—
+
+- (a) the Court is satisfied that the company is or may become insolvent and that an administration is likely to result in a better return for the company's creditors and shareholders than would result from an immediate liquidation of the company; or
+- (b) it is just and equitable to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 239L: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321506"></a>
 
 #### 239M Appointment must not be revoked
 
-*\[Not-in-force\]*
+(1) The appointment of an administrator must not be revoked.
+
+(2) This does not apply to removal by the Court or by the creditors.
+
+Corporations Act 2001 (Australia) s 449A
+
+<details><summary>Amendment history</summary>
+
+- Section 239M: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321507"></a>
 
 #### 239N Appointment of 2 or more administrators
 
-*\[Not-in-force\]*
+(1) Two or more persons may be appointed administrators in any case where this Act provides for the appointment of an administrator.
+
+(2) If 2 or more persons are appointed administrators of a company,—
+
+- (a) an administrator's function or power may be performed or exercised by any 1 of them, or by any 2 or more of them together, except so far as the order, instrument, or resolution appointing them provides otherwise; and
+- (b) a reference in this Act to an administrator or the administrator refers to whichever 1 or more of the administrators the case requires.
+
+Corporations Act 2001 (Australia) s 451A
+
+<details><summary>Amendment history</summary>
+
+- Section 239N: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321508"></a>
 
 #### 239O Remuneration of administrator
 
-*\[Not-in-force\]*
+(1) The administrator is entitled to charge reasonable remuneration for carrying out his or her duties and exercising his or her powers as administrator.
+
+(2) The Court may, on the application of the administrator, a director or officer of the company, a creditor, or a shareholder, review or fix the administrator's remuneration at a level that is reasonable in the circumstances.
+
+(3) A creditor or shareholder may make an application under subsection (2) only with the leave of the Court.
+
+1993 No 105 ss 276(1), 284(1)(e)
+
+<details><summary>Amendment history</summary>
+
+- Section 239O: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321509"></a>
 
 ### Subpart 3 Resignation and removal of administrator
 
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321510"></a>
 
 #### 239P When office of administrator is vacant
+
+The office of administrator is vacant if the administrator—
+
+- (a) resigns; or
+- (b) dies; or
+- (c) becomes disqualified from appointment as an administrator (*see* [section 239F(2)](#DLM321199)); or
+- (d) is removed by the Court.
+
+Corporations Act 2001 (Australia) s 449C(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 239P: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321511"></a>
 
 #### 239Q Administrator may resign
 
-*\[Not-in-force\]*
+(1) The administrator may resign by giving written notice to the company and to his or her appointor.
+
+(2) The administrator must—
+
+- (a) give written notice of the resignation to as many of the company's creditors as practicable; and
+- (b) advertise the resignation in accordance with [section 3(1)(b)](#DLM319997).
+
+Corporations Act 2001 (Australia) s 449C(1)(c)
+
+<details><summary>Amendment history</summary>
+
+- Section 239Q: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321512"></a>
 
 #### 239R Removal of administrator
 
-*\[Not-in-force\]*
+(1) The administrator may be removed—
+
+- (a) by the Court, on the application of a creditor, the liquidator (if the company is in liquidation), or the Registrar; or
+- (b) by a resolution of creditors passed at the first creditors' meeting; or
+- (c) by a resolution of creditors at a meeting convened under [section 239T(1)](#DLM321514) to consider whether to remove a replacement administrator.
+
+(2) The creditors may not remove the administrator by a resolution passed at a creditors' meeting unless—
+
+- (a) the same resolution also appoints as administrator another person who is not disqualified; and
+- (b) the person named in the resolution as the new administrator has, before the resolution is considered, tabled at the meeting—
+  - (i) a signed, written consent to act as administrator; and
+  - (ii) an interests statement.
+
+Corporations Act 2001 (Australia) ss 436E(4), 449B
+
+<details><summary>Amendment history</summary>
+
+- Section 239R: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321513"></a>
 
 #### 239S Appointor may appoint new administrator to fill vacancy
 
-*\[Not-in-force\]*
+(1) The appointor of an administrator may appoint a replacement to fill the vacancy that occurs if the administrator—
+
+- (a) resigns; or
+- (b) dies; or
+- (c) becomes disqualified.
+
+(2) The appointment of a replacement administrator by a company must be made by a resolution of the board of the company.
+
+Corporations Act 2001 (Australia) s 449C
+
+<details><summary>Amendment history</summary>
+
+- Section 239S: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321514"></a>
 
 #### 239T Creditors must consider appointment of replacement administrator
 
-*\[Not-in-force\]*
+(1) A replacement administrator, unless appointed by the Court or by the creditors under [section 239R(1)(b)](#DLM321512), must convene a meeting of the creditors at which the creditors may vote to remove the replacement administrator and appoint another person in his or her place.
+
+(2) The meeting must be held not more than 5 working days after the date on which the replacement administrator is appointed.
+
+(3) The replacement administrator must convene the meeting by—
+
+- (a) giving written notice of the meeting to as many of the company's creditors as reasonably practicable; and
+- (b) advertising the meeting in accordance with [section 3(1)(b)](#DLM319997).
+
+(4) The replacement administrator must take the steps in subsection (3) not less than 2 working days before the meeting.
+
+Corporations Act 2001 (Australia) s 449C(4), (5)
+
+<details><summary>Amendment history</summary>
+
+- Section 239T: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321515"></a>
 
 ### Subpart 4 Effect of appointment of administrator
 
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321516"></a>
 
 #### 239U Outline of administrator's role
 
-*\[Not-in-force\]*
+While a company is in administration, the administrator—
+
+- (a) has control of the company's business, property, and affairs; and
+- (b) may carry on that business and manage that property and those affairs; and
+- (c) may terminate or dispose of all or part of that business, and may dispose of any of that property; and
+- (d) may perform any function, and exercise any power, that the company or any of its officers could perform or exercise if the company were not in administration.
+
+Corporations Act 2001 (Australia) s 437A(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 239U: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321517"></a>
 
 #### 239V Administrator's powers
 
-*\[Not-in-force\]*
+(1) The administrator has the powers—
+
+- (a) to carry out the functions and duties of an administrator under this Act; and
+- (b) conferred on an administrator under this Act.
+
+(2) An administrator's powers include the powers to—
+
+- (a) begin, continue, discontinue, and defend legal proceedings; and
+- (b) carry on, to the extent necessary for the administration of the company, the business of the company; and
+- (c) appoint an agent to do anything that the administrator has power to do.
+
+1993 No 105 s 260(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 239V: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321518"></a>
 
 #### 239W Administrator is company's agent
 
-*\[Not-in-force\]*
+The administrator of a company, when performing a function or exercising a power in that capacity, is the company's agent.
+
+Corporations Act 2001 (Australia) s 437B
+
+<details><summary>Amendment history</summary>
+
+- Section 239W: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321519"></a>
 
 #### 239X Effect on directors
 
-*\[Not-in-force\]*
+(1) The appointment of an administrator does not remove the directors of the company from office.
+
+(2) However, a director of a company that is in administration must not exercise or perform, or purport to exercise or perform, a function or power as a director of the company except—
+
+- (a) with the prior, written approval of the administrator; or
+- (b) as expressly permitted by this Part.
+
+Corporations Act 2001 (Australia) s 437C
+
+<details><summary>Amendment history</summary>
+
+- Section 239X: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321520"></a>
 
 #### 239Y Effect on employees
 
-*\[Not-in-force\]*
+(1) The appointment of an administrator does not automatically terminate an employment agreement to which the company is a party.
+
+(2) The administrator is not personally liable for any obligation of the company under an employment agreement to which the company is a party, unless—
+
+- (a) the administrator expressly adopts the agreement in writing; or
+- (b) subsection (3) applies.
+
+(3) The administrator is personally liable for payment of wages or salary that, during the administration of the company, accrue under a contract of employment with the company that was entered into before the administrator's appointment, unless the administrator has lawfully given notice of the termination of the contract within 14 days of appointment.
+
+(4) The Court may, on the administrator's application, extend the period of 14 days in subsection (3) within which notice of termination must be given, and may extend it on the terms and conditions, if any, that the Court thinks appropriate.
+
+(5) From the date of the appointment of the administrator, the duty of good faith set out in [section 4](../2000/24-employment-relations-act-2000.md#DLM58328) of the Employment Relations Act 2000 continues to apply between each employee of the company and his or her employer (who may be the administrator if the administrator has adopted the employment agreement under subsection (2)).
+
+<details><summary>Amendment history</summary>
+
+- Section 239Y: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321521"></a>
 
 #### 239Z Effect on dealing with company property
 
-*\[Not-in-force\]*
+(1) A transaction or dealing by a company in administration, or by a person on behalf of the company, that affects the company's property is void unless the transaction or dealing was entered into—
+
+- (a) by the administrator, on the company's behalf; or
+- (b) with the administrator's prior written consent; or
+- (c) under an order of the Court.
+
+(2) The Court may validate a transaction or dealing that is void under subsection (1).
+
+(3) Subsection (1) does not apply to a payment made by a registered bank—
+
+- (a) out of an account kept by the company with the bank; and
+- (b) in good faith and in the ordinary course of the bank's banking business; and
+- (c) on or before the day on which the bank was notified in writing by the administrator that the administration had begun, or before the bank had reason to believe that the company was in administration, whichever was earlier.
+
+(4) A director or officer of the company commits an offence if he or she—
+
+- (a) purported, on the company's behalf, to enter into a transaction or dealing that is void under subsection (1); or
+- (b) was in any other way knowingly concerned in, or party to, the void transaction or dealing, whether—
+  - (i) by act or omission; or
+  - (ii) directly or indirectly.
+
+Corporations Act 2001 (Australia) s 437D
+
+<details><summary>Amendment history</summary>
+
+- Section 239Z: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321522"></a>
 
 #### 239AA Company officer's liability for compensation for void transaction or dealing
 
-*\[Not-in-force\]*
+The Court may order a director or officer of a company who is convicted of an offence under [section 239Z(4)](#DLM321521) to compensate any person, including the company, who has suffered loss as a result of the act or omission constituting the offence.
+
+Corporations Act 2001 (Australia) s 437E(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 239AA: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321523"></a>
 
 #### 239AB Effect on transfer of shares
 
-*\[Not-in-force\]*
+(1) A share in a company in administration must not be transferred and the rights or liabilities of a shareholder of the company must not be altered.
+
+(2) However, the administrator may consent to the transfer of a share in a company in administration if the administrator is satisfied that the transfer is in the best interests of the company's creditors.
+
+(3) Also, despite subsection (1), the Court may make an order—
+
+- (a) for the transfer of a share in a company in administration, but only after the administrator has been asked to consent to the transfer and has refused or failed to respond in a reasonable time; or
+- (b) altering the rights and liabilities of a shareholder in a company in administration.
+
+Corporations Act 2001 (Australia) s 437F
+
+<details><summary>Amendment history</summary>
+
+- Section 239AB: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321524"></a>
 
 #### 239AC Effect on liquidation
 
-*\[Not-in-force\]*
+(1) The appointment of an administrator to a company in liquidation suspends the liquidation, including the powers of the liquidator to act on the company's behalf, but does not remove the liquidator from office.
+
+(2) The liquidator may apply to the Court for any orders that may be necessary in relation to the suspension of the liquidation.
+
+(3) In this section, liquidator includes a liquidator or interim liquidator appointed before the administration began.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AC: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321525"></a>
 
 #### 239AD Effect on receivership
 
-*\[Not-in-force\]*
+The appointment of an administrator to a company in receivership does not remove the receiver from office.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AD: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321526"></a>
 
 ### Subpart 5 Administrator's investigation of company's affairs
 
+<details><summary>Amendment history</summary>
+
+- Subpart 5: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321527"></a>
 
 #### 239AE Administrator must investigate company's affairs and consider possible courses of action
 
-*\[Not-in-force\]*
+As soon as practicable after the administration of a company begins, the administrator must—
+
+- (a) investigate the company's business, property, affairs, and financial circumstances; and
+- (b) form an opinion about each of the following matters:
+  - (i) whether it would be in the creditors' interests for the company to execute a deed of company arrangement:
+  - (ii) whether it would be in the creditors' interests for the administration to end:
+  - (iii) whether it would be in the creditors' interests for a liquidator to be appointed.
+
+Corporations Act 2001 (Australia) s 438A
+
+<details><summary>Amendment history</summary>
+
+- Section 239AE: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321528"></a>
 
 #### 239AF Directors' statement of company's position
 
-*\[Not-in-force\]*
+(1) Within 5 working days after the administration of a company begins, the directors must give to the administrator a statement about the company's business, property, affairs, and financial circumstances.
+
+(2) The administrator may extend the time for compliance with subsection (1).
+
+(3) The administrator must table the directors' statement—
+
+- (a) at the first creditors' meeting; or
+- (b) if the administrator has extended the time for compliance by the directors, at the watershed meeting.
+
+Corporations Act 2001 (Australia) s 438B(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 239AF: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321529"></a>
 
 #### 239AG Administrator's right to documents, etc
 
-*\[Not-in-force\]*
+[Sections 261](#DLM321921) and [263 to 267](#DLM321926) apply with all necessary modifications as if every reference to liquidator and liquidation was a reference to administrator and administration.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AG: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321530"></a>
 
 #### 239AH Administrator may lodge report with Registrar
 
-*\[Not-in-force\]*
+The administrator may lodge a report with the Registrar specifying any matter that, in his or her opinion, should be brought to the Registrar's notice.
+
+Corporations Act 2001 (Australia) s 438D(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 239AH: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321531"></a>
 
 #### 239AI Administrator must report misconduct
 
-*\[Not-in-force\]*
+(1) The administrator must as soon as practicable report the matter to the Registrar if the administrator believes that—
+
+- (a) a past or present director, officer, or shareholder of the company has committed an offence in relation to the company; or
+- (b) an offence material to the administration has been committed by the company or any director, officer, or shareholder of the company under this Act or any of the following Acts:
+  - (i) the Crimes Act 1961:
+  - (ii) the Securities Act 1978:
+  - (iii) the Securities Markets Act 1988:
+  - (iv) the Financial Reporting Act 1993:
+  - (v) the Takeovers Act 1993; or
+- (c) a person who has taken part in the formation, promotion, administration, management, or liquidation of the company—
+  - (i) may have misapplied or retained or become liable or accountable for the company's money or property (whether in New Zealand or elsewhere); or
+  - (ii) may have been guilty of negligence, default, or breach of duty or trust in relation to the company.
+
+(2) In any case where the administrator makes a report under subsection (1), the administrator must give the Registrar assistance that the Registrar may reasonably require by way of—
+
+- (a) provision of information; and
+- (b) access to documents; and
+- (c) facilities for inspecting and copying documents.
+
+(3) In any case where the Court is satisfied that the administrator should make a report under subsection (1) and has not done so, the Court may, on the application of an interested person, direct the administrator to make a report.
+
+Corporations Act 2001 (Australia) s 438D
+
+<details><summary>Amendment history</summary>
+
+- Section 239AI: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321532"></a>
 
 ### Subpart 6 Creditors' meetings generally
 
+<details><summary>Amendment history</summary>
+
+- Subpart 6: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321533"></a>
 
 #### 239AJ Administrator must call creditors' meetings
 
-*\[Not-in-force\]*
+The administrator must call—
+
+- (a) the first creditors' meeting, for the appointment (if any) of a committee of creditors; and
+- (b) the watershed meeting (*see* [section 239AS](#DLM321544)); and
+- (c) other creditors' meetings as required (for example, because an administrator has been replaced).
+
+<details><summary>Amendment history</summary>
+
+- Section 239AJ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321534"></a>
 
 #### 239AK Conduct of creditors' meetings
 
-*\[Not-in-force\]*
+(1) The following clauses of [Schedule 5](#DLM323523) apply to creditors' meetings called under this Part as if references to the liquidator were references to the administrator:
+
+- (a) subject to [section 239AZ](#DLM321551), [clause 4](#DLM323530); and
+- (b) [clauses 6 to 11](#DLM323533).
+
+(2) At any meeting of creditors or class of creditors held under this Part, a resolution is adopted if a majority in number representing 75% in value of the creditors or class of creditors voting in person, or by proxy vote or by postal vote, vote in favour of the resolution.
+
+(3) The administrator or the administrator's nominee must chair a creditors' meeting, and has a casting vote.
+
+(4) For the purposes of voting at a creditors' meeting, the administrator may estimate the amount of a creditor's claim that is for any reason uncertain.
+
+(5) On the application of the administrator, or of a creditor who is aggrieved by an estimate made by the administrator, the Court must determine the amount of the claim as it sees fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AK: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321535"></a>
 
 #### 239AL Joint meetings of creditors of related companies in administration
 
-*\[Not-in-force\]*
+(1) The administrators of related companies may call meetings of creditors of their respective companies to be held at the same time and place, but only with the consent of all the creditors.
+
+(2) In the case of a joint meeting, a creditor of a company in administration may vote only on a resolution that relates to the administration of the company of which that person is a creditor.
+
+(3) For the purposes of subsection (1), a creditor is taken to have consented to the joint meeting if—
+
+- (a) a written notice that complies with subsection (4) accompanies the notice of meeting; and
+- (b) the creditor has not objected to the joint meeting within the time, and in the manner, specified in the written notice.
+
+(4) The notice must—
+
+- (a) be in writing; and
+- (b) state the administrator's postal, email, and street addresses; and
+- (c) state the names of the related companies in respect of which the joint meeting is to be held; and
+- (d) state that the creditor to whom it is sent may object to the joint meeting by sending a written objection to the administrator at the administrator's postal, email, or street address for receipt by the administrator within the time specified in the notice; and
+- (e) state that, unless the creditor objects in accordance with the notice, the creditor will be taken to have agreed to the joint meeting.
+
+(5) For the purposes of subsection (4)(d), the administrator may in his or her discretion determine the time for receipt of an objection, but must specify a time that is reasonably practicable in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AL: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321536"></a>
 
 #### 239AM Power of Court where outcome of voting at creditors' meeting determined by related entity
 
-*\[Not-in-force\]*
+(1) This section applies if the Court is satisfied that—
+
+- (a) a resolution at a creditors' meeting under this Part was passed, defeated, or required to be decided by a casting vote; and
+- (b) the resolution would not have been passed, defeated, or required to be decided by a casting vote if the vote or votes cast by a particular related creditor or particular related creditors were disregarded; and
+- (c) the passing of the resolution, or the failure to pass it,—
+  - (i) is contrary to the interests of the creditors, or a class of creditors, as a whole; and
+  - (ii) has prejudiced, or is reasonably likely to prejudice, the interest of the creditors who voted against the resolution, or for it, as the case may be, to an extent that is unreasonable having regard to—
+    - (A) the benefits accruing to the related creditor, or to some or all of the related creditors, from the resolution, or from the failure to pass the resolution; and
+    - (B) the nature of the relationship between the related creditor and the company, or between the related creditors and the company; and
+    - (C) any other related matter.
+
+(2) The Court may, on the application of a creditor or the administrator,—
+
+- (a) order that the resolution be set aside:
+- (b) order that a new meeting be held to consider and vote on the resolution:
+- (c) order that a specified related creditor or creditors must not vote on the resolution or on a resolution to vary or amend it:
+- (d) make any other orders that the Court thinks necessary.
+
+(3) In this section,—
+
+**promoter** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+
+**related creditor** means a creditor who is a related entity of the company in administration
+
+**related entity** means, in relation to the company in administration,—
+
+- (a) a promoter; or
+- (b) a relative or spouse of a promoter; or
+- (c) a relative of a spouse of a promoter; or
+- (d) a director or shareholder; or
+- (e) a relative or spouse of a director or shareholder; or
+- (f) a relative of a spouse of a director or shareholder; or
+- (g) a related company; or
+- (h) a beneficiary under a trust of which the company in administration is or has at any time been a trustee; or
+- (i) a relative or spouse of that beneficiary; or
+- (j) a relative of a spouse of that beneficiary; or
+- (k) a company one of whose directors is also a director of the company in administration; or
+- (l) a trustee of a trust under which a person (**A**) is a beneficiary, if A is a related entity of the company in administration under this subsection.
+
+Corporations Act 2001 (Australia) s 600A
+
+<details><summary>Amendment history</summary>
+
+- Section 239AM: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321537"></a>
 
 ### Subpart 7 First creditors' meeting to appoint creditors' committee
 
+<details><summary>Amendment history</summary>
+
+- Subpart 7: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321538"></a>
 
 #### 239AN Administrator must call first creditors' meeting
 
-*\[Not-in-force\]*
+(1) The administrator must call the first creditors' meeting to—
+
+- (a) decide whether to appoint a creditors' committee and, if so, to appoint its members; and
+- (b) decide whether to replace the administrator.
+
+(2) The meeting must be held within 8 working days after the date on which the administration began.
+
+Corporations Act 2001 (Australia) s 436E(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 239AN: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321539"></a>
 
 #### 239AO Notice of first and subsequent creditors' meetings
 
-*\[Not-in-force\]*
+(1) The administrator must call the first and subsequent creditors' meetings by—
+
+- (a) giving written notice of the meeting to as many of the company's creditors as reasonably practicable; and
+- (b) advertising the meeting in accordance with [section 3(1)(b)](#DLM319997).
+
+(2) The administrator must take the steps in subsection (1) not less than 5 working days before the meeting.
+
+Corporations Act 2001 (Australia) s 436E(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 239AO: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321540"></a>
 
 #### 239AP Administrator must table interests statement
 
-*\[Not-in-force\]*
+(1) The administrator must table at the first creditors' meeting an interests statement that complies with subsection (2).
+
+(2) The interests statement must disclose whether the administrator, or a firm of which the administrator is a partner, has a relationship (whether professional, business, or personal) with the company in administration, or any of its officers, shareholders, or creditors.
+
+(3) The administrator must, before tabling the interests statement, make the inquiries that are reasonably necessary for ensuring that the interests statement is complete.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AP: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321541"></a>
 
 #### 239AQ Functions of creditors' committee
 
-*\[Not-in-force\]*
+(1) The functions of the creditors' committee of a company in administration are—
+
+- (a) to consult with the administrator about matters relating to the administration; and
+- (b) to receive and consider reports by the administrator.
+
+(2) The committee must not give directions to the administrator, but the administrator must report to the committee about matters relating to the administration as and when the committee reasonably requires.
+
+Corporations Act 2001 (Australia) s 436F
+
+<details><summary>Amendment history</summary>
+
+- Section 239AQ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321542"></a>
 
 #### 239AR Membership of creditors' committee
 
-*\[Not-in-force\]*
+A person may be a member of the creditors' committee only if he or she is—
+
+- (a) a creditor of the company; or
+- (b) the agent of a creditor under a general power of attorney; or
+- (c) authorised in writing by a creditor to be a member.
+
+Corporations Act 2001 (Australia) s 436G
+
+<details><summary>Amendment history</summary>
+
+- Section 239AR: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321543"></a>
 
 ### Subpart 8 Watershed meeting
 
+<details><summary>Amendment history</summary>
+
+- Subpart 8: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321544"></a>
 
 #### 239AS What watershed meeting is
 
-*\[Not-in-force\]*
+The watershed meeting is the meeting of creditors called by the administrator to decide the future of the company and, in particular, whether the company and the deed administrator should execute a deed of company arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AS: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321545"></a>
 
 #### 239AT Administrator must convene watershed meeting
 
-*\[Not-in-force\]*
+(1) The administrator must convene the watershed meeting within the convening period.
+
+(2) The **convening period** is the period of 20 working days after the date on which the administrator is appointed, and includes any period for which it is extended under subsection (3).
+
+(3) The Court may, on the administrator's application, extend the convening period.
+
+(4) The application to extend may be made before or after the convening period has expired.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AT: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321546"></a>
 
 #### 239AU Notice of watershed meeting
 
-*\[Not-in-force\]*
+(1) The administrator must convene the watershed meeting by—
+
+- (a) giving written notice of the meeting to as many of the company's creditors as reasonably practicable; and
+- (b) advertising the meeting in accordance with [section 3(1)(b)](#DLM319997).
+
+(2) The administrator must take the steps in subsection (1) not less than 5 working days before the meeting.
+
+(3) The following documents must accompany the notice of the watershed meeting that is sent to the company's creditors:
+
+- (a) a report by the administrator about—
+  - (i) the company's business, property, affairs, and financial circumstances; and
+  - (ii) any other matter material to the creditors' decisions to be considered at the meeting; and
+- (b) a statement setting out the administrator's opinion, with reasons for that opinion, about each of the following matters:
+  - (i) whether it would be in the creditors' interests for the company to execute a deed of company arrangement:
+  - (ii) whether it would be in the creditors' interests for the administration to end:
+  - (iii) whether it would be in the creditors' interests for the company to be placed in liquidation; and
+- (c) if a deed of company arrangement is proposed, a statement setting out the details of the proposed deed.
+
+Corporations Act 2001 (Australia) s 439A(3), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section 239AU: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321547"></a>
 
 #### 239AV When watershed meeting must be held
 
-*\[Not-in-force\]*
+The watershed meeting must be held within 5 working days after the end of the convening period or extended convening period, as the case may be.
+
+Corporations Act 2001 (Australia) s 439A(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 239AV: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321548"></a>
 
 #### 239AW Directors must attend watershed meeting
 
-*\[Not-in-force\]*
+(1) The directors of the company must attend the watershed meeting, including any occasion to which the meeting is adjourned, but cannot be required to answer questions at the meeting.
+
+(2) A director need not attend the watershed meeting if—
+
+- (a) the director has a valid reason for not attending; or
+- (b) the administrator or the creditors by resolution have excused the director from attending.
+
+(3) A director attending the watershed meeting must leave for all or part of the remainder of the meeting if required by a resolution of the creditors to do so.
+
+(4) A director who contravenes subsection (1) commits an offence, unless subsection (2) applies, and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 239AW: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321549"></a>
 
 #### 239AX Disclosure of voting arrangements
 
-*\[Not-in-force\]*
+The administrator and the directors of the company under administration must, before the meeting votes on any resolution, inform the meeting of any voting arrangement of which the administrator or a director, as the case may be, is aware that requires 1 or more creditors to vote in a particular way on any resolution that will or may be voted on by the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AX: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321550"></a>
 
 #### 239AY Court may order that pooled property owners are separate class
 
-*\[Not-in-force\]*
+(1) On the application of the administrator, the Court may order that, for the limited purposes of this section only, pooled property owners are a separate class.
+
+(2) In this section—
+
+**pooled property owners** means all the owners or lessors of property that is pooled in a single enterprise forming part of the business of a company in administration
+
+**requisite majority** means a majority in number representing 75% in value of the pooled property owners voting in person or by proxy vote or by postal vote
+
+**resolution** means a resolution that the company in administration execute the deed of company arrangement specified in the resolution.
+
+(3) Each pooled property owner is bound by the deed of company arrangement as if that person had voted in favour of the resolution at the watershed meeting if—
+
+- (a) the Court has ordered that the pooled property owners are a separate class; and
+- (b) at the watershed meeting the creditors (including the pooled property owners) approved the resolution; and
+- (c) the requisite majority of the pooled property owners were included in the creditors who voted in favour of the resolution.
+
+(4) It is not necessary that a separate meeting of the pooled property owners be held for the purpose of voting on the resolution.
+
+(5) Subsection (3) applies no matter what [sections 239ACS](#DLM321601) and [239ACT](#DLM321602) say.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AY: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321551"></a>
 
 #### 239AZ Adjournment of watershed meeting
 
-*\[Not-in-force\]*
+(1) The watershed meeting may be adjourned, but only to a day that is not more than 30 working days after the first day on which the meeting was held.
+
+(2) However, the Court may, on the administrator's application, order that the meeting be adjourned for more than 30 working days.
+
+Corporations Act 2001 (Australia) s 439B(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 239AZ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321552"></a>
 
 #### 239ABA What creditors may decide at watershed meeting
 
-*\[Not-in-force\]*
+At the watershed meeting, the creditors may—
+
+- (a) resolve that the company execute a deed of company arrangement specified in the resolution (and it does not matter that the deed to be executed differs from any proposed deed of which details were given in the notice of the meeting); or
+- (b) resolve that the administration should end; or
+- (c) unless the company is already in liquidation, by resolution appoint a liquidator.
+
+Corporations Act 2001 (Australia) s 439C
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABA: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321553"></a>
 
 #### 239ABB What happens if proposed deed not fully approved at watershed meeting
 
-*\[Not-in-force\]*
+(1) If, at the watershed meeting, the creditors resolve that the company execute a deed of company arrangement, but the proposed deed is not fully approved at the meeting, then the administrator must take the steps set out in [section 239ACP](#DLM321598) (briefly, the administrator must draft a deed and circulate it to creditors).
+
+(2) The administrator must inform the creditors at the watershed meeting that—
+
+- (a) they have the right to inspect and comment on the draft deed; and
+- (b) the administrator has the ultimate responsibility for drafting the deed and the executed deed may differ from the draft.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABB: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321554"></a>
 
 ### Subpart 9 Protection of company's property during administration
 
+<details><summary>Amendment history</summary>
+
+- Subpart 9: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321555"></a>
 
 #### 239ABC Charge unenforceable
 
-*\[Not-in-force\]*
+Subject to [subpart 10](#DLM321563), a person must not, during the administration of a company, enforce a charge over the property of the company, except—
+
+- (a) with the administrator's written consent; or
+- (b) with the permission of the Court.
+
+Corporations Act 2001 (Australia) s 440B
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABC: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321556"></a>
 
 #### 239ABD Owner or lessor must not recover property used by company
 
-*\[Not-in-force\]*
+During the administration of a company, the owner or lessor of property that was used or occupied by, or is in the possession of, the company must not take possession of the property or otherwise recover it, except—
+
+- (a) with the administrator's written consent; or
+- (b) with the permission of the Court.
+
+Corporations Act 2001 (Australia) s 440C
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABD: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321557"></a>
 
 #### 239ABE Proceeding must not be begun or continued
 
-*\[Not-in-force\]*
+During the administration of a company, a proceeding in a court against the company or in relation to any of its property must not be begun or continued, except—
+
+- (a) with the administrator's written consent; or
+- (b) with the permission of the Court and in accordance with the terms that the Court imposes.
+
+Corporations Act 2001 (Australia) s 440D
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABE: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321558"></a>
 
 #### 239ABF Administrator not liable in damages for refusing consent
 
-*\[Not-in-force\]*
+An administrator is not liable in damages for a refusal to give an approval or consent for the purposes of this subpart.
+
+Corporations Act 2001 (Australia) s 440E
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABF: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321559"></a>
 
 #### 239ABG Enforcement process halted
 
-*\[Not-in-force\]*
+During the administration of a company, an enforcement process in relation to the company's property must not be begun or continued except with the permission of the Court and in accordance with the terms that the Court imposes.
+
+Corporations Act 2001 (Australia) s 440F
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABG: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321560"></a>
 
 #### 239ABH Duties of court officer in relation to company's property
 
-*\[Not-in-force\]*
+(1) This section applies to a court officer, that is, a sheriff or registrar or other appropriate officer of the court, who receives written notice that a company is in administration.
+
+(2) During the administration, the court officer must not—
+
+- (a) take action to sell property of the company under an execution process; or
+- (b) pay to a person (other than the administrator)—
+  - (i) proceeds of the sale of the company's property (at any time) under an execution process; or
+  - (ii) money of the company seized (at any time) under an execution process; or
+  - (iii) money paid (at any time) to avoid seizure or sale of property of the company under an execution process; or
+- (c) take action in relation to the attachment of a debt due to the company; or
+- (d) pay to any person (other than the administrator) money received because of the attachment of a debt due to the company.
+
+(3) The court officer must deliver to the administrator any property of the company that is in the court officer's possession under an execution process (whenever begun).
+
+(4) The court officer must pay to the administrator all proceeds or money of a kind referred to in subsection (2)(b) or (d) that—
+
+- (a) are in the court officer's possession; or
+- (b) have been paid into the court and have not since been paid out.
+
+(5) The costs of the execution or attachment are a first charge over property delivered under subsection (3) or proceeds or money paid under subsection (4).
+
+(6) In order to give effect to a charge under subsection (5) on proceeds or money the court officer may retain, on behalf of the person entitled to the charge, so much of the proceeds as the court officer thinks necessary.
+
+(7) The court may, if it is satisfied that it is appropriate to do so, permit the court officer to take action, or make a payment, that subsection (2) would otherwise prevent.
+
+(8) A person who buys property in good faith under a sale under an execution process obtains a good title to the property as against the company and the administrator, despite anything else in this section.
+
+Corporations Act 2001 (Australia) s 440G
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABH: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321561"></a>
 
 #### 239ABI *Lis pendens* taken to exist
 
-*\[Not-in-force\]*
+(1) This section has effect only for the purposes of a law about the effect of a *lis pendens* on purchasers or mortgagees.
+
+(2) During the administration of a company, an application for the appointment of a liquidator to the company is taken to be pending.
+
+(3) An application that is taken because of subsection (2) to be pending constitutes a *lis pendens*.
+
+Corporations Act 2001 (Australia) s 440H
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABI: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321562"></a>
 
 #### 239ABJ Administration not to trigger enforcement of guarantee of liability of director or relative
 
-*\[Not-in-force\]*
+(1) During the administration of a company, except with the Court's permission and in accordance with the terms that the Court may impose, a guarantee of a liability of the company must not be enforced against—
+
+- (a) a director of the company; or
+- (b) that person's spouse or relative.
+
+(2) In this section, **liability** means a debt, liability, or other obligation.
+
+Corporations Act 2001 (Australia) s 440J(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABJ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321563"></a>
 
 ### Subpart 10 Rights of secured creditor, owner, or lessor
 
+<details><summary>Amendment history</summary>
+
+- Subpart 10: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321564"></a>
 
 #### 239ABK Meaning of terms used in this subpart
 
-*\[Not-in-force\]*
+In this subpart, unless the context otherwise requires,—
+
+**decision period** means, in relation to a secured creditor holding a charge over property of a company in administration, the period that—
+
+- (a) begins—
+  - (i) if notice of the appointment of the administrator must be given to the secured creditor under [section 239ADW(1)(c)](#DLM321636), on the day when that notice is given; or
+  - (ii) in any other case, on the day when the administration begins; and
+- (b) ends at the end of the tenth working day after the day when it begins
+
+**enforce**, in relation to a charge over property of a company in administration, includes—
+
+- (a) to appoint a receiver of property of the company under a power contained in an instrument relating to the charge; or
+- (b) to obtain an order for the appointment of a receiver of that property for the purpose of enforcing the charge; or
+- (c) to enter into possession, or assume control, of that property for that purpose; or
+- (d) to appoint a person to enter into possession or assume control (whether as agent for the secured creditor or for the company) for that purpose; or
+- (e) to exercise, as secured creditor or as a receiver or person so appointed, a right, power, or remedy existing because of the charge, whether arising under an instrument relating to the charge, under a written or unwritten law, or otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABK: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321565"></a>
 
 #### 239ABL If secured creditor acts before or during decision period
 
-*\[Not-in-force\]*
+(1) This section applies if—
+
+- (a) the whole, or substantially the whole, of the property of a company in administration is subject to a charge; and
+- (b) before or during the decision period, the secured creditor enforces the charge in relation to all property of the company subject to the charge, whether or not the charge is enforced in the same way in relation to all that property.
+
+(2) This section also applies if—
+
+- (a) a company is in administration; and
+- (b) the same person is the secured creditor in relation to each of 2 or more charges over the property of the company; and
+- (c) the property of the company (in this subsection called the **charged property**) subject to the respective charges together constitutes the whole, or substantially the whole, of the company's property; and
+- (d) before or during the decision period, the secured creditor enforces together the charges in relation to all the charged property—
+  - (i) whether or not the charges are enforced in the same way in relation to all the charged property; and
+  - (ii) whether or not any of the charges is enforced in the same way in relation to all the property of the company subject to that charge; and
+  - (iii) in so far as the charges are enforced in relation to property of the company in a way referred to in paragraph (a), (b), or (d) of the definition of enforce in [section 239ABK](#DLM321564), whether or not the same person is appointed in respect of all of the last-mentioned property.
+
+(3) Nothing in [section 239ABC](#DLM321555) or in an order under [section 239ABO](#DLM321568) prevents any of the following persons from enforcing the charge:
+
+- (a) the secured creditor:
+- (b) a receiver or person appointed as mentioned in paragraph (a), (b), or (d) of the definition of enforce in [section 239ABK](#DLM321564) as that definition applies in relation to the charge, or any of the charges (even if appointed after the decision period).
+
+(4) [Section 239Z](#DLM321521) does not apply in relation to a transaction or dealing that affects property of the company and is entered into by the secured creditor or a receiver or person of a kind referred to in subsection (3)(b) in the performance or exercise of a function or power as that secured creditor, receiver, or person, as the case may be.
+
+Corporations Act 2001 (Australia) s 441A
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABL: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321566"></a>
 
 #### 239ABM If enforcement of charges begins before administration
 
-*\[Not-in-force\]*
+(1) This section applies if, before the beginning of the administration of a company, a secured creditor, receiver, or other person, for the purpose of enforcing a charge over the property,—
+
+- (a) entered into possession, or assumed control, of the property of the company; or
+- (b) entered into an agreement to sell the property; or
+- (c) made arrangements for the property to be offered for sale by public auction; or
+- (d) publicly invited tenders for the purchase of the property; or
+- (e) exercised any other power in relation to the property.
+
+(2) Nothing in [section 239ABC](#DLM321555) prevents the secured creditor, receiver, or other person from enforcing the charge in relation to the property.
+
+(3) [Section 239Z](#DLM321521) does not apply in relation to a transaction or dealing that affects the property and is entered into, as the case may be,—
+
+- (a) in the exercise of a power of the secured creditor as secured creditor; or
+- (b) in the performance or exercise of a function or power of the receiver or other person.
+
+Corporations Act 2001 (Australia) s 441B
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABM: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321567"></a>
 
 #### 239ABN Charge over perishable property
 
-*\[Not-in-force\]*
+(1) This section applies if perishable property of a company in administration is subject to a charge.
+
+(2) Nothing in [section 239ABC](#DLM321555) prevents the secured creditor, a receiver, or a person appointed (at any time) as mentioned in paragraph (a), (b), or (d) of the definition of enforce in [section 239ABK](#DLM321564) from enforcing the charge, so far as it is a charge over perishable property.
+
+(3) [Section 239Z](#DLM321521) does not apply in relation to a transaction or dealing that affects perishable property of the company and is entered into, as the case may be,—
+
+- (a) in the exercise of a power of the secured creditor as secured creditor; or
+- (b) in the performance or exercise of a function or power of the receiver or other person.
+
+Corporations Act 2001 (Australia) s 441C
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABN: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321568"></a>
 
 #### 239ABO Court may limit powers of secured creditor, etc, in relation to property subject to charge
 
-*\[Not-in-force\]*
+(1) This section—
+
+- (a) applies if,—
+  - (i) for the purpose of enforcing a charge over property of a company, the secured creditor, a receiver, or other person does an act of a kind referred to in section [239ABM(1)](#DLM321566); and
+  - (ii) the company is in administration when the secured creditor, receiver, or other person does that act, or an administrator is later appointed to the company:
+- (b) does not apply in a case where [section 239ABL](#DLM321565) applies.
+
+(2) On an application by the administrator, the Court may order the secured creditor, receiver, or other person not to perform specified functions or exercise specified powers, except as permitted by the order.
+
+(3) The Court may make an order only if satisfied that what the administrator proposes to do during the administration will adequately protect the secured creditor's interests.
+
+(4) An order—
+
+- (a) may be made only, and has effect only, during the administration; and
+- (b) has effect despite [section 239ABM](#DLM321566) and [239ABN](#DLM321567).
+
+Corporations Act 2001 (Australia) s 441D
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABO: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321569"></a>
 
 #### 239ABP Giving notice under security agreement
 
-*\[Not-in-force\]*
+[Section 239ABC](#DLM321555) does not prevent a person from giving a notice under the provisions of a security agreement.
+
+Corporations Act 2001 (Australia) s 441E
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABP: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321570"></a>
 
 #### 239ABQ If recovery of property begins before administration
 
-*\[Not-in-force\]*
+(1) This section applies if, before the beginning of the administration of a company, a receiver or other person, for the purpose of enforcing a right of the owner or lessor of the property to take possession of the property or otherwise recover it,—
+
+- (a) entered into possession of, or assumed control of, property used or occupied by, or in the possession of, the company; or
+- (b) exercised any other power in relation to the property.
+
+(2) [Section 239ABD](#DLM321556) does not prevent the receiver or other person from performing a function, or exercising a power, in relation to the property.
+
+(3) [Section 239Z](#DLM321521) does not apply in relation to a transaction or dealing that affects the property and is entered into in the performance or exercise of a function or power of the receiver or other person.
+
+Corporations Act 2001 (Australia) s 441F
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABQ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321571"></a>
 
 #### 239ABR Recovering perishable property
 
-*\[Not-in-force\]*
+(1) Nothing in [section 239ABD](#DLM321556) prevents a person from taking possession of, or otherwise recovering, perishable property.
+
+(2) [Section 239Z](#DLM321521) does not apply in relation to a transaction or dealing that affects perishable property and is entered into for the purpose of enforcing a right of the owner or lessor of the property to take possession of the property or otherwise recover it.
+
+Corporations Act 2001 (Australia) s 441G
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABR: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321572"></a>
 
 #### 239ABS Court may limit powers of receiver, etc, in relation to property used by company
 
-*\[Not-in-force\]*
+(1) This section applies if,—
+
+- (a) for the purpose of enforcing a right of the owner or lessor of property used or occupied by, or in the possession of, a company to take possession of the property or otherwise recover it, a person—
+  - (i) enters into possession, or assumes control, of the property; or
+  - (ii) exercises any other power in relation to the property; and
+- (b) the company is in administration when the person does so, or an administrator is later appointed to the company.
+
+(2) On an application by the administrator, the Court may order the person not to perform specified functions, or exercise specified powers, in relation to the property, except as permitted by the order.
+
+(3) The Court may make an order only if satisfied that what the administrator proposes to do during the administration will adequately protect the interests of the owner or lessor.
+
+(4) An order—
+
+- (a) may be made only, and has effect only, during the administration; and
+- (b) has effect despite sections [239ABQ](#DLM321570) and [239ABR](#DLM321571).
+
+Corporations Act 2001 (Australia) s 441H
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABS: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321573"></a>
 
 #### 239ABT Giving notice under agreement about property
 
-*\[Not-in-force\]*
+Nothing in [section 239ABD](#DLM321556) prevents a person from giving a notice to a company under an agreement relating to property that is used or occupied by, or is in the possession of, the company.
+
+Corporations Act 2001 (Australia) s 441J
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABT: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321574"></a>
 
 ### Subpart 11 Interface with liquidation
 
+<details><summary>Amendment history</summary>
+
+- Subpart 11: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321575"></a>
 
 #### 239ABU When liquidator may be appointed to company in administration
 
-*\[Not-in-force\]*
+A liquidator may be appointed to a company in administration—
+
+- (a) by the Court, on an application for the appointment of a liquidator under [section 241(2)(c)](#DLM321678); or
+- (b) by resolution of the creditors at the watershed meeting or at a meeting convened under [section 239ADF](#DLM321616) to consider the termination of the deed of company arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABU: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321576"></a>
 
 #### 239ABV Court may adjourn application for liquidation
 
-*\[Not-in-force\]*
+The Court may adjourn an application under [section 241(2)(c)](#DLM321678) for the appointment of a liquidator of a company in administration if the Court is satisfied that it is in the interests of the company's creditors for the company to continue in administration rather than be placed in liquidation.
+
+Corporations Act 2001 (Australia) s 440A(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABV: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321577"></a>
 
 #### 239ABW Court must not appoint interim liquidator if administration in creditors' interests
 
-*\[Not-in-force\]*
+The Court must not appoint an interim liquidator of a company in administration if the Court is satisfied that it is in the interests of the company's creditors for the company to continue in administration rather than have an interim liquidator appointed.
+
+Corporations Act 2001 (Australia) s 440A(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABW: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321578"></a>
 
 #### 239ABX Effect of appointment of liquidator
 
-*\[Not-in-force\]*
+The appointment of a liquidator to a company in administration ends the administration.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABX: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321579"></a>
 
 #### 239ABY Former administrator is default liquidator
 
-*\[Not-in-force\]*
+In the case of the appointment of a liquidator to a company in administration by the creditors, the former administrator is the liquidator if—
+
+- (a) the creditors' resolution does not nominate a person for appointment; or
+- (b) the person nominated is disqualified from acting as the liquidator or has not consented in writing; or
+- (c) the person nominated is for any other reason unable or unwilling to act as liquidator.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABY: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321580"></a>
 
 #### 239ABZ Person in control of company must lodge revised report with Registrar
 
-*\[Not-in-force\]*
+(1) This section applies when a liquidator is appointed to a company that is in administration or under a deed of company arrangement.
+
+(2) The administrator or, if the company is under a deed of company arrangement, the deed administrator must as soon as practicable lodge the following documents with the Registrar:
+
+- (a) a copy of the administrator's report that accompanied the notice to creditors of the watershed meeting; and
+- (b) a further report updating the administrator's report with any matters of which the administrator or deed administrator is aware that—
+  - (i) are not referred to in the administrator's report, or have changed since that report; and
+  - (ii) affect the financial position of the company.
+
+(3) If there is no administrator or deed administrator acting when the company is placed in liquidation, the director or directors of the company at the date of liquidation must take the steps described in subsection (2) as if they were the administrator or deed administrator.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABZ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321581"></a>
 
 #### 239ACA Act of administrator in good faith must not be set aside in liquidation
 
-*\[Not-in-force\]*
+A payment made, transaction entered into, or any other act or thing done, in good faith, by or with the consent of the administrator of a company in administration, must not be set aside in a liquidation of the company.
+
+Corporations Act 2001 (Australia) s 451C(b)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACA: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321582"></a>
 
 #### 239ACB Voidable transactions
 
-*\[Not-in-force\]*
+(1) The voidable transaction provisions do not apply to a transaction by a company in administration if the transaction is—
+
+- (a) carried out by or with the authority of the administrator or deed administrator; or
+- (b) specifically authorised by the deed of company arrangement and carried out by the deed administrator.
+
+(2) In this section, **voidable transaction provisions** means [sections 292 to 296](#DLM321975).
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACB: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321583"></a>
 
 ### Subpart 12 Deed administrator
 
+<details><summary>Amendment history</summary>
+
+- Subpart 12: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321584"></a>
 
 #### 239ACC Who is deed administrator
 
-*\[Not-in-force\]*
+The administrator of the company is the deed administrator, unless the creditors at the watershed meeting by resolution appoint someone else to be the deed administrator.
+
+Corporations Act 2001 (Australia) s 444A(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACC: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321585"></a>
 
 #### 239ACD Who may be appointed deed administrator
 
-*\[Not-in-force\]*
+(1) A natural person who is not disqualified under subsection (2) may be appointed deed administrator.
+
+(2) Unless the Court orders otherwise, a person is disqualified from appointment as a deed administrator if that person is—
+
+- (a) disqualified under [section 280(1)](#DLM321952) from acting as a liquidator of the company; or
+- (b) prohibited from being a deed administrator by an order made under [section 239ADV](#DLM321634).
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACD: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321586"></a>
 
 #### 239ACE Deed administrator must consent in writing
 
-*\[Not-in-force\]*
+A person must not be appointed deed administrator unless that person has consented in writing and has not withdrawn the consent at the time when the deed of company arrangement is executed.
+
+Corporations Act 2001 (Australia) s 448A
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACE: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321587"></a>
 
 #### 239ACF Appointment of deed administrator must not be revoked
 
-*\[Not-in-force\]*
+Except in the case of removal by the Court, the appointment of the deed administrator must not be revoked.
+
+Corporations Act 2001 (Australia) s 449A
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACF: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321588"></a>
 
 #### 239ACG Appointment of 2 or more deed administrators
 
-*\[Not-in-force\]*
+(1) Two or more persons may be appointed deed administrators in any case where this Act provides for the appointment of a deed administrator.
+
+(2) If 2 or more persons are appointed deed administrators jointly,—
+
+- (a) a deed administrator's function or power may be performed or exercised by any 1 of them, or by any 2 or more of them together, except so far as the order, instrument, or resolution appointing them provides otherwise; and
+- (b) a reference in this Act to a deed administrator or the deed administrator refers to whichever 1 or more of the deed administrators the case requires.
+
+Corporations Act 2001 (Australia) s 451B
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACG: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321589"></a>
 
 #### 239ACH When office of deed administrator vacant
 
-*\[Not-in-force\]*
+The office of the deed administrator is vacant if the deed administrator—
+
+- (a) resigns; or
+- (b) becomes disqualified from appointment as a deed administrator (*see* [section 239ACD(2)](#DLM321585)); or
+- (c) is removed by the Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACH: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321590"></a>
 
 #### 239ACI Deed administrator may resign
 
-*\[Not-in-force\]*
+The deed administrator may resign by giving written notice to the company.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACI: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321591"></a>
 
 #### 239ACJ Removal of deed administrator
 
-*\[Not-in-force\]*
+(1) The Court may—
+
+- (a) remove the deed administrator, and appoint a person in his or her place; or
+- (b) appoint a new deed administrator, if the deed of company arrangement has not yet terminated but for some reason no deed administrator is acting.
+
+(2) The Court may make an order under subsection (1) on the application of a creditor of the company, a shareholder, the liquidator (if the company is in liquidation), or the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACJ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321592"></a>
 
 #### 239ACK Remuneration of deed administrator
 
-*\[Not-in-force\]*
+(1) The deed administrator is entitled to charge reasonable remuneration for carrying out his or her duties and exercising his or her powers as deed administrator.
+
+(2) The Court may, on the application of the deed administrator, a director or officer of the company, a creditor, or a shareholder, review or fix the deed administrator's remuneration at a level that is reasonable in the circumstances.
+
+(3) A creditor or shareholder may make an application under subsection (2) only with the leave of the Court.
+
+1993 No 105 ss 276(1), 284(1)(e)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACK: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321593"></a>
 
 #### 239ACL Deed administrator may sell shares in company
 
-*\[Not-in-force\]*
+(1) The deed administrator may sell existing shares in the company—
+
+- (a) with the consent of the shareholder in question; or
+- (b) if the shareholder does not consent, with the permission of the Court given on an application of the deed administrator.
+
+(2) The shareholder concerned, a creditor, or the Registrar may oppose an application by the administrator for the Court's permission.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACL: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321594"></a>
 
 ### Subpart 13 Execution and effect of deed of company arrangement
 
+<details><summary>Amendment history</summary>
+
+- Subpart 13: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321595"></a>
 
 #### 239ACM When this subpart applies
 
-*\[Not-in-force\]*
+This subpart applies when the creditors, at the watershed meeting, have resolved that the company execute a deed of company arrangement.
+
+Corporations Act 2001 (Australia) s 444A(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACM: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321596"></a>
 
 #### 239ACN Preparation and contents of deed
 
-*\[Not-in-force\]*
+(1) The deed administrator must prepare a document that sets out the terms of the deed.
+
+(2) The document must also specify the following:
+
+- (a) who the deed administrator is:
+- (b) the property of the company (whether or not it is already owned by the company when it executes the deed) that will be available to pay creditors:
+- (c) the nature and duration of any moratorium period for which the deed provides:
+- (d) to what extent the company will be released from its debts:
+- (e) the conditions (if any) for the deed to come into operation:
+- (f) the conditions (if any) for the deed to continue in operation:
+- (g) the circumstances in which the deed terminates:
+- (h) the order in which the proceeds of realisation of the property referred to in paragraph (b) will be distributed among creditors who are bound by the deed:
+- (i) the day (which is called the **cut-off day** and which must not be later than the day when the administration began) on or before which creditors' claims must have arisen if they are to be admissible under the deed.
+
+(3) The document is treated as including any prescribed provisions, except those prescribed provisions that the document expressly excludes.
+
+Corporations Act 2001 (Australia) s 444A(3)–(5)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACN: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321597"></a>
 
 #### 239ACO Execution of deed
 
-*\[Not-in-force\]*
+(1) The deed is a deed of company arrangement when it is executed by both the company in administration and the deed administrator.
+
+(2) The deadline for the execution of the deed by the company and the deed administrator is—
+
+- (a) 15 working days after the watershed meeting has approved it; or
+- (b) the further time that the Court allows, if the deed administrator has applied to the Court for an extension before the end of the initial period of 15 working days after approval.
+
+(3) The company may not execute the deed unless the board of the company has, by resolution, authorised the deed to be executed by the company or on its behalf.
+
+(4) Subsection (3) has effect despite [section 239X](#DLM321519), but does not limit the functions and powers of the administrator of the company.
+
+Corporations Act 2001 (Australia) s 444B
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACO: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321598"></a>
 
 #### 239ACP Procedure if deed not fully approved at watershed meeting
 
-*\[Not-in-force\]*
+(1) If, at the watershed meeting, the creditors resolve that the company execute a deed of company arrangement, but the proposed deed is not fully approved at the meeting, then—
+
+- (a) the administrator must draft the complete deed and circulate it to the creditors within 10 working days after the meeting (called in this section the **preparation period**); and
+- (b) the creditors have a period of 3 working days (called in this section the **inspection period**) after the end of the preparation period in which to inspect and comment on the deed; and
+- (c) the company and the deed administrator must execute the deed within 2 working days (called in this section the **execution period**) after the end of the inspection period.
+
+(2) The Court may extend the preparation period by up to 10 working days, on an application by the administrator, but only if the application is made within the original preparation period.
+
+(3) The Court may extend the execution period by up to 2 working days, on an application by the administrator, but only if the application is made within the original execution period.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACP: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321599"></a>
 
 #### 239ACQ Creditor must not act inconsistently with deed, etc, before execution
 
-*\[Not-in-force\]*
+(1) In this section, **interim period** means the period between a resolution passed at the watershed meeting that the company execute a deed of company arrangement and the sooner of—
+
+- (a) execution of the deed by the company and the deed administrator; or
+- (b) expiry of the period during which the deed may be executed.
+
+(2) In the interim period, in so far as a person would be bound by the deed if it had already been executed, that person—
+
+- (a) must not do anything inconsistent with the deed, except with the permission of the Court; and
+- (b) must not take a step that is prohibited under [section 239ACU](#DLM321603).
+
+Corporations Act 2001 (Australia) s 444C
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACQ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321600"></a>
 
 #### 239ACR Company's failure to execute deed
 
-*\[Not-in-force\]*
+If the creditors at the watershed meeting have passed a resolution that the company execute a deed of company arrangement, and the company fails to do so within the deadline for execution, then, notwithstanding [section 239E(2)(e)](#DLM321197),—
+
+- (a) the administrator must apply for the appointment of a liquidator to the company; or
+- (b) if the company is already in liquidation, the administrator must apply for the liquidation to resume.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACR: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321601"></a>
 
 #### 239ACS Who is bound by deed
 
-*\[Not-in-force\]*
+A deed of company arrangement binds—
+
+- (a) the company's creditors, to the extent provided by [section 239ACT](#DLM321602); and
+- (b) the company; and
+- (c) the company's directors, officers, and shareholders; and
+- (d) the deed administrator.
+
+Corporations Act 2001 (Australia) s 444G
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACS: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321602"></a>
 
 #### 239ACT Extent to which deed binds creditors
 
-*\[Not-in-force\]*
+(1) A deed of company arrangement binds all creditors in respect of claims that arise on or before the cut-off day (*see* [section 239ACN(2)(i)](#DLM321596)) specified in the deed.
+
+(2) This section does not prevent a secured creditor from enforcing or otherwise dealing with the charge, except so far as—
+
+- (a) the deed provides otherwise in relation to a secured creditor who at the watershed meeting voted in favour of the resolution as a result of which the company executed the deed; or
+- (b) the Court orders otherwise under [section 239ACV(1)(a)](#DLM321604).
+
+(3) This section does not affect a right that an owner or lessor of property has in relation to that property, except so far as—
+
+- (a) the deed provides otherwise in relation to an owner or lessor of property who at the watershed meeting voted in favour of the resolution as a result of which the company executed the deed; or
+- (b) the Court orders otherwise under [section 239ACV(1)(b)](#DLM321604).
+
+Corporations Act 2001 (Australia) s 444D
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACT: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321603"></a>
 
 #### 239ACU Person bound by deed must not take steps to liquidate, etc
 
-*\[Not-in-force\]*
+(1) A person who is bound by a deed of company arrangement must not, while the deed is in force,—
+
+- (a) apply, or continue with an application, to the Court for the appointment of a liquidator of the company:
+- (b) except with the Court's permission, begin or continue a proceeding against the company or in relation to any of its property:
+- (c) except with the Court's permission, begin or continue an enforcement process against the company's property.
+
+(2) In this section, **property** includes property used or occupied by the company, or in its possession.
+
+Corporations Act 2001 (Australia) s 444E
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACU: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321604"></a>
 
 #### 239ACV Court may restrain creditors and others from enforcing charge or recovering property
 
-*\[Not-in-force\]*
+(1) The Court may, at any time after creditors have resolved at the watershed meeting that a deed of company arrangement be executed, order that, except as permitted by the order,—
+
+- (a) a secured creditor must not enforce or otherwise deal with the charge; or
+- (b) the owner or lessor of property that is used or occupied by the company or is in the company's possession must not take possession of the property or otherwise recover it.
+
+(2) The Court may make the order only if—
+
+- (a) it is satisfied that achieving the purposes of the deed would be materially adversely affected if the order was not made; and
+- (b) having regard to the terms of the deed and the order, and any other relevant matter, it is satisfied that the interests of the person affected by the order, that is the creditor, property owner, or lessor, will be adequately protected.
+
+(3) An application for an order under this section may be made only,—
+
+- (a) if the deed has not yet been executed, by the administrator; or
+- (b) if the deed has been executed, by the deed administrator.
+
+(4) The Court's order may be made subject to conditions.
+
+Corporations Act 2001 (Australia) s 444F
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACV: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321605"></a>
 
 #### 239ACW Effect of deed on company's debts
 
-*\[Not-in-force\]*
+(1) A deed of company arrangement releases the company from a debt only in so far as—
+
+- (a) the deed provides for the release; and
+- (b) the creditor concerned is bound by the deed.
+
+(2) The release of the company from a debt under subsection (1) does not discharge or otherwise affect the liability of—
+
+- (a) a guarantor of the debt; or
+- (b) a person who has indemnified the creditor concerned against default by the company in relation to the debt.
+
+Corporations Act 2001 (Australia) s 444H
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACW: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321606"></a>
 
 #### 239ACX Court may rule on validity of deed
 
-*\[Not-in-force\]*
+(1) The Court may rule on the validity of a deed of company arrangement if there is doubt, on a specific ground, whether a deed of company arrangement—
+
+- (a) was entered into in accordance with this Part; or
+- (b) complies with this Part.
+
+(2) An application under this section may be made by—
+
+- (a) the deed administrator; or
+- (b) a shareholder or creditor of the company; or
+- (c) the Registrar.
+
+(3) On an application under this section,—
+
+- (a) the Court may declare the deed void or not void:
+- (b) if the deed is void for contravention of a provision of this Part, the Court may validate the deed, or any part of it, provided the Court is satisfied that—
+  - (i) the provision was substantially complied with; and
+  - (ii) no injustice will result for anyone bound by the deed if the contravention is disregarded.
+
+(4) The Court may, if it declares that a provision of the deed is void, vary the deed, but only if the deed administrator consents.
+
+Corporations Act 2001 (Australia) s 445G
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACX: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321607"></a>
 
 ### Subpart 14 Administrator's duty to file accounts
 
+<details><summary>Amendment history</summary>
+
+- Subpart 14: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321608"></a>
 
 #### 239ACY Administrator includes deed administrator
 
-*\[Not-in-force\]*
+In this subpart, unless the context otherwise requires, **administrator** includes a deed administrator.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACY: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321609"></a>
 
 #### 239ACZ Administrator must file accounts
 
-*\[Not-in-force\]*
+(1) Every administrator must file an account with the Registrar for each of the following periods:
+
+- (a) the period of 6 months (or shorter, as the administrator decides) after the day on which the administrator was appointed; and
+- (b) each subsequent period of 6 months during which the administrator holds office; and
+- (c) the period between the last period of the kind referred to in paragraph (b) and the day on which the administrator vacates office.
+
+(2) The administrator must file the account within 20 working days after the end of the period in question.
+
+(3) The account must be in the prescribed form and must show,—
+
+- (a) for each period, the administrator's receipts and payments; and
+- (b) for each period except the first, the aggregates of the administrator's receipts and payments since the day on which the administrator was appointed.
+
+Corporations Act 2001 (Australia) s 432(1), (1A)(a), (b)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACZ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321610"></a>
 
 ### Subpart 15 Variation and termination of deed
 
+<details><summary>Amendment history</summary>
+
+- Subpart 15: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321611"></a>
 
 #### 239ADA Creditors may vary deed
 
-*\[Not-in-force\]*
+The creditors may vary a deed of company arrangement by a resolution passed at a meeting convened under [section 239ADF](#DLM321616), but the variation must not be materially different from the proposed variation set out in the notice of the meeting.
+
+Corporations Act 2001 (Australia) s 445A
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADA: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321612"></a>
 
 #### 239ADB Court may cancel creditors' variation
 
-*\[Not-in-force\]*
+(1) A creditor of a company in administration may apply to the Court for an order cancelling the variation of the deed of company arrangement by the creditors.
+
+(2) On the application, the Court may, if it is just and equitable to do so,—
+
+- (a) cancel or confirm the variation, wholly or in part, on specified conditions (if any); and
+- (b) make any other orders that the Court thinks appropriate.
+
+Corporations Act 2001 (Australia) s 445B
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADB: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321613"></a>
 
 #### 239ADC Termination of deed
 
-*\[Not-in-force\]*
+A deed of company arrangement may be terminated—
+
+- (a) by the Court under section [239ADD](#DLM321614); or
+- (b) by a resolution of the creditors under [section 239ADE](#DLM321615); or
+- (c) automatically, if the deed specifies circumstances in which the deed will terminate, and those circumstances occur.
+
+Corporations Act 2001 (Australia) s 445C
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADC: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321614"></a>
 
 #### 239ADD Termination by Court
 
-*\[Not-in-force\]*
+(1) The Court may terminate a deed of company arrangement on the application of—
+
+- (a) the company; or
+- (b) a creditor; or
+- (c) the deed administrator; or
+- (d) any other interested person.
+
+(2) The Court may terminate a deed of company arrangement if it is satisfied that—
+
+- (a) an information breach has occurred; or
+- (b) there has been a material contravention of the deed by a person bound by it; or
+- (c) effect cannot be given to the deed without injustice or undue delay; or
+- (d) the deed or a provision of it is, an act or omission done or made under the deed was, or an act or omission proposed to be done or made under the deed would be,—
+  - (i) oppressive or unfairly prejudicial to, or unfairly discriminatory against, 1 or more of the creditors; or
+  - (ii) contrary to the interests of the company as a whole; or
+- (e) the deed should be terminated for some other reason.
+
+(3) The Court must not terminate the deed without first taking into account the rights of third parties.
+
+(4) In this section, an **information breach** has occurred if—
+
+- (a) false or misleading information about the company's business, property, affairs, or financial circumstances—
+  - (i) was given to the administrator or the creditors; or
+  - (ii) was contained in a report or statement under [section 239AU(3)](#DLM321546) that accompanied a notice of the watershed meeting at which a resolution that the company execute a deed of company arrangement was passed; or
+- (b) there was an omission from the report or statement referred to in paragraph (a)(ii); and
+- (c) the information or the omission, as the case may be, can reasonably have been expected to be material to the creditors in deciding whether to vote in favour of the resolution that the company execute the deed of company arrangement.
+
+Corporations Act 2001 (Australia) s 445D
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADD: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321615"></a>
 
 #### 239ADE Termination by creditors
 
-*\[Not-in-force\]*
+(1) The creditors, by a resolution passed at a meeting convened under [section 239ADF](#DLM321616), may terminate the deed if there has occurred a material breach of the deed that has not been rectified.
+
+(2) The creditors may also appoint a liquidator if the notice of the meeting sets out a proposed resolution that a liquidator be appointed to the company.
+
+Corporations Act 2001 (Australia) s 445E
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADE: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321616"></a>
 
 #### 239ADF Creditors' meeting to consider proposed variation or termination of deed
 
-*\[Not-in-force\]*
+(1) The deed administrator—
+
+- (a) may at any time convene a meeting of the company's creditors to consider a variation to, or the termination of, the deed; and
+- (b) must convene a meeting if requested to do so in writing by creditors whose claims against the company are not less than 10% in value of the total value of all creditors' claims.
+
+(2) The deed administrator must convene the meeting by—
+
+- (a) giving written notice to as many of the company's creditors as reasonably practicable; and
+- (b) advertising the meeting in accordance with [section 3(1)(b)](#DLM319997).
+
+(3) The administrator must take the steps in subsection (2) not less than 5 working days before the meeting.
+
+(4) The notice given to the creditors must set out any resolution for varying or terminating the deed that is to be considered by the meeting.
+
+(5) The deed administrator must preside at the meeting.
+
+(6) The meeting may be adjourned from time to time.
+
+Corporations Act 2001 (Australia) s 445F
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADF: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321617"></a>
 
 ### Subpart 16 Administrator's liability and indemnity for debts of administration
 
+<details><summary>Amendment history</summary>
+
+- Subpart 16: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321618"></a>
 
-#### 239ADG Administrator not liable for company's debts except as provided in this subpart and in section [239Y](#DLM321520)
+#### 239ADG Administrator not liable for company's debts except as provided in this subpart and in section 239Y
 
-*\[Not-in-force\]*
+The administrator is not liable for the debts of the company except as provided in this subpart and in [section 239Y](#DLM321520).
+
+Corporations Act 2001 (Australia) s 443C
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADG: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321619"></a>
 
 #### 239ADH Administrator liable for general debts
 
-*\[Not-in-force\]*
+(1) The administrator is liable for debts that he or she incurs in the performance or exercise, or purported performance or exercise, of any of his or her functions and powers as administrator, for—
+
+- (a) the purpose of funding the company; or
+- (b) any services rendered; or
+- (c) any goods bought; or
+- (d) any property hired, leased, or occupied.
+
+(2) Subsection (1) has effect despite any agreement to the contrary, but without prejudice to the administrator's rights against the company or anyone else.
+
+Corporations Act 2001 (Australia) s 443A
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADH: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321620"></a>
 
 #### 239ADI Administrator's liability for rent
 
-*\[Not-in-force\]*
+(1) The administrator is personally liable, to the extent specified in subsection (2), for rent and other payments becoming due by the company under an agreement—
+
+- (a) made before the administration began; and
+- (b) relating to the use, possession, or occupation of property by the company.
+
+(2) The administrator is liable for rent and other payments that accrue in the period—
+
+- (a) beginning more than 7 days after the administration begins; and
+- (b) throughout which—
+  - (i) the company continues to use or occupy, or be in possession of, the property; and
+  - (ii) the administration continues; and
+- (c) ending on the earliest of the following:
+  - (i) the end of the administration; or
+  - (ii) the administrator ceasing to hold office; or
+  - (iii) the appointment of a receiver of the property; or
+  - (iv) the appointment of an agent by a secured creditor of the property, under the provisions of a charge over the property, to enter into possession or to assume control of the property; or
+  - (v) when a secured creditor takes possession or assumes control of the property under the provisions of a charge over the property.
+
+(3) The administrator is not taken, because of subsection (2),—
+
+- (a) to have adopted the agreement; or
+- (b) to be liable under the agreement except as set out in subsection (2).
+
+(4) This section does not affect the liability of the company for rent and other payments due under the agreement.
+
+Corporations Act 2001 (Australia) s 443B(1), (2), (7), (9)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADI: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321621"></a>
 
 #### 239ADJ Administrator not liable for rental if non-use notice in force
 
-*\[Not-in-force\]*
+(1) The administrator is not liable under section [239ADI](#DLM321620) for any period for which a non-use notice is in force.
+
+(2) In this section, **non-use notice** means, in relation to the property to which it refers, a notice that—
+
+- (a) is given by the administrator to the owner or the lessor of the property within 7 days after the administration begins; and
+- (b) specifies the property to which it relates; and
+- (c) states that the company does not propose to use the property or otherwise exercise any rights in relation to it.
+
+(3) A non-use notice ceases to have effect if—
+
+- (a) the administrator revokes it by written notice to the owner or lessor; or
+- (b) the company exercises, or purports to exercise, a right in relation to the property.
+
+(4) In subsection (3)(b), the company does not exercise, or purport to exercise, a right in relation to the property merely because the company continues to occupy, or to be in possession of, the property, unless the company—
+
+- (a) also uses the property; or
+- (b) asserts a right, as against the owner or the lessor, to continue to occupy or be in possession.
+
+(5) A non-use notice does not affect the company's liability for rent and other payments.
+
+Corporations Act 2001 (Australia) s 443B(3)–(6)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADJ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321622"></a>
 
 #### 239ADK Court may exempt administrator from liability for rent
 
-*\[Not-in-force\]*
+The Court may exempt an administrator from liability for rent and other payments under [section 239ADI](#DLM321620), but the Court's order does not affect the company's liability.
+
+Corporations Act 2001 (Australia) s 443B(8)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADK: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321623"></a>
 
 #### 239ADL Administrator's indemnity
 
-*\[Not-in-force\]*
+The administrator is indemnified out of the company's property for—
+
+- (a) a personal liability incurred in the due performance of his or her duties, but not a personal liability incurred in bad faith or negligently; and
+- (b) the remuneration to which the administrator is entitled under [section 239O](#DLM321508).
+
+Corporations Act 2001 (Australia) s 443D
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADL: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321624"></a>
 
 #### 239ADM Administrator's right of indemnity has priority over other debts
 
-*\[Not-in-force\]*
+Subject to [section 312](#DLM322807), the administrator's right of indemnity under this subpart has priority over—
+
+- (a) all the company's unsecured debts; and
+- (b) debts of the company secured by a charge of the kind described in [clause 2(1)(b)](#DLM323547) of Schedule 7.
+
+Corporations Act 2001 (Australia) s 443E
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADM: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321625"></a>
 
 #### 239ADN Lien to secure indemnity
 
-*\[Not-in-force\]*
+(1) The administrator has a lien on the company's property to secure a right of indemnity under this subpart.
+
+(2) A lien under subsection (1) has priority over a charge to the same extent as the right of indemnity has priority over debts secured by the relevant charge.
+
+Corporations Act 2001 (Australia) s 443F
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADN: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321626"></a>
 
 ### Subpart 17 Powers of Court
 
+<details><summary>Amendment history</summary>
+
+- Subpart 17: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321627"></a>
 
 #### 239ADO Court's general power
 
-*\[Not-in-force\]*
+(1) The Court may make any order that it thinks appropriate about how this Part is to operate in relation to a particular company.
+
+(2) For example, the Court may terminate the administration under subsection (1) if the Court is satisfied that the administration should end—
+
+- (a) because the company is solvent; or
+- (b) because the provisions of this Part are being abused; or
+- (c) for some other reason.
+
+(3) The Court's order may be made subject to conditions.
+
+(4) The Court may make an order under this section on the application of—
+
+- (a) the company or a shareholder of the company; or
+- (b) a creditor of the company; or
+- (c) the administrator; or
+- (d) the deed administrator; or
+- (e) the Registrar; or
+- (f) any other interested person.
+
+Corporations Act 2001 (Australia) s 447A
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADO: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321628"></a>
 
 #### 239ADP Orders to protect creditors during administration
 
-*\[Not-in-force\]*
+(1) On the application of the Registrar, the Court may make any order that it thinks necessary to protect the interests of the company's creditors while the company is in administration.
+
+(2) On the application of a creditor of a company, the Court may make any order that it thinks necessary to protect the interests of that creditor while the company is in administration.
+
+(3) An order may be made subject to conditions.
+
+Corporations Act 2001 (Australia) s 447B
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADP: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321629"></a>
 
 #### 239ADQ Court may rule on validity of administrator's appointment
 
-*\[Not-in-force\]*
+(1) If there is doubt, on a specific ground, as to the validity of the appointment of a person as administrator or deed administrator, any of the following persons may apply to the Court for a ruling on the validity of the appointment:
+
+- (a) the person appointed; or
+- (b) the company in question; or
+- (c) any of the company's creditors.
+
+(2) In ruling that the appointment is invalid, the Court is not limited to the grounds specified in the application.
+
+Corporations Act 2001 (Australia) s 447C
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADQ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321630"></a>
 
 #### 239ADR Administrator may seek directions
 
-*\[Not-in-force\]*
+(1) The administrator or the deed administrator may apply to the Court for directions in relation to the performance or exercise of any of the administrator's functions and powers.
+
+(2) The deed administrator may apply to the Court for directions in relation to the operation of, or giving effect to, the deed.
+
+Corporations Act 2001 (Australia) s 447D
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADR: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321631"></a>
 
 #### 239ADS Court may supervise administrator or deed administrator
 
-*\[Not-in-force\]*
+(1) The Court may make any order it thinks just if it is satisfied that—
+
+- (a) the administrator's or the deed administrator's management of the company's business, property, or affairs is prejudicial to the interests of some or all of the company's creditors or shareholders; or
+- (b) the administrator's or deed administrator's conduct or proposed conduct has been or is or will be prejudicial to those interests.
+
+(2) An application for an order under this section may be made by—
+
+- (a) a creditor or shareholder of the company in question; or
+- (b) the Registrar.
+
+Corporations Act 2001 (Australia) s 447E(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADS: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321632"></a>
 
 #### 239ADT Court may order administrator or deed administrator to remedy default
 
-*\[Not-in-force\]*
+(1) The Court may order an administrator or deed administrator to remedy his or her default.
+
+(2) Examples of default include the following:
+
+- (a) the administrator or deed administrator has failed, as required by this Act or otherwise by law, to make or file any return, account, or other document or to give a notice, and has not remedied the default within 10 working days after service on him or her of a notice by a shareholder or creditor of the company in administration requiring that the default be remedied:
+- (b) the administrator or deed administrator has failed, after being required at any time by the liquidator of the company to do so,—
+  - (i) to render proper accounts of, and to vouch, his or her receipts and payments as administrator or deed administrator:
+  - (ii) to pay to the liquidator the amount properly payable to the liquidator.
+
+(3) An application for an order under this section may be made by—
+
+- (a) a shareholder or creditor of the company, in the case of a default referred to in subsection (2)(a):
+- (b) the liquidator, in the case of a default referred to in subsection (2)(b):
+- (c) in any case, by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADT: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321633"></a>
 
 #### 239ADU Court's power when office of administrator or deed administrator vacant, etc
 
-*\[Not-in-force\]*
+(1) The Court may make any order it thinks just if it is satisfied that,—
+
+- (a) in the case of a company in administration, the office of the administrator is vacant or no administrator is acting; or
+- (b) in the case of a deed of company arrangement that is still in force, the office of the deed administrator is vacant or no deed administrator is acting.
+
+(2) An application for an order under this section may be made by—
+
+- (a) a creditor or shareholder of the company; or
+- (b) if the company is in liquidation, the liquidator; or
+- (c) the Registrar.
+
+Corporations Act 2001 (Australia) s 447E(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADU: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321634"></a>
 
 #### 239ADV Prohibition order
 
-*\[Not-in-force\]*
+(1) The Court must make a prohibition order in relation to a person if it is shown to the satisfaction of the Court that that person is unfit to act as administrator or deed administrator by reason of persistent failures to comply or the seriousness of a failure to comply.
+
+(2) The period of the order is a matter for the discretion of the Court and the Court may make a prohibition period for an indefinite period.
+
+(3) A person to whom a prohibition order applies must not act as an administrator or deed administrator in a current or other administration.
+
+(4) The Court may make an order under this section in relation to a past or current administrator or deed administrator of a company in administration on the application of—
+
+- (a) the company or a shareholder of the company; or
+- (b) a creditor of the company; or
+- (c) the administrator or deed administrator of the company; or
+- (d) the Registrar; or
+- (e) any other interested person.
+
+(5) In this section, **failure to comply** means a failure of an administrator or deed administrator to comply with a relevant duty arising—
+
+- (a) under this or any other enactment or law or rules of court; or
+- (b) under any order or direction of the Court made under this subpart.
+
+(6) In subsection (5), **relevant duty** includes the duty of a person in his or her capacity as liquidator of a company.
+
+(7) A copy of every order made under subsection (1) must, within 10 working days of the order being made, be delivered by the applicant to the Official Assignee for New Zealand who must keep it on a file indexed by reference to the name of the administrator or deed administrator concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADV: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321635"></a>
 
 ### Subpart 18 Notices about steps taken under this Part
 
+<details><summary>Amendment history</summary>
+
+- Subpart 18: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321636"></a>
 
 #### 239ADW Administrator must give notice of appointment
 
-*\[Not-in-force\]*
+(1) An administrator appointed by the company under [section 239I](#DLM321502), by the liquidator or interim liquidator under [section 239J](#DLM321503), by a secured creditor under [section 239K](#DLM321504), by the Court under [section 239L](#DLM321505), or by the creditors under [section 239R(2)(a)](#DLM321512) must,—
+
+- (a) before the end of the next working day after appointment, lodge a notice of the appointment with the Registrar; and
+- (b) not later than 3 working days after appointment, advertise the appointment in accordance with [section 3(1)(b)](#DLM319997); and
+- (c) as soon as practicable, and in any event not later than the end of the next working day after appointment, give written notice of the appointment to—
+  - (i) each person who holds a charge over the whole, or substantially the whole, of the company's property; or
+  - (ii) each person who holds 2 or more charges in the property of the company if the property of the company subject to those charges together is the whole, or substantially the whole, of the company's property; and
+- (d) in the notice referred to in paragraph (c), set out the rights of the creditor to enforce the charge under [section 239ABL](#DLM321565).
+
+(2) The administrator need not give notice under subsection (1) to the person who appointed him or her.
+
+Corporations Act 2001 (Australia) s 450A(1), (3), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADW: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321637"></a>
 
 #### 239ADX Secured creditor who appoints administrator must give notice to company
 
-*\[Not-in-force\]*
+A secured creditor who appoints an administrator under [section 239K](#DLM321504) must give written notice of the appointment to the company as soon as practicable and in any event before the end of the next working day.
+
+Corporations Act 2001 (Australia) s 450A(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADX: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321638"></a>
 
 #### 239ADY Deed administrator must give notice of execution of deed of company arrangement
 
-*\[Not-in-force\]*
+As soon as practicable after a deed of company arrangement is executed, the deed administrator must—
+
+- (a) send to each creditor a written notice of the execution of the deed; and
+- (b) advertise the execution of the deed in accordance with [section 3(1)(b)](#DLM319997); and
+- (c) file a copy of the deed with the Registrar.
+
+Corporations Act 2001 (Australia) s 450B
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADY: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321639"></a>
 
 #### 239ADZ Deed administrator must give notice of failure to execute deed of company arrangement
 
-*\[Not-in-force\]*
+If a company does not meet the deadline under [section 239ACO](#DLM321597) or [239ACP(1)(c)](#DLM321598) for the execution of a deed of company arrangement, the deed administrator must as soon as practicable—
+
+- (a) cause a notice of the failure to execute the deed to be advertised in accordance with [section 3(1)(b)](#DLM319997); and
+- (b) file a copy of the notice with the Registrar.
+
+Corporations Act 2001 (Australia) s 450C
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADZ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321640"></a>
 
 #### 239AEA Deed administrator must give notice of termination by creditors of deed of company arrangement
 
-*\[Not-in-force\]*
+If the creditors terminate the deed of company arrangement, the deed administrator must as soon as practicable—
+
+- (a) send a notice of the termination to each of the creditors; and
+- (b) advertise the termination in accordance with [section 3(1)(b)](#DLM319997); and
+- (c) file a copy of the notice with the Registrar.
+
+Corporations Act 2001 (Australia) s 450D
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEA: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321641"></a>
 
 #### 239AEB Company must disclose fact of administration
 
-*\[Not-in-force\]*
+(1) A company must set out, in every document issued or signed by, or on behalf of, the company that evidences or creates a legal obligation of the company, after the company's name where it first appears,—
+
+- (a) for as long as the company is in administration, the words “administrator appointed”; and
+- (b) for as a long as a deed of company arrangement is in force, the words “subject to deed of company arrangement”.
+
+(2) The Court may, on an application by the company, exempt the company from the requirement in subsection (1)(b).
+
+(3) A company that fails to comply with subsection (1) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
+
+Corporations Act 2001 (Australia) s 450E
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEB: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321642"></a>
 
 #### 239AEC Notice of change of name
 
-*\[Not-in-force\]*
+(1) A company in administration that changed its name less than 6 months before the appointment of the administrator must, in any document of the company where its name appears, include also its former name.
+
+(2) If a company to which subsection (1) applies is, in the course of the administration, placed in liquidation, the liquidator must, in any document of the company where its name appears, include also its former name.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEC: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321643"></a>
 
 #### 239AED Effect of contravention of this subpart
 
-*\[Not-in-force\]*
+A contravention of this subpart does not affect the validity of anything done or omitted under this Part, except so far as the Court orders otherwise.
+
+Corporations Act 2001 (Australia) s 450F
+
+<details><summary>Amendment history</summary>
+
+- Section 239AED: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321644"></a>
 
 ### Subpart 19 Miscellaneous
 
+<details><summary>Amendment history</summary>
+
+- Subpart 19: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321645"></a>
 
 #### 239AEE Effect of things done during administration of company
 
-*\[Not-in-force\]*
+A payment made, transaction entered into, or any other act or thing done, in good faith, by or with the consent of the administrator of a company in administration is valid and effective for the purposes of this Act.
+
+Corporations Act 2001 (Australia) s 451C(a)
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEE: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321646"></a>
 
 #### 239AEF Interruption of time for doing act
 
-*\[Not-in-force\]*
+If there is a time before which, or a period during which, an act for any purpose may or must be done, and this Act prevents the act from being done in time, then the time or period in question is extended by the period during which this Act prevents the act from being done in time.
+
+Corporations Act 2001 (Australia) s 451D
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEF: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321647"></a>
 
 ### Subpart 20 Set-off and netting agreements
 
+<details><summary>Amendment history</summary>
+
+- Subpart 20: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321648"></a>
 
 #### 239AEG Mutual credit and set-off
 
-*\[Not-in-force\]*
+Where there have been mutual credits, mutual debts, or other mutual dealings between a company and a person who seeks or, but for the operation of this section, would seek to have a claim admitted under a deed of company arrangement,—
+
+- (a) an account must be taken of what is due from the one party to the other in respect of those credits, debts, or dealings; and
+- (b) an amount due from one party must be set off against an amount due from the other party; and
+- (c) only the balance of the account may be admitted under the deed of company arrangement, or is payable to the company, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEG: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321649"></a>
 
 #### 239AEH Application of set-off under netting agreement
 
-*\[Not-in-force\]*
+(1) [Sections 239AEI to 239AEP](#DLM321650) apply—
+
+- (a) to a netting agreement—
+  - (i) made in or evidenced by writing; and
+  - (ii) in which the application of [sections 239AEI to 239AEP](#DLM321650) has not been expressly excluded; and
+  - (iii) whether made before or after the commencement of this section; and
+- (b) to all obligations under a netting agreement (whether those obligations are payable in New Zealand currency or in some other currency).
+
+(2) [Sections 239AEI to 239AEP](#DLM321650) apply despite—
+
+- (a) any disposal of rights under a transaction that is subject to a netting agreement, in contravention of a prohibition in the netting agreement; or
+- (b) the creation of a charge or other interest in respect of the rights referred to in paragraph (a) in contravention of a prohibition in the netting agreement.
+
+(3) Nothing in [sections 239AEI to 239AEP](#DLM321650) applies to an amount paid or payable by a shareholder—
+
+- (a) as the consideration, or part of the consideration, for the issue of a share; or
+- (b) in satisfaction of a call in respect of an outstanding liability of the shareholder made by the board of the company or by the administrator.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEH: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321650"></a>
 
 #### 239AEI Calculation of netted balance
 
-*\[Not-in-force\]*
+If a company in administration is a party to a netting agreement,—
+
+- (a) any netted balance payable by or to the company must be calculated in accordance with the netting agreement; and
+- (b) that netted balance constitutes, in respect of the transactions that are included in the calculation,—
+  - (i) the debt that is owed to the creditor and that may be admitted under the deed of company arrangement; or
+  - (ii) the amount that is payable to the company,—
+
+as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEI: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321651"></a>
 
 #### 239AEJ Mutuality required for transactions under bilateral netting agreements
 
-*\[Not-in-force\]*
+[Sections 239AEI to 239AEP](#DLM321650) apply to transactions that are subject to a bilateral netting agreement only if those transactions constitute mutual credits, mutual debts, or other mutual dealings.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEJ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321652"></a>
 
 #### 239AEK When mutuality required for transactions under recognised multilateral netting agreements
 
-*\[Not-in-force\]*
+(1) Sections 239AEI to 239AEP apply to transactions that are subject to a recognised multilateral netting agreement, whether or not those transactions constitute mutual credits, mutual debts, or other mutual dealings.
+
+(2) Despite subsection (1), [sections 239AEI to 239AEP](#DLM321650) do not apply to transactions that are subject to a recognised multilateral netting agreement if—
+
+- (a) those transactions do not constitute mutual credits, mutual debts, or other mutual dealings; and
+- (b) a party to any of those transactions is acting as a trustee for another person; and
+- (c) the party acting as trustee is not authorised by the terms of the trust of which the party is a trustee to enter into the transaction.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEK: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321653"></a>
 
-#### 239AEL Application of set-off under section [239AEG](#DLM321648) to transactions subject to netting agreements
+#### 239AEL Application of set-off under section 239AEG to transactions subject to netting agreements
 
-*\[Not-in-force\]*
+(1) [Section 239AEG](#DLM321648) does not apply to transactions that are subject to a netting agreement to which [sections 239AEI to 239AEP](#DLM321650) apply.
+
+(2) However, a netted balance is to be treated as an amount to which [section 239AEG](#DLM321648) applies if the company in administration and the other party to the netting agreement also have mutual credits, mutual debts, or other mutual dealings between them that are not subject to the netting agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEL: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321654"></a>
 
 #### 239AEM Transactions under netting agreement and effect on certain sections
 
-*\[Not-in-force\]*
+(1) Nothing in [sections 239AEH to 239AEP](#DLM321649) prevents the operation of [section 56](#DLM320176) or, subject to [section 239ACB](#DLM321582), [section 292](#DLM321975), [297](#DLM322306) or [298](#DLM322314) in respect of a transaction that is subject to a netting agreement.
+
+(2) However, nothing in [section 292(3)](#DLM321975) applies to a transaction that is subject to a netting agreement.
+
+(3) For the purposes of [sections 292](#DLM321975) and [297](#DLM322306), the term **transaction**, in relation to a company, does not include a netting agreement entered into by the company, except to the extent that the effect of entering into the netting agreement is to reduce any amount that was owing by or to the company at the time the company entered into the agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEM: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321655"></a>
 
 #### 239AEN Rights under netting agreement not affected by commencement of administration
 
-*\[Not-in-force\]*
+Nothing in [section 239Z](#DLM321521) affects, in respect of a company in administration, the exercise of any of the following rights under a netting agreement:
+
+- (a) the termination, in accordance with the netting agreement, of all or any transactions that are subject to the netting agreement by reason of the occurrence of an event specified in the netting agreement, being an event (including the appointment of an administrator) occurring not later than the commencement of the administration; or
+- (b) the taking of an account, in accordance with the netting agreement, of all money due between the parties to the netting agreement in respect of transactions affected by the termination.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEN: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321656"></a>
 
-#### 239AEO Effect of declaration of person as recognised clearing house under section [310K](#DLM322392)
+#### 239AEO Effect of declaration of person as recognised clearing house under section 310K
 
-*\[Not-in-force\]*
+A person who is declared a recognised clearing house under [section 310K](#DLM322392) is deemed to be a recognised clearing house for the purposes of [sections 239AEI to 239AEP](#DLM321650) also.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEO: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321657"></a>
 
-#### 239AEP Transactions under recognised multilateral netting agreement not affected by variation or revocation of declaration under section [310K](#DLM322392)
+#### 239AEP Transactions under recognised multilateral netting agreement not affected by variation or revocation of declaration under section 310K
 
-*\[Not-in-force\]*
+The variation or revocation of a declaration under [section 310K](#DLM322392) does not affect the application of [sections 239AEI to 239AEP](#DLM321650) to any transaction—
+
+- (a) that is or was subject to a recognised multilateral netting agreement; and
+- (b) that was entered into before the variation or revocation of the declaration.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEP: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321658"></a>
 
 ### Subpart 21 Single administration of related companies in administration
 
+<details><summary>Amendment history</summary>
+
+- Subpart 21: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 <a id="DLM321659"></a>
 
 #### 239AEQ Interpretation of terms for purposes of this subpart
 
-*\[Not-in-force\]*
+(1) In this subpart,—
+
+**pool** means a pool of related companies in a single administration under a single administration order made under [section 239AER](#DLM321660)
+
+**pool administrator** means the administrator of a pool
+
+**pool company** means a company in respect of which a single administration order has been made under [section 239AER](#DLM321660).
+
+(2) For the purposes of the single administration of a pool, in this Part, unless the context indicates otherwise,—
+
+**administrator** includes a pool administrator
+
+**company** includes a pool
+
+**deed administrator** includes the deed administrator of a deed of company administration executed by a pool
+
+**deed of company administration** includes a deed of company administration executed under [section 239AEW](#DLM321665).
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEQ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321660"></a>
 
 #### 239AER Court may order single administration for related companies in administration
 
-*\[Not-in-force\]*
+(1) If 2 or more related companies are in administration, the Court may, if it is satisfied that it is just and equitable, order that the administration in respect of each company must proceed together as if they were 1 company to the extent that the Court orders and subject to the terms and conditions that the Court imposes.
+
+(2) An application under subsection (1) may be made by the administrator or a creditor of any of the companies in administration.
+
+(3) Notwithstanding anything in this Part, the Court may, on first making the order and otherwise from time to time, make any other order, or give any direction to facilitate giving effect to an order, under subsection (1) as it sees fit.
+
+(4) The fact that creditors of the company in administration relied on the fact that another company was, or is, related to it is not a ground for making an order under this section.
+
+1993 No 105 s 271(b)
+
+<details><summary>Amendment history</summary>
+
+- Section 239AER: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321661"></a>
 
 #### 239AES Notice that application filed must be given to administrators and creditors
 
-*\[Not-in-force\]*
+(1) Unless the Court orders otherwise, an applicant for an order under [section 239AER](#DLM321660) must give notice that the application has been filed to—
+
+- (a) the administrator of each company in administration; and
+- (b) each creditor of each company in administration.
+
+(2) The notice must—
+
+- (a) identify each company to which the proposed order relates; and
+- (b) summarise all information known to the applicant that is material to whether the order should be made; and
+- (c) state that a person to whom the notice must be given may oppose the application by filing a statement of defence in accordance with the High Court Rules.
+
+(3) The notice requirement in this section is in addition to anything required by the High Court Rules to be done.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AES: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321662"></a>
 
 #### 239AET Guidelines for single administration order
 
-*\[Not-in-force\]*
+In deciding whether it is just and equitable to make an order under [section 239AER](#DLM321660), the Court must have regard to the following criteria:
+
+- (a) the extent to which any of the companies took part in the management of any of the other companies in the proposed pool:
+- (b) the conduct of any of the companies towards the creditors of any of the other companies in the proposed pool:
+- (c) the extent to which the circumstances that gave rise to any of the companies in the proposed pool being placed in administration are attributable to the actions of any of the other companies:
+- (d) the extent to which the businesses of the companies in the proposed pool have been combined:
+- (e) any other matters that the Court thinks fit.
+
+1993 No 105 s 272(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 239AET: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321663"></a>
 
 #### 239AEU Court may order that related company in administration be added to existing pool
 
-*\[Not-in-force\]*
+(1) The Court may order that a company in administration that is related to the companies in an existing pool be added to the pool for the purposes of administration.
+
+(2) An application under subsection (1) may be made by—
+
+- (a) the administrator or any creditor of the company; or
+- (b) the administrator or any creditors of the pool.
+
+(3) The Court may make the order if it is satisfied that it is just and equitable to do so having regard to any 1 or more of the criteria in [section 239AET](#DLM321662).
+
+(4) [Sections 239AER](#DLM321660) and [239AES](#DLM321661) apply with all necessary modifications to an application under this section.
+
+(5) The Court must not make the order unless the pool administrator consents.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEU: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321664"></a>
 
 #### 239AEV Creditors' meetings in single administration of pool companies
 
-*\[Not-in-force\]*
+(1) The provisions of this Part in relation to creditors' meetings apply except that, subject to subsection (2), a creditor of a pool company may only vote on a matter related to the pool company of which that person is a creditor.
+
+(2) If separate voting by creditors is impracticable (because, for example, the affairs of the pool companies are intermingled), the Court may, on the application of the pool administrator, give directions as to how voting at a creditors' meeting must proceed.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEV: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321665"></a>
 
 #### 239AEW Pool companies may execute single deed of company administration
 
-*\[Not-in-force\]*
+For the purposes of the single administration of a pool, the pool companies may execute a single deed of company arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AEW: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321666"></a>
 
@@ -5969,9 +8226,16 @@ The provisions of section [233](#DLM321176) of this Act shall apply with such mo
 
 (2) A liquidator may be appointed by—
 
-- (a) Special resolution of those shareholders entitled to vote and voting on the question; or
-- (b) The board of the company on the occurrence of an event specified in the constitution; or
-- (c) The Court, on the application of the company, or a director or shareholder, or other entitled person, or a creditor of the company (including any contingent or prospective creditor), or the Registrar.
+- (a) special resolution of those shareholders entitled to vote and voting on the question; or
+- (b) the board of the company on the occurrence of an event specified in the constitution; or
+- (c) the Court, on the application of—
+  - (i) the company; or
+  - (ii) a director; or
+  - (iii) a shareholder or other entitled person; or
+  - (iv) a creditor (including any contingent or prospective creditor); or
+  - (v) if the company is in administration, the administrator; or
+  - (vi) the Registrar; or
+- (d) a resolution of the creditors passed at the watershed meeting held under [section 239AT](#DLM321545).
 
 (3) An Official Assignee may be appointed liquidator of a company only—
 
@@ -5991,6 +8255,7 @@ The provisions of section [233](#DLM321176) of this Act shall apply with such mo
 
 <details><summary>Amendment history</summary>
 
+- Section 241(2): substituted, on 1 November 2007, by [section 7](../2006/56-companies-amendment-act-2006.md#DLM389207) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (5) was substituted, as from 26 April 1999, by section [3](../1999/19-companies-amendment-act-1999.md#DLM22770) Companies Amendment Act 1999 (1999 No 19).
 
 </details>
@@ -5999,7 +8264,19 @@ The provisions of section [233](#DLM321176) of this Act shall apply with such mo
 
 #### 241AA Restriction on appointment of liquidator by shareholders or board after application filed for Court appointment
 
-*\[Not-in-force\]*
+(1) This section applies if an application has been filed for the appointment of a liquidator of a company by the Court under [section 241(2)(c)](#DLM321678).
+
+(2) A liquidator of the company may only be appointed under [section 241(2)(a)](#DLM321678) or (b) if the liquidator is appointed within 10 working days after service on the company of the application.
+
+(3) If a liquidator is appointed under [section 241(2)(a)](#DLM321678) or (b), the creditor who filed the application referred to in subsection (1) may apply to the Court under [section 283(4)](#DLM321957) for the review of his or her appointment as if the words “successor to a liquidator” in section 283(4) read “liquidator”.
+
+(4) Subsection (2) does not apply once the application has been finally disposed of.
+
+<details><summary>Amendment history</summary>
+
+- Section 241AA: inserted, on 1 November 2007, by [section 15](../2006/56-companies-amendment-act-2006.md#DLM389216) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321681"></a>
 
@@ -6010,13 +8287,14 @@ The provisions of section [233](#DLM321176) of this Act shall apply with such mo
 - (a) A liquidator is appointed under section [241(2)(a)](#DLM321678), the shareholders must record in the special resolution appointing the liquidator the date on which, and the time at which, the special resolution was passed; or
 - (b) A liquidator is appointed under section [241(2)(b)](#DLM321678), the board of the company must record in the instrument appointing the liquidator the date on which, and the time at which, the liquidator was appointed; or
 - (c) A liquidator is appointed under section [241(2)(c)](#DLM321678), the Court must record in the order appointing the liquidator the date on which, and the time at which, the order was made.
-- (d) *\[Not-in-force\]*
+- (d) a liquidator is appointed under [section 241(2)(d)](#DLM321678), the creditors must record in the resolution appointing the liquidator the date on which, and the time at which, the resolution was passed.
 
 (2) If any question arises as to whether on the date on which a liquidator was appointed an act was done or a transaction was entered into or effected before or after the time at which the liquidator was appointed, that act or transaction is, in the absence of proof to the contrary, deemed to have been done or entered into or effected, as the case may be, after that time.
 
 <details><summary>Amendment history</summary>
 
 - Section 241A was inserted, as from 26 April 1999, by section [4](../1999/19-companies-amendment-act-1999.md#DLM22771) Companies Amendment Act 1999 (1999 No 19).
+- Section 241A(1)(d): added, on 1 November 2007, by [section 8](../2006/56-companies-amendment-act-2006.md#DLM389208) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -6038,10 +8316,10 @@ Where 2 or more persons are appointed as liquidators of a company, those persons
 
 (1A) If the appointment of a liquidator under paragraph [(a)](#DLM321678) or paragraph [(b)](#DLM321678) of section 241(2) is not confirmed at a meeting of creditors and another liquidator is not appointed in place of that liquidator, the appointment of the liquidator under paragraph [(a)](#DLM321678) or paragraph [(b)](#DLM321678) of section 241(2) continues until another liquidator is appointed.
 
-(2) Notice in writing of a meeting of creditors must be given to every known creditor and,—
+(2) Notice in writing of a meeting of creditors—
 
-- (a) If paragraph [(c)](#DLM321907) of subsection (2) of section 255 of this Act applies, must be given together with the report and notice referred to in that paragraph; and
-- (b) If the liquidator receives a notice under section [245(1)(b)(iii)](#DLM321692) of this Act requiring a meeting of creditors to be called, must be given within 10 working days after receiving the notice.
+- (a) must be given to every known creditor together with the report and notice referred to in [section 255(2)(c)](#DLM321907); and
+- (b) if the liquidator receives a notice under [section 245(1)(b)(iii)](#DLM321692), must be given within 10 working days after receiving the notice.
 
 (3) Public notice of the meeting of creditors must also be given by the liquidator not less than 5 working days before the date of the meeting.
 
@@ -6065,16 +8343,17 @@ Where 2 or more persons are appointed as liquidators of a company, those persons
 
 (10) Every director who fails to comply with subsection [(9)](#DLM321684) of this section commits an offence and is liable on conviction to the penalty set out in section [373(1)](#DLM323231) of this Act.
 
-(11) *\[Not-in-force\]*
+(11) Except for subsection (5), this section does not apply if the liquidator is appointed under [section 241(2)(d)](#DLM321678).
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(a) was amended, as from 3 June 1998, by section [9(1)(a)](../1998/31-companies-amendment-act-1998.md#DLM426278) Companies Amendment Act 1998 (1998 No 31) by inserting the words “to confirm the appointment of that liquidator or”.
 - Subsection (1)(b) was amended, as from 3 June 1998, by section [9(1)(b)](../1998/31-companies-amendment-act-1998.md#DLM426278) Companies Amendment Act 1998 (1998 No 31) by inserting the words “to confirm the appointment of that liquidator or”.
 - Subsection (1A) was inserted, as from 3 June 1998, by section [9(2)](../1998/31-companies-amendment-act-1998.md#DLM426278) Companies Amendment Act 1998 (1998 No 31).
-- Subsection (2)(b) was amended, as from 3 June 1998, by section [9(3)](../1998/31-companies-amendment-act-1998.md#DLM426278) Companies Amendment Act 1998 (1998 No 31) by substituting the words “within 10 working days” for the word “forthwith”.
+- Section 243(2): substituted, on 1 November 2007, by [section 16](../2006/56-companies-amendment-act-2006.md#DLM389219) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (4) was amended, as from 3 June 1998, by section [9(4)](../1998/31-companies-amendment-act-1998.md#DLM426278) Companies Amendment Act 1998 (1998 No 31) by substituting the words “Except if subsection (2)(b) applies,” for the words “Subject to subsection (2)(b) of this section”.
 - Subsection (4A) was inserted, as from 3 June 1998, by section [9(5)](../1998/31-companies-amendment-act-1998.md#DLM426278) Companies Amendment Act 1998 (1998 No 31).
+- Section 243(11): added, on 1 November 2007, by [section 9](../2006/56-companies-amendment-act-2006.md#DLM389209) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -6102,18 +8381,66 @@ forthwith call a meeting of the creditors of the company for the purpose specifi
   - (iii) That no such meeting will be called unless a creditor gives notice in writing to the liquidator, within 10 working days after receiving the notice, requiring a meeting to be called; and
 - (c) No notice requiring the meeting to be called is received by the liquidator within that period.
 
-(2) Notice under subsection [(1)(b)](#DLM321692) of this section must be given to every known creditor,—
-
-- (a) If paragraph [(c)](#DLM321907) of subsection (2) of section 255 of this Act applies, together with the report and notice referred to in that paragraph; or
-- (b) If paragraph [(c)](#DLM321907) of subsection (2) of section 255 of this Act is not applicable, at the time the liquidator would have been required to send the report and notice referred to in that paragraph if it were applicable.
+(2) Notice under subsection (1)(b) must be given to every known creditor together with the report and notice referred to in [section 255(2)(c)](#DLM321907).
 
 1955 No 63 s 235A; 1989 No 101 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 245(2): substituted, on 1 November 2007, by [section 17](../2006/56-companies-amendment-act-2006.md#DLM389220) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321693"></a>
 
 #### 245A Power of Court where outcome of voting at meeting of creditors determined by related entity
 
-*\[Not-in-force\]*
+(1) This section applies if the Court is satisfied that—
+
+- (a) a resolution at a meeting of creditors was passed, defeated, or required to be decided by a casting vote; and
+- (b) the resolution would not have been passed, defeated, or required to be decided by a casting vote if the vote or votes cast by a particular related creditor or particular related creditors were disregarded; and
+- (c) the passing of the resolution, or the failure to pass it,—
+  - (i) is contrary to the interests of the creditors, or a class of creditors, as a whole; and
+  - (ii) has prejudiced, or is reasonably likely to prejudice, the interest of the creditor who voted against the resolution, or for it, as the case may be, to an extent that is unreasonable having regard to—
+    - (A) the benefits accruing to the related creditor, or to some or all of the related creditors, from the resolution, or from the failure to pass the resolution; and
+    - (B) the nature of the relationship between the related creditor and the company, or between the related creditors and the company; and
+    - (C) any other related matter.
+
+(2) The Court may, on the application of the liquidator or a creditor,—
+
+- (a) order that the resolution be set aside:
+- (b) order that a new meeting be held to consider and vote on the resolution:
+- (c) order that a specified related creditor or creditors must not vote on the resolution or on a resolution to vary or amend it:
+- (d) make any other orders that the Court thinks necessary.
+
+(3) In this section,—
+
+**promoter** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
+
+**related creditor** means a creditor who is a related entity of the company in liquidation
+
+**related entity** means, in relation to the company in liquidation,—
+
+- (a) a promoter; or
+- (b) a relative or spouse of a promoter; or
+- (c) a relative of a spouse of a promoter; or
+- (d) a director or shareholder; or
+- (e) a relative or spouse of a director or shareholder; or
+- (f) a relative of a spouse of a director or shareholder; or
+- (g) a related company; or
+- (h) a beneficiary under a trust of which the company in liquidation is or has at any time been a trustee; or
+- (i) a relative or spouse of that beneficiary; or
+- (j) a relative of a spouse of that beneficiary; or
+- (k) a company one of whose directors is also a director of the company in liquidation; or
+- (l) a trustee of a trust under which a person (**A**) is a beneficiary, if A is a related entity of the company in liquidation under this subsection.
+
+Corporations Act 2001 (Australia) s 600A
+
+<details><summary>Amendment history</summary>
+
+- Section 245A: inserted, on 1 November 2007, by [section 18](../2006/56-companies-amendment-act-2006.md#DLM389221) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321694"></a>
 
@@ -6187,9 +8514,21 @@ as the case may be.
 
 (1) The Court may, at any time after the appointment of a liquidator of a company, if it is satisfied that it is just and equitable to do so, make an order terminating the liquidation of the company.
 
-(2) An application under this section may be made by the liquidator, or a director or shareholder of the company, or any other entitled person, or a creditor of the company, or the Registrar.
+(2) An application under this section may be made by—
 
-(2A) *\[Not-in-force\]*
+- (a) the liquidator; or
+- (b) if the company has executed a deed of company arrangement, the deed administrator; or
+- (c) a director or shareholder of the company; or
+- (d) any other entitled person; or
+- (e) a creditor of the company; or
+- (f) the Registrar.
+
+(2A) On an application by a deed administrator, the Court must have regard to—
+
+- (a) any misconduct by the company's officers reported by the deed administrator, the liquidator, or the Registrar; and
+- (b) the commercial decision of the creditors in accepting the deed of company arrangement; and
+- (c) whether the deed of company arrangement would leave the company insolvent; and
+- (d) any other matters that the Court thinks fit.
 
 (3) The Court may require the liquidator of the company to furnish a report to the Court with respect to any facts or matters relevant to the application.
 
@@ -6201,6 +8540,13 @@ as the case may be.
 
 (7) Every person who fails to comply with subsection [(5)](#DLM321699) of this section commits an offence and is liable on conviction to the penalty set out in section [373(2)](#DLM323231) of this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 250(2): substituted, on 1 November 2007, by [section 10](../2006/56-companies-amendment-act-2006.md#DLM389210) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 250(2A): inserted, on 1 November 2007, by [section 10](../2006/56-companies-amendment-act-2006.md#DLM389210) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
 ### Provisions relating to prior execution process
 
 <a id="DLM321901"></a>
@@ -6209,7 +8555,7 @@ as the case may be.
 
 (1) Subject to subsection [(3)](#DLM321901) of this section, a creditor is not entitled to retain the benefit of any execution process, distress, or attachment over or against the property of a company unless the execution process, distress, or attachment is completed before—
 
-- (a) The passing of a special resolution under section [241(2)(a)](#DLM321678) of this Act appointing a liquidator of the company, or the date on which the creditor had notice of the calling of a meeting at which such a resolution was proposed, whichever occurs first; or
+- (a) The passing of a special resolution under [section 241(2)(a)](#DLM321678) or a resolution under section 241(2)(d) appointing a liquidator of the company, or the date on which the creditor had notice of the calling of a meeting at which such a resolution was proposed, whichever occurs first; or
 - (b) The passing of a resolution by the board of a company under section [241(2)(b)](#DLM321678) of this Act appointing a liquidator or the company, or the date on which the creditor had notice of the calling of a meeting at which such a resolution was proposed, whichever occurs first; or
 - (c) The making of an application to the Court under section [241(2)(c)](#DLM321678) of this Act to appoint a liquidator of the company.
 
@@ -6229,6 +8575,12 @@ as the case may be.
 (5) Nothing in this section limits or affects section [292](#DLM321975) of this Act.
 
 1955 No 63 s 314; 1980 No 43 s 29
+
+<details><summary>Amendment history</summary>
+
+- Section 251(1)(a): amended, on 1 November 2007, by [section 11](../2006/56-companies-amendment-act-2006.md#DLM389211) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321902"></a>
 
@@ -6313,18 +8665,18 @@ the Official Assignee shall not be required, without the consent of the Minister
   - (iii) The address and telephone number to which, during normal business hours, inquiries may be directed by a creditor or shareholder; and
 - (b) Within 10 working days of being appointed or being notified of his or her appointment, deliver to the Registrar for registration a notice of the liquidator's appointment; and
 - (c) Within the applicable period referred to in subsection [(3)](#DLM321907) of this section,—
-  - (i) Prepare a list of every known creditor of the company; and
-  - (ii) Prepare and send to every known creditor, every shareholder, and the Registrar for registration,—
-    - (A) A report containing a statement of the company's affairs, proposals for conducting the liquidation, and, if practicable, the estimated date of its completion; and
-    - (B) A notice explaining the right of a creditor or shareholder to require the liquidator to call a meeting of creditors under section [314](#DLM322811) of this Act; and
-    - (C) *\[Not-in-force\]*
+  - (i) prepare a list of every known creditor of the company with each creditor's address (if known); and
+  - (ii) prepare and send to every known creditor, every shareholder, and the Registrar for registration,—
+    - (A) a report containing a statement of the company's affairs, proposals for conducting the liquidation, and, if practicable, the estimated date of its completion; and
+    - (B) a notice explaining the right of a creditor or shareholder to require the liquidator to call a meeting of creditors under section [314](#DLM322811) of this Act; and
+    - (C) the list of creditors referred to in subparagraph (i); and
 - (d) Within 20 working days of the end of each period of 6 months following the date of commencement of the liquidation, prepare and send to every known creditor and every shareholder, and send or deliver to the Registrar, a report—
   - (i) On the conduct of the liquidation during the preceding 6 months; and
   - (ii) Of any further proposals which the liquidator has for completing the liquidation.
 
 (3) For the purposes of subsection [(2)(c)](#DLM321907) of this section, **applicable period** means,—
 
-- (a) In the case of a liquidator appointed under paragraph [(a)](#DLM321678) or paragraph [(b)](#DLM321678) of subsection (2) of section 241 of this Act, 5 working days after the liquidator's appointment; or
+- (a) In the case of a liquidator appointed under [section 241(2)(a)](#DLM321678), (b), or (d), 5 working days after the liquidator's appointment; or
 - (b) In the case of a liquidator appointed under paragraph [(c)](#DLM321678) of subsection (2) of section 241 of this Act, 25 working days after the liquidator's appointment; or
 - (c) In either case, such longer period as the Court may allow.
 
@@ -6335,15 +8687,19 @@ the Official Assignee shall not be required, without the consent of the Minister
 
 on such terms and conditions as the Court thinks fit.
 
-(5) The liquidator is not required to comply with the provisions of paragraph [(c)](#DLM321907) or paragraph [(d)](#DLM321907) of subsection (2) of this section if the liquidator is satisfied that the value of the assets of the company available for distribution to unsecured creditors, not being creditors entitled to be paid in the order of priority set out in Schedule [7](#DLM323545) to this Act, is not likely to exceed 20 cents, or such other sum as may be prescribed, in every dollar owed to such creditors.
+(5) *\[Repealed\]*
 
-(6) If subsection [(5)](#DLM321907) applies, and the liquidator does not intend to comply with the provisions of paragraph [(c)](#DLM321907) or paragraph [(d)](#DLM321907) of subsection (2), the liquidator must give notice to the Registrar that he or she does not intend to comply with those provisions.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Subsection (2)(a)(ii) was amended, as from 26 April 1999, by section [6(a)](../1999/19-companies-amendment-act-1999.md#DLM22773) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and time”.
+- Section 255(2)(c)(i): substituted, on 1 November 2007, by [section 19(1)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 255(2)(c)(ii)(C): added, on 1 November 2007, by [section 19(2)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (2)(d) was amended, as from 26 April 1999, by section [6(b)](../1999/19-companies-amendment-act-1999.md#DLM22773) Companies Amendment Act 1999 (1999 No 19) by inserting the words “date of”.
-- Subsection (6) was inserted, as from 3 June 1998, by section [10](../1999/19-companies-amendment-act-1999.md#DLM22777) Companies Amendment Act 1998 (1998 No 31).
+- Section 255(3)(a): amended, on 1 November 2007, by [section 12](../2006/56-companies-amendment-act-2006.md#DLM389212) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 255(5): repealed, on 1 November 2007, by [section 19(3)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 255(6): repealed, on 1 November 2007, by [section 19(3)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -6425,7 +8781,7 @@ on such terms and conditions as the Court thinks fit.
 - (a) the Companies Act 1955:
 - (b) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
 - (c) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
-- (ca) *\[Not-in-force\]*
+- (ca) the Securities Markets Act 1988:
 - (d) the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
 - (e) the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508).
 
@@ -6436,6 +8792,7 @@ on such terms and conditions as the Court thinks fit.
 <details><summary>Amendment history</summary>
 
 - Section 258A was inserted, as from 3 May 2001, by section [12](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90187) Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 258A(1)(ca): inserted, on 1 November 2007, by [section 20](../2006/56-companies-amendment-act-2006.md#DLM389231) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -6460,7 +8817,18 @@ Every document entered into, made, or issued by a liquidator of a company on beh
 
 #### 260A Liquidator may assign right to sue under this Act
 
-*\[Not-in-force\]*
+(1) The liquidator may, if the Court has first approved it, assign any right to sue that is conferred on the liquidator by this Act.
+
+(2) The application for approval may be—
+
+- (a) made by the liquidator or the person to whom it is proposed to assign the right to sue; and
+- (b) opposed by a person who is a defendant to the liquidator's action, if already begun, or a proposed defendant.
+
+<details><summary>Amendment history</summary>
+
+- Section 260A: inserted, on 1 November 2007, by [section 21](../2006/56-companies-amendment-act-2006.md#DLM389233) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321921"></a>
 
@@ -6531,12 +8899,18 @@ to do any of the things specified in subsection [(3)](#DLM321921) of this sectio
 
 (1) A person is not entitled, as against the liquidator of a company, to claim or enforce a lien over books, records, or documents of the company.
 
-(2) If the lien arises in relation to a debt for the provision of services to the company before the commencement of the liquidation, the debt is a preferential claim against the company under section [312](#DLM322807) of this Act to the extent of $500 or such greater amount as may be prescribed at the commencement of the liquidation.
+(2) If the lien arises in relation to a debt for the provision of services to the company before the commencement of the liquidation, the debt is a preferential claim against the company under section [312](#DLM322807) of this Act to the extent of 10% of the total value of the debt, up to a maximum amount of $2,000.
 
 (3) Nothing in this section applies to a company that was put into liquidation pursuant to paragraph [(a)](#DLM321678) or paragraph [(b)](#DLM321678) of subsection (2) of section 241 of this Act if—
 
 - (a) The board of the company passed a resolution of the kind referred to in section [243(8)](#DLM321684) of this Act; and
 - (b) Section [244](#DLM321691) of this Act does not apply in relation to the company.
+
+<details><summary>Amendment history</summary>
+
+- Section 263(2): amended, on 1 November 2007, by [section 13](../2006/56-companies-amendment-act-2006.md#DLM389213) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321927"></a>
 
@@ -6609,8 +8983,8 @@ to do any of the things specified in subsection [(3)](#DLM321921) of this sectio
 
 - (a) Means—
   - (i) An unprofitable contract; or
-  - (ii) Property of the company that is unsaleable, or not readily saleable, or which may give rise to a liability to pay money or perform an onerous act; but
-  - (iii) *\[Not-in-force\]*
+  - (ii) property of the company that is unsaleable, or not readily saleable, or that may give rise to a liability to pay money or perform an onerous act; or
+  - (iii) a litigation right that, in the opinion of the liquidator, has no reasonable prospect of success or cannot reasonably be funded from the assets of the company; but
 - (b) does not include—
   - (i) a netting agreement to which sections [310A to 310O](#DLM322351) apply; or
   - (ii) any contract of the company that constitutes a transaction under a netting agreement; or
@@ -6635,6 +9009,8 @@ to do any of the things specified in subsection [(3)](#DLM321921) of this sectio
 <details><summary>Amendment history</summary>
 
 - Subsection (2) was substituted, as from 26 April 1999, by section [7](../1999/19-companies-amendment-act-1999.md#DLM22774) Companies Amendment Act 1999 (1999 No 19).
+- Section 269(2)(a)(ii): substituted, on 1 November 2007, by [section 22](../2006/56-companies-amendment-act-2006.md#DLM389236) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 269(2)(a)(iii): added, on 1 November 2007, by [section 22](../2006/56-companies-amendment-act-2006.md#DLM389236) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (2)(b) was substituted, as from 21 August 2003, by section [48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
@@ -6662,7 +9038,23 @@ If a person whose rights would be affected by the disclaimer of onerous property
 
 #### 271A Notice that application filed must be given to administrators and creditors
 
-*\[Not-in-force\]*
+(1) Unless the Court orders otherwise, an applicant for an order under [section 271(1)(b)](#DLM321938) must give notice that the application has been filed to the liquidator and each creditor of each related company in liquidation.
+
+(2) An applicant need not give notice to himself or herself.
+
+(3) The notice must—
+
+- (a) identify each company to which the proposed order relates; and
+- (b) summarise all information known to the applicant that is material to whether the order should be made; and
+- (c) state that a person to whom the notice must be given may oppose the application by filing a statement of defence in accordance with the High Court Rules.
+
+(4) The notice requirement in this section is in addition to anything required to be done by the High Court Rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 271A: inserted, on 1 November 2007, by [section 23](../2006/56-companies-amendment-act-2006.md#DLM389238) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321940"></a>
 
@@ -6732,7 +9124,13 @@ If a person whose rights would be affected by the disclaimer of onerous property
 - (b) Make it a condition of the supply of the service to a liquidator, or to a company in liquidation, that payment be made of outstanding charges due for the service in relation to a period before the commencement of the liquidation; or
 - (c) Make it a condition of the supply of the service to a company in liquidation that the liquidator personally guarantees payment of the charges that would be incurred for the supply of the service.
 
-(4) The charges incurred by a liquidator for the supply of an essential service are an expense incurred by the liquidator for the purposes of paragraph [(a)](#DLM323546) of clause 1 of Schedule 7 to this Act.
+(4) The charges incurred by a liquidator for the supply of an essential service are an expense incurred by the liquidator for the purposes of [clause 1(1)(a)](#DLM323546) of Schedule 7 to this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 275(4): amended, on 1 November 2007, by [section 37](../2006/56-companies-amendment-act-2006.md#DLM389292) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321946"></a>
 
@@ -6789,8 +9187,8 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 - (a) A person less than 18 years old:
 - (b) A creditor of the company in liquidation:
 - (c) A person who has, within the 2 years immediately preceding the commencement of the liquidation, been a shareholder, director, auditor, or receiver of the company or of a related company:
-- (ca) *\[Not-in-force\]*
-- (cb) *\[Not-in-force\]*
+- (ca) a person who has, or whose firm has, within the 2 years immediately before the commencement of the liquidation, provided professional services to the company, unless, within 20 working days before the appointment of the liquidator, the board of the company resolves that the company will, on the appointment of the liquidator, be able to pay its debts and a copy of the resolution is delivered to the Registrar for registration:
+- (cb) a person who has, or whose firm has, within the 2 years immediately before the commencement of the liquidation, had a continuing business relationship (other than through the provision of banking or financial services) with the company, its majority shareholder, any of its directors, or any of its secured creditors, unless, within 20 working days before the appointment of the liquidator, the board of the company resolves that the company will, on the appointment of the liquidator, be able to pay its debts and a copy of the resolution is delivered to the Registrar for registration:
 - (d) An undischarged bankrupt:
 - (e) A person who is, or is deemed to be, subject to a compulsory treatment order made under Part [2](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
 - (f) A person in respect of whom an order has been made under section [30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or section [31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
@@ -6802,20 +9200,25 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 - (k) A person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under section [382](#DLM323249) or section [383](#DLM323252) or section [385](#DLM323259) of this Act:
 - (ka) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (l) A person who is prohibited under section [111(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) from acting as a director or taking part directly or indirectly in the management of any company or class of company.
-- (m) *\[Not-in-force\]*
+- (m) a person who is prohibited from being administrator or deed administrator under [section 239ADV](#DLM321634).
 
-(1A) *\[Not-in-force\]*
+(1A) Subsection (1)(ca) or (cb) does not apply if all the creditors consent to the appointment of the person in question.
 
 (2) A body corporate must not be appointed or act as a liquidator.
 
 (3) A person who contravenes subsection [(1)](#DLM321952) or subsection [(2)](#DLM321952) of this section commits an offence and is liable on conviction to the penalty set out in section [373(2)](#DLM323231) of this Act.
 
-(4) *\[Not-in-force\]*
+(4) A person other than the Official Assignee must not be appointed a liquidator unless he or she has first certified in writing that he or she is not disqualified under subsection (1).
 
 <details><summary>Amendment history</summary>
 
+- Section 280(1)(ca): inserted, on 1 November 2007, by [section 24(1)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 280(1)(cb): inserted, on 1 November 2007, by [section 24(1)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (1)(ha) was inserted, as from 1 July 1994, by section 33 Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Subsection (1)(ka) was inserted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+- Section 280(1)(m): added, on 1 November 2007, by [section 24(2)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 280(1A): inserted, on 1 November 2007, by [section 24(3)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 280(4): added, on 1 November 2007, by [section 24(4)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -6883,12 +9286,20 @@ is entitled to rely on having so acted as a defence to a claim in relation to an
 
 #### 285 Meaning of **failure to comply**
 
-In section [286](#DLM321964) of this Act unless the context otherwise requires, **failure to comply** means a failure of a liquidator to comply with a relevant duty arising—
+(1) In section [286](#DLM321964) of this Act unless the context otherwise requires, **failure to comply** means a failure of a liquidator to comply with a relevant duty arising—
 
 - (a) Under this or any other Act or rule of law or Rules of Court; or
 - (b) Under any order or direction of a Court other than an order to comply made under that section;—
 
 and **comply**, **compliance**, and **failed to comply** have corresponding meanings.
+
+(2) In subsection (1), **relevant duty** includes the duty of a person in his or her capacity as administrator or deed administrator of a company.
+
+<details><summary>Amendment history</summary>
+
+- Section 285(2): added, on 1 November 2007, by [section 25](../2006/56-companies-amendment-act-2006.md#DLM389242) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM321964"></a>
 
@@ -6917,19 +9328,17 @@ and **comply**, **compliance**, and **failed to comply** have corresponding mean
 - (a) Remove the liquidator from office; or
 - (b) Order that the person may be appointed and act, or may continue to act, as liquidator, notwithstanding the provisions of section [280](#DLM321952) of this Act.
 
-(5) If it is shown to the satisfaction of a Court that a person is unfit to act as liquidator by reason of—
+(5) If the Court is satisfied that a person is unfit to act as a liquidator by reason of persistent failures to comply or the seriousness of a failure to comply,—
 
-- (a) Persistent failures to comply; or
-- (b) The seriousness of a failure to comply,—
-
-the Court must make, in relation to that person, a prohibition order for a period not exceeding 5 years.
+- (a) the Court must make a prohibition order; and
+- (b) the period of the order is a matter for the discretion of the Court but the Court may make a prohibition period for an indefinite period.
 
 (6) A person to whom a prohibition order applies must not—
 
 - (a) Act as a liquidator in a current or other liquidation; or
 - (b) Act as a receiver in a current or other receivership.
 
-(7) Evidence that, on 2 or more occasions within the preceding 5 years,—
+(7) Evidence that, on 2 or more occasions,—
 
 - (a) A Court has made an order to comply under this section in respect of the same person; or
 - (b) An application for an order to comply under this section has been made in respect of the same person and that in each case the person has complied after the making of the application and before the hearing,—
@@ -6947,6 +9356,8 @@ is, in the absence of special reasons to the contrary, evidence of persistent fa
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(f) was amended, as from 1 October 1996, by section [23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39), by substituting the words “Institute of Chartered Accountants of New Zealand” for the words “New Zealand Society of Accountants”.
+- Section 286(5): substituted, on 1 November 2007, by [section 26(1)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 286(7): amended, on 1 November 2007, by [section 26(2)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -7032,43 +9443,42 @@ on the ground that the company is unable to pay its debts.
 
 <a id="DLM321975"></a>
 
-#### 292 Transactions having preferential effect
+#### 292 Insolvent transaction voidable
 
-(1) In this section, **transaction**, in relation to a company, means—
+(1) A transaction by a company is voidable by the liquidator if it—
 
-- (a) A conveyance or transfer of property by the company:
-- (b) The giving of a security or charge over the property of the company:
-- (c) The incurring of an obligation by the company:
-- (d) The acceptance by the company of execution under a judicial proceeding:
-- (e) The payment of money by the company, including the payment of money under a judgment or order of a court.
+- (a) is an insolvent transaction; and
+- (b) is entered into within the specified period.
 
-(2) A transaction by a company is voidable on the application of the liquidator if the transaction—
+(2) An **insolvent transaction** is a transaction by a company that—
 
-- (a) Was made—
-  - (i) At a time when the company was unable to pay its due debts; and
-  - (ii) Within the specified period; and
-- (b) Enabled another person to receive more towards satisfaction of a debt than the person would otherwise have received or be likely to have received in the liquidation—
+- (a) is entered into at a time when the company is unable to pay its due debts; and
+- (b) enables another person to receive more towards satisfaction of a debt owed by the company than the person would receive, or would be likely to receive, in the company's liquidation.
 
-unless the transaction took place in the ordinary course of business.
+(3) In this section, **transaction** means any of the following steps by the company:
 
-(3) Unless the contrary is proved, for the purposes of subsection [(2)](#DLM321975) of this section, a transaction that took place within the restricted period is presumed to have been made—
+- (a) conveying or transferring the company's property:
+- (b) creating a charge over the company's property:
+- (c) incurring an obligation:
+- (d) undergoing an execution process:
+- (e) paying money (including paying money in accordance with a judgment or an order of a court):
+- (f) anything done or omitted to be done for the purpose of entering into the transaction or giving effect to it.
 
-- (a) At a time when the company was unable to pay its debts; and
-- (b) Otherwise than in the ordinary course of business.
+(4) In this section, **transaction** includes a transaction by a receiver, except a transaction that discharges, whether in part or in full, a liability for which the receiver is personally liable under [section 32(1)](122-receiverships-act-1993.md#DLM327758) of the Receiverships Act 1993 or otherwise personally liable under a contract entered into by the receiver.
 
-(4) For the purposes of this section, in determining whether a transaction took place in the ordinary course of business, no account is to be taken of any intent or purpose on the part of a company—
+(4A) A transaction that is entered into within the restricted period is presumed, unless the contrary is proved, to be entered into at a time when the company is unable to pay its due debts.
 
-- (a) To enable another person to receive more towards satisfaction of a debt than the person would otherwise receive or be likely to receive in the liquidation; or
-- (b) To reduce or cancel the liability, whether in whole or in part, of another person in respect of a debt incurred by the company; or
-- (c) To contribute towards the satisfaction of the liability, whether in whole or in part, of another person in respect of a debt incurred by the company—
+(4B) Where—
 
-unless that other person knew that that was the intent or purpose of the company.
+- (a) a transaction is, for commercial purposes, an integral part of a continuing business relationship (for example, a running account) between a company and a creditor of the company (including a relationship to which other persons are parties); and
+- (b) in the course of the relationship, the level of the company's net indebtedness to the creditor is increased and reduced from time to time as the result of a series of transactions forming part of the relationship;
 
-(4A) *\[Not-in-force\]*
+then—
 
-(4B) *\[Not-in-force\]*
+- (c) subsection (1) applies in relation to all the transactions forming part of the relationship as if they together constituted a single transaction; and
+- (d) the transaction referred to in paragraph (a) may only be taken to be an insolvent transaction voidable by the liquidator if the effect of applying subsection (1) in accordance with paragraph (c) is that the single transaction referred to in paragraph (c) is taken to be an insolvent transaction voidable by the liquidator.
 
-(5) For the purposes of subsection [(2)(a)(ii)](#DLM321975) of this section, **specified period** means—
+(5) For the purposes of subsections (1) and (4B), **specified period** means—
 
 - (a) The period of 2 years before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
 - (b) In the case of a company that was put into liquidation by the Court, the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order was made; and
@@ -7078,7 +9488,7 @@ unless that other person knew that that was the intent or purpose of the company
 
   the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
-(6) For the purposes of subsection [(3)](#DLM321975) of this section, **restricted period** means—
+(6) For the purposes of subsection (4A), **restricted period** means—
 
 - (a) The period of 6 months before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
 - (b) In the case of a company that was put into liquidation by the Court, the period of 6 months before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order of the Court was made; and
@@ -7092,11 +9502,20 @@ unless that other person knew that that was the intent or purpose of the company
 
 <details><summary>Amendment history</summary>
 
+- Section 292 heading: substituted, on 1 November 2007, by [section 27(1)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292(1): substituted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292(2): substituted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292(3): substituted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292(4): substituted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292(4A): inserted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292(4B): inserted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292(5): amended, on 1 November 2007, by [section 27(3)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (5)(a) was substituted, as from 26 April 1999, by section [8(1)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19).
 - Subsection (5)(b) was amended, as from 3 June 1998, by section [12(1)](../1998/31-companies-amendment-act-1998.md#DLM426281) Companies Amendment Act 1998 (1998 No 31) by inserting the word “; and”.
 - Subsection (5)(b) was further amended, as from 26 April 1999, by section [8(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
 - Subsection (5)(c) was inserted, as from 3 June 1998, by section [12(1)](../1998/31-companies-amendment-act-1998.md#DLM426281) Companies Amendment Act 1998 (1998 No 31).
 - Subsection (5)(c) was further amended, as from 26 April 1999, by section [8(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
+- Section 292(6): amended, on 1 November 2007, by [section 27(4)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (6)(a) was substituted, as from 26 April 1999, by section [8(3)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19).
 - Subsection (6)(b) was amended, as from 3 June 1998, by section [12(2)](../1998/31-companies-amendment-act-1998.md#DLM426281) Companies Amendment Act 1998 (1998 No 31) by inserting the word “; and”.
 - Subsection (6)(b) was amended, as from 26 April 1999, by section [8(4)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
@@ -7109,24 +9528,26 @@ unless that other person knew that that was the intent or purpose of the company
 
 #### 293 Voidable charges
 
-(1) A charge over any property or undertaking of a company is voidable on the application of the liquidator if the charge was given within the specified period, unless—
+(1) A charge over any property or undertaking of a company is voidable by the liquidator if—
 
-- (a) The charge secures money actually advanced or paid, or the actual price or value of property sold or supplied to the company, or any other valuable consideration given in good faith by the grantee of the charge at the time of, or at any time after, the giving of the charge; or
-- (b) Immediately after the charge was given, the company was able to pay its due debts; or
-- (c) The charge is in substitution for a charge given before the specified period.
+- (a) the charge was given within the specified period; and
+- (b) immediately after the charge was given, the company was unable to pay its due debts.
 
-(1A) *\[Not-in-force\]*
+(1A) Subsection (1) does not apply if—
+
+- (a) the charge secures money actually advanced or paid, or the actual price or value of property sold or supplied to the company, or any other valuable consideration given in good faith by the grantee of the charge at the time of, or at any time after, the giving of the charge; or
+- (b) the charge is in substitution for a charge given before the specified period.
 
 (2) Unless the contrary is proved, a company giving a charge within the restricted period is presumed to have been unable to pay its due debts immediately after giving the charge.
 
-(3) Subsection [(1)(c)](#DLM321989) of this section does not apply to the extent that—
+(3) Subsection (1A)(b) does not apply to the extent that—
 
 - (a) The amount secured by the substituted charge exceeds the amount secured by the existing charge; or
 - (b) The value of the property subject to the substituted charge at the date of the substitution exceeds the value of the property subject to the existing charge at that date.
 
 (4) Nothing in subsection [(1)](#DLM321989) of this section applies to a charge given by a company that secures the unpaid purchase price of property, whether or not the charge is given over that property, if the instrument creating the charge is executed not later than 30 days after the sale of the property or, in the case of the sale of an estate or interest in land, not later than 30 days after the final settlement of the sale.
 
-(5) For the purposes of subsection [(1)(a)](#DLM321989) and subsection [(4)](#DLM321989) of this section, where any charge was given by the company within the period specified in subsection [(1)](#DLM321989) of this section, all payments received by the grantee of the charge after it was given shall be deemed to have been appropriated so far as may be necessary—
+(5) For the purposes of subsection (1A)(a) and subsection [(4)](#DLM321989) of this section, where any charge was given by the company within the period specified in subsection [(1)](#DLM321989) of this section, all payments received by the grantee of the charge after it was given shall be deemed to have been appropriated so far as may be necessary—
 
 - (a) Towards repayment of money actually advanced or paid by the grantee to the company on or after the giving of the charge; or
 - (b) Towards payment of the actual price or value of property sold by the grantee to the company on or after the giving of the charge; or
@@ -7134,13 +9555,13 @@ unless that other person knew that that was the intent or purpose of the company
 
 (6) For the purposes of subsection [(1)](#DLM321989) of this section, **specified period** means—
 
-- (a) The period of a year before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
-- (b) In the case of a company that was put into liquidation by the Court, the period of a year before the making of the application to the Court together with the period commencing on the date of the making of the application and ending on the date on which, and at the time at which, the order of the Court was made; and
+- (a) The period of 2 years before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
+- (b) In the case of a company that was put into liquidation by the Court, the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of the application and ending on the date on which, and at the time at which, the order of the Court was made; and
 - (c) If—
   - (i) An application was made to the Court to put a company into liquidation; and
   - (ii) After the making of the application to the Court a liquidator was appointed under paragraph [(a)](#DLM321989) or paragraph [(b)](#DLM321989) of section 241(2),—
 
-  the period of a year before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
+  the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
 (7) For the purposes of subsection [(2)](#DLM321989) of this section, **restricted period** means—
 
@@ -7154,9 +9575,17 @@ unless that other person knew that that was the intent or purpose of the company
 
 <details><summary>Amendment history</summary>
 
+- Section 293(1): substituted, on 1 November 2007, by [section 28(1)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 293(1A): inserted, on 1 November 2007, by [section 28(1)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 293(3): amended, on 1 November 2007, by [section 28(2)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 293(5): amended, on 1 November 2007, by [section 28(3)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 293(6): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 293(6a): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (6)(a) was substituted, as from 26 April 1999, by section [8(1)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19).
+- Section 293(6b): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (6)(b) was amended, as from 3 June 1998, by section [13(1)](../1998/31-companies-amendment-act-1998.md#DLM426282) Companies Amendment Act 1998 (1998 No 31) by inserting the word “; and”.
 - Subsection (6)(b) was further amended, as from 26 April 1999, by section [8(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
+- Section 293(6c): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (6)(c) was inserted, as from 3 June 1998, by section [13(1)](../1998/31-companies-amendment-act-1998.md#DLM426282) Companies Amendment Act 1998 (1998 No 31).
 - Subsection (6)(c) was further amended, as from 26 April 1999, by section [8(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
 - Subsection (7)(a) was substituted, as from 26 April 1999, by section [8(3)](../1999/19-companies-amendment-act-1999.md#DLM22775) Companies Amendment Act 1999 (1999 No 19).
@@ -7169,36 +9598,61 @@ unless that other person knew that that was the intent or purpose of the company
 
 <a id="DLM322302"></a>
 
-#### 294 Procedure for setting aside voidable transactions and charges
+#### 294 Procedure for setting aside transactions and charges
 
-(1) A liquidator who wishes to have a transaction that is voidable under section [292](#DLM321975) of this Act or a charge that is voidable under section [293](#DLM321989) of this Act set aside must—
+(1) A liquidator who wishes to set aside a transaction or charge that is voidable under [section 292](#DLM321975) or [293](#DLM321989) must—
 
-- (a) File in the Court a notice to that effect specifying the transaction or charge to be set aside and, in the case of a transaction, the property or value which the liquidator wishes to recover, and also the effect of subsections [(2)](#DLM322302), [(3)](#DLM322302), and [(4)](#DLM322302) of this section; and
-- (b) Serve a copy of the notice on the other party to the transaction or the grantee of the charge and on every other person from whom the liquidator wishes to recover.
+- (a) file a notice with the Court that meets the requirements set out in subsection (2); and
+- (b) serve the notice as soon as practicable on—
+  - (i) the other party to the transaction or the charge holder, as the case may be; and
+  - (ii) any other party from whom the liquidator intends to recover.
 
-(2) A person—
+(2) The liquidator's notice must—
 
-- (a) Who would be affected by the setting aside of the transaction or charge specified in the notice; and
-- (b) Who considers that the transaction or charge is not voidable—
+- (a) be in writing; and
+- (b) state the liquidator's postal, email, and street addresses; and
+- (c) specify the transaction or charge to be set aside; and
+- (d) describe the property or state the amount that the liquidator wishes to recover; and
+- (e) state that the person named in the notice may object to the transaction or charge being set aside by sending to the liquidator a written notice of objection that is received by the liquidator at his or her postal, email, or street address within 20 working days after the liquidator's notice has been served on that person; and
+- (f) state that the written notice of objection must contain full particulars of the reasons for objecting and must identify any documents that evidence or substantiate the reasons for objecting; and
+- (g) state that the transaction or charge will be set aside as against the person named in the notice if that person does not object; and
+- (h) state that if the person named in the notice does object, the liquidator may apply to the Court for the transaction or charge to be set aside.
 
-may apply to the Court for an order that the transaction or charge not be set aside.
+(3) The transaction or charge is automatically set aside as against the person on whom the liquidator has served the liquidator's notice, if that person has not objected by sending to the liquidator a written notice of objection that is received by the liquidator at his or her postal, email, or street address within 20 working days after the liquidator's notice has been served on that person.
 
-(3) Unless a person on whom the notice was served has applied to the Court under subsection [(2)](#DLM322302) of this section, the transaction or charge is set aside on the twentieth working day after the date of service of the notice.
+(4) The notice of objection must contain full particulars of the reasons for objecting and must identify documents that evidence or substantiate the reasons for objecting.
 
-(4) If one or more persons have applied to the Court under subsection [(2)](#DLM322302) of this section, the transaction or charge is set aside on the day on which the last application is finally determined, unless the Court orders otherwise.
+(5) A transaction or charge that is not automatically set aside may still be set aside by the Court on the liquidator's application.
+
+<details><summary>Amendment history</summary>
+
+- Section 294: substituted, on 1 November 2007, by [section 29](../2006/56-companies-amendment-act-2006.md#DLM389251) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM322303"></a>
 
 #### 295 Other orders
 
-If a transaction or charge is set aside under section [294](#DLM322302) of this Act, the Court may make one or more of the following orders:
+If a transaction or charge is set aside under [section 294](#DLM322302), the Court may make 1 or more of the following orders:
 
-- (a) An order requiring a person to pay to the liquidator, in respect of benefits received by that person as a result of the transaction or charge, such sums as fairly represent those benefits:
-- (b) An order requiring property transferred as part of the transaction to be restored to the company:
-- (c) An order requiring property to be vested in the company if it represents in a person's hands the application, either of the proceeds of sale of property, or of money, so transferred:
-- (d) An order releasing, in whole or in part, a charge given by the company:
-- (e) An order requiring security to be given for the discharge of an order made under this section:
-- (f) An order specifying the extent to which a person affected by the setting aside of a transaction or by an order made under this section is entitled to claim as a creditor in the liquidation.
+- (a) an order that a person pay to the company an amount equal to some or all of the money that the company has paid under the transaction:
+- (b) an order that a person transfer to the company property that the company has transferred under the transaction:
+- (c) an order that a person pay to the company an amount that, in the Court's opinion, fairly represents some or all of the benefits that the person has received because of the transaction:
+- (d) an order that a person transfer to the company property that, in the Court's opinion, fairly represents the application of either or both of the following:
+  - (i) money that the company has paid under the transaction:
+  - (ii) proceeds of property that the company has transferred under the transaction:
+- (e) an order releasing, in whole or in part, a charge given by the company:
+- (f) an order requiring security to be given for the discharge of an order made under this section:
+- (g) an order specifying the extent to which a person affected by the setting aside of a transaction or by an order made under this section is entitled to claim as a creditor in the liquidation.
+
+Corporations Act 2001 (Australia) s 588FF(1)(a)–(d)
+
+<details><summary>Amendment history</summary>
+
+- Section 295: substituted, on 1 November 2007, by [section 30](../2006/56-companies-amendment-act-2006.md#DLM389253) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM322304"></a>
 
@@ -7216,12 +9670,19 @@ If a transaction or charge is set aside under section [294](#DLM322302) of this 
 - (b) For valuable consideration; and
 - (c) Without knowledge of the circumstances relating to the giving of the charge.
 
-(3) Recovery by the liquidator of property or its equivalent value, whether under section [295](#DLM322303) of this Act or any other section of this Act, or under any other enactment, or in equity or otherwise, may be denied wholly or in part if—
+(3) A court must not order the recovery of property of a company (or its equivalent value) by a liquidator, whether under this Act, any other enactment, or in law or in equity, if the person from whom recovery is sought (**A**) proves that when A received the property—
 
-- (a) The person from whom recovery is sought received the property in good faith and has altered his or her position in the reasonably held belief that the transfer to that person was validly made and would not be set aside; and
-- (b) In the opinion of the Court, it is inequitable to order recovery or recovery in full.
+- (a) A acted in good faith; and
+- (b) a reasonable person in A's position would not have suspected, and A did not have reasonable grounds for suspecting, that the company was, or would become, insolvent; and
+- (c) A gave value for the property or altered A's position in the reasonably held belief that the transfer of the property to A was valid and would not be set aside.
 
 (4) Nothing in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) restricts the operation of this section or sections [292 to 295](#DLM321975) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 296(3): substituted, on 1 November 2007, by [section 31](../2006/56-companies-amendment-act-2006.md#DLM389255) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 ### Recovery in other cases
 
@@ -7229,46 +9690,43 @@ If a transaction or charge is set aside under section [294](#DLM322302) of this 
 
 #### 297 Transactions at undervalue
 
-(1) Where—
+(1) Under subsection (2) the liquidator may recover from a person (**X**) the amount **C** in the formula A − B = C, where—
 
-- (a) A transaction was entered into by a company within the specified period; and
-- (b) The value of the consideration or benefit received by the company was less than the value of the consideration provided by the company, or the company received no consideration or benefit; and
-- (c) When the transaction was entered into, the company—
-  - (i) Was unable to pay its due debts; or
-  - (ii) Was engaged, or about to engage, in business for which its financial resources were unreasonably small; or
-  - (iii) Incurred an obligation knowing that the company would not be able to perform the obligation when required to do so; and
-- (d) When the transaction was entered into, the other party to the transaction knew or ought to have known of the matter referred to in subparagraph [(i)](#DLM322306) or subparagraph [(ii)](#DLM322306) or subparagraph [(iii)](#DLM322306), as the case may be, of paragraph [(c)](#DLM322306) of this subsection,—
+- (a) **A** is the value that X received from a company under a transaction to which the company was or is a party; and
+- (b) **B** is the value (if any) that the company received from X under the transaction.
 
-the liquidator may recover from any other party to the transaction any amount by which the value of the consideration or benefit provided by the company exceeded the value of the consideration or benefit received by the company.
+(2) The liquidator may recover the difference in value (that is, C in the formula in subsection (1)) from X if—
 
-(2) Where—
-
-- (a) A transaction was entered into by a company within the specified period; and
-- (b) The value of the consideration or benefit received by the company was less than the value of the consideration provided by the company, or the company received no consideration or benefit; and
-- (c) The company became unable to pay its due debts as a result of the transaction; and
-- (d) When the transaction was entered into, the other party to the transaction knew or ought to have known that the company would become unable to pay its due debts as a result of the transaction,—
-
-the liquidator may recover from any other party to the transaction any amount by which the value of the consideration or benefit provided by the company exceeded the value of the consideration or benefit received by the company.
+- (a) the company entered into the transaction within the specified period; and
+- (b) either—
+  - (i) the company was unable to pay its due debts when it entered into the transaction; or
+  - (ii) the company became unable to pay its due debts as a result of entering into the transaction.
 
 (3) For the purposes of this section,—
 
-- (a) **Transaction** includes the giving of a guarantee by a company:
+- (a) **transaction** has the same meaning as in [section 292(3)](#DLM321975):
 - (b) **Specified period** means—
-  - (i) The period of a year before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
-  - (ii) In the case of a company that was put into liquidation by the Court, the period of a year before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order of the Court was made; and
+  - (i) The period of 2 years before the date of commencement of the liquidation together with the period commencing on that date and ending at the time at which the liquidator is appointed; and
+  - (ii) In the case of a company that was put into liquidation by the Court, the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date on which, and at the time at which, the order of the Court was made; and
   - (iii) If—
     - (A) An application was made to the Court to put a company into liquidation; and
     - (B) After the making of the application to the Court a liquidator was appointed under paragraph [(a)](#DLM322306) or paragraph [(b)](#DLM322306) of section 241(2),—
 
-    the period of a year before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
+    the period of 2 years before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
 <details><summary>Amendment history</summary>
 
+- Section 297(1): substituted, on 1 November 2007, by [section 32(1)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 297(2): substituted, on 1 November 2007, by [section 32(1)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 297(3)(a): substituted, on 1 November 2007, by [section 32(2)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (3)(b)(i) was substituted, as from 26 April 1999, by section [10(1)](../1999/19-companies-amendment-act-1999.md#DLM22777) Companies Amendment Act 1999 (1999 No 19).
+- Section 297(3)(b)(i): amended, on 1 November 2007, by [section 32(3)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 297(3)(b)(ii): amended, on 1 November 2007, by [section 32(3)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (3)(b)(ii) was amended, as from 3 June 1998, by section [14](../1998/31-companies-amendment-act-1998.md#DLM426283) Companies Amendment Act 1998 (1998 No 31) by inserting the word “; and”.
 - Subsection (3)(b)(ii) was further amended, as from 26 April 1999, by section [10(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22777) Companies Amendment Act 1999 (1999 No 19) by inserting the words “, and at the time at which,”.
 - Subsection (3)(b)(iii) was inserted, as from 3 June 1998, by section [14](../1998/31-companies-amendment-act-1998.md#DLM426283) Companies Amendment Act 1998 (1998 No 31).
-- Subsection (3)(b)(iii) was further amended, as from 26 April 1999, by section [10(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22777) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
+- Section 297(3)(b)(iii): amended, on 1 November 2007, by [section 32(3)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
+- Subsection (3)(b)(iii) was amended, as from 26 April 1999, by section [10(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22777) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and at the time”.
 
 </details>
 
@@ -7379,9 +9837,9 @@ the Court, on the application of the liquidator, may, if it thinks it proper to 
 
 #### 301 Power of Court to require persons to repay money or return property
 
-(1) If, in the course of the liquidation of a company, it appears to the Court that a person who has taken part in the formation or promotion of the company, or a past or present director, manager, liquidator, or receiver of the company, has misapplied, or retained, or become liable or accountable for, money or property of the company, or been guilty of negligence, default, or breach of duty or trust in relation to the company, the Court may, on the application of the liquidator or a creditor or shareholder,—
+(1) If, in the course of the liquidation of a company, it appears to the Court that a person who has taken part in the formation or promotion of the company, or a past or present director, manager, administrator, liquidator, or receiver of the company, has misapplied, or retained, or become liable or accountable for, money or property of the company, or been guilty of negligence, default, or breach of duty or trust in relation to the company, the Court may, on the application of the liquidator or a creditor or shareholder,—
 
-- (a) Inquire into the conduct of the promoter, director, manager, liquidator, or receiver; and
+- (a) Inquire into the conduct of the promoter, director, manager, administrator, liquidator, or receiver; and
 - (b) Order that person—
   - (i) To repay or restore the money or property or any part of it with interest at a rate the Court thinks just; or
   - (ii) To contribute such sum to the assets of the company by way of compensation as the Court thinks just; or
@@ -7391,9 +9849,17 @@ the Court, on the application of the liquidator, may, if it thinks it proper to 
 
 (3) An order for payment of money under this section is deemed to be a final judgment within the meaning of section [19(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
 
-(4) *\[Not-in-force\]*
+(4) In making an order under subsection (1) against a past or present director, the Court must, where relevant, take into account any action that person took for the appointment of an administrator to the company under [Part 15A](#DLM321191).
 
 1955 No 63 s 321; 1980 No 43 s 33
+
+<details><summary>Amendment history</summary>
+
+- Section 301(1): amended, on 1 November 2007, by [section 14(1)](../2006/56-companies-amendment-act-2006.md#DLM389214) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 301(1)(a): amended, on 1 November 2007, by [section 14(1)](../2006/56-companies-amendment-act-2006.md#DLM389214) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 301(4): added, on 1 November 2007, by [section 14(2)](../2006/56-companies-amendment-act-2006.md#DLM389214) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 ### Creditors' claims
 
@@ -7933,7 +10399,13 @@ The variation or revocation of a declaration under section [310K](#DLM322392) do
 
 (1) The liquidator must pay out of the assets of the company the expenses, fees, and claims set out in Schedule [7](#DLM323545) to this Act to the extent and in the order of priority specified in that Schedule and that Schedule applies to the payment of those expenses, fees, and claims according to its tenor.
 
-(2) Without limiting clause [9(b)](#DLM323571) of Schedule 7 to this Act, the term **assets** in subsection [(1)](#DLM322807) of this section does not include assets subject to a charge unless the charge is surrendered or taken to be surrendered or redeemed under section [305](#DLM322329) of this Act.
+(2) Without limiting [clause 2(1)(b)](#DLM323545) of Schedule 7 to this Act, the term **assets** in subsection [(1)](#DLM322807) of this section does not include assets subject to a charge unless the charge is surrendered or taken to be surrendered or redeemed under section [305](#DLM322329) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 312(2): amended, on 1 November 2007, by [section 38](../2006/56-companies-amendment-act-2006.md#DLM389293) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM322809"></a>
 
@@ -9327,8 +11799,8 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (25) Section [218(2)(a)](#DLM321141) (which relates to the obligation to provide copies of documents):
 - (26) Section [221(6)](#DLM321145) (which relates to approval of an amalgamation proposal):
 - (27) Section [222(6)](#DLM321146) (which relates to short form amalgamations):
-- (27A) *\[Not-in-force\]*
-- (27B) *\[Not-in-force\]*
+- (27A) [section 239AEA(3)](#DLM321640) (which relates to the failure by a company in administration to disclose the fact of administration):
+- (27B) [section 239AW(4)](#DLM321548) (which relates to attendance by a director at a watershed meeting):
 - (28) Section [243(10)](#DLM321684) (which relates to the duty of a liquidator to summon meetings of creditors).
 
 (2) A person convicted of an offence against any of the following sections of this Act is liable to a fine not exceeding $10,000:
@@ -9373,13 +11845,16 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (g) Section [382(4)](#DLM323249) (which relates to persons prohibited from managing companies):
 - (h) Section [383(5)](#DLM323252) (which relates to acting as a director of a company while prohibited by the Court):
 - (i) Section [385(9)](#DLM323259) (which relates to acting as a director of a company or taking part in the management of a company while prohibited by the Registrar).
-- (j) *\[Not-in-force\]*
+- (j) [section 386A(2)](#DLM323263) (which relates to acting as a director of a phoenix company).
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(2) was amended, as from 1 July 1994, by section 46 Companies Act 1993 Amendment Act 1994 (1994 No 6) by substituting the expression “section 47(7)” for the expression “section 40(7)”.
+- Section 373(1)(27A): inserted, on 1 November 2007, by section [39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 373(1)(27B): inserted, on 1 November 2007, by section [39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (2)(ma) was inserted, as from 3 May 2001, by section [14(1)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Subsection (3)(a) and (b) was substituted, and subsection (3)(c) was inserted, as from 3 May 2001, by section [14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 373(4)(j): added, on 1 November 2007, by section [39(2)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -9558,9 +12033,15 @@ commits an offence, and is liable on conviction to the penalties set out in sect
 
 commits an offence and is liable on conviction to the penalties set out in section [373(4)](#DLM323231) of this Act.
 
-(3) *\[Not-in-force\]*
+(3) Every director of a company commits an offence and is liable on conviction to the penalties set out in [section 373(4)](#DLM323231), who, with intent to defraud a creditor or creditors of the company, does any thing that causes material loss to any creditor.
 
 1955 No 63 s 461D; 1980 No 43 s 47
+
+<details><summary>Amendment history</summary>
+
+- Section 380(3): added, on 1 November 2007, by [section 33](../2006/56-companies-amendment-act-2006.md#DLM389264) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM323248"></a>
 
@@ -9667,7 +12148,7 @@ while that person was so acting.
 - (d) In respect of the property of which a receiver, or a receiver and manager, has been appointed by a court or pursuant to the powers contained in an instrument, whether or not the appointment has been terminated:
 - (e) In respect of which, or the property of which, a person has been appointed as a receiver and manager, or a judicial manager, or a statutory manager, or as a manager, or to exercise control, under or pursuant to any enactment, whether or not the appointment has been terminated:
 - (f) That has entered into a compromise or arrangement with its creditors.
-- (g) *\[Not-in-force\]*
+- (g) that is in voluntary administration under [Part 15A](#DLM321191).
 
 (2) This section also applies in relation to a company the liquidation of which has been completed whether or not the company has been removed from the New Zealand register.
 
@@ -9704,6 +12185,7 @@ Every such notice shall be published in the *Gazette*.
 
 <details><summary>Amendment history</summary>
 
+- Section 385(1)(g): added, on 1 November 2007, by [section 34](../2006/56-companies-amendment-act-2006.md#DLM389266) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (5) was substituted, as from 3 May 2001, by section [15](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90191) Companies Act 1993 Amendment Act 2001 (2001 No 18).
 
 </details>
@@ -9723,37 +12205,146 @@ while that person was so acting.
 
 #### 386A Director of failed company must not be director, etc, of phoenix company with same or substantially similar name
 
-*\[Not-in-force\]*
+(1) Except with the permission of the Court, or unless 1 of the exceptions in [sections 386D to 386F](#DLM323266) applies, a director of a failed company must not, for a period of 5 years after the date of commencement of the liquidation of the failed company,—
+
+- (a) be a director of a phoenix company; or
+- (b) directly or indirectly be concerned in or take part in the promotion, formation, or management of a phoenix company; or
+- (c) directly or indirectly be concerned in or take part in the carrying on of a business that has the same name as the failed company's pre-liquidation name or a similar name.
+
+(2) A person who contravenes subsection (1) commits an offence and is liable on conviction on indictment to the penalty set out in [section 373(4)](#DLM323231).
+
+Insolvency Act 1986 (UK) s 216
+
+<details><summary>Amendment history</summary>
+
+- Section 386A: inserted, on 1 November 2007, by [section 35](../2006/56-companies-amendment-act-2006.md#DLM389268) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM323264"></a>
 
 #### 386B Definitions for purpose of phoenix company provisions
 
-*\[Not-in-force\]*
+(1) In [sections 386A to 386F](#DLM323263),—
+
+**director of a failed company** means a person who was a director of a failed company at any time in the period of 12 months before the commencement of its liquidation, and **director of the failed company** has a corresponding meaning
+
+**failed company** means a company that was placed in liquidation at a time when it was unable to pay its due debts
+
+**phoenix company** means, in relation to a failed company, a company that, at any time before, or within 5 years after, the commencement of the liquidation of the failed company, is known by a name that is also—
+
+- (a) a pre-liquidation name of the failed company; or
+- (b) a similar name
+
+**pre-liquidation** name means any name (including any trading name) of a failed company in the 12 months before the commencement of that company's liquidation
+
+**similar name** means a name that is so similar to a preliquidation name of a failed company as to suggest an association with that company.
+
+(2) For the purposes of [sections 386A to 386F](#DLM323263), a company is known by a name if that name is its registered name or if it carries on business, or carries on a part of its business, under that name.
+
+Insolvency Act 1986 (UK) s 216(6)
+
+<details><summary>Amendment history</summary>
+
+- Section 386B: inserted, on 1 November 2007, by [section 35](../2006/56-companies-amendment-act-2006.md#DLM389268) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM323265"></a>
 
 #### 386C Liability for debts of phoenix company
 
-*\[Not-in-force\]*
+(1) A person who contravenes [section 386A(1)(a)](#DLM323263) or (b) is personally liable for all of the relevant debts of the phoenix company.
+
+(2) A person (**A**) who is involved in the management of a phoenix company is personally liable for all of the relevant debts of the company if—
+
+- (a) in the management of the company A acts or is willing to act on instructions given by another person (**B**); and
+- (b) at that time A knows that B is contravening [section 386A(1)(a)](#DLM323263) or (b) in relation to the company.
+
+(3) In this section, **relevant debts**—
+
+- (a) in subsection (1), means the debts and liabilities incurred by the phoenix company during the period when the person liable was involved in the management of the company and the phoenix company was known by a pre-liquidation name of the failed company or a similar name:
+- (b) in subsection (2), means the debts and liabilities incurred by the phoenix company during the period when A was acting or was willing to act on the instructions of B and the phoenix company was known by a pre-liquidation name of the failed company or a similar name.
+
+(4) Liability under this section is joint and several.
+
+(5) For the purposes of this section, a person who, as a person involved in the management of a company, has at any time acted on instructions given by a person who he or she knew at the time to be in contravention of [section 386A](#DLM323263) is presumed, unless the contrary is shown, to have been willing at any later time to act on any instructions given by that person.
+
+Insolvency Act 1986 (UK) s 217
+
+<details><summary>Amendment history</summary>
+
+- Section 386C: inserted, on 1 November 2007, by [section 35](../2006/56-companies-amendment-act-2006.md#DLM389268) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM323266"></a>
 
 #### 386D Exception for person named in successor company notice
 
-*\[Not-in-force\]*
+(1) [Section 386A](#DLM323263) does not apply to a person named in a successor company notice.
+
+(2) A **successor company** is a company that acquires the whole or substantially the whole of the business of a failed company under arrangements made by a liquidator or receiver or made under a deed of company arrangement under [Part 15A](#DLM321191).
+
+(3) A **successor company notice** is a notice by a successor company that—
+
+- (a) is sent by the successor company to all creditors of the failed company for whom the successor company has an address; and
+- (b) is sent to those creditors within 20 working days after the arrangements for the acquisition of the business are made under subsection (2); and
+- (c) specifies—
+  - (i) the name and registered number of the failed company; and
+  - (ii) the circumstances in which the business has been acquired by the successor business; and
+  - (iii) the name that the successor company has assumed, or proposes to assume, for the purpose of carrying on that business; and
+  - (iv) any change of name that the successor company has made, or proposes to make, for the purpose of carrying on that business; and
+- (d) states, in respect of a person named in the notice,—
+  - (i) his or her full name; and
+  - (ii) the duration of his or her directorship of the failed company; and
+  - (iii) the extent of his or her involvement in the management of the failed company.
+
+Insolvency Rules 1986 (UK) rule 4.228
+
+<details><summary>Amendment history</summary>
+
+- Section 386D: inserted, on 1 November 2007, by [section 35](../2006/56-companies-amendment-act-2006.md#DLM389268) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM323267"></a>
 
 #### 386E Exception for temporary period while application for exemption is made
 
-*\[Not-in-force\]*
+(1) A person does not contravene a prohibition in [section 386A](#DLM323263) for the temporary period set out in subsection (2) if that person applies to the Court within 5 working days after the commencement of the liquidation of the failed company for an order exempting that person from the prohibition in question.
+
+(2) The temporary period in subsection (1) is the period beginning on the date of the commencement of the liquidation of the failed company and ending on the earlier of—
+
+- (a) the close of 6 weeks after the commencement of liquidation; and
+- (b) the date on which the Court makes an order of exemption.
+
+Insolvency Rules 1986 (UK) rule 4.229
+
+<details><summary>Amendment history</summary>
+
+- Section 386E: inserted, on 1 November 2007, by [section 35](../2006/56-companies-amendment-act-2006.md#DLM389268) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM323268"></a>
 
 #### 386F Exception in relation to non-dormant phoenix company known by pre-liquidation name of failed company for at least 12 months before liquidation
 
-*\[Not-in-force\]*
+(1) The prohibitions in [section 386A(1)(a)](#DLM323263) and (b) do not apply in respect of a phoenix company that has been known by a name or names that are the same as the failed company's preliquidation name or are similar names if—
+
+- (a) it has been known by that name or those names for not less than the period of 12 months before liquidation commences; and
+- (b) it has not been dormant during those 12 months.
+
+(2) For the purposes of subsection (1), a company has not been dormant during the 12-month period if transactions that are required by [section 194(2)](#DLM320874) to be recorded in its accounting records have occurred throughout that period.
+
+Insolvency Rules 1986 (UK) rule 4.230
+
+<details><summary>Amendment history</summary>
+
+- Section 386F: inserted, on 1 November 2007, by [section 35](../2006/56-companies-amendment-act-2006.md#DLM389268) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM323269"></a>
 
@@ -10572,221 +13163,115 @@ A liquidator of a company has power to—
 
 ## Schedule 7 Preferential claims
 
-Sections [234](#DLM321177), [255(5)](#DLM321907), [312](#DLM322807)
+s 312
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: substituted, on 1 November 2007, by [section 40(1)](#DLM389296) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
 
 <a id="DLM323546"></a>
 
-#### 1
+#### 1 Priority of payments to preferential creditors
 
-The liquidator must first pay, in the order of priority in which they are listed,—
+(1) The liquidator must first pay, in the order of priority in which they are listed,—
 
-- (a) The fees and expenses properly incurred by the liquidator in carrying out the duties and exercising the powers of the liquidator and the remuneration of the liquidator:
-- (b) The reasonable costs of a person who applied to the Court for an order that the company be put into liquidation, including the reasonable costs of a person appearing on the application whose costs are allowed by the Court:
-- (c) The actual out-of-pocket expenses necessarily incurred by a liquidation committee.
+- (a) the fees and expenses properly incurred by the liquidator in carrying out the duties and exercising the powers of the liquidator, and the remuneration of the liquidator; and
+- (b) the fees and expenses properly incurred by the administrator in carrying out the duties and exercising the powers of the administrator and the remuneration of the administrator; and
+- (c) the reasonable costs of a person who applied to the Court for an order that the company be put into liquidation, including the reasonable costs incurred between lawyer and client in procuring the order; and
+- (d) the actual out-of-pocket expenses necessarily incurred by a liquidation committee; and
+- (e) to any creditor who protects, preserves the value of, or recovers assets of the company for the benefit of the company's creditors by the payment of money or the giving of an indemnity,—
+  - (i) the amount received by the liquidator by the realisation of those assets, up to the value of that creditor's unsecured debt; and
+  - (ii) the amount of the costs incurred by that creditor in protecting, preserving the value of, or recovering those assets.
+
+(2) After paying the claims referred to in subclause (1), the liquidator must next pay, to the extent that they remain unpaid, the following claims:
+
+- (a) subject to [clause 3(1)](#DLM323554), all wages or salary of any employee, whether or not earned wholly or in part by way of commission, and whether payable for time or for piece work, in respect of services provided to the company during the 4 months before the commencement of the liquidation:
+- (b) subject to [clause 3(1)](#DLM323554), any holiday pay payable to an employee on the termination of his or her employment before, or because of, the commencement of the liquidation:
+- (c) subject to [clause 3(1)](#DLM323554), any compensation for redundancy owed to an employee that accrues before, or because of, the commencement of the liquidation:
+- (d) subject to [clause 3(1)](#DLM323554), amounts deducted by the company from the wages or salary of an employee in order to satisfy obligations of the employee (including amounts payable to the Commissioner of Inland Revenue in accordance with [section 163(1)](../1991/142-child-support-act-1991.md#DLM256575) of the Child Support Act 1991 and [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994 as applied by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992):
+- (e) subject to [clause 3(1)](#DLM323554), any reimbursement or payment provided for, or ordered by, the Employment Relations Authority, the Employment Court, or the Court of Appeal under [section 123(1)(b)](../2000/24-employment-relations-act-2000.md#DLM60364) or [section 128](../2000/24-employment-relations-act-2000.md#DLM60371) of the Employment Relations Act 2000, to the extent that the reimbursement or payment does not relate to any matter set out in section 123(1)(c) of the Employment Relations Act 2000, in respect of wages or other money or remuneration lost during the 4 months before the commencement of the liquidation:
+- (f) amounts that are preferential claims under [section 263(2)](#DLM321926):
+- (g) all amounts payable to the Commissioner of Inland Revenue in accordance with [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994 as applied by [section 67](../2006/40-kiwisaver-act-2006.md#DLM379041) of the KiwiSaver Act 2006:
+- (h) all sums that, by any other enactment, are required to be paid in accordance with the priority established by this subclause.
+
+(3) After paying the claims referred to in subclause (2), the liquidator must next pay all sums, for which a buyer is a creditor in the liquidation of the company under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971,—
+
+- (a) paid by the buyer to a seller on account of the purchase price of goods; or
+- (b) to which the buyer is or becomes entitled to receive from a seller under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971.
+
+(4) After paying the claims referred to in subclause (3), the liquidator must next pay the amount of any costs referred to in [section 234(c)](#DLM321177).
+
+(5) After paying the claims referred to in subclause (4), the liquidator must next pay, to the extent that it remains unpaid to the Commissioner of Inland Revenue or to the Collector of Customs, as the case may require, the amount of—
+
+- (a) tax payable by the company in the manner required by [Part 3](../1985/141-goods-and-services-tax-act-1985.md#DLM83095) of the Goods and Services Tax Act 1985; and
+- (b) tax deductions made by the company under the PAYE rules of the Income Tax Act 2004; and
+- (c) non-resident withholding tax deducted by the company under the NRWT rules of the Income Tax Act 2004; and
+- (d) resident withholding tax deducted by the company under the RWT rules of the Income Tax Act 2004; and
+- (e) duty payable within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
 <a id="DLM323547"></a>
 
-#### 2
+#### 2 Conditions to priority of payments to preferential creditors
 
-After paying the claims referred to in clause 1 of this Schedule, the liquidator must next pay the following claims:
+(1) The claims listed in each of subclauses (2), (3), (4), and (5) of [clause 1](#DLM323546)—
 
-- (a) Subject to clause [6](#DLM323561) of this Schedule, all wages or salary of any employee, whether or not earned wholly or in part by way of commission, and whether payable for time or for piece work, in respect of services rendered to the company during the 4 months preceding the commencement of the liquidation:
-- (b) Subject to clause [6](#DLM323561) of this Schedule, holiday pay becoming payable to an employee (or where the employee has died, to any other person in the employee's right) on the termination of the employment before or by reason of the commencement of the liquidation:
-- (ba) subject to clause [6](#DLM323561), any compensation for redundancy owed to an employee that accrues before or by reason of the commencement of the liquidation:
-- (bb) subject to clause [6](#DLM323561), any reimbursement or payment provided for, or ordered by, the Employment Relations Authority, the Employment Court, or the Court of Appeal under section [123(b)](../2000/24-employment-relations-act-2000.md#DLM60364) or section [128](../2000/24-employment-relations-act-2000.md#DLM60371) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), to the extent that the reimbursement or payment does not relate to any matter set out in section [123(c)](../2000/24-employment-relations-act-2000.md#DLM60364) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), in respect of wages or other money or remuneration lost during the 4 months before the commencement of the liquidation:
-- (c) Amounts due in respect of any compensation or liability for compensation under the Workers' Compensation Act 1956 accrued before the commencement of the liquidation:
-- (d) Subject to clause [6](#DLM323561) of this Schedule, amounts deducted by the company from the wages or salary of an employee in order to satisfy obligations of the employee:
-- (e) Subject to clause [6](#DLM323561) of this Schedule, amounts payable to the Commissioner of Inland Revenue in accordance with section [163(1)](../1991/142-child-support-act-1991.md#DLM256575) of the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
-- (ea) all amounts payable to the Commissioner of Inland Revenue in accordance with section [167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) as applied by section [67](../2006/40-kiwisaver-act-2006.md#DLM379041) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
-- (f) Amounts that are preferential claims under section [263(2)](#DLM321926) of this Act:
-- (g) Any amount that, under section 23 of the Apprenticeship Act 1983, as deemed to form part of any apprenticeship contract by virtue of section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry [Training Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), the Employment Relations Authority may order to be paid to an apprentice who is deprived of employment by reason of the commencement of the liquidation:
-- (h) All sums that the Motor Vehicle Dealers Institute Incorporated is entitled to recover from a defaulting licensee company under section 42 of the Motor Vehicle Dealers Act 1975 in the event of the company being put into liquidation:
-- (i) *\[Repealed\]*
-- (j) All sums which by any other enactment are required to be paid in accordance with the priority established by this clause.
+- (a) rank equally among themselves and, subject to any maximum payment level specified in any Act or regulations, must be paid in full, unless the assets of the company are insufficient to meet them, in which case they abate in equal proportions; and
+- (b) in so far as the assets of the company available for payment of those claims are insufficient to meet them,—
+  - (i) have priority over the claims of any person under a security interest to the extent that the security interest—
+    - (A) is over all or any part of the company's accounts receivable and inventory or all or any part of either of them; and
+    - (B) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
+    - (C) is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the commencement of the liquidation and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+  - (ii) must be paid accordingly out of any accounts receivable or inventory subject to that security interest (or their proceeds).
 
-<details><summary>Amendment history</summary>
+(2) For the purposes of subclause (1)(b), the terms **account receivable**, **inventory**, **new value**, **proceeds**, **purchase money security interest**, and **security interest** have the same meanings as in the Personal Property Securities Act 1999.
 
-- Clause 2(ba) and 2(bb) was inserted, as from 29 May 2004, by section [4(1)](../2004/10-companies-amendment-act-2004.md#DLM240258) Companies Amendment Act 2004 (2004 No 10).
-- Clause 2(ea) was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
-- Clause 2(g) was amended, as from 2 October 2000 by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000, by substituting the words “Employment Relations Authority” for the words “Employment Tribunal”.
-- Clause 2(i) was amended, as from 26 April 1999, by section [17](../1999/19-companies-amendment-act-1999.md#DLM22784) Companies Amendment Act 1999 (1999 No 19) by inserting, after the word “date”, the words “and time”.
-- Clause 2(i) was substituted, as from 1 April 2004, by section [15](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240793) Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
-- Clause 2(i) was repealed, as from 29 May 2004, by section [4(2)](../2004/10-companies-amendment-act-2004.md#DLM240258) Companies Amendment Act 2004 (2004 No 10).
+(3) To the extent that the claims to which subclause (1) applies are paid out of assets referred to in paragraph (b) of that subclause, the amount so paid is an unsecured debt due by the company to the secured party.
 
-</details>
+(4) [Clause 9](#DLM323571) of this schedule, as was in force immediately before the commencement of the Personal Property Securities Act 1999, continues to apply in respect of a company whose property was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
 
 <a id="DLM323554"></a>
 
-#### 3
+#### 3 Provisions concerning preferential payments to employees
 
-After paying the claims referred to in clause [2](#DLM323547) of this Schedule, the liquidator must next pay all sums—
+(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $16,420 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
 
-- (a) Paid by a buyer to a seller on account of the purchase price of goods; or
-- (b) To which a buyer is or becomes entitled to receive from a seller under section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md)—
+(2) The sum stated in subclause (1) must be adjusted as follows:
 
-and for which the buyer is a creditor in the liquidation of the company under section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md).
+- (a) subject to paragraph (d), an adjustment must be made, by the Governor-General by Order in Council, after the 3-year period starting on 1 July 2006 and ending on 30 June 2009 and after every 3-year period following that (an **adjustment period**):
+- (b) subject to paragraph (d), the Order in Council must be made within 3 months of the end of an adjustment period:
+- (c) each adjustment must reflect any overall percentage increase, over the relevant adjustment period, in average weekly earnings (total, private sector), calculated by reference to the last Quarterly Employment Survey published by Statistics New Zealand (or, if that survey ceases to be published, a survey certified by the Government Statistician as an equivalent to that survey) within the relevant adjustment period:
+- (d) if, in an adjustment period, there is no change, or an overall decrease, in the percentage movement in average weekly earnings (total, private sector), as so calculated, no adjustment may be made for that adjustment period:
+- (e) if, in accordance with paragraph (d), no adjustment is made, the next adjustment made for any succeeding adjustment period must reflect any overall percentage increase in average weekly earnings (total, private sector) between the date of the last adjustment and the end of the relevant adjustment period for which the adjustment is to be made:
+- (f) all adjustments are cumulative and must be rounded to the nearest $20:
+- (g) any correction to the Quarterly Employment Survey on which an adjustment is based must be disregarded until the adjustment that takes effect in the following adjustment period, which must reflect the corrected information in the calculation of that adjustment and must otherwise be made in accordance with this subclause.
+
+(3) The sum stated in subclause (1), or any greater amount prescribed under subclause (2) that applies on the date of commencement of a liquidation, continues to apply to that liquidation regardless of any change to that sum that is prescribed after the date of commencement of the liquidation.
+
+(4) For the purposes of this clause and [clause 1](#DLM323546),—
+
+- (a) remuneration in respect of a period of holiday or of absence from work through sickness or other good cause is to be treated as wages in respect of services rendered to the company during that period:
+- (b) **employee** means any person of any age employed by an employer to do any work for hire or reward under a contract of service (including a homeworker as defined in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000); but does not include a person who is, or was at any time during the 12 months before the commencement of the liquidation, a director of the company in liquidation, or a nominee or relative of, or a trustee for, a director of the company:
+- (c) **holiday pay**, in relation to a person, means all sums payable to that person by the company under [subpart 1](../2003/129-holidays-act-2003.md#DLM236870) of Part 2 of the Holidays Act 2003, and includes all sums that by or under any other enactment or any award, agreement, or contract of service are payable to that person by the company as holiday pay.
 
 <a id="DLM323555"></a>
 
-#### 4
+#### 4 Subrogation of persons if payment has been made
 
-After paying the claims referred to in clause [3](#DLM323554) of this Schedule, the liquidator must next pay the amount of any costs referred to in section [234(c)](#DLM321177) of this Act.
+If a payment has been made to a person (**A**) on account of any preferential claim set out in this schedule out of money advanced by another person (**B**) for that purpose, then B has, in a liquidation, the same right of priority in respect of the money so advanced as A would have if the payment had not been made.
 
 <a id="DLM323556"></a>
 
-#### 5
+#### 5 Priority given to person who distrains on goods
 
-After paying the sums referred to in clause [4](#DLM323555) of this Schedule, the liquidator must next pay the amount of—
-
-- (a) Tax payable by the company in the manner required by Part [3](../1985/141-goods-and-services-tax-act-1985.md#DLM83095) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
-- (b) Tax deductions made by the company under the PAYE rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
-- (c) Non-resident withholding tax deducted by a company under the NRWT rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
-- (d) Every resident withholding tax deduction made by a company under the RWT rules of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
-- (e) Duty payable within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)—
-
-to the extent that the amount is for the time being unpaid to the Commissioner of Inland Revenue or to the Collector of Customs, as the case may require.
-
-<details><summary>Amendment history</summary>
-
-- Clause 5(b) to (d) were substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
-- Clause 5(e) was substituted, as from 30 March 1995, by section 3(3) Customs Amendment Act 1995 (1995 No 7).
-- Clause 5(e) was substituted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
-- Clause 5 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which it appears.
-
-</details>
+If a landlord or other person has distrained on goods or effects of the company during the 20 working days before the commencement of the liquidation, the preferential claims set out in this schedule are a first charge on the goods or effects so distrained, or the proceeds from their sale; but if any money is paid to a claimant under that charge, the landlord or other person has the same rights of priority as that claimant.
 
 <a id="DLM323561"></a>
 
-#### 6
+#### 6 Saving provision for liquidation that has commenced
 
-The total sum to which priority is to be given under any, or all, of paragraphs [(a)](#DLM323547), [(b)](#DLM323547), [(ba)](#DLM323547), [(bb)](#DLM323547), [(d)](#DLM323547), and [(e)](#DLM323547) of clause 2 must not, in the case of any one employee, exceed $15,000 or such greater amount as is prescribed under clause [6A](#DLM323565) at the commencement of the liquidation.
-
-<details><summary>Amendment history</summary>
-
-- Clause 6 was amended, as from 29 May 2004, by section [4(3)(a)](../2004/10-companies-amendment-act-2004.md#DLM240258) Companies Amendment Act 2004 (2004 No 10) by substituting the words “any, or all, of paragraphs (a), (b), (ba), (bb), (d), and (e) of clause 2” for the words “clause 2(a), (b), (d), or (e) of this Schedule”.
-- Clause 6 was amended, as from 29 May 2004, by section [4(3)(b)](../2004/10-companies-amendment-act-2004.md#DLM240258) Companies Amendment Act 2004 (2004 No 10) by substituting the expression “$15,000” for the expression “$6,000”.
-- Clause 6 was amended, as from 29 May 2004, by section [4(3)(c)](../2004/10-companies-amendment-act-2004.md#DLM240258) Companies Amendment Act 2004 (2004 No 10) by inserting the words “under clause 6A” after the word “prescribed”.
-
-</details>
-
-<a id="DLM323565"></a>
-
-#### 6A
-
-The sum stated in clause [6](#DLM323561) must be adjusted as follows:
-
-- (a) subject to paragraph [(d)](#DLM323565), an adjustment must be made, by the Governor-General by Order in Council, after the 3-year period starting on 1 July 2003 and ending on 30 June 2006 and after every 3-year period following that (an **adjustment period**):
-- (b) subject to paragraph [(d)](#DLM323565), the Order in Council must be made within 3 months of the end of an adjustment period:
-- (c) each adjustment must reflect any overall percentage increase, over the relevant adjustment period, in average weekly earnings (total, private sector), calculated by reference to the last Quarterly Employment Survey published by Statistics New Zealand (or, if that survey ceases to be published, a survey certified by the Government Statistician as an equivalent to that survey) within the relevant adjustment period:
-- (d) if, in an adjustment period, there is no change, or an overall decrease, in the percentage movement in average weekly earnings (total, private sector), as so calculated, no adjustment may be made for that adjustment period:
-- (e) if, in accordance with paragraph [(d)](#DLM323565), no adjustment is made, the next adjustment made for any succeeding adjustment period must reflect any overall percentage increase in average weekly earnings (total, private sector) between the date of the last adjustment and the end of the relevant adjustment period for which the adjustment is to be made:
-- (f) all adjustments are cumulative and must be rounded to the nearest $20:
-- (g) any correction to a Quarterly Employment Survey upon which an adjustment is based must be disregarded until the adjustment that takes effect in the following adjustment period which must reflect the corrected information in the calculation of that adjustment and must otherwise be made in accordance with this clause.
-
-<details><summary>Amendment history</summary>
-
-- Clause 6A was inserted, as from 29 May 2004, by section [4(4)](../2004/10-companies-amendment-act-2004.md#DLM240258) Companies Amendment Act 2004 (2004 No 10).
-
-</details>
-
-<a id="DLM323568"></a>
-
-#### 7
-
-Where a payment has been made—
-
-- (a) To an employee of a company on account of wages or salary; or
-- (b) To any such employee or, where the employee has died, to any other person in the employee's right, on account of holiday pay—
-
-out of money advanced by some person for that purpose, the person by whom the money was advanced has, in a liquidation, the same right of priority in respect of the money so advanced as the employee, or other person receiving the payment in right of the employee, would have if the payment had not been made.
-
-<a id="DLM323569"></a>
-
-#### 8
-
-<details><summary>Amendment history</summary>
-
-- Clause 8 was repealed, as from 29 May 2004, by section [4(5)](../2004/10-companies-amendment-act-2004.md#DLM240258) Companies Amendment Act 2004 (2004 No 10).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM323571"></a>
-
-#### 9
-
-The claims listed in each of clauses [2](#DLM323547), [3](#DLM323554), [4](#DLM323555), and [5](#DLM323556)—
-
-- (a) rank equally among themselves and, subject to any maximum payment level specified in any Act or regulations, must be paid in full, unless the assets are insufficient to meet them, in which case they abate in equal proportions; and
-- (b) so far as the assets of the company available for payment of general creditors are insufficient to meet them,—
-  - (i) have priority over the claims of any person under a security interest to the extent that the security interest—
-    - (A) is over all or any part of the company's accounts receivable and inventory or all or any part of either of them; and
-    - (B) is not a purchase money security interest; and
-    - (C) does not arise from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
-  - (ii) must be paid accordingly out of any accounts receivable or inventory subject to that security interest (or their proceeds).
-
-For the purposes of this clause, the terms **account receivable**, **inventory**, **new value**, **proceeds**, **purchase money security interest**, and **security interest** have the same meanings as in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599)
-
-<details><summary>Amendment history</summary>
-
-- Clause 9 was substituted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115713) [Personal Property Securities Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115708) (SR 2002/60).
-- Paragraph (a) was amended, as from 29 May 2004, by section [4(6)](../2004/10-companies-amendment-act-2004.md#DLM240258) Companies Amendment Act 2004 (2004 No 10) by inserting the words “, subject to any maximum payment level specified in any Act or regulations,” after the words “themselves and”.
-
-</details>
-
-<a id="DLM323574"></a>
-
-#### 9A
-
-Clause [9](#DLM323571), as in force immediately before the commencement of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), continues to apply in respect of a company whose property was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
-
-<details><summary>Amendment history</summary>
-
-- Clause 9A was inserted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115713) [Personal Property Securities Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115708) (SR 2002/60).
-
-</details>
-
-<a id="DLM323576"></a>
-
-#### 10
-
-To the extent that the claims to which clause [9](#DLM323571) of this Schedule applies are paid out of assets referred to in paragraph [(b)](#DLM323571) of that clause, the amount so paid is an unsecured debt due by the company to the secured party.
-
-<a id="DLM323577"></a>
-
-#### 11
-
-If a landlord or other person has distrained on goods or effects of the company within the month preceding the commencement of the liquidation, the claims to which priority is given by this Schedule are a first charge on the goods or effects so distrained on, or the proceeds from their sale, but where any money is paid to a claimant under any such charge, the landlord or other person has the same rights of priority as that claimant.
-
-<a id="DLM323578"></a>
-
-#### 12
-
-For the purposes of this Schedule,—
-
-- (a) Remuneration in respect of a period of holiday or of absence from work through sickness or other good cause is to be treated as wages in respect of services rendered to the company during that period:
-- (ab) **employee** means any person of any age employed by an employer to do any work for hire or reward under a contract of service (including a homeworker as defined in section [5](../2000/24-employment-relations-act-2000.md#DLM58337) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)); but does not include a person who is, or was at any time during the 12 months before the commencement of the liquidation, a director of the company in liquidation, or a nominee or relative of, or a trustee for, a director of the company:
-- (b) The expression **holiday pay**, in relation to a person, means all sums payable to that person by the company under Subpart [1](../2003/129-holidays-act-2003.md#DLM236870) of Part 2 of the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386), and includes all sums which by or under any other enactment or any award, agreement, or contract of service are payable to that person by the company as holiday pay.
-
-<details><summary>Amendment history</summary>
-
-- Paragraph (ab) was inserted, as from 29 May 2004, by section [4(7)](../2004/10-companies-amendment-act-2004.md#DLM240258) Companies Amendment Act 2004 (2004 No 10).
-- Paragraph (b) was amended, as from 1 April 2004, by section [91(2)](../2003/129-holidays-act-2003.md#DLM237502) Holidays Act 2003 (2003 No 129) by substituting the words “Subpart 1 of Part 2 of the Holidays Act 2003” for the words “sections 11 to 23 of the Holidays Act 1981”.
-
-</details>
-
-<a id="DLM323583"></a>
-
-#### 13
-
-This schedule, as in force on the date of commencement of a liquidation, continues to apply to that liquidation regardless of any amendment to this schedule that comes into force after the date of commencement of the liquidation.
-
-<details><summary>Amendment history</summary>
-
-- Clause 13 was inserted, as from 29 May 2004, by section [4(8)](../2004/10-companies-amendment-act-2004.md#DLM240258) Companies Amendment Act 2004 (2004 No 10).
-
-</details>
+If a liquidation of a company commenced before the Companies Amendment Act 2006 came into force, that company's property must be applied in accordance with the priorities stated in this schedule on the date the liquidation commenced as if the Companies Amendment Act 2006 had not come into force.
 
 <a id="DLM323585"></a>
 
@@ -10875,11 +13360,77 @@ Nothing in this Act excludes the right of a creditor of an overseas company in r
 - (a) To bring proceedings outside New Zealand against the overseas company in relation to a debt not claimed in the liquidation or the balance of a debt remaining unpaid after the completion of a liquidation; or
 - (b) To bring an action in New Zealand in relation to the balance of a debt remaining unpaid after the completion of a liquidation.
 
+**Companies Amendment Act 2006**
+
+2006-11-07
+
+see section 2
+
+<a id="DLM387950"></a>
+
+#### 1 Title
+
+This Act is the Companies Amendment Act 2006.
+
+<a id="DLM387951"></a>
+
+#### 2 Commencement
+
+This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Companies Amendment Act 2006 brought into force, on 1 November 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973490) of the Companies Amendment Act 2006 Commencement Order 2007 (SR 2007/297).
+
+</details>
+
+### Qualifications and supervision of liquidators
+
+<a id="DLM389241"></a>
+
+#### 24 Qualifications of liquidators
+
+(1) *Amendments incorporated in the principal Act*
+
+(2) *Amendment incorporated in the principal Act*
+
+(3) *Amendment incorporated in the principal Act*
+
+(4) *Amendment incorporated in the principal Act*
+
+(5) Nothing in this section affects the qualification of a liquidator in office when this section came into force.
+
+### Voidable transactions
+
+<a id="DLM389246"></a>
+
+#### 27 Transactions having preferential effect
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) *Amendments incorporated in the principal Act*
+
+(3) *Amendment incorporated in the principal Act*
+
+(4) *Amendment incorporated in the principal Act*
+
+(5) Nothing in this section makes voidable a transaction that was completed before this section came into force, if that transaction would not have been voidable if this section had not come into force.
+
+### Schedule 7
+
+<a id="DLM389296"></a>
+
+#### 40 Schedule 7 substituted
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) If a liquidator is appointed to a company before this section comes into force, the property of the company must be applied in accordance with the priorities stated in [Schedule 7](#DLM323545) as if this section had not come into force.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -10887,8 +13438,10 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+[Companies Amendment Act 2007](../2007/48-companies-amendment-act-2007.md#DLM968140)(2007 No 48)
+
 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [section 70](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408533)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [section 219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660)
 
-[Companies Amendment Act 2007](../2007/48-companies-amendment-act-2007.md#DLM968140)(2007 No 48)
+[Companies Amendment Act 2006](../2006/56-companies-amendment-act-2006.md#DLM387946) (2006 No 56)
