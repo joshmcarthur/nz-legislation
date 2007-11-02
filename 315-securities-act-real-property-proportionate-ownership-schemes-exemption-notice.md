@@ -10,9 +10,9 @@ gazetted: "2002-09-30"
 
 # Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/315/en/2007-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/315/en/2007-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2007
+**Version as at:** 2 November 2007
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -58,27 +58,75 @@ This notice expires on the close of 30 September 2012.
 
 **Act** means the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-**certificate of title** means a certificate of title issued under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in respect of an undivided share or undivided shares in real property as a tenant in common
+**computer register** means—
+
+- (a) a computer register within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; or
+- (b) a certificate of title issued under the Land Transfer Act 1952 or the Unit Titles Act 1972
 
 **generally accepted accounting practice** has the meaning given to that term by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+
+**key event** means,—
+
+- (a) in relation to a subscriber for specified participatory securities in a unit title pooled scheme, the taking of all of the necessary steps referred to in [clause 5(2)(a)(i)](#DLM162360) in relation to the subscriber's subscription contract; or
+- (b) in relation to a subscriber for specified participatory securities in an undivided unit title scheme,—
+  - (i) the subscription in full of all of the specified participatory securities offered in accordance with the scheme in relation to the relevant unit on the unit plan; and
+  - (ii) the taking of all of the necessary steps referred to in [clause 5(2)(a)(ii)](#DLM162360) in relation to the subscriber's subscription contract; and
+  - (iii) the taking of all of the necessary steps referred to in [clause 5(2)(a)(ii)](#DLM162360) in relation to the subscription contracts of all other subscribers with an interest in the relevant unit on the unit plan; or
+- (c) in relation to a subscriber for specified participatory securities in an undivided property scheme,—
+  - (i) the subscription in full of all of the specified participatory securities offered in accordance with the scheme; and
+  - (ii) the taking of all of the necessary steps referred to in [clause 5(2)(a)(iii)](#DLM162360)
 
 **offeror** means a person who offers specified participatory securities to the public for subscription by or through a person who is—
 
 - (a) the holder of a licence issued in accordance with Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md); or
 - (b) a trustee corporation
 
-**proportionate ownership scheme** means a contributory scheme that involves the investment of money in circumstances that—
+**proportionate ownership scheme** means—
 
-- (a) each subscriber for specified participatory securities in the scheme will acquire an interest in the same real property, whether freehold or leasehold, through the issue of a certificate of title; and
-- (b) each interest acquired under the scheme by a subscriber for specified participatory securities will comprise 1 or more undivided shares in the whole of the real property
+- (a) a unit title pooled scheme; or
+- (b) an undivided unit title scheme; or
+- (c) an undivided property scheme
 
-**real property** means any estate or interest in land that is capable of registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+**real property** means,—
+
+- (a) in relation to a unit title pooled scheme or an undivided unit title scheme, the units on the unit plan that form part of the scheme; or
+- (b) in relation to an undivided property scheme, the estate or interest in land capable of registration under the Land Transfer Act 1952 that is to be purchased for the purposes of the scheme
 
 **registered valuer** means a person who is a registered valuer within the meaning of the [Valuers Act 1948](../../../act/public/1948/63-valuers-act-1948.md#DLM249941)
 
 **Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
 
+**settlement period** means,—
+
+- (a) in relation to a subscriber for specified participatory securities in a unit title pooled scheme or an undivided unit title scheme, the period of 36 months from the date that the subscription is received by, or on behalf of, the offeror; or
+- (b) in relation to a subscriber for specified participatory securities in an undivided property scheme, the period of 36 months from the date referred to in [clause 1](#DLM162362) of Schedule 1 specified in the written statement that is provided to the subscriber under [clause 5(2)(e)](#DLM162360)
+
 **specified participatory security** means a participatory security issued by an offeror in respect of a proportionate ownership scheme.
+
+**specified units** has the meaning set out in [clause 4(a)](#DLM162809) of Schedule 2
+
+**stratum estate** means a stratum estate in freehold or leasehold
+
+**subscription contract** means a contract entered into between each subscriber for specified participatory securities and the offeror for the subscription and allotment of specified participatory securities
+
+**undivided property scheme** means a contributory scheme that involves the investment of money in circumstances where—
+
+- (a) each subscriber for specified participatory securities will acquire an interest in the same real property (whether freehold or leasehold); and
+- (b) each interest acquired under the scheme by a subscriber for specified participatory securities will comprise 1 or more undivided shares in the whole of the real property
+
+**undivided unit title scheme** means a contributory scheme that involves the investment of money in circumstances where—
+
+- (a) each subscriber for specified participatory securities will acquire an interest in a stratum estate in a unit on a unit plan through the issue or creation of a computer register in the subscriber's name for the subscriber's interest in the stratum estate; and
+- (b) each interest acquired under the scheme by a subscriber for specified participatory securities will comprise 1 or more undivided shares in the stratum estate
+
+**unit** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the Unit Titles Act 1972
+
+**unit plan** means the plan in relation to the proportionate ownership scheme that has been, or is intended to be, deposited under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) of the Unit Titles Act 1972
+
+**unit title pooled scheme**—
+
+- (a) means a contributory scheme that involves the investment of money in circumstances where each subscriber for specified participatory securities will acquire a stratum estate in a unit on a unit plan through the issue or creation of a computer register in the subscriber's name for the relevant stratum estate; but
+- (b) does not include an undivided unit title scheme
 
 (2) For the purposes of this notice, a registered valuer is not an independent registered valuer if—
 
@@ -92,6 +140,20 @@ This notice expires on the close of 30 September 2012.
 
 <details><summary>Amendment history</summary>
 
+- Clause 4(1) **certificate of title**: revoked, on 2 November 2007, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **computer register**: inserted, on 2 November 2007, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **key event**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **proportionate ownership scheme**: substituted, on 2 November 2007, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **real property**: substituted, on 2 November 2007, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **settlement period**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **specified units**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **stratum estate**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **subscription contract**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **undivided property scheme**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **undivided unit title scheme**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **unit**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **unit plan**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 4(1) **unit title pooled scheme**: inserted, on 2 November 2007, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
 - Subclause (2)(a) was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, civil union partner, or de facto partner” after the word “spouse” in both places where it appears.
 
 </details>
@@ -104,24 +166,52 @@ This notice expires on the close of 30 September 2012.
 
 (2) The exemption granted by subclause (1) is subject to the following conditions:
 
-- (a) that it is a term of the contract entered into between the subscriber for the specified participatory securities and the offeror for the subscription and allotment of the specified participatory securities that, on the acquisition of the real property in accordance with the proportionate ownership scheme,—
-  - (i) the subscriber for the specified participatory securities will be issued with a certificate of title in respect of the subscriber's interest in the real property; or
-  - (ii) a trustee corporation or a nominee, acting on behalf of all the subscribers for the specified participatory securities, will be issued with a certificate of title in respect of the real property; and
+- (a) that it is a term of each subscription contract that,—
+  - (i) in the case of a unit title pooled scheme, the offeror will take all necessary steps to enable the subscriber for specified participatory securities to be registered as the proprietor of a stratum estate for a unit on the unit plan (on or immediately after the settlement by the subscriber of the purchase of the unit):
+  - (ii) in the case of an undivided unit title scheme, the offeror will take all necessary steps to enable the subscriber for specified participatory securities to be registered as the holder of an interest in a stratum estate for a unit on the unit plan (on or immediately after the settlement by the subscriber of the purchase of the subscriber's interest in the unit):
+  - (iii) in the case of an undivided property scheme, the offeror will take all necessary steps to enable—
+    - (A) the subscriber for specified participatory securities to be registered as the holder of the subscriber's interest in the real property (on or immediately after the acquisition of the real property in accordance with the scheme); or
+    - (B) a trustee corporation or a nominee, acting on behalf of all the subscribers for specified participatory securities, to be registered as the proprietor of the real property (on or immediately after the acquisition of the real property in accordance with the scheme); and
 - (b) that no subscriptions for the specified participatory securities will be received by, or on behalf of, the offeror unless the contract referred to in paragraph (a) has been entered into; and
-- (c) that all subscriptions for the specified participatory securities and any interest on those subscriptions are held in trust in a trust account until—
-  - (i) registrable title to the real property is obtained, for the purposes of the proportionate ownership scheme, by each subscriber for specified participatory securities or is obtained on behalf of each subscriber by—
-    - (A) the offeror; or
-    - (B) a trustee corporation, not being the offeror, acting on behalf of all subscribers for specified participatory securities; or
-    - (C) a nominee acting on behalf of all subscribers for specified participatory securities; and
-  - (ii) the satisfaction of any other conditions relating to the receipt for subscriptions by the offeror contained in the contract referred to in paragraph [(a)](#DLM162360); and
-  - (iii) all the specified participatory securities offered in accordance with the proportionate ownership scheme are subscribed for in full; and
+- (c) that all subscriptions for specified participatory securities and any interest on those subscriptions are held on trust and must, immediately after each of them is received, be paid into a trust account; and
+- (ca) that no subscription is paid out of the trust account referred to in paragraph (c) unless it is paid—
+  - (i) to the offeror when or after—
+    - (A) the key event has occurred in relation to the relevant subscriber; and
+    - (B) all conditions relating to the receipt of subscriptions by the offeror contained in the relevant subscription contract have been satisfied; or
+  - (ii) to—
+    - (A) the offeror in satisfaction of the offeror's right to forfeit and retain the part of a subscription that forms a deposit in accordance with the relevant subscription contract; and
+    - (B) the relevant subscriber, to the extent that any of the relevant subscription remains after the deposit referred to in subsubparagraph (A) has been retained; or
+  - (iii) to the relevant subscriber in accordance with paragraph (i); or
+  - (iv) to the relevant subscriber in accordance with paragraph (j); or
+  - (v) to the relevant subscriber in accordance with any other right to have the relevant subscription repaid; and
 - (d) that the trust account referred to in paragraph (c) is maintained by—
   - (i) a solicitor of the High Court of New Zealand and is subject to the [Solicitors' Trust Account Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) and the money held in the trust account is money to which section [169A(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) applies; or
   - (ii) a trustee corporation or a person approved by the Commission to act as a trustee under section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the trust account is audited at least annually; or
   - (iii) a person who is the holder of a licence issued in accordance with Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) and the trust account is audited at least annually; and
 - (e) that every subscriber for specified participatory securities has, before entering into the contract referred to in paragraph [(a)](#DLM162360), been provided with a written statement that sets out the matters referred to in Schedule [1](#DLM162361) and that is signed by the offeror or, if the offeror is a body corporate, the directors of the offeror and dated not more than 2 months before the subscriber's receipt of the written statement; and
 - (f) that the offeror's written statement contains or has attached a copy of a report by an independent registered valuer that sets out the matters referred to in Schedule [2](#DLM162805) and that is signed by the registered valuer and dated not more than 4 months before the date of the offeror's written statement; and
-- (g) that every subscriber for specified participatory securities is provided with audited annual financial statements in respect of the performance, financial position, and cash flows of the proportionate ownership scheme no later than 3 months after each balance date of the proportionate ownership scheme.
+- (fa) that no advertisement in respect of the proportionate ownership scheme may contain prospective financial information about the scheme unless that prospective financial information is set out in the offeror's written statement; and
+- (fb) that every advertisement in respect of the proportionate ownership scheme refers to the offeror's written statement; and
+- (g) that every subscriber for specified participatory securities is provided with audited annual financial statements in respect of the performance, financial position, and cash flows of the proportionate ownership scheme (being financial statements that comply with the Financial Reporting Act 1993) no later than 3 months after each balance date of the proportionate ownership scheme; and
+- (h) that, in the case of an undivided unit title scheme, every subscriber for specified participatory securities is provided with audited annual financial statements in respect of the performance, financial position, and cash flows of the unit on the unit plan in which the subscriber has an interest no later than 3 months after each balance date of the proportionate ownership scheme (being financial statements that comply with the Financial Reporting Act 1993 and are prepared on the basis that the unit is a separate fund of the scheme in terms of [section 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act); and
+- (i) that, if the key event has not occurred in relation to a subscriber for specified participatory securities within the settlement period, no specified participatory securities may be allotted to the relevant subscriber in relation to the subscription paid by the relevant subscriber and that subscription must promptly be returned to the relevant subscriber, unless, before the end of the settlement period,—
+  - (i) the offeror has given the relevant subscriber written notice that the key event will not occur before the end of the settlement period and that the subscriber is entitled to have that subscription returned at the end of the settlement period; and
+  - (ii) the subscriber and the offeror have both signed a written agreement that clearly states that the settlement period is to be extended and specifies the period of time by which the settlement period is to be extended; and
+- (j) that, if a subscriber signs a written agreement in accordance with paragraph (i)(ii) and the key event has not occurred within the extended period of time specified in that agreement, no specified participatory securities may be allotted to that subscriber in relation to his or her or its subscription and that subscription must promptly be returned to that subscriber.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(2)(a): substituted, on 2 November 2007, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 5(2)(c): substituted, on 2 November 2007, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 5(2)(ca): inserted, on 2 November 2007, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 5(2)(fa): inserted, on 2 November 2007, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 5(2)(fb): inserted, on 2 November 2007, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 5(2)(g): substituted, on 2 November 2007, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 5(2)(h): added, on 2 November 2007, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 5(2)(i): added, on 2 November 2007, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Clause 5(2)(j): added, on 2 November 2007, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
 
 <a id="DLM162361"></a>
 
@@ -212,23 +302,53 @@ A description of the proportionate ownership scheme, the interests in the propor
 
 #### 4 Description of real property
 
-A description of the real property to be purchased by the subscribers for the purposes of the proportionate ownership scheme.
+A description of—
+
+- (a) the units on the unit plan that form part of the proportionate ownership scheme and the common property shown on the unit plan (in the case of a unit title pooled scheme or an undivided unit title scheme); or
+- (b) the real property to be purchased by the subscribers for the purposes of the proportionate ownership scheme (in the case of an undivided property scheme).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: substituted, on 2 November 2007, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
 
 <a id="DLM162368"></a>
 
 #### 5 Material contracts relating to improvements to real property
 
-Material details of the contracts relating to the building or improvements if—
+(1) In the case of a unit title pooled scheme or an undivided unit title scheme, material details of the contracts relating to the building or improvements if—
+
+- (a) it is proposed to construct a building on the units on the unit plan or the common property; or
+- (b) at the date of the offeror's statement, a building is in the course of construction on the units on the unit plan or the common property; or
+- (c) it is proposed to make other improvements to the units on the unit plan or the common property.
+
+(2) In the case of an undivided property scheme, material details of the contracts relating to the building or improvements if—
 
 - (a) it is proposed to construct a building on the real property; or
 - (b) at the date of the offeror's statement, a building is in the course of construction on the real property; or
 - (c) it is proposed to make other improvements to the real property.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: substituted, on 2 November 2007, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
+
 <a id="DLM162369"></a>
 
 #### 6 Covenants, etc, in respect of real property
 
-A description of any covenants, conditions, restrictions, and easements in respect of the real property, whether or not registered on the certificate of title in respect of the real property.
+A description of any existing or proposed covenants, conditions, restrictions, and easements in respect of,—
+
+- (a) in the case of a unit title pooled scheme or an undivided unit title scheme, the units on the unit plan (whether or not they are registered on the computer registers in respect of the units) and the common property shown on the unit plan; or
+- (b) in the case of an undivided property scheme, the real property (whether or not they are registered on the computer register in respect of the real property).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: substituted, on 2 November 2007, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
 
 <a id="DLM162370"></a>
 
@@ -325,7 +445,17 @@ The qualifications and experience of the manager of the proportionate ownership 
 
 #### 14 Purchase price
 
-The purchase price to be paid by subscribers for the real property.
+The purchase price to be paid by—
+
+- (a) the subscriber for his or her or its unit on the unit plan (in the case of a unit title pooled scheme); or
+- (b) the subscriber for his or her or its interest in a stratum estate in a unit on the unit plan (in the case of an undivided unit title scheme); or
+- (c) subscribers for the real property (in the case of an undivided property scheme).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: substituted, on 2 November 2007, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
 
 <a id="DLM162381"></a>
 
@@ -378,22 +508,37 @@ Material details concerning the manner in which all income and expenses relating
 
 <a id="DLM162387"></a>
 
-#### 19 Financial information in respect of real property
+#### 19 Financial information in respect of proportionate ownership scheme or real property
 
-To the extent that it is in the possession or control of the offeror or can reasonably be obtained by the offeror, the following financial information in respect of the real property that is the subject of the proportionate ownership scheme:
+To the extent that it is in the possession or control of the offeror or can reasonably be obtained by the offeror, the following financial information in respect of the proportionate ownership scheme or the real property that is the subject of the proportionate ownership scheme:
 
 - (a) a statement of income and expenditure for a financial year ending not more than 5 months before the date of the offeror's statement that accords with generally accepted accounting practice and that has been reviewed by a member of the Institute of Chartered Accountants of New Zealand; and
 - (b) a statement of cash flows for a financial year ending not more than 5 months before the date of the offeror's statement that accords with generally accepted accounting practice and that has been reviewed by a member of the Institute of Chartered Accountants of New Zealand.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19 heading: amended, on 2 November 2007, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+- Schedule 1 clause 19: amended, on 2 November 2007, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
+
 <a id="DLM162388"></a>
 
-#### 20 Forecast financial statements
+#### 20 Prospective financial statements
 
-If the offeror's statement contains forecast financial information in respect of the proportionate ownership scheme, forecast financial statements in respect of the scheme for the first accounting period of 1 year commencing on or after the date of the offeror's statement that—
+(1) This clause applies if prospective financial information in respect of the proportionate ownership scheme is set out in the offeror's statement.
+
+(2) If this clause applies, prospective financial statements in respect of the proportionate ownership scheme for the first accounting period of 1 year commencing on or after the date of the offeror's statement that—
 
 - (a) comprise statements of financial position, financial performance, and cash flows; and
 - (b) accord with generally accepted accounting practice; and
 - (c) have been reviewed by a member of the Institute of Chartered Accountants of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20: substituted, on 2 November 2007, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
 
 <a id="DLM162389"></a>
 
@@ -515,13 +660,30 @@ A statement that the registered valuer is making the valuation report for the pu
 
 #### 4 Description of real property
 
-A description of the real property that is the subject of the proportionate ownership scheme and, if new buildings and improvements are proposed in respect of the real property, confirmation that the plans and specifications have been inspected by the registered valuer.
+A description of,—
+
+- (a) in the case of a unit title pooled scheme or an undivided unit title scheme, the units on the unit plan that form part of the proportionate ownership scheme at the date of the registered valuer's report (the **specified units**), including where they are situated on the unit plan, and confirmation that the registered valuer has inspected—
+  - (i) the buildings and improvements on the specified units; and
+  - (ii) the plans and specifications of any new buildings and improvements that are proposed by the offeror in respect of the specified units; or
+- (b) in the case of an undivided property scheme, the real property that is the subject of the proportionate ownership scheme and, if new buildings and improvements are proposed in respect of the real property, confirmation that the plans and specifications have been inspected by the registered valuer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4: substituted, on 2 November 2007, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
 
 <a id="DLM162810"></a>
 
 #### 5 Covenants, etc, in respect of real property
 
-A list of any covenants, conditions, restrictions, easements, and any other estates or interests that appear on the certificate of title in respect of the real property as at the date of the independent registered valuer's report.
+A list of any covenants, conditions, restrictions, easements, and any other estates or interests that appear on the computer registers in respect of the specified units, or the computer register in respect of the real property, as at the date of the registered valuer's report.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5: substituted, on 2 November 2007, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
 
 <a id="DLM162811"></a>
 
@@ -541,33 +703,77 @@ The present use of the real property.
 
 #### 8 Rateable value of real property
 
-The rateable value of the real property.
+The rateable value of—
+
+- (a) each of the specified units (in the case of a unit title pooled scheme or an undivided unit title scheme); or
+- (b) the real property (in the case of an undivided property scheme).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8: substituted, on 2 November 2007, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
 
 <a id="DLM162814"></a>
 
 #### 9 Leasehold interests or tenancy arrangements in respect of real property
 
-(1) Current rental payable, and a statement as to whether that rental is being paid, in respect of any existing leasehold interest in the real property or any existing tenancy arrangement relating to the real property.
+(1) In the case of a unit title pooled scheme or an undivided unit title scheme, current rental payable for each specified unit, and a statement as to whether that rental is being paid, in respect of any existing leasehold interest in the specified units or any existing tenancy arrangement relating to the specified units.
 
-(2) Other material matters concerning any leasehold interests or tenancy arrangements.
+(2) In the case of an undivided property scheme, current rental payable, and a statement as to whether that rental is being paid, in respect of any existing leasehold interest in the real property or any existing tenancy arrangement relating to the real property.
+
+(3) Other material matters concerning any leasehold interests or tenancy arrangements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 9: substituted, on 2 November 2007, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
 
 <a id="DLM162815"></a>
 
 #### 10 Registered valuer's opinion as to capital value of real property
 
-The opinion of the registered valuer as to the capital value of the real property and the date of, and basis for, that capital value free of charges.
+(1) The opinion of the registered valuer as to—
+
+- (a) the capital value of each of the specified units (in the case of a unit title pooled scheme or an undivided unit title scheme); or
+- (b) the capital value of the real property (in the case of an undivided property scheme).
+
+(2) The date of, and basis for, that capital value free of charges.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10: substituted, on 2 November 2007, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
 
 <a id="DLM162816"></a>
 
 #### 11 Basis of valuation
 
-The basis upon which the registered valuer's valuation of the real property is made and any assumptions used in making the valuation, including any matters referred to the valuer under clause 7 of Schedule 1.
+The basis upon which the registered valuer's valuation of the specified units or real property is made and any assumptions used in making the valuation, including any matters referred to the valuer under [clause 7](#DLM162370) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11: substituted, on 2 November 2007, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
 
 <a id="DLM162817"></a>
 
 #### 12 Income from real property
 
-The amount of income that the real property can reasonably be expected to produce on an annual basis under the conditions prevailing at the date of the registered valuer's report.
+The amount of income that, under the conditions prevailing at the date of the registered valuer's report,—
+
+- (a) each of the specified units can reasonably be expected to produce on an annual basis (in the case of a unit title pooled scheme); or
+- (b) each of the specified units, and each interest in the specified units, can reasonably be expected to produce on an annual basis (in the case of an undivided unit title scheme); or
+- (c) the real property can reasonably be expected to produce on an annual basis (in the case of an undivided property scheme).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12: substituted, on 2 November 2007, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007 (SR 2007/337).
+
+</details>
 
 <a id="DLM162818"></a>
 
@@ -580,8 +786,6 @@ Any other matters concerning the real property that the registered valuer consid
 #### 14 Consent to distribution of report
 
 A statement that the registered valuer has consented to the distribution of the registered valuer's report to prospective subscribers for specified participatory securities and that, as at the date of the report, the registered valuer has not withdrawn that consent.
-
-Dated at Wellington this 27th day of September 2002.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
@@ -614,16 +818,55 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 30 September 2002.
 
+**Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007**
+
+Pursuant to the Securities Act 1978, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
+
+<a id="DLM981507"></a>
+
+#### 1 Title
+
+This notice is the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007.
+
+<a id="DLM981508"></a>
+
+#### 2 Commencement
+
+(1) [Clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) comes into force on the commencement of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
+
+(2) The rest of this notice comes into force on the day after the date of its notification in the *Gazette*.
+
+<a id="DLM981540"></a>
+
+#### 8 Transitional provision
+
+If, before the commencement of this clause, an offeror has offered specified participatory securities in reliance on the principal notice, an offer and allotment of those securities may continue to be made by the offeror in accordance with either—
+
+- (a) the principal notice as amended by this notice; or
+- (b) the principal notice as in force immediately before the commencement of this clause.
+
+Dated at Wellington this 27th day of September 2002.
+
+The Common Seal of the Securities Commission was affixed in the presence of:
+
+<br>\[Seal\]
+
+<br>J Diplock,<br>Chairperson.
+
+Date of notification in *Gazette*: 1 November 2007.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002. It incorporates all the amendments to the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002 as at 28 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002. It incorporates all the amendments to the Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002 as at 2 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md) (SR 2007/337)
 
 [Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/289-securities-act-real-property-proportionate-ownership-schemes-exemption.md) (SR 2007/289)
