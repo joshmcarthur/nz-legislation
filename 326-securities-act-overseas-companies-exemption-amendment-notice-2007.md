@@ -10,7 +10,7 @@ gazetted: "2007-10-30"
 
 # Securities Act (Overseas Companies) Exemption Amendment Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/326-securities-act-overseas-companies-exemption-amendment-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/326-securities-act-overseas-companies-exemption-amendment-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/326-securities-act-overseas-companies-exemption-amendment-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/326/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/326-securities-act-overseas-companies-exemption-amendment-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/326-securities-act-overseas-companies-exemption-amendment-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/326-securities-act-overseas-companies-exemption-amendment-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/326/en/2007-11-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This notice is administered by the Securities Commission.
 
@@ -33,6 +33,10 @@ This notice comes into force on the day after the date of its notification in th
 #### 3 Principal notice amended
 
 This notice amends the Securities Act (Overseas Companies) Exemption Notice 2002.
+
+2007-10-31
+
+[Securities Act (Overseas Companies) Exemption Notice 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/299-securities-act-overseas-companies-exemption-notice-2002.md)
 
 <a id="DLM974471"></a>
 
