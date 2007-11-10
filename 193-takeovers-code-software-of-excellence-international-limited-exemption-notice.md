@@ -2,6 +2,7 @@
 title: "Takeovers Code (Software of Excellence International Limited) Exemption Notice 2007"
 work: "secondary-legislation/pco-drafted/2007/193"
 number: "SR 2007/193"
+made: "2007-07-09"
 gazetted: "2007-07-19"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2007-07-19"
 
 # Takeovers Code (Software of Excellence International Limited) Exemption Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/193/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/193-takeovers-code-software-of-excellence-international-limited-exemption-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/193/en/2007-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 November 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered by the Takeovers Panel.
+
+<details><summary>Amendment history</summary>
+
+- Takeovers Code (Software of Excellence International Limited) Exemption Notice 2007: expired, on 10 November 2007, by [clause 3](#DLM442478).
+
+</details>
 
 Pursuant to section [45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508), the Takeovers Panel gives the following notice (to which is appended a statement of reasons of the Takeovers Panel).
 
@@ -32,6 +45,10 @@ This notice applies to acts or omissions occurring on or after 15 June 2007.
 #### 3 Expiry
 
 This notice expires on the close of 9 November 2007.
+
+2007-11-10
+
+[Takeovers Code (Software of Excellence International Limited) Exemption Notice 2007](#DLM442472)
 
 <a id="DLM442479"></a>
 
@@ -87,3 +104,15 @@ The Takeovers Panel considers that it is appropriate and consistent with the obj
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 19 July 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Takeovers Code (Software of Excellence International Limited) Exemption Notice 2007. It incorporates all the amendments to the Takeovers Code (Software of Excellence International Limited) Exemption Notice 2007 as at 10 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
