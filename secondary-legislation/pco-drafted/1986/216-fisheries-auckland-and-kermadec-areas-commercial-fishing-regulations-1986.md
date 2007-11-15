@@ -2,6 +2,7 @@
 title: "Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986"
 work: "secondary-legislation/pco-drafted/1986/216"
 number: "SR 1986/216"
+made: "1986-09-02"
 gazetted: "1986-09-04"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1986-09-04"
 
 # Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/216/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/216/en/2007-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 November 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Fisheries.
 
@@ -975,8 +982,8 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 (2) In this regulation, **closed seamount area** means all waters within the following areas:
 
 - (a) the area located in fisheries management area 1 that is bounded by—
-  - (i) the latitudes 31° 50'S and 32° 08'S; and
-  - (ii) the longitudes 174° 05'E and 174° 25'E:
+  - (i) the latitudes 31°50′S and 32°08′S; and
+  - (ii) the longitudes 174°05′E and 174°30′E:
 - (b) the area located in fisheries management area 1 that is bounded by—
   - (i) the latitudes 33° 55'S and 34° 20'S; and
   - (i) the longitudes 173° 50'E and 174° 15'E:
@@ -987,8 +994,8 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
   - (i) the latitudes 37° 20'S and 37° 45'S; and
   - (ii) the longitudes 171° 50'E and 172° 35'E:
 - (e) the area located in fisheries management area 9 that is bounded by—
-  - (i) the latitudes 36° 40'S and 37° 00'S; and
-  - (ii) the longitudes 170° 35'E and 170° 50'E:
+  - (i) the latitudes 36°52′S and 37°02′S; and
+  - (ii) the longitudes 170°33′E and 170°46′E:
 - (f) the area located in fisheries management area 9 that is bounded by—
   - (i) the latitudes 34° 44'S and 34° 54'S; and
   - (ii) the longitudes 169° 12'E and 169° 30'E.
@@ -996,6 +1003,8 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 <details><summary>Amendment history</summary>
 
 - Regulation 2B was inserted, as from 10 May 2001, by regulation [3](../2001/65-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM24196) Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2001 (SR 2001/65).
+- Regulation 2B(2)(a): substituted, on 15 November 2007, by [regulation 4(1)](../2007/311-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM974040) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/311).
+- Regulation 2B(2)(e): substituted, on 15 November 2007, by [regulation 4(2)](../2007/311-fisheries-auckland-and-kermadec-areas-commercial-fishing-amendment-regulations.md#DLM974040) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/311).
 
 </details>
 
@@ -2139,3 +2148,17 @@ These regulations should be considered in conjunction with the Fisheries (Commer
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 4 September 1986.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986 as at 15 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Fisheries (Auckland and Kermadec Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/311).
