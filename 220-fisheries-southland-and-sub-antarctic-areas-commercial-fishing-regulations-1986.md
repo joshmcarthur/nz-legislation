@@ -2,6 +2,7 @@
 title: "Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986"
 work: "secondary-legislation/pco-drafted/1986/220"
 number: "SR 1986/220"
+made: "1986-09-02"
 gazetted: "1986-09-04"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2007-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 November 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Agriculture and Fisheries.
 
@@ -1695,11 +1702,9 @@ No commercial fisher shall take any black coral or any red coral from the waters
   - (i) the latitudes 48° 30'S and 51° 00'S; and
   - (ii) the longitudes 175° 00'W and 179° 00'W:
 - (c) the area located in fisheries management area 6 that is bounded by—
-  - (i) the latitudes 50° 30'S and 50° 50'S; and
-  - (ii) the longitudes 163° 45'E and 164° 09'E:
-- (d) the area located in fisheries management area 6 that is bounded by—
-  - (i) the latitudes 50° 40'S and 51° 25'S; and
-  - (ii) the longitudes 164° 00'E and 165° 00'E
+  - (i) the latitudes 50°30′S and 51°25′S; and
+  - (ii) the longitudes 163°35′E and 165°00′E:
+- (d) *\[Revoked\]*
 - (e) the area located in fisheries management area 6 that is bounded by—
   - (i) the latitudes 54° 57'S and 55° 06'S; and
   - (ii) the longitudes 169° 00'E and 169° 20'E.
@@ -1707,6 +1712,8 @@ No commercial fisher shall take any black coral or any red coral from the waters
 <details><summary>Amendment history</summary>
 
 - Regulation 15JA was inserted, as from 10 May 2001, by regulation [3](../2001/68-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM24835) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2001 (SR 2001/68).
+- Regulation 15JA(2)(c): substituted, on 15 November 2007, by [regulation 4(1)](../2007/310-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM974028) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/310).
+- Regulation 15JA(2)(d): revoked, on 15 November 2007, by [regulation 4(2)](../2007/310-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM974028) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/310).
 
 </details>
 
@@ -1819,3 +1826,17 @@ These regulations should be considered in conjunction with the Fisheries (Commer
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 4 September 1986.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986 as at 15 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2007 (SR 2007/310)
