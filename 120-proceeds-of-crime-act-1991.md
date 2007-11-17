@@ -9,9 +9,15 @@ assent: "1991-12-09"
 
 # Proceeds of Crime Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/120/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/120/en/2007-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 November 2007
 
 **Assent:** 9 December 1991
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -672,12 +678,20 @@ but nothing in this subsection shall be taken to require such a refusal.
 
 #### 24 Application
 
-Sections [25 to 29](#DLM251085) of this Act apply to—
+(1) Sections [25 to 29](#DLM251085) of this Act apply to—
 
 - (a) Benefits that are provided to or derived by a person either within or outside New Zealand and either before or after the commencement of this Act:
 - (b) Property that comes into the possession, or under the control, of a person either within or outside New Zealand and either before or after the commencement of this Act.
 
+(2) Despite subsection (1), [sections 25 to 29](#DLM251085) do not apply to interests in or claims against property that a person who is a killer under the Succession (Homicide) Act 2007 is not entitled to claim or receive because of that Act.
+
 Proceeds of Crime Act 1987 (Aust), s 24
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): added, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
+
+</details>
 
 <a id="DLM251085"></a>
 
@@ -2357,3 +2371,17 @@ Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1 to 
 > | The Proceeds of Crime Act 1991 | 58 | Contravention of restraining orders |
 > | --- | --- | --- |
 > |  | 84 | Dealings with forfeited property. |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Proceeds of Crime Act 1991. It incorporates all the amendments to the Proceeds of Crime Act 1991 as at 17 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
