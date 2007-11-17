@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2007-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 17 November 2007
 
 **Assent:** 14 December 1976
 
@@ -4392,10 +4392,13 @@ All property acquired by the surviving spouse or partner after the death of the 
 - (b) the Official Assignee in Bankruptcy of the property of either spouse or partner:
 - (c) an appointee (within the meaning of section [153](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)) in whom the estate of a deceased spouse or partner vests on an order being made under section [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of that Act.
 
+(4) Subsection (2) is subject to [section 12](../2007/95-succession-homicide-act-2007.md#DLM970303) of the Succession (Homicide) Act 2007.
+
 <details><summary>Amendment history</summary>
 
 - Sections 55 to 57 were repealed, and new Part 8 (comprising sections 55 to 95) and Part 9 (comprising sections 96 to 99) were inserted, as from 1 February 2002, by section [61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) Property (Relationships) Amendment Act 2001 (2001 No 5). *See* Part [9](#DLM442115) of this Act as to the transitional and saving provisions.
 - Section 88 was amended, as from 26 April 2005, by section [3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) Property (Relationships) Amendment Act 2005 (2005 No 19) by substituting the word “partner” for the words “de facto partner” wherever they appear.
+- Section 88(4): added, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
 
 </details>
 
@@ -4723,12 +4726,14 @@ Section [57](#DLM441951)
 
 ### 1 General
 
-This is an eprint of the Property (Relationships) Act 1976. It incorporates all the amendments to the Property (Relationships) Act 1976 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Property (Relationships) Act 1976. It incorporates all the amendments to the Property (Relationships) Act 1976 as at 17 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
 
 Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
