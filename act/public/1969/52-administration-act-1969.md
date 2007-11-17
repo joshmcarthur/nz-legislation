@@ -9,9 +9,15 @@ assent: "1969-10-02"
 
 # Administration Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2007-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 November 2007
 
 **Assent:** 2 October 1969
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -163,6 +169,21 @@ Except as otherwise provided in this Act, Parts [1](#DLM392688), [2](#DLM393088)
 (2) Without restricting subsection [(1)](#DLM392690) of this section or any other enactment, the Court shall have jurisdiction to make a grant of probate or letters of administration in respect of a deceased person, whether or not the deceased person left any estate in New Zealand or elsewhere, and whether or not the person to whom the grant is made is in New Zealand.
 
 1952 No 56 s 4; Supreme Court of Judicature (Consolidation) Act 1925, s 20 (UK); Administration of Justice Act 1932, s 2 (UK)
+
+<a id="DLM1099401"></a>
+
+#### 5A Killer not competent to be granted administration
+
+A person who is a killer of a victim for the purposes of the Succession (Homicide) Act 2007 or who is awaiting trial for an offence of homicide (within the meaning of that Act) is not competent to be granted and must not be granted—
+
+- (a) probate of the victim's will; or
+- (b) letters of administration of the estate of the victim, with or without a will annexed.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
+
+</details>
 
 <a id="DLM392691"></a>
 
@@ -855,6 +876,7 @@ In sections [47 to 50](#DLM392877) of this Act—
 - (ca) *\[Repealed\]*
 - (d) under the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944):
 - (e) Under Part [7](../1991/142-child-support-act-1991.md#DLM255315) of the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
+- (ea) under the Succession (Homicide) Act 2007:
 - (f) Arising out of contracts to make a will containing certain provisions or not to revoke an existing will or specified provision therein or not to make a will.
 
 (2) No action shall lie against the administrator or trustee of the estate of any deceased person by reason of his having distributed any part of the estate, and no application or order to which this section applies shall disturb the distribution, if it was properly made, in accordance with subsection [(2)](#DLM392883) of section 48 of this Act, by the administrator or trustee for the purpose of providing for the maintenance, support, or education of any person who was totally or partially dependent on the deceased immediately before the death of the deceased, whether or not the administrator or trustee had notice at the time of the distribution of any application or intention to make any application that would affect the estate, being an application to which this section applies.
@@ -866,15 +888,19 @@ In sections [47 to 50](#DLM392877) of this Act—
 
 (4) No action shall lie against the administrator or trustee by reason of his having distributed any part of the estate if the distribution was properly made, in accordance with subsection [(2)](#DLM392883) of section 48 of this Act, by the administrator or trustee after the expiration of 6 months from the date of the grant in New Zealand of administration in the estate of the deceased, and before service on him of any application, and without notice in writing of any application or intention to make an application that would affect the estate, being an application to which this section applies.
 
+(5) Subsection (4) does not apply to protect an administrator who, at the time of making a distribution, had reason to suspect that the death of the deceased was a homicide and the person to whom the distribution was made was a killer of the deceased.
+
 1952 No 56 s 30A; 1960 No 100 s 2
 
 <details><summary>Amendment history</summary>
 
 - The original subsection (1) was substituted, as from 1 October 1981, by section [189(1)](../1980/94-family-proceedings-act-1980.md#DLM42213) Family Proceedings Act 1980 (1980 No 94).
-- Subsection (1)(da) was inserted, as from 1 January 1984, by section 13 Matrimonial Property Amendment Act (No 2) 1983 (1983 No 145).
 - Subsection (1) was substituted, as from 1 July 1992, by section [242(1)](../1991/142-child-support-act-1991.md#DLM257399) Child Support Act 1991 (1991 No 142).
 - Subsection (1)(ca) was inserted, as from 1 July 1994, by section 2(1) Administration Amendment Act 1994 (1994 No 23). Subsection (2) of that provision states that section 2 Administration Amendment Act 1994 is deemed to have come into force on 1 July 1992.
 - Subsection (1)(ca) was repealed, and subsection (1)(d) was substituted, as from 1 February 2002, by section [6](../2001/6-administration-amendment-act-2001.md#DLM88127) Administration Amendment Act 2001 (2001 No 6), with application only in respect of the estates of persons who die on or after 1 February 2002.
+- Subsection (1)(da) was inserted, as from 1 January 1984, by section 13 Matrimonial Property Amendment Act (No 2) 1983 (1983 No 145).
+- Section 47(1)(ea): inserted, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
+- Section 47(5): added, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
 
 </details>
 
@@ -1920,3 +1946,17 @@ Section [84(2)](#DLM393346), [(3)](#DLM393346)
 | 2 3 Vict c 60 | The Debts Recovery Act 1839. | The whole Act. |
 | 20 21 Vict c 77 | The Court of Probate Act 1857. | The whole Act. |
 | 21 22 Vict c 95 | The Court of Probate Act 1858. | The whole Act. |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Administration Act 1969. It incorporates all the amendments to the Administration Act 1969 as at 17 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
