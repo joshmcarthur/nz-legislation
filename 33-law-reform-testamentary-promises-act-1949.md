@@ -9,9 +9,15 @@ assent: "1949-10-20"
 
 # Law Reform (Testamentary Promises) Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/33/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/33/en/2007-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 November 2007
 
 **Assent:** 20 October 1949
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to make better provision for the enforcement of promises to make testamentary provision in return for services rendered
 
@@ -65,6 +71,8 @@ In this Act, unless the context otherwise requires,—
 
 Provided that nothing in this section shall prevent alternative claims in respect of those remedies from being made in the one action.
 
+(9) Subsection (3) is subject to [section 10(3) to (5)](../2007/95-succession-homicide-act-2007.md#DLM970301) of the Succession (Homicide) Act 2007.
+
 [1944 No 18](../1944/18-law-reform-act-1944.md#DLM236906) s [3](../1944/18-law-reform-act-1944.md#DLM236914)
 
 <details><summary>Amendment history</summary>
@@ -74,6 +82,7 @@ Provided that nothing in this section shall prevent alternative claims in respec
 - Subsection (2)(b) was amended by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/23-contracts-enforcement-act-1956.md) Contracts Enforcement Act 1956 by inserting the words “or section 2 of the Contracts Enforcement Act 1956”. Section 4 Statute of Frauds 1677 was repealed in New Zealand by section [2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/23-contracts-enforcement-act-1956.md) of that 1956 Act.
 - Subsection (6) was substituted, as from 1 January 1962, by section [2(2)](../1961/19-law-reform-testamentary-promises-amendment-act-1961.md#DLM327376) Law Reform (Testamentary Promises) Amendment Act 1961 (1961 No 19).
 - Subsection (8) was inserted, as from 1 January 1962, by section [2(3)](../1961/19-law-reform-testamentary-promises-amendment-act-1961.md#DLM327376) Law Reform (Testamentary Promises) Amendment Act 1961 (1961 No 19).
+- Section 3(9): added, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
 
 </details>
 
@@ -180,3 +189,17 @@ Provided that the time for commencing an action may be extended for a further pe
 (1) This Act is in substitution for section [3](../1944/18-law-reform-act-1944.md#DLM236914) of the [Law Reform Act 1944](../1944/18-law-reform-act-1944.md#DLM236906), and that section is hereby accordingly repealed.
 
 (2) Where before the passing of this Act any action has been commenced under the said section [3](../1944/18-law-reform-act-1944.md#DLM236914) and the action is pending or in progress on the passing of this Act, the action may be continued and completed as if this Act had been passed before the action was commenced. Without limiting the generality of the foregoing provisions of this subsection, it is hereby declared that if in any action so commenced as aforesaid any appeal has been brought before the passing of this Act and has not been finally determined, or the time for bringing any appeal has not expired before the passing of this Act, the action shall for the purposes of this subsection be deemed to be pending.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Law Reform (Testamentary Promises) Act 1949. It incorporates all the amendments to the Law Reform (Testamentary Promises) Act 1949 as at 17 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970301)
