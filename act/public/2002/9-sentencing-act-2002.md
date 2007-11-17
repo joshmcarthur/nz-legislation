@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2007-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 17 November 2007
 
 **Assent:** 5 May 2002
 
@@ -4833,6 +4833,20 @@ In sections [145A to 145C](#DLM136880),—
 
 [1985 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) s [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<a id="DLM1101200"></a>
+
+#### 146A A certificate of conviction for succession purposes
+
+(1) On or at any time after sentencing a person for an offence against any Act of unlawfully killing another person or child that has not become a person, a Court may certify that for the purposes of the Succession (Homicide) Act 2007 the person convicted is guilty of homicide of that other person or child that has not become a person.
+
+(2) A Court may issue a certificate under this section on the application of the informant, any interested person, or on its own initiative.
+
+<details><summary>Amendment history</summary>
+
+- Section 146A: inserted, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
+
+</details>
+
 <a id="DLM136895"></a>
 
 #### 147 Regulations
@@ -6022,12 +6036,14 @@ If an offender is convicted of an offence committed before the commencement of [
 
 ### 1 General
 
-This is an eprint of the Sentencing Act 2002. It incorporates all the amendments to the Sentencing Act 2002 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Sentencing Act 2002. It incorporates all the amendments to the Sentencing Act 2002 as at 17 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
 
 [Sentencing Amendment Act 2007 (2007 No 27)](../2007/27-sentencing-amendment-act-2007.md#DLM410228)
