@@ -9,9 +9,15 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2007-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 November 2007
 
 **Assent:** 18 November 2002
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -30,6 +36,13 @@ This Act is the Climate Change Response Act 2002.
 #### 2 Commencement
 
 This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: section 1, Part 1, subpart 3 of Part 2, sections 36-49, 50(1)(b), 50(1)(i)-(k), 50(2)-(7), 52, and 53 brought into force, on 1 August 2003, by [clause 2](../../../secondary-legislation/pco-drafted/2003/151-climate-change-response-act-commencement-order-2003.md#DLM195211) of the Climate Change Response Act Commencement Order 2003 (SR 2003/151).
+- Section 2: subparts 1 and 2 of Part 2, sections 50(1)(a), (c)-(h), and 51 brought into force, on 19 November 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/336-climate-change-response-act-commencement-order-2007.md#DLM981500) of the Climate Change Response Act Commencement Order 2007 (SR 2007/336).
+
+</details>
 
 <a id="DLM158590"></a>
 
@@ -357,13 +370,35 @@ The Minister of Finance may give directions to the Registrar to—
   - (ii) a non-compliance cancellation account:
   - (iii) a general cancellation account:
   - (iv) a retirement account:
-  - (v) *\[Not-in-force\]*
-  - (vi) *\[Not-in-force\]*
-- (b) record New Zealand's initial assigned amount as assigned amount units in the Registry:
+  - (v) a long-term certified emission reduction replacement account:
+  - (vi) a temporary certified emission reduction replacement account:
+- (b) issue assigned amount units in the Registry:
 - (c) issue removal units or emission reduction units:
-- (d) transfer units from holding accounts to the retirement account, the general cancellation account, the sink cancellation account, or the non-compliance cancellation account:
-- (da) *\[Not-in-force\]*
-- (e) carry over units held in holding accounts.
+- (d) transfer units (other than long-term certified emission reduction units or temporary certified emission reduction units) from holding accounts to the general cancellation account, the long-term certified emission reduction replacement account, the non-compliance cancellation account, the retirement account, the temporary certified emission reduction replacement account, or the sink cancellation account:
+- (da) transfer long-term certified emission reduction units or temporary certified emission reduction units from holding accounts to the general cancellation account, the long-term certified emission reduction replacement account, the temporary certified emission reduction replacement account, or the retirement account:
+- (e) carry over assigned amount units, certified emission reduction units, and emission reduction units held in holding accounts:
+
+(2) Despite subsection (1), or any regulations made under this Act, the Minister of Finance may not give a direction to transfer units from an account held by an account holder other than the Crown to another account in the Registry, unless—
+
+- (a) the Minister of Finance has the written consent of the account holder; or
+- (b) where written consent is not given,—
+  - (i) the Minister of Finance gives the account holder reasonable notice; and
+  - (ii) the transfer is required to comply with New Zealand's obligations under the [Protocol](#DLM160087).
+
+(3) For the purposes of subsection (2)(b)(i), **reasonable notice** means sufficient opportunity in the circumstances for the relevant account holder to make a written submission to the Minister of Finance on the transfer of the units before the units are transferred.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1)(a)(v): added, on 19 November 2007, by [section 6(1)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390447) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(a)(vi): added, on 19 November 2007, by [section 6(1)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390447) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(b): substituted, on 19 November 2007, by [section 6(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390447) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(d): substituted, on 19 November 2007, by [section 6(3)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390447) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(da): inserted, on 19 November 2007, by [section 6(3)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390447) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(1)(e): substituted, on 19 November 2007, by [section 6(4)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390447) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(2): added, on 19 November 2007, by [section 6(5)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390447) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 7(3): added, on 19 November 2007, by [section 6(5)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390447) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159525"></a>
 
@@ -375,18 +410,32 @@ The Registrar must give effect to any directions given by the Minister of Financ
 
 #### 8A Minister of Finance must publish directions
 
-*\[Not-in-force\]*
+As soon as practicable after giving a direction under [section 6](#DLM159523) or [7](#DLM159524), the Minister of Finance must publish a copy of the direction on the Registry's Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 19 November 2007, by [section 7](../2006/59-climate-change-response-amendment-act-2006.md#DLM390449) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159527"></a>
 
 #### 9 Minister of Finance may obtain information from inventory agency and Registrar
 
-For the purposes of managing the Crown's holding of units, the Minister of Finance may, as and when he or she thinks fit,—
+For the purposes of managing the Crown's holding of units and discharging New Zealand's obligations under [section 32(1)(b)](#DLM159576), the Minister of Finance may, as and when he or she thinks fit,—
 
 - (a) direct the inventory agency to provide information estimating New Zealand's human-induced emissions of greenhouse gases by sources and removals by sink activities:
 - (b) direct the Registrar to provide information on those units, including, but not limited to, information indicating—
   - (i) how many units the Crown holds; and
-  - (ii) how many units the Crown has acquired, transferred, retired, cancelled, and carried over.
+  - (ii) how many units the Crown has issued or acquired, transferred, retired, replaced, cancelled, and carried over.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: amended, on 19 November 2007, by [section 8(1)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390451) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 9(b)(ii): amended, on 19 November 2007, by [section 8(2)(a)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390451) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 9(b)(ii): amended, on 19 November 2007, by [section 8(2)(b)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390451) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159528"></a>
 
@@ -400,14 +449,22 @@ For the purposes of managing the Crown's holding of units, the Minister of Finan
 
 The purpose of the Registry is to—
 
-- (a) ensure, for the commitment period or a subsequent commitment period, the accurate accounting of—
-  - (i) the issue, holding, acquisition, transfer, retirement, and cancellation of units; and
+- (a) ensure, for the first commitment period or a subsequent commitment period, the accurate accounting of—
+  - (i) the issue, holding, transfer, retirement, and cancellation of units; and
   - (ii) the carry-over of assigned amount units, certified emission reduction units, and emission reduction units; and
-  - (iii) *\[Not-in-force\]*
+  - (iii) the replacement of expired long-term certified emission reduction units and expired temporary certified emission reduction units; and
 - (b) ensure, in accordance with Article [7.4](#DLM160412) of the Protocol, the accurate, transparent, and efficient exchange of information between—
   - (i) the Registry and overseas registries; and
   - (ii) the Registry and the independent transaction log; and
 - (c) facilitate the exchange of information between the Registrar and the Minister of Finance to enable each of them to carry out their respective functions, powers, and duties under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(a): amended, on 19 November 2007, by [section 9(1)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390452) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 10(a)(i): amended, on 19 November 2007, by [section 9(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390452) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 10(a)(iii): added, on 19 November 2007, by [section 9(3)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390452) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 ### Registrar
 
@@ -427,7 +484,18 @@ The Registrar is responsible for the operation of the Registry.
 
 #### 13 Registrar may refuse access to, or suspend operation of, Registry
 
-The Registrar may refuse access to the Registry, or otherwise suspend the operation of the Registry (in whole or in part), if the Registrar considers that providing access, or any other service or services relating to the Registry, is impractical due to technical difficulties.
+The Registrar may refuse access to the Registry, or otherwise suspend the operation of the Registry (in whole or in part),—
+
+- (a) for maintenance; or
+- (b) in response to technical difficulties; or
+- (c) to ensure the security or integrity of the Registry; or
+- (d) to give effect to New Zealand's international obligations.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: substituted, on 19 November 2007, by [section 10](../2006/59-climate-change-response-amendment-act-2006.md#DLM390453) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159535"></a>
 
@@ -435,7 +503,13 @@ The Registrar may refuse access to the Registry, or otherwise suspend the operat
 
 (1) The Registrar must give effect to any direction relating to the operation of the Registry given by the Minister responsible for the Registry.
 
-(2) As soon as practicable after giving the direction, the Minister responsible for the Registry must publish a copy of the direction in the *Gazette*.
+(2) As soon as practicable after giving the direction, the Minister responsible for the Registry must publish a copy of the direction on the Registry's Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2): amended, on 19 November 2007, by [section 11](../2006/59-climate-change-response-amendment-act-2006.md#DLM390455) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159536"></a>
 
@@ -457,10 +531,15 @@ The Registrar may refuse access to the Registry, or otherwise suspend the operat
 
 #### 16 Carry-over of units
 
-If the Minister of Finance directs the carry-over of units under section [7](#DLM159524), the Registrar, subject to regulations made under section [50(1)](#DLM160003), must, as soon as practicable, carry over the units by—
+(1) An account holder may, subject to regulations made under this Act, apply to the Registrar to carry over assigned amount units, certified emission reduction units, or emission reduction units held in that account holder's holding account.
 
-- (a) continuing to hold the units in the relevant holding accounts; and
-- (b) notifying the Secretariat that those units apply to a subsequent commitment period.
+(2) Long-term certified emission reduction units, removal units, and temporary certified emission reduction units may not be carried over.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: substituted, on 19 November 2007, by [section 12](../2006/59-climate-change-response-amendment-act-2006.md#DLM390456) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159538"></a>
 
@@ -479,49 +558,153 @@ If the Minister of Finance directs the carry-over of units under section [7](#DL
 (1) The Registry must have a unit register that is—
 
 - (a) in electronic form; and
-- (b) accessible via the Internet; and
+- (b) accessible via the Registry's Internet site; and
 - (c) operated at all times, unless the Registrar suspends its operation (in whole or in part) under section [13](#DLM159534) or as prescribed in regulations.
 
 (2) The unit register must contain—
 
 - (a) a record of the holdings of units in holding accounts in New Zealand; and
 - (b) the particulars of transactions, including, but not limited to,—
-  - (i) the acquisition, transfer, retirement, and cancellation of units; and
+  - (i) the issue, transfer, retirement, and cancellation of units; and
   - (ii) the carry-over of assigned amount units, certified emission reduction units, and emission reduction units; and
-  - (iii) *\[Not-in-force\]*
+  - (iii) the replacement of long-term certified emission reduction units and temporary certified emission reduction units; and
 - (c) any other matters that are required to be registered under this Act or regulations made under this Act.
 
-(3) *\[Not-in-force\]*
+(3) A unit recorded in the unit register is—
+
+- (a) indivisible; and
+- (b) transferable, subject to any regulations made under this Act,—
+  - (i) within the unit register; or
+  - (ii) between the unit register and overseas registries.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1)(b): amended, on 19 November 2007, by [section 13(1)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390458) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 18(2)(b)(i): amended, on 19 November 2007, by [section 13(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390458) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 18(2)(b)(iii): added, on 19 November 2007, by [section 13(3)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390458) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 18(3): added, on 19 November 2007, by [section 13(4)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390458) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159541"></a>
 
 #### 18A Opening holding accounts
 
-*\[Not-in-force\]*
+(1) Any person may submit an application to the Registrar to open 1 or more holding accounts in the unit register by using the form and paying the fees (if any) prescribed in regulations made under this Act.
+
+(2) The Registrar may approve the opening of a holding account subject to any regulations made under this Act.
+
+(3) If the Registrar approves an application to open a holding account, the Registrar must, as soon as practicable,—
+
+- (a) open a holding account in the applicant's name; and
+- (b) provide the applicant with a representative identifier.
+
+(4) If the application is incomplete, the Registrar must, as soon as practicable, ask the applicant to provide the information or fee (if any) that is required to make the application complete.
+
+(5) The Registrar may refuse to provide a holding account to any applicant who provides an incomplete application.
+
+(6) A holding account is subject to any regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 19 November 2007, by [section 14](../2006/59-climate-change-response-amendment-act-2006.md#DLM390459) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159542"></a>
 
 #### 18B Closing holding accounts
 
-*\[Not-in-force\]*
+(1) An account holder may submit a request to the Registrar to close 1 or more of that account holder's holding accounts in the unit register by using the form and paying the fee (if any) prescribed in regulations made under this Act.
+
+(2) The Minister responsible for the Registry may give a direction to the Registrar to close an account holder's holding account—
+
+- (a) if the Minister responsible for the Registry has the written consent of the account holder; or
+- (b) where written consent is not given,—
+  - (i) if the Minister responsible for the Registry has given the account holder reasonable notice; and
+  - (ii) if—
+    - (A) the closure is required to comply with New Zealand's obligations under the Protocol; or
+    - (B) the account holder has failed to comply with this Act or any regulations made under this Act; or
+    - (C) the Minister responsible for the Registry is satisfied that the account holder no longer requires the account.
+
+(3) If there are any units remaining in a holding account when it is closed,—
+
+- (a) the units are forfeited to the Crown; and
+- (b) the Registrar must, as soon as practicable, transfer the units to a Crown holding account.
+
+(4) If a request is incomplete, the Registrar must, as soon as practicable, ask the account holder to provide the information or fee (if any) that is required to make the request complete.
+
+(5) The Registrar may not close a holding account if the account holder provides an incomplete request.
+
+(6) For the purposes of subsection (2)(b)(i), **reasonable notice** means sufficient opportunity in the circumstances to transfer the units to another account before the holding account that is the subject of the closure direction is closed.
+
+<details><summary>Amendment history</summary>
+
+- Section 18B: inserted, on 19 November 2007, by [section 14](../2006/59-climate-change-response-amendment-act-2006.md#DLM390459) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159543"></a>
 
 #### 18C Transfer of units
 
-*\[Not-in-force\]*
+(1) An account holder may, by using the form and paying the fees (if any) prescribed in regulations made under this Act, apply to the Registrar to transfer units from that account holder's holding account to another account in—
+
+- (a) the unit register; or
+- (b) an overseas registry.
+
+(2) The Registrar must transfer the specified units as requested, subject to any regulations made under this Act.
+
+(3) Despite subsection (2), if the Registrar is asked to transfer units held in an account holder's holding account to the general cancellation account, the Registrar must—
+
+- (a) seek a direction from the Minister of Finance as to whether the units may be transferred to the general cancellation account; and
+- (b) transfer the units to the general cancellation account if the Minister of Finance so directs.
+
+(4) An account holder who receives units is under no obligation to initiate any registration process.
+
+<details><summary>Amendment history</summary>
+
+- Section 18C: inserted, on 19 November 2007, by [section 14](../2006/59-climate-change-response-amendment-act-2006.md#DLM390459) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159544"></a>
 
 #### 18D Succession
 
-*\[Not-in-force\]*
+(1) This section applies if an account holder—
+
+- (a) is a natural person and dies; or
+- (b) is not a natural person and is wound up, liquidated, dissolved, or otherwise ceases to exist.
+
+(2) If this section applies, the person listed on the holding account as the account holder's representative may operate the holding account until—
+
+- (a) a successor is determined; and
+- (b) the Registrar is informed of that determination in writing.
+
+(3) If a successor is determined, and the Registrar is informed of that determination in writing, the Registrar must register the successor as the account holder.
+
+<details><summary>Amendment history</summary>
+
+- Section 18D: inserted, on 19 November 2007, by [section 14](../2006/59-climate-change-response-amendment-act-2006.md#DLM390459) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159545"></a>
 
 #### 18E Trusts, representatives, and assignees of bankrupts
 
-*\[Not-in-force\]*
+(1) Notice of a trust, whether expressed, implied, or constructive, may not be entered on the unit register.
+
+(2) Despite anything in [section 18D](#DLM159544), the existence of a representative that may operate the holding account of an account holder who has died, or that has been wound up, liquidated, or dissolved, or otherwise has ceased to exist, does not constitute notice of a trust.
+
+(3) The assignee of the property of a bankrupt may be entered on the unit register as the assignee of the bankrupt's units.
+
+<details><summary>Amendment history</summary>
+
+- Section 18E: inserted, on 19 November 2007, by [section 14](../2006/59-climate-change-response-amendment-act-2006.md#DLM390459) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159546"></a>
 
@@ -533,30 +716,35 @@ A unit may be offset by the Crown against 1 metric tonne of carbon dioxide equiv
 
 #### 20 Transactions must be registered
 
-(1) A transaction to transfer, cancel, or retire units must be registered on the unit register.
+(1) A transaction to issue, transfer, cancel, retire, or replace units must be registered on the unit register.
 
-(2) However, the Registrar may not register a transaction on the unit register if the Registrar receives a notification from the independent transaction log that there is a discrepancy with the transaction.
+(2) However, the Registrar may not register a transaction on the unit register if—
+
+- (a) the Registrar receives a notification from the independent transaction log that there is a discrepancy with the transaction; or
+- (b) the transaction is not submitted in the prescribed form; or
+- (c) the prescribed fees (if any) have not been paid to the Registrar (unless arrangements for payment have been made in accordance with regulations made under this Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 19 November 2007, by [section 15(1)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390466) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 20(2): substituted, on 19 November 2007, by [section 15(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390466) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159548"></a>
 
 #### 21 Registration procedure
 
-(1) On receipt of a direction given by the Minister of Finance for registration of a transaction, the Registrar must, in accordance with any regulations made under this Act,—
+(1) On receipt of a direction given by the Minister of Finance, or an application for the registration of a transaction by an account holder that is completed to the satisfaction of the Registrar and in accordance with any regulations made under this Act, the Registrar must—
 
 - (a) create an unique transaction number; and
-- (b) send a record of the proposed transaction to—
-  - (i) the independent transaction log; and
-  - (ii) in the case of transfers to an overseas registry, the other registry.
+- (b) send a record of the proposed transaction to the independent transaction log if required by the independent transaction log.
 
 (2) On receipt of notification from the independent transaction log that there are no discrepancies in the proposed transaction, the Registrar must, as soon as practicable,—
 
-- (a) record in the unit register—
-  - (i) the particulars set out in the direction; and
-  - (ii) the date and time that the particulars were recorded; and
-- (b) send notification that the transaction has been recorded in the unit register to—
-  - (i) the independent transaction log; and
-  - (ii) in the case of transfers to an overseas registry, the overseas registry; and
-- (c) send an electronic verification statement to the Minister of Finance.
+- (a) record in the unit register the particulars set out in the direction or the application and the particulars of the transaction; and
+- (b) send notification that the transaction has been recorded in the unit register to the independent transaction log; and
+- (c) send electronic verification to the Minister of Finance or the account holder who has applied to register the transaction.
 
 (3) If the Registrar receives a notification from the independent transaction log that there is a discrepancy in a transaction, the Registrar—
 
@@ -564,22 +752,57 @@ A unit may be offset by the Crown against 1 metric tonne of carbon dioxide equiv
 - (b) must terminate the transaction; and
 - (c) must give notification of the termination, as soon as practicable, to—
   - (i) the independent transaction log; and
-  - (ii) in the case of transfers to an overseas registry, the other registry; and
-  - (iii) the Minister of Finance.
+  - (ii) *\[Repealed\]*
+  - (iii) the Minister of Finance or the account holder who has applied to enter the transaction on the unit register.
 
 (4) This section does not apply to the carry-over of units.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): substituted, on 19 November 2007, by [section 16(1)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390467) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 21(2): substituted, on 19 November 2007, by [section 16(1)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390467) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 21(3)(c)(ii): repealed, on 19 November 2007, by [section 16(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390467) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 21(3)(c)(iii): substituted, on 19 November 2007, by [section 16(3)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390467) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159549"></a>
 
 #### 21A Electronic registration
 
-*\[Not-in-force\]*
+A direction by the Minister of Finance or an application by an account holder to register a transaction must be—
+
+- (a) made electronically in the prescribed form via the Registry's Internet site, and contain the particulars specified in the form; and
+- (b) accompanied by the fee (if any) prescribed in regulations made under this Act; and
+- (c) made in accordance with regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 21A: inserted, on 19 November 2007, by [section 17](../2006/59-climate-change-response-amendment-act-2006.md#DLM390468) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159550"></a>
 
 #### 21B Defective applications
 
-*\[Not-in-force\]*
+(1) If an application is defective, the Registrar may—
+
+- (a) correct the defect; or
+- (b) direct, in writing by electronic notification, the applicant to correct the defect within a specified period of time.
+
+(2) If a direction to correct a defect is not complied with within the specified period of time, the Registrar may refuse to—
+
+- (a) proceed with the registration; or
+- (b) register the transaction.
+
+(3) Any fees paid to the Registrar in relation to an uncorrected defective application are forfeited.
+
+<details><summary>Amendment history</summary>
+
+- Section 21B: inserted, on 19 November 2007, by [section 17](../2006/59-climate-change-response-amendment-act-2006.md#DLM390468) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159551"></a>
 
@@ -599,29 +822,54 @@ A unit may be offset by the Crown against 1 metric tonne of carbon dioxide equiv
 (1) If the Registrar receives notification from an overseas registry of a proposal to transfer units to an account in the Registry, the Registrar must register the transaction, in accordance with the notification, when the Registrar receives the following:
 
 - (a) notification from the independent transaction log that the proposed transaction does not contain any discrepancies; and
-- (b) notification from the overseas registry that it has registered the transfer in its registry.
+- (b) *\[Repealed\]*
 
 (2) If the Registrar receives notification from an overseas registry of a proposal to transfer units to an account in the Registry and receives notification from the independent transaction log that there is a discrepancy, the Registrar—
 
 - (a) may not register the transaction; and
 - (b) must terminate the transaction; and
-- (c) must notify the independent transaction log and the overseas registry of the termination.
+- (c) must notify the independent transaction log of the termination.
 
-(3) *\[Not-in-force\]*
+(3) A transfer of units from an overseas registry is subject to any regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1)(b): repealed, on 19 November 2007, by [section 18(1)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390471) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 23(2)(c): amended, on 19 November 2007, by [section 18(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390471) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 23(3): added, on 19 November 2007, by [section 18(3)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390471) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159553"></a>
 
 #### 24 Priority of registration
 
-(1) Applications for the registration of transactions must, as soon as practicable, be processed in the chronological order in which they are received by the Registrar.
+(1) A direction or an application for the registration of transactions must, as soon as practicable, be processed in the chronological order in which they are received by the Registrar.
 
-(2) An application is received by the Registrar when it is recorded as being downloaded into the computer maintained to operate the unit register.
+(2) A direction or an application is received by the Registrar when it is recorded as being downloaded into the computer maintained to operate the unit register.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1): amended, on 19 November 2007, by [section 19(1)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390472) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 24(2): amended, on 19 November 2007, by [section 19(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390472) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159554"></a>
 
 #### 25 Correction of unit register
 
-If the Registrar is satisfied that the unit register is inaccurate in any respect, the Registrar must—
+(1) An account holder who has registered a transaction or the Minister of Finance may submit a request to the Registrar to correct any inaccuracy recorded in the unit register in relation to that transaction.
+
+(2) The request—
+
+- (a) may be made at any time; and
+- (b) must specify—
+  - (i) the inaccuracy; and
+  - (ii) the correction required; and
+- (c) must be in the form, and accompanied by the fees (if any), prescribed in regulations made under this Act.
+
+(3) If the Registrar is satisfied that the unit register is inaccurate in any respect, the Registrar must—
 
 - (a) correct the unit register accordingly; and
 - (b) record on the unit register—
@@ -630,32 +878,45 @@ If the Registrar is satisfied that the unit register is inaccurate in any respec
 - (c) give notification of the correction, as soon as practicable, to—
   - (i) any person whom the Registrar considers to be affected by the correction; and
   - (ii) the independent transaction log; and
-  - (iii) any overseas registry that the Registrar considers to be affected by the correction; and
-  - (iv) any other persons, by posting on the Registry website.
+  - (iii) any other persons, by posting it on the Registry's Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: substituted, on 19 November 2007, by [section 20](../2006/59-climate-change-response-amendment-act-2006.md#DLM390473) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159555"></a>
 
 #### 26 Unit register must be open for search
 
-Except as provided in section [13](#DLM159534), the unit register must be open at all times for searches by a person via the Internet.
+Except as provided in section [13](#DLM159534), the unit register must be open at all times for searches by a person via the Registry's Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Section 26: amended, on 19 November 2007, by [section 21](../2006/59-climate-change-response-amendment-act-2006.md#DLM390475) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159556"></a>
 
 #### 27 Information accessible by search
 
-The following information must be accessible by a search of the unit register via the Internet:
+The following information must be accessible by a search of the unit register via the Registry's Internet site:
 
 - (a) up-to-date information for each account, including, but not limited to,—
   - (i) the name of the account holder; and
   - (ii) the type of account; and
-  - (iii) the commitment period to which a cancellation or retirement account is associated; and
+  - (iii) the relevant commitment period of any—
+    - (A) general cancellation account or retirement account; and
+    - (B) long-term certified emission reduction replacement account or temporary certified emission reduction replacement account.
   - (iv) the representative identifier; and
   - (v) the full name, mailing address, telephone number, fax number, and email address of the representative of the account holder; and
-- (b) holding and transactional information, by serial number, for each calendar year, including, but not limited to,—
+- (b) holding and transactional information for each calendar year, including, but not limited to,—
   - (i) the total quantity of units in each account at the beginning of the year; and
   - (ii) the total quantity of assigned amount units issued on the basis of the initial assigned amount; and
   - (iii) the total quantity of emission reduction units issued on the basis of a joint implementation project; and
-  - (iv) the total quantity of units acquired from other registries, and the identity of the transferring accounts and registries; and
+  - (iv) the total quantity of units transferred from other registries, and the identity of the transferring accounts and registries; and
   - (v) the total quantity of removal units issued in relation to sink activities; and
   - (vi) the total quantity of units transferred to other registries, and the identity of the acquiring accounts and registries; and
   - (vii) the total quantity of units transferred to the sink cancellation account; and
@@ -663,12 +924,25 @@ The following information must be accessible by a search of the unit register vi
   - (ix) the total quantity of units transferred to the general cancellation account; and
   - (x) the total quantity of units retired; and
   - (xi) the total quantity of assigned amount units, certified emission reduction units, and emission reduction units carried over from a previous commitment period; and
-  - (xia) *\[Not-in-force\]*
-  - (xib) *\[Not-in-force\]*
-  - (xic) *\[Not-in-force\]*
-  - (xii) the current holdings of units in each account; and
+  - (xia) the total quantity of long-term certified emission reduction units in each account; and
+  - (xib) the total quantity of temporary certified emission reduction units in each account; and
+  - (xic) the expiry date of each long-term certified emission reduction unit and each temporary certified emission reduction unit; and
+  - (xii) *\[Repealed\]*
 - (c) a list of account holders; and
 - (d) any other information prescribed in regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 27: amended, on 19 November 2007, by [section 22(1)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390476) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 27(a)(iii): substituted, on 19 November 2007, by [section 22(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390476) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 27(b): amended, on 19 November 2007, by [section 22(3)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390476) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 27(b)(iv): amended, on 19 November 2007, by [section 22(4)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390476) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 27(b)(xia): inserted, on 19 November 2007, by [section 22(5)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390476) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 27(b)(xib): inserted, on 19 November 2007, by [section 22(5)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390476) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 27(b)(xic): inserted, on 19 November 2007, by [section 22(5)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390476) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 27(b)(xii): repealed, on 19 November 2007, by [section 22(6)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390476) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+
+</details>
 
 <a id="DLM159557"></a>
 
@@ -2294,16 +2568,18 @@ Waste
 | United States of America | 93 |
 | \* Countries that are undergoing the process of transition to a market economy. |  |
 
-**Legislative history**
+**Notes**
 
-20 May 2002 Introduction (Bill 212-1)
+### 1 General
 
-28 May 2002 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is an eprint of the Climate Change Response Act 2002. It incorporates all the amendments to the Climate Change Response Act 2002 as at 19 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-14 October 2002 Reported from Foreign Affairs, Defence and Trade Committee (Bill 212-2)
+### 2 About this eprint
 
-5 November 2002 Second reading
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
-7, 12 November 2002 Committee of the whole House (Bill 212-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-13 November 2002 Third reading
+[Climate Change Response Act Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/336-climate-change-response-act-commencement-order-2007.md#DLM981493) (SR 2007/336)
+
+[Climate Change Response Amendment Act 2006](../2006/59-climate-change-response-amendment-act-2006.md#DLM390412) (2006 No 59)
