@@ -9,9 +9,9 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2007-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 20 November 2007
 
 **Assent:** 25 September 1992
 
@@ -1643,6 +1643,9 @@ ss [2(1)](#DLM273063), [24A](#DLM274080), [24B](#DLM274089), [26](#DLM274403)
 |  |  | section | subject matter |
 |  |  | [209(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | knowing importation or exportation of objectionable publications; and |
 |  | (b) | that involves child pornography (as defined section [145A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314196) of the [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894)) |  |
+| 30 The Convention for the Suppression of Acts of Nuclear Terrorism, adopted by the General Assembly of the United Nations at New York on 13 April 2005 | An offence against the following section of the Terrorism Suppression Act 2002 |  |  |
+|  | *section* |  | *subject matter* |
+|  | [13E](../2002/34-terrorism-suppression-act-2002.md#DLM1108405) |  | offences involving radioactive material and radioactive devices |
 
 <details><summary>Amendment history</summary>
 
@@ -1654,6 +1657,7 @@ ss [2(1)](#DLM273063), [24A](#DLM274080), [24B](#DLM274089), [26](#DLM274403)
 - Article 27 was inserted, as from 18 January 2004, by section [18](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219902) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause [4(1)](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227967) [Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003](../../../secondary-legislation/pco-drafted/2003/353-terrorism-suppression-amendment-act-2003-commencement-order-no-2-2003.md#DLM227956) (SR 2003/353).
 - Article 28 was inserted, as from 22 October 2004, by section [23](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304873) Mercenary Activities (Prohibition) Act 2004 (2004 No 69). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/270-mercenary-activities-prohibition-act-commencement-order-2004.md#DLM283051) [Mercenary Activities (Prohibition) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/270-mercenary-activities-prohibition-act-commencement-order-2004.md#DLM283046) (SR 2004/270).
 - Article 29 was inserted, as from 22 February 2005, by section [45](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333756) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Schedule Article 30: added, on 20 November 2007, by [section 48(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034488) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
 
@@ -1694,12 +1698,14 @@ Section [24A](#DLM274080)
 
 ### 1 General
 
-This is an eprint of the Mutual Assistance in Criminal Matters Act 1992. It incorporates all the amendments to the Mutual Assistance in Criminal Matters Act 1992 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Mutual Assistance in Criminal Matters Act 1992. It incorporates all the amendments to the Mutual Assistance in Criminal Matters Act 1992 as at 20 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 48(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034488)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
