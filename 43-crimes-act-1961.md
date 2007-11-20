@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2007-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 20 November 2007
 
 **Assent:** 1 November 1961
 
@@ -7527,13 +7527,7 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 
 </details>
 
-**terrorist offence** means an offence against any of sections [7](../2002/34-terrorism-suppression-act-2002.md#DLM152707), [8](../2002/34-terrorism-suppression-act-2002.md#DLM152710), [9](../2002/34-terrorism-suppression-act-2002.md#DLM152713), [10](../2002/34-terrorism-suppression-act-2002.md#DLM152716), [12](../2002/34-terrorism-suppression-act-2002.md#DLM152721), [13](../2002/34-terrorism-suppression-act-2002.md#DLM152723), and [13A](../2002/34-terrorism-suppression-act-2002.md#DLM152726) of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490).
-
-<details><summary>Amendment history</summary>
-
-- terrorist offence: this definition was inserted, as from 31 October 2003, by section [7](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219423) Crimes Amendment Act (No 2) 2003 (2003 No 105).
-
-</details>
+**terrorist offence** means an offence against any of sections [6A to 13E](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490).
 
 (2) A reference in this Part to a party to a private communication is a reference to—
 
@@ -7544,6 +7538,8 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 
 - Part 11A, comprising sections 312A to 312Q, was inserted, as from 1 August 1987, by section 4 Crimes Amendment Act (No 2) 1987 (1987 No 167).
 - Section 312A was substituted, as from 1 February 1998, by section [7](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418015) Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 312A(1) **terrorist offence**: amended, on 20 November 2007, by [section 47](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034486) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- terrorist offence: this definition was inserted, as from 31 October 2003, by section [7](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219423) Crimes Amendment Act (No 2) 2003 (2003 No 105).
 
 </details>
 
@@ -11357,12 +11353,14 @@ s [312D(1)](#DLM330958)
 
 ### 1 General
 
-This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Crimes Act 1961 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Crimes Act 1961 as at 20 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 47](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034486)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
