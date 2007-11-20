@@ -9,9 +9,17 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2007-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 November 2007
 
 **Assent:** 20 April 2005
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Social Development and the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -292,8 +300,16 @@ This section establishes the Charities Commission.
 
 (5) Despite subsections [(1) to (3)](#DLM345023), an entity does not qualify for registration as a charitable entity if—
 
-- (a) the entity is designated under section [20](../2002/34-terrorism-suppression-act-2002.md#DLM152750) or section [22](../2002/34-terrorism-suppression-act-2002.md#DLM152753) of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) as a terrorist entity or an associated entity; or
-- (b) the entity has been convicted of any offence under sections [7 to 13D](../2002/34-terrorism-suppression-act-2002.md#DLM152707) of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490).
+- (a) the entity is a designated terrorist entity as defined in [section 4(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152400) of the Terrorism Suppression Act 2002; or
+- (b) the entity has been convicted of any offence under [sections 6A to 13E](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) of the Terrorism Suppression Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(5)(a): amended, on 20 November 2007, by [section 46(2)(a)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13(5)(a): amended, on 20 November 2007, by [section 46(2)(b)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13(5)(b): amended, on 20 November 2007, by [section 46(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+</details>
 
 <a id="DLM345024"></a>
 
@@ -1387,12 +1403,16 @@ Insert in Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1, in 
 
 Charities Commission.
 
-**Legislative history**
+**Notes**
 
-23 March 2004 Introduction (Bill 108-1)
+### 1 General
 
-30 March 2004 First reading and referral to Social Services Committee
+This is an eprint of the Charities Act 2005. It incorporates all the amendments to the Charities Act 2005 as at 20 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-17 December 2004 Reported from Social Services Committee (Bill 108-2)
+### 2 About this eprint
 
-12 April 2005 Second reading, committee of the whole House, third reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 46](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034484)
