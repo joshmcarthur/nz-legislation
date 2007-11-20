@@ -9,9 +9,15 @@ assent: "2005-06-21"
 
 # Terrorism Suppression Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/83-terrorism-suppression-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/83-terrorism-suppression-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/83-terrorism-suppression-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/83/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/83-terrorism-suppression-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/83-terrorism-suppression-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/83-terrorism-suppression-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/83/en/2007-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 November 2007
 
 **Assent:** 21 June 2005
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -59,32 +65,41 @@ Section [38(3)](../2002/34-terrorism-suppression-act-2002.md#DLM152775) of the p
 
 <a id="DLM359201"></a>
 
-## Part 2 Extension of existing designations and consequential amendments
+## Part 2 Consequential amendments
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: amended, on 20 November 2007, by [section 45(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034482) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+</details>
 
 ### Extension of existing designations under section 22 of principal Act
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 20 November 2007, by [section 45(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034482) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+</details>
 
 <a id="DLM359203"></a>
 
 #### 6 Extension of certain designations under principal Act
 
-(1) In this section, specified **period means** the period that commences on the day after the date on which this Act receives the Royal assent and ends on the close of the day that is 2 years after the date on which, under section [70(3)](../2002/34-terrorism-suppression-act-2002.md#DLM153357) of the principal Act, the select committee concerned reports to the House of Representatives.
+<details><summary>Amendment history</summary>
 
-(2) Subsection [(3)](#DLM359203) applies to a designation under section [22](../2002/34-terrorism-suppression-act-2002.md#DLM152753) of the principal Act that would, but for that subsection, have expired in the specified period.
+- Section 6: repealed, on 20 November 2007, by [section 45(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034482) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
-(3) A designation to which this subsection applies does not expire 3 years after the date on which it took effect but continues in effect until the close of the last day of the specified period.
+</details>
 
-(4) Subsection [(3)](#DLM359203)—
-
-- (a) overrides section [23(g)](../2002/34-terrorism-suppression-act-2002.md#DLM152754) and section [35(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152772) of the principal Act; but
-- (b) is subject to sections [33](../2002/34-terrorism-suppression-act-2002.md#DLM152770) and [34](../2002/34-terrorism-suppression-act-2002.md#DLM152771) of that Act.
-
-(5) In relation to a designation to which subsection [(3)](#DLM359203) applies, the principal Act has, throughout the specified period, effect as if,—
-
-- (a) for the words “3 years after the date on which it took effect” in section [23(g)](../2002/34-terrorism-suppression-act-2002.md#DLM152754) of the principal Act, there were substituted the words “on the close of the last day of the specified period (within the meaning of section 6(1) of the Terrorism Suppression Amendment Act 2005)”:
-- (b) for the words “after 3 years” in the heading to section [35](../2002/34-terrorism-suppression-act-2002.md#DLM152772) of the principal Act, there were substituted the words “at close of specified period”:
-- (c) for the words “3 years after the date on which it takes effect” in section [35(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152772) of the principal Act, there were substituted the words “on the close of the last day of the specified period (within the meaning of section 6(1) of the Terrorism Suppression Amendment Act 2005)”.
+*\[Repealed\]*
 
 ### Consequential amendments
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 20 November 2007, by [section 45(4)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034482) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+</details>
 
 <a id="DLM359206"></a>
 
@@ -98,12 +113,16 @@ Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) is amended by omitting from paragraphs (c) and (d) of the definition of **tainted property** the expression “section 8(1)” in both places where it appears, and substituting in each case the expression “section 8(1) or (2A)”.
 
-**Legislative history**
+**Notes**
 
-14 December 2004 Introduction (Bill 242-1)
+### 1 General
 
-10 February 2005 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is an eprint of the Terrorism Suppression Amendment Act 2005. It incorporates all the amendments to the Terrorism Suppression Amendment Act 2005 as at 20 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-30 May 2005 Reported from Foreign Affairs, Defence and Trade Committee
+### 2 About this eprint
 
-14 June 2005 Second reading. committee of the whole House, third reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 45](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034482)
