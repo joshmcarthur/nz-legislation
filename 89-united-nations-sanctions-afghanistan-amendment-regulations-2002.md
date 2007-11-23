@@ -2,6 +2,7 @@
 title: "United Nations Sanctions (Afghanistan) Amendment Regulations 2002"
 work: "secondary-legislation/pco-drafted/2002/89"
 number: "SR 2002/89"
+made: "2002-04-08"
 gazetted: "2002-04-11"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2002-04-11"
 
 # United Nations Sanctions (Afghanistan) Amendment Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/89-united-nations-sanctions-afghanistan-amendment-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/89-united-nations-sanctions-afghanistan-amendment-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/89-united-nations-sanctions-afghanistan-amendment-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/89/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/89-united-nations-sanctions-afghanistan-amendment-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/89-united-nations-sanctions-afghanistan-amendment-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/89-united-nations-sanctions-afghanistan-amendment-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/89/en/2007-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 November 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- United Nations Sanctions (Afghanistan) Amendment Regulations 2002: revoked, on 23 November 2007, pursuant to [regulation 17](../2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md#DLM1035187) of the United Nations Sanctions (Al-Qaida and Taliban) Regulations 2007 (SR 2007/356).
+
+</details>
 
 Pursuant to section [2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501), Her Excellency the Governor-General, acting—
 
@@ -208,3 +221,17 @@ These regulations, which come into force on 16 April 2002—
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 11 April 2002.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the United Nations Sanctions (Afghanistan) Amendment Regulations 2002. It incorporates all the amendments to the United Nations Sanctions (Afghanistan) Amendment Regulations 2002 as at 23 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+United Nations Sanctions (Al-Qaida and Taliban) Regulations 2007 (SR 2007/356): [regulation 17](../2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md#DLM1035187)
