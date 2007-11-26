@@ -2,6 +2,7 @@
 title: "Immigration Regulations 1999"
 work: "secondary-legislation/pco-drafted/1999/284"
 number: "SR 1999/284"
+made: "1999-08-23"
 gazetted: "1999-08-26"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1999-08-26"
 
 # Immigration Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2007-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Labour.
 
@@ -1388,7 +1395,9 @@ rr [42](#DLM292440), [43A](#DLM292450)
 | --- | --- | --- | --- | --- | --- |
 | 1 | Application for residence permit or visa— |  |  |  |  |
 |  | (a) | skilled migrant category | 1,400 | 1,200 | 1,800 |
-|  | (b) | business investor category | 2,600 | 2,600 | 2,600 |
+|  | (b) | general (active) investor category | 3,400 | 3,400 | 3,400 |
+|  | (ba) | professional investor category | 3,400 | 3,400 | 3,400 |
+|  | (bb) | global investor category | 3,400 | 3,400 | 3,400 |
 |  | (c) | entrepreneur category | 2,600 | 2,600 | 2,600 |
 |  | (d) | family category | 700 | 700 | 1,200 |
 |  | (e) | Samoan quota category | 600 | 600 | – |
@@ -1400,7 +1409,7 @@ rr [42](#DLM292440), [43A](#DLM292450)
 | 2 | Expression of interest, under the skilled migrant category, in invitation to apply for residence— |  |  |  |  |
 |  | (a) | written paper notification | 500 | 500 | 500 |
 |  | (b) | online notification | 400 | 400 | 400 |
-| 3 | Expression of interest, under the business investor category, in invitation to apply for residence |  | 460 | 460 | 460 |
+| 3 | Expression of interest, under the general (active) investor category, in invitation to apply for residence |  | 460 | 460 | 460 |
 | 4 | Request, under the business investor category, for consideration of a business plan (whether a first or subsequent business plan) or of an amended business plan |  | 750 | 750 | 750 |
 | 5 | Application for returning resident's visa |  | 140 | 140 | 140 |
 | 6 | Application for temporary permit or visa— |  |  |  |  |
@@ -1418,6 +1427,7 @@ rr [42](#DLM292440), [43A](#DLM292450)
 |  |  | (ii) work partnership | 280 | 280 | 280 |
 |  |  | (iii) other | 200 | 180 | 200 |
 |  | (f) | working holiday scheme | 120 | – | 120 |
+|  | (fa) | working holidaymaker extension permit | 120 | – | – |
 |  | (g) | long-term business visa or permit | 2,600 | 2,200 | 2,600 |
 |  | (h) | group visitor visa, per person— |  |  |  |
 |  |  | (i) Beijing. Shanghai, Taipei only | – | – | 75 |
@@ -1427,13 +1437,15 @@ rr [42](#DLM292440), [43A](#DLM292450)
 | 7 | Application for limited purpose permit or visa— |  |  |  |  |
 |  | (a) | visa for study purposes | 200 | 150 | 200 |
 |  | (b) | further permit for study purposes | 200 | – | – |
+|  | (ba) | visa for the purpose of working for a recognised seasonal employer | 200 | 180 | 200 |
+|  | (bb) | further permit for the purpose of working for a recognised seasonal employer | 200 | - | - |
 |  | (c) | other | 130 | 100 | 130 |
 | 8 | Application for transit visa |  | 120 | 120 | 120 |
 | 9 | Special direction fee |  | 140 | 140 | 140 |
 | 10 | For permit granted under section [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of Act |  | 200 | – | – |
 | 11 | Application for reconsideration under section [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of Act of decision to decline another temporary permit |  | 140 | – | – |
 | 12 | Application for variation of conditions of permit |  | 120 | – | – |
-| 13 | Request by employer for approval in principle for granting of permit for purpose of recruitment of staff outside New Zealand |  | 180 | – | – |
+| 13 | Request by employer for approval in principle for granting of permit for purpose of recruitment of staff |  | 180 | – | – |
 | 14 | Confirmation of residence status under regulation [11](#DLM291983) |  | 80 | – | – |
 | 15 | Appeal to Residence Appeal Authority— |  |  |  |  |
 |  | (a) | in relation to application for residence visa or permit declined under humanitarian category | 700 | – | – |
@@ -1454,25 +1466,29 @@ rr [42](#DLM292440), [43A](#DLM292450)
 |  | (a) | first year's accreditation | 1,400 | – | – |
 |  | (b) | second and subsequent years' re-accreditation | 400 | – | – |
 | 23 | Reconsideration of application from employer for accreditation |  | 140 | – | – |
-| 24 | Application for recognised seasonal employer status |  | 1,400 | – | – |
-| 25 | Application for agreement to recruit under recognised seasonal employer work policy |  | 120 | – | – |
+| 24 | Application for recognised seasonal employer status |  | 700 | – | – |
+| 25 | Application for agreement to recruit under recognised seasonal employer policy |  | 180 | – | – |
 | \*Reduced by $90 if regulation [43A](#DLM292450) applies |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Part 1 item 3(c) was substituted, as from 24 March 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) Immigration Amendment Regulations 2003 (SR 2003/13).
+- Part 1 was substituted, as from 30 July 2007, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179).
 - Part 1 was substituted, as from 1 July 2003, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) Immigration Amendment Regulations (No 2) 2003 (SR 2003/119).
 - Part 1 item 1(a) was substituted, as from 8 December 2003, by regulation [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
 - Part 1 item 1(a) was substituted, as from 28 November 2005, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
-- Part 1 item 1(b) was amended, as from 4 July 2005, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/135-immigration-amendment-regulations-no-2-2005.md) Immigration Amendment Regulations (No 2) 2005 (SR 2005/135) by substituting the expression “1,700” for the expression “2,200” in columns A, B, and C.
+- Schedule 3 Part 1 item 1 paragraph (b): substituted, on 26 November 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
+- Schedule 3 Part 1 item 1 paragraph (ba): inserted, on 26 November 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
+- Schedule 3 Part 1 item 1 paragraph (bb): inserted, on 26 November 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
 - Part 1 item 1(c) was substituted, as from 28 November 2005, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 item 1(e) was amended, as from 1 September 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/223-immigration-amendment-regulations-no-2-2004.md) Immigration Amendment Regulations (No 2) 2004 (SR 2004/223) by inserting in column A the expression “600”.
 - Part 1 item 1A was inserted, as from 8 December 2003, by regulation [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348).
 - Part 1 item 1A was substituted, as from 4 July 2005, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/135-immigration-amendment-regulations-no-2-2005.md) Immigration Amendment Regulations (No 2) 2005 (SR 2005/135).
 - Part 1 item 1A was substituted, as from 28 November 2005, by regulation [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 item 1B and item 1C were inserted, as from 4 July 2005, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/135-immigration-amendment-regulations-no-2-2005.md) Immigration Amendment Regulations (No 2) 2005 (SR 2005/135).
+- Schedule 3 Part 1 item 3: amended, on 26 November 2007, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
 - Part 1 item 3(a) was substituted, as from 28 November 2005, by regulation [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 item 3(b) was substituted, as from 28 February 2006, by regulation [3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
+- Part 1 item 3(c) was substituted, as from 24 March 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) Immigration Amendment Regulations 2003 (SR 2003/13).
 - Part 1 item 3(d)(ii) was substituted, as from 28 November 2005, by regulation [3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 item 3(e)(ii) was substituted, as from 28 November 2005, by regulation [3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 item 3(g) was substituted, as from 28 November 2005, by regulation [3(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
@@ -1480,12 +1496,17 @@ rr [42](#DLM292440), [43A](#DLM292450)
 - Part 1 item 3(h)(iii) was substituted, as from 24 July 2006, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/148-immigration-amendment-regulations-2006.md) Immigration Amendment Regulations 2006 (SR 2006/148).
 - Part 1 item 4(b) and (c) was substituted, as from 24 July 2006, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/148-immigration-amendment-regulations-2006.md) Immigration Amendment Regulations 2006 (SR 2006/148).
 - Part 1 item 5 was substituted, as from 28 November 2005, by regulation [3(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
+- Schedule 3 Part 1 item 6 paragraph (fa): inserted, on 26 November 2007, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
 - Part 1 item 6A was inserted, as from 28 November 2005, by regulation [3(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
+- Schedule 3 Part 1 item 7 paragraph (ba): inserted, on 26 November 2007, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
+- Schedule 3 Part 1 item 7 paragraph (bb): inserted, on 26 November 2007, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
+- Schedule 3 Part 1 item 13: amended, on 26 November 2007, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
 - Part 1 items 10 and 14 were omitted, as from 28 November 2005, by regulation [3(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 items 15 and 16 were substituted, as from 28 November 2005, by regulation [3(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 item 20(a) was substituted, as from 28 November 2005, by regulation [3(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) Immigration Amendment Regulations (No 4) 2005 (SR 2005/270).
 - Part 1 items 22 and 23 were inserted, as from 15 March 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/12-immigration-amendment-regulations-2007.md) Immigration Amendment Regulations 2007 (SR 2007/12).
-- Part 1 was substituted, as from 30 July 2007, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) Immigration Amendment Regulations (No 3) 2007 (SR 2007/179).
+- Schedule 3 Part 1 item 24: amended, on 26 November 2007, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
+- Schedule 3 Part 1 item 25: substituted, on 26 November 2007, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) of the Immigration Amendment Regulations (No 4) 2007 (SR 2007/316).
 
 </details>
 
@@ -1580,3 +1601,17 @@ Apart from the matters referred to above, provisions of the existing regulations
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in the *Gazette*: 26 August 1999.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Immigration Regulations 1999. It incorporates all the amendments to the Immigration Regulations 1999 as at 26 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Immigration Amendment Regulations (No 4) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) (SR 2007/316)
