@@ -9,9 +9,15 @@ assent: "2004-05-19"
 
 # Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/37/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/37/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2007
 
 **Assent:** 19 May 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -37,7 +43,13 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Purpose
 
-The purpose of this Act is to amend certain provisions of the [Police Complaints Authority Act 1988](../1988/2-police-complaints-authority-act-1988.md#DLM126221) to ensure that they do not prevent the Commission of Inquiry into Police Conduct from gaining access to information needed in order to carry out its functions.
+The purpose of this Act is to amend certain provisions of the Independent Police Conduct Authority Act 1988 to ensure that they do not prevent the Commission of Inquiry into Police Conduct from gaining access to information needed in order to carry out its functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+</details>
 
 <a id="DLM293536"></a>
 
@@ -50,16 +62,23 @@ For the purposes of this Act, but not the principal Act,—
 - (a) means the Commission of Inquiry into Police Conduct, the terms of reference for which are set out in the Supplement to the *Gazette* dated 20 February 2004; and
 - (b) includes any person authorised by the members of the Commission to exercise any power under section [4C](../1908/25-commissions-of-inquiry-act-1908.md#DLM139155) of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130)
 
-**instruction communication** means any request by, or instruction or direction from, the Authority to the police to investigate a complaint, and any subsequent amendment or addition that is made to that request, instruction, or direction, made in accordance with sections [17(1)(b)](../1988/2-police-complaints-authority-act-1988.md#DLM126288) or [(c)](../1988/2-police-complaints-authority-act-1988.md#DLM126288), [18(2)](../1988/2-police-complaints-authority-act-1988.md#DLM126290), or [19](../1988/2-police-complaints-authority-act-1988.md#DLM126291) of the principal Act, but does not include any other part of the communication that was made
+**instruction communication** means any request by, or instruction or direction from, the Authority to the police to investigate a complaint, and any subsequent amendment or addition that is made to that request, instruction, or direction, made in accordance with [section 17(1)(ab)](../1988/2-police-complaints-authority-act-1988.md#DLM126288), (b), (c), or (ca), [18(2)](../1988/2-police-complaints-authority-act-1988.md#DLM126290), or [19](../1988/2-police-complaints-authority-act-1988.md#DLM126291) of the principal Act, but does not include any other part of the communication that was made
 
 **member of the police** includes a former member of the police (other than a person who is currently an officer or employee of the Authority)
 
 **restricted matter** means—
 
-- (a) any document, information, or communication produced by or, as the case requires, made by a person holding office as the Authority or the Deputy Authority, or as an officer or employee of the Authority, other than an instruction communication; and
+- (a) any document, information, or communication produced by or, as the case requires, made by a member of the Authority, or an officer or employee of the Authority, other than an instruction communication; and
 - (b) any communication by a person made to the Authority, or forwarded or notified to the Authority,—
   - (i) in which that person made a complaint or raised a concern about the conduct of the police, or any member of the police; and
   - (ii) in respect of which that person has not given consent to the Authority for it to be disclosed to the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **instruction communication**: amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 4 **restricted matter** paragraph (a): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+</details>
 
 <a id="DLM293545"></a>
 
@@ -85,7 +104,7 @@ Section [32](../1988/2-police-complaints-authority-act-1988.md#DLM126508) of the
 
 > (2A) Subsection (1) does not prevent—
 >
-> - (a) the Authority, or any person holding any office or appointment under the Authority, from disclosing any matter (other than a restricted matter) in order to comply with any requirement, order, or direction of the Commission under section 4C of the Commissions of Inquiry Act 1908:
+> - (a) the Authority, a member of the Authority, or any person holding any office or appointment under the Authority, from disclosing any matter (other than a restricted matter) in order to comply with any requirement, order, or direction of the Commission under section 4C of the Commissions of Inquiry Act 1908:
 > - (b) any member of the police who was involved in investigating a complaint or other matter that was received by or notified to or otherwise came to the attention of the Authority from disclosing any matter (other than a restricted matter)—
 >   - (i) in order to comply with any requirement, order, or direction of the Commission under section 4C of the Commissions of Inquiry Act 1908 or a summons issued by the Commission under section 4D of that Act:
 >   - (ii) in evidence before the Commission.
@@ -98,6 +117,12 @@ Section [32](../1988/2-police-complaints-authority-act-1988.md#DLM126508) of the
 >   - (ii) excluding persons from hearings.
 >
 > (2C) Steps or restrictions referred to in subsection (2B)(b) may be waived with the informed consent of any person to whom this Act extends the benefit of confidentiality in respect of any matter but for subsection (2A).
+
+<details><summary>Amendment history</summary>
+
+- Section 6 new subsection (2A)(a): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+</details>
 
 <a id="DLM293548"></a>
 
@@ -125,14 +150,16 @@ Nothing in this Act affects—
 - (c) the protections granted under section [33(1)(a)](../1988/2-police-complaints-authority-act-1988.md#DLM126510) of the principal Act; or
 - (d) subject to section [7(1)](#DLM293548), the protections granted under section [33(l)(b)](../1988/2-police-complaints-authority-act-1988.md#DLM126510) of the principal Act.
 
-**Legislative history**
+**Notes**
 
-30 March 2004 Introduction, first reading, and referral to Law and Order Committee (Bill 114-1)
+### 1 General
 
-3 May 2004 Reported from Law and Order Committee (Bill 114-2)
+This is an eprint of the Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004. It incorporates all the amendments to the Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-11 May 2004 Second reading
+### 2 About this eprint
 
-12 May 2004 Committee of the whole House (Bill 114-3)
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-13 May 2004 Third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
