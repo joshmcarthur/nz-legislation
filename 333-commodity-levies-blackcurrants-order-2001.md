@@ -10,9 +10,9 @@ gazetted: "2001-11-08"
 
 # Commodity Levies (Blackcurrants) Order 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/333-commodity-levies-blackcurrants-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/333-commodity-levies-blackcurrants-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/333-commodity-levies-blackcurrants-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/333/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/333-commodity-levies-blackcurrants-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/333-commodity-levies-blackcurrants-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/333-commodity-levies-blackcurrants-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/333/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 November 2007
+**Version as at:** 29 November 2007
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -22,7 +22,7 @@ This order is administered in the Ministry of Agriculture and Forestry.
 
 <details><summary>Amendment history</summary>
 
-- Commodity Levies (Blackcurrants) Order 2001: expired, on 5 November 2007, pursuant to [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
+- Commodity Levies (Blackcurrants) Order 2001: revoked, on 29 November 2007 (after expiring on 5 November 2007), by [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/329-commodity-levies-blackcurrants-order-2007.md) of the Commodity Levies (Blackcurrants) Order 2007 (SR 2007/329).
 
 </details>
 
@@ -376,12 +376,14 @@ Date of notification in *Gazette*: 8 November 2001.
 
 ### 1 General
 
-This is an eprint of the Commodity Levies (Blackcurrants) Order 2001. It incorporates all the amendments to the Commodity Levies (Blackcurrants) Order 2001 as at 5 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Commodity Levies (Blackcurrants) Order 2001. It incorporates all the amendments to the as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Commodity Levies (Blackcurrants) Order 2007 (SR 2007/329): [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/329-commodity-levies-blackcurrants-order-2007.md)
 
 Commodity Levies Act 1990 (1990 No 127): [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
