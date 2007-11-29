@@ -9,11 +9,15 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 29 November 2007
 
 **Assent:** 26 June 1975
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -870,7 +874,7 @@ Section [13](#DLM431123)
 
 <a id="DLM431205"></a>
 
-### 1 Government departments
+### Part 1 Government departments
 
 - Archives New Zealand
 - Archives New Zealand (Te Rua Mahara o te Kawanatanga)
@@ -1009,18 +1013,18 @@ Section [13](#DLM431123)
 
 <a id="DLM431296"></a>
 
-### 2 Organisations other than local organisations
+### Part 2 Organisations other than local organisations
 
 - The Accident Compensation Corporation.
 - Accounting Standards Review Board
 - The Agricultural Pests Destruction Council.
-- AgriQuality Limited
 - Airways Corporation of New Zealand Limited.
 - Alcohol Advisory Council of New Zealand
 - Animal Control Products Limited
 - The Animal Remedies Board.
 - The Arts Board.
 - The Arts Council of New Zealand Toi Aotearoa.
+- AsureQuality Limited
 - Aviation Security Service
 - Boards of Trustees constituted under Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 - Board of Trustees of the National Provident Fund
@@ -1034,7 +1038,7 @@ Section [13](#DLM431123)
 - The Children's Commissioner
 - Commerce Commission
 - Community arts providers designated under the [Arts Council of New Zealand Toi Aotearoa Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md)
-- Crown entities within the meaning of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (other than the Police Complaints Authority)
+- Crown entities within the meaning of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (other than the Independent Police Conduct Authority)
 - Crown Health Financing Agency
 - Crown Research Institutes
 - District Health Boards
@@ -1148,6 +1152,7 @@ Section [13](#DLM431123)
 - Accounting Standards Review Board: this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
 - Agricultural Chemical Board: this item was omitted, as from 1 April 1987, by section [24(3)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
 - Agricultural Pests Destruction Council: substituted for an item relating to the Pests Destruction Council, as from 1 July 1983, by section 7(2) Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
+- Schedule 1 Part 2 AgriQuality Limited: repealed, on 29 November 2007, by [clause 4](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 - AgriQuality Limited: this item was inserted, as from 6 May 2004, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87).
 - Agriquality New Zealand Limited: this item was inserted, as from 1 November 1998, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/322-state-owned-enterprises-agriquality-new-zealand-limited-and-asure-new-zealand.md) State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
 - Agriquality New Zealand Limited: this item was omitted, as from 6 May 2004, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87).
@@ -1157,6 +1162,7 @@ Section [13](#DLM431123)
 - The Arts Council of New Zealand Toi Aotearoa and The Arts Board: this item was inserted, as from 1 July 1994, by section [34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 - Schedule 1 Part 2 Asure New Zealand Limited: repealed, on 1 October 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273).
 - Asure New Zealand Limited: this item was inserted, as from 1 November 1998, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/322-state-owned-enterprises-agriquality-new-zealand-limited-and-asure-new-zealand.md) State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
+- Schedule 1 Part 2 AsureQuality Limited: inserted, on 29 November 2007, by [clause 4](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 - At Work Insurance Limited: this item was inserted, as from 19 March 1999, by clause 3 State-Owned Enterprises (At Work Insurance Limited) Order 1999 (SR 1999/64).
 - At Work Insurance Limited: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
 - Authority for Advanced Vocational Awards: this item was inserted, as from 1 April 1987, by section [24(4)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8). It was omitted, as from 23 July 1990, by section [50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
@@ -1193,6 +1199,7 @@ Section [13](#DLM431123)
 - Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa: this item was inserted, as from 1 July 1994, by section [34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 - Contact Energy Limited: this item was inserted, as from 18 November 1995, by clause 4 State-Owned Enterprises Order 1995 (SR 1995/250).
 - Contact Energy Limited: this item was omitted, as from 18 June 1999, by section [3(7)](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431912) State-owned Enterprises (Contact Energy Limited) Amendment Act 1998 (1998 No 99). *See* section [3(2)](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431912) of that Act as to the savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/1999/184-state-owned-enterprises-contact-energy-limited-commencement-order-no-2-1999.md#DLM287829) [State-Owned Enterprises (Contact Energy Limited) Commencement Order (No 2) 1999](../../../secondary-legislation/pco-drafted/1999/184-state-owned-enterprises-contact-energy-limited-commencement-order-no-2-1999.md#DLM287824) (SR 1999/184).
+- Schedule 1 Part 2 Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Police Complaints Authority): this item was inserted, as from 25 January 2005, by section [131(2)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115).
 - Crown Forestry Management Limited: this item was inserted, as from 31 May 1996, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 - Crown Forestry Management Limited: this item was omitted, as from 1 January 2003, by section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) Finance Act (No 2) 1988 (1988 No 128). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) [Finance Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) (SR 2002/386).
@@ -1436,7 +1443,7 @@ Section [13](#DLM431123)
 
 <a id="DLM431685"></a>
 
-### 3 Local organisations
+### Part 3 Local organisations
 
 - Airport Authorities.
 - Area Welfare Executive Committees established under section [7K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
@@ -1581,12 +1588,16 @@ Section [33(1)](#DLM431202)
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Ombudsmen Act 1975 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Ombudsmen Act 1975 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
+
+State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): [clause 4](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292)
 
 State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md)
