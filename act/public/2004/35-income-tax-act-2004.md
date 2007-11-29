@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 29 November 2007
 
 **Assent:** 7 May 2004
 
@@ -47403,7 +47403,7 @@ amount, corresponding income year, first business day, new provisional taxpayer,
 <details><summary>Amendment history</summary>
 
 - Section MB 13: added, on 1 October 2007, by [section 137(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369708) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section MB 13 example: substituted, on 1 October 2007, by section 121(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section MB 13 example: substituted, on 1 October 2007, by [section 121(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400999) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -47440,7 +47440,7 @@ amount, corresponding income year, first business day, GST, new provisional taxp
 <details><summary>Amendment history</summary>
 
 - Section MB 14: added, on 1 October 2007, by [section 137(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369708) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section MB 14 example: substituted, on 1 October 2007, by section 122(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section MB 14 example: substituted, on 1 October 2007, by [section 122(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401201) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -47877,7 +47877,7 @@ amount, balance date, Commissioner, GST ratio, income year, instalment date, not
 <details><summary>Amendment history</summary>
 
 - Section MB 24: added, on 1 October 2007, by [section 137(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369708) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section MB 24 example: substituted, on 1 October 2007, by section 126(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section MB 24 example: substituted, on 1 October 2007, by [section 126(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401206) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -48003,7 +48003,7 @@ amount, corresponding income year, GST, provisional tax, provisional taxpayer, t
 <details><summary>Amendment history</summary>
 
 - Section MB 27: added, on 1 October 2007, by [section 137(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369708) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section MB 27 example: substituted, on 1 October 2007, by section 127(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section MB 27 example: substituted, on 1 October 2007, by [section 127(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401208) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -65502,9 +65502,9 @@ s [OB 1](#DLM271382)
 
 s [OB 1](#DLM271382)
 
-Agriquality New Zealand Limited
-
 Airways Corporation of New Zealand Limited
+
+AsureQuality Limited
 
 Crown Forestry Management Limited
 
@@ -65548,7 +65548,9 @@ Works and Development Services Corporation (NZ) Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 18 Agriquality New Zealand Limited: repealed, on 29 November 2007, by [clause 4](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 - Schedule 18 Asure New Zealand Limited: repealed, on 1 October 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273).
+- Schedule 18 AsureQuality Limited: inserted, on 29 November 2007, by [clause 4](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 - The item “At Work Insurance Limited” was omitted, as from 11 May 2005, by section [62(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347256) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - The item “New Zealand Symphony Orchestra Limited” was omitted, as from 1 April 2005, by section [206(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370254) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - The item “Quotable Value Limited” was inserted, as from 25 January 2005, by section [5](116-state-owned-enterprises-amendment-act-2004.md#DLM333210) State-Owned Enterprises Amendment Act 2004 (2004 No 116).
@@ -75933,7 +75935,7 @@ This Act is the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007.
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Income Tax Act 2004 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Income Tax Act 2004 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -75941,10 +75943,12 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): [clause 4](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292)
+
 State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md)
 
-[Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407677) (2007 No 19)
+Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [Part 1](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407683)
 
-[Taxation (Savings Investment and Miscellaneous Provisions) Act 2006](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398969) (2006 No 81)
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [Part 1](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398975)
 
-[Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368803) (2006 No 3)
+Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [Part 1](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368809)
