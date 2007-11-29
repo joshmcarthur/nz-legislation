@@ -9,9 +9,15 @@ assent: "1989-11-13"
 
 # Crimes of Torture Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/106-crimes-of-torture-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/106/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/106-crimes-of-torture-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/106-crimes-of-torture-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/106/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2007
 
 **Assent:** 13 November 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -298,7 +304,7 @@ In this Part, unless the context otherwise requires,—
 **National Preventive Mechanism** means 1 or more of the following that may, for the time being, be designated under section [26](#DLM193209) as a National Preventive Mechanism
 
 - (a) an Ombudsman holding office under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983):
-- (b) the Police Complaints Authority:
+- (b) the Independent Police Conduct Authority:
 - (c) the Children's Commissioner:
 - (d) visiting officers appointed in accordance with relevant Defence Force Orders issued pursuant to sections [175](../1971/53-armed-forces-discipline-act-1971.md#DLM403836) and [206](../1971/53-armed-forces-discipline-act-1971.md#DLM404227) of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062):
 - (e) any other person, body or agency that is designated a National Preventive Mechanism
@@ -321,6 +327,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Part 2 (comprising sections 15 to 37) was inserted, as from 5 December 2006, by section [7](../2006/68-crimes-of-torture-amendment-act-2006.md#DLM393100) Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 16  **National Preventive Mechanism** paragraph (b): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
 </details>
 
@@ -1496,3 +1503,17 @@ When visiting a State Party, the members of the Subcommittee on Prevention shall
 (1.) The present Protocol, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations.
 
 (2.) The Secretary-General of the United Nations shall transmit certified copies of the present Protocol to all States.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Crimes of Torture Act 1989. It incorporates all the amendments to the Crimes of Torture Act 1989 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
