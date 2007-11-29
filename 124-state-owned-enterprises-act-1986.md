@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 29 November 2007
 
 **Assent:** 18 December 1986
 
@@ -941,9 +941,9 @@ The enactments specified in Schedule [6](#DLM98973) to this Act are hereby repea
 
 Section [2](#DLM97382)
 
-- AgriQuality Limited
 - Airways Corporation of New Zealand Limited
 - Animal Control Products Limited
+- AsureQuality Limited
 - Electricity Corporation of New Zealand Limited
 - Genesis Power Limited
 - Kordia Group Limited
@@ -963,12 +963,13 @@ Section [2](#DLM97382)
 
 <details><summary>Amendment history</summary>
 
-- “AgriQuality Limited”: this item was inserted, as from 6 May 2004, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87).
+- Schedule 1 AgriQuality Limited: revoked, on 29 November 2007, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981291) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 - “Agriquality New Zealand Limited”: this item was inserted, as from 1 November 1998, by clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/322-state-owned-enterprises-agriquality-new-zealand-limited-and-asure-new-zealand.md) State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
 - “Agriquality New Zealand Limited”: this item was omitted, as from 6 May 2004, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87).
 - “Air New Zealand Limited”: this item was omitted by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md) Finance Act 1987 (1987 No 200).
 - “Animal Control Products Limited”: this item was inserted, as from 25 January 2005, by section [4](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333209) State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 - Schedule 1 Asure New Zealand Limited: repealed, on 1 October 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273).
+- Schedule 1 AsureQuality Limited: inserted, on 29 November 2007, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981291) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 - “At Work Insurance Limited”: this item was inserted, as from 19 March 1999, by clause 2 State-Owned Enterprises (At Work Insurance Limited) Order 1999 (SR 1999/64).
 - “At Work Insurance Limited”: this item was omitted, as from 1 April 2000, by section 14(1) Accident Insurance (Transitional Provisions) Act 2000 (2000 No 5).
 - “Coal Corporation of New Zealand Limited”: this item was omitted, as from 24 October 1997, by clause [2](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239991) State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277). *See* section [7(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of that Act for the savings provisions.
@@ -1029,9 +1030,9 @@ Section [2](#DLM97382)
 
 Section [10](#DLM98030)
 
-- AgriQuality Limited
 - Airways Corporation of New Zealand Limited
 - Animal Control Products Limited
+- AsureQuality Limited
 - Electricity Corporation of New Zealand Limited
 - Genesis Power Limited
 - Kordia Group Limited
@@ -1050,11 +1051,12 @@ Section [10](#DLM98030)
 
 <details><summary>Amendment history</summary>
 
-- “AgriQuality Limited”: this item was inserted, as from 6 May 2004, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87).
+- Schedule 2 AgriQuality Limited: revoked, on 29 November 2007, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981291) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 - “Agriquality New Zealand Limited” and “Asure New Zealand Limited”: these items were inserted, as from 1 November 1998, by clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/322-state-owned-enterprises-agriquality-new-zealand-limited-and-asure-new-zealand.md) State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
 - “Agriquality New Zealand Limited”: this item was omitted, as from 6 May 2004, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87).
 - “Animal Control Products Limited”: this item was inserted, as from 25 January 2005, by section [4](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333209) State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 - Schedule 1 Asure New Zealand Limited: repealed, on 1 October 2007, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273).
+- Schedule 2 AsureQuality Limited: inserted, on 29 November 2007, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981291) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 - “At Work Insurance Limited”: this item was inserted, as from 19 March 1999, by clause 2 State-Owned Enterprises (At Work Insurance Limited) Order 1999 (SR 1999/64).
 - “At Work Insurance Limited”: this item was omitted, as from 1 April 2000, by section 14(1) Accident Insurance (Transitional Provisions) Act 2000 (2000 No 5).
 - “Coal Corporation of New Zealand Limited”: this item was omitted, as from 24 October 1997, by clause [2](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239991) State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277). *See* section [7(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of that Act for the savings provisions.
@@ -1732,12 +1734,14 @@ Section [33](#DLM98443)
 
 ### 1 General
 
-This is an eprint of the State-Owned Enterprises Act 1986. It incorporates all the amendments to the State-Owned Enterprises Act 1986 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the State-Owned Enterprises Act 1986. It incorporates all the amendments to the State-Owned Enterprises Act 1986 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007330): [clause 3](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981291)
 
 State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md)
