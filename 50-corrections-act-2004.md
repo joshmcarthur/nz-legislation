@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 29 November 2007
 
 **Assent:** 3 June 2004
 
@@ -163,6 +163,8 @@ This Act is the Corrections Act 2004.
 
 **hearing adjudicator** means a person designated as a hearing adjudicator under section [15](#DLM295413)
 
+**Independent Police Conduct Authority** includes any employee of the Authority.
+
 **inspector of corrections** or **inspector** means a person appointed as an inspector of corrections under section [28](#DLM295430)
 
 **investigating officer** means an officer (within the meaning of section [2(1)](../1990/28-defence-act-1990.md#DLM204978) of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972)) or other duly authorised person investigating a complaint under section [49](../1990/28-defence-act-1990.md#DLM206085) of that Act
@@ -212,7 +214,7 @@ This Act is the Corrections Act 2004.
 - (f) the Commissioner for Children; or
 - (g) the Health and Disability Commissioner; or
 - (h) the Human Rights Commission; or
-- (i) the Police Complaints Authority; or
+- (i) the Independent Police Conduct Authority; or
 - (j) the Privacy Commissioner
 
 **Ombudsman** includes any employee of the Office of the Ombudsmen
@@ -228,8 +230,6 @@ This Act is the Corrections Act 2004.
 - (e) a person who is subject to conditions under the Parole Act 2002 or under [section 80N](../2002/9-sentencing-act-2002.md#DLM136414) or [93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002
 - (c) a person who is on home detention:
 - (d) a person who is subject to conditions under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or under section [93](../2002/9-sentencing-act-2002.md#DLM136469) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)
-
-**Police Complaints Authority** includes any employee of the Authority
 
 **police jail** means a prison established or deemed to be established as a police jail under section [32(l)(b)](#DLM295436)
 
@@ -357,11 +357,14 @@ This Act is the Corrections Act 2004.
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 15 December 2005, by section [3](../2005/97-corrections-amendment-act-2005.md#DLM361178) Corrections Amendment Act 2005 (2005 No 97) by substituting “Act” for “section” where it first appears.
+- Section 3(1) **Independent Police Conduct Authority**: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 3(1) **official agency** paragraph (i): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **person under control or supervision** second paragraph (a): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) **person under control or supervision** second paragraph (b): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) **person under control or supervision** first paragraph (c): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) **person under control or supervision** first paragraph (d): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) **person under control or supervision** paragraph (e): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) **Police Complaints Authority**: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
 </details>
 
@@ -2567,7 +2570,7 @@ In this section and in sections [112 to 122](#DLM296083), unless the context oth
   - (iii) the Health and Disability Commissioner; or
   - (iv) the Privacy Commissioner; or
   - (v) a member of the Human Rights Commission continued by section [4](../1993/82-human-rights-act-1993.md#DLM304269) of the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211), or an employee of the Commission; or
-  - (vi) a member of the Police Complaints Authority; or
+  - (vi) a member of the Independent Police Conduct Authority; or
   - (vii) the Children's Commissioner; or
   - (viii) a Justice of the Peace; or
 - (d) a call between a prisoner and a person acting, in his or her official capacity, on behalf of the International Criminal Court; or
@@ -2577,6 +2580,12 @@ In this section and in sections [112 to 122](#DLM296083), unless the context oth
 - (f) a call between a prisoner and a person (other than a prisoner) for the time being exempted from monitoring under this Act by the chief executive.
 
 1994 No 51 s 21P
+
+<details><summary>Amendment history</summary>
+
+- Section 114(2)(c)(vi): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+</details>
 
 <a id="DLM296086"></a>
 
@@ -5712,12 +5721,14 @@ So much of the Schedule as relates to the Penal Institutions Act 1954.
 
 ### 1 General
 
-This is an eprint of the Corrections Act 2004. It incorporates all the amendments to the Corrections Act 2004 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Corrections Act 2004. It incorporates all the amendments to the Corrections Act 2004 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
