@@ -9,9 +9,15 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2007
 
 **Assent:** 23 December 1977
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Labour.
 
@@ -392,7 +398,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 - (c) The Chief Judge of the Employment Court and the other Judges of the Employment Court; and
 - (d) The Chief Judge and the Deputy Chief Judge of the Maori Land Court and the other Judges of the Maori Land Court; and
 - (e) the Associate Judges of the High Court; and
-- (f) the chief coroner and the other coroners (other than a person who (under section [8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)) is a coroner by virtue of holding office as a District Court Judge).
+- (f) the chief coroner and the other coroners (other than a person who (under [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)) is a coroner by virtue of holding office as a District Court Judge).
 
 (2) The Authority shall have the function of considering and making determinations with respect to—
 
@@ -427,8 +433,8 @@ There shall from time to time be appointed by the chief executive of the Departm
 - Section 12B was amended, as from 1 April 2003, by section [3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word “Authority” for the word “Commission” wherever it appears.
 - Subsection (1)(a) was substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
 - Subsection (1)(b) was amended, as from 2 September 1996, pursuant to section [6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) Resource Management Amendment Act 1996 (1996 No 160) by substituting the words “Environment Judge” for the words “Planning Judge”
-- Subsection (1)(e) was substituted, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
-- Subsection (1)(f) was inserted, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
+- Section 12B(1)(e): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 12B(1)(f): inserted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Subsection (2)(b) was substituted, as from 1 October 1995, by section [32(2)](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366272) Government Superannuation Fund Amendment Act 1995.
 
 </details>
@@ -476,7 +482,7 @@ SR 1974/143, reg 23(5)
 
 <a id="DLM16141"></a>
 
-#### 14 Implementation of determinations of Commission
+#### 14 Implementation of determinations
 
 (1) Every determination of the Authority has effect according to its tenor and, despite anything in any other enactment, an Order in Council is not required in order to fix the rates or scales of any salary or allowances that are determined by the Authority in a determination.
 
@@ -484,8 +490,7 @@ SR 1974/143, reg 23(5)
 
 <details><summary>Amendment history</summary>
 
-- Section 14 was substituted, as from 1 July 1992, by section 3 Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130).
-- Section 14 was substituted, as from 1 April 2003, by section [3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 14: substituted, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -1039,7 +1044,7 @@ Section [12(1)(a)(v)](#DLM15697)
 - The Parliamentary Commissioner for the Environment.
 - The Chief Parliamentary Counsel.
 - The Commissioner of Police and the Deputy Commissioner of Police.
-- The Police Complaints Authority and the Deputy Police Complaints Authority.
+- The members of the Independent Police Conduct Authority.
 - The Privacy Commissioner and the Deputy Privacy Commissioner.
 - The Retirement Commissioner.
 - The members of the Sports Tribunal of New Zealand.
@@ -1058,6 +1063,13 @@ Section [12(1)(a)(v)](#DLM15697)
 - The Chief of Army.
 - The Chief of Air Force.
 - The adjudicator of the Motor Vehicle Disputes Tribunal appointed under section [83](../2003/12-motor-vehicle-sales-act-2003.md#DLM188858) of the [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 The Police Complaints Authority and the Deputy Police Complaints Authority: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Schedule 4 The members of the Independent Police Conduct Authority: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+</details>
 
 <a id="DLM16606"></a>
 
@@ -1088,3 +1100,17 @@ Section [33(1)](#DLM16424)
 | --- | --- |
 | 1951, No 79-The [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) (1957 Reprint, Vol 4, p 853) | This amendment has been incorporated in the reprinted [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) (1980, RS Vol 6, p 404) |
 |  |  |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Remuneration Authority Act 1977. It incorporates all the amendments to the Remuneration Authority Act 1977 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
