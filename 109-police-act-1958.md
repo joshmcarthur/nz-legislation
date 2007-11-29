@@ -9,9 +9,15 @@ assent: "1958-10-03"
 
 # Police Act 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/109-police-act-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1958/109-police-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/109/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/109-police-act-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1958/109-police-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/109/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2007
 
 **Assent:** 3 October 1958
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Police Department
 
@@ -353,7 +359,7 @@ the Commissioner may at any time remove any member of the Police from that membe
 - (a) sections [5](#DLM321706), [10](#DLM321728), [11](#DLM321730), [13](#DLM321740), [15](#DLM321755), [30](#DLM322040), [39 to 44](#DLM322095), [51](#DLM322239), [52](#DLM322242), [54(1)](#DLM322245), [55](#DLM322246), [55A](#DLM322248), [57 to 59](#DLM322258), [61A](#DLM322292), [64](#DLM322502), [76 to 79](#DLM322723), and [96](#DLM323012) of this Act:
 - (b) section [52(1)(b)](../1993/87-electoral-act-1993.md#DLM308524) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518):
 - (c) section [8(g)](../1981/23-juries-act-1981.md#DLM44673) of the [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098):
-- (d) the [Police Complaints Authority Act 1988](../1988/2-police-complaints-authority-act-1988.md#DLM126221):
+- (d) the Independent Police Conduct  Authority Act 1988:
 - (e) section [24](../1981/113-summary-offences-act-1981.md#DLM53580) of the [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347).
 
 <details><summary>Amendment history</summary>
@@ -365,6 +371,7 @@ the Commissioner may at any time remove any member of the Police from that membe
 - Subsection (4)(aa) was inserted, as from 15 December 1994, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/157-police-amendment-act-1994.md) Police Amendment Act 1994 (1994 No 157).
 - Subsection (4) was substituted, as from 22 October 2003, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/93-police-amendment-act-2003.md) Police Amendment Act 2003 (2003 No 93).
 - Subsection (5) was inserted, as from 22 October 2003, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/93-police-amendment-act-2003.md) Police Amendment Act 2003 (2003 No 93).
+- Section 6(5)d): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
 </details>
 
@@ -3014,3 +3021,17 @@ Section [87(1)](#DLM322782)
 - Schedules 4 and 5 were repealed, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Police Act 1958. It incorporates all the amendments to the Police Act 1958 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
