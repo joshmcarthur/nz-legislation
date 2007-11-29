@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 29 November 2007
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -1648,7 +1648,9 @@ SR 2000/81 r 66
 
 <a id="DLM316228"></a>
 
-#### 80 Chief executive to notify medical officers in certain cases The chief executive must ensure that a medical officer is notified promptly if—
+#### 80 Chief executive to notify medical officers in certain cases
+
+The chief executive must ensure that a medical officer is notified promptly if—
 
 - (a) a prisoner's physical or mental health appears to require the attention of a medical officer; or
 - (b) a prisoner has been placed under a mechanical restraint (unless the prisoner is being escorted outside the prison or a medical officer has recommended the use of the restraint); or
@@ -3023,7 +3025,13 @@ SR 2000/81 r 184
 
 #### 168 Internal complaints system for police jails
 
-The internal complaints system for every police jail must comply with the provisions of the [Police Complaints Authority Act 1988](../../../act/public/1988/2-police-complaints-authority-act-1988.md#DLM126221).
+The internal complaints system for every police jail must comply with the provisions of the Independent Police Conduct Authority Act 1988.
+
+<details><summary>Amendment history</summary>
+
+- Section 168: amended, on 29 November 2007, by [section 27(2)](../../../act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967975) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+</details>
 
 <a id="DLM317048"></a>
 
@@ -4678,12 +4686,14 @@ Date of notification in *Gazette*: 10 March 2005.
 
 ### 1 General
 
-This is an eprint of the Corrections Regulations 2005. It incorporates all the amendments to the Corrections Regulations 2005 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Corrections Regulations 2005. It incorporates all the amendments to the Corrections Regulations 2005 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 27(2)](../../../act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967975)
 
 Corrections Amendment Regulations (No 3) 2007 (SR 2007/259)
