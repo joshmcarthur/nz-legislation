@@ -9,9 +9,15 @@ assent: "2000-04-03"
 
 # Protected Disclosures Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/7/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/7/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2007
 
 **Assent:** 3 April 2000
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Protected Disclosures Act 2000 is administered in the State Services Commission
 
@@ -44,7 +50,7 @@ In this Act, unless the context otherwise requires,—
   - (iv) the Inspector-General of Intelligence and Security:
   - (v) an Ombudsman:
   - (vi) the Parliamentary Commissioner for the Environment:
-  - (vii) the Police Complaints Authority:
+  - (vii) the Independent Police Conduct Authority:
   - (viii) the Solicitor-General:
   - (ix) the State Services Commissioner:
   - (x) the Health and Disability Commissioner; and
@@ -131,6 +137,12 @@ whether the wrongdoing occurs before or after the commencement of this Act
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (b) a day in the period beginning on 25 December in any year and ending on 15 January (both dates inclusive) in the following year.
+
+<details><summary>Amendment history</summary>
+
+- Section 3 **appropriate authority** paragraph (a)(vii): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+</details>
 
 <a id="DLM53900"></a>
 
@@ -413,16 +425,16 @@ Section [66(1)](../1993/82-human-rights-act-1993.md#DLM304658) of the [Human Rig
 
 .
 
-**Legislative history**
+**Notes**
 
-1 August 1996 Introduction and first reading (Bill 208-1)
+### 1 General
 
-27 August 1996 Second reading and referral to Government Administration Committee
+This is an eprint of the Protected Disclosures Act 2000. It incorporates all the amendments to the Protected Disclosures Act 2000 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-30 September 1997 Reported from Government Administration Committee (Bill 208-2)
+### 2 About this eprint
 
-16 October 1997 Consideration of report
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-28 March 2000 Committee of the whole House (Bill 208-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-29 March 2000 Third reading
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
