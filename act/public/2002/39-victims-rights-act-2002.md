@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 29 November 2007
 
 **Assent:** 17 October 2002
 
@@ -874,8 +874,14 @@ A victim to whom this section applies may make submissions to the Minister of Im
 
 - (a) the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right:
 - (b) an Ombudsman, in accordance with the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), if the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right, may be the subject of a complaint under that Act:
-- (c) the Police Complaints Authority, in accordance with the [Police Complaints Authority Act 1988](../1988/2-police-complaints-authority-act-1988.md#DLM126221), if the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right, is a member of the police:
+- (c) the Independent Police Conduct Authority, in accordance with the Independent Police Conduct Authority Act 1988, if the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right, is a member of the police:
 - (d) the Privacy Commissioner, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), if the matter involves, or may involve, an action that is, or appears to be, an interference with the privacy of the victim or person.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2)(c): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+</details>
 
 <a id="DLM158553"></a>
 
@@ -1158,12 +1164,14 @@ Repeal paragraph (a) of the definition of **victim** in section [4(1)](9-sentenc
 
 ### 1 General
 
-This is an eprint of the Victims' Rights Act 2002. It incorporates all the amendments to the Victims' Rights Act 2002 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Victims' Rights Act 2002. It incorporates all the amendments to the Victims' Rights Act 2002 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
