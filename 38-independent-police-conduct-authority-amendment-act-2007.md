@@ -9,9 +9,15 @@ assent: "2007-09-11"
 
 # Independent Police Conduct Authority Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/38/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/38/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2007
 
 **Assent:** 11 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Justice.
 
@@ -32,6 +38,12 @@ This Act is the Independent Police Conduct Authority Amendment Act 2007.
 #### 2 Commencement
 
 This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Independent Police Conduct Authority Amendment Act 2007 brought into force, on 29 November 2007, by the [Independent Police Conduct Authority Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/324-independent-police-conduct-authority-amendment-act-2007-commencement-order-2007.md#DLM974322) (SR 2007/324).
+
+</details>
 
 <a id="DLM967925"></a>
 
@@ -475,16 +487,16 @@ Schedule 4: omit the item relating to the Police Complaints Authority and the De
 
 Section 49(2)(c): omit “Police Complaints” in each place where it appears and substitute in each case “Independent Police Conduct”.
 
-**Legislative history**
+**Notes**
 
-4 December 2002 Introduction (Bill 18-1)
+### 1 General
 
-20 February 2003 First reading and referral to Law and Order Committee
+This is an eprint of the Independent Police Conduct Authority Amendment Act 2007. It incorporates all the amendments to the Independent Police Conduct Authority Amendment Act 2007 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 5 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-17 November 2003 Reported from Law and Order Committee (Bill 18-2)
+### 2 About this eprint
 
-5 May 2005 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-4 September 2007 Committee of the whole House (Bill 18-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-2007-09-06 Third reading
+[Independent Police Conduct Authority Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/324-independent-police-conduct-authority-amendment-act-2007-commencement-order-2007.md#DLM974322) (SR 2007/324)
