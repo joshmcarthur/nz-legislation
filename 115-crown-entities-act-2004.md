@@ -9,9 +9,15 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2007
 
 **Assent:** 21 December 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1811,11 +1817,18 @@ The address for service in respect of a statutory entity is the address of the h
 
 <a id="DLM330399"></a>
 
-#### 131 Application of [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) and [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)
+#### 131 Application of Ombudsmen Act 1975 and Official Information Act 1982
 
-(1) The [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) is amended by inserting, in Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1, in their appropriate alphabetical order, the name of every Crown entity that is named in Schedule [1](#DLM331113) or Schedule [2](#DLM331125) of this Act (other than the Police Complaints Authority).
+(1) The Ombudsmen Act 1975 is amended by inserting, in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1, in their appropriate alphabetical order, the name of every Crown entity that is named in [Schedule 1](#DLM331113) or [Schedule 2](#DLM331125) of this Act (other than the Independent Police Conduct Authority).
 
-(2) The [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) is further amended by inserting in Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1, in its appropriate alphabetical order, the item “Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Police Complaints Authority)”.
+(2) The Ombudsmen Act 1975 is further amended by inserting in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1, in its appropriate alphabetical order, the item “Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority)”.
+
+<details><summary>Amendment history</summary>
+
+- Section 131(1): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 131(2): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+</details>
 
 <a id="DLM330500"></a>
 
@@ -2812,7 +2825,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 <a id="DLM331114"></a>
 
-### 1 Crown agents
+### Part 1 Crown agents
 
 | **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules**<br>S [161](#DLM330566) | S [162](#DLM330567) | S [163](#DLM330568) | S [164](#DLM330569) | **Exemption from section [165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
@@ -2854,7 +2867,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 <a id="DLM331118"></a>
 
-### 2 Autonomous Crown entities
+### Part 2 Autonomous Crown entities
 
 | **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules**<br>S [161](#DLM330566) | S [162](#DLM330567) | S [163](#DLM330568) | S [164](#DLM330569) | **Exemption from section [165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
@@ -2889,7 +2902,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 <a id="DLM331121"></a>
 
-### 3 Independent Crown entities
+### Part 3 Independent Crown entities
 
 | **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules**<br>S [161](#DLM330566) | S [162](#DLM330567) | S [163](#DLM330568) | S [164](#DLM330569) | **Exemption from section [165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
@@ -2901,10 +2914,9 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Electoral Commission |  |  |  |  |  |
 | Health and Disability Commissioner |  |  |  |  |  |
 | Human Rights Commission |  |  |  |  |  |
+| Independent Police Conduct Authority |  |  |  |  |  |
 | Law Commission |  |  |  |  |  |
-|  |  |  |  |  |  |
 | Office of Film and Literature Classification |  |  |  |  |  |
-| Police Complaints Authority |  |  |  |  |  |
 | Privacy Commissioner |  |  |  |  |  |
 | Securities Commission |  |  |  |  |  |
 | Takeovers Panel |  |  |  |  |  |
@@ -2913,7 +2925,9 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 <details><summary>Amendment history</summary>
 
 - “Drug Free Sport New Zealand”: this item was inserted, as from 1 July 2007, by section [61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) Sports Anti-Doping Act 2006 (2006 No 58).
+- Schedule 1 Part 3 Independent Police Conduct Authority: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - “New Zealand Sports Drug Agency”: this item was omitted, as from 1 July 2007, by section [61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) Sports Anti-Doping Act 2006 (2006 No 58).
+- Schedule 1 Part 3 Police Complaints Authority: revoked, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
 </details>
 
@@ -9601,6 +9615,16 @@ Repeal clauses [26 to 34](../1990/99-transport-accident-investigation-commission
 > - (27) The Chief Commissioner may delegate the Chief Commissioner's power to issue a warrant under section 12(4) in the same manner as the Board may delegate a power under section 73 of the Crown Entities Act 2004.
 > - (28) Sections 74 to 76 of the Crown Entities Act 2004 apply to a delegation under clause 27, with all necessary modifications.
 
-**Legislative history**
+**Notes**
 
-14 December 2004 Divided from Public Finance (State Sector Management) Bill (Bill 99-2), third reading
+### 1 General
+
+This is an eprint of the Crown Entities Act 2004. It incorporates all the amendments to the Crown Entities Act 2004 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
