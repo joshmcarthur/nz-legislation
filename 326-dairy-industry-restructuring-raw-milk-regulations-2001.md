@@ -2,6 +2,7 @@
 title: "Dairy Industry Restructuring (Raw Milk) Regulations 2001"
 work: "secondary-legislation/pco-drafted/2001/326"
 number: "SR 2001/326"
+made: "2001-10-29"
 gazetted: "2001-11-01"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2001-11-01"
 
 # Dairy Industry Restructuring (Raw Milk) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/326/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/326/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Agriculture and Forestry.
 
@@ -55,7 +62,7 @@ These regulations come into force on the day after the date on which they are no
 
 - (a) New Zealand Biological Producers and Consumers Council Inc; or
 - (b) The Biodynamic Farming and Gardening Association in New Zealand Inc; or
-- (c) AgriQuality Limited
+- (c) AsureQuality Limited
 
 <details><summary>Amendment history</summary>
 
@@ -91,6 +98,12 @@ These regulations come into force on the day after the date on which they are no
 - (e) peak notes:
 - (f) season:
 - (g) shareholding farmer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **organic milk** paragraph (c): amended, on 29 November 2007, by [clause 4](../2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
+
+</details>
 
 <a id="DLM90547"></a>
 
@@ -219,11 +232,22 @@ New co-op may require an independent processor to estimate the quantity of raw m
 
 (2) The total volume of raw milk that new co-op must supply to independent processors under regulation [4](#DLM90548) is limited to 400 million litres per season.
 
+(2A) However, the limitation in subclause (2) on the total volume of raw milk that new co-op must supply to independent processors under [regulation 4](#DLM90548) is increased by—
+
+- (a) 100 million litres for the balance of the 2007-2008 season:
+- (b) 200 million litres for the 2008-2009 season.
+
 (3) The total volume of that raw milk that new co-op must supply to 1 independent processor (except New Zealand Dairy Foods Limited and interconnected bodies corporate of that company), and interconnected bodies of the independent processor, is limited to 50 million litres per season.
 
 (4) The total volume of that raw milk that new co-op must supply to New Zealand Dairy Foods Limited, and interconnected bodies corporate of that company (other than new co-op), is limited to 250 million litres per season.
 
 (5) The total volume of that raw milk that is organic milk that new co-op must supply to 1 independent processor in a season is limited to the volume of organic milk supplied to that independent processor by The New Zealand Co-operative Dairy Company Limited and Kiwi Co-operative Dairies Limited in the 2000/01 season.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2A): inserted, on 1 September 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/242-dairy-industry-restructuring-raw-milk-amendment-regulations-2007.md) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2007 (SR 2007/242).
+
+</details>
 
 <a id="DLM90558"></a>
 
@@ -354,3 +378,19 @@ The regulations permit an independent processor to require Fonterra to supply ce
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 November 2001.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Dairy Industry Restructuring (Raw Milk) Regulations 2001. It incorporates all the amendments to the Dairy Industry Restructuring (Raw Milk) Regulations 2001 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): [clause 4](../2007/330-state-owned-enterprises-asurequality-limited-order-2007.md#DLM981292)
+
+[Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/242-dairy-industry-restructuring-raw-milk-amendment-regulations-2007.md) (SR 2007/242)
