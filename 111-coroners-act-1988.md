@@ -9,9 +9,15 @@ assent: "1988-07-28"
 
 # Coroners Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/111-coroners-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/111-coroners-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/111/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/111-coroners-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/111-coroners-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/111/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2007
 
 **Assent:** 28 July 1988
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -843,7 +849,7 @@ without the authority of a coroner no person shall make public any particular re
   - (i) The name, address, and occupation of the person concerned; and
   - (ii) The fact that the coroner has found the death to be self-inflicted; but
 - (b) Nothing in paragraph [(a)](#DLM135009) of this subsection—
-  - (i) Prevents the Police Complaints Authority from publishing under section [34(1)(b)](2-police-complaints-authority-act-1988.md#DLM126513) of the [Police Complaints Authority Act 1988](2-police-complaints-authority-act-1988.md#DLM126221) a report that includes any particular of the death; or
+  - (i) Prevents the Independent Police Conduct Authority from publishing under section [34(1)(b)](2-police-complaints-authority-act-1988.md#DLM126513) of the [Independent Police Conduct Authority Act 1988](2-police-complaints-authority-act-1988.md#DLM126221) a report that includes any particular of the death; or
   - (ii) Prevents the Commissioner of Police from publishing under section [34(2)](2-police-complaints-authority-act-1988.md#DLM126513) of that Act an opinion or recommendation under section [27](2-police-complaints-authority-act-1988.md#DLM126502) or [28](2-police-complaints-authority-act-1988.md#DLM126503) of that Act, or any part of any such opinion or recommendation, that includes any particular of the death; or
   - (iii) Prevents any person from making public a particular of the death contained in any such report, opinion, recommendation, or part of an opinion or recommendation, published under that Act,—
 
@@ -851,9 +857,9 @@ without the authority of a coroner no person shall make public any particular re
 
 <details><summary>Amendment history</summary>
 
-- This Act was repealed, as from 1 July 2007, by section [143](../2006/38-coroners-act-2006.md#DLM378300) Coroners Act 2006 (2006 No 38). *See* section [144](../2006/38-coroners-act-2006.md#DLM378301) of that Act for the transitional provisions.
-- Subsection (3) was amended, as from 1 February 1993, by section [56(1)](../1992/105-defamation-act-1992.md#DLM281277) Defamation Act 1992 (1992 No 105) by substituting “within the meaning of the Defamation Act 1992, or by means other than by broadcasting within the meaning of the Broadcasting Act 1989” for “or broadcasting station within the meaning of the Defamation Act 1954”.
 - Section 29 was substituted, as from 2 September 1996, by section 4(1) Coroners Amendment Act 1996 (1996 No 117).
+- Section 29(3)(b)(i): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Subsection (3) was amended, as from 1 February 1993, by section [56(1)](../1992/105-defamation-act-1992.md#DLM281277) Defamation Act 1992 (1992 No 105) by substituting “within the meaning of the Defamation Act 1992, or by means other than by broadcasting within the meaning of the Broadcasting Act 1989” for “or broadcasting station within the meaning of the Defamation Act 1954”.
 
 </details>
 
@@ -1333,3 +1339,17 @@ Section [47](#DLM135062)
 - 1970, No 57—The Coroners Amendment Act 1970. (RS Vol 1, p 630.)
 - 1976, No 76—The Births and Deaths Registration Amendment Act 1976: Section 2(3). (RS Vol 1, p 374.)
 - 1976, No 85—The Coroners Amendment Act 1976. (RS Vol 1, p 630.)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Coroners Act 1988. It incorporates all the amendments to the Coroners Act 1988 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
