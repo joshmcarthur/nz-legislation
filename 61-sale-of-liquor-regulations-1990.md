@@ -2,6 +2,7 @@
 title: "Sale of Liquor Regulations 1990"
 work: "secondary-legislation/pco-drafted/1990/61"
 number: "SR 1990/61"
+made: "1990-03-12"
 gazetted: "1990-03-15"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1990-03-15"
 
 # Sale of Liquor Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/61/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/61/en/2007-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 November 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Justice.
 
@@ -835,10 +842,12 @@ The maximum remuneration payable immediately before the commencement of this Act
 
 #### 33 Remuneration of other members
 
-A licensing trust may pay to each of its members, other than the president, in respect of each meeting of the trust or of any committee of the trust attended by that member, remuneration at a rate fixed by the trust not exceeding $240, but no more than $12,500 in total in any financial year.
+A licensing trust may pay to each of its members, other than the president, in respect of each meeting of the trust or of any committee of the trust attended by that member, remuneration at a rate fixed by the trust not exceeding $280, but no more than $14,560 in total in any financial year.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 33: amended, on 30 November 2007, by [regulation 4(1)(a)](#DLM981311) of the Sale of Liquor Amendment Regulations (No 2) 2007 (SR 2007/331).
+- Regulation 33: amended, on 30 November 2007, by [regulation 4(1)(b)](#DLM981311) of the Sale of Liquor Amendment Regulations (No 2) 2007 (SR 2007/331).
 - Regulation 33 was amended by regulation 2(1) Sale of Liquor Regulations 1990, Amendment No 1 (SR 1991/292) by substituting the expression “$100” for the expression “$50” and the expression “$5,200” for the expression “$2,500”.
 - Regulation 33 was amended, as from 1 January 2003, by regulation [3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/395-sale-of-liquor-amendment-regulations-2002.md) Sale of Liquor Amendment Regulations 2002 (SR 2002/395) by substituting the expression “$240” for the expression “$100”. *See* regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/395-sale-of-liquor-amendment-regulations-2002.md) of those Regulations as to when this amendment will not apply.
 - Regulation 33 was amended, as from 1 January 2003, by regulation [3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/395-sale-of-liquor-amendment-regulations-2002.md) Sale of Liquor Amendment Regulations 2002 (SR 2002/395) by substituting the expression “$12,500” for the expression “$5.200” *See* regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/395-sale-of-liquor-amendment-regulations-2002.md) of those Regulations as to when this amendment will not apply.
@@ -1449,3 +1458,55 @@ These regulations, which come into force on 1 April 1990, prescribe forms, fees,
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 15 March 1990.
+
+**Sale of Liquor Amendment Regulations (No 2) 2007**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 29th day of October 2007
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+<a id="DLM981308"></a>
+
+#### 1 Title
+
+These regulations are the Sale of Liquor Amendment Regulations (No 2) 2007.
+
+<a id="DLM981309"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 30 November 2007.
+
+<a id="DLM981311"></a>
+
+#### 4 Remuneration of other members
+
+(1) *Amendments incorporated in the principal Regulations*
+
+(2) Regulation 33 as amended by subclause (1) does not apply in respect of a meeting of a licensing trust or committee of a licensing trust held before 30 November 2007.
+
+Diane Morcom,
+
+Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 1 November 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Sale of Liquor Regulations 1990. It incorporates all the amendments to the Sale of Liquor Regulations 1990 as at 30 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Sale of Liquor Amendment Regulations (No 2) 2007 (SR 2007/331)
