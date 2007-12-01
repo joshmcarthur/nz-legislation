@@ -2,6 +2,7 @@
 title: "Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2006"
 work: "secondary-legislation/pco-drafted/2006/203"
 number: "SR 2006/203"
+made: "2006-07-27"
 gazetted: "2006-08-03"
 ---
 
@@ -9,7 +10,19 @@ gazetted: "2006-08-03"
 
 # Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/203-parliamentary-travel-accommodation-attendance-and-communications-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/203-parliamentary-travel-accommodation-attendance-and-communications-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/203-parliamentary-travel-accommodation-attendance-and-communications-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/203/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/203-parliamentary-travel-accommodation-attendance-and-communications-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/203-parliamentary-travel-accommodation-attendance-and-communications-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/203-parliamentary-travel-accommodation-attendance-and-communications-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/203/en/2007-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2006: revoked, on 1 December 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/318-parliamentary-travel-accommodation-attendance-and-communications-services.md) of the  Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2007 (SR 2007/318).
+
+</details>
 
 Pursuant to section [20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md), the Speaker of the House of Representatives, after taking into account advice and recommendations made by the Parliamentary Service Commission and after consultation with the Commissioner of Inland Revenue and the Minister responsible for Ministerial Services, makes the following determination.
 
@@ -69,3 +82,17 @@ This determination is in substantially the same terms as the 2003 determination,
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 3 August 2006. This determination is administered by the Parliamentary Service.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2006. It incorporates all the amendments to the Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2006 as at 1 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2007 (SR 2007/318): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/318-parliamentary-travel-accommodation-attendance-and-communications-services.md)
