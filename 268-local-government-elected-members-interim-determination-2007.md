@@ -10,7 +10,19 @@ gazetted: "2007-09-13"
 
 # Local Government Elected Members (Interim) Determination 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/268-local-government-elected-members-interim-determination-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/268-local-government-elected-members-interim-determination-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/268-local-government-elected-members-interim-determination-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/268/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/268-local-government-elected-members-interim-determination-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/268-local-government-elected-members-interim-determination-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/268-local-government-elected-members-interim-determination-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/268/en/2007-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Local Government Elected Members (Interim) Determination 2007: expired, on 1 December 2007, by [clause 3](#DLM972747).
+
+</details>
 
 Pursuant to clause 6 of Schedule 7 of the Local Government Act 2002 and to the Remuneration Authority Act 1977, the Remuneration Authority makes the following determination (to which is appended an Explanatory Memorandum).
 
@@ -1378,3 +1390,15 @@ In this determination, a deduction for private use of vehicles has been factored
 Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 13 September 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Local Government Elected Members (Interim) Determination 2007. It incorporates all the amendments to the Local Government Elected Members (Interim) Determination 2007 as at 1 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 5 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
