@@ -9,9 +9,15 @@ assent: "1981-10-23"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 23 October 1981
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Health.
 
@@ -2294,7 +2300,7 @@ It is a condition of every licence to operate a pharmacy that the holder of the 
 
 (3) Subsection [(2)(e)](#DLM56019) ceases to apply to a company if there is or are a change or changes in the ownership of shares representing 25% of the share capital of the company after the commencement of this section.
 
-(4) For the purposes of subsection [(2)](#DLM56019), **pharmacist** includes an administrator of the estate of a deceased pharmacist, and an assignee within the meaning of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the estate of a pharmacist, until—
+(4) For the purposes of subsection (2), **pharmacist** includes an administrator of the estate of a deceased pharmacist, and an assignee within the meaning of the Insolvency Act 2006 of the estate of a pharmacist, until—
 
 - (a) the expiry of the period of 1 year after the date of the death of the deceased pharmacist, or the date on which the pharmacist was adjudicated bankrupt, has expired; or
 - (b) subject to any conditions that the licensing authority proposes, the expiry of any extended period or periods permitted by the licensing authority.
@@ -2304,6 +2310,7 @@ It is a condition of every licence to operate a pharmacy that the holder of the 
 <details><summary>Amendment history</summary>
 
 - Sections 55A to 55G were inserted, as from 18 September 2004, by section [17](../2003/50-medicines-amendment-act-2003.md#DLM207472) Medicines Amendment Act 2003 (2003 No 50).
+- Section 55D(4): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -2328,7 +2335,7 @@ It is a condition of every licence to operate a pharmacy that the holder of the 
 **pharmacist** includes the following persons
 
 - (a) an administrator of the estate of a deceased pharmacist:
-- (b) an assignee, within the meaning of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), carrying on a pharmacy in his or her capacity as assignee of the estate of a pharmacist:
+- (b) an assignee, within the meaning of the Insolvency Act 2006, carrying on a pharmacy in his or her capacity as assignee of the estate of a pharmacist:
 - (c) a liquidator carrying on a pharmacy under the authority of section [260](../1993/105-companies-act-1993.md#DLM321919) and Schedule [6](../1993/105-companies-act-1993.md#DLM323543) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (d) a receiver or manager of the property of a company carrying on, subject to the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640), a pharmacy comprised in that property.
 
@@ -2344,6 +2351,7 @@ It is a condition of every licence to operate a pharmacy that the holder of the 
 <details><summary>Amendment history</summary>
 
 - Sections 55A to 55G were inserted, as from 18 September 2004, by section [17](../2003/50-medicines-amendment-act-2003.md#DLM207472) Medicines Amendment Act 2003 (2003 No 50).
+- Section 55E(3) **pharmacist** paragraph (b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -3953,3 +3961,17 @@ Section [115](#DLM57000)
 - 1969, No 44—The Restricted Drugs Amendment Act 1969.
 - 1977, No 114—The Food and Drug Amendment Act 1977.
 - 1979, No 28—The Restricted Drugs Amendment Act 1979.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Medicines Act 1981. It incorporates all the amendments to the Medicines Act 1981 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
