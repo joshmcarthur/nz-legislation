@@ -9,9 +9,15 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 18 September 2003
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1156,7 +1162,13 @@ The purpose of sections [54 to 63](#DLM203852) is to encourage effective quality
 
 - (a) the person is a natural person who, in the opinion of the Minister, is sufficiently independent of the health practitioners whose services are to be assessed or evaluated through the quality assurance activity; and
 - (b) the person has not been convicted by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 3 months or longer; and
-- (c) the person has not been adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+- (c) the person has not been adjudged bankrupt under the Insolvency Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 55(3)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM203854"></a>
 
@@ -1683,7 +1695,7 @@ The functions of the Tribunal are—
 (4) The name of a person must be removed from the panel if—
 
 - (a) the person is convicted by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 3 months or longer; or
-- (b) the person dies or is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt; or
+- (b) the person dies or is, under the Insolvency Act 2006, adjudged bankrupt; or
 - (c) the Minister directs that the name of the person be removed from the panel on the grounds of inability to perform the functions of the office, or for neglect of duty, or misconduct, proved to the satisfaction of the Minister; or
 - (d) the person becomes a member of an authority; or
 - (e) a period of 5 years has elapsed since the date on which the Minister last approved the entry of the person's name; or
@@ -1692,6 +1704,12 @@ The functions of the Tribunal are—
 (5) If subsection [(4)(d)](#DLM203895) or [(e)](#DLM203895) applies, the name of the person must not be removed from the panel until any hearings in respect of which that person was appointed to the Tribunal have concluded.
 
 1995 No 95 s 99
+
+<details><summary>Amendment history</summary>
+
+- Section 87(4)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM203896"></a>
 
@@ -2383,7 +2401,7 @@ The functions of each authority appointed in respect of a health profession are 
 (2) A member of an authority must be considered to have vacated his or her office if—
 
 - (a) he or she dies; or
-- (b) he or she is adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+- (b) he or she is adjudged bankrupt under the Insolvency Act 2006.
 
 (3) Any member of an authority may be removed from office by the Minister, by notice given to the member, on the grounds of inability to perform the duties of the office, neglect of duty, or misconduct, proved to the satisfaction of the Minister.
 
@@ -2392,6 +2410,12 @@ The functions of each authority appointed in respect of a health profession are 
 (5) The powers of an authority are not affected by any vacancy in its membership.
 
 1981 No 5 s 3B
+
+<details><summary>Amendment history</summary>
+
+- Section 122(2)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 ### Powers of Minister
 
@@ -3767,13 +3791,19 @@ any deputy chairperson of the Tribunal has and may exercise or perform all the f
 (2) A person who holds office as the chairperson or as a deputy chairperson of the Tribunal is to be taken to have vacated his or her office if—
 
 - (a) he or she dies; or
-- (b) he or she is adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); or
+- (b) he or she is adjudged bankrupt under the Insolvency Act 2006; or
 - (c) he or she becomes a member of an authority; or
 - (d) he or she has been convicted by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 3 months or longer.
 
 (3) Any person who holds office as the chairperson or as a deputy chairperson of the Tribunal may at any time be removed from office by the Minister, by notice given to the person, on the grounds of inability to perform the functions of the office, or for neglect of duty, or misconduct, proved to the satisfaction of the Minister.
 
 1995 No 95 cl 3 of Schedule 1
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(2)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM205215"></a>
 
@@ -6390,16 +6420,16 @@ s [175(4)](#DLM205009)
 
 ###### Psychologists Amendment Act Commencement Order 1996) (SR 1996/121
 
-**Legislative history**
+**Notes**
 
-11 June 2002 Introduction (Bill 230-1)
+### 1 General
 
-15 October 2002 First reading and referral to Health Committee
+This is an eprint of the Health Practitioners Competence Assurance Act 2003. It incorporates all the amendments to the Health Practitioners Competence Assurance Act 2003 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-16 May 2003 Reported from Health Committee (Bill 230-2)
+### 2 About this eprint
 
-31 July 2003 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-26, 27, 28 August 2003 Committee of the whole House (Bill 230-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-11 September 2003 Third reading
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
