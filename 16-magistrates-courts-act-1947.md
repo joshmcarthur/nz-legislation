@@ -9,9 +9,15 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2007-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 24 October 1947
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -3102,12 +3108,13 @@ No goods seized in execution under a distress warrant shall be sold for the purp
 
 (2) Nothing in this section shall affect the right of any claimant, who may prove that at the time of sale he had a title to any goods so seized, to any remedy to which he may be entitled against any person other than the bailiff.
 
-(3) The provisions of this section shall have effect subject to the provisions of section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) and sections [251](../1993/105-companies-act-1993.md#DLM321901) and [252](../1993/105-companies-act-1993.md#DLM321902) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+(3) The provisions of this section shall have effect subject to the provisions of [sections 108 to 112](../2006/55-insolvency-act-2006.md#DLM386412) of the Insolvency Act 2006 and [sections 251](../1993/105-companies-act-1993.md#DLM321901) and [252](../1993/105-companies-act-1993.md#DLM321902) of the Companies Act 1993.
 
 County Courts Act 1934, s 130 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 90(3): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (3) was amended, as from 1 May 1981, by section 11 District Courts Amendment Act 1980 (1980 No 83) by substituting the words “section 50 of the Insolvency Act 1967” for the words “sections 80 and 81 of the Bankruptcy Act 1908”.
 - Subsection (3) was amended, as from 30 June 1997, pursuant to section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) Companies Act Repeal Act 1993 (1993 No 126) by substituting the words “sections 251 and 252 Companies Act 1993” for the words “sections 314 and 315 Companies Act 1955”. Those words were substituted, as from 1 January 1957, for a reference to “sections 262 and 263 of the Companies Act 1933” by section 474(1) Companies Act 1955 (1955 No 63).
 - The word “Court” was substituted, as from 1 April 1980, for the words “Magistrate's Court” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
@@ -4091,3 +4098,17 @@ Section [125](#DLM244486)
 1938, No 20—The [Statutes Amendment Act 1938](../1938/20-statutes-amendment-act-1938.md#DLM225791): Sections [35 to 38](../1938/20-statutes-amendment-act-1938.md#DLM226374).
 
 1945, No 45—The [Finance Act (No 2) 1945](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/45-finance-act-no-2-1945.md): Section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/45-finance-act-no-2-1945.md).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the District Courts Act 1947 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
