@@ -9,9 +9,9 @@ assent: "1969-10-02"
 
 # Administration Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2007-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 2 October 1969
 
@@ -654,19 +654,31 @@ The administrator of any deceased person shall have the same rights and be subje
 
 #### 31 Payment of claims where estate insufficient
 
-Where the estate within the meaning of Part [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of any deceased person is insufficient to pay his debts, funeral, and testamentary expenses in full, it shall be lawful for the administrator to apply that estate in accordance with the priorities that would be applicable if it were being administered under that Part, without the administrator being under any obligation to have recourse to that Part or to administer that estate thereunder, and any surplus shall be held for the person or persons lawfully entitled thereto.
+Where the estate within the meaning of [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of the Insolvency Act 2006 of any deceased person is insufficient to pay his debts, funeral, and testamentary expenses in full, it shall be lawful for the administrator to apply that estate in accordance with the priorities that would be applicable if it were being administered under that Part, without the administrator being under any obligation to have recourse to that Part or to administer that estate thereunder, and any surplus shall be held for the person or persons lawfully entitled thereto.
 
 1957 No 36 s 104
+
+<details><summary>Amendment history</summary>
+
+- Section 31: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM392843"></a>
 
 #### 32 Administration suits
 
-(1) In any case where the assets of any deceased person are being administered by the Court (whether the person has died before or after the commencement of this Act) if his estate proves to be insufficient for the payment in full of his debts and liabilities, the same rules shall apply and be observed as would be applicable if the estate were being administered under Part [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), and all persons who in any such case would be entitled to prove for and receive dividends out of the estate of the deceased person may come in under the decree or order for the administration of the estate and make such claims against it as they may respectively be entitled to by virtue of that Part and this Act.
+(1) In any case where the assets of any deceased person are being administered by the Court (whether the person has died before or after the commencement of this Act) if his estate proves to be insufficient for the payment in full of his debts and liabilities, the same rules shall apply and be observed as would be applicable if the estate were being administered under [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of the Insolvency Act 2006, and all persons who in any such case would be entitled to prove for and receive dividends out of the estate of the deceased person may come in under the decree or order for the administration of the estate and make such claims against it as they may respectively be entitled to by virtue of that Part and this Act.
 
 (2) In any action or other proceeding for the administration by the Court of the estate of any deceased person, no Court shall have jurisdiction to order or allow payment of costs out of the estate to the party responsible for the commencement or continuance of the action or proceeding, unless the Court first certifies that there were reasonable grounds for the action being commenced or continued, and then only to the extent to which the continuance was necessary.
 
 1952 No 56 ss 46, 47
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM392844"></a>
 
@@ -1789,7 +1801,7 @@ Nothing in section [77](#DLM393303) affects section [26](../1980/94-family-proce
 
 #### 82 Effect of bankruptcy on disclaimer on intestacy or under a will and right of administrator to distribute
 
-(1) Where a successor disclaims the interest as a beneficiary to which he is entitled under this Act in any real or personal property which passes on the intestacy of any person, or disclaims any interest as a beneficiary in any real or personal property to which he is entitled under the will of a deceased person, then, for the purposes of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) and of any other Act or rule of law relating to the protection of creditors,—
+(1) Where a successor disclaims the interest as a beneficiary to which he is entitled under this Act in any real or personal property which passes on the intestacy of any person, or disclaims any interest as a beneficiary in any real or personal property to which he is entitled under the will of a deceased person, then, for the purposes of the Insolvency Act 2006 and of any other Act or rule of law relating to the protection of creditors,—
 
 - (a) The successor shall be deemed to have accepted the disclaimed interest; and
 - (b) The disclaimer shall be deemed to be a transfer of the disclaimed interest by the successor to the person or persons who become entitled thereto in consequence of the disclaimer.
@@ -1803,6 +1815,12 @@ Nothing in section [77](#DLM393303) affects section [26](../1980/94-family-proce
 (3) No action shall lie against any such administrator by reason of his distributing any disclaimed interest as aforesaid or by reason of his having failed to make any inquiry as to whether the successor was about to become bankrupt or as to whether the disclaimer was void or voidable or about to become void or voidable by reason of its being deemed to be a transfer of the disclaimed interest; but nothing in this subsection or in subsection [(2)](#DLM393341) of this section shall affect any right which any person may have to follow and recover any property to which the disclaimer relates.
 
 1952 No 56 s 63
+
+<details><summary>Amendment history</summary>
+
+- Section 82(1): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM393342"></a>
 
@@ -1951,7 +1969,7 @@ Section [84(2)](#DLM393346), [(3)](#DLM393346)
 
 ### 1 General
 
-This is an eprint of the Administration Act 1969. It incorporates all the amendments to the Administration Act 1969 as at 17 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Administration Act 1969. It incorporates all the amendments to the Administration Act 1969 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1960,3 +1978,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
