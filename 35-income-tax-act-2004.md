@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 7 May 2004
 
@@ -4249,7 +4249,7 @@ amountdepreciation recovery incomeincome
 (4) Remission or cancellation occurs, for the purposes of this section, in 1 of the following ways:
 
 - (a) a liability is remitted to the extent to which the person is discharged from it without fully adequate consideration in money or money's worth:
-- (b) a liability is cancelled to the extent to which the person is released from it under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or the laws of a country or territory other than New Zealand:
+- (b) a liability is cancelled to the extent to which the person is released from it under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or the laws of a country or territory other than New Zealand:
 - (c) a liability is cancelled to the extent to which the person is released from it by a deed or agreement of composition with the person's creditors:
 - (d) a liability is cancelled to the extent to which it is irrecoverable or unenforceable through lapse of time.
 
@@ -4260,6 +4260,7 @@ amountdeductiondividendincomeincome yearNew Zealand
 <details><summary>Amendment history</summary>
 
 - Subsection (4)(a) to (c) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “:” for “; or”.
+- Section CG 2(4)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -26431,7 +26432,7 @@ financial arrangement
 
 **Operation of law**
 
-(10) A party to a financial arrangement must calculate a base price adjustment as at the date on which a party to the arrangement is released from making all remaining payments under the arrangement under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or the laws of a country or territory other than New Zealand.
+(10) A party to a financial arrangement must calculate a base price adjustment as at the date on which a party to the arrangement is released from making all remaining payments under the arrangement under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or the laws of a country or territory other than New Zealand.
 
 **Composition with creditors**
 
@@ -26449,6 +26450,7 @@ amountassociated personbusinessconsiderationfinancial arrangementfixed establish
 
 <details><summary>Amendment history</summary>
 
+- Section EW 29(10): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (13) was repealed, as from 1 October 2005, by section [43(a)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM354724) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - The list of defined terms was amended, as from 1 October 2005, by section [43(b)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM354724) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting “New Zealand resident” for “New Zealand resident, trustee” with application as from the 2005–06 income year.
 
@@ -26985,7 +26987,7 @@ amountconsiderationincome
 
 - (a) a person is released from the obligation to pay an amount owing under a financial arrangement; and
 - (b) the release occurs under—
-  - (i) section [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); or
+  - (i) section [304](../2006/55-insolvency-act-2006.md#DLM387536) of the Insolvency Act 2006; or
   - (ii) any of the Inland Revenue Acts; or
   - (iii) a loan described in subsection [(2)](#DLM258164).
 
@@ -27008,6 +27010,12 @@ amountconsiderationincome
 amountconsiderationfinancial arrangementInland Revenue ActsNew Zealand
 
 1994 No 164 ss EH 51, EH 59
+
+<details><summary>Amendment history</summary>
+
+- Section EW 47(1)(b)(i): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM258166"></a>
 
@@ -33633,7 +33641,7 @@ all amounts that would have been received but for the factors listed above are d
 (6) Where—
 
 - (a) a person has been released from the obligation to make payment of an amount—
-  - (i) under a financial arrangement by operation of section [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); or
+  - (i) under a financial arrangement by operation of section [304](../2006/55-insolvency-act-2006.md#DLM387536) of the Insolvency Act 2006; or
   - (ii) under any of the Inland Revenue Acts (and whether the relief arises through remission, waiver, or cancellation); or
   - (iii) under a social assistance suspensory loan by virtue of that person satisfying the conditions referred to in section [EZ 35(8)(c)(ii)](#DLM260783); and
 - (b) that amount would, but for this subsection, be taken into account in determining the income derived by or expenditure incurred by that person under the old financial arrangements rules,— that amount is, for the purpose of determining the income derived by or expenditure incurred by that person, and notwithstanding the old financial arrangements rules (other than this subsection), deemed to have been paid under that financial arrangement when the obligation to make payment has been so released.
@@ -33655,12 +33663,19 @@ the surety or any person with whom the surety was, during the term of the securi
   - (iii) of a kind that is declared by the Governor-General by Order in Council to be a social assistance suspensory loan; and
 - (d) a financial arrangement is deemed to be remitted where—
   - (i) the issuer has been discharged from making all remaining payments under that financial arrangement without fully adequate consideration; or
-  - (ii) the issuer has been released from making all remaining payments under that financial arrangement by the operation of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or the laws of any country or territory other than New Zealand, or by any deed or agreement of composition with its creditors; or
+  - (ii) the issuer has been released from making all remaining payments under that financial arrangement by the operation of the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) or the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or the laws of any country or territory other than New Zealand, or by any deed or agreement of composition with its creditors; or
   - (iii) all of the remaining payments under the financial arrangement have become irrecoverable or unenforceable by action through the lapse of time; or
   - (iv) the financial arrangement is a debt that is sold at a discount to a person associated with the debtor under the circumstances described in section [EZ 38](#DLM260788); and
 - (e) where a person ceases to be a New Zealand resident any financial arrangement in relation to which that person is an issuer or a holder is deemed, in relation to the person, to have been transferred for its market value at that date.
 
 1994 No 164 s EH 4
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 35(6)(a)(i): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section EZ 35(8)(d)(ii): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM260786"></a>
 
@@ -75950,5 +75965,7 @@ State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): [c
 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [Part 1](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407683)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [Part 1](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398975)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [Part 1](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368809)
