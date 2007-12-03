@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 20 March 2006
 
@@ -4994,7 +4994,7 @@ The Council may, from time to time, by resolution, make, alter, or rescind any r
 
 (1) An appointed member of the Council may, at any time, be removed from office by the Governor-General for inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
-(2) An appointed member is deemed to have vacated his or her office if he or she is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt.
+(2) An appointed member is deemed to have vacated his or her office if he or she is, under the Insolvency Act 2006, adjudged bankrupt.
 
 (3) Despite subsection [(1)](#DLM367346), if at any time an appointed member holds judicial office, he or she may not be removed from the office of appointed member, except for inability to perform the functions of the office, unless he or she is removed or suspended from his or her judicial office.
 
@@ -5005,6 +5005,12 @@ The Council may, from time to time, by resolution, make, alter, or rescind any r
 (6) Every person appointed to fill an extraordinary vacancy in the office of an appointed member must be appointed for the residue of the term for which the vacating member was appointed.
 
 [1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 284(2): amended, on 3 December 2007, by [section 445](55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM367347"></a>
 
@@ -7128,9 +7134,15 @@ s [225](#DLM366777)
 
 (1) The person appointed as the Legal Complaints Review Officer may, at any time, be removed from office by the Minister for inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Minister.
 
-(2) The person appointed as the Legal Complaints Review Officer is deemed to have vacated his or her office if he or she is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt.
+(2) The person appointed as the Legal Complaints Review Officer is deemed to have vacated his or her office if he or she is, under the Insolvency Act 2006, adjudged bankrupt.
 
 (3) The person appointed as the Legal Complaints Review Officer may, at any time, resign his or her office by giving notice in writing to that effect to the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2(2): amended, on 3 December 2007, by [section 445](55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM368154"></a>
 
@@ -7295,7 +7307,7 @@ Each member of the Disciplinary Tribunal must, before entering on the performanc
 
 (2) A member of the Disciplinary Tribunal who holds office under section [228(d)](#DLM366781) or [(e)](#DLM366781) and who was, in accordance with section [233(2)](#DLM366786) or [(3)](#DLM366786) appointed by a council, may, at any time, be removed from office by that council for inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of that council.
 
-(3) A member of the Disciplinary Tribunal is deemed to have vacated his or her office if he or she is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt.
+(3) A member of the Disciplinary Tribunal is deemed to have vacated his or her office if he or she is, under the Insolvency Act 2006, adjudged bankrupt.
 
 (4) A member of the Disciplinary Tribunal may, at any time, resign his or her office by giving notice in writing to that effect—
 
@@ -7310,6 +7322,12 @@ Each member of the Disciplinary Tribunal must, before entering on the performanc
 (7) The powers of the Disciplinary Tribunal are not affected by any vacancy in its membership.
 
 [1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [109(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [120(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 3(3): amended, on 3 December 2007, by [section 445](55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM368167"></a>
 
@@ -8095,7 +8113,7 @@ Part [6](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411379).
 
 ### 1 General
 
-This is an eprint of the Lawyers and Conveyancers Act 2006. It incorporates all the amendments to the Lawyers and Conveyancers Act 2006 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Lawyers and Conveyancers Act 2006. It incorporates all the amendments to the Lawyers and Conveyancers Act 2006 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -8104,3 +8122,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Lawyers and Conveyancers Amendment Act 2007](../2007/67-lawyers-and-conveyancers-amendment-act-2007.md#DLM968381) (2007 No 67)
+
+Insolvency Act 2006 (2006 No 55): [section 445](55-insolvency-act-2006.md#DLM387857)
