@@ -9,9 +9,9 @@ assent: "1988-03-12"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 12 March 1988
 
@@ -2326,7 +2326,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
 - (a) Take possession of all of the property of the person and demand, receive, and recover possession of it from any person holding it, with further power—
   - (i) To institute or defend in the manager's own name or in the name of the person subject to a property order any action, suit, or other proceeding (either civil or criminal) concerning the property of the person and to suffer judgment to go by default; or to consent to any judgment, decree, or order in the action, suit, or proceeding on such terms as the manager thinks fit:
-  - (ii) To take proceedings to cause to be adjudicated a bankrupt or placed in liquidation any person or company indebted to the person subject to a property order, or to make any application for or in relation to a summary instalment order in respect of any such person under Part [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); and to vote and act either personally or by proxy at all meetings of creditors and in all other matters relating to the bankruptcy or liquidation or summary instalment order:
+  - (ii) To take proceedings to cause to be adjudicated a bankrupt or placed in liquidation any person or company indebted to the person subject to a property order, or to make any application for or in relation to a summary instalment order in respect of any such person under [subpart 3](../2006/55-insolvency-act-2006.md#DLM387583) of Part 5 of the Insolvency Act 2006; and to vote and act either personally or by proxy at all meetings of creditors and in all other matters relating to the bankruptcy or liquidation or summary instalment order:
   - (iii) In the name and on behalf of the person subject to a property order, to lodge a caveat under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or a notice of claim under section [42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944):
   - (iv) To compromise or otherwise settle any claims or demands made by or against the person subject to a property order, or by or against the manager of the estate, on such terms as the manager thinks fit and on such evidence as the manager considers sufficient; and to submit such claims or demands to arbitration; and to do all acts and things necessary to render any such compromise or arbitration effectual:
   - (v) To give directions or consents with reference to the share or interest of the person subject to a property order in or under any trust, settlement, will, or intestacy:
@@ -2401,6 +2401,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 1(a)(ii): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Clause 1(a)(iii) was amended, as from 1 February 2002, by section [64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) Property (Relationships) Amendment Act 2001 (2001 No 5) by substituting the expression “Property (Relationships) Act 1976” for the expression “Matrimonial Property Act 1976”.
 - Clause 1(a)(vii) was inserted, as from 1 July 1994, by section 13 Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Clause 1(b)(i) and (iii) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “civil union partner,” after the word “spouse,”.
@@ -2512,7 +2513,7 @@ Section [116](#DLM128107)
 
 ### 1 General
 
-This is an eprint of the Protection of Personal and Property Rights Act 1988. It incorporates all the amendments to the Protection of Personal and Property Rights Act 1988 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Protection of Personal and Property Rights Act 1988. It incorporates all the amendments to the Protection of Personal and Property Rights Act 1988 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -2523,3 +2524,5 @@ This eprint has not been officialised. For more information about officialisatio
 Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90): [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956)
 
 Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
