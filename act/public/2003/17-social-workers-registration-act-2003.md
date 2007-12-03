@@ -9,9 +9,15 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 9 April 2003
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1979,7 +1985,7 @@ In considering the suitability of any person to be appointed to the Tribunal und
 
 (1) The Board must remove a person from the Tribunal if—
 
-- (a) he or she is adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); or
+- (a) he or she is adjudged bankrupt under the Insolvency Act 2006; or
 - (b) 5 years has elapsed since the date on which he or she was appointed to the Tribunal; or
 - (c) he or she gives the Board written notice asking to be removed from the Tribunal.
 
@@ -1991,6 +1997,12 @@ In considering the suitability of any person to be appointed to the Tribunal und
 (3) A person may not be removed from the Tribunal under paragraph [(b)](#DLM190613) or paragraph [(c)](#DLM190613) of subsection (1) until any hearings in respect of which that person was appointed to the Tribunal have concluded.
 
 (4) No person is entitled to compensation for removal from the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 118(1)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM190614"></a>
 
@@ -3434,13 +3446,19 @@ s [120](#DLM190615)
 
 (2) The chairperson or a deputy chairperson of the Tribunal vacates office if he or she—
 
-- (a) is adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); or
+- (a) is adjudged bankrupt under the Insolvency Act 2006; or
 - (b) becomes a member of the Board.
 
 (3) The Board may, by written notice to the chairperson or a deputy chairperson of the Tribunal, remove him or her from office—
 
 - (a) because, in the Board's opinion, he or she is unable to perform his or her duties adequately; or
 - (b) for neglect of duty, or misconduct, proved to the Board's satisfaction.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3(2)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM191201"></a>
 
@@ -3676,12 +3694,16 @@ Add to Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 </details>
 
-**Legislative history**
+**Notes**
 
-3 September 2001 Introduction (Bill 155-1)
+### 1 General
 
-10 October 2001 First reading and referral to Social Services Committee
+This is an eprint of the Social Workers Registration Act 2003. It incorporates all the amendments to the Social Workers Registration Act 2003 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-4 April 2002 Reported from the Social Services Committee (Bill 155-2)
+### 2 About this eprint
 
-1 April 2003 Second reading, committee of the whole House, third reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
