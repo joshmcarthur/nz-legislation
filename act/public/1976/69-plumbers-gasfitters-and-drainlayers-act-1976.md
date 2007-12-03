@@ -9,9 +9,15 @@ assent: "1976-12-07"
 
 # Plumbers, Gasfitters, and Drainlayers Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/69/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/69/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 7 December 1976
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Health
 
@@ -399,7 +405,7 @@ This Act binds the Crown.
 (2) A member of the Board is to be taken to have vacated his or her office if—
 
 - (a) He or she dies; or
-- (b) He or she is adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+- (b) He or she is adjudged bankrupt under the Insolvency Act 2006.
 
 (3) Any member of the Board may be removed from office by the Minister, by notice given to the member, on the grounds of a mental or physical condition affecting performance of duty, or for neglect of duty, or misconduct, proved to the satisfaction of the Minister.
 
@@ -410,6 +416,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Sections 6A and 6B were inserted, as from 21 October 1999, by section [3](../1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md#DLM48934) Plumbers, Gasfitters, and Drainlayers Amendment Act 1999 (1999 No 138). *See* section [14](../1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md#DLM48954) of that Act for transitional provisions relating to membership of the Board.
+- Section 6B(2)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -2198,3 +2205,17 @@ The Board may from time to time appoint 1 or more committees of the Board, and�
 (3) The seal of the Board must be judicially noticed in all courts and for all purposes.
 
 1995 No 95 Schedule 2 cl 19
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Plumbers, Gasfitters, and Drainlayers Act 1976. It incorporates all the amendments to the Plumbers, Gasfitters, and Drainlayers Act 1976 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
