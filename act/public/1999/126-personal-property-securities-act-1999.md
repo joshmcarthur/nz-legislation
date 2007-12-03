@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 14 October 1999
 
@@ -584,7 +584,7 @@ Personal Property Security Act 1993 s 3(1) (Saskatchewan)
 
 For the avoidance of doubt, a beneficial interest in personal property held by a creditor (the **senior creditor**) of a person who has been adjudged bankrupt or put into liquidation (the **insolvent debtor**) is not a security interest if—
 
-- (a) the personal property is property that has been distributed by the Official Assignee under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or by a liquidator under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) to another creditor of the insolvent debtor (the **subordinated creditor**); and
+- (a) the personal property is property that has been distributed by the Official Assignee under the Insolvency Act 2006 or by a liquidator under the Companies Act 1993 to another creditor of the insolvent debtor (the **subordinated creditor**); and
 - (b) the beneficial interest was created or provided for under the terms of a security (as defined in section [2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)) that is held by the subordinated creditor; and
 - (c) under those terms, the subordinated creditor must hold the personal property on trust for the senior creditor; and
 - (d) the purpose of those terms is to postpone or subordinate the right of the subordinated creditor to the performance of all or any part of an obligation of the insolvent debtor to the right of the senior creditor to the performance of all or any part of another obligation of the insolvent debtor.
@@ -592,6 +592,7 @@ For the avoidance of doubt, a beneficial interest in personal property held by a
 <details><summary>Amendment history</summary>
 
 - Section 17A was inserted, as from 15 April 2004, by section [6](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244542) Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 17A(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -4252,7 +4253,7 @@ Section [192(2)](#DLM47640)
 
 ### 1 General
 
-This is an eprint of the Personal Properties Securities Act 1999. It incorporates all the amendments to the Personal Properties Securities Act 1999 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Personal Properties Securities Act 1999. It incorporates all the amendments to the Personal Properties Securities Act 1999 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -4261,3 +4262,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Personal Property Securities Amendment Act 2007](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968448) (2007 No 72)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
