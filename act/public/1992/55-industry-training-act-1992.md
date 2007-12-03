@@ -9,9 +9,15 @@ assent: "1992-06-19"
 
 # Industry Training Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/55-industry-training-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/55-industry-training-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/55/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/55-industry-training-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/55-industry-training-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/55/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 19 June 1992
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Education.
 
@@ -511,10 +517,11 @@ Notwithstanding section [14](#DLM266684) of this Act,—
 
 #### 16 Certain repealed provisions deemed to form part of existing contracts
 
-Notwithstanding section [14](#DLM266684) of this Act, sections 14 to 19, 23, and 51 of the Apprenticeship Act 1983 shall be deemed to form part of every apprenticeship contract; but as if every reference in sections 14 to 19, and section 23, to a District Commissioner or local committee is a reference to the Commission.
+Notwithstanding section [14](#DLM266684) of this Act, sections 14 to 19 and 51 of the Apprenticeship Act 1983 shall be deemed to form part of every apprenticeship contract; but as if every reference in sections 14 to 19 to a District Commissioner or local committee is a reference to the Commission.
 
 <details><summary>Amendment history</summary>
 
+- Section 16: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 16 was amended, as from 1 January 2003, by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/51-industry-training-amendment-act-2002.md) Industry Training Amendment Act 2002 (2002 No 51) by substituting the word “Commission” for the word “Board”.
 
 </details>
@@ -1385,3 +1392,17 @@ The records to be kept by—
 #### 20
 
 The details of the method of arbitration or mediation to apply in the case of disputes, as required by section [48](#DLM266977).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Industry Training Act 1992. It incorporates all the amendments to the Industry Training Act 1992 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
