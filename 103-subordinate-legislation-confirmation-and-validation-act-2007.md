@@ -9,7 +9,7 @@ assent: "2007-11-26"
 
 # Subordinate Legislation (Confirmation and Validation) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/103/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/103-subordinate-legislation-confirmation-and-validation-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/103/en/2007-12-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 3 December 2007
 
