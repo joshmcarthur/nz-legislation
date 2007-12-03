@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 17 May 1993
 
@@ -3046,7 +3046,7 @@ Sections [58](#DLM297424), [65](#DLM297438)
 | Building Societies Act 1965 | [section 121A](../1965/22-building-societies-act-1965.md#DLM1001204) |
 | Land Transfer Regulations 1966 \_\_\_\_ | Regulation 5 |
 | Medical Auxiliaries Act 1966 \_\_\_\_ |  |
-| [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) \_\_\_\_ | Section [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) |
+| Insolvency Act 2006 \_\_\_\_ | [Sections 62](../2006/55-insolvency-act-2006.md#DLM385948), [368](../2006/55-insolvency-act-2006.md#DLM387717) |
 | Pharmacy Act 1970 \_\_\_\_ |  |
 | [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) \_\_\_\_ |  |
 | Local Elections and Polls Act 1976 \_\_\_\_ |  |
@@ -3121,6 +3121,8 @@ Sections [58](#DLM297424), [65](#DLM297438)
 - The item relating to the Gambling Act 2003 was inserted, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
 - The item relating to the Health Practitioners Competence Assurance Act 2003 was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
 - The item relating to the Industrial and Provident Societies Amendment Act 1952 was repealed, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/63-personal-property-securities-amendment-act-commencement-order-2002.md#DLM115737) [Personal Property Securities Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/63-personal-property-securities-amendment-act-commencement-order-2002.md#DLM115732) (SR 2002/63).
+- Schedule 2 Part 1 Insolvency Act 1967: repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Schedule 2 Part 1 Insolvency Act 2006: inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - The item relating to the Land Transfer Regulations 1966 was inserted, as from 19 November 1998, by clause [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) Privacy (Second Schedule) Order 1998 (SR 1998/327).
 - The item relating to the Land Transport Act 1998 was inserted, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
 - The item relating to the Local Elections and Polls Act 1976 was repealed, as from 1 July 2001, by section [151](../2001/35-local-electoral-act-2001.md#DLM95330) Local Electoral Act 2001 (2001 No 35). *See* sections [153 to 157](../2001/35-local-electoral-act-2001.md#DLM95332) of that Act as to the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) [Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144).
@@ -3652,7 +3654,7 @@ Section [129(3)](#DLM298439)
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Privacy Act 1993 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3665,5 +3667,7 @@ This eprint has not been officialised. For more information about officialisatio
 Building Societies Amendment Act 2007 (2007 No 43): [section 8(2)](../2007/43-building-societies-amendment-act-2007.md#DLM968068)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
