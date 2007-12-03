@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Radiocommunications Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 19 December 1989
 
@@ -4031,31 +4031,21 @@ The amount of any payment required to be made by section [149](#DLM197965) or se
 
 (2) Where any person fails wholly or in part to make any payment required by section [149](#DLM197965) or section [157](#DLM197983) or section [164](#DLM198201) or section [177(2)(c)](#DLM198244) or section [178(2)(c)](#DLM198250) of this Act to be made to the Secretary by that person, an amount equal to the total for the time being unpaid to the Secretary in respect of that payment, and in respect of any judgment obtained for that payment (including any costs, fees, or expenses included in the judgment or otherwise payable by that person to the Secretary in respect of the judgment) shall be a charge on all the real and personal property of that person.
 
-(3) Subject to subsection [(4)](#DLM198264) of this section, the provisions of section [169](../1994/166-tax-administration-act-1994.md#DLM357493) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (other than subsections [(1)](../1994/166-tax-administration-act-1994.md#DLM357493) and [(10)](../1994/166-tax-administration-act-1994.md#DLM357493)) shall, with all necessary modifications, apply in respect of any charge created by subsection [(2)](#DLM198264) of this section as if that charge were a charge created by that section and as if every reference in those provisions to the Commissioner were a reference to the Secretary.
+(3) The provisions of [section 169](../1994/166-tax-administration-act-1994.md#DLM357493) of the Tax Administration Act 1994 (other than [subsections (1)](../1994/166-tax-administration-act-1994.md#DLM357493) and [(10)](../1994/166-tax-administration-act-1994.md#DLM357493)) shall, with all necessary modifications, apply in respect of any charge created by subsection (2) of this section as if that charge were a charge created by that section and as if every reference in those provisions to the Commissioner were a reference to the Secretary.
 
-(4) Where any person has failed wholly or partly to make any payment required by section [149](#DLM197965) or section [157](#DLM197983) or section [164](#DLM198201) or section [177(2)(c)](#DLM198244) or section [178(2)(c)](#DLM198250) of this Act to be made to the Secretary by that person, the amount of the payment for the time being unpaid shall, in the application of the assets of that person, rank as follows:
+(4) *\[Repealed\]*
 
-- (a) Where the person is an individual, on that person's bankruptcy or on that person making an assignment with that person's creditors, the amount of the payment shall rank without limitation in amount, notwithstanding anything in any other enactment, in order of priority immediately after amounts payable to the Commissioner of Inland Revenue in accordance with section [167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
-- (b) if the person is a company, on the liquidation of the company or on the appointment of a receiver on behalf of the holder of any debenture given by the company secured by a charge over any property of the company or on possession being taken on behalf of that debenture holder of that property, the amount of the payment, despite anything in any other enactment,—
-  - (i) ranks immediately after amounts payable to the Commissioner of Inland Revenue in accordance with section [167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); and
-  - (ii) so far as the assets of the company available for payment of general creditors are insufficient to meet the amount of the payment required by section [149](#DLM197965) or section [157](#DLM197983) or section [164](#DLM198201) or section [177(2)(c)](#DLM198244) or section [178(2)(c)](#DLM198250) of this Act, subject to section [167(2)(b)](../1994/166-tax-administration-act-1994.md#DLM357456) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), ranks in priority over any claims of any person under a security interest to the extent that the security interest—
-    - (A) is over all or any part of the company's accounts receivable and inventory or all or any part of either of them; and
-    - (B) is not a purchase money security interest; and
-    - (C) does not arise from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
-  - (iii) must be paid accordingly out of any accounts receivable or inventory comprised in or subject to that security interest (or their proceeds).
+(5) *\[Repealed\]*
 
-(5) In subsection [(4)(b)](#DLM198264), the terms account receivable, inventory, new value, proceeds, purchase money security interest, and security interest have the same meanings as in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
-
-(6) Subsection [(4)(b)](#DLM198264), as in force immediately before the commencement of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), continues to apply in respect of a company whose property was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 183(3): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (3) was amended, as from 1 April 1995, by section YB 1 of the Income Tax Amendment Act 1994 (1994 No 164) by substituting the words “section 169 of the Tax Administration Act 1969 (other than subsections (1) and (10))” for the words “section 367 of the Income Tax Act 1976 (other than subsections (2) and (11))”.
-- Subsection (4)(a) was amended, as from 1 April 1995, by section YB 1 of the Income Tax Amendment Act 1994 (1994 No 164) by substituting the words “section 167(2) of the Tax Administration Act 1994” for the words “section 365(2) of the Income Tax Act 1976”.
-- The original subsection (4)(b) was amended, as from 1 April 1995, by section YB 1 Income Tax Amendment Act 1994 (1994 No 164) by substituting the words “section 167(2) of the Tax Administration Act 1994” for the words “section 365(2) of the Income Tax Act 1976”.
-- The original subsection (4)(b) was further amended, as from 1 April 1995, by section YB 1 Income Tax Amendment Act 1994 (1994 No 164) by substituting the words “section 167(2)(b) of the Tax Administration Act 1994” for the words “section 365(2)(b) of the Income Tax Act 1976”.
-- Subsection (4)(b) was substituted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
-- Subsections (5) and (6) were inserted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Section 183(4): repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 183(5): repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 183(6): repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -4229,7 +4219,7 @@ Section [170](#DLM198217)
 
 ### 1 General
 
-This is an eprint of the Radiocommunications Act 1989. It incorporates all the amendments to the Radiocommunications Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Radiocommunications Act 1989. It incorporates all the amendments to the Radiocommunications Act 1989 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -4238,3 +4228,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Radiocommunications Amendment Act 2007](../2007/75-radiocommunications-amendment-act-2007.md#DLM968482) (2007 No 75)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
