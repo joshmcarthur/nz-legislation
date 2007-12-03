@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 13 August 1996
 
@@ -10783,15 +10783,13 @@ Without limiting anything in section [264](#DLM399335), but subject to section [
 
 #### 270 Priority of debts
 
-(1) For the purposes of Schedule [7](../1993/105-companies-act-1993.md#DLM323545) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), every levy payable under this Part (including any amount by which the levy has been increased under section [18](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366860) of the [Ministry of Agriculture and Fisheries (Restructuring) Act 1995](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366813)) has the priority accorded to sums referred to in clause [5](../1993/105-companies-act-1993.md#DLM323556) of that schedule.
-
-(2) For the purposes of section [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), every bevy payable under this part (including any amount by which the levy has been increased under section [18](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366860) of the [Ministry of Agriculture and Fisheries (Restructuring) Act 1995](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366813)) has the priority accorded to sums referred to in section [104(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
-
 <details><summary>Amendment history</summary>
 
-- Part 14 (comprising sections 261 to 271) was substituted, as from 1 February 2001, by section [63](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40301) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause [3(2)](../../../secondary-legislation/pco-drafted/2000/182-fisheries-act-commencement-order-2000.md#DLM7927) [Fisheries Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/182-fisheries-act-commencement-order-2000.md#DLM7921) (SR 2000/182).
+- Section 270: repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM399360"></a>
 
@@ -18186,7 +18184,7 @@ s [369T(2)](#DLM400798)
 
 ### 1 General
 
-This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Fisheries Act 1996 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Fisheries Act 1996 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -18197,3 +18195,5 @@ This eprint has not been officialised. For more information about officialisatio
 [Fisheries (Amalgamation of Quota Management Areas) Order 2007](../../../secondary-legislation/pco-drafted/2007/175-fisheries-amalgamation-of-quota-management-areas-order-2007.md#DLM441519) (SR 2007/175)
 
 [Fisheries (Schedules 2, 5, 6, and 8) Order 2007](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426767) (SR 2007/31)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
