@@ -9,9 +9,9 @@ assent: "1973-10-02"
 
 # Volunteers Employment Protection Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/25/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/25/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 2 October 1973
 
@@ -1442,25 +1442,13 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 15 Priority in bankruptcy or winding up of compensation ordered to be paid by employer
 
-(1) Subject to the provisions of this section,—
-
-- (a) There shall be included among the debts which, under section [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), are to be paid in the fourth priority in the distribution of the property of a bankrupt any sum ordered or adjudged under section [14ZK](#DLM410441) of this Act to be paid by way of reimbursement or compensation where the default or contravention by reason of which the order or judgment for reimbursement or compensation was made or given occurred before the date of the filing of a debtor's petition, or the filing of a creditor's petition on which an order of adjudication is made, whether or not the order or judgment for reimbursement or compensation was made or given before that date:
-- (b) Any sum ordered or adjudged under section [14ZK](#DLM410441) of this Act to be paid by way of reimbursement or compensation in respect of a default or contravention occurring before the commencement of the liquidation of the company, whether or not the order or judgment for reimbursement or compensation was made or given before that date and time shall in the liquidation of the company be paid in accordance with section 286 and clause 2(i) of Schedule 8C to the Companies Act 1955 or section [312](../1993/105-companies-act-1993.md#DLM322807) and clause [2(i)](../1993/105-companies-act-1993.md#DLM323547) of Schedule 7 to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be.
-
-(2) The sum to which priority is to be given under paragraph [(a)](#DLM410473) or paragraph [(b)](#DLM410473) of subsection (1) of this section, as the case may be, shall not in the case of any one claimant exceed $200.
-
-1961 No 116 s 70
-
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 1 April 2004, by section [13(a)](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240791) Volunteers Employment Protection Amendment Act 2004 (2004 No 12) by substituting the words “under section 14ZK of this Act to be paid by way of reimbursement or” for the words “to be paid under section 6 of this Act as”.
-- Subsection (1)(a) was amended, as from 1 April 2004, by section [13(b)](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240791) Volunteers Employment Protection Amendment Act 2004 (2004 No 12) by inserting the words “reimbursement or” after the words “judgment for” in both places where they occur.
-- Subsection (1)(b) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (1)(b) was amended, as from 26 April 1999, by section [18](../1999/19-companies-amendment-act-1999.md#DLM22786) Companies Amendment Act 1999 (1999 No 19) by inserting the words “and time”.
-- Subsection (1)(b) was amended, as from 1 April 2004, by section [13(a)](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240791) Volunteers Employment Protection Amendment Act 2004 (2004 No 12) by substituting the words “under section 14ZK of this Act to be paid by way of reimbursement or” for the words “to be paid by a company under section 6 of this Act as”.
-- Subsection (1)(b) was amended, as from 1 April 2004, by section [13(b)](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240791) Volunteers Employment Protection Amendment Act 2004 (2004 No 12) by inserting the words “reimbursement or” after the words “judgment for”.
+- Section 15: repealed, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM410480"></a>
 
@@ -1576,7 +1564,7 @@ For the purposes of clause [5](#DLM410492) of this schedule, any 2 employers are
 
 ### 1 General
 
-This is an eprint of the Volunteers Employment Protection Act 1973. It incorporates all the amendments to the Volunteers Employment Protection Act 1973 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Volunteers Employment Protection Act 1973. It incorporates all the amendments to the Volunteers Employment Protection Act 1973 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1585,3 +1573,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Volunteers Employment Protection Amendment Act 2007](../2007/86-volunteers-employment-protection-amendment-act-2007.md#DLM968607) (2007 No 86)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
