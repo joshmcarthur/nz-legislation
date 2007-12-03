@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 4 August 1908
 
@@ -1238,12 +1238,12 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 - (b) Sections 205 to 207 of the Companies Act 1955, as applied to compromises and arrangements by section 35 of the Companies Amendment Act 1993:
 - (c) Sections 220 to 222, 226, 231(4), 233 to 237, 239, 240(1)(a), 246 to 249, 250 to 263, 265 to 267, 311A, 311B, 312, and 332 of the Companies Act 1955, as applied in relation to the winding up of a company by section 42(1) of the Companies Amendment Act 1993:
 - (d) Sections 139, 168, 209N to 209P, 209R to 209T, 209X to 209ZA, 209ZF, 211, 213, 216 to 218, 220, 231(2), 235(5), 240, 243, 258, 260, 264, 265, 268 to 270, 281, 288, and 467 of the Companies Act 1955, as continued in force by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) of the [Companies Act Repeal Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md):
-- (e) Sections [123](../1993/105-companies-act-1993.md#DLM320623), [154](../1993/105-companies-act-1993.md#DLM320697), [165 to 168](../1993/105-companies-act-1993.md#DLM320825), [173](../1993/105-companies-act-1993.md#DLM320834), [179](../1993/105-companies-act-1993.md#DLM320842), [232 to 234](../1993/105-companies-act-1993.md#DLM321175), [236 to 238](../1993/105-companies-act-1993.md#DLM321187), [241](../1993/105-companies-act-1993.md#DLM321678), [243](../1993/105-companies-act-1993.md#DLM321684), [246 to 248](../1993/105-companies-act-1993.md#DLM321694), [250](../1993/105-companies-act-1993.md#DLM321699), [257(2)](../1993/105-companies-act-1993.md#DLM321914), [261(5)](../1993/105-companies-act-1993.md#DLM321921), [266](../1993/105-companies-act-1993.md#DLM321929), [269](../1993/105-companies-act-1993.md#DLM321933), [284](../1993/105-companies-act-1993.md#DLM321958), [286](../1993/105-companies-act-1993.md#DLM321964), [290](../1993/105-companies-act-1993.md#DLM321971), [291](../1993/105-companies-act-1993.md#DLM321973), [294 to 296](../1993/105-companies-act-1993.md#DLM322302), [299](../1993/105-companies-act-1993.md#DLM322321), [307](../1993/105-companies-act-1993.md#DLM322333), and [314](../1993/105-companies-act-1993.md#DLM322811) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (e) [Sections 123](../1993/105-companies-act-1993.md#DLM320623), [154](../1993/105-companies-act-1993.md#DLM320697), [165 to 168](../1993/105-companies-act-1993.md#DLM320825), [173](../1993/105-companies-act-1993.md#DLM320834), [179](../1993/105-companies-act-1993.md#DLM320842), [232 to 234](../1993/105-companies-act-1993.md#DLM321175), [236 to 238](../1993/105-companies-act-1993.md#DLM321187), [Part 15A](../1993/105-companies-act-1993.md#DLM321191), and [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993:
 - (f) Rules 39, 41, 71, 87 to 89, 91, 94, 95, 96, 111, 125(3), 136, 137, 141 to 143, 190, and 191 of the Companies (Winding Up) Rules 1956, as continued in force by section 42(7) of the Companies Amendment Act 1993:
 - (g) Section [42(2)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144948) of the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263):
 - (h) Section [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), Part [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), section [119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), and Part [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md):
-- (ha) *\[Not-in-force\]*
-- (hb) *\[Not-in-force\]*
+- (ha) the Insolvency Act 2006 (except [sections 150](../2006/55-insolvency-act-2006.md#DLM386480), [166(3)](../2006/55-insolvency-act-2006.md#DLM386907), [180](../2006/55-insolvency-act-2006.md#DLM386924), and [236(2)](../2006/55-insolvency-act-2006.md#DLM387217)):
+- (hb) any regulations or rules made under the Insolvency Act 2006:
 - (i) Rules 41 and 43 of the Insolvency Rules 1970:
 - (j) Any regulations relating to liquidations made under the Companies Act 1955 or under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 - (k) sections [118](../1999/126-personal-property-securities-act-1999.md#DLM47113), [128](../1999/126-personal-property-securities-act-1999.md#DLM47125), [131](../1999/126-personal-property-securities-act-1999.md#DLM47128), [167](../1999/126-personal-property-securities-act-1999.md#DLM47195), [168](../1999/126-personal-property-securities-act-1999.md#DLM47197), [170](../1999/126-personal-property-securities-act-1999.md#DLM47603), [179](../1999/126-personal-property-securities-act-1999.md#DLM47624), [181](../1999/126-personal-property-securities-act-1999.md#DLM47626), [182](../1999/126-personal-property-securities-act-1999.md#DLM47627), and [186](../1999/126-personal-property-securities-act-1999.md#DLM47633) of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
@@ -1270,7 +1270,10 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 - Subsection (2)(a) was substituted, as from 1 July 1997, by section [17](../1996/99-arbitration-act-1996.md#DLM405707) Arbitration Act 1996 (1996 No 99).
 - Subsection (2)(c) was amended, as from 8 May 1999, by section [2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) Judicature Amendment Act 1999 (1999 No 36) by inserting the expression “311A, 311B,”.
 - Subsection (2)(d) was amended, as from 8 May 1999, by sections [2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) and [(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) Judicature Amendment Act 1999 (1999 No 36) by inserting the expression “268 to 270,”, and by adding the words “, as continued in force by section 3 of the Companies Act Repeal Act 1993:”.
+- Section 26I(2)(e): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (2)(e) was amended, as from 8 May 1999, by section [2(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) Judicature Amendment Act 1999 (1999 No 36) by inserting the expression “294 to 296, 299,”.
+- Section 26I(2)(ha): inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 26I(2)(hb): inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (2)(k) was inserted, as from 15 December 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) Judicature Amendment Act (No 2) 2005 (2005 No 107).
 - Subsection (4)(a) and (b) was amended, as from 20 May 2004, by section [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) Judicature Amendment Act 2004 (2004 No 45) by substituting the words “Associate Judges” for the word “Masters”.
 - Subsection (5) was repealed, as from 4 June 1998, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52).
@@ -15085,7 +15088,7 @@ This Part applies to proceedings in which the relief claimed is wholly within th
 - (f) the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232):
 - (fa) The [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
 - (fb) The [Industrial and Provident Societies Act 1908](81-industrial-and-provident-societies-act-1908.md#DLM144405):
-- (g) The [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md):
+- (g) The Insolvency Act 2006:
 - (h) The [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703):
 - (i) *\[Repealed\]*
 - (j) *\[Repealed\]*
@@ -15105,6 +15108,7 @@ This Part applies to proceedings in which the relief claimed is wholly within th
 - Subclause (1)(ca) was inserted, as from 1 February 1994, by rule 19(1) High Court Amendment Rules 1993 (SR 1993/420).
 - Subclause (1)(f) was substituted, as from 1 July 2005, by rule [8](../../../secondary-legislation/pco-drafted/2005/148-high-court-amendment-rules-2005.md#DLM332293) High Court Amendment Rules 2005 (SR 2005/148).
 - Subclause (1)(fa) and (fb) were inserted, as from 1 February 1994, by rule 19(2) High Court Amendment Rules 1993 (SR 1993/420).
+- Schedule 2 rule 448(1)(g): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subclause (1)(k) was substituted, as from 1 February 1994, by rule 19(3) High Court Amendment Rules 1993 (SR 1993/420).
 - Subclause (1)(i) and (j) were revoked, as from 1 February 2002, by rule [4](../../../secondary-legislation/pco-drafted/2001/382-high-court-amendment-rules-no-2-2001.md#DLM98503) High Court Amendment Rules (No 2) 2001 (SR 2001/382).
 
@@ -15495,7 +15499,7 @@ SR 1956/216 r 10
   - (iii) Section [21(1)(a)](../1957/18-charitable-trusts-act-1957.md#DLM309939) and [(b)](../1957/18-charitable-trusts-act-1957.md#DLM309939) and Parts [3](../1957/18-charitable-trusts-act-1957.md#DLM309953), [4](../1957/18-charitable-trusts-act-1957.md#DLM309966), and [5](../1957/18-charitable-trusts-act-1957.md#DLM309982) of the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795):
   - (iv) Sections 13 and 45 of the Chattels Transfer Act 1924:
   - (v) sections 108, 209J(1)(d), 209O(1)(c), 209O(2)(c), 209R, 264, 268(2), 269, and 273 of the Companies Act 1955:
-  - (vi) sections [228(1)(d)](../1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../1993/105-companies-act-1993.md#DLM321176), [233(2)(c)](../1993/105-companies-act-1993.md#DLM321176), [236](../1993/105-companies-act-1993.md#DLM321187), [290](../1993/105-companies-act-1993.md#DLM321971), [294(2)](../1993/105-companies-act-1993.md#DLM322302), [295](../1993/105-companies-act-1993.md#DLM322303), and [299](../1993/105-companies-act-1993.md#DLM322321) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+  - (vi) sections [228(1)(d)](../1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../1993/105-companies-act-1993.md#DLM321176), [233(2)(c)](../1993/105-companies-act-1993.md#DLM321176), [236](../1993/105-companies-act-1993.md#DLM321187), [290](../1993/105-companies-act-1993.md#DLM321971), [296(5)](../1993/105-companies-act-1993.md#DLM322304), [295](../1993/105-companies-act-1993.md#DLM322303), and [299](../1993/105-companies-act-1993.md#DLM322321) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
   - (via) [section 239L](../1993/105-companies-act-1993.md#DLM321505) of the Companies Act 1993 (application for the appointment of an administrator by the Court in a voluntary administration):
   - (vii) Sections [58](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144994) and [59](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144995) of the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263):
   - (viiaa) *\[Not-in-force\]*
@@ -15545,6 +15549,7 @@ SR 1956/216 r 10
 <details><summary>Amendment history</summary>
 
 - Part 4A (comprising rules 458D to 458M) was inserted, as from 1 August 1987, by rule 12 High Court Amendment Rules (No 2) 1987 (SR 1987/169).
+- Schedule 2 rule 458EA(2)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subclause (1)(a)(vi) and (vii) were substituted, as from 1 January 1989, by rule 16(1) High Court Amendment Rules (No 2) 1988 (SR 1988/269).
 - Subclause (1)(a)(vi) was substituted, as from 1 July 1994, by rule [13](../../../secondary-legislation/pco-drafted/1994/135-high-court-amendment-rules-1994.md#DLM192161) High Court Amendment Rules 1994 (SR 1994/135).
 - Subclause (1)(a)(via) was inserted, as from 1 July 1994, by rule [13](../../../secondary-legislation/pco-drafted/1994/135-high-court-amendment-rules-1994.md#DLM192161) High Court Amendment Rules 1994 (SR 1994/135).
@@ -15555,6 +15560,7 @@ SR 1956/216 r 10
 - Subclause (2) was amended, as from 1 January 1989, by rule 16(1) High Court Amendment Rules (No 2) 1988 (SR 1988/269) by inserting the word “Napier,”.
 - Rule 458D was substituted, as from 1 November 1994, by rule [4(1)](../../../secondary-legislation/pco-drafted/1994/211-high-court-amendment-rules-no-2-1994.md#DLM196064) High Court Amendment Rules (No 2) 1994 (SR 1994/211).
 - Subclause (1)(a)(v) was substituted, as from 1 August 2000, by rule [9(1)](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5141) High Court Amendment Rules 2000 (SR 2000/109). *See* rule [23](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5300) of those Rules which states that this amendment applies only in relation to notices served under section 268(1) Companies Act 1955 or section [294(1)](../1993/105-companies-act-1993.md#DLM322302) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as the case may be) after 1 August 2000.
+- Schedule 2 rule 458D(1)(a)(vi): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subclause (1)(a)(vi) was substituted, as from 1 August 2000, by rule [9(1)](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5141) High Court Amendment Rules 2000 (SR 2000/109). *See* rule [23](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5300) of those Rules which states that this amendment applies only in relation to notices served under section 268(1) Companies Act 1955 or section [294(1)](../1993/105-companies-act-1993.md#DLM322302) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as the case may be) after 1 August 2000.
 - Schedule 2 rule 458D(1)(a)(via): inserted, on 1 November 2007, by [rule 4(1)](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974341) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Subclause (1)(a)(viia) was inserted, as from 1 November 2004, by rule [17(1)](../../../secondary-legislation/pco-drafted/2004/320-high-court-amendment-rules-2004.md#DLM288578) High Court Amendment Rules 2004 (SR 2004/320).
@@ -15612,17 +15618,19 @@ SR 1956/216 r 10
 (1) Despite rule [458E(1)](#DLM153962),
 
 - (a) an originating application under section 268(2) of the Companies Act 1955 or section 269 of that Act must be filed in the same office of the Court in which the notice under section 268(1) of that Act was filed; and
-- (b) an originating application under section [294(2)](../1993/105-companies-act-1993.md#DLM322302) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or section [295](../1993/105-companies-act-1993.md#DLM322303) of that Act must be filed in the same office of the Court in which the notice under section [294(1)](../1993/105-companies-act-1993.md#DLM322302) of that Act was filed; and
+- (b) an originating application under [section 296(5)](../1993/105-companies-act-1993.md#DLM322304) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or section [295](../1993/105-companies-act-1993.md#DLM322303) of that Act must be filed in the same office of the Court in which the notice under section [294(1)](../1993/105-companies-act-1993.md#DLM322302) of that Act was filed; and
 - (c) an originating application under section 273 of the Companies Act 1955 or section [299](../1993/105-companies-act-1993.md#DLM322321) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, must be filed in the proper office of the Court, as determined in accordance with rule [700ZK(1)](#DLM156523).
 
 (2) The affidavit filed in support of
 
 - (a) an originating application under section 268(2) of the Companies Act 1955 must have attached to it a copy of the notice under section 268(1) of that Act; and
-- (b) an originating application under section [294(2)](../1993/105-companies-act-1993.md#DLM322302) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) must have attached to it a copy of the notice under section [294(1)](../1993/105-companies-act-1993.md#DLM322302) of that Act.
+- (b) an originating application under section [section 296(5)](../1993/105-companies-act-1993.md#DLM322304) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) must have attached to it a copy of the notice under section [294(1)](../1993/105-companies-act-1993.md#DLM322302) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Rule 458EA was inserted, as from 1 August 2000, by rule [10](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5142) High Court Amendment Rules 2000 (SR 2000/109). *See* rule [23](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5300) of those Rules which states that this amendment applies only in relation to notices served under section 268(1) Companies Act 1955 or section [294(1)](../1993/105-companies-act-1993.md#DLM322302) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as the case may be) after 1 August 2000.
+- Schedule 2 rule 458EA(1)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Schedule 2 rule 458EA(2)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -15664,12 +15672,13 @@ In the case of an *inter partes* application, the date shown on the notice of ap
 (3) Nothing in this rule applies to an originating application under any of the following provisions:
 
 - (a) sections 264, 268(2), 269, and 273 of the Companies Act 1955:
-- (b) sections [290](../1993/105-companies-act-1993.md#DLM321971), [294(2)](../1993/105-companies-act-1993.md#DLM322302), [295](../1993/105-companies-act-1993.md#DLM322303), and [299](../1993/105-companies-act-1993.md#DLM322321) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+- (b) sections [290](../1993/105-companies-act-1993.md#DLM321971), [section 296(5)](../1993/105-companies-act-1993.md#DLM322304), [295](../1993/105-companies-act-1993.md#DLM322303), and [299](../1993/105-companies-act-1993.md#DLM322321) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 <details><summary>Amendment history</summary>
 
 - Part 4A (comprising rules 458D to 458M) was inserted, as from 1 August 1987, by rule 12 High Court Amendment Rules (No 2) 1987 (SR 1987/169).
 - Subclause (3) was inserted, as from 1 August 2000, by rule [11](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5144) High Court Amendment Rules 2000 (SR 2000/109). *See* rule [23](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5300) of those Rules which states that this amendment applies only in relation to notices served under section 268(1) Companies Act 1955 or section [294(1)](../1993/105-companies-act-1993.md#DLM322302) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as the case may be) after 1 August 2000.
+- Schedule 2 rule 458H(3)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -15683,7 +15692,7 @@ In the case of an *inter partes* application, the date shown on the notice of ap
   - (i) give such directions regarding the proceeding commenced by the filing of the application as the Court thinks fit:
   - (ii) direct the parties to file a statement of claim and a statement of defence respectively, if the application has been made under any of the following provisions:
     - (A) sections 268(2), 269, and 273 of the Companies Act 1955:
-    - (B) sections [294(2)](../1993/105-companies-act-1993.md#DLM322302), [295](../1993/105-companies-act-1993.md#DLM322303), and [299](../1993/105-companies-act-1993.md#DLM322321) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+    - (B) sections [section 296(5)](../1993/105-companies-act-1993.md#DLM322304), [295](../1993/105-companies-act-1993.md#DLM322303), and [299](../1993/105-companies-act-1993.md#DLM322321) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (b) any party may file an interlocutory application for directions regarding the proceeding commenced by the filing of the application.
 
 (2) In relation to an interlocutory application made under subclause [(1)](#DLM153976), rule [425](#DLM152393) applies, subject to this Part and to all necessary modifications.
@@ -15692,6 +15701,7 @@ In the case of an *inter partes* application, the date shown on the notice of ap
 
 - Part 4A (comprising rules 458D to 458M) was inserted, as from 1 August 1987, by rule 12 High Court Amendment Rules (No 2) 1987 (SR 1987/169).
 - Subclause (1) was substituted, as from 1 August 2000, by rule [12](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5145) High Court Amendment Rules 2000 (SR 2000/109). *See* rule [23](../../../secondary-legislation/pco-drafted/2000/109-high-court-amendment-rules-2000.md#DLM5300) of those Rules which states that this amendment applies only in relation to notices served under section 268(1) Companies Act 1955 or section [294(1)](../1993/105-companies-act-1993.md#DLM322302) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as the case may be) after 1 August 2000.
+- Schedule 2 rule 458I(1)(a)(ii)(B): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subclause (2) was substituted, as from 24 November 2003, by rule [18](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219214) High Court Amendment Rules 2003 (SR 2003/280). *See* rule [19](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219215) of those Rules as to the transitional provisions.
 
 </details>
@@ -19916,6 +19926,9 @@ If there is doubt as to the date on which a will was executed, the Court may req
 
 - (a) a change appears on a will; and
 - (b) the change is of practical importance; and
+
+  Amendment to rule 651(1)(b) as described in schedule of consequential amendments in the Insolvency Act 2006 — this amendment cannot be incorporated as the rule has since been substituted by SR 2007/313 and the words to be substituted are no longer there. \[CW\]
+
 - (c) the change was not made,—
   - (i) for a will made on or after 1 November 2007, by a means described in [section 15](../2007/36-wills-act-2007.md#DLM413524) of the Wills Act 2007; or
   - (ii) for a will made before 1 November 2007, by a means described in [section 15](../2007/36-wills-act-2007.md#DLM413524), as modified by [section 40(2)(1)](../2007/36-wills-act-2007.md#DLM413568), of the Wills Act 2007.
@@ -25655,29 +25668,42 @@ SR 1996/218 r 49
 
 <a id="DLM158345"></a>
 
-## Part 16 Insolvency proceedings
+## Part 16 Insolvency
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 part 16: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Preliminary provisions
+<a id="DLM1147811"></a>
+
+### Subpart 1 Scope
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 1: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
+
+</details>
 
 <a id="DLM158348"></a>
 
 #### 819 Interpretation
 
-(1) In this Part, unless the context otherwise requires, **Act** means the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+(1) In this Part, unless the context otherwise requires, **Act** means the Insolvency Act 2006.
 
 (2) Expressions not defined in this Part but defined in the Act have, in this Part, the meanings so defined.
 
-SR 1970/245 r 2
+(3) Subclause (1) does not apply to [subpart 14](#DLM158777) (cross-border proceedings).
+
+1908 No 89 Schedule 2 former r 819
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 819: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+- Schedule 2 rule 819(1): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -25685,12 +25711,13 @@ SR 1970/245 r 2
 
 #### 820 Application of Part
 
-This Part applies to all matters arising under the Act or Part [4](../1969/52-administration-act-1969.md#DLM393338) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629), and to all proceedings taken in any such matter in the Court, whether commenced before, on, or after the date of commencement of this Part.
+This Part applies to matters arising under the Act or [Part 4](../1969/52-administration-act-1969.md#DLM393338) of the Administration Act 1969, and to proceedings relating to them in the Court, whenever commenced.
 
-SR 1970/245 r 3
+1908 No 89 Schedule 2 former r 820
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 820: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
@@ -25699,17 +25726,26 @@ SR 1970/245 r 3
 
 #### 821 Application of general rules and practice of Court
 
-The other Parts of these rules, and the general practice of the Court, apply where this Part applies except in so far as they are modified by or inconsistent with the Act or this Part.
+The other Parts of these rules and the general practice of the Court apply when this Part applies unless they are modified by or inconsistent with the Act or this Part.
 
-SR 1970/245 r 4
+1908 No 89 Schedule 2 former r 821
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 821: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Proceedings generally
+<a id="DLM1147817"></a>
+
+### Subpart 2 Proceedings generally
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 2: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
+
+</details>
 
 <a id="DLM158356"></a>
 
@@ -25717,98 +25753,124 @@ SR 1970/245 r 4
 
 (1) The prescribed forms must be used wherever appropriate.
 
-(2) Forms set out in the [Schedule](#DLM159063) that are not specifically prescribed by these rules must be used in the circumstances to which they relate.
+(2) If a form has not been prescribed for an application, it must be an interlocutory application and an order made on that application must be in the form prescribed for an interlocutory order.
 
-(3) If a form has not been prescribed for any application under this Part to the Court, the application must be in the form of an interlocutory application and any order made on that application must be in the form prescribed for an order made on an interlocutory application under these rules.
+(3) If subclause (2) does not apply, the parties may frame a form for the special purpose of the particular case or the Court may frame the form.
 
-(4) If subclause [(3)](#DLM158356) does not apply, the parties may frame a form for the special purpose of the particular case or the Court may frame the form.
+(4) If no form is prescribed, a notice must contain sufficient details to inform the recipient fairly of its substance.
 
-(5) Variations to a prescribed form are permitted if the circumstances of any particular case so require.
+(5) A warrant to search for and seize a bankrupt's property under [section 150](../2006/55-insolvency-act-2006.md#DLM386480) or [151](../2006/55-insolvency-act-2006.md#DLM386485) of the Act must be in [form 95](#DLM160799).
 
-SR 1970/245 r 5
+1908 No 89 Schedule 2 former rr 822, 823
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 822: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158358"></a>
 
-#### 823 Notices
+#### 823 General requirements of documents filed in Court
 
-(1) Every notice required by the Act or this Part must be in the prescribed form.
+Every document filed must—
 
-(2) If no form is prescribed, a notice must contain sufficient details to inform the recipient fairly of its substance.
+- (a) comply with [rules 23 to 40](#DLM147900) so far as they are applicable and with any necessary modifications; and
+- (b) be headed by the words “In the matter of the Insolvency Act 2006, and in the matter of the bankruptcy (or proposal, as the case may be) of”.
 
-SR 1970/245 r 7
+1908 No 89 Schedule 2 former r 824
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 823: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158360"></a>
 
-#### 824 General requirements of documents filed in Court
+#### 824 Advertising of notices or proceedings
 
-Every document filed in Court in proceedings under the Act must
+An advertisement of a notice or proceeding that is published in a newspaper circulating in the area in which the proceeding is pending must comply with the advertising requirements of the Act or this Part.
 
-- (a) Comply with rules [23 to 40](#DLM147900) so far as they are applicable and with any necessary modifications; and
-- (b) Be headed by the words “In the matter of the Insolvency Act 1967, and in the Matter of the Bankruptcy (*or* Proposal, as the case may be) of”.
+1908 No 89 Schedule 2 former r 825
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 824: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+- Schedule 2 rule 824(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
 <a id="DLM158362"></a>
 
-#### 825 Advertising of notices or proceedings
+#### 825 Discretion of Court as to method of taking evidence
 
-An advertisement of a notice or proceeding that is published in a newspaper circulating in the area in which the proceeding is pending complies with any advertising requirements of the Act or this Part.
+Unless otherwise provided in this Part, the Court may, in any proceeding, take all or any part of the evidence orally or by written interrogatories or on affidavit or by commission, as the Court thinks just.
 
-SR 1970/245 r 6
+1908 No 89 Schedule 2 former r 826
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 825: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+
+</details>
+
+<a id="DLM1147824"></a>
+
+### Subpart 3 Bankruptcy notices
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 3: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 
 </details>
 
 <a id="DLM158364"></a>
 
-#### 826 Discretion of Court as to method of taking evidence
+#### 826 Issue of bankruptcy notice
 
-Except as otherwise provided in this Part, the Court may in any proceeding take all or any part of the evidence either orally before the Court or by written interrogatories or on affidavit or by commission, as the Court in any case thinks fit.
+(1) A request for the issue of a bankruptcy notice must be in [form 89](#DLM160776).
 
-SR 1970/245 r 34
+(2) The Registrar may approve the issue of a bankruptcy notice if—
+
+- (a) the request is founded on a judgment or order of a court; and
+- (b) the Registrar has no knowledge that payment of the debt has occurred.
+
+(3) A bankruptcy notice must be in [form 90](#DLM160779). A certified copy of the judgment or order on which the bankruptcy notice is based must be attached to it.
+
+(4) The bankruptcy notice must state the amount of any costs claimed.
+
+1908 No 89 Schedule 2 former r 827
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 826: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Bankruptcy notices
-
 <a id="DLM158367"></a>
 
-#### 827 Request for issue of bankruptcy notice
+#### 827 Service of bankruptcy notice in New Zealand
 
-(1) The creditor must file, with every request for a bankruptcy notice in form [89](#DLM160776),
+(1) A bankruptcy notice that is to be served in New Zealand must be served within 1 month from the date of its issue.
 
-- (a) A bankruptcy notice in form [90](#DLM160779), together with a service copy; and
-- (b) A certified copy of the judgment or order on which the bankruptcy notice is based.
+(2) If, however, the Registrar is satisfied that reasonable efforts have been made to comply with subclause (1), and service has not been effected, the Registrar,—
 
-(2) If the creditor claims costs in accordance with section [20](#DLM145766) of the Act, the bankruptcy notice must state the amount of costs claimed.
+- (a) on the request in writing of the judgment creditor made not later than 1 month after the end of that period, may extend the time by 1 month or by successive periods of 1 month:
+- (b) must mark the notice with the word “renewed” and the date of the renewal.
 
-SR 1970/245 r 40(1), (2)
+(3) A notice must not, without a Judge's consent, be extended for a period exceeding 3 months from the date on which the notice was first issued.
+
+1908 No 89 Schedule 2 former rr 828, 829
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 827: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 - Subclause (2) was inserted, as from 1 November 2004, by rule [25](../../../secondary-legislation/pco-drafted/2004/320-high-court-amendment-rules-2004.md#DLM288598) High Court Amendment Rules 2004 (SR 2004/320).
 
@@ -25816,72 +25878,83 @@ SR 1970/245 r 40(1), (2)
 
 <a id="DLM158370"></a>
 
-#### 828 Service of bankruptcy notice in New Zealand
+#### 828 Setting aside bankruptcy notice
 
-A bankruptcy notice that is to be served in New Zealand must be served within 1 month from the date of its issue.
+(1) If an application to set aside a bankruptcy notice cannot be heard until after the expiration of the time specified in the notice as the day on which the act of bankruptcy will be complete, the time is treated as extended until the application has been determined.
 
-SR 1970/245 r 41(6)
+(2) An act of bankruptcy is not committed by reason only of non-compliance with the notice until the application has been determined.
+
+1908 No 89 Schedule 2 former r 830
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 828: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+
+</details>
+
+<a id="DLM1147829"></a>
+
+### Subpart 4 Adjudication proceedings
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 4: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 
 </details>
 
 <a id="DLM158372"></a>
 
-#### 829 Registrar may extend time for serving bankruptcy notice
+#### 829 Application for adjudication by creditor
 
-(1) If the Registrar is satisfied that reasonable efforts have been made to serve a bankruptcy notice within the prescribed period, and service has not been effected,
+(1) A creditor's application for adjudication must be commenced by filing an originating application in [form 91](#DLM160784). In all other respects, [Part 4A](#DLM153935) applies to the application.
 
-- (a) The Registrar may, at the request in writing of the judgment creditor made not later than 1 month after the end of the prescribed period, extend the time for a further period of 1 month or for successive periods of 1 month; and
-- (b) The Registrar must, in each case, mark the notice with the word “renewed” and the date of the renewal.
+(2) An affidavit in [form 92](#DLM160787) and a summons to debtor in [form 93](#DLM160791) must be filed (in duplicate) with a creditor's application.
 
-(2) A notice must not, without the Court's consent, be extended for a period exceeding 3 months from the date on which the notice was first issued.
+(3) A summons must also state the amount of any costs claimed.
 
-SR 1970/245 r 42
+1908 No 89 Schedule 2 former r 831
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 829: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158374"></a>
 
-#### 830 Setting aside bankruptcy notice
+#### 830 Verification of creditor's application
 
-(1) Every application to set aside a bankruptcy notice must comply with rules [234 to 262](#DLM150203) so far as they are applicable and with any necessary modifications.
+A creditor's application must be verified by affidavit of the creditor or some other person having knowledge of the facts.
 
-(2) If the application to set aside the bankruptcy notice cannot be heard until after the expiration of the time specified in the notice as the day on which the act of bankruptcy will be complete, the time is deemed to have been extended until the application has been heard and determined.
-
-(3) Until the application has been heard and determined, an act of bankruptcy is not committed by reason only of non-compliance with the notice.
-
-SR 1970/245 r 43
+1908 No 89 Schedule 2 former r 832
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 830: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 - Subclause (1) was amended, as from 24 November 2003, by rule [18](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219214) High Court Amendment Rules 2003 (SR 2003/280) by substituting the expression “262” for the expression “269”. *See* rule [19](../../../secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md#DLM219215) of those Rules as to the transitional provisions.
 
 </details>
 
-### Commencement of adjudication proceedings
-
 <a id="DLM158378"></a>
 
-#### 831 Application for adjudication
+#### 831 Where application for adjudication to be filed
 
-(1) Every application for adjudication must be commenced by filing in the Court a petition in form [91](#DLM160784) or form [92](#DLM160787), as the case may require.
+An application for adjudication must be filed,—
 
-(2) An affidavit in form [93](#DLM160791) and a summons to debtor in form [94](#DLM160794) must be filed (in duplicate) with a creditor's petition.
+- (a) if the debtor is resident in New Zealand, in the office of the High Court nearest by the most practicable route to the place in which the debtor has resided or carried on business for the longest period during the 6 months immediately before the time when the application is filed:
+- (b) if the debtor is in custody, in the office of the High Court nearest by the most practicable route to the place in which the debtor is in custody:
+- (c) if the debtor is absent from New Zealand or the applying creditor cannot ascertain the debtor's place of residence, in the office of the High Court nearest by the most practicable route to the place in which the applying creditor resides or carries on business:
+- (d) if a debtor has never been resident in New Zealand, in the office of the High Court nearest by the most practicable route to the place in which the applying creditor resides or carries on business:
+- (e) if any act of bankruptcy relied on by the applying creditor is specified in [sections 20](../2006/55-insolvency-act-2006.md#DLM385888) and [21](../2006/55-insolvency-act-2006.md#DLM385889) of the Act, in any office of the Court.
 
-(3) If the creditor claims costs, the summons to debtor must state the amount of costs claimed.
-
-SR 1970/245 r 44
+1908 No 89 Schedule 2 former r 833
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 831: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 - Subclause (3) was inserted, as from 1 November 2004, by rule [26](../../../secondary-legislation/pco-drafted/2004/320-high-court-amendment-rules-2004.md#DLM288599) High Court Amendment Rules 2004 (SR 2004/320).
 
@@ -25889,206 +25962,184 @@ SR 1970/245 r 44
 
 <a id="DLM158381"></a>
 
-#### 832 Verification of creditor's petition
+#### 832 Registrar to fix hearing date for creditor's application
 
-A creditor's petition must be verified by affidavit of the creditor or some other person having knowledge of the facts.
+(1) The Registrar must fix a hearing date for the application and insert the date in the summons to the debtor before releasing the summons to the creditor for service.
 
-SR 1970/245 r 46
+(2) If the application and summons have not been served, the Registrar may, from time to time, alter the hearing date.
+
+1908 No 89 Schedule 2 former r 834
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 832: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158383"></a>
 
-#### 833 Where bankruptcy petition to be filed
+#### 833 Court may alter hearing date for creditor's application
 
-A bankruptcy petition must be filed,
+If it is proved to the Court's satisfaction that the debtor has absconded or there is any other good reason, the Court may, on any terms it thinks just, hear the creditor's application on any date the Court considers expedient.
 
-- (a) If the debtor is resident in New Zealand, in the office of the High Court nearest by the most practicable route to the place in which the debtor has resided or carried on business for the longest period during the 6 months immediately before the time when the petition is filed:
-- (b) If the debtor is in custody, in the office of the High Court nearest by the most practicable route to the place in which the debtor is in custody:
-- (c) If the debtor is absent from New Zealand or the petitioning creditor cannot ascertain the debtor's place of residence, in the office of the High Court nearest by the most practicable route to the place in which the petitioning creditor resides or carries on business:
-- (d) If a debtor has never been resident in New Zealand, in the office of the High Court nearest by the most practicable route to the place in which the petitioning creditor resides or carries on business:
-- (e) If any act of bankruptcy relied on by the petitioning creditor is specified in section [19(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act, in any office of the Court.
-
-SR 1970/245 r 49
+1908 No 89 Schedule 2 former r 835
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 833: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Hearing date for creditor's petition
-
 <a id="DLM158386"></a>
 
-#### 834 Registrar to fix hearing date for creditor's petition
+#### 834 Service of creditor's application on debtor
 
-(1) The Registrar must fix a hearing date for the petition and insert the date in the summons to the debtor before releasing the summons to the creditor for service.
+(1) A copy of the creditor's application and the summons to the debtor must be served on the debtor at least 10 working days before the hearing of the creditor's application.
 
-(2) If the petition and summons have not been served, the Registrar may, from time to time, alter the first date appointed for the hearing and appoint another date.
+(2) If the debtor dies before service of the creditor's application and summons, the Court may order service to be effected on the debtor's administrator or any other person as it thinks just.
 
-SR 1970/245 r 50
+1908 No 89 Schedule 2 former r 836
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 834: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158388"></a>
 
-#### 835 Court may alter hearing date for creditor's petition
+#### 835 Service of creditor's application on trustee or supervisor
 
-If it is proved to the Court's satisfaction that the debtor has absconded or there is any other good reason, the Court may, on any terms it thinks fit to impose, hear the creditor's petition on any date the Court considers expedient.
+(1) A copy of the creditor's application and the summons to the debtor must be served personally on the trustee or supervisor, as the case may be,—
+
+- (a) if the act of bankruptcy alleged is that the debtor has made a disposition of all or substantially all of the debtor's property to a trustee for the benefit of all or any of the debtor's creditors; or
+- (b) if, at the time of the filing of the application, a proposal under [subpart 2](../2006/55-insolvency-act-2006.md#DLM387562) of Part 5 of the Act has been approved by the Court or a summary instalment order has been made under [subpart 3](../2006/55-insolvency-act-2006.md#DLM387583) of Part 5 of the Act.
+
+(2) The documents set out in subclause (1) must be served at least 10 working days before the hearing of the creditor's application.
+
+1908 No 89 Schedule 2 former r 837
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 835: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Service of creditor's petition
-
 <a id="DLM158391"></a>
 
-#### 836 Service of creditor's petition on debtor
+#### 836 Debtor's notice of intention to oppose adjudication
 
-(1) A copy of the creditor's petition and the summons to the debtor must be served on the debtor.
+A debtor who intends to oppose the making of an order of adjudication must, by 1 pm on the last working day before the hearing of the creditor's application,—
 
-(2) If the debtor dies before service of the creditor's petition and summons, the Court may order service to be effected on the debtor's administrator or such other person as it thinks fit.
+- (a) file a notice of opposition in [form 94](#DLM160794), together with an affidavit in support of the opposition; and
+- (b) serve a copy of those documents on the applying creditor.
 
-SR 1970/245 r 54
+1908 No 89 Schedule 2 former r 838
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 836: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158393"></a>
 
-#### 837 Service of creditor's petition on trustee or supervisor
+#### 837 Affidavit evidence of applying creditor
 
-A copy of the creditor's petition and the summons to debtor must be served personally on the trustee or supervisor, as the case may be,
+(1) Unless the Court otherwise directs, an applying creditor's evidence of a debt, an act of bankruptcy, or any other material statements may be given by affidavit.
 
-- (a) If the act of bankruptcy alleged is that the debtor has made a disposition of all or substantially all of the debtor's property to a trustee for the benefit of all or any of the debtor's creditors; or
-- (b) If, at the time of the filing of the petition, a proposal under Part [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act has been approved by the Court or a summary instalment order has been made under Part [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act.
+(2) The affidavit must be sworn by or on behalf of the applying creditor not earlier than 3 working days before the date of the hearing of the application.
 
-SR 1970/245 r 51
+1908 No 89 Schedule 2 former r 839
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 837: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
-
-### Debtor's opposition to adjudication
 
 <a id="DLM158396"></a>
 
-#### 838 Debtor's notice of intention to oppose adjudication
+#### 838 Applying creditor's solicitor's certificate as to unpaid debt
 
-A debtor who intends to oppose the making of an order of adjudication must, by 1 pm on the last working day before the hearing of the creditor's petition,
+A certificate by the applying creditor's solicitor to the effect that, after having made due inquiries, the solicitor is satisfied that the debt remains unpaid, may be accepted by the Court as sufficient prima facie evidence that the debt remains unpaid.
 
-- (a) File in Court a notice of opposition in form [95](#DLM160799), together with an affidavit in support of the opposition; and
-- (b) Serve a copy of those documents on the petitioning creditor.
-
-SR 1970/245 r 55
+1908 No 89 Schedule 2 former r 840
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 838: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Evidence relating to creditor's petition
-
 <a id="DLM158399"></a>
 
-#### 839 Affidavit evidence of petitioning creditor
+#### 839 Death of debtor against whom application filed
 
-(1) Unless the Court otherwise directs, a petitioning creditor's evidence of a debt, an act of bankruptcy, or any other material statements may be given by affidavit.
+If a debtor against whom a bankruptcy application is filed dies, the application must, unless the Court otherwise orders, be continued as if the debtor were alive.
 
-(2) The affidavit must be sworn by or on behalf of the petitioning creditor not earlier than the third day before the date of the hearing of the petition.
-
-SR 1970/245 r 34A(1)
+1908 No 89 Schedule 2 former r 841
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 839: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 - Subclause (2) was amended, as from 1 January 2001, by rule [3](../../../secondary-legislation/pco-drafted/2000/254-high-court-amendment-rules-no-2-2000.md#DLM15059) High Court Amendment Rules (No 2) 2000 (SR 2000/254), by substituting the words “not earlier than the third day” for the words “at least 3 days”.
 
 </details>
 
+<a id="DLM1147842"></a>
+
+### Subpart 5 Appointment of Official Assignee
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 5: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
+
+</details>
+
 <a id="DLM158702"></a>
 
-#### 840 Petitioning creditor's solicitor's certificate as to unpaid debt
-
-A certificate by the petitioning creditor's solicitor to the effect that, after having made due inquiries, the solicitor is satisfied that the debt remains unpaid, may be accepted by the Court as sufficient prima facie evidence that the debt remains unpaid.
-
-SR 1970/245 r 34A(2)
-
-<details><summary>Amendment history</summary>
-
-- Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
-
-</details>
-
-### Continuation of proceedings
-
-<a id="DLM158705"></a>
-
-#### 841 Death of debtor against whom petition filed
-
-If a debtor against whom a bankruptcy petition is filed dies, the proceedings in the matter must, unless the Court otherwise orders, be continued as if the debtor were alive.
-
-SR 1970/245 r 54
-
-<details><summary>Amendment history</summary>
-
-- Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
-
-</details>
-
-### Appointment of Official Assignee as receiver and manager
-
-<a id="DLM158708"></a>
-
-#### 842 Applicant to deposit sum for Official Assignee's expenses
+#### 840 Applicant to deposit sum for Official Assignee's expenses
 
 The person who has applied for an order appointing the Official Assignee to be a receiver and manager of all or any part of the debtor's estate must, before the order is made, deposit with the Official Assignee any sum that the Court directs for the Official Assignee's expenses.
 
-SR 1970/245 r 10(1)
+1908 No 89 Schedule 2 former r 842
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 840: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-<a id="DLM158710"></a>
+<a id="DLM158705"></a>
 
-#### 843 Official Assignee may seek additional sum where original deposit insufficient
+#### 841 Official Assignee may seek additional sum where original deposit insufficient
 
-(1) If the sum deposited for the Official Assignee's expenses under rule [842](#DLM158708) is insufficient, the person who paid the deposit must deposit with the Official Assignee any additional sum as the Court may, on the application of the Official Assignee, from time to time direct.
+(1) If the sum deposited for the Official Assignee's expenses under [rule 840](#DLM158702) is insufficient, the person who paid the deposit must deposit with the Official Assignee any additional sum as the Court may, on the application of the Official Assignee, from time to time direct.
 
-(2) If the additional sum is not deposited within 24 hours after the making of the order, the order appointing the Official Assignee as receiver and manager may, on the Official Assignee's application, be discharged by the Court.
+(2) If the additional sum is not deposited within 24 hours after the making of the order, the Official Assignee may apply to have the order appointing the Official Assignee as receiver and manager discharged by the Court.
 
-SR 1970/245 r 10(2)
+1908 No 89 Schedule 2 former r 843
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 841: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-<a id="DLM158712"></a>
+<a id="DLM158708"></a>
 
-#### 844 Notification of order appointing Official Assignee as receiver and manager
+#### 842 Notification of order appointing Official Assignee as receiver and manager
 
 (1) The Registrar must, immediately after the order appointing the Official Assignee as receiver and manager has been made, forward 2 copies of the order to the Official Assignee.
 
@@ -26096,474 +26147,599 @@ SR 1970/245 r 10(2)
 
 (3) The Official Assignee must advertise the Official Assignee's appointment as receiver and manager within 5 working days after the making of the order.
 
-SR 1970/245 r 10(5) to (7)
+1908 No 89 Schedule 2 former r 844
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 842: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+
+</details>
+
+<a id="DLM158710"></a>
+
+#### 843 Repayment of deposits after order of adjudication
+
+(1) If an order of adjudication is made after the Official Assignee is appointed receiver and manager, the Official Assignee must repay to the creditor the deposits made under rules 840 and 841 out of the proceeds of the estate.
+
+(2) If there are insufficient proceeds in the estate to pay the Official Assignee's fees and expenses as receiver and manager, the Official Assignee may keep all or any part of the deposits as payment of those fees and expenses.
+
+1908 No 89 Schedule 2 former r 845
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 843: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
+- Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+
+</details>
+
+<a id="DLM158712"></a>
+
+#### 844 Dismissal of application after order appointing Official Assignee as manager and receiver
+
+If, after an order has been made appointing the Official Assignee as receiver and manager, the application upon which the order was made is dismissed,—
+
+- (a) the Court must, on an application made within 15 working days from the date of the dismissal, make an order relating to any damages or claim arising out of the Official Assignee's appointment; and
+- (b) the Court may make any other order it thinks just.
+
+1908 No 89 Schedule 2 former r 846
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 844: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
+- Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+
+</details>
+
+<a id="DLM1147849"></a>
+
+### Subpart 6 Contributions from bankrupt
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 6: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 
 </details>
 
 <a id="DLM158714"></a>
 
-#### 845 Repayment of deposits after order of adjudication
+#### 845 Application for order under section 147
 
-(1) If an order of adjudication is made after the Official Assignee is appointed receiver and manager, the Official Assignee must repay to the creditor the deposits made under rules [842](#DLM158708) and [843](#DLM158710) out of the proceeds of the estate.
+A creditor who intends to make an application under [section 147](../2006/55-insolvency-act-2006.md#DLM386477) of the Act must give at least 10 working days' notice of that intention to the Official Assignee and to the bankrupt.
 
-(2) If there are insufficient proceeds in the estate to pay the Official Assignee's fees and expenses as receiver and manager, the Official Assignee may keep all or any part of the deposits as payment of those fees and expenses.
-
-SR 1970/245 r 10(3)
+1908 No 89 Schedule 2 former r 851
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 845: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158716"></a>
 
-#### 846 Dismissal of petition after order appointing Official Assignee as manager and receiver
+#### 846 Official Assignee's report
 
-If, after an order has been made appointing the Official Assignee as receiver and manager, the petition upon which the order was made is dismissed,
+(1) If the Official Assignee or a creditor applies for an order under [section 147](../2006/55-insolvency-act-2006.md#DLM386477) of the Act, the Official Assignee must prepare a report as to the circumstances of the bankruptcy, the bankrupt's conduct, and the bankrupt's earning power, responsibilities, and prospects.
 
-- (a) The Court must, on an application made within 15 working days from the date of the dismissal, make an order relating to any damages or claim arising out of the Official Assignee's appointment; and
-- (b) The Court may make any other order it thinks fit.
+(2) At least 5 working days before the time fixed for the hearing, the Official Assignee must lodge the report in the Court, and forward a copy to the bankrupt, and to the applicant, if the applicant is a creditor.
 
-SR 1970/245 r 10(4)
+1908 No 89 Schedule 2 former r 852
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 846: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Arrest of debtor after bankruptcy petition filed
-
 <a id="DLM158719"></a>
 
-#### 847 Application for warrant under section 63 of Act
+#### 847 Official Assignee to notify employer, etc, about proposed assignment or charge
 
-(1) An application for a warrant under section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act must be in form [96](#DLM160902), and need not be verified by affidavit unless required by the Court.
+If it is proposed that an order be made assigning to, or charging in favour of, the Official Assignee any money due or becoming due to the bankrupt by way of wages or salary or from any other source,—
 
-(2) Two copies of the warrant in form [97](#DLM160905) must be lodged with the application.
+- (a) the Official Assignee must notify the employer or other person against whom the assignment or charge is proposed; and
+- (b) the person who is notified may be heard.
 
-SR 1970/245 r 28(2)
+1908 No 89 Schedule 2 former r 853
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 847: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158721"></a>
 
-#### 848 Custody of arrested debtor
+#### 848 Official Assignee to serve order of assignment, etc
 
-(1) A debtor who is arrested under a warrant issued under section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act must be placed into the custody of the superintendent of the prison specified in the warrant.
+The Official Assignee must serve a duplicate of any order assigning or charging in favour of the Official Assignee any money due or becoming due to the bankrupt on the employer or other person against whom the assignment or charge was given.
 
-(2) The superintendent of the prison must produce the debtor before the Court as it may from time to time direct, until the debtor is discharged by the Court.
-
-SR 1970/245 r 29(2)
+1908 No 89 Schedule 2 former r 854
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 848: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Examination of persons before Court during bankruptcy
+<a id="DLM1147855"></a>
 
-<a id="DLM158724"></a>
-
-#### 849 Apprehended person to be brought before Court
-
-(1) The officer who apprehends a person under a warrant in form [100](#DLM160914) must immediately bring the person before the Court for examination.
-
-(2) If the examination cannot be held immediately
-
-- (a) The apprehending officer must deliver the apprehended person into the custody of the superintendent of the prison specified in the warrant; and
-- (b) The superintendent of the prison must receive and keep that person, and must produce the person before the Court as required by the Court.
-
-SR 1970/245 r 31(1)
+### Subpart 7 Compositions during bankruptcy
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 subpart 7: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
+
+</details>
+
+<a id="DLM158724"></a>
+
+#### 849 Application for order approving composition
+
+(1) The Official Assignee may apply to the Court to approve a composition (whether or not the Official Assignee reports in favour of it) if—
+
+- (a) the creditors have passed a confirming resolution in relation to the composition; and
+- (b) the bankrupt does not, within 3 working days from the date of the confirmation, apply to the Court for approval of the composition.
+
+(2) The Official Assignee is not, by making the application, treated as approving the composition.
+
+1908 No 89 Schedule 2 former r 855
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 849: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158726"></a>
 
-#### 850 Apprehending officer to report to Court
+#### 850 Notice to Official Assignee of application to approve composition
 
-(1) The apprehending officer must notify the Court immediately after a person has been apprehended under section [68(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act or delivered into custody, as the case may be.
+Any person, other than the Official Assignee, who applies to the Court to approve a composition must, at least 10 working days before the day appointed for hearing the application, serve notice of the application on the Official Assignee.
 
-(2) The Court must appoint the earliest practicable day for the examination of the apprehended person.
-
-(3) The superintendent of the prison must produce the person for examination at the place and time appointed.
-
-SR 1970/245 r 31(2)
+1908 No 89 Schedule 2 former r 856
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 850: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Contributions from bankrupt towards payment of debts
-
 <a id="DLM158729"></a>
 
-#### 851 Application for order under section 45
+#### 851 Notice of application to approve composition
 
-A creditor who intends to make an application under section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act must give at least 10 working days' notice of that intention to the Official Assignee and to the bankrupt.
+If an application is made to the Court to approve a composition, the Official Assignee must, at least 5 working days before the day appointed for hearing the application, send notice of the application to every creditor whose debt has been proved.
 
-SR 1970/245 r 39(1)
+1908 No 89 Schedule 2 former r 857
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 851: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158731"></a>
 
-#### 852 Official Assignee's report
+#### 852 Official Assignee to account when composition approved
 
-(1) If an application is made for an order under section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act, the Official Assignee must prepare a report as to the circumstances of the bankruptcy, the bankrupt's conduct, and the bankrupt's earning power, responsibilities, and prospects.
+If a composition is approved by the Court, the Official Assignee must account to the bankrupt, or, as the case may be, to the trustee.
 
-(2) At least 5 working days before the time fixed for the hearing, the Official Assignee must lodge the report in the Court, and forward a copy of the report to the bankrupt, and to the applicant, if the applicant is a creditor.
-
-SR 1970/245 r 39(2), (3)
+1908 No 89 Schedule 2 former r 858
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 852: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+
+</details>
+
+<a id="DLM1147861"></a>
+
+### Subpart 8 Irregular transactions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 8: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 
 </details>
 
 <a id="DLM158733"></a>
 
-#### 853 Official Assignee to notify employer, etc, about proposed assignment or charge
+#### 853 Applications by Assignee for cancellation of irregular transactions or retransfer of property or payment of value
 
-If it is proposed that an order be made assigning to, or charging in favour of, the Official Assignee any money due or becoming due to the bankrupt by way of wages or salary or from any other source,
+(1) An application to the Court by the Assignee under [section 206](../2006/55-insolvency-act-2006.md#DLM386967) of the Insolvency Act 2006 (for the cancellation of an irregular transaction) or under [section 207](../2006/55-insolvency-act-2006.md#DLM386968) of that Act (for the retransfer of property or payment of value) must be made by originating application under [Part 4A](#DLM153935) of these rules.
 
-- (a) The Official Assignee must notify the employer or other person against whom the assignment or charge is proposed; and
-- (b) The person who is notified may be heard.
+(2) An application under [section 206](../2006/55-insolvency-act-2006.md#DLM386967) must be in [form 102](#DLM160920).
 
-SR 1970/245 r 39(4)
+(3) An application under [section 207](../2006/55-insolvency-act-2006.md#DLM386968) must be in [form 103](#DLM160923).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 853: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+
+</details>
+
+<a id="DLM1147864"></a>
+
+### Subpart 9 Discharge of bankrupt
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 9: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 
 </details>
 
 <a id="DLM158735"></a>
 
-#### 854 Official Assignee to serve order of assignment, etc
+#### 854 Filing and service of objection to discharge
 
-The Official Assignee must serve a duplicate of any order assigning or charging in favour of the Official Assignee any money due or becoming due to the bankrupt on the employer or other person against whom the assignment or charge was given.
+(1) An objection to a discharge under [section 292](../2006/55-insolvency-act-2006.md#DLM387522) of the Act is entered by filing an objection in [form 96](#DLM160902).
 
-SR 1970/245 r 39(5)
+(2) A creditor who enters an objection to a discharge must serve the objection on the Official Assignee.
+
+1908 No 89 Schedule 2 former r 859
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 854: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Compositions during bankruptcy
-
 <a id="DLM158738"></a>
 
-#### 855 Application for order approving composition
+#### 855 Service, etc, of notice of application for discharge
 
-(1) The Official Assignee may apply to the Court to approve a composition (whether or not the Official Assignee reports in favour of it) if
+At least 15 working days before the hearing date, the bankrupt must—
 
-- (a) The creditors have confirmed the composition; or
-- (b) In any other case, the bankrupt does not within 3 working days from the date of the confirmation apply to the Court for approval of the composition.
+- (a) serve on the Official Assignee, and every creditor whose debt has been proved, notice of application for discharge under [section 294](../2006/55-insolvency-act-2006.md#DLM387525) of the Act; and
+- (b) cause notice of the application and of the hearing date to be advertised.
 
-(2) The Official Assignee is not by making the application deemed to approve of the composition.
-
-SR 1970/245 r 66
+1908 No 89 Schedule 2 former r 860
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 855: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158740"></a>
 
-#### 856 Notice to Official Assignee of application to approve composition
+#### 856 Report of Official Assignee
 
-Any person, other than the Official Assignee, who applies to the Court to approve a composition must, at least 10 working days before the day appointed for hearing the application, serve notice of the application on the Official Assignee.
+At least 5 working days before the hearing date, the Official Assignee must—
 
-SR 1970/245 r 67
+- (a) lodge in the Court a copy of the Official Assignee's report under [section 296](../2006/55-insolvency-act-2006.md#DLM387528) of the Act; and
+- (b) serve a copy of the report on the bankrupt and all creditors known to the Official Assignee.
+
+1908 No 89 Schedule 2 former r 861
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 856: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158742"></a>
 
-#### 857 Notice of application to approve composition or scheme
+#### 857 Opposition by creditor to discharge
 
-If an application is made to the Court to approve a composition or scheme, the Official Assignee must, at least 5 working days before the day appointed for hearing the application, send notice of the application to every creditor whose debt has been proved.
+A creditor who intends to oppose the discharge of a bankrupt on grounds other than those specified in the Official Assignee's report must file and serve on the Official Assignee and the bankrupt a notice of the creditor's intended opposition and the grounds of opposition by 1 pm on the day before the hearing.
 
-SR 1970/245 r 68
+1908 No 89 Schedule 2 former r 862
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 857: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158744"></a>
 
-#### 858 Official Assignee to account when composition approved
+#### 858 Conditions affecting salary, etc, after order of discharge
 
-If a composition is approved by the Court, the Official Assignee must account to the bankrupt, or, as the case may be, to the trustee.
+(1) The Official Assignee must notify the bankrupt's employer of the Official Assignee's intention to ask the Court to impose a condition that affects any salary or wages that may, after the date of the order of discharge, become due to the bankrupt.
 
-SR 1970/245 r 71
+(2) The Official Assignee must notify the employer of an order made under [section 298](../2006/55-insolvency-act-2006.md#DLM387530) of the Act before receiving payment of any salary or wages.
+
+1908 No 89 Schedule 2 former r 863
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 858: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Discharge of bankrupt
-
 <a id="DLM158747"></a>
 
-#### 859 Filing and service of objection to discharge
+#### 859 Annulment of adjudication to be advertised
 
-(1) An objection to a discharge under section [107(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act is entered by filing in the Court an objection in form [101](#DLM160917).
+The Official Assignee must immediately cause a notice of an order annulling an adjudication to be advertised.
 
-(2) A creditor who enters an objection to a discharge must serve the objection on the Official Assignee.
-
-SR 1970/245 r 73
+1908 No 89 Schedule 2 former r 864
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 859: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+
+</details>
+
+<a id="DLM1147872"></a>
+
+### Subpart 10 Proposals
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 10: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 
 </details>
 
 <a id="DLM158749"></a>
 
-#### 860 Service, etc, of notice of application for discharge
+#### 860 Proposal and statement of affairs and affidavit
 
-At least 15 working days before the hearing date, the bankrupt must
+A proposal under [subpart 2](../2006/55-insolvency-act-2006.md#DLM387562) of Part 5 of the Act must be in [form 97](#DLM160905) and must be accompanied by a statement of affairs and affidavit in [form 98](#DLM160908).
 
-- (a) Serve on the Official Assignee, and every creditor whose debt has been proved, notice of application for discharge under section [108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act; and
-- (b) Cause notice of the application and of the hearing date to be advertised.
-
-SR 1970/245 r 75
+1908 No 89 Schedule 2 former r 865
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 860: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158751"></a>
 
-#### 861 Report of Official Assignee
+#### 861 Trustee's report on proposal
 
-At least 5 working days before the time fixed for the hearing, the Official Assignee must
+The trustee must file a report in [form 99](#DLM160911) with the application for approval under [section 333](../2006/55-insolvency-act-2006.md#DLM387576) of the Act.
 
-- (a) Lodge in the Court a copy of the Official Assignee's report under section [109(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act; and
-- (b) Serve a copy of the report on the bankrupt and every creditor known to the Official Assignee.
-
-SR 1970/245 r 76
+1908 No 89 Schedule 2 former r 866
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 861: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+
+</details>
+
+<a id="DLM1147876"></a>
+
+### Subpart 11 Insolvent deceased estates
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 11: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 
 </details>
 
 <a id="DLM158753"></a>
 
-#### 862 Opposition by creditor to discharge
+#### 862 Application for order to administer under Part 6 of Act
 
-A creditor who intends to oppose the discharge of a bankrupt on grounds other than those specified in the Official Assignee's report must file and serve on the Official Assignee and the bankrupt a notice of the creditor's intended opposition by 1 pm on the day before the hearing.
+An application for an order to administer under [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of the Act must be by originating application.
 
-SR 1970/245 r 77
+1908 No 89 Schedule 2 former r 867
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 862: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158755"></a>
 
-#### 863 Conditions affecting salary, etc, after order of discharge
+#### 863 Application by creditor or beneficiary
 
-(1) The Official Assignee must notify the bankrupt's employer of the Official Assignee's intention to ask the Court to impose a condition that affects any salary or wages that may, after the date of the order of discharge, become due to the bankrupt.
+(1) Notice of an application under [section 381](../2006/55-insolvency-act-2006.md#DLM387748) of the Act must be given by serving on the administrator, or, if no administrator has been appointed, on those persons that the Court directs, a copy of the application together with a copy of any supporting affidavit.
 
-(2) Before the Official Assignee may receive payment of any of the bankrupt's salary or wages under an order made under section [110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act, the Official Assignee must notify the employer by whom the money is payable to the bankrupt of the order.
+(2) The Court may, within such time as the Court requires, direct the administrator to file the account in [form 100](#DLM160914) if—
 
-SR 1970/245 r 78
+- (a) an application is made by a creditor, or any person beneficially interested, after a request has been made to an administrator; and
+- (b) the administrator, having been requested in writing to apply, has failed to make an application within 15 working days after receiving the request.
+
+1908 No 89 Schedule 2 former r 868
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 863: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
-
-### Annulment of adjudication
 
 <a id="DLM158758"></a>
 
-#### 864 Annulment of adjudication to be advertised
+#### 864 Duty of Registrar
 
-The Official Assignee must immediately cause a notice of every order annulling an adjudication to be advertised.
+If an order is made under [section 379](../2006/55-insolvency-act-2006.md#DLM387746) or [381](../2006/55-insolvency-act-2006.md#DLM387748) of the Act, the Registrar must send to the appointee and to the Commissioner of Inland Revenue a copy of the order and of the account specified in [section 380(3)](../2006/55-insolvency-act-2006.md#DLM387747) of the Act.
 
-SR 1970/245 r 82
+1908 No 89 Schedule 2 former r 869
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 864: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Proposals
-
 <a id="DLM158761"></a>
 
-#### 865 Proposal and statement of affairs and affidavit
+#### 865 Duty of administrator where order made
 
-A proposal under Part [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act must be in form [103](#DLM160923) and must be accompanied by a statement of affairs and affidavit in form [104](#DLM160926).
+If an order has been made under [section 379](../2006/55-insolvency-act-2006.md#DLM387746) or [381](../2006/55-insolvency-act-2006.md#DLM387748) of the Act,—
 
-SR 1970/245 r 83
+- (a) the administrator must immediately send an account of the administrator's dealings and administration of the deceased estate to the appointee; and
+- (b) the administrator must, at the same time, give whatever particulars of the affairs of the deceased that are required by the appointee.
+
+1908 No 89 Schedule 2 former r 870
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 865: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158763"></a>
 
-#### 866 Trustee's report on proposal
+#### 866 Person who has intermeddled in estate may be ordered to give particulars
 
-The trustee must file a report in form [105](#DLM160928) with the application for approval under section [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act.
+The Court may, on an appointee's application, direct that an account be made, verified, and given by any person the Court considers has administered or otherwise intermeddled with all or any part of the deceased's property, if—
 
-SR 1970/245 r 85
+- (a) an order has been made under [section 379](../2006/55-insolvency-act-2006.md#DLM387746) or [381](../2006/55-insolvency-act-2006.md#DLM387748) of the Act; and
+- (b) it appears to the Court that no administrator exists and the appointee is unable to find any person willing to give the particulars required by [rule 865](#DLM158761).
+
+1908 No 89 Schedule 2 former r 871
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 866: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Insolvent deceased estates
-
 <a id="DLM158766"></a>
 
-#### 867 Application for order to administer under Part [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of Act
+#### 867 Administration election
 
-An application for an order to administer under Part [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act must be by originating application.
-
-SR 1970/245 r 87
+A certificate by Public Trust or the Maori Trustee recording an election to administer an insolvent estate under [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of the Act must be in [form 101](#DLM160917).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 867: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+
+</details>
+
+<a id="DLM1147884"></a>
+
+### Subpart 12 Appeals
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 12: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 
 </details>
 
 <a id="DLM158768"></a>
 
-#### 868 Application by creditor or beneficiary
+#### 868 Applications to vary or discharge order or decision of Registrar or District Court Judge
 
-(1) Notice of an application under section [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act must be given by serving on the administrator, or, if no administrator has been appointed, on such persons as the Court directs, a copy of the application together with a copy of any supporting affidavit.
+(1) An application to the Court under [section 414](../2006/55-insolvency-act-2006.md#DLM387790) of the Act to vary or discharge the order or decision of a Registrar or District Court Judge under [section 413](../2006/55-insolvency-act-2006.md#DLM387789) of the Act must be filed,—
 
-(2) The Court may, within such time as the Court requires, direct the administrator to file the account in form [106](#DLM160932) if
+- (a) if it is made by a party who was present or represented when the order was made or the decision given, within 5 working days after the making of the order or the giving of the decision; or
+- (b) if it is made by a party who was not then present or represented, within 5 working days after the receipt by the party of notice of the order or decision.
 
-- (a) An application is made by a creditor, or any person beneficially interested after a request has been made to an administrator; and
-- (b) The administrator has failed to make an application within 21 working days.
+(2) The application does not stay proceedings unless a Judge, the Registrar, or the District Court Judge otherwise orders.
 
-SR 1970/245 r 89
+1908 No 89 Schedule 2 former r 872
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 868: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158770"></a>
 
-#### 869 Duty of Registrar where order made
+#### 869 Appeals to Court of Appeal
 
-If an order is made under section [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or section [158](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act, the Registrar must send to the appointee and to the Commissioner of Inland Revenue a copy of the order and of the account specified in section [154(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act.
+(1) The Court of Appeal (Civil) Rules 2005, so far as they are applicable and with any necessary modifications, apply to appeals to the Court of Appeal under [section 414](../2006/55-insolvency-act-2006.md#DLM387790) of the Act.
 
-SR 1970/245 r 92
+(2) The Official Assignee of the bankrupt's property is a party to an appeal.
+
+1908 No 89 Schedule 2 former r 873
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 869: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
+
+</details>
+
+<a id="DLM1147888"></a>
+
+### Subpart 13 Official Assignee
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 13: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 
 </details>
 
 <a id="DLM158772"></a>
 
-#### 870 Duty of administrator where order made
+#### 870 Applications to Court by Official Assignee
 
-If an order has been made under section [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or section [158](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act,
+An application by the Official Assignee to the Court may be made personally, by counsel, or by any agent duly appointed under paragraph (t) of [Schedule 1](../2006/55-insolvency-act-2006.md#DLM387876) of the Act.
 
-- (a) The administrator must immediately send to the appointee, an account of the administrator's dealings and administration of the deceased estate; and
-- (b) The administrator must, at the same time, give particulars of the affairs of the deceased as may be required by the appointee.
-
-SR 1970/245 r 93
+1908 No 89 Schedule 2 former r 874
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 870: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM158774"></a>
 
-#### 871 Person who has intermeddled in estate may be ordered to give particulars
+#### 871 Official Assignee's liability for costs
 
-The Court may, on an appointee's application, direct that an account be made, verified, and given by any person whom the Court considers has administered or otherwise intermeddled with all or any part of deceased's property, if
+Unless the Court otherwise directs, the Official Assignee is not personally liable for costs if—
 
-- (a) An order has been made under section [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or section [158](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act; and
-- (b) It appears to the Court that no administrator exists and the appointee is unable to find any person willing to give the particulars required by rule [870](#DLM158772).
+- (a) proceedings are brought against the Official Assignee representing the estate of the bankrupt; or
+- (b) the Official Assignee is made a party to a proceeding on the application of another party.
 
-SR 1970/245 r 94
+1908 No 89 Schedule 2 former r 875
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 871: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
-### Appeals, etc
+<a id="DLM1147892"></a>
 
-<a id="DLM158777"></a>
-
-#### 872 Applications to vary or discharge order or decision of Registrar or District Court Judge
-
-(1) Every application to a Judge to vary or discharge the order or decision of a Registrar or District Court Judge made under section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Act must be filed,
-
-- (a) If it is made by a party who was present or represented when the order was made or the decision given, within 5 working days after the making of the order or the giving of the decision; or
-- (b) If it is made by a party who was not then present or represented, within 5 working days after the receipt by the party of notice of the order or decision.
-
-(2) The application does not stay proceedings unless a Judge, the Registrar, or the District Court Judge otherwise orders.
-
-SR 1970/245 r 16
+### Subpart 14 District Court filings
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 subpart 14: inserted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
+
+</details>
+
+<a id="DLM158777"></a>
+
+#### 872 Filing decisions of District Court
+
+(1) If, under the Act, an application relating to bankruptcy may be filed in a District Court, the Registrar of that Court must forward to the nearest High Court a certified copy of the decision of that Court.
+
+(2) The certified copy of the decision of the District Court must be filed by the Registrar and forms part of the proceedings of the High Court.
+
+1908 No 89 Schedule 2 former r 876
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 872: substituted, on 3 December 2007, by [rule 6](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974347) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Part 16 (comprising rr 819 to 876) was inserted, as from 1 February 2000, by rule [2](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM302394) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
@@ -29614,18 +29790,15 @@ Rule [814(2)](#DLM158334)
 
 <a id="DLM160776"></a>
 
-### 89 Request for Issue of Bankruptcy Notice
+### 89 Request for issue of bankruptcy notice
 
-Rule [827](#DLM158367)
+[r 826(1)](#DLM158364)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
-
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.89_gph.1929_v1.jpg) 1\. I, \[Full name, address, and description of judgment creditor\] request that a bankruptcy notice be issued by this Court against \[Full name, address, and description of judgment debtor\]. 2. \[Full name of judgment debtor\] has for the greater part of the past 6 months resided at \[Full address\] OR carried on business at \[Full address\] within the district of this Court OR, as the case may be, following rule 833. 3. I produce a certified copy of a final judgment against \[Name of judgment debtor\], obtained by me in the \[Name\] Court on \[Date\]. 4. Execution on the judgment has not been stayed. Dated at \[Place\] \[Date\]. (Solicitor for) Judgment Creditor. To the Registrar of the High Court at \[Place\]. Note: If the judgment debtor resides at a place other than the debtor's place of business, both addresses should be inserted.
+![Form 89 Request for issue of bankruptcy notice](89-judicature-act-1908/judicaturesch2sch1form89.jpg) Complete in accordance with the requirements of rule 823. To the Registrar of the High Court at \[place\] 1 I, \[full name, address, description of judgment creditor\], request that the Court issue a bankruptcy notice against \[full name, address, description of judgment debtor\]. 2 If rule 831 requires a different statement, include that instead of this statement. The judgment debtor, \[name\], has, for the greater part of the past 6 months, resided at \[full address\] or carried on business at \[full address\]\*. \*Include this address if the judgment debtor resides at a place other than the debtor's place of business, otherwise omit. 3 I produce a certified copy of a final judgment/final order\* against \[name of judgment debtor\], obtained by me in the \[name\] Court on \[date\]. \*Select one. 4 Execution on the judgment has not been stayed. Dated: Signed: (judgment creditor/solicitor for judgment creditor\*) \*Select one.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 89: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
@@ -29634,14 +29807,15 @@ Rule [827](#DLM158367)
 
 ### 90 Bankruptcy notice
 
-r 827(a)
+[r 826(3)](#DLM158364)
 
-![Image](89-judicature-act-1908/reg_nzl_pub.2004_320_end_sch.2_gph.23_v1.jpg)
+![Form 90 Bankruptcy notice](89-judicature-act-1908/judicaturesch2sch1form90a.jpg) Complete this notice in accordance with the requirements of rule 823. 1 Within \[10 working days, or, if the notice is served outside New Zealand, the period specified in the order for service\] after you are served with this notice (excluding the day of service)— (a) you must pay to the judgment creditor, \[full name, address\], \[amount\], either in person or at the address for service of the judgment creditor (or the solicitor for the judgment creditor). This amount is the amount the judgment creditor claims is due (or remains unpaid) on a final judgment or final order, on which execution has not been stayed, that the judgment creditor obtained against you in the \[name\] Court on \[date\]; or (b) you must secure or enter into a new formal agreement for the amount referred to in paragraph (a) to the judgment creditor’s satisfaction or to the satisfaction of the High Court; or (c) you must satisfy the High Court that you have a counterclaim, set-off, or cross-demand against the judgment creditor— (i) that equals or exceeds the amount claimed by the judgment creditor; and (ii) that you could not put forward in the action or proceeding in which the judgment or order was obtained. 2 The judgment creditor also claims costs against you of \[amount\], including a fee for filing a request for this notice of \[amount\] and a fee of $150 for serving this notice. 3 A copy of the judgment referred to in paragraph 1 is attached. Notes Please carefully read the following information. Consequences of not complying with notice If you do not comply with paragraph 1, you will have committed an act of bankruptcy on which bankruptcy proceedings may be taken against you. Procedure for counterclaiming, etc If you consider you have a counterclaim, set-off, or cross-demand against the judgment creditor that comes within paragraph 1(c), you must apply to the High Court to set aside this notice. You must apply within 10 working days from the date of receiving this notice. Your application must be supported by affidavit. You must, within the same time, also serve a copy of the application and supporting affidavit on the judgment creditor. Costs If you do not dispute the claim for costs, you must, within 10 working days, pay the costs claimed to the judgment creditor, either in person or at the address for service of the judgment creditor, or the solicitor for the judgment creditor, unless— (a) the amount claimed has been secured or has become the subject of a new formal agreement to the judgment creditor’s satisfaction or to the satisfaction of the High Court; or (b) the amount of any counterclaim, set-off, or cross-demand that you advance is sufficient to cover the costs claimed as well as the amount specified in paragraph 1(a). If you dispute the claim for costs, you must, within 10 working days, apply to the High Court to fix costs. If you do not pay the costs claimed or dispute the claim for costs, you will commit an act of bankruptcy for which you may be adjudicated bankrupt. This notice is issued by \[name, address of judgment creditor\] in person/by \[full name and address for service of solicitor for judgment creditor\]\*. \*Select one. Note: The amount claimed for costs in paragraph 2 must be determined as if the proceeding were a category 2 proceeding specified in Schedule 2 of the High Court Rules and the time allocation were the time allocation for item 18 and band B specified in Schedule 3 of the High Court Rules.
 
-![Image](89-judicature-act-1908/reg_nzl_pub.2004_320_end_sch.2_gph.24_v1.jpg)
+![Form 90 Bankruptcy notice](89-judicature-act-1908/judicaturesch2sch1form90b.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 90: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 - Form 90 was substituted, as from 1 November 2004, by rule [27(1)](../../../secondary-legislation/pco-drafted/2004/320-high-court-amendment-rules-2004.md#DLM289100) High Court Amendment Rules 2004 (SR 2004/320).
 
@@ -29649,36 +29823,30 @@ r 827(a)
 
 <a id="DLM160784"></a>
 
-### 91 Debtor's Petition
+### 91 Creditor's application for adjudication order
 
-Rule [831(1)](#DLM158378)
+[r 829(1)](#DLM158372)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
-
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.91_gph.1933_v1.jpg) 1\. I, \[Full name, address, and description of debtor\] petition to be adjudged a bankrupt, as I am unable to pay my debts. 2. I have previously resided at \[Full addresses within last 12 months\]. 3. I have carried on business within the last 12 months under \[Name of business\]. 4. The majority of my creditors are in \[Place\]. Dated at \[Place\] \[Time and Date. Debtor Witness: (Deputy) Registrar or Solicitor or Justice of the Peace.
+![Form 91 Creditor's application for adjudication order](89-judicature-act-1908/judicaturesch2sch1form91.jpg) Complete this application in accordance with the requirements of rule 823. To the Registrar of the High Court at \[place\] and To \[full name of debtor\] This document notifies you that— 1 The creditor of \[full name, address of debtor\] will on \[date\] at \[time\] ask the Court to make orders— (a) adjudicating \[full name of debtor\] bankrupt; and (b) as to costs. 2 The creditor claims that— (a) the debtor has, for the greater part of the past 6 months, resided at/carried on business at \[full address\]\* \[or state other relevant facts under rule 831\]; and \*Select one. (b) the debtor owes the creditor \[amount and particulars of debt, including when it is payable\]; and (c) the debtor has committed an available act of bankruptcy, as follows: \[state particulars, including date, of the act of bankruptcy\]; and (d) the creditor has no security for the debt/is a secured creditor as follows: \[state particulars of the security\].\* \*Select one. 3 The creditor’s name and address is \[creditor’s full name and address\]. Dated at \[place, date\] Applicant creditor: Witness: Signed: (Deputy Registrar/Registrar/solicitor/Justice of the Peace)\* \*Select one.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 91: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM160787"></a>
 
-### 92 Creditor's Petition
+### 92 Affidavit supporting creditor's application for adjudication
 
-Rule [831(1)](#DLM158378)
+[r 829(2)](#DLM158372)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
-
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.92_gph.1935_v3.jpg) I, \[Full name, address, and description of creditor\] say: 1. \[Full name, address, and description of debtor\] (the debtor) has for the greater part of the past 6 months resided at \[Full address\] OR carried on business at \[Full address\] within the district of this Court OR, as the case may be, following rule 833. 2. The debtor owes me \[Amount and particular of debt, including when payable\]. 3. The debtor has committed an available act of bankruptcy, as follows: \[Particulars (including date) of the act of bankruptcy\]. 4. I have no security for the debt OR I am a secured creditor as follows: \[Particulars of the security\]. The creditor seeks: (a) An order adjudicating \[Full name of debtor\] bankrupt: (b) Costs. Dated at \[Place\] \[Date\]. Petitioning Creditor.Witness. (Deputy) Registrar or Solicitor or Justice of the Peace.
+![Form 92 Affidavit supporting creditor's application for adjudication](89-judicature-act-1908/judicaturesch2sch1form92.jpg) Complete this affidavit in accordance with the requirements of rule 823. Select the statement that applies. Statement A I, \[full name, address, description of applying creditor\], the applicant, swear that the statements I make in the accompanying application are, to the best of my knowledge, information, and belief, true. Statement B I, \[full name, address, description\], being a person having knowledge of the facts to which the accompanying application relates, swear that the statements in the application are, to the best of my knowledge, information, and belief, true. Signed: (applicant creditor/deponent\*) \*Select one. Sworn at \[place, date\] Before me: \[name, signature\] (A solicitor of the High Court of New Zealand/Registrar/Deputy Registrar\*) \*Select one. Note: If the applicant cannot state on oath that the statements in the application are, to the best of the applicant’s knowledge and belief, true, the applicant must set out the statements that the applicant can swear to the truth of, and file a further affidavit by some person or persons who can swear to the truth of, the remaining statement(s).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 92: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 - Form 92 was amended, as from 1 July 2002, by rule [23](../../../secondary-legislation/pco-drafted/2002/132-high-court-amendment-rules-2002.md#DLM126769) High Court Amendment Rules 2002 (SR 2002/132) by inserting, below the words “Petitioning Creditor”, the word “Witness”.
 
@@ -29686,34 +29854,32 @@ Rule [831(1)](#DLM158378)
 
 <a id="DLM160791"></a>
 
-### 93 Affidavit Verifying Petition
+### 93 Summons to debtor
 
-Rule [831(2)](#DLM158378)
+[r 829(2)](#DLM158372)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
+![Form 93 Summons to debtor](89-judicature-act-1908/judicaturesch2sch1form93a.jpg) Complete this summons in accordance with the requirements of rule 823. To \[full name, address, description of debtor\] 1 You are summoned to attend before the High Court at \[place, time, date\] (the hearing date). 2 \[Full name, address, description of applicant\] has filed an application in this Court to adjudicate you bankrupt. 3 The Court will consider whether you should be adjudicated bankrupt— (a) on the following grounds: \[specify grounds\]; and (b) on the evidence contained in the affidavit filed in support of the application. 4 If, by the hearing date, you have not paid the amount of \[amount specified in the creditor’s application\] to the applicant, either in person or at the address for service of the applicant (or solicitor for the applicant), and you have not paid or disputed the amount of the costs claimed by the applicant in the bankruptcy notice served on you, the applicant is entitled to ask the Court to adjudicate you bankrupt. 5 The applicant also claims costs against you of \[amount\], including a fee for filing this summons of \[amount\] and a fee of $150 for serving this summons. 6 If you intend to oppose the making of an order adjudicating you bankrupt you must, by 1 pm on the last working day before the hearing of the application, take the following steps: (a) file a notice of opposition in form 94, together with an affidavit in support of the opposition; and (b) serve a copy of those documents on the applicant creditor. 7 If you do not dispute the claim for costs you must, by the hearing date, pay the costs claimed by the applicant, either in person or at the address for service of the applicant (or the solicitor for the applicant). 8 If you dispute the claim for costs, you may— (a) before the hearing date, apply to the Court to fix costs; or (b) at the hearing, apply orally to the Court to fix costs. 9 You are not required to attend the hearing and no warrant will be issued if you do not attend, but if you do not attend the hearing the Court will proceed in your absence. Dated: Signed: (Registrar/Deputy Registrar\*) \*Select one. This summons is issued by \[full name and address for service of applicant\] in person/by \[full name and address for service of solicitor for applicant\]\*. \*Select one. Note: The amount claimed for costs in paragraph 5 must be determined as if the proceeding were a category 2 proceeding specified in Schedule 2 of the High Court Rules and the time allocation were the time allocation for item 19 and band B specified in Schedule 3 of the High Court Rules.
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.93_gph.1937_v2.jpg) I, \[Full name, address, and description of petitioning creditor\], the petitioner named in the petition swear that the several statements in the accompanying petition are to the best of my knowledge, information, and belief, true. OR I \[Full name, address, and description\], being a person having knowledge of the facts to which the accompanying petition relates) swear that the several statements in the petition are to the best of my knowledge, information, and belief, true. Sworn at \[Place\] \[Date\]. Petitioning Creditor/Deponent. Before me: A Solicitor of the High Court of New Zealand or (Deputy) Registrar of the High Court of New Zealand or Notary Public. Note: If the petitioner cannot depose that the several statements in the petition are to the best of the petitioner's knowledge and belief true, the petitioner must set out the statements to the truth of which the petitioner can depose, and file a further affidavit by some person or persons who can depose to the truth of the remaining statement.
+![Form 93 Summons to debtor](89-judicature-act-1908/judicaturesch2sch1form93b.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 93: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM160794"></a>
 
-### 94 Summons to debtor
+### 94 Notice by debtor of intention to oppose application
 
-r 831(2)
+[r 836](#DLM158391)
 
-![Image](89-judicature-act-1908/reg_nzl_pub.2004_320_end_sch.3_gph.25_v1.jpg)
-
-![Image](89-judicature-act-1908/reg_nzl_pub.2004_320_end_sch.3_gph.26_v1.jpg)
+![Form 94 Notice by debtor of intention to oppose application](89-judicature-act-1908/judicaturesch2sch1form94.jpg) Complete this notice in accordance with the requirements of rule 823. To \[full name and address for service of (solicitor for) the applicant creditor\] and the Registrar of the Court at \[place\] This document notifies you that— 1 I, \[full name, address, description of debtor\], intend to oppose the making of an order of adjudication as sought in the application. 2 I intend to dispute the applicant creditor’s debt/the act of bankruptcy\*— (a) on the following grounds: \[specify grounds\]; and (b) on the evidence contained in the affidavit filed in support of this notice. \*Select one. 3 For this paragraph, select the statement that applies. Statement A I dispute the claim for costs and now apply to the Court to fix costs on the following grounds: \[specify grounds\]. Statement B I dispute the claim for costs and will apply orally to the Court to fix costs at the hearing. Dated: Signed: (debtor)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 94: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 - Form 94 was substituted, as from 1 November 2004, by rule [27(2)](../../../secondary-legislation/pco-drafted/2004/320-high-court-amendment-rules-2004.md#DLM289100) High Court Amendment Rules 2004 (SR 2004/320).
 
@@ -29721,156 +29887,143 @@ r 831(2)
 
 <a id="DLM160799"></a>
 
-### 95 Notice by Debtor of Intention to Oppose Petition
+### 95 Warrant to search for and seize bankrupt's property under section 150 or 151 of Insolvency Act 2006
 
-Rule [838(a)](#DLM158396)
+[r 822(5)](#DLM158356)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
-
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.95_gph.1941_v2.jpg) Take notice that 1. I, \[Full name, address, and description of debtor\] intend to oppose the making of an order of adjudication as sought in the petition. 2. I intend to dispute the petitioning creditor's debt OR the act of bankruptcy, as the case may be, (a) On the following grounds: (i) \[Ground\]: (ii) \[Ground\]: (iii) \[Ground\]; AND (b) On the evidence contained in the affidavit filed in support of this notice. Dated at \[Place\] \[Date\]. Debtor. To \[Full name and address for service of (solicitor for the) petitioner\]. And to the Registrar of the Court at \[Place\].
+![Form 95 Warrant to search for and seize bankrupt's property under section 150 or 151 of Insolvency Act 2006](89-judicature-act-1908/judicaturesch2sch1form95.jpg) To \[the Official Assignee or other authorised person\] 1 \[Full name, address, description of bankrupt\] was adjudicated a bankrupt on \[date\]. 2 You and your assistants are authorised to— (a) enter and search \[specify locality\]; and (b) seize all or any part of the property of the bankrupt in the custody or possession of the bankrupt or any other person; and (c) if necessary to effect that seizure,— (i) to break open any building or room of the bankrupt where the bankrupt is believed to be; and (ii) to break open any building, room, or receptacle of the bankrupt where any of the bankrupt’s property is believed to be; and (iii) to seize and take possession of that property; and (d) Include this paragraph only in a warrant under section 150 of the Insolvency Act 2006, otherwise omit. seize any document relating to the bankrupt’s property, conduct, or dealings. 3 You must safely detain and keep in your possession anything that you have seized until it is disposed of or dealt with by the Official Assignee in accordance with the insolvency Act 2006. Dated: Signed: (Registrar/Deputy Registrar\*) \*Select one.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 95: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM160902"></a>
 
-### 96 Application for Warrant
+### 96 Notice of objection
 
-Rule [847(1)](#DLM158719)
+[r 854(1)](#DLM158735)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
-
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.96_gph.1943_v2.jpg) I, \[Full name, address, and description of creditor\] OR Official Assignee apply for a warrant under \[section reference\] of the Insolvency Act 1967 (a) On the following grounds: (i) \[Ground\]: (ii) \[Ground\]: (iii) \[Ground\]; AND (b) On the evidence contained in the affidavit filed in support of this application. Dated at \[Place\] \[Date\]. Creditor/Official Assignee. To the Registrar of the High Court at \[Place\].
+![Form 96 Notice of objection](89-judicature-act-1908/judicaturesch2sch1form96.jpg) Complete this notice in accordance with the requirements of rule 823. This document notifies you that I, the Official Assignee/\[full name, address, description of creditor\]\*, object to the automatic discharge of the bankrupt. \*Select one. Omit the following sentence if the Official Assignee is objecting. A copy of the order of the Court permitting the objection is attached. Dated: Signed: (Official Assignee/Deputy Official Assignee/creditor\*) \*Select one.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 96: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM160905"></a>
 
-### 97 Warrant for Arrest of Debtor or Bankrupt
+### 97 Proposal by insolvent to creditors under Part 5, subpart 2, of the Insolvency Act 2006
 
-Rule [847(2)](#DLM158719)
+[r 860](#DLM158749)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
-
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.97_gph.1945_v2.jpg) To every constable or to a bailiff of the District Court at \[Place\]. And to the superintendent of the prison at \[Place\]. 1. The Official Assignee OR \[Full name, address, and description of creditor\] has satisfied the Court that \[Full name, address, and description of debtor or bankrupt\] (the debtor) is about to go abroad or quit the debtor's place of residence with a view to defeating, delaying, or embarrassing proceedings under the Insolvency Act 1967. 2. You, the executing constable or bailiff, must (a) Take the debtor into custody; AND (b) Deliver the debtor to the superintendent of the above-named prison. 3. You, the superintendent, must (a) Receive the debtor; AND (b) Produce the debtor before the Court as it may from time to time direct; AND (c) Keep the debtor safely in the prison until the debtor finds sureties to the satisfaction of the Court that the debtor will appear; AND (d) Attend from time to time as the Court may order until the debtor is discharged by the Court. Dated at \[Place\] \[Date\]. (Deputy) Registrar. Note: If the warrant is issued during a vacation, or the absence of the Judge, etc, the Registrar should state the fact.
+![Form 97 Proposal by insolvent to creditors under Part 5, subpart 2, of the Insolvency Act 2006](89-judicature-act-1908/judicaturesch2sch1form97.jpg) I, \[full name, address, description of insolvent person\] (the insolvent), submit the following proposal under the Insolvency Act 2006: 1 That payment/satisfaction\* of my debts to the secured creditors will be made in the following manner: \[specify terms of proposal in respect of secured claims\]. \*Select one. 2 That payment/satisfaction\* of debts directed by the Insolvency Act 2006 to be paid in priority to all other debts in the distribution of the property of a bankrupt will be made as follows: \[specify terms of proposal in respect of preferred claims\]. \*Select one. 3 That provision for payment of all proper fees and expenses of the trustee on and incidental to the proceedings arising out of the proposal will be made in the following manner: \[specify terms of proposal in respect of the fees and expenses of the trustee\]. 4 For this paragraph, select the statement that applies. Statement A That a dividend of \[amount\] will be paid on all unsecured debts. Statement B That the terms of the proposal in respect of unsecured claims are as follows: \[specify terms\]. 5 \[Specify the terms of any other offer, otherwise omit this paragraph.\] 6 That the money payable under this proposal will be paid over to the trustee, \[full name, address\], and the payment of the money will be secured in the following manner: \[list full names and addresses of sureties, if any, and specify the terms of any proposed security or charge or guarantee\]. 7 That \[full name, address\] is willing to act as trustee in terms of this proposal. Dated: Signed: (insolvent) I am willing to act as trustee in terms of this proposal. Dated: Signed: (trustee)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 97: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM160908"></a>
 
-### 98 Warrant of Seizure under Section [64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or Section [65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+### 98 Statement of affairs and affidavit
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
+[r 860](#DLM158749)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.98_gph.1947_v2.jpg) To \[Name of authorised person\]. 1. \[Full name, address, and description of bankrupt\] was adjudicated a bankrupt on \[Date\] OR \[Full name, address and description of creditor\] has filed a bankruptcy petition against \[Full name, address, and description of debtor\]. 2. You and your assistants are authorised to (a) Seize all or any part of the property of the bankrupt OR debtor (as the case may be) in the custody or possession of that person or of any other person; AND (b) If necessary to effect that seizure, (i) To break open any building or room of the bankrupt or debtor where the bankrupt or debtor is supposed to be; AND (ii) To break open any building or receptacle of the bankrupt or debtor where any of the bankrupt's or debtor's property is supposed to be; AND (iii) To seize and take possession of that property. 3. You must safely detain and keep in your possession anything that you have seized until it is disposed of or dealt with by the Official Assignee in accordance with the provisions of the Insolvency Act 1967. Dated at \[Place\] \[Date\]. (Deputy) Registrar.
+![Form 98 Statement of affairs and affidavit](89-judicature-act-1908/judicaturesch2sch1form98.jpg) Statement showing the assets, debts, and liabilities of \[full name, address, description of insolvent person\] (the insolvent). Assets $ Stock-in-trade at \[place\], estimated at Book debts, estimated to produce Cash in hand Cash in \[name of bank\] Furniture and other personal property according to list attached and marked “A” Real property according to list attached and marked “B” Surplus from securities in hands of secured creditors Other assets Total assets Debts and liabilities Unsecured creditors according to list attached and marked “C” Secured creditors according to list attached and marked “D” Less estimated value of securities Surplus Other liabilities according to list attached and marked “E” Total debts I, \[full name, address, description of insolvent person\], swear that the above statement and the lists marked “A”, “B”, “C”, “D”, and “E” are a correct statement of my assets, debts, and liabilities, the names and addresses of my creditors, and the securities held by them. Sworn at \[place, date\] (insolvent person) Before me: \[name, signature\] (A solicitor of the High Court of New Zealand/Registrar/Deputy Registrar/Notary Public\* \*Select one.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 98: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM160911"></a>
 
-### 99 Search Warrant under Section [65(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+### 99 Report of trustee on proposal
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
+[r 861](#DLM158751)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.99_gph.1949_v2.jpg) To \[Name of authorised person\]. 1. The Court believes that the property of the bankrupt OR any book, paper or document relating to the affairs or property of the bankrupt, as the case may be, is concealed in \[Description of building, aircraft, ship, carriage, vehicle, premises or place.\] 2. You and your assistants are authorised to (a) Enter and search the \[Description of building, etc\]; AND (b) Seize and take possession of any property, books, papers, or documents to be disposed of and dealt with according to the provisions of the Insolvency Act 1967; AND (c) If necessary, to (i) Use force for making entry, whether by breaking open doors or otherwise; AND (ii) Break open any box or receptacle in \[Description of building, etc\] by force. Dated at \[Place\] \[Date\]. (Deputy) Registrar.
+![Form 99 Report of trustee on proposal](89-judicature-act-1908/judicaturesch2sch1form99a.jpg) I, \[full name, address, description of trustee\], the trustee named in the proposal of \[full name, address, description of insolvent\] (the insolvent), report to the Court as follows: 1 The insolvent on \[date\] lodged in the Court a proposal. A correct copy (marked “A”) is attached. 2 On \[date\], I gave notice to every known creditor affected by the proposal (the names and addresses of whom are listed in the document marked “B” attached), that a meeting of creditors would be held on \[date\] to consider the proposal. 3 The notice was accompanied by the following: (a) a statement of the assets, debts, and liabilities of the insolvent: (b) a list of the insolvent’s creditors affected by the proposal and showing the amounts of their claims: (c) a copy of the insolvent’s proposal, a form of proof of debt, and a voting letter. 4 I attach correct copies of the notice (marked “C”), the statement of affairs (marked “D”), and the list of creditors (marked “E”). 5 The meeting of creditors was held on \[date\] and was presided over by \[full name\]. 6 For this paragraph, select the statement that applies. Statement A The proposal was accepted by the required majority of creditors. Statement B The proposal was amended at the meeting and was accepted by the required majority of creditors (as amended). 7 A correct copy of the resolution of the meeting (marked “F”) is attached. 8 In my opinion— (a) the assets of the insolvent and their fair realisable value are as follows: \[details of assets, giving the value as carried on the books of the insolvent and the trustee’s estimate in each case of their realisable value\]; and (b) the debts and liabilities of the insolvent are as follows: \[details of debts and liabilities, including whether secured, preferred, or unsecured, and pointing out discrepancies (if any) between the debts and liabilities as declared by the insolvent and as subsequently proved and admitted by the trustee\]. (c) For this paragraph, select the statement that applies. Statement A the debtor’s proposal is an advantageous one for the creditors for the following reasons: \[specify fully the reasons of the trustee\]. Statement B the debtor’s proposal is not advantageous for the creditors for the following reasons: \[specify fully the reasons of the trustee\]. Dated: Signed: (trustee)
+
+![Form 99 Report of trustee on proposal](89-judicature-act-1908/judicaturesch2sch1form99b.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 99: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM160914"></a>
 
-### 100 Warrant to Apprehend
+### 100 Account of assets, debts, etc, of deceased person verified by affidavit
 
-Rule [849(1)](#DLM158724)
+[r 863(2)](#DLM158755)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
+![Form 100 Account of assets, debts, etc, of deceased person verified by affidavit](89-judicature-act-1908/judicaturesch2sch1form100a.jpg) Statement showing the assets, debts, and liabilities of the estate of \[full name, former address of deceased\] (the deceased). Assets $ Stock-in-trade at \[place\], estimated at Book debts, according to list attached marked “A” Cash in hand Cash in \[name of bank\] Household furniture and effects Real property according to list attached and marked “B” Surplus from securities in hands of secured creditors Other assets according to list attached and marked “C” Total assets Debts and liabilities Unsecured creditors, according to list attached and marked “D” Secured creditors according to list attached and marked “E” Less estimated value of securities Surplus Other liabilities, according to list attached and marked “F” Total debts According to the above statement there appears to be a deficiency in the estate amounting to \[amount\]. I, \[full name, address, description of administrator\], swear— 1 I am the administrator of the estate. 2 The above statement and the lists marked “A”, “B”, “C”, “D”, “E”, and “F” show the assets, debts, and liabilities of the deceased so far as they are known to me. Dated: Signed: (administrator) Before me: \[name, signature\] (A solicitor of the High Court of New Zealand/Registrar/Deputy Registrar/Notary Public\*) \*Select one.
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.100_gph.1951_v2.jpg) To every constable or bailiff of the \[Name of\] Court at \[Place\]. And to the superintendent of the prison at \[Place\]. 1. \[Full name, address, and description of person summoned to attend Court\] was required to appear before the \[Name\] Court at \[Place\] on \[Date\], to be examined. 2. The summons dated \[Date\] was served on \[Full name and address of person on whom summons was served\]. 3. The prescribed sum was tendered to \[Full name and address of person\] for expenses. 4. \[Full name\] has not informed the Court of any reasonable excuse for not appearing as required by the summons. 5. You, the executing constable or bailiff, must (a) Take \[Full name\] into custody and bring \[Full name\] immediately before this Court to be examined; AND (b) If \[Full name\] cannot immediately be brought up for examination, deliver \[Full name\] into the custody of the superintendent of the above-named prison and report what you have done to this Court. 6. You, the superintendent, must receive and keep safe \[Full name\] in prison and produce \[Full name\] before the Court as it directs. Dated at \[Place\] \[Date\]. (Deputy) Registrar.
+![Form 100 Account of assets, debts, etc, of deceased person verified by affidavit](89-judicature-act-1908/judicaturesch2sch1form100b.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 100: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM160917"></a>
 
-### 101 Notice of Objection
+### 101 Certificate by Public Trust or Maori Trustee of election to administer under Part 6 of Insolvency Act 2006
 
-Rule [859(1)](#DLM158747)
+[r 867](#DLM158766)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
-
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.101_gph.1953_v1.jpg) Take notice that I, Official Assignee OR \[Full name, address, and description of creditor\] object to the discharge of the above-named bankrupt. Note: Attached to this notice is a copy of the order of the Court granting leave to object to the discharge.\* \*Delete if objection by Official Assignee. Dated at \[Place\] \[Date\]. (Deputy) Official Assignee/Creditor.
+![Form 101 Certificate by Public Trust or Maori Trustee of election to administer under Part 6 of Insolvency Act 2006](89-judicature-act-1908/judicaturesch2sch1form101.jpg) Public Trust/the Maori Trustee\* certifies as follows: \*Select one. 1 For this paragraph, select the statement that applies. Statement A \[Public Trust or the Maori Trustee\] is the executor under the will of the deceased, which was proved in this Court on \[date\]. Statement B \[Public Trust or the Maori Trustee\] is the administrator of the estate of the deceased under an order to administer the estate granted to \[Public Trust or the Maori Trustee\] on \[date\]. 2 \[Public Trust or the Maori Trustee\] has control of the estate, and is satisfied that the assets of the deceased that are available, or reasonably likely to be available, are not sufficient to meet the various claims on the estate, and that the estate appears to be insolvent. 3 Under the circumstances, \[Public Trust or the Maori Trustee\] elects to administer the estate under Part 6 of the Insolvency Act 2006, and makes this certificate accordingly. Dated: Signed: (Signed for Public Trust/by the Maori Trustee\*) \*Select one. Sealed: \[name, date\] Witness: \[name, address, description\] Note: When this certificate is filed it has the effect of both an application for the estate to be administered and an order that the estate be administered under Part 6 of the Insolvency Act 2006 (see section 386(2) of the Insolvency Act 2006).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 101: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM160920"></a>
 
-### 102 Notice of Intention to Hold Public Examination under Section [109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+### 102 Originating application to cancel irregular transaction under section 206 of the Insolvency Act 2006
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
+[r 853(2)](#DLM158733)
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.102_gph.1955_v1.jpg) Notice is given that a public examination of the bankrupt concerning the bankrupt's discharge, is fixed for \[Date and time\] at the sitting of the High Court at \[Place\]. Dated at \[Place\] \[Date\]. (Deputy) Official Assignee.
+![Form 102 Originating application to cancel irregular transaction under section 206 of the Insolvency Act 2006](89-judicature-act-1908/judicaturesch2sch1form102a.jpg) To the Registrar of the High Court at \[place\] and To \[full names of the parties to be served\] This document notifies you that— 1 The Assignee of \[full name, address of the bankrupt\] will on \[date\] at \[time\] ask the Court to— (a) order the cancellation of the irregular transaction identified in paragraph 4 of this application: (b) make the following additional orders: \[specify\]. 2 \[Full name of the bankrupt person\] was adjudicated bankrupt on \[date\]. 3 The property or value that the Assignee wants to recover is \[details of property or value\]. 4 The transaction claimed to be irregular is described in the attached notice, which was filed and served under section 206(2) of the Insolvency Act 2006. 5 The transaction is claimed to be irregular because it was an insolvent transaction/an insolvent charge/an insolvent gift\*. \*Select one. 6 The Assignee relies on the following matters in support of the claim in paragraph 5: \[specify them with particularity\]. 7 The Assignee relies on the following evidence: \[list any affidavits filed or to be filed\]. 8 A person who, having been served with this application, wishes to oppose the making of an order referred to in paragraph 1— (a) is advised to consult a solicitor for that purpose without delay: (b) must comply with the procedural rules set out in Part 4A of the High Court Rules: (c) must file and serve a notice of opposition in form 21 of the High Court Rules to the application within the earlier of— (i) 10 working days after being served with this application: (ii) 3 working days before the hearing date for this application. Dated: Signed: (Assignee/counsel for the Assignee)\* \*Select one. Note: The notice filed and served under section 206(2) of the Insolvency Act 2006 and the written notice of objection received by the Assignee under section 206(4) must both be attached to this application.
+
+![Form 102 Originating application to cancel irregular transaction under section 206 of the Insolvency Act 2006](89-judicature-act-1908/judicaturesch2sch1form102b.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 102: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
 
 <a id="DLM160923"></a>
 
-### 103 Proposal
+### 103 Originating application to order retransfer of property or payment of value under section 207 of the Insolvency Act 2006
 
-Rule [865](#DLM158761)
+[r 853(3)](#DLM158733)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
+![Form 103 Originating application to order retransfer of property or payment of value under section 207 of the Insolvency Act 2006](89-judicature-act-1908/judicaturesch2sch1form103a.jpg) To the Registrar of the High Court at \[place\] and To \[full names of the parties to be served\] This document notifies you that— 1 The Assignee of \[full name, address of the bankrupt\] will on \[date\] at \[time\] ask the Court to— (a) For this paragraph, select the statement that applies. Statement A order the retransfer to the Assignee of the property/an interest in the property\* described in paragraph 2 of this application: \*Select one. Statement B order the payment to the Assignee of a sum of money: (b) make the following additional order: \[specify any additional order sought under section 207(2), otherwise omit this paragraph\]. 2 \[Specify the property or interest in property or sum of money to which the application refers.\] 3 The Assignee relies on the following matters as justifying the orders asked for in this application: \[specify them with particularity\]. 4 The Assignee relies on the following evidence: \[list any affidavits filed or to be filed\]. 5 A person who, having been served with this application, wishes to oppose the making of an order referred to in paragraph 1— (a) is advised to consult a solicitor for that purpose without delay: (b) must comply with the procedural rules set out in Part 4A of the High Court Rules: (c) must file and serve a notice of opposition in form 21 of the High Court Rules to the application within the earlier of— (i) 10 working days after being served with this application: (ii) 3 working days before the hearing date for this application. Dated: Signed: (Assignee/Counsel for the Assignee)\* \*Select one.
 
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.103_gph.1957_v2.jpg) I, \[Full name, address, and description of insolvent\] (the insolvent) submit the following proposal under the Insolvency Act 1967. 1. That payment of the claims of the secured creditors will be made in the following manner: \[Terms of proposal in respect of secured claims\]. 2. That payment of all claims directed by the Insolvency Act 1967 to be paid in priority to all other claims in the distribution of the property of a bankrupt will be made as follows: \[Terms of proposal in respect of preferred claims\]. 3. That provision for payment of all proper fees and expenses of the trustee on and incidental to the proceedings arising out of the proposal will be made in the following manner: \[Terms of proposal in respect of the fees and expenses of the trustee\]. 4. That a dividend of \[Amount\] cents in the dollar will be paid on all unsecured claims. OR \[Terms of proposal in respect of unsecured claims\]. 5. That the money payable under this proposal will be paid over to the trustee, \[Full name and address\] and the payment of the money will be secured in the following manner: \[Full names and addresses of sureties, if any, and complete particulars of all securities intended to be given\]. 6. That \[Full name and address\] is willing to act as trustee in terms of this proposal. Dated at \[Place\] \[Date\]. Insolvent. I am willing to act as trustee in terms of this proposal. Trustee.
+![Form 103 Originating application to order retransfer of property or payment of value under section 207 of the Insolvency Act 2006](89-judicature-act-1908/judicaturesch2sch1form103b.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 103: substituted, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
@@ -29881,40 +30034,9 @@ Rule [865](#DLM158761)
 
 Rule [865](#DLM158761)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
-
-|  |  |  |
-| --- | --- | --- |
-| Statement showing the assets, debts, and liabilities of \[*Full name, address and description of insolvent person*\]. |  |  |
-| **Assets** |  |  |
-| Stock-in-trade at \[*Place*\], estimated at |  | $ \_\_\_\_ |
-| Book debts, estimated to produce |  |  |
-| Cash in hand |  |  |
-| Cash in Bank of |  |  |
-| Furniture and other personal property according to list attached marked “A” |  |  |
-| Real property according to list attached marked “B” |  |  |
-| Surplus from securities in hands of secured creditors |  |  |
-| Other assets |  |  |
-| **Total assets** |  | $ \_\_\_\_ |
-| **Debts and Liabilities** |  |  |
-| Unsecured creditors according to list attached, marked “C” |  | $ \_\_\_\_ |
-| Secured creditors according to list attached, marked “D” |  |  |
-| Less estimated value of securities |  |  |
-| Surplus |  | $ \_\_\_\_ |
-| Other liabilities, according to list attached, marked “E” |  |  |
-| **Total debts** |  | $ \_\_\_\_ |
-| I, \[*Full name, address, and description of insolvent person*\] swear that the above statement and the lists marked “A”, “B”, “C”, “D” and “E” are a true statement of my assets and liabilities, the names and addresses of my creditors, and the securities held by them respectively. |  |  |
-| Sworn at \[*Place*\] \[*Date*\]. |  |  |
-|  | \_\_\_\_ |  |
-|  | Insolvent person. |  |
-|  | Before me: |  |
-|  | \_\_\_\_ |  |
-|  | A Solicitor of the High Court of New Zealand or (Deputy) Registrar of the High Court of New Zealand or Notary Public). |  |
-
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 104: revoked, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
@@ -29925,16 +30047,9 @@ Rule [865](#DLM158761)
 
 Rule [866](#DLM158763)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
-
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.105_gph.1961_v1.jpg) I, \[Full name, address, and description of trustee\], the trustee acting in the proposal of \[Full name, address, and description of insolvent\] (the insolvent) report to the Court as follows: 1. The insolvent on \[Date\] lodged in the Court a proposal, a true copy of which (marked A) is attached. 2. On \[Date\], I gave notice to every known creditor affected by the proposal and whose name and address marked B are attached to this report, of the calling of a meeting of creditors to be held on \[Date\] to consider the proposal. 3. The notice was accompanied by the following: (a) A statement of the assets and liabilities of the insolvent: (b) A list of the insolvent's creditors affected by the proposal and showing the amounts of their claims: (c) A copy of the debtor's proposal, a form of proof of debt, and a voting letter. 4. True copies of the notice, the statement of affairs, and the list of creditors marked C, D, and E are attached. 5. The meeting of creditors was held on \[Date\] and was presided over by \[Full name\]. 6. The proposal was (a) Accepted by the required majority of creditors. OR (b) Amended at the meeting and as so amended was accepted by the required majority of creditors. 7. A true copy of the resolution of the meeting marked F is attached. 8. My opinion is as follows: (a) That the assets of the insolvent and their fair realisable value are as follows: \[Details of assets, giving the value as carried on the books of the insolvent and the trustee's estimate in each case of their realisable value\]. (b) That the liabilities of the insolvent are as follows: \[Details of liabilities, including whether secured, preferred, or unsecured, pointing out discrepancies, if any, between the liabilities as declared by the insolvent and as subsequently proved and admitted by the trustee\].
-
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.105_gph.1998_v1.jpg) (c) That the debtor's proposal is an advantageous one for the creditors OR otherwise, as the case may be, for the following reasons: \[Full reasons of the trustee\]. Dated at \[Place\] \[Date\]. Trustee.
-
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 105: revoked, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
@@ -29945,43 +30060,9 @@ Rule [866](#DLM158763)
 
 Rule [868(2)](#DLM158768)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
-
-|  |  |
-| --- | --- |
-| Statement showing the assets, debts, and liabilities of the estate of \[*Full name and former address of deceased*\] (“the deceased”). |  |
-| **Assets** |  |
-| Stock-in-trade at \[*Place*\] estimated at | $ \_\_\_\_ |
-| Book debts according to list attached marked “A” |  |
-| Cash in hand |  |
-| Cash in Bank of |  |
-| Household furniture and effects |  |
-| Real property according to list attached marked “B” |  |
-| Surplus from securities in hands of secured creditors |  |
-| Any other assets according to list attached marked “C” |  |
-| **Total assets** | $ \_\_\_\_ |
-| **Debts and Liabilities** |  |
-| Unsecured creditors, according to list attached, marked “D” |  |
-| Secured creditors according to list attached, marked “E” |  |
-| Less estimated value of securities |  |
-| Surplus | $ \_\_\_\_ |
-| Other liabilities, according to list attached, marked “F” |  |
-| **Total debts** | $ \_\_\_\_ |
-| According to the above statement there appears to be a deficiency in the estate amounting to \[*Amount*\] \[*Other particulars necessary to explain the account*\]. |  |
-| I, \[*Full name, address, and description of administrator*\] swear: |  |
-| 1. That I am the administrator of the estate. |  |
-| 2. That the above statement and the lists marked “A”, “B”, “C”, “D”, “E” and “F” respectively show the assets, debts, and liabilities of the deceased so far as they are known to me. |  |
-| Dated at \[*Place*\] \[*Date*\]. |  |
-| \_\_\_\_ |  |
-| Administrator. |  |
-| Before me: |  |
-| \_\_\_\_ |  |
-| A Solicitor of the High Court of New Zealand or (Deputy) Registrar of the High Court of New Zealand or Notary Public. |  |
-
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 106: revoked, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
@@ -29990,17 +30071,14 @@ Rule [868(2)](#DLM158768)
 
 ### 107 Certificate by Public Trustee or Maori Trustee of Election to Administer under Part [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
-|  |
-| --- |
-| \[*General heading as in form 1 and rule 824*\] |
-
-![Image](89-judicature-act-1908/act_nzl_pub.1908_089a_end_sch.first_frm.107_gph.1965_v1.jpg) The Public Trustee or the Maori Trustee, as the case may be, certifies as follows: 1. The Public Trustee or the Maori Trustee is (a) The executor under the will of the deceased, which was proved in this Court on \[Date\]. OR (b) The administrator of the estate of the deceased under an order to administer the estate granted to the Public Trustee or the Maori Trustee on \[Date\]. 2. As the executor or administrator, the Public Trustee or the Maori Trustee is possessed of the estate, and is satisfied that the assets of the deceased available, or reasonably likely to be available, are not sufficient to meet the several claims on the estate (or as the facts may justify), and that the estate is apparently insolvent. 3. Under the circumstances, the Public Trustee or the Maori Trustee elects to administer the estate under the provisions of Part XVII of the Act, and makes this certificate accordingly. Dated at \[Place\] \[Date\]. Signed by the Public Trustee or the Maori Trustee and sealed with the seal of office in the presence of: Witness. \[Name, Address, and description\].
-
 <details><summary>Amendment history</summary>
 
+- Schedule 2 schedule 1 form 107: revoked, on 3 December 2007, by [rule 7](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974424) of the High Court Amendment Rules (No 4) 2007 (SR 2007/325).
 - Forms 89 to 107 were inserted, as from 1 February 2000, by rule [3](../../../secondary-legislation/pco-drafted/1999/382-high-court-amendment-rules-no-2-1999.md#DLM303276) High Court Amendment Rules (No 2) 1999 (SR 1999/382).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM160937"></a>
 
@@ -30406,7 +30484,7 @@ Date of notification in *Gazette*: 18 October 2007.
 
 ### 1 General
 
-This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Judicature Act 1908 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Judicature Act 1908 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -30419,3 +30497,5 @@ This eprint has not been officialised. For more information about officialisatio
 [High Court Amendment Rules (No 3) 2007](../../../secondary-legislation/pco-drafted/2007/314-high-court-amendment-rules-no-3-2007.md#DLM974153) (SR 2007/314)
 
 [High Court Amendment (Wills Act 2007) Rules 2007](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974058) (SR 2007/313)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
