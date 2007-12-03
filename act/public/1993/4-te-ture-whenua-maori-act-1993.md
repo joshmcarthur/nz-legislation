@@ -9,9 +9,15 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993/Maori Land Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 21 March 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in Te Puni Kokiri
 
@@ -8081,15 +8087,17 @@ the Court or the Registrar may transmit to the Chief Surveyor of the district in
 
 (3) Any order made by the Court pursuant to this section shall take effect and may be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
-(4) Notwithstanding any provision to the contrary in the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), no beneficial freehold interests in Maori freehold land of a bankrupt shall vest or be deemed to have vested in the Official Assignee otherwise than by an order made pursuant to this section, and the Official Assignee shall have no power to disclaim any interest vested in the Official Assignee by such an order.
+(4) Notwithstanding any provision to the contrary in the Insolvency Act 2006, no beneficial freehold interests in Maori freehold land of a bankrupt shall vest or be deemed to have vested in the Official Assignee otherwise than by an order made pursuant to this section, and the Official Assignee shall have no power to disclaim any interest vested in the Official Assignee by such an order.
 
-(5) Notwithstanding the provisions of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), the Official Assignee shall not have power to sell any such beneficial freehold interest entered in Maori freehold land to any person other than a person to whom the bankrupt could have alienated it in accordance with the provisions of Part [7](#DLM291510) of this Act.
+(5) Notwithstanding the provisions of the Insolvency Act 2006, the Official Assignee shall not have power to sell any such beneficial freehold interest entered in Maori freehold land to any person other than a person to whom the bankrupt could have alienated it in accordance with the provisions of [Part 7](#DLM291510) of this Act.
 
 1953 No 94 s 455A; 1967 No 124 s 147; 1974 No 73 s 66
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 1 July 1994, by section [20](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332859) Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69) by substituting the words “owned by the bankrupt whether solely or in severalty or jointly” for the words “owned by the bankrupt in severalty or owned jointly”.
+- Section 343(4): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 343(5): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -8406,3 +8414,17 @@ Section [362(2)](#DLM293026)
 - 1991, No 69—The [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264): So much of Schedule [8](../1991/69-resource-management-act-1991.md#DLM242024) as relates to the Maori Affairs Act 1953.
 - 1991, No 71—The Legal Services Act 1991: So much of Schedule 2 as relates to the Maori Affairs Act 1953.
 - 1991, No 145—The [Ministry of Maori Development Act 1991](../1991/145-ministry-of-maori-development-act-1991.md#DLM257769): So much of the [Schedule](../1991/145-ministry-of-maori-development-act-1991.md#DLM257788) as relates to the Maori Affairs Act 1953.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Te Ture Whenua Maori Act 1993/Maori Land Act 1993. It incorporates all the amendments to the Te Ture Whenua Maori Act 1993/Maori Land Act 1993 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
