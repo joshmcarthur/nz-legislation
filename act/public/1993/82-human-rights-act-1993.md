@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 10 August 1993
 
@@ -683,7 +683,7 @@ The office holder—
 
 - (a) may resign from the office by delivering to the Minister a notice in writing to that effect and stating when the resignation takes effect:
 - (b) ceases to hold office if he or she dies:
-- (c) ceases to hold office if he or she is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt:
+- (c) ceases to hold office if he or she is, under the Insolvency Act 2006, adjudged bankrupt:
 - (d) may, at any time, be removed from the office by the Governor-General for incapacity affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
 1971 No 150 s 12(3); 1977 No 49 s 9; 1985 No 23 s 3(1)
@@ -691,6 +691,7 @@ The office holder—
 <details><summary>Amendment history</summary>
 
 - Sections 20A to 20H were inserted, as from 1 January 2002, by section [5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) Human Rights Amendment Act 2001 (2001 No 96).
+- Section 20G(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -2906,7 +2907,7 @@ The Tribunal shall consist of—
 
 (3) The name of a person shall be removed from the panel if—
 
-- (a) The person dies or is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt; or
+- (a) The person dies or is, under the Insolvency Act 2006, adjudged bankrupt; or
 - (b) The Minister directs that the name of the person be removed from the panel for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Minister; or
 - (c) A period of 5 years has elapsed since the date on which the Minister last approved the entry of the person's name; or
 - (d) The person requests by writing addressed to the Minister that his or her name be removed.
@@ -2918,6 +2919,7 @@ The Tribunal shall consist of—
 <details><summary>Amendment history</summary>
 
 - Subsection (2) was substituted and subsection (2A) was inserted, as from 1 January 2002, by section [17](../2001/96-human-rights-amendment-act-2001.md#DLM122158) Human Rights Amendment Act 2001 (2001 No 96).
+- Section 101(3)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -2941,11 +2943,17 @@ The Tribunal shall consist of—
 
 (1) A Chairperson and any Deputy Chairperson of the Tribunal may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
 
-(2) A Chairperson and any Deputy Chairperson of the Tribunal shall be deemed to have vacated his or her office if he or she dies or is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt.
+(2) A Chairperson and any Deputy Chairperson of the Tribunal shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 2006, adjudged bankrupt.
 
 (3) A Chairperson and any Deputy Chairperson of the Tribunal may at any time be removed from office by the Governor-General for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
 1977 No 49 s 49; 1993 No 35 s 5(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 103(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 ### Procedure of Tribunal
 
@@ -4614,7 +4622,7 @@ Section [146](#DLM305712)
 
 ### 1 General
 
-This is an eprint of the Human Rights Act 1993. It incorporates all the amendments to the Human Rights Act 1993 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Human Rights Act 1993. It incorporates all the amendments to the Human Rights Act 1993 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -4623,3 +4631,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Human Rights Amendment Act 2007](../2007/64-human-rights-amendment-act-2007.md#DLM968347) (2007 No 64)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
