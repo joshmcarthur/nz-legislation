@@ -2,6 +2,7 @@
 title: "Weights and Measures Regulations 1999"
 work: "secondary-legislation/pco-drafted/1999/373"
 number: "SR 1999/373"
+made: "1999-10-18"
 gazetted: "1999-10-21"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1999-10-21"
 
 # Weights and Measures Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/373/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/373/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Commerce.
 
@@ -338,7 +345,7 @@ In this Part, unless the context otherwise requires,—
 - (a) Will at all times operate a quality management system that complies with the requirements set out in Schedule [7](#DLM302329); and
 - (b) In the case of a natural person, is not—
   - (i) A bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
-  - (ii) A person to whom an order made under section [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) applies; or
+  - (ii) A person to whom an order made under [section 299](../../../act/public/2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 applies; or
   - (iii) A person who is subject to a property order made under section 30 or section [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
   - (iv) A mentally disordered person within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
   - (v) A person who is disqualified under section [383](../../../act/public/1993/105-companies-act-1993.md#DLM323252) of the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) from being a director of a company; or
@@ -354,6 +361,12 @@ In this Part, unless the context otherwise requires,—
 
 - (a) A written document detailing the quality management system that will be operated by the applicant; and
 - (b) A report, prepared by a competent organisation, that contains an assessment of the ability of the applicant to implement that quality management system.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1)(b)(ii): amended, on 3 December 2007, by [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM301831"></a>
 
@@ -2792,3 +2805,17 @@ Form 10 has been revoked and *new forms [10](#DLM302317) and [11](#DLM302323)* h
 Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 21 October 1999.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Weights and Measures Regulations 1999. It incorporates all the amendments to the Weights and Measures Regulations 1999 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857)
