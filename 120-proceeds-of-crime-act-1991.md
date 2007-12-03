@@ -9,9 +9,9 @@ assent: "1991-12-09"
 
 # Proceeds of Crime Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/120/en/2007-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/120-proceeds-of-crime-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/120/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 9 December 1991
 
@@ -754,9 +754,15 @@ Proceeds of Crime Act 1987 (Aust), s 26(6)
 
 (3) In calculating, for the purposes of a pecuniary penalty order, the value of benefits derived by a person from the commission of an offence or offences, any expenses or outgoings of that person in connection with the commission of the offence or offences shall be disregarded.
 
-(4) For the purposes of this section and section [28](#DLM251088) of this Act, where property of a person vests in the Assignee under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) by reason of a person's bankruptcy, the property shall continue to be treated as the property of that person.
+(4) For the purposes of this section and section [28](#DLM251088) of this Act, where property of a person vests in the Assignee under the Insolvency Act 2006 by reason of a person's bankruptcy, the property shall continue to be treated as the property of that person.
 
 Proceeds of Crime Act 1987 (Aust), 27(1), (2), (8), (9)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(4): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM251088"></a>
 
@@ -1547,7 +1553,7 @@ Proceeds of Crime Act 1987 (Aust), s 52(2), (3)
 
 #### 60 Bankruptcy
 
-(1) Where, after the Official Assignee has been directed by an order under section [51(1)](#DLM251635) of this Act to pay an amount to the Crown out of property of a person, the Official Assignee is given notice in writing of the filing of a creditor's petition against the person under section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), the Official Assignee—
+(1) Where, after the Official Assignee has been directed by an order under section [51(1)](#DLM251635) of this Act to pay an amount to the Crown out of property of a person, the Official Assignee is given notice in writing of the filing of a creditor's petition against the person under [section 13](../2006/55-insolvency-act-2006.md#DLM385877) of the Insolvency Act 2006, the Official Assignee—
 
 - (a) Shall refrain from taking action to sell or dispose of the property pursuant to that direction; and
 - (b) Shall not pay the Crown any money pursuant to that direction,—
@@ -1559,11 +1565,19 @@ until the petition has been withdrawn, or has been disposed of.
 - (a) Property of a person is in the custody and control of the Official Assignee in accordance with a restraining order; and
 - (b) The person becomes bankrupt,—
 
-the property shall cease to be in the custody and control of the Official Assignee under this Act and shall be deemed to be vested in the Assignee of the bankrupt's property under section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+the property shall cease to be in the custody and control of the Official Assignee under this Act and shall be deemed to be vested in the Assignee of the bankrupt's property under [section 101](../2006/55-insolvency-act-2006.md#DLM386404) of the Insolvency Act 2006.
 
-(3) Notwithstanding anything in section [87(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), a pecuniary penalty order made against any person shall be provable in the bankruptcy of that person.
+(3) Notwithstanding anything in [section 232(2)](../2006/55-insolvency-act-2006.md#DLM387210) of the Insolvency Act 2006, a pecuniary penalty order made against any person shall be provable in the bankruptcy of that person.
 
 Proceeds of Crime Act 1987 (Aust), s 53
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 60(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 60(3): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM251647"></a>
 
@@ -2376,7 +2390,7 @@ Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1 to 
 
 ### 1 General
 
-This is an eprint of the Proceeds of Crime Act 1991. It incorporates all the amendments to the Proceeds of Crime Act 1991 as at 17 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Proceeds of Crime Act 1991. It incorporates all the amendments to the Proceeds of Crime Act 1991 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -2385,3 +2399,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
