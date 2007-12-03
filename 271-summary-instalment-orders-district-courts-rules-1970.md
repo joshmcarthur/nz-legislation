@@ -2,6 +2,7 @@
 title: "Summary Instalment Orders (District Courts) Rules 1970"
 work: "secondary-legislation/pco-drafted/1970/271"
 number: "SR 1970/271"
+made: "1970-12-14"
 gazetted: "1970-12-17"
 ---
 
@@ -9,16 +10,19 @@ gazetted: "1970-12-17"
 
 # Summary Instalment Orders (District Courts) Rules 1970
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1970/271-summary-instalment-orders-district-courts-rules-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1970/271-summary-instalment-orders-district-courts-rules-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1970/271-summary-instalment-orders-district-courts-rules-1970.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1970/271/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1970/271-summary-instalment-orders-district-courts-rules-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1970/271-summary-instalment-orders-district-courts-rules-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1970/271-summary-instalment-orders-district-courts-rules-1970.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1970/271/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Department of Justice.
 
 <details><summary>Amendment history</summary>
 
-- Notes: 1. Except where otherwise indicated, all references to the High Court in square brackets were substituted for references to the Supreme Court pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979. All references to the District Court in square brackets were substituted for references to the Magistrate's Court and all references to a District Court Judge in square brackets were substituted for references to a Magistrate or a stipendiary Magistrate pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979.
-- 2. In the references to the Summary Instalment Orders (District Courts) Rules 1970 the word “District” was substituted for the word “Magistrates'” by rule 2(3) of SR 1980/57.
-- 3. In the references to the District Courts Act 1947 in square brackets, the word “District” was substituted for the word “Magistrates'” by section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979.
-- 4. In the references to the District Courts Rules 1948 in square brackets the word “District” was substituted for the word “Magistrates'” by section 2(3) of SR 1980/55.
+- Summary Instalment Orders (District Courts) Rules 1970: revoked, on 3 December 2007, by [section 443(2)](../../../act/public/2006/55-insolvency-act-2006.md#DLM387849) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -775,3 +779,62 @@ J K McLay, *Attorney-General.*
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification of principal regulations in *Gazette*: 17 December 1970.
+
+**Insolvency Act 2006**
+
+2006-11-07
+
+see section 2
+
+<a id="DLM385802"></a>
+
+#### 1 Title
+
+This Act is the Insolvency Act 2006.
+
+<a id="DLM385803"></a>
+
+#### 2 Commencement
+
+This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
+
+## Part 7 Offences and miscellaneous provisions
+
+### Subpart 4 Miscellaneous provisions
+
+<a id="DLM387850"></a>
+
+#### 444 Transitional provisions
+
+(1) In this section,—
+
+**1967 Act** means the Insolvency Act 1967 as if it had not been repealed by this Act, and any rules or regulations made under that Act
+
+**commencement** means the commencement of [Parts 1 to 7](../../../act/public/2006/55-insolvency-act-2006.md#DLM385804) of this Act
+
+**past event** means any of the following that has occurred before commencement
+
+- (a) issuing a bankruptcy notice:
+- (b) filing a petition for adjudication:
+- (c) filing an application for a summary instalment order:
+- (d) the making of a proposal:
+- (e) the making of a compromise:
+- (f) filing an application for an order for the administration of an insolvent deceased estate.
+
+(2) The 1967 Act continues to apply, to the exclusion of this Act, to any past event and to any step or proceeding preceding, following, or relating to that past event, even if it is a step or proceeding that is taken after commencement.
+
+(3) For the avoidance of doubt, nothing in [subpart 7](../../../act/public/2006/55-insolvency-act-2006.md#DLM386946) of Part 3 permits the cancellation of an irregular transaction that was completed before this section came into force, if that transaction could not have been cancelled if this section had not come into force.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Summary Instalment Orders (District Courts) Rules 1970. It incorporates all the amendments to the Summary Instalment Orders (District Courts) Rules 1970 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 443(2)](../../../act/public/2006/55-insolvency-act-2006.md#DLM387849)
