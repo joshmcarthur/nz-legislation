@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2007-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 14 December 1976
 
@@ -3675,7 +3675,7 @@ Nothing in this Act prevents a person from making an application under the [Law 
 
 #### 58 Rights of creditors preserved
 
-(1) If, had this Act not been passed, any property would have become vested in an appointee (within the meaning of section [153](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)) on an order being made under section [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of that Act to administer the estate of a deceased spouse or partner under Part [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of that Act, then that property (and no other property) becomes vested in an appointee as if this Act had not been passed.
+(1) If, had this Act not been passed, any property would have become vested in an appointee (within the meaning of [section 378(1)](../2006/55-insolvency-act-2006.md#DLM387733) of the Insolvency Act 2006) on an order being made under [section 379](../2006/55-insolvency-act-2006.md#DLM387746) of that Act to administer the estate of a deceased spouse or partner under [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of that Act, then that property (and no other property) becomes vested in an appointee as if this Act had not been passed.
 
 (2) If, had this Act not been passed, any property that is included in the estate of a deceased spouse or partner could have been dealt with in accordance with section [31](../1969/52-administration-act-1969.md#DLM392842) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629), then that property (and no other property) may be dealt with under that section as if this Act had not been passed.
 
@@ -3683,6 +3683,7 @@ Nothing in this Act prevents a person from making an application under the [Law 
 
 - Sections 55 to 57 were repealed, and new Part 8 (comprising sections 55 to 95) and Part 9 (comprising sections 96 to 99) were inserted, as from 1 February 2002, by section [61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) Property (Relationships) Amendment Act 2001 (2001 No 5). *See* Part [9](#DLM442115) of this Act as to the transitional and saving provisions.
 - Section 58 was amended, as from 26 April 2005, by section [3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) Property (Relationships) Amendment Act 2005 (2005 No 19) by substituting the word “partner” for the words “de facto partner” in both places they appear.
+- Section 58(1): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -3692,7 +3693,7 @@ Nothing in this Act prevents a person from making an application under the [Law 
 
 (1) This section applies in the following cases:
 
-- (a) if, after the death of a spouse or partner, the family home (including a homestead) or, if section [11A](#DLM441223) applies, the proceeds of the sale of the family home vest in an appointee (within the meaning of section [153](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)) on an order being made under section [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of that Act to administer the estate of a deceased spouse or partner under Part [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of that Act:
+- (a) if, after the death of a spouse or partner, the family home (including a homestead) or, if [section 11A](#DLM441223) applies, the proceeds of the sale of the family home vest in an appointee (within the meaning of [section 378(1)](../2006/55-insolvency-act-2006.md#DLM387733) of the Insolvency Act 2006) on an order being made under [section 379](../2006/55-insolvency-act-2006.md#DLM387746) of that Act to administer the estate of a deceased spouse or partner under [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of that Act:
 - (b) if, after the death of a spouse or partner, the family home (including a homestead) or, if section [11A](#DLM441223) applies, the proceeds of the sale of the family home may be dealt with in accordance with section [31](../1969/52-administration-act-1969.md#DLM392842) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629).
 
 (2) If this section applies, the appointee (in any case where subsection [(1)(a)](#DLM441962) applies) or the administrator of the estate of the deceased spouse or partner (in any case where subsection [(1)(b)](#DLM441962) applies) must pay to the surviving spouse or partner the lesser of—
@@ -3713,6 +3714,7 @@ Nothing in this Act prevents a person from making an application under the [Law 
 
 - Sections 55 to 57 were repealed, and new Part 8 (comprising sections 55 to 95) and Part 9 (comprising sections 96 to 99) were inserted, as from 1 February 2002, by section [61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) Property (Relationships) Amendment Act 2001 (2001 No 5). *See* Part [9](#DLM442115) of this Act as to the transitional and saving provisions.
 - Section 59 was amended, as from 26 April 2005, by section [3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) Property (Relationships) Amendment Act 2005 (2005 No 19) by substituting the word “partner” for the words “de facto partner” wherever they appear.
+- Section 59(1)(a): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (3)(b)(i) was amended, as from 26 April 2005, by section [3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) Property (Relationships) Amendment Act 2005 (2005 No 19) by substituting the word “partners” for the words “de facto partners”.
 
 </details>
@@ -4390,7 +4392,7 @@ All property acquired by the surviving spouse or partner after the death of the 
 
 - (a) the personal representative of the deceased spouse or partner:
 - (b) the Official Assignee in Bankruptcy of the property of either spouse or partner:
-- (c) an appointee (within the meaning of section [153](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)) in whom the estate of a deceased spouse or partner vests on an order being made under section [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of that Act.
+- (c) an appointee (within the meaning of [section 378(1)](../2006/55-insolvency-act-2006.md#DLM387733) of the Insolvency Act 2006) in whom the estate of a deceased spouse or partner vests on an order being made under [section 379](../2006/55-insolvency-act-2006.md#DLM387746) of that Act.
 
 (4) Subsection (2) is subject to [section 12](../2007/95-succession-homicide-act-2007.md#DLM970303) of the Succession (Homicide) Act 2007.
 
@@ -4398,6 +4400,7 @@ All property acquired by the surviving spouse or partner after the death of the 
 
 - Sections 55 to 57 were repealed, and new Part 8 (comprising sections 55 to 95) and Part 9 (comprising sections 96 to 99) were inserted, as from 1 February 2002, by section [61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) Property (Relationships) Amendment Act 2001 (2001 No 5). *See* Part [9](#DLM442115) of this Act as to the transitional and saving provisions.
 - Section 88 was amended, as from 26 April 2005, by section [3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) Property (Relationships) Amendment Act 2005 (2005 No 19) by substituting the word “partner” for the words “de facto partner” wherever they appear.
+- Section 88(3)(c): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 88(4): added, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
 
 </details>
@@ -4726,7 +4729,7 @@ Section [57](#DLM441951)
 
 ### 1 General
 
-This is an eprint of the Property (Relationships) Act 1976. It incorporates all the amendments to the Property (Relationships) Act 1976 as at 17 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Property (Relationships) Act 1976. It incorporates all the amendments to the Property (Relationships) Act 1976 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -4737,3 +4740,5 @@ This eprint has not been officialised. For more information about officialisatio
 Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
 
 Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
