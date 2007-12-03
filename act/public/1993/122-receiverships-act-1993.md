@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 28 September 1993
 
@@ -106,7 +106,7 @@ but does not include a receiver
 
 </details>
 
-**Official Assignee** means, in relation to the estate of a bankrupt, any Official Assignee or Deputy Assignee appointed under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) and having charge of that estate
+**Official Assignee** means, in relation to the estate of a bankrupt, any Official Assignee or Deputy Assignee appointed under the Insolvency Act 2006 and having charge of that estate
 
 **Overseas company** means a company incorporated outside New Zealand
 
@@ -179,6 +179,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **Official Assignee**: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 2(1) **preferential claims**: amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
@@ -248,7 +249,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 - (ia) A person who would, but for the repeal of section 188A or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or being concerned in the management of, a company within the meaning of that Act:
 - (j) *\[Repealed\]*
 - (k) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
-- (l) A person who is prohibited under section [111(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) from acting as a director or taking part directly or indirectly in the management of any company or class of company:
+- (l) A person who is prohibited under [section 299(1)(b)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
 - (m) A person who is disqualified from acting as a receiver by the instrument that confers the power to appoint a receiver.
 
 (2) A body corporate must not be appointed or act as a receiver.
@@ -261,6 +262,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 - Subsection (1)(j) was amended, as from 1 July 1994, by section 3(2) Receiverships Amendment Act 1994 (1994 No 14) by inserting the words “or would be so prohibited but for the repeal of that Act”.
 - Subsection (1)(j) was repealed, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
 - Subsection (1)(k) was substituted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+- Section 5(1)(l): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -750,7 +752,7 @@ must report that fact to the Registrar.
 (1) Subject to subsection [(2)](#DLM327757) of this section, a receiver may be appointed or continue to act as a receiver and exercise all the powers of a receiver in respect of property of—
 
 - (a) A company that is being wound up or that has been put into liquidation; or
-- (b) A debtor who has been adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)—
+- (b) A debtor who has been adjudged bankrupt under the Insolvency Act 2006—
 
 unless the Court orders otherwise.
 
@@ -762,6 +764,12 @@ unless the Court orders otherwise.
 (3) A receiver who, by reason of subsection [(2)](#DLM327757) of this section, is not able to act as the agent of the grantor does not, by reason only of that fact, become the agent of a person by whom or in whose interests the receiver was appointed.
 
 (4) A debt or liability incurred by a grantor through the acts of a receiver who is acting as the agent of the grantor in accordance with subsection [(2)](#DLM327757) of this section is not a cost, charge or expense of the liquidation or the administration of the bankrupt's estate.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM327758"></a>
 
@@ -1339,7 +1347,7 @@ Copies of the documents required by sections [8(3)](#DLM327714), [11(4)](#DLM327
 
 ### 1 General
 
-This is an eprint of the Receiverships Act 1993. It incorporates all the amendments to the Receiverships Act 1993 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Receiverships Act 1993. It incorporates all the amendments to the Receiverships Act 1993 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1348,3 +1356,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
