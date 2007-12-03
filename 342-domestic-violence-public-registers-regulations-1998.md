@@ -2,6 +2,7 @@
 title: "Domestic Violence (Public Registers) Regulations 1998"
 work: "secondary-legislation/pco-drafted/1998/342"
 number: "SR 1998/342"
+made: "1998-11-09"
 gazetted: "1998-11-12"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1998-11-12"
 
 # Domestic Violence (Public Registers) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/342/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/342/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Justice.
 
@@ -238,7 +245,7 @@ Reg [3(1)](#DLM264429)
 |  |  |
 | Companies Act 1955 \_\_\_\_ | Sections 105 and 111 |
 | [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027) \_\_\_\_ | Section [7](../../../act/public/1955/92-marriage-act-1955.md#DLM292064) |
-| [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) \_\_\_\_ | Section [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) |
+| Insolvency Act 2006 \_\_\_\_ | [Section 62](../../../act/public/2006/55-insolvency-act-2006.md#DLM385948) |
 | Local Elections and Polls Act 1976 \_\_\_\_ | Sections 7B, 7BA, 7BB, 7BC, and 7 BD |
 | [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) \_\_\_\_ | Sections [5](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59817), [40](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59863), and [130](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60858) |
 | [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) \_\_\_\_ | Section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) |
@@ -261,6 +268,8 @@ Reg [3(1)](#DLM264429)
 - “Building Act 2004”: the item relating to this Act was inserted, as from 31 March 2005, by section [414](../../../act/public/2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72). *See* subpart [4](../../../act/public/2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
 - “Civil Union Act 2004”: the item relating to this Act was inserted, as from 26 April 2005, by section [46](../../../act/public/2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102).
 - “Industrial and Provident Societies Amendment Act 1952”: the item relating to this Act was omitted, as from 1 May 2002, by section [191(1)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions. *See* also clause [2](../2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115713) [Personal Property Secuities Act Commencement Order 2002](../2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115708) (SR 2002/60).
+- Schedule 1 Insolvency Act 1967: revoked, on 3 December 2007, by [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Schedule 1 Insolvency Act 2006: inserted, on 3 December 2007, by [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - “Motor Vehicle Securities Act 1989”: the item relating to this Act was omitted, as from 1 May 2002, by section [191(1)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions. *See* also clause [2](../2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115713) [Personal Property Secuities Act Commencement Order 2002](../2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115708) (SR 2002/60).
 - “Personal Property Securities Act 1999”: the item relating to this Act was inserted, as from 1 May 2002, by section [191(1)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions. *See* also clause [2](../2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115713) [Personal Property Secuities Act Commencement Order 2002](../2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115708) (SR 2002/60).
 
@@ -303,3 +312,17 @@ These regulations, which come into force on 15 December 1998, replace existing r
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 12 November 1998.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Domestic Violence (Public Registers) Regulations 1998. It incorporates all the amendments to the Domestic Violence (Public Registers) Regulations 1998 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857)
