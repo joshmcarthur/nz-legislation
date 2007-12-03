@@ -9,9 +9,15 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 9 April 2003
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Economic Development
 
@@ -1454,11 +1460,17 @@ A search of the list for personal information that has not been carried out in a
 
 #### 85 Vacation of office
 
-(1) An adjudicator is to be taken to have vacated office if he or she dies or is adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+(1) An adjudicator is to be taken to have vacated office if he or she dies or is adjudged bankrupt under the Insolvency Act 2006.
 
 (2) An adjudicator may, at any time, be removed from office by the Minister for inability to perform the duties of office, neglect of duty, or misconduct proved to the satisfaction of that Minister.
 
 (3) An adjudicator may, at any time, resign his or her office by giving written notice to that effect to the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 85(1): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM188861"></a>
 
@@ -1502,12 +1514,18 @@ A search of the list for personal information that has not been carried out in a
 
 (4) However, the name of a person must be removed from the panel if—
 
-- (a) the person dies or is adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); or
+- (a) the person dies or is adjudged bankrupt under the Insolvency Act 2006; or
 - (b) the Minister directs that the name of the person be removed from the panel for inability to perform the duties of an assessor; or
 - (c) the period during which the person's name may be included on the panel has expired; or
 - (d) the person requests by writing addressed to the Minister that the person's name be removed.
 
 (5) If subsection [(4)(c)](#DLM188864) or [(d)](#DLM188864) applies, the name of the person must not be removed from the panel until any hearings in respect of which that person was appointed to the Disputes Tribunal have concluded.
+
+<details><summary>Amendment history</summary>
+
+- Section 88(4)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 ### Jurisdiction
 
@@ -2881,14 +2899,16 @@ Omit from regulation [9(f)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 Omit from regulation [3B(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md) the words “motor vehicle dealer who is or belongs to a class of motor vehicle dealers” and substitute the words “motor vehicle trader within the meaning of the Motor Vehicle Sales Act 2003 who is or belongs to a class of motor vehicle traders”.
 
-**Legislative history**
+**Notes**
 
-16 November 2001 Introduction (Bill 167-1)
+### 1 General
 
-5 December 2001 First reading and referral to Commerce Committee
+This is an eprint of the Motor Vehicle Sales Act 2003. It incorporates all the amendments to the Motor Vehicle Sales Act 2003 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-4 June 2002 Reported from Commerce Committee (Bill 167-2)
+### 2 About this eprint
 
-19 November 2002 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-1 April 2003 Committee of the whole House, Third reading
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
