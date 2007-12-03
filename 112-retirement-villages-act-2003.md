@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 30 October 2003
 
@@ -472,7 +472,7 @@ Every operator of a retirement village and the Registrar must comply with the ap
 (1) If a memorial is entered under section [21](#DLM220853), then, unless all residents of the retirement village have received independent legal advice and at least 90% of those residents have consented in writing, the holder of a security interest or any receiver or liquidator or statutory manager of property comprising the retirement village or of any operator of the village must not exercise any right to—
 
 - (a) dispose of the retirement village other than as a going concern; or
-- (b) disclaim any occupation right agreement relating to the retirement village as onerous property under section [269](../1993/105-companies-act-1993.md#DLM321933) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or section [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); or
+- (b) disclaim any occupation right agreement relating to the retirement village as onerous property under [section 269](../1993/105-companies-act-1993.md#DLM321933) of the Companies Act 1993 or [section 117](../2006/55-insolvency-act-2006.md#DLM386425) of the Insolvency Act 2006; or
 - (c) evict any resident or exclude any resident from the use of any facilities or any part of the retirement village to which that resident is ordinarily entitled.
 
 (2) Subsection [(1)](#DLM220854) applies whether or not the security interest is registered against the certificate of title.
@@ -491,6 +491,12 @@ Every operator of a retirement village and the Registrar must comply with the ap
   - (iii) has failed or refused to consent to the registration of the village.
 
 (5) In subsection [(4)(b)](#DLM220854), **specified right** means any right conferred by the security interest referred to in subsection [(4)(b)(i)](#DLM220854) (being a right provided in that security interest as at 31 December 2002).
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM220856"></a>
 
@@ -2439,7 +2445,7 @@ The matters that must be addressed in the code of practice are requirements in r
 
 ### 1 General
 
-This is an eprint of the Retirement Villages Act 2003. It incorporates all the amendments to the Retirement Villages Act 2003 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Retirement Villages Act 2003. It incorporates all the amendments to the Retirement Villages Act 2003 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -2448,3 +2454,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Retirement Villages Amendment Act 2007](../2007/78-retirement-villages-amendment-act-2007.md#DLM968514) (2007 No 78)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
