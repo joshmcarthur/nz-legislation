@@ -9,9 +9,15 @@ assent: "1992-10-01"
 
 # Ship Registration Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 1 October 1992
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Transport.
 
@@ -1362,12 +1368,18 @@ Subject to sections [46](#DLM276610), [48](#DLM276612), and [49](#DLM276613) of 
 
 - (a) By the caveator or by the caveator's solicitor or agent; or
 - (b) By the executor of the will or the administrator of the estate, of the deceased caveator; or
-- (c) By a trustee or official receiver or other person in whom the interest claimed by the caveator is vested pursuant to the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); or
+- (c) By a trustee or official receiver or other person in whom the interest claimed by the caveator is vested pursuant to the Insolvency Act 2006; or
 - (d) By any person in whom by an order of the High Court there is entrusted, by reason of the mental incapacity of the caveator, the management and care or the interest claimed by the caveator.
 
 (7) Where there is lodged for entry in the Register an instrument relating to a dealing with a ship, or a share in a ship, in respect of which a caveat has been lodged and the Registrar is satisfied that, upon entry of that instrument in the Register there will vest in the caveator the interest claimed by the caveator in the caveat, the Registrar may, notwithstanding the caveat and the provisions of sections [54](#DLM276618) and [55](#DLM276619) of this Act, enter the dealing in the Register and may record on the caveat or in the Register that the caveat has lapsed.
 
 Shipping Registration Act 1981 (Aust), s 47A
+
+<details><summary>Amendment history</summary>
+
+- Section 51(6)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM276616"></a>
 
@@ -2163,3 +2175,17 @@ Section [88(2)](#DLM276674)
 - Part 2 of this Schedule was amended, as from 1 May 2002, by section [192(1)](../1999/126-personal-property-securities-act-1999.md#DLM47640) Personal Property Securities Act 1999 (1999 No 126) by omitting so much as relates to the Chattels Transfer Act 1924. *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Ship Registration Act 1992. It incorporates all the amendments to the Ship Registration Act 1992 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
