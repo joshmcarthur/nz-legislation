@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 28 September 1993
 
@@ -2156,7 +2156,13 @@ unless the shareholder agrees in writing to be bound by the alteration either be
 
 (1) The liability of the assignee of the property of a bankrupt, who is registered as the holder of a share which is comprised in the property of the bankrupt, does not, in respect of that share, exceed the proportional amount available from the property of the estate of the bankrupt, after satisfaction of prior claims, for distribution among creditors of the estate, being property of the bankrupt which, at the time when demand is made for the satisfaction of the liability, is vested in the assignee.
 
-(2) In this section, **assignee** means the assignee in whom the property of a bankrupt is vested pursuant to the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+(2) In this section, **assignee** means the assignee in whom the property of a bankrupt is vested pursuant to the Insolvency Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 103(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 ### Powers of Shareholders
 
@@ -8212,11 +8218,17 @@ For the purposes of the single administration of a pool, the pool companies may 
 
 **Liquidation committee** means a liquidation committee appointed under section [314](#DLM322811) of this Act
 
-**Official Assignee** means an Official Assignee or Deputy Assignee appointed under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+**Official Assignee** means an Official Assignee or Deputy Assignee appointed under the Insolvency Act 2006
 
 **Statutory demand** has the meaning set out in section [289](#DLM321970) of this Act.
 
 (2) For the purposes of this Act, the power to appoint a liquidator of a company includes the power to appoint 2 or more persons as liquidators of a company.
+
+<details><summary>Amendment history</summary>
+
+- Section 240(1) **Official Assignee**: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM321678"></a>
 
@@ -9199,7 +9211,7 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 - (j) A person who is prohibited from being an officer or promoter of, or being concerned or taking part in the management of, a company under section 199N of the Companies Act 1955 or who would be so prohibited but for the repeal of that Act:
 - (k) A person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under section [382](#DLM323249) or section [383](#DLM323252) or section [385](#DLM323259) of this Act:
 - (ka) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
-- (l) A person who is prohibited under section [111(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) from acting as a director or taking part directly or indirectly in the management of any company or class of company.
+- (l) A person who is prohibited under [section 299(1)(c)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company.
 - (m) a person who is prohibited from being administrator or deed administrator under [section 239ADV](#DLM321634).
 
 (1A) Subsection (1)(ca) or (cb) does not apply if all the creditors consent to the appointment of the person in question.
@@ -9216,6 +9228,7 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 - Section 280(1)(cb): inserted, on 1 November 2007, by [section 24(1)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (1)(ha) was inserted, as from 1 July 1994, by section 33 Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Subsection (1)(ka) was inserted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+- Section 280(1)(l): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 280(1)(m): added, on 1 November 2007, by [section 24(2)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 280(1A): inserted, on 1 November 2007, by [section 24(3)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 280(4): added, on 1 November 2007, by [section 24(4)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
@@ -9829,9 +9842,15 @@ the Court, on the application of the liquidator, may, if it thinks it proper to 
 
 (4) The Court may make a declaration under this section even though the person concerned is liable to be convicted of an offence.
 
-(5) An order under this section is deemed to be a final judgment within the meaning of section [19(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+(5) An order under this section is deemed to be a final judgment within the meaning of [section 17(1)(a)](../2006/55-insolvency-act-2006.md#DLM385882) of the Insolvency Act 2006.
 
 1955 No 63 s 319; 1980 No 43 s 31
+
+<details><summary>Amendment history</summary>
+
+- Section 300(5): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM322323"></a>
 
@@ -9847,7 +9866,7 @@ the Court, on the application of the liquidator, may, if it thinks it proper to 
 
 (2) This section has effect even though the conduct may constitute an offence.
 
-(3) An order for payment of money under this section is deemed to be a final judgment within the meaning of section [19(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+(3) An order for payment of money under this section is deemed to be a final judgment within the meaning of [section 17(1)(a)](../2006/55-insolvency-act-2006.md#DLM385882) of the Insolvency Act 2006.
 
 (4) In making an order under subsection (1) against a past or present director, the Court must, where relevant, take into account any action that person took for the appointment of an administrator to the company under [Part 15A](#DLM321191).
 
@@ -9857,6 +9876,7 @@ the Court, on the application of the liquidator, may, if it thinks it proper to 
 
 - Section 301(1): amended, on 1 November 2007, by [section 14(1)](../2006/56-companies-amendment-act-2006.md#DLM389214) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 301(1)(a): amended, on 1 November 2007, by [section 14(1)](../2006/56-companies-amendment-act-2006.md#DLM389214) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 301(3): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 301(4): added, on 1 November 2007, by [section 14(2)](../2006/56-companies-amendment-act-2006.md#DLM389214) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
@@ -9875,7 +9895,13 @@ the Court, on the application of the liquidator, may, if it thinks it proper to 
 
 and all persons who in any such case would be entitled to make claims and receive payment in whole or in part are so entitled in the liquidation.
 
-(2) In applying in a liquidation the rules in force under the law of bankruptcy, a claim made under section [304](#DLM322328) of this Act and admitted by a liquidator is to be treated as if it were a debt proved in accordance with the requirements of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+(2) In applying in a liquidation the rules in force under the law of bankruptcy, a claim made under [section 304](#DLM322328) of this Act and admitted by a liquidator is to be treated as if it were a debt proved in accordance with the requirements of the Insolvency Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 302(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM322326"></a>
 
@@ -13430,7 +13456,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -13445,3 +13471,5 @@ Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [sec
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [section 219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660)
 
 [Companies Amendment Act 2006](../2006/56-companies-amendment-act-2006.md#DLM387946) (2006 No 56)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
