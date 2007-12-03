@@ -9,9 +9,9 @@ assent: "1952-10-24"
 
 # Property Law Act 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/51-property-law-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/51-property-law-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/51/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/51-property-law-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/51-property-law-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/51/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 24 October 1952
 
@@ -35,13 +35,7 @@ This Act may be cited as the Property Law Act 1952, and shall come into force on
 
 In this Act, unless the context otherwise requires,—
 
-**Bankruptcy** includes administration under Part [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), and any other Act or proceeding in law having, under any Act for the time being in force, effects or results similar to those of bankruptcy; and **bankrupt** has a corresponding meaning
-
-<details><summary>Amendment history</summary>
-
-- Bankruptcy: the reference to Part 17 of the Insolvency Act 1967 (1967 No 54) was substituted, as from 1 January 1971, for a reference to Part 4 of the Administration Act 1952 by section [171(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) Insolvency Act 1967 (1967 No 54).
-
-</details>
+**Bankruptcy** includes administration under [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of the Insolvency Act 2006, and any other Act or proceeding in law having, under any Act for the time being in force, effects or results similar to those of bankruptcy; and **bankrupt** has a corresponding meaning
 
 **Conveyance** includes any deed of assignment, appointment, lease, settlement, or other assurance by deed of any property; and **convey** has a corresponding meaning
 
@@ -96,6 +90,13 @@ In this Act, unless the context otherwise requires,—
 **Will** includes codicil.
 
 1908 No 152 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **bankruptcy**: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Bankruptcy: the reference to Part 17 of the Insolvency Act 1967 (1967 No 54) was substituted, as from 1 January 1971, for a reference to Part 4 of the Administration Act 1952 by section [171(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) Insolvency Act 1967 (1967 No 54).
+
+</details>
 
 <a id="DLM267330"></a>
 
@@ -2066,8 +2067,8 @@ A person to whom a report must be sent in accordance with section [104LL](#DLM26
 (1) This section applies to a mortgagee, to which this Part applies, of the property of a company, other than a company in liquidation at the time the mortgagee became such a mortgagee, if the mortgagee became such a mortgagee under a security interest that—
 
 - (a) is over all or any part of the company's accounts receivable and inventory or all or any part or either of them; and
-- (b) is not a purchase money security interest; and
-- (c) does not arise from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
+- (b) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
+- (c) is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the mortgagee became such a mortgagee and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
 
 (2) A mortgagee to which this section applies must apply accounts receivable and inventory that are subject to the security interest or their proceeds—
 
@@ -2092,6 +2093,8 @@ before paying from those assets any claim of the mortgagee.
 
 - Section 104PPA was inserted, as from 1 July 1994, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/13-property-law-amendment-act-1994.md) Property Law Amendment Act 1994 (1994 No 13).
 - Subsection (1) was substituted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Section 104PPA(1)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 104PPA(1)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (2) was amended, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126) by substituting the words “accounts receivable and inventory that are subject to the security interest or their proceeds” for the words “property that is subject to the charge”. It was further amended by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of that Act by inserting, before the words “any claim”, the words “from those assets”. *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
 - Section 104PPA(2)(b): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsections (5) and (6) were inserted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
@@ -4251,7 +4254,7 @@ The following rights of the occupiers of the land for the benefit of which, and 
 
 ### 1 General
 
-This is an eprint of the Property Law Act 1952. It incorporates all the amendments to the Property Law Act 1952 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Property Law Act 1952. It incorporates all the amendments to the Property Law Act 1952 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -4260,3 +4263,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
