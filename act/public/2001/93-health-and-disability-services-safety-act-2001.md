@@ -9,9 +9,15 @@ assent: "2001-11-30"
 
 # Health and Disability Services (Safety) Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 30 November 2001
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Health.
 
@@ -835,7 +841,7 @@ Nothing in this Act limits the operation of Part [2](../1989/106-crimes-of-tortu
 - (b) the provider or a person providing health care services under the provider's control has at any time—
   - (i) been convicted of an offence against this Act; or
   - (ii) been convicted of an offence punishable by imprisonment; or
-  - (iii) been adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); or
+  - (iii) been adjudged bankrupt under the Insolvency Act 2006; or
   - (iv) become the subject of an order under section [383](../1993/105-companies-act-1993.md#DLM323252) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
 - (c) there is in force in respect of the provider or a person providing health care services under the provider's control an order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
@@ -860,6 +866,12 @@ Nothing in this Act limits the operation of Part [2](../1989/106-crimes-of-tortu
 - (b) why it was served; and
 - (c) if it was served because the Director-General was satisfied that health care services of the kind concerned were being provided otherwise than in compliance with section [9](#DLM120538), describing in general terms the alleged failures to comply with section [9](#DLM120538) on which the Director-General relied.
 
+<details><summary>Amendment history</summary>
+
+- Section 48(1)(b)(iii): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
+
 <a id="DLM120589"></a>
 
 #### 49 Director-General may issue closing orders
@@ -873,7 +885,7 @@ Nothing in this Act limits the operation of Part [2](../1989/106-crimes-of-tortu
 - (c) the provider or a person providing health care services in the place under the provider's control has at any time been—
   - (i) convicted of an offence against this Act; or
   - (ii) convicted of an offence punishable by imprisonment; or
-  - (iii) adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); or
+  - (iii) adjudged bankrupt under the Insolvency Act 2006; or
 - (d) there is in force in respect of the provider or a person providing health care services in the place under the provider's control an order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
 (2) The order must be signed by the Director-General; and must state—
@@ -897,6 +909,12 @@ Nothing in this Act limits the operation of Part [2](../1989/106-crimes-of-tortu
 - (a) the fact that the order has been served; and
 - (b) why it was served; and
 - (c) if it was served because the Director-General was satisfied that health care services were being provided in an unsafe or insanitary manner, or because the Director-General was satisfied that the place concerned was unsafe or insanitary, describing in general terms the alleged deficiencies on which the Director-General relied.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(1)(c)(iii): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM120590"></a>
 
@@ -1922,18 +1940,16 @@ s [59(3)](#DLM120919)
 
 ###### Old People's Homes Regulations 1987, Amendment No 1 (SR 1993/159)
 
-**Legislative history**
+**Notes**
 
-1 December 1998 Introduction and first reading (Bill 247-1)
+### 1 General
 
-8 December 1998 Second reading and referral to Health Committee
+This is an eprint of the Health and Disability Services (Safety) Act 2001. It incorporates all the amendments to the Health and Disability Services (Safety) Act 2001 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-14 September 1999 Reported from Health Committee (Bill 247-2)
+### 2 About this eprint
 
-29 February 2000 Consideration of report
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-6, 14 November 2001 Committee of the whole House (Bill 247-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-27 November 2001 Third reading
-
-30 November 2001 Royal assent
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
