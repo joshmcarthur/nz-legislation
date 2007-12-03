@@ -9,9 +9,15 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 7 November 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Economic Development.
 
@@ -32,6 +38,12 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 OIC 2007/332 2007-12-03
 
 [Insolvency Act 2006](#DLM385298)
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Insolvency Act 2006 brought into force, on 3 December 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/332-insolvency-act-2006-commencement-order-2007.md#DLM981322) of the Insolvency Act 2006 Commencement Order 2007 (SR 2007/332).
+
+</details>
 
 <a id="DLM385804"></a>
 
@@ -7005,8 +7017,16 @@ Regulation [21(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 Regulation [17(1)(b)(ii)](../../../secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md#DLM301830): omit “section 111 of the Insolvency Act 1967” and substitute “section 299 of the Insolvency Act 2006”.
 
-**Legislative history**
+**Notes**
 
-24 October 2006 Divided from Insolvency Law Reform Bill (Bill 14-2) as Bill 14-3A
+### 1 General
 
-26 October 2006 Third reading
+This is an eprint of the Insolvency Act 2006. It incorporates all the amendments to the Insolvency Act 2006 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Insolvency Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/332-insolvency-act-2006-commencement-order-2007.md#DLM981315): (SR 2007/332)
