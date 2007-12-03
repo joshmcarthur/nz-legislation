@@ -9,9 +9,15 @@ assent: "1977-11-21"
 
 # Forest and Rural Fires Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/52/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/52/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 21 November 1977
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Internal Affairs
 
@@ -2101,7 +2107,7 @@ Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summar
 
 (4) A person shall be removed from the panel if—
 
-- (a) The person dies or is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt; or
+- (a) The person dies or is, under the Insolvency Act 2006, adjudged bankrupt; or
 - (b) The Minister directs that the person be removed from the panel for inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Minister; or
 - (c) A period of 5 years has elapsed since the date on which the Minister last approved the inclusion of that person on the panel; or
 - (d) The person requests by writing addressed to the Minister that he or she be removed from the panel.
@@ -2110,6 +2116,7 @@ Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summar
 
 - Subsections (1) and (2) were amended, as from 1 April 1987, by section 2(1)(a) Forest and Rural Fires Amendment 1987 (1987 No 119) by inserting the words “of Forestry” after the word “Minister”.
 - Section 64 was substituted and section 64A was inserted, as from 1 January 1991, by section [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/137-forest-and-rural-fires-amendment-act-1990.md) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 64(4)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (4)(b) was amended, as from 1 January 2002, by section [70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “inability to perform the functions of the office” for the word “disability”.
 
 </details>
@@ -2257,3 +2264,17 @@ The following enactments are hereby repealed:
 - (c) The Forest and Rural Fires Amendment Act 1962:
 - (d) The Forest and Rural Fires Amendment Act 1963:
 - (e) So much of Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) to the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) as relates to the Forest and Rural Fires Act 1955.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Forest and Rural Fires Act 1977. It incorporates all the amendments to the Forest and Rural Fires Act 1977 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
