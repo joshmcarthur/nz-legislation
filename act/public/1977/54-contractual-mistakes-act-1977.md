@@ -9,9 +9,15 @@ assent: "1977-11-21"
 
 # Contractual Mistakes Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/54-contractual-mistakes-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/54-contractual-mistakes-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/54/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/54-contractual-mistakes-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/54-contractual-mistakes-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/54/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 21 November 1977
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -148,9 +154,22 @@ if the person to whom the disposition was made was not a party to the mistaken c
 
 (3) In this section—
 
-**Disposition** has the meaning assigned to it by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); and
+**disposition** means—
+
+- (a) any conveyance, transfer, assignment, settlement, delivery, payment, or other alienation of property, whether at law or in equity:
+- (b) the creation of a trust:
+- (c) the grant or creation of any lease, mortgage, charge, servitude, licence, power, or other right, estate, or interest in or over any property, whether at law or in equity:
+- (d) the release, discharge, surrender, forfeiture, or abandonment, at law or in equity, of any debt, contract, or thing in action, or of any right, power, estate, or interest in or over any property; and for this purpose a debt, or any other right, estate, or interest, shall be deemed to have been released or surrendered when it has become irrecoverable or unenforceable by action through the lapse of time:
+- (e) the exercise of a general power of appointment in favour of any person other than the donee of the power:
+- (f) any transaction entered into by any person with intent thereby to diminish, directly or indirectly, the value of that person's own estate and to increase the value of the estate of any other person
 
 **Mistaken contract** means a contract entered into in the circumstances described in section [6(1)(a)](#DLM443652) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(3) **disposition**: substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM443659"></a>
 
@@ -209,3 +228,17 @@ This Act does not apply to any contract, or any part of any contract, that is go
 #### 12 Application of Act
 
 This Act shall not apply to contracts entered into before the commencement of this Act.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Contractual Mistakes Act 1977. It incorporates all the amendments to the Contractual Mistakes Act 1977 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
