@@ -9,9 +9,9 @@ assent: "1967-10-26"
 
 # Trustee Companies Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 26 October 1967
 
@@ -217,7 +217,7 @@ In every case in which any trustee company is empowered to apply for administrat
 - (q) Custodian trustee under section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md):
 - (r) Share or debenture or note registrar for any company carrying on business in New Zealand:
 - (s) Trustee or assignee for the benefit of creditors:
-- (t) Trustee under Part [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+- (t) Trustee under [subpart 2](../2006/55-insolvency-act-2006.md#DLM387562) of Part 5 of the Insolvency Act 2006:
 - (u) prudential supervisor under Part [10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
 1962 No 5 (Private), s 9
@@ -227,6 +227,7 @@ In every case in which any trustee company is empowered to apply for administrat
 - Subsection (2)(bb) was inserted, as from 13 December 1968, by section 2 Trustee Companies Amendment Act 1968 (1968 No 111).
 - Subsection (2)(g) was amended, as from 1 April 1970, pursuant to section 129(4) Mental Health Act 1969 (1969 No 16) by substituting the words “mentally disordered person” for the words “mentally defective person”.
 - Subsection (2)(o) was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84).
+- Section 7(2)(t): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (2)(u) was inserted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
 - Subsection (2)(u) was substituted, as from 1 April 2002, by section [337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part [10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part [11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of that Act for transitional provisions relating to entitlements provided by Corporation.
 - The reference to the Protection of Personal and Property Rights Act 1988 in paragraph (i) was substituted, as from 1 October 1988, for a reference to the Aged and Infirm Persons Protection Act 1912 pursuant to section [113](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128103) Protection of Personal and Property Rights Act 1988 (1988 No 4).
@@ -1089,7 +1090,7 @@ Section [48](#DLM381749)
 
 ### 1 General
 
-This is an eprint of the Trustee Companies Act 1967. It incorporates all the amendments to the Trustee Companies Act 1967 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Trustee Companies Act 1967. It incorporates all the amendments to the Trustee Companies Act 1967 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1099,4 +1100,6 @@ This eprint has not been officialised. For more information about officialisatio
 
 Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
 
-Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections [243](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401911) and [244](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401914)
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 243](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401911) and [244](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401914)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
