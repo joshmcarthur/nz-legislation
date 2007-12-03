@@ -9,9 +9,15 @@ assent: "2002-11-26"
 
 # Construction Contracts Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 26 November 2002
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1248,12 +1254,13 @@ An adjudicator may not be required to give evidence in any civil proceedings on 
 
 (2) Adjudications must be treated as—
 
-- (a) proceedings for the purposes of section [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); and
+- (a) proceedings for the purposes of [section 76](../2006/55-insolvency-act-2006.md#DLM385968) of the Insolvency Act 2006; and
 - (b) actions or proceedings for the purposes of section [42](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144948) of the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263); and
 - (c) legal proceedings for the purposes of section [248](../1993/105-companies-act-1993.md#DLM321697) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 <details><summary>Amendment history</summary>
 
+- Section 71(2)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (2)(a) was amended, as from 22 October 2003, by section [3](../2003/66-construction-contracts-amendment-act-2003.md#DLM216561) Construction Contracts Amendment Act 2003 (2003 No 66) by substituting the expression “32” for the expression “24”.
 
 </details>
@@ -1423,12 +1430,16 @@ Any notice or any other document required to be served on, or given to, any pers
 
 The Governor-General may, by Order in Council, make regulations providing for any matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-**Legislative history**
+**Notes**
 
-15 May 2001 Introduction (Bill 128-1)
+### 1 General
 
-27 June 2001 First reading and referral to Finance and Expenditure Committee
+This is an eprint of the Construction Contracts Act 2002. It incorporates all the amendments to the Construction Contracts Act 2002 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-21 December 2001 Reported from Finance and Expenditure Committee (Bill 128-2)
+### 2 About this eprint
 
-19 November 2002 Second reading, committee of the whole House, third reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
