@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 22 March 1989
 
@@ -707,7 +707,7 @@ The Securities Commission shall not make a recommendation under section [38](#DL
 
 (6) Nothing in paragraph [(b)](#DLM144948) of subsection (1) of this section limits or prevents any person issuing any execution, attaching any debt, or otherwise enforcing or seeking to enforce any judgment or order obtained against a corporation in respect of any contract entered into, or obligation incurred, by that corporation after the date on which, and the time at which, that corporation was declared to be subject to statutory management.
 
-(7) In the case of a netting agreement to which sections [310A to 310O](../1993/105-companies-act-1993.md#DLM322351) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or sections [93A to 93I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) apply,—
+(7) In the case of a netting agreement to which sections [310A to 310O](../1993/105-companies-act-1993.md#DLM322351) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or [sections 255 to 263](../2006/55-insolvency-act-2006.md#DLM387245) of the Insolvency Act 2006 apply,—
 
 - (a) Nothing in subsection [(1)(h)](#DLM144948) applies to any right of set-off provided for in the netting agreement; and
 - (b) Nothing in subsection [(1)](#DLM144948) limits or prevents the exercise of any of the following rights under the netting agreement:
@@ -732,6 +732,7 @@ The Securities Commission shall not make a recommendation under section [38](#DL
 - Section 42(1)(c): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsections (5) and (6) were amended, as from 26 April 1999, by section [3(1)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22795) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20) by inserting the words “, and the time at which,”.
 - Subsection (7) was inserted, as from 26 April 1999, by section [3(2)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22795) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 42(7): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsections (8) and (9) were inserted, as from 21 August 2003, by section [48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
@@ -761,7 +762,7 @@ The Securities Commission shall not make a recommendation under section [38](#DL
 
 (3) Nothing in subsection [(1)](#DLM144954) of this section shall authorise the suspension by the statutory manager of the repayment of any deposit, or the payment of any debt, or the discharge of any obligation, to any person where the obligation to repay the deposit, or to pay the debt, or to discharge the obligation, was incurred by the corporation or by the statutory manager after the date upon which, and the time at which, the corporation became subject to statutory management.
 
-(4) Nothing in subsection [(1)](#DLM144954) authorises the suspension by the statutory manager of the payment of any amount that would be included in the calculation of a netted balance in accordance with section [310C](../1993/105-companies-act-1993.md#DLM322371) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or section [93C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or section [156R](157-reserve-bank-of-new-zealand-act-1989.md#DLM202034) of the [Reserve Bank of New Zealand Act 1989](157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), as the case may be. However, subsection [(1)](#DLM144954) applies to the payment of the netted balance.
+(4) Nothing in subsection [(1)](#DLM144954) authorises the suspension by the statutory manager of the payment of any amount that would be included in the calculation of a netted balance in accordance with [section 310C](../1993/105-companies-act-1993.md#DLM322371) of the Companies Act 1993 or [section 257](../2006/55-insolvency-act-2006.md#DLM387263) of the Insolvency Act 2006 or section [156R](157-reserve-bank-of-new-zealand-act-1989.md#DLM202034) of the [Reserve Bank of New Zealand Act 1989](157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), as the case may be. However, subsection [(1)](#DLM144954) applies to the payment of the netted balance.
 
 1964 No 134 s 38Y; 1986 No 131 s 10
 
@@ -769,6 +770,7 @@ The Securities Commission shall not make a recommendation under section [38](#DL
 
 - Subsection (3) was amended, as from 26 April 1999, by section [4(1)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22796) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20) by inserting the words “, and the time at which,”.
 - Subsection (4) was inserted, as from 26 April 1999, by section [4(2)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22796) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 44(4): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (4) was amended, as from 21 August 2003, by section [48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or section 156R of the Reserve Bank of New Zealand Act 1989” after the words “section 93C of the Insolvency Act 1967”.
 
 </details>
@@ -883,10 +885,10 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 - (a) the costs of the statutory manager in selling or disposing of the property or assets; and
 - (b) claims in respect of preferential payments made under section [312](../1993/105-companies-act-1993.md#DLM322807) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as applied by section [55](#DLM144986)), in the case of—
-  - (i) proceeds of an account receivable that is subject to—
-    - (A) a non-purchase money security interest; or
-    - (B) a security interest that does not arise from the transfer of the account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); or
-  - (ii) proceeds of inventory that are subject to a non-purchase money security interest.
+  - (i) proceeds of an account receivable that is subject to a security interest that—
+    - (A) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
+    - (B) is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the corporation was declared to be subject to statutory management and that arises from the transfer of the account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); or
+  - (ii) proceeds of inventory that are subject to a security interest that is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999.
 
 (3) Where a statutory manager of a corporation sells or otherwise disposes of any property or assets of that corporation to any body corporate formed and registered pursuant to section [50(2)(a)](#DLM144965) of this Act, being property or assets subject to a security in favour of any other person, the property or those assets shall continue to be subject to that security.
 
@@ -894,11 +896,11 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 (5) If a statutory manager of a corporation sells or otherwise disposes of any property or assets of a body corporate formed and registered under section [50(2)(a)](#DLM144965), being property or assets subject to a security interest, other than a security interest of the kind described in subsection [(6)](#DLM144969), the person entitled to the security interest must be paid out of the proceeds of sale or other disposition in priority to all other claims other than the costs of the statutory manager in selling or disposing of the property or assets.
 
-(6) The kind of security interest referred to in this section is a security interest that—
+(6) The kind of security interest referred to in this subsection is a security interest that—
 
 - (a) is over all or any part of the corporation's accounts receivable and inventory or all or any part of either of them; and
-- (b) is not a purchase money security interest; and
-- (c) does not arise from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
+- (b) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
+- (c) is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the corporation was declared to be subject to statutory management and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
 
 (7) In this section, **account receivable**, **inventory**, **new value**, **non-purchase money security interest**, **proceeds**, **purchase money security interest**, and **security interest** have the same meanings as in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
 
@@ -908,8 +910,13 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 - Subsection (2) was amended, as from 1 July 1994, by section [2](../1993/113-corporations-investigation-and-management-amendment-act-1993.md#DLM327440) Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113), by substituting the words “section 312 of the Companies Act 1993” for the words “section 308 of the Companies Act 1955”.
 - Subsection (2) was substituted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Section 51(2)(b)(i): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 51(2)(b)(ii): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsections (4) and (5) were substituted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126).
 - Subsections (6) and (7) were inserted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Section 51(6): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 51(6)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 51(6)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -1402,7 +1409,7 @@ Section [73](#DLM145341)
 
 ### 1 General
 
-This is an eprint of the Corporations (Investigation and Management) Act 1989. It incorporates all the amendments to the Corporations (Investigation and Management) Act 1989 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Corporations (Investigation and Management) Act 1989. It incorporates all the amendments to the Corporations (Investigation and Management) Act 1989 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1413,3 +1420,5 @@ This eprint has not been officialised. For more information about officialisatio
 [Corporations (Investigation and Management) Amendment Act 2007 (2007 No 50)](../2007/50-corporations-investigation-and-management-amendment-act-2007.md#DLM968172)
 
 Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
