@@ -9,9 +9,9 @@ assent: "1960-10-25"
 
 # Unit Trusts Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/99-unit-trusts-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/99-unit-trusts-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/99/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 25 October 1960
 
@@ -599,10 +599,11 @@ Provided that nothing in this subsection shall affect the right of any such dire
 
 (2) The provisions of this section shall have effect notwithstanding that the act is one for which the offender may be criminally liable.
 
-(3) Where an order for payment of money is made under this section, the order shall be deemed to be a final judgment within the meaning of paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of subsection (1) of section 19 of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+(3) Where an order for payment of money is made under this section, the order shall be deemed to be a final judgment within the meaning of [section 17(1)(a)](../2006/55-insolvency-act-2006.md#DLM385882) of the Insolvency Act 2006.
 
 <details><summary>Amendment history</summary>
 
+- Section 27(3): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - In subsection (3) the reference to section 19(1)(d) of the Insolvency Act 1967, being the corresponding enactment in force, has been substituted for the repealed section 26(f) of the Bankruptcy Act 1908.
 
 </details>
@@ -775,7 +776,7 @@ If the statement by the manager of the unit trust is issued after any date on wh
 
 ### 1 General
 
-This is an eprint of the Unit Trusts Act 1960. It incorporates all the amendments to the Unit Trusts Act 1960 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Unit Trusts Act 1960. It incorporates all the amendments to the Unit Trusts Act 1960 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -784,3 +785,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918), [247](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401921)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
