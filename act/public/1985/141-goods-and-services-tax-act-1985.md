@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 3 December 1985
 
@@ -2679,7 +2679,7 @@ Provided that a registered person who is entitled to deduct an amount from the o
 - Subsection (3)(d) (that part before the proviso) was amended by section [99(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by omitting the word “indemnify”, with application as from 10 October 2000.
 - Subsection (3)(d) proviso paragraph (i) was amended, as from 3 December 1985, by section 17(9)(b) Goods and Services Tax Amendment Act 1986 (1986 No 43), by inserting the words “, or where the supply of that contract of insurance would have been a taxable supply if the time of performance of that supply had been on or after the 1st day of October 1986”.
 - Subsection (3)(d) proviso paragraph (iii) was inserted, as from 3 December 1985, by section 17(10) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Subsection (3)(d) proviso paragraph (iii) was amended by section [99(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “section 3A(1)(c) of the **input tax** definition applies” for the words “paragraph (c) of the definition of the term **input tax** in section 2(1) of this Act applies”, with application as from 10 October 2000.
+- Subsection (3)(d) proviso paragraph (iii) was amended by section [99(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “section 11, 11A or 11B” for the words “section 11 of this Act”, with application as from 10 October 2000.
 - Subsection (3)(d) proviso paragraph (iii) was amended, as from 25 November 2003, by section [154(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a non-resident” for the words “not resident in New Zealand”.
 - Subsection (3)(d) proviso paragraph (iv) was inserted, as from 3 December 1985, by section 17(10) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (3)(d) proviso paragraph (iva) was inserted by section [99(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
@@ -3554,7 +3554,7 @@ that registered person shall make a deduction under section [20(3)](#DLM83479) o
 - Subsection (1) second proviso was repealed by section [103(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71237) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application on 10 October 2000.
 - Subsections (1AA) and (1AB) were inserted by section [103(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71237) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
 - Subsection (1A) was inserted, as from 3 December 1985, by section 21(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- In subsection (1A)(a) the reference to the New Zealand Fire Service Commission was substituted for a reference to the Fire Service Commission by section [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 (1986 No 43)).
+- In subsection (1A)(a) the reference to the New Zealand Fire Service Commission was substituted for a reference to the Fire Service Commission by section [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 (1975 No 42)).
 
 </details>
 
@@ -3585,7 +3585,7 @@ that registered person shall make a deduction under section [20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 27 to 31) was substituted, as from 21 December 2004, by section [154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
+- Part 4 (comprising sections 27 to 31) was repealed, as from 21 December 2004, by section [154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
 
 </details>
 
@@ -3619,7 +3619,7 @@ that registered person shall make a deduction under section [20(3)](#DLM83479) o
 - Subsection (6) was substituted, as from 14 December 1992, by section 6(4) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
 - Subsection (6) was amended from 22 June 1987 by section 7(3) Goods and Services Tax Amendment Act 1987 (1987 No 103) and from 24 March 1988 section 13(1) Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Subsection (6) was amended by section [5(7)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393230) Goods and Services Tax Amendment Act 1996 (1996 No 59) by substituting the expression “and VI of this Act, and Part 9 of the Tax Administration Act 1994,” for the expression “VI and X of this Act” with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Part 4 (comprising sections 27 to 31) was substituted, as from 21 December 2004, by section [154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
+- Part 4 (comprising sections 27 to 31) was repealed, as from 21 December 2004, by section [154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
 
 </details>
 
@@ -3631,7 +3631,7 @@ that registered person shall make a deduction under section [20(3)](#DLM83479) o
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 27 to 31) was substituted, as from 21 December 2004, by section [154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
+- Part 4 (comprising sections 27 to 31) was repealed, as from 21 December 2004, by section [154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
 
 </details>
 
@@ -3641,14 +3641,14 @@ that registered person shall make a deduction under section [20(3)](#DLM83479) o
 
 #### 29 Assessments deemed correct except in proceedings on objection
 
-Except in proceedings under Part [8A](../1994/166-tax-administration-act-1994.md#DLM355922) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), no assessment made by the Commissioner shall be disputed in any Court or in any proceedings (including proceedings before a Taxation Review Authority) either on the ground that the person so assessed is not a registered person or on any other grounds; and, except as aforesaid, every such assessment and all the particulars thereof shall be conclusively deemed and taken to be correct, and the liability of the person so assessed shall be determined accordingly.
-
 <details><summary>Amendment history</summary>
 
 - Section 29 was amended, as from 1 October 1996, by section [6](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393232) Goods and Services Tax Amendment Act 1996 (1996 No 59) by substituting the words “Except in proceedings under Part 8A of the Tax Administration Act 1994” for the words “Except in proceedings on objection to an assessment under section 33 of this Act”. *See* section [1(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393224) of that Act as to the application of this amendment in relation to other provisions of this Act.
-- Part 4 (comprising sections 27 to 31) was substituted, as from 21 December 2004, by section [154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
+- Part 4 (comprising sections 27 to 31) was repealed, as from 21 December 2004, by section [154(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326451) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM84363"></a>
 
@@ -3869,8 +3869,8 @@ Except in proceedings under Part [8A](../1994/166-tax-administration-act-1994.md
   - (i) ranks immediately after any preferential claims for any wages or other sums payable to or on account of any servant, worker, apprentice, or articled clerk; and
   - (ii) ranks in priority over any claims of any person under a security interest to the extent that the security interest—
     - (A) is over all or any part of the unincorporated body's accounts receivable and inventory or all or any part of either of them; and
-    - (B) is not a purchase money security interest; and
-    - (C) does not arise from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+    - (B) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
+    - (C) is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time of the receiver’s appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
   - (iii) must be paid accordingly out of any accounts receivable and inventory that are subject to the security interest (or their proceeds).
 
 (3) This section shall apply notwithstanding anything in any other Act.
@@ -3889,6 +3889,8 @@ Except in proceedings under Part [8A](../1994/166-tax-administration-act-1994.md
 - Subsection (2)(c) was amended by section [69(1)(a)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86472) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the words “pursuant to any order by the Court” for the words “a body (as defined in section 57(1))”, with application as from 10 October 2000. It would appear that the intention was to replace the words “a body (as defined in section 57(1) of this Act)”.
 - Subsection (2)(c) was amended by section [69(1)(b)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86472) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by omitting the words “pursuant to any order by the Court”, with application as from 10 October 2000.
 - Subsection (2)(c) was substituted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Section 42(2)(c)(ii)(B): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 42(2)(c)(ii)(C): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (4) was substituted, and subsection (5) was inserted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
 
 </details>
@@ -4173,7 +4175,15 @@ the Commissioner may, in the Commissioner's discretion and to the extent that in
 
 the Commissioner may remit, in whole or in part, any amount of tax payable by that registered person that relates to that new start grant and that taxable activity.
 
-(3) *\[Repealed\]*
+(3) Where, in relation to a taxable activity in respect of which a person has received a new start grant,—
+
+- (a) Any registered person is a person or entity associated with the person who received the new start grant within the meaning of section CX 41B(4) or EW 47B(4) of the Income Tax Act 2004; and
+- (b) That registered person is liable for tax in respect of—
+  - (i) The taxable activity, including its ending, whether premature or otherwise; or
+  - (ii) Land on which the taxable activity was carried on (including its sale or other disposal); and
+- (c) That registered person has furnished all returns required under this Act,—
+
+the Commissioner may, having regard to the matters referred to in section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004, remit in whole or in part any amount of tax payable by that registered person that relates to that taxable activity on that land.
 
 <details><summary>Amendment history</summary>
 
@@ -4186,7 +4196,7 @@ the Commissioner may remit, in whole or in part, any amount of tax payable by th
 - Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section EZ 9(3) of the Income Tax Act 1994” for the words “section 64FB(3) of the Income Tax Act 1976”.
 - Subsection (3)(b)(i) was amended by section [108(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71245) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “, including its ending, whether premature or otherwise” for the words “(including its termination)”, with application as from 10 October 2000.
 - Subsection (3) was amended, as from 1 February 2004, by section [156(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326454) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “section EZ 9(3) and (4)” for the words “section EZ 9(3)” with application as from the 2003–04 income year.
-- Subsection (3) was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Subsection (3) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004” for “section EZ 9(3) and (4) of the Income Tax Act 1994”.
 
 </details>
 
@@ -5463,7 +5473,7 @@ the value of all work and materials permanently incorporated in or affixed on th
 - (c) To the extent that the aggregate of the consideration in money for all supplies in respect of the sale of those goods which, pursuant to section [9(1)](#DLM82419) or section [9(3)(aa)(ii)](#DLM82419) of this Act, took place before the 1st day of October 1986, exceeds that value, the amount of that excess shall be deemed to be consideration in money for a taxable supply made by that supplier on the 1st day of October 1986 and charged with tax pursuant to section [8(1)](#DLM82299) of this Act:
 - (d) To the extent that that value exceeds the aggregate of the consideration in money for all supplies in respect of the sale of those goods which, pursuant to section [9(1)](#DLM82419) or section [9(3)(aa)(ii)](#DLM82419) of this Act, took place before the 1st day of October 1986, the consideration in money for the first supply in respect of the sale of those goods which, pursuant to section [9(1)](#DLM82419) or section [9(3)(aa)(ii)](#DLM82419) of this Act, takes place on or after the 1st day of October 1986 shall be deemed to be reduced by the amount of that excess:
 
-  Provided that any part of the amount of that excess remaining, in any case where that consideration is reduced to nil as a result of the application of this paragraph, shall be carried forward and the consideration for any subsequent such supply shall be deemed to be reduced to that extent, and so on.:
+Provided that any part of the amount of that excess remaining, in any case where that consideration is reduced to nil as a result of the application of this paragraph, shall be carried forward and the consideration for any subsequent such supply shall be deemed to be reduced to that extent, and so on.:
 
 Provided that this subsection shall only apply to the extent that that value has been determined on or before the 1st day of December 1986 in a manner acceptable to the Commissioner by a competent independent valuer, or by any other competent valuer that the Commissioner may, in the Commissioner's discretion approve:
 
@@ -5746,7 +5756,7 @@ This Act is the Taxation (Savings Investment and Miscellaneous Provisions) Act 2
 
 ### 1 General
 
-This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -5756,4 +5766,6 @@ This eprint has not been officialised. For more information about officialisatio
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 214](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653), [215](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654)
 
-Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006: [sections 283(4)-(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704), [294–296](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741)
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [sections 283(4)-(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704), [294–296](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741)
