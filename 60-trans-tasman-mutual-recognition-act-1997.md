@@ -9,9 +9,15 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 20 August 1997
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Economic Development
 
@@ -921,7 +927,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cl 35(3) (Aust)
 
 #### 48 Panel
 
-(1) The Minister of Justice must maintain a panel of not more than 15 individuals who may be appointed under section [46(1)(b)](#DLM411332).
+(1) The Minister of Justice must maintain a panel of not more than 15 individuals who may be appointed under [section 46(1)(b)](#DLM411332).
 
 (2) The Minister of Justice must consult the Minister before including any individual on the panel.
 
@@ -929,12 +935,18 @@ Trans-Tasman Mutual Recognition Bill 1996, cl 35(3) (Aust)
 
 (4) The name of an individual must be removed from the panel if—
 
-- (a) The individual dies or is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt; or
+- (a) The individual dies or is, under the Insolvency Act 2006, adjudged bankrupt; or
 - (b) The Minister of Justice directs that the name of the individual be removed from the panel for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Minister of Justice; or
 - (c) A period of 5 years has elapsed since the date on which the Minister of Justice last approved the entry of the individual's name; or
 - (d) The individual requests by writing addressed to the Minister of Justice that his or her name be removed.
 
-(5) If paragraph [(c)](#DLM411334) or paragraph [(d)](#DLM411334) of subsection (4) applies, the name of the individual must not be removed from the panel until any review in respect of which the individual was appointed to the Tribunal has concluded and until any service being performed by the individual on the Australian Tribunal has concluded.
+(5) If paragraph (c) or paragraph (d) of subsection (4) applies, the name of the individual must not be removed from the panel until any review in respect of which the individual was appointed to the Tribunal has concluded and until any service being performed by the individual on the Australian Tribunal has concluded.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(4)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM411335"></a>
 
@@ -956,9 +968,15 @@ Trans-Tasman Mutual Recognition Bill 1996, cl 35(3) (Aust)
 
 (1) The Chairperson and any Deputy Chairperson may at any time resign his or her office by delivering a notice in writing to that effect to the Minister of Justice.
 
-(2) The Chairperson and any Deputy Chairperson is deemed to have vacated his or her office if he or she dies or is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt.
+(2) The Chairperson and any Deputy Chairperson is deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 2006, adjudged bankrupt.
 
 (3) The Chairperson and any Deputy Chairperson may at any time be removed from office by the Governor-General for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM411337"></a>
 
@@ -1738,3 +1756,17 @@ Section [84](#DLM411375)
 - The item relating to the Medical Practitioners Act 1995 was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Trans-Tasman Mutual Recognition Act 1997. It incorporates all the amendments to the Trans-Tasman Mutual Recognition Act 1997 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
