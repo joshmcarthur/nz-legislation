@@ -9,9 +9,21 @@ assent: "2004-03-30"
 
 # Insolvency Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/11-insolvency-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/11-insolvency-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/11-insolvency-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/11/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/11-insolvency-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/11-insolvency-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/11-insolvency-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/11/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 30 March 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Insolvency Amendment Act 2004: repealed, on 3 December 2007, by [section 443(1)](../2006/55-insolvency-act-2006.md#DLM387849) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -92,8 +104,16 @@ Section [73(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 The Insolvency Amendment Act 1978 (1978 No 99) is repealed.
 
-**Legislative history**
+**Notes**
 
-3 March 2004 Divided from Status of Redundancy Payments Bill (Bill 13--2) as Bill 13--3B
+### 1 General
 
-24 March 2004 Third reading
+This is an eprint of the Insolvency Amendment Act 2004. It incorporates all the amendments to the Insolvency Amendment Act 2004 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 443(1)](../2006/55-insolvency-act-2006.md#DLM387849)
