@@ -9,9 +9,15 @@ assent: "1992-06-25"
 
 # Energy Companies Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 25 June 1992
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce.
 
@@ -258,7 +264,7 @@ Subject to section [8](#DLM267719) of this Act, the interim trustees holding off
 
 - (a) A person who is mentally disordered within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
 - (b) A bankrupt who has not obtained an order of discharge, or whose order of discharge is suspended for a term not yet expired, or is subject to conditions not yet fulfilled:
-- (c) A person to whom an order made under section [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) applies:
+- (c) A person to whom an order made under [section 299](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 applies:
 - (d) A person in respect of whom a composition or arrangement with that person's creditors is in force:
 - (e) A person who is subject to a property order made under section [30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or section [31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the [Protection of Personal and Property Rights Act 1989](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
 - (f) A person who is convicted of an offence punishable by imprisonment for a term of 2 years or more, unless that person has obtained a pardon or has served the sentence or otherwise suffered the sentence imposed on that person:
@@ -285,6 +291,7 @@ Subject to section [8](#DLM267719) of this Act, the interim trustees holding off
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (1)(h) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
@@ -1918,3 +1925,17 @@ Section [96(2)](#DLM268395)
 1989, No 34—The Electric Power Boards Amendment Act 1989.
 
 1990, No 94—The Electric Power Boards Amendment Act 1990.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Energy Companies Act 1992. It incorporates all the amendments to the Energy Companies Act 1992 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
