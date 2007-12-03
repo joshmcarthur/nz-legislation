@@ -9,9 +9,15 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 4 June 1996
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the New Zealand Customs Service
 
@@ -3270,7 +3276,13 @@ the Chief Executive shall, subject to subsection [(7)](#DLM378681) of this secti
 
 where the unpaid duty is a charge on the goods.
 
-(2) In any case to which section [99](#DLM378684) of this Act applies, the provisions of section 279 of the Companies Act 1955, section [305](../1993/105-companies-act-1993.md#DLM322329) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), and section [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) shall not apply.
+(2) In any case to which [section 99](#DLM378684) of this Act applies, the provisions of section 279 of the Companies Act 1955, [section 305](../1993/105-companies-act-1993.md#DLM322329) of the Companies Act 1993, and [sections 243](../2006/55-insolvency-act-2006.md#DLM387226), [244](../2006/55-insolvency-act-2006.md#DLM387230), and [246 to 250](../2006/55-insolvency-act-2006.md#DLM387232) of the Insolvency Act 2006 shall not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 98(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM378684"></a>
 
@@ -3367,7 +3379,7 @@ Section [101](#DLM378687) of this Act applies to the recovery of unpaid duty—
 
 (1) Unpaid duty to which this section applies shall be paid in accordance with the following provisions of this section.
 
-(2) In the case of an individual who is declared bankrupt, the amount of any duty to which this section applies shall be paid in accordance with the requirements of section [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+(2) In the case of an individual who is declared bankrupt, the amount of any duty to which this section applies shall be paid in accordance with the requirements of [section 274(5)](../2006/55-insolvency-act-2006.md#DLM387286) of the Insolvency Act 2006.
 
 (3) In the case of a company that is in liquidation, the amount of any duty to which this section applies shall be paid in accordance with the requirements of section 286 of, and Schedule 8C to, the Companies Act 1955, or section [312](../1993/105-companies-act-1993.md#DLM322807) of, and Schedule [7](../1993/105-companies-act-1993.md#DLM323545) to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be.
 
@@ -3382,6 +3394,12 @@ Section [101](#DLM378687) of this Act applies to the recovery of unpaid duty—
 (8) Nothing in this section or in section [97](#DLM378681) or section [99](#DLM378684) of this Act derogates from section [102](#DLM378688) of this Act.
 
 1966 No 19 s 154B; 1995 No 7 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 101(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM378688"></a>
 
@@ -9037,3 +9055,17 @@ Section [308](#DLM380210)
 ## Schedule 10 Substituted Tariff items
 
 Section [308](#DLM380210)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
