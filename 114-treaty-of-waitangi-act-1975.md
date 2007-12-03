@@ -9,9 +9,15 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 December 2007
 
 **Assent:** 10 October 1975
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Maori Development.
 
@@ -1134,17 +1140,18 @@ Any member of the Tribunal whose term of office has expired or who has resigned 
 
 #### 2 Vacation of office
 
-(1) Any member of the Tribunal appointed under section [4(2)(b)](#DLM435392) of this Act may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
+(1) Any member of the Tribunal appointed under [section 4(2)(b)](#DLM435392) of this Act may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
 
-(2) A member of the Tribunal appointed under section [4(2)(b)](#DLM435392) of this Act shall be deemed to have vacated his or her office if he or she dies or is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt.
+(2) A member of the Tribunal appointed under [section 4(2)(b)](#DLM435392) of this Act shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 2006, adjudged bankrupt.
 
-(3) Any member of the Tribunal appointed under section [4(2)(b)](#DLM435392) of this Act may at any time be removed from office by the Governor-General for inefficiency, inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+(3) Any member of the Tribunal appointed under [section 4(2)(b)](#DLM435392) of this Act may at any time be removed from office by the Governor-General for inefficiency, inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
 (4) The powers and functions of the Tribunal shall not be affected by any vacancy in its membership.
 
 <details><summary>Amendment history</summary>
 
 - Clauses 1 to 3 were substituted, as from 1 January 1989, by section 6(1) Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+- Schedule 2 clause 2(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subclause (3) was amended, as from 1 January 2002, by section [70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “inability to perform the functions of the office” for the word “disability”.
 
 </details>
@@ -1475,3 +1482,17 @@ The person to whom a claim is referred under clause [9A](#DLM435891) of this Sch
 #### 10 Seal of Tribunal
 
 The Tribunal shall have a seal which shall be appended to all reports and recommendations made by it.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Treaty of Waitangi Act 1975. It incorporates all the amendments to the Treaty of Waitangi Act 1975 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
