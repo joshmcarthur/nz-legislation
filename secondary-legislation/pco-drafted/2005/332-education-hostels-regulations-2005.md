@@ -2,6 +2,7 @@
 title: "Education (Hostels) Regulations 2005"
 work: "secondary-legislation/pco-drafted/2005/332"
 number: "SR 2005/332"
+made: "2005-12-12"
 gazetted: "2005-12-15"
 ---
 
@@ -9,11 +10,27 @@ gazetted: "2005-12-15"
 
 # Education (Hostels) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Education.
+**Version as at:** 3 December 2007
 
-Pursuant to sections [144B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [144C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 12th day of December 2005
+
+Present:<br>The Right Hon Helen Clark presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Education.
+
+Pursuant to [sections 144B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [144C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM362028"></a>
 
@@ -35,7 +52,7 @@ These regulations come into force on 1 March 2006.
 
 #### 3 Purpose of these regulations
 
-The purpose of these regulations is, in accordance with section [144B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, to help ensure the safety of students who board at hostels.
+The purpose of these regulations is, in accordance with [section 144B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, to help ensure the safety of students who board at hostels.
 
 <a id="DLM362032"></a>
 
@@ -47,15 +64,15 @@ In these regulations, unless the context otherwise requires,—
 
 **adult** means a person who is at least 18 years old
 
-**authority** means the licensing authority, who is the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of Parts [1 to 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**authority** means the licensing authority, who is the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of [Parts 1 to 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
-**Board** has the meaning given to it by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**Board** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
 **boarder**, in relation to a hostel, means a student accommodated in the hostel
 
-**Chief Review Officer** has the meaning given to it by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (that is, the chief executive of the Education Review Office)
+**Chief Review Officer** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (that is, the chief executive of the Education Review Office)
 
-**crime involving dishonesty** has the meaning given to it by section [2(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM327394) of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381)
+**crime involving dishonesty** has the meaning given to it by [section 2(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
 
 **harm**—
 
@@ -65,11 +82,11 @@ In these regulations, unless the context otherwise requires,—
 **hazard**—
 
 - (a) means an activity, arrangement, circumstance, event, occurrence, phenomenon, process, situation, or substance (whether arising or caused within or outside a hostel) that is an actual or potential cause or source of harm; and
-- (b) includes a situation where a person's behaviour (for example, behaviour resulting from physical or mental fatigue, drugs, alcohol, traumatic shock, or another temporary condition that affects a person's behaviour) may be an actual or potential cause or source of harm to the person or another person or both
+- (b) includes a situation where a person’s behaviour (for example, behaviour resulting from physical or mental fatigue, drugs, alcohol, traumatic shock, or another temporary condition that affects a person’s behaviour) may be an actual or potential cause or source of harm to the person or another person or both
 
-**hostel**, subject to regulation [5](#DLM362069), has the meaning given to it by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (that is, a boarding establishment used mainly or solely for the accommodation of students enrolled at a registered school (as that term is defined in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act))
+**hostel**, subject to [regulation 5](#DLM362069), has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (that is, a boarding establishment used mainly or solely for the accommodation of students enrolled at a registered school (as that term is defined in section 2(1) of the Act))
 
-**licence** means a licence granted or renewed under regulation [15](#DLM362083)
+**licence** means a licence granted or renewed under [regulation 15](#DLM362083)
 
 **licensed hostel** means a hostel for which there has been granted or renewed a licence that has not expired or been suspended or cancelled
 
@@ -79,13 +96,13 @@ In these regulations, unless the context otherwise requires,—
 - (b) in relation to a licence that has been suspended or cancelled, means the holder of the licence before it was suspended or cancelled; and
 - (c) in relation to a licensed hostel, means the holder of a licence for that hostel
 
-**owner**, in relation to a hostel, means the person who is lawfully entitled to occupy, and is operating a hostel at, the hostel's premises
+**owner**, in relation to a hostel, means the person who is lawfully entitled to occupy, and is operating a hostel at, the hostel’s premises
 
-**parent** has the meaning given to it by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (that is, in relation to any person, a person who is the person's mother, father, or guardian)
+**parent** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (that is, in relation to any person, a person who is the person’s mother, father, or guardian)
 
-**premises**, in relation to a hostel, means the hostel's land and buildings
+**premises**, in relation to a hostel, means the hostel’s land and buildings
 
-**responsible person**, in relation to a hostel, means a person directly involved in, and primarily responsible for, the boarders' day-to-day care, comfort, health, and safety
+**responsible person**, in relation to a hostel, means a person directly involved in, and primarily responsible for, the boarders’ day-to-day care, comfort, health, and safety
 
 **unlicensed hostel** means a hostel for which no licence has been granted or renewed, or for which every licence granted or renewed has expired or been suspended or cancelled.
 
@@ -96,9 +113,9 @@ In these regulations, unless the context otherwise requires,—
 (1) These regulations relate to a hostel if, and only if,—
 
 - (a) the hostel is used for the accommodation of 5 or more students of whom none is in any way a family member of, or related to, the owner; and
-- (b) each student's accommodation is provided for valuable consideration and for 1 or more periods each of which is longer than 3 consecutive nights.
+- (b) each student’s accommodation is provided for valuable consideration and for 1 or more periods each of which is longer than 3 consecutive nights.
 
-(2) However, these regulations do not relate to a hostel being used, for a period of up to 3 months, or for a longer period approved by the authority, mainly or solely for the accommodation of students (whether under a plan required by regulation [48(b)](#DLM362424) or not) because of an emergency.
+(2) However, these regulations do not relate to a hostel being used, for a period of up to 3 months, or for a longer period approved by the authority, mainly or solely for the accommodation of students (whether under a plan required by [regulation 48(b)](#DLM362424) or not) because of an emergency.
 
 <a id="DLM362070"></a>
 
@@ -107,13 +124,13 @@ In these regulations, unless the context otherwise requires,—
 (1) A notice required by these regulations to be given to a person (for example, the authority) is sufficiently given if it is—
 
 - (a) delivered personally to the person; or
-- (b) delivered to the person at the person's usual or last known place of residence or business; or
-- (c) sent by fax or email to the person's fax number or email address; or
-- (d) sent by mail to the postal address of the person's usual or last known place of residence or business.
+- (b) delivered to the person at the person’s usual or last known place of residence or business; or
+- (c) sent by fax or email to the person’s fax number or email address; or
+- (d) sent by mail to the postal address of the person’s usual or last known place of residence or business.
 
-(2) If a notice is, in accordance with subclause [(1)(c)](#DLM362070), given by sending it to a fax number or to an email address, the notice is given at the time it is received by the relevant fax or email system.
+(2) If a notice is, in accordance with subclause (1)(c), given by sending it to a fax number or to an email address, the notice is given at the time it is received by the relevant fax or email system.
 
-(3) If a notice is, in accordance with subclause [(1)(d)](#DLM362070), given by sending it by mail to a postal address, the notice is given on the earlier of—
+(3) If a notice is, in accordance with subclause (1)(d), given by sending it by mail to a postal address, the notice is given on the earlier of—
 
 - (a) the fifth working day after the day on which it is sent by mail; and
 - (b) the day on which it is received.
@@ -144,7 +161,7 @@ No boarding bursary, and no government subsidy relating to the cost of boarding 
 
 (1) An application for a licence for a hostel must be made—
 
-- (a) by or on behalf of the hostel's owner; and
+- (a) by or on behalf of the hostel’s owner; and
 - (b) on a form provided for the purpose by the authority.
 
 (2) The application must be lodged with the authority.
@@ -155,48 +172,54 @@ No boarding bursary, and no government subsidy relating to the cost of boarding 
 
 An application for a licence for a hostel must include or be accompanied by—
 
-- (a) a floor plan (drawn to scale) of each of the hostel's buildings that indicates clearly the uses to which different parts of each of the hostel's buildings are put; and
-- (b) a site plan (drawn to scale) of the hostel's premises that indicates clearly the uses to which different parts of the hostel's land and buildings are put.
+- (a) a floor plan (drawn to scale) of each of the hostel’s buildings that indicates clearly the uses to which different parts of each of the hostel’s buildings are put; and
+- (b) a site plan (drawn to scale) of the hostel’s premises that indicates clearly the uses to which different parts of the hostel’s land and buildings are put.
 
 <a id="DLM362078"></a>
 
 #### 11 Other information required
 
-(1) An application for a licence for a hostel must include or be accompanied by detailed information explaining the general nature of the hostel's operations and the maximum number, age range, sex, and any special needs of students who are to be accommodated at the hostel.
+(1) An application for a licence for a hostel must include or be accompanied by detailed information explaining the general nature of the hostel’s operations and the maximum number, age range, sex, and any special needs of students who are to be accommodated at the hostel.
 
-(2) The detailed information referred to in subclause [(1)](#DLM362078) must also explain how and why the owner considers that—
+(2) The detailed information referred to in subclause (1) must also explain how and why the owner considers that—
 
-- (a) the hostel's premises and facilities—
+- (a) the hostel’s premises and facilities—
   - (i) are suitable for use as those of a hostel; and
-  - (ii) comply with the minimum standards for hostel premises and facilities in Part [3](#DLM362419); and
-- (b) the management of the hostel complies with Part [4](#DLM362429); and
-- (c) the owner is a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in regulation [13](#DLM362080)) in relation to the individual concerned or, if the owner is a body corporate, every director, and every person concerned in the management, of the body corporate.
+  - (ii) comply with the minimum standards for hostel premises and facilities in [Part 3](#DLM362419); and
+- (b) the management of the hostel complies with [Part 4](#DLM362429); and
+- (c) the owner is a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in [regulation 13](#DLM362080)) in relation to the individual concerned or, if the owner is a body corporate, every director, and every person concerned in the management, of the body corporate.
 
 <a id="DLM362079"></a>
 
 #### 12 Authority may rely on review by Chief Review Officer
 
-In determining under regulation [15](#DLM362083) whether to grant or renew a licence, the authority—
+In determining under [regulation 15](#DLM362083) whether to grant or renew a licence, the authority—
 
 - (a) may receive a relevant review completed by the Chief Review Officer within 3 years before the date of the application for the licence or renewal; and
-- (b) may regard that review (together with any or all other information received) as helping it to be satisfied of the matters in regulation [11(2)(a)](#DLM362078) or [(b)](#DLM362078) or both.
+- (b) may regard that review (together with any or all other information received) as helping it to be satisfied of the matters in [regulation 11(2)(a) or (b)](#DLM362078)  or both.
 
 <a id="DLM362080"></a>
 
 #### 13 Relevant matters for regulation 11(2)(c)
 
-The matters referred to in regulation [11(2)(c)](#DLM362078) (and in regulations [15(1)(c)](#DLM362083) and [27(2)](#DLM362098)) are as follows:
+The matters referred to in [regulation 11(2)(c)](#DLM362078) (and in [regulations 15(1)(c)](#DLM362083) and [27(2)](#DLM362098)) are as follows:
 
 - (a) any previous cancellation of a licence involving 1 or more of the same individuals as a (or the) licensee or, if the licensee is a body corporate, as a director, or a person concerned in the management, of the licensee; and
 - (b) any conviction for any offence against these regulations, any crime involving dishonesty, any offence involving harm to children or violence, or any sexual offence; and
 - (c) any history of mental illness or serious behavioural problems; and
-- (d) any adjudication of bankruptcy under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), or prohibition from being a director or promoter of, or being concerned or taking part in the management of, a company under any of sections [382](../../../act/public/1993/105-companies-act-1993.md#DLM323249), [383](../../../act/public/1993/105-companies-act-1993.md#DLM323252), and [385](../../../act/public/1993/105-companies-act-1993.md#DLM323259) of the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569).
+- (d) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298), or prohibition from being a director or promoter of, or being concerned or taking part in the management of, a company under any of [sections 382](../../../act/public/1993/105-companies-act-1993.md#DLM323249), [383](../../../act/public/1993/105-companies-act-1993.md#DLM323252), and [385](../../../act/public/1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(d): amended, on 3 December 2007, by [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM362081"></a>
 
 #### 14 Statutory declaration required
 
-An application for a licence, or for renewal of a licence, for a hostel, and every written notice required by regulation [27](#DLM362098), must be accompanied by a statutory declaration made by the person completing the application form, or the notice, and declaring—
+An application for a licence, or for renewal of a licence, for a hostel, and every written notice required by [regulation 27](#DLM362098), must be accompanied by a statutory declaration made by the person completing the application form, or the notice, and declaring—
 
 - (a) that he or she either is, or is authorised to make the application on behalf of, the owner of the hostel; and
 - (b) whether, after having made all reasonable inquiries, and to the best of his or her knowledge and belief, the application or notice includes or is accompanied by all relevant information known to the owner; and
@@ -208,39 +231,39 @@ An application for a licence, or for renewal of a licence, for a hostel, and eve
 
 #### 15 Authority may grant or renew licences
 
-(1) The authority may, on an application for the purpose, grant or renew a licence for a hostel if satisfied by information it has received (which may include a review referred to in regulation [12](#DLM362079)) that—
+(1) The authority may, on an application for the purpose, grant or renew a licence for a hostel if satisfied by information it has received (which may include a review referred to in [regulation 12](#DLM362079)) that—
 
-- (a) the hostel's premises and facilities—
+- (a) the hostel’s premises and facilities—
   - (i) are suitable for use as those of a hostel; and
-  - (ii) comply with the minimum standards for hostel premises and facilities in Part [3](#DLM362419); and
-- (b) the management of the hostel complies with Part [4](#DLM362429); and
-- (c) the owner is a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in regulation [13](#DLM362080)) in relation to the individual concerned or, if the owner is a body corporate, every director, and every person concerned in the management, of the body corporate; and
-- (d) any relevant fee under regulation [42](#DLM362417) has been paid.
+  - (ii) comply with the minimum standards for hostel premises and facilities in [Part 3](#DLM362419); and
+- (b) the management of the hostel complies with [Part 4](#DLM362429); and
+- (c) the owner is a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in [regulation 13](#DLM362080)) in relation to the individual concerned or, if the owner is a body corporate, every director, and every person concerned in the management, of the body corporate; and
+- (d) any relevant fee under [regulation 42](#DLM362417) has been paid.
 
-(2) Renewal of a licence may be with or without amendments (for example, an amendment to the maximum permitted number of boarders in the standard condition in regulation [22](#DLM362092)).
+(2) Renewal of a licence may be with or without amendments (for example, an amendment to the maximum permitted number of boarders in the standard condition in [regulation 22](#DLM362092)).
 
 (3) A licence granted or renewed under this regulation is subject to—
 
-- (a) the standard condition in regulation [22](#DLM362092); and
-- (b) any special conditions imposed under regulation [23](#DLM362093).
+- (a) the standard condition in [regulation 22](#DLM362092); and
+- (b) any special conditions imposed under [regulation 23](#DLM362093).
 
 (4) Unless earlier cancelled or renewed, the licence (whether granted or renewed) expires,—
 
-- (a) if it is renewed under regulation [19](#DLM362088) or regulation [20](#DLM362089), when it would have expired if it had not been so renewed; and
+- (a) if it is renewed under [regulation 19](#DLM362088) or [regulation 20](#DLM362089), when it would have expired if it had not been so renewed; and
 - (b) in every other case, with the close of the date that is 3 years after the date on which it is granted or renewed.
 
 (5) After determining an application for a licence or for renewal of a licence, the authority must ensure that the owner or, as the case requires, the licensee, is given prompt written notice of—
 
-- (a) the authority's decision to grant or to decline the application; and
-- (b) the authority's reasons for that decision.
+- (a) the authority’s decision to grant or to decline the application; and
+- (b) the authority’s reasons for that decision.
 
 <a id="DLM362084"></a>
 
 #### 16 Applications in respect of different premises
 
-(1) If the application referred to in regulation [15(1)](#DLM362083) is made in respect of different premises, the authority must determine whether they are premises of the hostel for which a licence or renewed licence is sought, or whether any or all of them are premises of another hostel.
+(1) If the application referred to in [regulation 15(1)](#DLM362083) is made in respect of different premises, the authority must determine whether they are premises of the hostel for which a licence or renewed licence is sought, or whether any or all of them are premises of another hostel.
 
-(2) In making the determination required by subclause [(1)](#DLM362084), the authority must take into account the proximity of the land and buildings concerned, and any relevant sharing of facilities, management, operational funding, and staff.
+(2) In making the determination required by subclause (1), the authority must take into account the proximity of the land and buildings concerned, and any relevant sharing of facilities, management, operational funding, and staff.
 
 ### Applications for renewal of licences
 
@@ -253,31 +276,31 @@ An application for renewal of a licence must—
 - (a) be made by or on behalf of the licensee; and
 - (b) be made on a form provided for the purpose by the authority; and
 - (c) include or be accompanied by all other supporting information required by that form; and
-- (d) be lodged with the authority no later than 20 working days before the time at which the licence will expire under regulation [15(4)](#DLM362083) unless earlier cancelled or renewed and, if the application is one required by regulation [20](#DLM362089), no later than 20 working days before the change of ownership.
+- (d) be lodged with the authority no later than 20 working days before the time at which the licence will expire under [regulation 15(4)](#DLM362083) unless earlier cancelled or renewed and, if the application is one required by [regulation 20](#DLM362089), no later than 20 working days before the change of ownership.
 
 <a id="DLM362087"></a>
 
 #### 18 Authority may permit applications to be lodged late
 
-On an application for the purpose before the deadline in regulation [17(d)](#DLM362086), the authority may, if it thinks fit, permit an application for renewal of a licence to be lodged with it—
+On an application for the purpose before the deadline in [regulation 17(d)](#DLM362086), the authority may, if it thinks fit, permit an application for renewal of a licence to be lodged with it—
 
-- (a) after the deadline in regulation [17(d)](#DLM362086); but
-- (b) before the time at which the licence will expire under regulation [15(4)](#DLM362083) unless earlier cancelled or renewed and, if the application is one required by regulation [20](#DLM362089), before the change of ownership.
+- (a) after the deadline in [regulation 17(d)](#DLM362086); but
+- (b) before the time at which the licence will expire under [regulation 15(4)](#DLM362083) unless earlier cancelled or renewed and, if the application is one required by [regulation 20](#DLM362089), before the change of ownership.
 
 <a id="DLM362088"></a>
 
 #### 19 Renewal required if premises or operations to change
 
-The licensee of a licensed hostel must apply under regulation [17](#DLM362086) to the authority for renewal of the hostel's licence under regulation [15](#DLM362083) (with amendments, if appropriate) if the licensee wants to make a change to the hostel's premises or operations (for example, a substantial alteration to the hostel's buildings, or a change from being a boys' hostel to being a girls' hostel or a co-educational hostel) that would—
+The licensee of a licensed hostel must apply under [regulation 17](#DLM362086) to the authority for renewal of the hostel’s licence under [regulation 15](#DLM362083) (with amendments, if appropriate) if the licensee wants to make a change to the hostel’s premises or operations (for example, a substantial alteration to the hostel’s buildings, or a change from being a boys’ hostel to being a girls’ hostel or a co-educational hostel) that would—
 
 - (a) affect, or make inaccurate in any way, the conditions of, or any other matter stated in, the licence; or
-- (b) result in the hostel's premises or operations being, in some particular respect, significantly different from the hostel's premises or operations when the licence was granted or renewed.
+- (b) result in the hostel’s premises or operations being, in some particular respect, significantly different from the hostel’s premises or operations when the licence was granted or renewed.
 
 <a id="DLM362089"></a>
 
 #### 20 Renewal required if owner of hostel to change
 
-If the owner of a licensed hostel is to change, the licensee must apply under regulation [17](#DLM362086) to the authority for renewal (with amendments) of the hostel's licence under regulation [15](#DLM362083) in order to transfer the licence, from the time of the change, to the hostel's new owner.
+If the owner of a licensed hostel is to change, the licensee must apply under [regulation 17](#DLM362086) to the authority for renewal (with amendments) of the hostel’s licence under [regulation 15](#DLM362083) in order to transfer the licence, from the time of the change, to the hostel’s new owner.
 
 ### Extent, content, form, and conditions of licences
 
@@ -289,12 +312,12 @@ If the owner of a licensed hostel is to change, the licensee must apply under re
 
 (2) Every licence must state—
 
-- (a) the licensee's full name; and
+- (a) the licensee’s full name; and
 - (b) the street address, and other identifying details, of the premises of the hostel for which it was granted or renewed; and
 - (c) the date on which it was granted or renewed; and
-- (d) the date on the close of which the licence will expire under regulation [15(4)](#DLM362083) unless earlier cancelled or renewed; and
-- (e) the standard condition in regulation [22](#DLM362092); and
-- (f) any special conditions imposed under regulation [23](#DLM362093).
+- (d) the date on the close of which the licence will expire under [regulation 15(4)](#DLM362083) unless earlier cancelled or renewed; and
+- (e) the standard condition in [regulation 22](#DLM362092); and
+- (f) any special conditions imposed under [regulation 23](#DLM362093).
 
 (3) Licences may state or include any other information, and may be in any form, the authority determines.
 
@@ -302,7 +325,7 @@ If the owner of a licensed hostel is to change, the licensee must apply under re
 
 #### 22 Standard condition: maximum number of boarders
 
-(1) The standard condition (referred to in regulations [15(3)(a)](#DLM362083) and [21(2)(e)](#DLM362091)) of a licence is that the hostel must at no time accommodate more than a specified maximum permitted number of boarders.
+(1) The standard condition (referred to in [regulations 15(3)(a)](#DLM362083) and [21(2)(e)](#DLM362091)) of a licence is that the hostel must at no time accommodate more than a specified maximum permitted number of boarders.
 
 (2) The authority must determine and specify that maximum number of boarders when granting or renewing the licence.
 
@@ -310,18 +333,18 @@ If the owner of a licensed hostel is to change, the licensee must apply under re
 
 #### 23 Special conditions
 
-The special conditions (referred to in regulations [15(3)(b)](#DLM362083) and [21(2)(f)](#DLM362091)) of a licence are any special conditions, not inconsistent with the standard condition in regulation [22](#DLM362092), that the authority thinks fit to impose on granting or renewing the licence.
+The special conditions (referred to in [regulations 15(3)(b)](#DLM362083) and [21(2)(f)](#DLM362091)) of a licence are any special conditions, not inconsistent with the standard condition in [regulation 22](#DLM362092), that the authority thinks fit to impose on granting or renewing the licence.
 
 <a id="DLM362094"></a>
 
 #### 24 Examples of special conditions
 
-Examples of special conditions that the authority may impose under regulation [23](#DLM362093) are special conditions—
+Examples of special conditions that the authority may impose under [regulation 23](#DLM362093) are special conditions—
 
-- (a) restricting a hostel's operation to specified days of every school week; or
-- (b) specifying maximum numbers of boarders of specified classes or descriptions who may be accommodated in the hostel (being maximum numbers not inconsistent with the maximum number, in the standard condition in regulation [22](#DLM362092), of boarders of all classes and descriptions who may be accommodated in the hostel).
+- (a) restricting a hostel’s operation to specified days of every school week; or
+- (b) specifying maximum numbers of boarders of specified classes or descriptions who may be accommodated in the hostel (being maximum numbers not inconsistent with the maximum number, in the standard condition in [regulation 22](#DLM362092), of boarders of all classes and descriptions who may be accommodated in the hostel).
 
-### Licensee's duties in relation to licence, etc
+### Licensee’s duties in relation to licence, etc
 
 <a id="DLM362096"></a>
 
@@ -332,20 +355,20 @@ Examples of special conditions that the authority may impose under regulation [2
 (2) The licensee must display next to the licence—
 
 - (a) the full name of each responsible person; and
-- (b) a notice that complies with subclause [(3)](#DLM362096).
+- (b) a notice that complies with subclause (3).
 
 (3) A notice complies with this subclause if the notice—
 
-- (a) explains the procedure established by Part [5](#DLM362444) for the handling of complaints, made by a boarder, boarder's parent, or Board, about non-compliance—
+- (a) explains the procedure established by [Part 5](#DLM362444) for the handling of complaints, made by a boarder, boarder’s parent, or Board, about non-compliance—
   - (i) with these regulations, or some or all of the conditions of the licence, or both; and
   - (ii) relating to or involving the hostel; and
-- (b) explains the licensee's duties under regulation [26](#DLM362097).
+- (b) explains the licensee’s duties under [regulation 26](#DLM362097).
 
 <a id="DLM362097"></a>
 
 #### 26 Inspection or copying of regulations and licence
 
-The licensee must, on a request for the purpose and at times reasonable and convenient to the licensee, make available to a boarder, a boarder's parent, or a Board, for inspection or copying or both, a copy of these regulations and a copy of the licence.
+The licensee must, on a request for the purpose and at times reasonable and convenient to the licensee, make available to a boarder, a boarder’s parent, or a Board, for inspection or copying or both, a copy of these regulations and a copy of the licence.
 
 <a id="DLM362098"></a>
 
@@ -353,9 +376,9 @@ The licensee must, on a request for the purpose and at times reasonable and conv
 
 (1) A licensee that is a body corporate must give the authority prompt written notice of every change, after the granting or the latest renewal of the licence, in the directors, or in the persons concerned in the management, of the body corporate.
 
-(2) The licensee must explain in the notice how and why the owner considers that the owner remains a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in regulation [13](#DLM362080)) in relation to every new director, and every new person concerned in the management, of the body corporate.
+(2) The licensee must explain in the notice how and why the owner considers that the owner remains a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in [regulation 13](#DLM362080)) in relation to every new director, and every new person concerned in the management, of the body corporate.
 
-(3) The licensee must include in the notice the declaration required by regulation [14](#DLM362081).
+(3) The licensee must include in the notice the declaration required by [regulation 14](#DLM362081).
 
 ### Formal directions to licensee to eliminate non-compliance
 
@@ -365,16 +388,16 @@ The licensee must, on a request for the purpose and at times reasonable and conv
 
 The authority may, by written notice specifying the relevant non-compliance, give a licensee of a licensed hostel a formal direction to eliminate that specified non-compliance if satisfied that any or all of the following apply:
 
-- (a) the hostel does not comply with the minimum standards for hostel premises and facilities in Part [3](#DLM362419):
+- (a) the hostel does not comply with the minimum standards for hostel premises and facilities in [Part 3](#DLM362419):
 - (b) the hostel does not comply with a condition subject to which the licence was granted:
-- (c) the management of the hostel does not comply with Part [4](#DLM362429):
+- (c) the management of the hostel does not comply with [Part 4](#DLM362429):
 - (d) the licensee or hostel does not comply with any other provision or provisions of these regulations.
 
 <a id="DLM362401"></a>
 
 #### 29 Deadline for eliminating non-compliance
 
-(1) A formal direction under regulation [28](#DLM362400) must also specify—
+(1) A formal direction under [regulation 28](#DLM362400) must also specify—
 
 - (a) the deadline by which the specified non-compliance must be eliminated; and
 - (b) that a failure to eliminate the specified non-compliance before that deadline may result in suspension, or in suspension and then cancellation, of the licence.
@@ -382,19 +405,19 @@ The authority may, by written notice specifying the relevant non-compliance, giv
 (2) The deadline must be one that the authority considers reasonable in the circumstances, but must be no later than—
 
 - (a) 12 months after the day on which the licensee was given the direction; and
-- (b) the time at which the licence will expire under regulation [15(4)](#DLM362083) unless earlier cancelled or renewed.
+- (b) the time at which the licence will expire under [regulation 15(4)](#DLM362083) unless earlier cancelled or renewed.
 
 <a id="DLM362402"></a>
 
 #### 30 Licensee must display formal direction
 
-As soon as practicable after being given a formal direction under regulation [28](#DLM362400), and until it is revoked under regulation [31](#DLM362403), the licensee of a licensed hostel must ensure that the direction is displayed at the hostel next to the licence and in a way that ensures that the direction can be inspected easily by visitors.
+As soon as practicable after being given a formal direction under [regulation 28](#DLM362400), and until it is revoked under [regulation 31](#DLM362403), the licensee of a licensed hostel must ensure that the direction is displayed at the hostel next to the licence and in a way that ensures that the direction can be inspected easily by visitors.
 
 <a id="DLM362403"></a>
 
 #### 31 Revocation of formal direction
 
-If satisfied that non-compliance specified in a formal direction given to a licensee of a licensed hostel under regulation [28](#DLM362400) has been eliminated, the authority must, by written notice to the licensee, revoke the formal direction.
+If satisfied that non-compliance specified in a formal direction given to a licensee of a licensed hostel under [regulation 28](#DLM362400) has been eliminated, the authority must, by written notice to the licensee, revoke the formal direction.
 
 ### Suspension and cancellation of licences
 
@@ -404,43 +427,43 @@ If satisfied that non-compliance specified in a formal direction given to a lice
 
 (1) The authority must, by written notice to the licensee, suspend the licence of a licensed hostel if satisfied that—
 
-- (a) the licensee has failed to comply with regulation [64(1)](#DLM362441) (isolation of boarders or members of hostel staff suffering from, or suspected to be suffering from, or exposed to, certain infectious diseases); or
-- (b) it is, for some other reason, contrary to the boarders' interests for the hostel to remain open.
+- (a) the licensee has failed to comply with [regulation 64(1)](#DLM362441) (isolation of boarders or members of hostel staff suffering from, or suspected to be suffering from, or exposed to, certain infectious diseases); or
+- (b) it is, for some other reason, contrary to the boarders’ interests for the hostel to remain open.
 
-(2) A suspension under subclause [(1)](#DLM362405) takes effect at the time the notice effecting the suspension is given to the licensee or at any later time specified for the purpose in that notice.
+(2) A suspension under subclause (1) takes effect at the time the notice effecting the suspension is given to the licensee or at any later time specified for the purpose in that notice.
 
 (3) The authority may, by written notice to the licensee, suspend the licence of a licensed hostel if satisfied that—
 
 - (a) information in, or accompanying, the application for the granting or renewal of the licence was false or misleading in a material particular and the licensee has not, despite having been given a reasonable opportunity to do so, corrected that information; or
-- (b) the licensee has been given a formal direction under regulation [28](#DLM362400), but has failed to eliminate the non-compliance specified in the direction by the deadline specified in the direction; or
-- (c) the hostel is no longer under the licensee's control.
+- (b) the licensee has been given a formal direction under [regulation 28](#DLM362400), but has failed to eliminate the non-compliance specified in the direction by the deadline specified in the direction; or
+- (c) the hostel is no longer under the licensee’s control.
 
-(4) A suspension under subclause [(3)](#DLM362405) takes effect on the day (which must be at least 21 days after the day on which that notice is given) stated in the notice effecting the suspension.
+(4) A suspension under subclause (3) takes effect on the day (which must be at least 21 days after the day on which that notice is given) stated in the notice effecting the suspension.
 
 <a id="DLM362406"></a>
 
 #### 33 Notice must specify conditions to be complied with
 
-A notice suspending a licence, under regulation [32](#DLM362405), must specify—
+A notice suspending a licence, under [regulation 32](#DLM362405), must specify—
 
 - (a) the conditions the licensee must comply with to have the suspension revoked; and
 - (b) the deadline for complying with those conditions (which must be one that the authority considers reasonable in the circumstances).
 
 <a id="DLM362407"></a>
 
-#### 34 Licensee's duties when suspension takes effect
+#### 34 Licensee’s duties when suspension takes effect
 
-When a suspension under regulation [32](#DLM362405) takes effect, the licensee must immediately—
+When a suspension under [regulation 32](#DLM362405) takes effect, the licensee must immediately—
 
-- (a) advise the boarders' parents of the suspension; and
-- (b) implement the plan required by regulation [48(b)](#DLM362424) for boarders' evacuation and care in emergencies; and
+- (a) advise the boarders’ parents of the suspension; and
+- (b) implement the plan required by [regulation 48(b)](#DLM362424) for boarders’ evacuation and care in emergencies; and
 - (c) take all reasonably practicable steps to help the boarders find adequate alternative accommodation.
 
 <a id="DLM362408"></a>
 
 #### 35 Suspended licence must be returned to authority
 
-A person must return a licence to the authority if the person has custody of the licence and is aware that it has been suspended under regulation [32](#DLM362405).
+A person must return a licence to the authority if the person has custody of the licence and is aware that it has been suspended under [regulation 32](#DLM362405).
 
 <a id="DLM362409"></a>
 
@@ -448,8 +471,8 @@ A person must return a licence to the authority if the person has custody of the
 
 The authority must revoke the suspension of a licence, and must return it to the licensee (if the authority has custody of it), if—
 
-- (a) the licence is suspended under regulation [32](#DLM362405); and
-- (b) the conditions specified under regulation [33(a)](#DLM362406) have been complied with before the deadline specified under regulation [33(b)](#DLM362406); and
+- (a) the licence is suspended under [regulation 32](#DLM362405); and
+- (b) the conditions specified under [regulation 33(a)](#DLM362406) have been complied with before the deadline specified under regulation 33(b); and
 - (c) the licence has not expired, and was not cancelled, before that deadline.
 
 <a id="DLM362410"></a>
@@ -459,18 +482,18 @@ The authority must revoke the suspension of a licence, and must return it to the
 (1) The authority may, by written notice to the licensee, cancel the licence of a licensed hostel if satisfied that—
 
 - (a) information in, or accompanying, the application for the granting or renewal of the licence was false or misleading in a material particular; or
-- (b) the licensee or the hostel's owner—
+- (b) the licensee or the hostel’s owner—
   - (i) has harmed (whether physically, emotionally, or sexually) or ill-treated a boarder; or
   - (ii) has, in directing or guiding a boarder, subjected him or her to discrimination (including favouritism or antipathy), solitary confinement, physical restraint contrary to hostel policy, or deprivation of food, drink, warmth, shelter, privacy, or protection; or
   - (iii) has otherwise abused, harassed, or seriously neglected a boarder; or
-- (c) boarders were accommodated at the hostel while the licence was suspended under regulation [32](#DLM362405); or
-- (d) the licence is suspended under regulation [32](#DLM362405) and the conditions specified under regulation [33(a)](#DLM362406) were not complied with before the deadline specified under regulation [33(b)](#DLM362406); or
-- (e) the licensee has ceased to be a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in regulation [38](#DLM362411)) in relation to the individual concerned or, if the owner is a body corporate, every director, and every person concerned in the management, of the body corporate.
+- (c) boarders were accommodated at the hostel while the licence was suspended under [regulation 32](#DLM362405); or
+- (d) the licence is suspended under [regulation 32](#DLM362405) and the conditions specified under [regulation 33(a)](#DLM362406) were not complied with before the deadline specified under regulation 33(b); or
+- (e) the licensee has ceased to be a fit and proper person to hold a licence, taking into account all relevant matters (for example, those in [regulation 38](#DLM362411)) in relation to the individual concerned or, if the owner is a body corporate, every director, and every person concerned in the management, of the body corporate.
 
-(2) A licence cannot be cancelled under subclause [(1)](#DLM362410) unless the authority has—
+(2) A licence cannot be cancelled under subclause (1) unless the authority has—
 
 - (a) taken all reasonably practicable steps to advise the licensee that the authority intends to cancel the licence; and
-- (b) taken into account all representations (if any) received from the licensee within a reasonable time after the licensee was advised under paragraph [(a)](#DLM362410) that the authority intends to cancel the licence.
+- (b) taken into account all representations (if any) received from the licensee within a reasonable time after the licensee was advised under paragraph (a) that the authority intends to cancel the licence.
 
 (3) The authority must, by written notice to the licensee, cancel the licence of a licensed hostel if requested to do so by the licensee or if satisfied that the hostel has ceased operations and appears unlikely to operate again under the licensee.
 
@@ -480,28 +503,34 @@ The authority must revoke the suspension of a licence, and must return it to the
 
 #### 38 Relevant matters for regulation 37(1)(e)
 
-The matters referred to in regulation [37(1)(e)](#DLM362410) are as follows:
+The matters referred to in [regulation 37(1)(e)](#DLM362410) are as follows:
 
 - (a) any previous cancellation of a licence involving 1 or more of the same individuals as a (or the) licensee or, if the licensee is a body corporate, as a director, or a person concerned in the management, of the licensee; and
 - (b) any conviction for any offence against these regulations, any crime involving dishonesty, any offence involving harm to children or violence, or any sexual offence; and
 - (c) any mental illness or serious behavioural problems; and
-- (d) any adjudication of bankruptcy under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), or prohibition from being a director or promoter of, or being concerned or taking part in the management of, a company under any of sections [382](../../../act/public/1993/105-companies-act-1993.md#DLM323249), [383](../../../act/public/1993/105-companies-act-1993.md#DLM323252), and [385](../../../act/public/1993/105-companies-act-1993.md#DLM323259) of the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569).
+- (d) any adjudication of bankruptcy under the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298), or prohibition from being a director or promoter of, or being concerned or taking part in the management of, a company under any of [sections 382](../../../act/public/1993/105-companies-act-1993.md#DLM323249), [383](../../../act/public/1993/105-companies-act-1993.md#DLM323252), and [385](../../../act/public/1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(d): amended, on 3 December 2007, by [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
 
 <a id="DLM362412"></a>
 
-#### 39 Licensee's duties when cancellation takes effect
+#### 39 Licensee’s duties when cancellation takes effect
 
-When a cancellation under regulation [37](#DLM362410) takes effect, the licensee must immediately—
+When a cancellation under [regulation 37](#DLM362410) takes effect, the licensee must immediately—
 
-- (a) advise the boarders' parents of the cancellation; and
-- (b) implement the plan required by regulation [48(b)](#DLM362424) for boarders' evacuation and care in emergencies; and
+- (a) advise the boarders’ parents of the cancellation; and
+- (b) implement the plan required by [regulation 48(b)](#DLM362424) for boarders’ evacuation and care in emergencies; and
 - (c) take all reasonably practicable steps to help the boarders find adequate alternative accommodation.
 
 <a id="DLM362413"></a>
 
 #### 40 Cancelled licence must be returned to authority
 
-A person must return a licence to the authority if the person has custody of the licence and is aware that it has been cancelled under regulation [37](#DLM362410).
+A person must return a licence to the authority if the person has custody of the licence and is aware that it has been cancelled under [regulation 37](#DLM362410).
 
 ### Replacement licences
 
@@ -509,12 +538,12 @@ A person must return a licence to the authority if the person has custody of the
 
 #### 41 Authority may grant replacement licence
 
-(1) The licensee must apply for a replacement licence, and the authority may, after receiving the licensee's application, grant a replacement licence if satisfied that a licence contains an error or is lost, stolen, defaced, or destroyed.
+(1) The licensee must apply for a replacement licence, and the authority may, after receiving the licensee’s application, grant a replacement licence if satisfied that a licence contains an error or is lost, stolen, defaced, or destroyed.
 
 (2) A replacement licence under this regulation—
 
 - (a) is the same as the licence that it replaces except in so far as the authority corrects errors in that licence; and
-- (b) is deemed to have been granted under regulation [15](#DLM362083) at the same time as the licence it replaces.
+- (b) is deemed to have been granted under [regulation 15](#DLM362083) at the same time as the licence it replaces.
 
 ### Fees and refunds
 
@@ -522,7 +551,7 @@ A person must return a licence to the authority if the person has custody of the
 
 #### 42 Fees
 
-(1) The fees specified in the second column of the Schedule are payable to the authority for the applications for, or renewals of, licences specified opposite those fees in the first column of the Schedule.
+(1) The fees specified in the second column of the [Schedule](#DLM362459) are payable to the authority for the applications for, or renewals of, licences specified opposite those fees in the first column of the Schedule.
 
 (2) Those fees are inclusive of goods and services tax.
 
@@ -530,13 +559,13 @@ A person must return a licence to the authority if the person has custody of the
 
 #### 43 Refunds of fees
 
-(1) This subclause applies to a licensee's licence if—
+(1) This subclause applies to a licensee’s licence if—
 
-- (a) a fee prescribed by regulation [42](#DLM362417) for the granting or renewal of the licence was paid to the authority; and
+- (a) a fee prescribed by [regulation 42](#DLM362417) for the granting or renewal of the licence was paid to the authority; and
 - (b) the licence was granted or renewed; and
-- (c) the licence was then cancelled under regulation [37](#DLM362410).
+- (c) the licence was then cancelled under [regulation 37](#DLM362410).
 
-(2) If subclause [(1)](#DLM362418) applies to a licensee's licence, the authority must pay the licensee promptly the following refund:
+(2) If subclause (1) applies to a licensee’s licence, the authority must pay the licensee promptly the following refund:
 
 - (a) two-thirds of the fee if the expiry date of the licence is at least 2 years after the date of cancellation; or
 - (b) one-third of the fee if the expiry date of the licence is at least 1 year, but not more than 2 years, after the date of cancellation.
@@ -553,39 +582,39 @@ A person must return a licence to the authority if the person has custody of the
 
 The owner of a hostel must, having regard to the number, age range, and sex of the boarders, provide all spaces, facilities, and equipment that are reasonably necessary for—
 
-- (a) boarders' indoor and outdoor recreation (whether as individuals or in groups); and
+- (a) boarders’ indoor and outdoor recreation (whether as individuals or in groups); and
 - (b) quiet activities (for example, study); and
 - (c) food preparation; and
 - (d) eating; and
 - (e) sleeping; and
 - (f) toileting, bathing, or otherwise attending to personal hygiene and changing of clothing, in reasonable privacy; and
 - (g) laundering of clothing; and
-- (h) secure storage of the boarders' personal effects; and
+- (h) secure storage of the boarders’ personal effects; and
 - (i) boarders to meet, or to communicate privately (in writing or by telephone, email, or other means), with parents and other people.
 
 <a id="DLM362421"></a>
 
 #### 45 Lighting, heating, and ventilation
 
-The owner of a hostel must ensure that, so far as necessary to ensure boarders' safety,—
+The owner of a hostel must ensure that, so far as necessary to ensure boarders’ safety,—
 
-- (a) the hostel's premises are lit by natural and artificial light; and
+- (a) the hostel’s premises are lit by natural and artificial light; and
 - (b) its buildings are heated and ventilated.
 
 <a id="DLM362422"></a>
 
 #### 46 Laundering of sheets, bath towels, etc
 
-The owner of a hostel must ensure that there is in place at the hostel a system for ensuring the hygienic laundering of boarders' sheets and bath towels, and of other cloths, linen, or towels used in or as part of their bedding or bathing.
+The owner of a hostel must ensure that there is in place at the hostel a system for ensuring the hygienic laundering of boarders’ sheets and bath towels, and of other cloths, linen, or towels used in or as part of their bedding or bathing.
 
 <a id="DLM362423"></a>
 
 #### 47 Maintenance and safe use of buildings and facilities
 
-The owner of a hostel must take all reasonably practicable steps to ensure that the hostel's buildings and facilities are—
+The owner of a hostel must take all reasonably practicable steps to ensure that the hostel’s buildings and facilities are—
 
 - (a) kept in good repair; and
-- (b) not used in ways that endanger boarders' safety.
+- (b) not used in ways that endanger boarders’ safety.
 
 <a id="DLM362424"></a>
 
@@ -594,7 +623,7 @@ The owner of a hostel must take all reasonably practicable steps to ensure that 
 The owner of a hostel must ensure that—
 
 - (a) a telephone is available for emergency calls to and from the hostel; and
-- (b) a plan for the boarders' evacuation, care, and temporary accommodation (if required) in emergencies (whether they result in hostel buildings being unsafe or uninhabitable or not) is provided and maintained, and the evacuation procedures are prominently displayed on the hostel's premises; and
+- (b) a plan for the boarders’ evacuation, care, and temporary accommodation (if required) in emergencies (whether they result in hostel buildings being unsafe or uninhabitable or not) is provided and maintained, and the evacuation procedures are prominently displayed on the hostel’s premises; and
 - (c) all hostel staff are trained in fire and earthquake drills, and in other emergency procedures; and
 - (d) regular evacuation drills are carried out.
 
@@ -602,7 +631,7 @@ The owner of a hostel must ensure that—
 
 #### 49 Evacuation plan to include fire evacuation scheme
 
-The plan required by regulation [48(b)](#DLM362424) must include an evacuation scheme that—
+The plan required by [regulation 48(b)](#DLM362424) must include an evacuation scheme that—
 
 - (a) is designed to enable evacuation from the scene of a fire safely and within a reasonable time; and
 - (b) satisfies all requirements (if any) imposed by or under the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) for a fire evacuation scheme for the building or buildings concerned.
@@ -611,7 +640,7 @@ The plan required by regulation [48(b)](#DLM362424) must include an evacuation s
 
 #### 50 Safety and hygiene of premises, equipment, etc
 
-The owner of a hostel must ensure that the hostel's premises, and (so far as they are used by or accessible to boarders) its furniture, furnishings, fittings, flooring or other surfaces, equipment, and materials,—
+The owner of a hostel must ensure that the hostel’s premises, and (so far as they are used by or accessible to boarders) its furniture, furnishings, fittings, flooring or other surfaces, equipment, and materials,—
 
 - (a) comply with all applicable New Zealand Standards; and
 - (b) are kept safe and hygienic.
@@ -620,7 +649,7 @@ The owner of a hostel must ensure that the hostel's premises, and (so far as the
 
 #### 51 Premises to be kept free of hazards
 
-Every responsible person, every staff member, and the owner of a hostel must ensure that, so far and as soon as is reasonably practicable, hazards to the boarders' safety on the premises are corrected, repaired, otherwise removed, or made inaccessible to the boarders.
+Every responsible person, every staff member, and the owner of a hostel must ensure that, so far and as soon as is reasonably practicable, hazards to the boarders’ safety on the premises are corrected, repaired, otherwise removed, or made inaccessible to the boarders.
 
 <a id="DLM362428"></a>
 
@@ -633,7 +662,7 @@ Every responsible person, every staff member, and the owner of a hostel must ens
 
 (2) Nothing in this regulation limits or affects any duty imposed on an employer by regulations made under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) to take all practicable steps to provide first-aid facilities at every place of work under the control of that employer.
 
-(3) Subclause [(2)](#DLM362428) does not limit regulation [73](#DLM362455).
+(3) Subclause (2) does not limit [regulation 73](#DLM362455).
 
 <a id="DLM362429"></a>
 
@@ -659,18 +688,18 @@ The owner of a hostel must ensure that boarders are not accommodated in the host
 - (d) have ready access to people they can trust and confide in, and are supported in raising problems and issues that are of concern to them; and
 - (e) have ready access to, and a degree of choice about, health and other personal services they may require.
 
-(3) The owner of a hostel must, on a request for the purpose, make a copy of the policies and procedures available for inspection and copying by a member of the hostel's staff, a boarder, or a parent of a boarder.
+(3) The owner of a hostel must, on a request for the purpose, make a copy of the policies and procedures available for inspection and copying by a member of the hostel’s staff, a boarder, or a parent of a boarder.
 
 <a id="DLM362432"></a>
 
 #### 55 Policy on relationships and protection from ill-treatment
 
-(1) The policies required by regulation [54](#DLM362431) include a policy on hostel relationships (for example, relationships between the boarders, or between them and staff) and the protection of the boarders from ill-treatment.
+(1) The policies required by [regulation 54](#DLM362431) include a policy on hostel relationships (for example, relationships between the boarders, or between them and staff) and the protection of the boarders from ill-treatment.
 
 (2) The purpose of the policy must be to help to ensure that—
 
 - (a) every boarder is treated with respect and dignity; and
-- (b) every boarder is given positive guidance promoting appropriate behaviour, having regard to the boarder's stage of development; and
+- (b) every boarder is given positive guidance promoting appropriate behaviour, having regard to the boarder’s stage of development; and
 - (c) every boarder is given positive guidance by the use of praise and encouragement and the avoidance of blame, harsh language, and belittling or degrading responses; and
 - (d) boarders being given direction and guidance are not subjected to any form of discrimination (including favouritism or antipathy), physical ill-treatment, solitary confinement, or deprivation of food, drink, warmth, shelter, privacy, or protection; and
 - (e) physical restraint of a boarder is used only in circumstances, and only in accordance with restrictions and conditions, specified in the policy.
@@ -679,7 +708,7 @@ The owner of a hostel must ensure that boarders are not accommodated in the host
 
 #### 56 Procedure for granting boarders leave of absence
 
-(1) The procedures required by regulation [54](#DLM362431) include a procedure for granting the boarders leave of absence from the hostel.
+(1) The procedures required by [regulation 54](#DLM362431) include a procedure for granting the boarders leave of absence from the hostel.
 
 (2) The procedure must specify—
 
@@ -688,13 +717,13 @@ The owner of a hostel must ensure that boarders are not accommodated in the host
 - (c) how checks are to be made of the suitability of the places where, and people with whom, each period of leave is to be spent; and
 - (d) steps to be taken if a boarder is identified as missing or absent without leave; and
 - (e) how recreational and other associated activities (such as transport to and from venues) are to be assessed to identify any risks involved, and how arrangements are to be made to manage those risks; and
-- (f) how records of the boarders' absences on leave from the hostel are to be created and maintained, how they are to be created and maintained with an appropriate degree of confidentiality, and the minimum period for which they must be retained.
+- (f) how records of the boarders’ absences on leave from the hostel are to be created and maintained, how they are to be created and maintained with an appropriate degree of confidentiality, and the minimum period for which they must be retained.
 
 <a id="DLM362434"></a>
 
 #### 57 Review of, and consultation on, policies and procedures
 
-(1) The owner of a hostel must, at least once every 3 years, review the policies and procedures required by regulation [54](#DLM362431).
+(1) The owner of a hostel must, at least once every 3 years, review the policies and procedures required by [regulation 54](#DLM362431).
 
 (2) As part of the review, the owner must take all reasonably practicable steps to consult the boarders and their parents on the terms of the policies and procedures.
 
@@ -702,7 +731,7 @@ The owner of a hostel must ensure that boarders are not accommodated in the host
 
 #### 58 Abuse, harassment, or serious neglect of boarders
 
-(1) This regulation applies to the owner of a hostel who believes on reasonable grounds that a person (whether a member of the hostel's staff or boarder or not)—
+(1) This regulation applies to the owner of a hostel who believes on reasonable grounds that a person (whether a member of the hostel’s staff or boarder or not)—
 
 - (a) has harmed (whether physically, emotionally, or sexually) or ill-treated a boarder; or
 - (b) has, in directing or guiding a boarder, subjected him or her to discrimination (including favouritism or antipathy), solitary confinement, physical restraint contrary to hostel policy, or deprivation of food, drink, warmth, shelter, privacy, or protection; or
@@ -710,15 +739,15 @@ The owner of a hostel must ensure that boarders are not accommodated in the host
 
 (2) The owner must ensure that the person does not, so far as practicable, come into contact with the boarder concerned, and must, so far as practicable, require the person to stay off the hostel premises if the owner regards a requirement of that kind as necessary to ensure no boarder is ill-treated.
 
-(3) The owner must, within 24 hours of forming the belief in subclause [(1)](#DLM362435),—
+(3) The owner must, within 24 hours of forming the belief in subclause (1),—
 
-- (a) give written notice of the matter to at least 1 of the persons or bodies in subclause [(4)](#DLM362435), as well as to any other of them the owner considers appropriate; and
-- (b) advise the authority when, and to whom, the notice required by paragraph [(a)](#DLM362435) was given; and
+- (a) give written notice of the matter to at least 1 of the persons or bodies in subclause (4), as well as to any other of them the owner considers appropriate; and
+- (b) advise the authority when, and to whom, the notice required by paragraph (a) was given; and
 - (c) give the authority a copy of that notice.
 
-(4) The persons or bodies referred to in subclause [(3)(a)](#DLM362435) are the parents of the boarder concerned, the Department of Child, Youth and Family Services, and the New Zealand Police.
+(4) The persons or bodies referred to in subclause (3)(a) are the parents of the boarder concerned, the Department of Child, Youth and Family Services, and the New Zealand Police.
 
-(5) The authority may cancel the licence of a licensed hostel under regulation [37(1)(b)](#DLM362410) if satisfied that the hostel's owner has abused, harassed, or seriously neglected a boarder.
+(5) The authority may cancel the licence of a licensed hostel under [regulation 37(1)(b)](#DLM362410) if satisfied that the hostel’s owner has abused, harassed, or seriously neglected a boarder.
 
 <a id="DLM362436"></a>
 
@@ -726,8 +755,8 @@ The owner of a hostel must ensure that boarders are not accommodated in the host
 
 The owner of a hostel must ensure that there are created and maintained, for each boarder, records of—
 
-- (a) the boarder's name, date of birth, and home address or addresses; and
-- (b) the name and, if it differs from the boarder's address, the home address of all guardians of the boarder; and
+- (a) the boarder’s name, date of birth, and home address or addresses; and
+- (b) the name and, if it differs from the boarder’s address, the home address of all guardians of the boarder; and
 - (c) the place at which, or the means by which, at least 1 guardian of the boarder (or a person nominated by a guardian of the boarder) may be reached while the boarder is accommodated at the hostel; and
 - (d) particulars of every accident and every illness occurring to or experienced by the boarder while at the hostel, and of any actions taken in response; and
 - (e) details of any chronic illness from which the boarder suffers, and of any medication the boarder has to take as a result; and
@@ -741,11 +770,11 @@ The owner of a hostel must ensure that there are created and maintained, for eac
 
 #### 60 Duties related to records
 
-The owner of a hostel must ensure that the records required by regulation [59](#DLM362436) are—
+The owner of a hostel must ensure that the records required by [regulation 59](#DLM362436) are—
 
 - (a) created and maintained with an appropriate degree of confidentiality; and
-- (b) retained until at least 1 year after the boarder to whom they relate ceases to be accommodated at the hostel or, if the owner is a public office as defined in section [4](../../../act/public/2005/40-public-records-act-2005.md#DLM345537) of the [Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md#DLM345528), until any later time required by that Act; and
-- (c) available at any reasonable time for inspection and copying by persons appointed under section [144E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act as authorised persons for the purpose of exercising the powers (for example, to enter and inspect hostel premises) in section [144D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+- (b) retained until at least 1 year after the boarder to whom they relate ceases to be accommodated at the hostel or, if the owner is a public office as defined in [section 4](../../../act/public/2005/40-public-records-act-2005.md#DLM345537) of the Public Records Act 2005, until any later time required by that Act; and
+- (c) available at any reasonable time for inspection and copying by persons appointed under [section 144E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act as authorised persons for the purpose of exercising the powers (for example, to enter and inspect hostel premises) in [section 144D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
 
 <a id="DLM362438"></a>
 
@@ -756,11 +785,11 @@ The owner of a hostel must ensure that the records required by regulation [59](#
 (2) The owner of a hostel must ensure that—
 
 - (a) all permanent staff members are adults; and
-- (b) all permanent staff members, and all people (other than boarders and their parents) who have regular access to the hostel or have unsupervised contact with boarders, are the subject of rigorous suitability checks (including police vetting); and
+- (b) all permanent staff members, and all people (other than boarders and their parents) who have regular access to the hostel or have unsupervised contact with boarders, are the subject of rigorous suitability checks (including Police vetting); and
 - (c) no staff member has been convicted of a crime involving dishonesty and sentenced for that crime within the preceding 7 years, or has been convicted of any offence involving harm to children or violence, or has been convicted of any sexual offence, or is unfit to be a staff member because of mental illness or serious behavioural problems; and
 - (d) there is substantial supervision of ancillary, contract, temporary, or voluntary staff, and others who visit the hostel occasionally and who have not been the subject of a suitability check; and
 - (e) staff and boarders are encouraged to maintain positive relationships with each other; and
-- (f) security measures are used to prevent unauthorised access to the hostel's premises.
+- (f) security measures are used to prevent unauthorised access to the hostel’s premises.
 
 (3) The owner of a hostel must ensure that the hostel is at all times staffed with a ratio of staff to boarders present at the hostel that ensures the safety of those boarders having regard to—
 
@@ -768,7 +797,7 @@ The owner of a hostel must ensure that the records required by regulation [59](#
 - (b) the nature (including the locations and times of day) of their activities; and
 - (c) the training and qualifications of the staff or other adults concerned.
 
-(4) People must not be counted as staff for the purposes of subclause [(3)](#DLM362438) if they—
+(4) People must not be counted as staff for the purposes of subclause (3) if they—
 
 - (a) have no duties beyond administration, cleaning, food preparation and serving, or maintenance; or
 - (b) are having meal breaks or periods during which they are not in contact with, or accessible to, the boarders.
@@ -789,7 +818,7 @@ The owner of a hostel must, while boarders are taken in the care of the hostel o
 
 The owner of a hostel must ensure that—
 
-- (a) food is served in the hostel at such times, and in such variety, quantity, and quality, as to meet the boarders' nutritional needs; and
+- (a) food is served in the hostel at such times, and in such variety, quantity, and quality, as to meet the boarders’ nutritional needs; and
 - (b) food is, when stored, prepared, and served, free of, and adequately protected against, contamination; and
 - (c) an ample supply of potable water is available at all times to the boarders for drinking.
 
@@ -799,16 +828,16 @@ The owner of a hostel must ensure that—
 
 (1) The owner of a hostel must take all reasonably practicable steps to ensure that—
 
-- (a) a boarder or member of hostel staff suffering from, or suspected to be suffering from, an infectious disease listed in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) of the [Health (Infectious and Notifiable Diseases) Regulations 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) is excluded from the hostel for the period of isolation shown for that disease in the second column of that schedule or for a lesser period the Medical Officer of Health determines; and
-- (b) a boarder or member of hostel staff exposed to an infectious disease listed in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) of the [Health (Infectious and Notifiable Diseases) Regulations 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) is excluded from the hostel for the period of isolation shown for that disease in the fourth column of that schedule or for a lesser period the Medical Officer of Health determines.
+- (a) a boarder or member of hostel staff suffering from, or suspected to be suffering from, an infectious disease listed in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) of the Health (Infectious and Notifiable Diseases) Regulations 1966 is excluded from the hostel for the period of isolation shown for that disease in the second column of that schedule or for a lesser period the Medical Officer of Health determines; and
+- (b) a boarder or member of hostel staff exposed to an infectious disease listed in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) of the Health (Infectious and Notifiable Diseases) Regulations 1966 is excluded from the hostel for the period of isolation shown for that disease in the fourth column of that schedule or for a lesser period the Medical Officer of Health determines.
 
 (2) The owner of a hostel must give the Medical Officer of Health or an environmental health officer all information that he or she may request concerning cases of infectious disease and contacts with them.
 
-(3) A responsible person may exclude from a hostel for a reasonable period determined after consultation with a suitably qualified medical practitioner a boarder who is suffering from a disease to which subclause [(1)](#DLM362441) does not apply, or from an ailment, illness, or other condition affecting the boarder's health.
+(3) A responsible person may exclude from a hostel for a reasonable period determined after consultation with a suitably qualified medical practitioner a boarder who is suffering from a disease to which subclause (1) does not apply, or from an ailment, illness, or other condition affecting the boarder’s health.
 
 (4) The owner of a hostel must take all reasonably practicable steps to ensure that—
 
-- (a) every person working in any capacity in the hostel is in good health and not suffering from any infectious disease listed in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) of the [Health (Infectious and Notifiable Diseases) Regulations 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md); and
+- (a) every person working in any capacity in the hostel is in good health and not suffering from any infectious disease listed in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) of the Health (Infectious and Notifiable Diseases) Regulations 1966; and
 - (b) the boarders do not come into contact with a member of hostel staff, or another person on the premises, who is suffering from a disease or condition capable of being passed on to boarders and that is likely to cause them serious harm if passed on to them.
 
 <a id="DLM362442"></a>
@@ -825,20 +854,20 @@ The owner of a hostel must ensure that—
 
 <a id="DLM362443"></a>
 
-#### 66 Parents' contact with, or access to, boarders
+#### 66 Parents’ contact with, or access to, boarders
 
-(1) The owner of a hostel must ensure that a boarder's parent can have contact with, or access to, the boarder whenever—
+(1) The owner of a hostel must ensure that a boarder’s parent can have contact with, or access to, the boarder whenever—
 
 - (a) the boarder is present at the hostel; and
 - (b) no good reason exists to deny that contact or access.
 
-(2) Good reason exists under subclause [(1)](#DLM362443) if the parent—
+(2) Good reason exists under subclause (1) if the parent—
 
 - (a) is subject to an order of a court that prohibits contact with, or access to, the boarder (either with respect to the boarder generally, or while the boarder is accommodated at the hostel); or
-- (b) is subject to a warning under section [4](../../../act/public/1980/65-trespass-act-1980.md#DLM36944) of the [Trespass Act 1980](../../../act/public/1980/65-trespass-act-1980.md#DLM36926) to stay off the premises; or
+- (b) is subject to a warning under [section 4](../../../act/public/1980/65-trespass-act-1980.md#DLM36944) of the Trespass Act 1980 to stay off the premises; or
 - (c) is suffering from an infectious disease, or from some other disease, that is contagious and is likely to harm the boarders if passed on to them; or
 - (d) is, in the opinion of a responsible person, under the influence of alcohol or any other substance to the extent that it is an actual or potential cause or source of harm to the parent or another person or both; or
-- (e) is, in the opinion of a responsible person, exhibiting behaviour that is or is likely to be disruptive to the hostel's effective operation.
+- (e) is, in the opinion of a responsible person, exhibiting behaviour that is or is likely to be disruptive to the hostel’s effective operation.
 
 <a id="DLM362444"></a>
 
@@ -848,9 +877,9 @@ The owner of a hostel must ensure that—
 
 #### 67 Who may complain and how
 
-(1) A boarder, boarder's parent, or Board may complain to the owner of a hostel about non-compliance—
+(1) A boarder, boarder’s parent, or Board may complain to the owner of a hostel about non-compliance—
 
-- (a) with these regulations (for example, with the minimum standards for hostel premises and facilities in Part [3](#DLM362419), or the code of practice relating to the management of hostels in Part [4](#DLM362429)), or some or all of the conditions of the hostel's licence, or both; and
+- (a) with these regulations (for example, with the minimum standards for hostel premises and facilities in [Part 3](#DLM362419), or the code of practice relating to the management of hostels in [Part 4](#DLM362429)), or some or all of the conditions of the hostel’s licence, or both; and
 - (b) relating to or involving the hostel.
 
 (2) A complaint to an owner may be made in writing or orally.
@@ -865,30 +894,30 @@ The owner of a hostel must ensure that—
 
 (2) In particular, every owner of a hostel must ensure that—
 
-- (a) a complaint under this Part and relating to or involving the hostel is, if made orally, put in writing by the owner (as required by regulation [67(3)](#DLM362445)); and
-- (b) the complaint is (unless earlier resolved to the complainant's satisfaction) acknowledged in writing within 5 working days of receipt; and
+- (a) a complaint under this Part and relating to or involving the hostel is, if made orally, put in writing by the owner (as required by [regulation 67(3)](#DLM362445)); and
+- (b) the complaint is (unless earlier resolved to the complainant’s satisfaction) acknowledged in writing within 5 working days of receipt; and
 - (c) the complainant is informed of any relevant internal complaints procedures; and
-- (d) the owner's response to the complaint is documented; and
+- (d) the owner’s response to the complaint is documented; and
 - (e) the complainant receives a copy of all information held by the owner that is or may be relevant to the complaint; and
-- (f) the owner decides whether the complaint is justified in accordance with regulation [69](#DLM362447).
+- (f) the owner decides whether the complaint is justified in accordance with [regulation 69](#DLM362447).
 
 <a id="DLM362447"></a>
 
 #### 69 Owner must decide whether complaints justified
 
-(1) The owner of a hostel must, within 10 working days of acknowledging a complaint under this Part (as required by regulation [68(2)(b)](#DLM362446)), decide that—
+(1) The owner of a hostel must, within 10 working days of acknowledging a complaint under this Part (as required by [regulation 68(2)(b)](#DLM362446)), decide that—
 
 - (a) the complaint is or is not justified; or
 - (b) additional time is needed to investigate it.
 
-(2) After making a decision under subclause [(1)(b)](#DLM362447), the owner must—
+(2) After making a decision under subclause (1)(b), the owner must—
 
 - (a) determine how much additional time is needed; and
 - (b) decide as soon as practicable whether the complaint is justified.
 
-(3) If the owner determines under subclause [(2)(a)](#DLM362447) that the additional time required to investigate the complaint is more than 20 working days, the owner must inform the complainant as soon as practicable—
+(3) If the owner determines under subclause (2)(a) that the additional time required to investigate the complaint is more than 20 working days, the owner must inform the complainant as soon as practicable—
 
-- (a) of the fact of, and reasons for, the determination under subclause [(2)(a)](#DLM362447); and
+- (a) of the fact of, and reasons for, the determination under subclause (2)(a); and
 - (b) that the owner is required to decide as soon as practicable whether the complaint is justified.
 
 <a id="DLM362448"></a>
@@ -897,12 +926,12 @@ The owner of a hostel must ensure that—
 
 (1) As soon as practicable after the owner decides that a complaint under this Part is or is not justified, the owner must inform the complainant of—
 
-- (a) the reasons for the owner's decision that the complaint is or is not justified; and
+- (a) the reasons for the owner’s decision that the complaint is or is not justified; and
 - (b) any actions the owner proposes to take; and
-- (c) any procedure the owner has in place to enable consideration of an appeal by the complainant against the owner's decision on the complaint; and
-- (d) the role of any relevant external agency that may (depending on the nature of the complaint and resources available at the time) be available to assist the complainant or to investigate the complaint if it is not resolved to the complainant's satisfaction.
+- (c) any procedure the owner has in place to enable consideration of an appeal by the complainant against the owner’s decision on the complaint; and
+- (d) the role of any relevant external agency that may (depending on the nature of the complaint and resources available at the time) be available to assist the complainant or to investigate the complaint if it is not resolved to the complainant’s satisfaction.
 
-(2) Relevant external agencies referred to in subclause [(1)(d)](#DLM362448) may include the authority, the Chief Review Officer (if the complaint relates to the provision of a safe physical and emotional environment that supports learning for students accommodated in the hostel), the Children's Commissioner, the Department of Child, Youth and Family Services, and the New Zealand Police.
+(2) Relevant external agencies referred to in subclause (1)(d) may include the authority, the Chief Review Officer (if the complaint relates to the provision of a safe physical and emotional environment that supports learning for students accommodated in the hostel), the Children’s Commissioner, the Department of Child, Youth and Family Services, and the New Zealand Police.
 
 <a id="DLM362449"></a>
 
@@ -912,18 +941,18 @@ The owner of a hostel must ensure that—
 
 <a id="DLM362451"></a>
 
-#### 71 Appeals against authority's decisions or directions
+#### 71 Appeals against authority’s decisions or directions
 
-(1) A person affected by a decision or direction of the authority under these regulations may, within 14 days after getting notice of the decision or direction, or within any further time the Court allows, appeal against the decision or direction to a District Court with civil jurisdiction.
+(1) A person affected by a decision or direction of the authority under these regulations may, within 14 days after getting notice of the decision or direction, or within any further time the court allows, appeal against the decision or direction to a District Court with civil jurisdiction.
 
 (2) An appeal under this regulation must be—
 
 - (a) made by way of originating application in accordance with the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); and
-- (b) filed in the office of the Court nearest to the appellant's place of business, employment, or residence.
+- (b) filed in the office of the court nearest to the appellant’s place of business, employment, or residence.
 
-(3) For the purposes of hearing and determining the appeal, the Court has all the powers vested in it in its civil jurisdiction, and may make any order it thinks fit.
+(3) For the purposes of hearing and determining the appeal, the court has all the powers vested in it in its civil jurisdiction, and may make any order it thinks fit.
 
-(4) A decision or direction appealed against cannot be enforced within the appeal period or before the Court has reached a decision confirming or amending the decision or direction.
+(4) A decision or direction appealed against cannot be enforced within the appeal period or before the court has reached a decision confirming or amending the decision or direction.
 
 ### Transitional regulation
 
@@ -931,17 +960,17 @@ The owner of a hostel must ensure that—
 
 #### 72 Existing hostels deemed licensed for transitional period
 
-(1) A hostel is deemed to be a licensed hostel that complies with these regulations, and its owner is deemed to be the hostel's licensee, until its owner is given written notice of the authority's decision to grant or decline the application for a licence for the hostel, if—
+(1) A hostel is deemed to be a licensed hostel that complies with these regulations, and its owner is deemed to be the hostel’s licensee, until its owner is given written notice of the authority’s decision to grant or decline the application for a licence for the hostel, if—
 
 - (a) the hostel was operating immediately before the commencement of these regulations; and
 - (b) an application for a licence for the hostel is made before the date that is 1 year after the date on which these regulations come into force.
 
-(2) However, subclause [(1)](#DLM362453) does not apply to a hostel if its owner has been required by the authority, by written notice given to the owner, to apply for a licence within a 3-month period specified in the notice, but—
+(2) However, subclause (1) does not apply to a hostel if its owner has been required by the authority, by written notice given to the owner, to apply for a licence within a 3-month period specified in the notice, but—
 
 - (a) has failed to do so; or
 - (b) has submitted within that period an application for a licence that the authority considers does not comply with the requirements of these regulations.
 
-(3) Despite subclause [(1)](#DLM362453), regulations [32 to 40](#DLM362405) (suspension and cancellation of licences) apply to the owner of a hostel deemed by subclause [(1)](#DLM362453) to be the hostel's licensee as if the owner was the holder of a licence for the hostel and as if those regulations did not require that licence to be returned to the authority or to the licensee.
+(3) Despite subclause (1), [regulations 32 to 40](#DLM362405) (suspension and cancellation of licences) apply to the owner of a hostel deemed by subclause (1) to be the hostel’s licensee as if the owner was the holder of a licence for the hostel and as if those regulations did not require that licence to be returned to the authority or to the licensee.
 
 ### Relationship with other enactments
 
@@ -952,7 +981,7 @@ The owner of a hostel must ensure that—
 These regulations do not limit or affect requirements—
 
 - (a) imposed by any other enactments; and
-- (b) applying to a hostel, the management of a hostel, or a hostel's facilities, owner, or premises.
+- (b) applying to a hostel, the management of a hostel, or a hostel’s facilities, owner, or premises.
 
 ### Offences and penalties
 
@@ -962,7 +991,7 @@ These regulations do not limit or affect requirements—
 
 (1) A licensee of a licensed hostel must ensure compliance with every condition of the licence.
 
-(2) A licensee commits an offence if the licensee contravenes subclause [(1)](#DLM362457) at any time when boarders are accommodated in the hostel.
+(2) A licensee commits an offence if the licensee contravenes subclause (1) at any time when boarders are accommodated in the hostel.
 
 (3) The offence is punishable on summary conviction by a fine not exceeding $10,000.
 
@@ -972,10 +1001,10 @@ These regulations do not limit or affect requirements—
 
 (1) The owner of a hostel must ensure compliance—
 
-- (a) with the minimum standards for hostel premises and facilities in Part [3](#DLM362419); and
-- (b) with the code of practice relating to management of hostels in Part [4](#DLM362429).
+- (a) with the minimum standards for hostel premises and facilities in [Part 3](#DLM362419); and
+- (b) with the code of practice relating to management of hostels in [Part 4](#DLM362429).
 
-(2) An owner commits an offence if the owner contravenes subclause [(1)(a)](#DLM362458) or [(b)](#DLM362458) at any time when boarders are accommodated in the hostel.
+(2) An owner commits an offence if the owner contravenes subclause (1)(a) or (b) at any time when boarders are accommodated in the hostel.
 
 (3) The offence is punishable on summary conviction by a fine not exceeding $10,000.
 
@@ -983,32 +1012,69 @@ These regulations do not limit or affect requirements—
 
 ## Schedule Fees for applications for, or renewals of, licences
 
-r [42](#DLM362417)
+[r 42](#DLM362417)
 
 |  |  |
 | --- | --- |
-| Licence or renewal | Fee ($) |
+| **Licence or renewal** | **Fee**<br>**($)** |
 | Initial licence for hostel operating at commencement of these regulations: if application made— |  |
-| (a) within 1 year of that commencement | 830.00 |
-| (b) 1 year or more after that commencement | 1,955.00 |
+| - (a) within 1 year of that commencement | 830.00 |
+| - (b) 1 year or more after that commencement | 1,955.00 |
 | Initial licence for hostel that started operating after commencement of these regulations | 1,955.00 |
-| Renewal of licence: if application required by regulation [19](#DLM362088) (with or without amendments) | 250.00 |
-| Renewal of licence: if application required by regulation [20](#DLM362089) (with or without amendments) | 125.00 |
+| Renewal of licence: if application required by [regulation 19](#DLM362088) (with or without amendments) | 250.00 |
+| Renewal of licence: if application required by [regulation 20](#DLM362089) (with or without amendments) | 125.00 |
 | Other renewal of licence (with or without amendments) | 630.00 |
-| Replacement licence: application under regulation [41](#DLM362415) (unless the licence is to correct an error or errors made by the authority) | 60.00 |
+| Replacement licence: application under [regulation 41](#DLM362415) (unless the licence is to correct an error or errors made by the authority) | 60.00 |
 
-Diane Morcom,
-
-Clerk of the Executive Council.
-
-<a id="DLM362462"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 March 2006, are made under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md). In accordance with section [144B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, their purpose is to help ensure the safety of students who board at hostels. Part [1](#DLM362030) contains preliminary provisions. Part [2](#DLM362071) prescribes a system of licensing for hostels, and prohibits students from boarding at an unlicensed hostel. Fees for applications for, or renewals of, licences are specified in the Schedule. Part [3](#DLM362419) sets out minimum standards that apply to hostel premises and facilities. Part [4](#DLM362429) sets out a code of practice relating to the management of hostels. Part [5](#DLM362444) establishes a procedure for complaints about hostels by students or their parents. Part [6](#DLM362449) contains provisions prescribing offences and penalties and other miscellaneous provisions.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 15 December 2005.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Education (Hostels) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 3 December 2007, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857)
