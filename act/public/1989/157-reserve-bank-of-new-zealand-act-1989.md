@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 3 December 2007
 
 **Assent:** 20 December 1989
 
@@ -3608,7 +3608,7 @@ Subject to section [142](#DLM201511) of this Act, every statutory manager of a r
 
 (6) *\[Repealed\]*
 
-(7) In the case of a netting agreement to which sections [310A to 310O](../1993/105-companies-act-1993.md#DLM322351) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or sections [93A to 93I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) apply,—
+(7) In the case of a netting agreement to which sections [310A to 310O](../1993/105-companies-act-1993.md#DLM322351) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or [sections 255 to 263](../2006/55-insolvency-act-2006.md#DLM387245) of the Insolvency Act 2006 apply,—
 
 - (a) Nothing in subsection [(1)(h)](#DLM201245) applies to any right of set-off provided for in the netting agreement; and
 - (b) Nothing in subsection [(1)](#DLM201245) limits or prevents the exercise of any of the following rights under the netting agreement:
@@ -3636,6 +3636,7 @@ Subject to section [142](#DLM201511) of this Act, every statutory manager of a r
 - Subsection (6) was amended, as from 26 April 1999, by section [3(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23516) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “, and the time at which,”.
 - Subsection (6) was repealed, as from 21 August 2003, by section [35(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 - Subsection (7) was inserted, as from 26 April 1999, by section [3(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23516) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 122(7): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (7)(c) was substituted, as from 21 August 2003, by section [35(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 - Subsections (8) and (9) were inserted, as from 21 August 2003, by section [35(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 
@@ -3727,7 +3728,7 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 (3) Nothing in subsection [(1)](#DLM201265) of this section shall authorise the suspension by the statutory manager of the repayment of any deposit, or the payment of any debt, or the discharge of any obligation, or the cancellation by the statutory manager of any obligation to provide funding, to any person where the obligation to repay the deposit, or to pay the debt, or the obligation, was incurred by the registered bank, or by the statutory manager, after the date upon which, and the time at which, the registered bank became subject to statutory management.
 
-(4) Nothing in subsection [(1)](#DLM201265) authorises the suspension by the statutory manager of the payment of any amount that would be included in the calculation of a netted balance in accordance with section [310C](../1993/105-companies-act-1993.md#DLM322371) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or section [93C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or section [156R](#DLM202034), as the case may be. However, subsection [(1)](#DLM201265) applies to the payment of the netted balance.
+(4) Nothing in subsection [(1)](#DLM201265) authorises the suspension by the statutory manager of the payment of any amount that would be included in the calculation of a netted balance in accordance with section [310C](../1993/105-companies-act-1993.md#DLM322371) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or [section 257](../2006/55-insolvency-act-2006.md#DLM387263) of the Insolvency Act 2006 or section [156R](#DLM202034), as the case may be. However, subsection [(1)](#DLM201265) applies to the payment of the netted balance.
 
 1964 No 134 s 38Y; 1986 No 131 s 10; [1989 No 11](11-corporations-investigation-and-management-act-1989.md#DLM144263) s [44](11-corporations-investigation-and-management-act-1989.md#DLM144954)
 
@@ -3737,6 +3738,7 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 - Subsection (3) was amended, as from 26 April 1999, by section [4(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23517) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “, and the time at which,”.
 - Subsection (3) was amended, as from 21 August 2003, by section [36(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “, or the cancellation by the statutory manager of any obligation to provide funding,” after the word “obligation” in the first place where it occurs. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 - Subsection (4) was inserted, as from 26 April 1999, by section [4(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23517) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 127(4): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (4) was amended, as from 21 August 2003, by section [36(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words “or section 156R” after the words “section 93C of the Insolvency Act 1967”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 
 </details>
@@ -3866,8 +3868,8 @@ notwithstanding the existence, or the terms and conditions, of any security over
 (6) The kind of security interest referred to in this section is a security interest that—
 
 - (a) is over all or any part of the bank's or body corporate's (as the case may be) accounts receivable and inventory or all or any part of either of them; and
-- (b) is not a purchase money security interest; and
-- (c) does not arise from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
+- (b) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
+- (c) is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the registered bank was declared to be subject to statutory management and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
 
 (7) In this section, **account receivable**, **inventory**, **new value**, **purchase money security interest**, **proceeds**, and **security interest** have the same meanings as in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
 
@@ -3877,6 +3879,8 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 - Subsections (2), (4) and (5) were substituted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
 - Subsections (6) and (7) were inserted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Section 134(6)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 134(6)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -3902,7 +3906,7 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 (1) Subject to this Part of this Act, a statutory manager of a registered bank may, with the prior approval of the Bank,—
 
 - (a) In the case of a registered bank which may be put into liquidation under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), apply under that Act to put the registered bank into liquidation:
-- (b) In the case of a registered bank which is an individual, petition under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) to have that registered bank declared bankrupt:
+- (b) In the case of a registered bank which is an individual, petition under the Insolvency Act 2006 to have that registered bank declared bankrupt:
 - (c) In the case of a registered bank constituted under any other Act, take such steps as are provided for in that Act for the winding up, liquidation, or dissolution of that registered bank.
 
 (2) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of a statutory manager of a registered bank, not being a registered bank referred to in subsection [(1)](#DLM201289) of this section, order that the registered bank to which the recommendation relates shall be wound up in such manner as may be specified in the order and, in any such case, the registered bank shall be wound up in the manner specified.
@@ -3916,6 +3920,7 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 <details><summary>Amendment history</summary>
 
 - Section 136 was substituted, as from 1 July 1994, by section [2](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327474) Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 136(1)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Subsection (1A) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by omitting the words “the Companies Act 1955 or”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 - Subsection (1A) was amended, as from 21 August 2003, by section [41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words “that Act” for the words “either of those Acts”. *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 
@@ -4744,7 +4749,7 @@ In this Part, unless the context otherwise requires,—
   - (ii) statutory management under Part [3](11-corporations-investigation-and-management-act-1989.md#DLM144941) of the [Corporations (Investigation and Management) Act 1989](11-corporations-investigation-and-management-act-1989.md#DLM144263); or
   - (iii) statutory management under Part [5](#DLM200324); or
   - (iv) liquidation, winding up, voluntary administration, statutory management, or other similar process under any other enactment or rule of law (whether of New Zealand or of another country); and
-- (b) in the case of an individual, being adjudged a bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or any corresponding enactment (whether of New Zealand or of another country)
+- (b) in the case of an individual, being adjudged a bankrupt under the Insolvency Act 2006 or any corresponding enactment (whether of New Zealand or of another country)
 
 **netted balance** means any amount calculated under the netting provisions of the rules of a designated payment system as the net debit payable by, or on behalf of, a participant in the designated payment system to, or on behalf of, another participant in that system for all or any claims or obligations to which those rules apply
 
@@ -4784,6 +4789,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 156L **insolvency** paragraph (a)(ia): inserted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 156L **insolvency** paragraph (a)(iv): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 156L **insolvency** paragraph (b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 
 </details>
@@ -4902,16 +4908,18 @@ If the rules of a designated payment system provide for netting, any netting und
 
 <a id="DLM202036"></a>
 
-#### 156S Certain provisions of [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and of [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) not to apply to netting
+#### 156S Certain provisions of [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and of Insolvency Act 2006 not to apply to netting
 
 The following provisions do not apply to any netting under the rules of a designated payment system:
 
 - (a) sections [310A to 310O](../1993/105-companies-act-1993.md#DLM322351) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
-- (b) sections [93A to 93H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
+- (b) [sections 255 to 262](../2006/55-insolvency-act-2006.md#DLM387245) of the Insolvency Act 2006.
 
 <details><summary>Amendment history</summary>
 
 - Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156S heading: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 156S(b): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -4921,10 +4929,10 @@ The following provisions do not apply to any netting under the rules of a design
 
 (1) Nothing in section [156O](#DLM202028) or section [156P](#DLM202030) or section [156R](#DLM202034) prevents—
 
-- (a) the operation of any enactment or rule of law in relation to an underlying transaction (including, without limitation, sections [56](../1993/105-companies-act-1993.md#DLM320176), [292](../1993/105-companies-act-1993.md#DLM321975), [297](../1993/105-companies-act-1993.md#DLM322306), and [298](../1993/105-companies-act-1993.md#DLM322314) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)); or
+- (a) the operation of any enactment or rule of law in relation to an underlying transaction (including, without limitation, sections [56](../1993/105-companies-act-1993.md#DLM320176), [292](../1993/105-companies-act-1993.md#DLM321975), [297](../1993/105-companies-act-1993.md#DLM322306), and [298](../1993/105-companies-act-1993.md#DLM322314) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and [section 194](../2006/55-insolvency-act-2006.md#DLM386950) of the Insolvency Act 2006); or
 - (b) any party from taking action against another party that has acted fraudulently or dishonestly so long as the remedy sought or obtained in respect of that action does not affect the application of section [156O](#DLM202028) or section [156P](#DLM202030) or section [156R](#DLM202034).
 
-(2) If a person brings an action under any enactment or rule of law in relation to an underlying transaction (including, without limitation, sections [56](../1993/105-companies-act-1993.md#DLM320176), [292](../1993/105-companies-act-1993.md#DLM321975), [297](../1993/105-companies-act-1993.md#DLM322306), and [298](../1993/105-companies-act-1993.md#DLM322314) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)), that person may produce evidence of a settlement before the court for the purpose of proving that—
+(2) If a person brings an action under any enactment or rule of law in relation to an underlying transaction (including, without limitation, sections [56](../1993/105-companies-act-1993.md#DLM320176), [292](../1993/105-companies-act-1993.md#DLM321975), [297](../1993/105-companies-act-1993.md#DLM322306), and [298](../1993/105-companies-act-1993.md#DLM322314) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and [section 194](../2006/55-insolvency-act-2006.md#DLM386950) of the Insolvency Act 2006), that person may produce evidence of a settlement before the court for the purpose of proving that—
 
 - (a) a participant received value by means of that settlement; and
 - (b) the value received was an element of the underlying transaction.
@@ -4941,6 +4949,8 @@ The following provisions do not apply to any netting under the rules of a design
 <details><summary>Amendment history</summary>
 
 - Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section [42](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202624) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
+- Section 156T(1)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 156T(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
 
@@ -5929,7 +5939,7 @@ Section [186(1)](#DLM202446)
 
 ### 1 General
 
-This is an eprint of the Reserve Bank of New Zealand Act 1989. It incorporates all the amendments to the Reserve Bank of New Zealand Act 1989 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Reserve Bank of New Zealand Act 1989. It incorporates all the amendments to the Reserve Bank of New Zealand Act 1989 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -5940,3 +5950,5 @@ This eprint has not been officialised. For more information about officialisatio
 [Reserve Bank of New Zealand Amendment Act 2007](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968494) (2007 No 76)
 
 Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
+
+Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
