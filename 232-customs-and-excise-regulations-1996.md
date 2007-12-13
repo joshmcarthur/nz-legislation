@@ -2,6 +2,7 @@
 title: "Customs and Excise Regulations 1996"
 work: "secondary-legislation/pco-drafted/1996/232"
 number: "SR 1996/232"
+made: "1996-08-19"
 gazetted: "1996-08-22"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2007-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 December 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the New Zealand Customs.
 
@@ -796,7 +803,7 @@ The warrant for compulsory acquisition of goods under section [63(2)](https://gi
 
 In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,—
 
-**adjusted value** means the value determined under articles 1 to 8, article 15, and the corresponding interpretative notes of the Customs Valuation Agreement, as adjusted to exclude any costs, charges, or expenses incurred for transportation, insurance, and related services incidental to the international shipment of goods from one party to the other
+**adjusted value**, in relation to any goods, means the value of the goods determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act
 
 **allocate** means to apportion in a manner appropriate under generally accepted accounting principles
 
@@ -840,7 +847,7 @@ In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,�
   - (x) the cost of subscriptions to standards institutions, and industry and research associations:
   - (xi) the cost of the provision of medical care, cleaning services, cleaning materials and equipment, training materials, and safety and protective clothing and equipment:
   - (xii) the cost of the disposal of non-recyclable waste:
-  - (xiii) the cost of subsidising a cafeteria in the place or places in which a process, operated by the principal manufacturer in Australia, is performed, to the extent not recovered by returned stock:
+  - (xiii) the cost of subsidising a cafeteria in the place or places in which a process, operated by the principal manufacturer in Australia, is performed, to the extent not recovered by financial returns:
   - (xiv) the cost of security in the place or places in which a process, operated by the principal manufacturer in Australia, is performed:
   - (xv) the cost of computer facilities allocated to the process of manufacture of the goods:
   - (xvi) the cost of contracting out, within the territories of either or both parties, part of the manufacturing process, including any associated transport or storage costs:
@@ -866,7 +873,7 @@ In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,�
   - (ix) any other costs incurred after the completion of all processes performed by, or on behalf of, the principal manufacturer:
   - (x) the cost of processing goods in a place that is not in the territory of a party
 
-**Customs Valuation Agreement** means the Agreement on Implementation of Article VII of the General Agreement on Tariffs and Trade 1994, contained in Annex 1A to the Marrakesh Agreement Establishing the World Trade Organization 1994
+**ANZCERTA** means the Australia New Zealand Closer Economic Relations Trade Agreement done at Canberra on 28 March 1983
 
 **factory cost** means the sum of the total expenditure on originating and non-originating materials, the allowable expenditure on labour and factory overheads, and the cost of inner containers
 
@@ -947,6 +954,10 @@ In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 <details><summary>Amendment history</summary>
 
+- Regulation 32 **adjusted value**: substituted, on 13 December 2007, by [regulation 4(1)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
+- Regulation 32 **allowable expenditure** paragraph (b)(xiii): amended, on 13 December 2007, by [regulation 4(2)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
+- Regulation 32 **ANZCERTA**: inserted, on 13 December 2007, by [regulation 4(4)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
+- Regulation 32 **Customs Valuation Agreement**: revoked, on 13 December 2007, by [regulation 4(3)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Factory or works: this definition was revoked, as from 15 January 2004, by regulation [3(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
 - Factory or works cost: this definition was revoked, as from 15 January 2004, by regulation [3(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
 - Factory or works cost: this definition was inserted, as from 15 January 2004, by regulation [3(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238961) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
@@ -964,17 +975,19 @@ In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 (1) For the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), goods imported from Australia are taken to be the produce or manufacture of Australia if they fall into 1 or more classes specified in subclause [(2)](#DLM220579).
 
-(2) The classes of goods are:
+(2) The classes of goods are—
 
 - (a) goods that are wholly obtained in the territory of either or both parties:
-- (b) goods that are produced in the territory of either or both parties exclusively from originating materials:
-- (c) goods that are produced in the territory of either or both parties and meet the requirements specified in Schedule [7](#DLM221977) (which imposes change in tariff classification and, in some cases, regional content value requirements for goods produced from non-originating materials):
-- (d) goods that are wholly manufactured in the territory of either or both parties from unmanufactured raw products or from materials wholly manufactured in the territory of either or both parties:
-- (e) goods that are wholly manufactured in the territory of either or both parties from materials that have been imported (from a place outside the territories of the parties), and that the Chief Executive has classified, for the purposes of these regulations, as manufactured raw materials:
-- (f) goods imported from Australia before 1 January 2012 that meet the following conditions:
+- (b) goods that are entirely produced in the territory of either or both parties exclusively from originating materials:
+- (c) goods that are entirely produced in the territory of either or both parties and meet the requirements specified in [Schedule 7](#DLM221977) (which imposes change in tariff classifications and, in some cases, regional value content requirements for goods produced from non-originating materials):
+- (d) goods that are wholly manufactured in the territory of either or both parties from 1 or more of the following:
+  - (i) unmanufactured raw products:
+  - (ii) materials wholly manufactured in the territory of either or both parties:
+  - (iii) materials that have been imported (from a place outside the territories of the parties), and that the Chief Executive has determined, for the purposes of Article 3(1)(c)(ii)(III) of ANZCERTA, to be manufactured raw materials:
+- (e) goods imported from Australia before 1 January 2012 that meet the following conditions:
   - (i) the last process in the manufacture of the goods was performed in Australia; and
   - (ii) the regional value content of the goods is not less than 50% based on the factory cost method:
-- (g) goods that are taken to be originating goods under any of regulations [34 to 39C](#DLM220585).
+- (f) goods that are taken to be originating goods under any of [regulations 34 to 39C](#DLM220585).
 
 (3) Originating materials from the territory of a party that are used or consumed in the production of goods in the territory of the other party are deemed to originate in the territory of the other party.
 
@@ -983,6 +996,7 @@ In regulations [32 to 39G](#DLM220524), unless the context otherwise requires,�
 - Subclause (1)(b)(i)(C) was amended, as from 15 January 2004, by regulation [4(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the words “to be manufactured raw materials” after the expression “1983”.
 - Subclause (1)(b)(ii) and (c)(ii) was amended, as from 15 January 2004, by regulation [4(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the word “principal” after the words “by the”.
 - Subclause (1)(c)(ii)(A) was substituted, as from 15 January 2004, by regulation [4(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Regulation 33(2): substituted, on 13 December 2007, by [regulation 5](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034942) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Subclause (2)(a) was revoked, as from 15 January 2004, by regulation [4(4)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238966) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
 - Regulations 32 to 39 were substituted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
@@ -1042,9 +1056,9 @@ Goods partly produced from non-originating materials are taken to be originating
 
 #### 36 Regional value content
 
-(1) In any case where Schedule [7](#DLM221977) requires the regional value content of specified goods to be calculated by the build-down method, the value of that content is calculated as follows:
+(1) In any case where [Schedule 7](#DLM221977) requires the regional value content of specified goods to be calculated by the build-down method, the value of that content is calculated as follows:
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2006_397_bdy_reg.4_reg.36_sreg.1_eqn.25_gph.26_v1.jpg)
+![Regional Value Content Formula](232-customs-and-excise-regulations-1996/customsreg36%281%29.jpg)
 
 where—
 
@@ -1052,9 +1066,9 @@ where—
 - (AV) is the adjusted value
 - (VNM) is the value of non-originating materials (not including materials that are self-produced) that are acquired and used or consumed by the producer in the production of the goods.
 
-(2) In any case where Schedule [7](#DLM221977) requires the regional value content of specified goods to be calculated by the build-up method, the value of that content is calculated as follows:
+(2) In any case where [Schedule 7](#DLM221977) requires the regional value content of specified goods to be calculated by the build-up method, the value of that content is calculated as follows:
 
-![Image](232-customs-and-excise-regulations-1996/reg_nzl_pub.2006_397_bdy_reg.4_reg.36_sreg.2_eqn.27_gph.28_v1.jpg)
+![Regional Value Content Formula](232-customs-and-excise-regulations-1996/customsreg36%282%29.jpg)
 
 where—
 
@@ -1075,6 +1089,8 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulations 32 to 39 were substituted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 36(1): substituted, on 13 December 2007, by [regulation 6](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034943) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
+- Regulation 36(2): substituted, on 13 December 2007, by [regulation 6](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034943) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 
 </details>
 
@@ -1114,7 +1130,9 @@ where—
 
 (1) For the purpose of calculating the regional value content of goods in accordance with regulations [33 to 37](#DLM220579) and Schedule [7](#DLM221977), the value of materials used or consumed in the production of the goods is as follows:
 
-- (a) for materials imported by the producer of the goods, the adjusted value of the materials:
+- (a) for materials that the producer of the goods imports—
+  - (i) into Australia, the value of the materials as calculated under the Customs Act 1901 (Australia):
+  - (ii) into New Zealand, the adjusted value of the materials:
 - (b) for materials acquired in the territory where the goods are produced, the cost of acquisition and the cost of transporting the materials to the producer of the goods if that cost is not included in the cost of acquisition:
 - (c) for materials that are self-produced, the sum of all expenses incurred in the production of the materials, including general expenses, and an amount for profit equivalent to the profit added in the normal course of trade.
 
@@ -1135,6 +1153,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Subclause (1) was substituted, as from 15 January 2004, by regulation [7(1)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
+- Regulation 38(1)(a): substituted, on 13 December 2007, by [regulation 7](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034948) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Subclause (2) was amended, as from 15 January 2004, by regulation [7(2)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the words “, labour, or overhead” after the word “material” in both places where it appears.
 - Subclause (3) was substituted, as from 15 January 2004, by regulation [7(3)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) Customs and Excise Amendment Regulations 2003 (SR 2003/392).
 - Subclause (4) was amended, as from 15 January 2004, by regulation [7(4)(a)](../2003/392-customs-and-excise-amendment-regulations-2003.md#DLM238969) Customs and Excise Amendment Regulations 2003 (SR 2003/392) by inserting the word “principal” after the words “cost to the”.
@@ -1182,7 +1201,7 @@ where—
 
 #### 39B Packaging materials and containers
 
-(1) Packaging materials and containers in which goods are packaged for retail sale, if classified with those goods, are not included in determining whether non-originating materials used in the production of those goods have undergone the applicable change in tariff classification as set out in Schedule [7](#DLM221977).
+(1) Packaging materials and containers in which goods are packaged for retail sale, if classified with those goods, are not included in determining whether non-originating materials used or consumed in the production of those goods have undergone the applicable change in tariff classification as set out in Schedule [7](#DLM221977).
 
 (2) If goods described in subclause [(1)](#DLM220727) are subject to a regional value content requirement, the value of the packaging materials and containers used for retail sale are taken into account as originating or non-originating, as the case may be, in calculating the regional value content.
 
@@ -1191,6 +1210,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulations 39A to 39G were inserted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39B(1): amended, on 13 December 2007, by [regulation 8](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034949) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 
 </details>
 
@@ -1214,13 +1234,14 @@ where—
 
 (1) An importer may claim preferential treatment for goods from Australia on the basis of a declaration of the exporter of the goods.
 
-(2) The Customs may require an importer to submit a declaration, or to arrange for the exporter to submit a declaration, that gives the reasons why the goods qualify as originating goods, including any relevant information about costs and production.
+(2) The Chief Executive may require an importer to submit a declaration, or to arrange for the exporter to submit a declaration, that gives the reasons why the goods qualify as originating goods, including any relevant information about costs and production.
 
 (3) The declaration may be provided in electronic form.
 
 <details><summary>Amendment history</summary>
 
 - Regulations 39A to 39G were inserted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39D(2): amended, on 13 December 2007, by [regulation 9](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034950) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 
 </details>
 
@@ -1234,13 +1255,14 @@ where—
 - (b) an exporter in New Zealand of goods in respect of which a claim for preferential treatment is made in Australia:
 - (c) a producer or principal manufacturer in New Zealand who produces or manufactures goods for export to Australia in respect of which a claim for preferential treatment may be made in Australia.
 
-(2) A person to whom this regulation applies must keep a record of all transactions relating to the importation or exportation of the goods to show that the goods qualify for preferential treatment.
+(2) A person to whom this regulation applies must keep a record of all transactions relating to the importation, exportation, or production of the goods to show that the goods qualify for preferential treatment.
 
 (3) The record must be maintained for at least 5 years after the date of importation or exportation, as the case may be.
 
 <details><summary>Amendment history</summary>
 
 - Regulations 39A to 39G were inserted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39E(2): amended, on 13 December 2007, by [regulation 10](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034951) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 
 </details>
 
@@ -1248,18 +1270,21 @@ where—
 
 #### 39F Verification of origin
 
-To determine whether goods imported into New Zealand from Australia qualify as originating goods, the Customs may verify any claims made for tariff preference by taking any 1 or more of the following actions:
+To determine whether goods imported into New Zealand from Australia qualify as originating goods, the Chief Executive may verify any claims made for tariff preference by taking any 1 or more of the following actions:
 
 - (a) requesting relevant information from any or all of the following:
   - (i) the importer:
-  - (ii) the exporter in Australia:
-- (b) requesting the importer to arrange for the exporter to provide information directly to the Customs:
+  - (ii) the exporter, producer, or principal manufacturer in Australia:
+- (b) requesting the importer to arrange for the exporter, producer, or principal manufacturer to provide information directly to the Customs:
 - (c) requiring a declaration to be provided under regulation [39D](#DLM220731):
 - (d) requesting the customs administration of Australia to visit the premises of the exporter, producer, or principal manufacturer in Australia, in accordance with any procedures jointly adopted by the parties for the review of the records and the observation of the facilities of exporters, producers, or principal manufacturers.
 
 <details><summary>Amendment history</summary>
 
 - Regulations 39A to 39G were inserted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
+- Regulation 39F: amended, on 13 December 2007, by [regulation 11(1)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034952) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
+- Regulation 39F(a)(ii): amended, on 13 December 2007, by [regulation 11(2)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034952) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
+- Regulation 39F(b): amended, on 13 December 2007, by [regulation 11(2)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034952) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 
 </details>
 
@@ -1267,14 +1292,15 @@ To determine whether goods imported into New Zealand from Australia qualify as o
 
 #### 39G Decision on origin
 
-(1) If the Customs is satisfied that the goods are originating goods under regulation [39D](#DLM220731) or [39F](#DLM220735), it must grant the claim for preferential treatment for the goods.
+(1) If the Chief Executive is satisfied, under [regulation 39D](#DLM220731) or [39F](#DLM220735), that goods are originating goods, the Chief Executive must grant the claim for preferential treatment for the goods.
 
-(2) Preferential treatment may be denied if the importer fails to comply with any requirements of these regulations.
+(2) Preferential treatment may be denied if the importer fails to comply with a requirement imposed by or under these regulations.
 
 (3) If preferential treatment is denied, the Customs must give a written explanation for the decision to the person who made the claim for preferential treatment.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 39G: substituted, on 13 December 2007, by [regulation 12](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034953) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulations 39A to 39G were inserted, as from 1 January 2007, by regulation [4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 
 </details>
@@ -3518,6 +3544,10 @@ rr [51G](#DLM221149), [51J](#DLM221156)
 
 </details>
 
+|  |
+| --- |
+| *“Schedule 3: Thai goods containing non-originating materials” is not available on this website. For the latest version of the schedule see www.customs.govt.nz.* |
+
 <a id="DLM221679"></a>
 
 ## Schedule 4 Goods considered to be remanufactured goods
@@ -4654,6 +4684,10 @@ rr [33(2)(c)](#DLM220579), [35](#DLM220702), [36](#DLM220705), [38(1)](#DLM22071
 
 </details>
 
+|  |
+| --- |
+| *“Schedule 7: Product-specific rules of origin for Australian goods” is not available on this website. For the latest version of the schedule see www.customs.govt.nz.* |
+
 MARIE SHROFF,
 
 Clerk of the Executive Council.
@@ -4703,3 +4737,17 @@ Other matters required to be prescribed under the Act are contained in rules mad
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 August 1996.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Customs and Excise Regulations 1996. It incorporates all the amendments to the Customs and Excise Regulations 1996 as at 13 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034928) (SR 2007/346)
