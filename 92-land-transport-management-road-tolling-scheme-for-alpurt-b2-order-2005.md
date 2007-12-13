@@ -2,6 +2,7 @@
 title: "Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005"
 work: "secondary-legislation/pco-drafted/2005/92"
 number: "SR 2005/92"
+made: "2005-04-11"
 gazetted: "2005-04-14"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2005-04-14"
 
 # Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/92/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/92/en/2007-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 December 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered in the Ministry of Transport.
 
@@ -38,7 +45,7 @@ In this order, unless the context otherwise requires,—
 **ALPURT B2** —
 
 - (a) means the road (approximately 7.5 km in length) between the Orewa interchange on State Highway 1A and the connection with State Highway 1 at Titford's Bridge that is to be constructed on the land described in Schedule [1](#DLM323664) and is shown on the plan in Schedule [2](#DLM323666); and
-- (b) includes all necessary approaches, erections, structures, and other works
+- (b) includes all necessary toll booths and toll-related infrastructure, approaches, erections, structures, and other works
 
 **heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) having a gross laden weight exceeding 3500 kg
 
@@ -50,6 +57,12 @@ In this order, unless the context otherwise requires,—
 - (b) a toll management system for billing, enforcement, and customer liaison
 
 **Transit** means Transit New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **ALPURT B2** paragraph (b): substituted, on 13 December 2007, by [clause 4](../2007/343-land-transport-management-road-tolling-scheme-for-alpurt-b2-amendment-order-2007.md#DLM1002269) of the Land Transport Management (Road Tolling Scheme for ALPURT B2) Amendment Order 2007 (SR 2007/343).
+
+</details>
 
 <a id="DLM323646"></a>
 
@@ -78,12 +91,19 @@ In this order, unless the context otherwise requires,—
 
 (2) The following conditions must be met no later than 8 weeks after the date on which Land Transport New Zealand approves 50% or more of the construction funding for the toll system project or by a later date allowed by the Minister:
 
-- (a) Transit must report to the Minister, in accordance with clause [6(1)](#DLM323650) and [(2)](#DLM323650), as to the long-term financial viability of the road tolling scheme, and the Minister must be satisfied as to the long-term financial viability of the road tolling scheme:
+- (a) Transit must report to the Minister, in accordance with clause [6(1)](#DLM323650) and [(2)](#DLM323650), as to the long-term financial viability of the road tolling scheme, and the Minister must consult the Minister of Finance about the long-term financial viability of the road tolling scheme:
 - (b) Transit must report to the Minister, in accordance with clause [6(1)](#DLM323650) and [(2)](#DLM323650), as to the suitability of the road tolling scheme for both casual and regular users of ALPURT B2, and the Minister must be satisfied that the road tolling scheme is suitable for both casual and regular users.
 
 (3) Transit must report the details of the proposed road tolling scheme to the Minister in accordance with clause [6(3)](#DLM323650) (which must be done at least 6 months before tolling is anticipated to start), and the Minister must be satisfied with the report.
 
-(4) Before deciding whether he or she is satisfied as to the long-term financial viability of the road tolling scheme, the Minister must consult the Minister of Finance about the matter.
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(2)(a): amended, on 13 December 2007, by [clause 5(1)](../2007/343-land-transport-management-road-tolling-scheme-for-alpurt-b2-amendment-order-2007.md#DLM1002270) of the Land Transport Management (Road Tolling Scheme for ALPURT B2) Amendment Order 2007 (SR 2007/343).
+- Clause 5(4): revoked, on 13 December 2007, by [clause 5(2)](../2007/343-land-transport-management-road-tolling-scheme-for-alpurt-b2-amendment-order-2007.md#DLM1002270) of the Land Transport Management (Road Tolling Scheme for ALPURT B2) Amendment Order 2007 (SR 2007/343).
+
+</details>
 
 <a id="DLM323649"></a>
 
@@ -334,3 +354,17 @@ The order—
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 14 April 2005.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005. It incorporates all the amendments to the Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005 as at 13 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transport Management (Road Tolling Scheme for ALPURT B2) Amendment Order 2007](../2007/343-land-transport-management-road-tolling-scheme-for-alpurt-b2-amendment-order-2007.md#DLM1002260) (SR 2007/343)
