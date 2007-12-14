@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Parole Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/179/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/179/en/2007-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 14 December 2007
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -70,11 +70,19 @@ These regulations come into force on 30 June 2002.
 - (l) [form 14](#DLM132948) (order that offender not be released):
 - (m) [form 15](#DLM132949) (application for extended supervision order):
 - (n) [form 16](#DLM132952) (extended supervision order):
-- (o) [form 17](#DLM132956) (application for extension of short extended supervision order).
+- (o) [form 17](#DLM132956) (application for extension of short extended supervision order):
+- (p) form 18 (application for confidentiality order):
+- (q) form 19 (confidentiality order):
+- (r) form 20 (Parole Board initiated interim recall order):
+- (s) form 21 (warrant to arrest and detain released offender following Parole Board initiated interim recall order).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4(2): substituted, on 1 October 2007, by [regulation 4](../2007/257-parole-amendment-regulations-2007.md#DLM972269) of the Parole Amendment Regulations 2007 (SR 2007/257).
+- Regulation 4(2)(p): added, on 14 December 2007, by [regulation 4](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094389) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
+- Regulation 4(2)(q): added, on 14 December 2007, by [regulation 4](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094389) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
+- Regulation 4(2)(r): added, on 14 December 2007, by [regulation 4](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094389) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
+- Regulation 4(2)(s): added, on 14 December 2007, by [regulation 4](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094389) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
 
 </details>
 
@@ -146,15 +154,17 @@ These regulations apply to every pre-cd sentence, and to every offender who is s
 
 <a id="DLM132925"></a>
 
-### 1 Release licence for offender subject to short-term sentence who is released from prison on court-imposed conditions
+### 1 Release licence for offender subject to short-term sentence released from prison on conditions
 
-![Form 1 Release licence for offender subject to short-term sentence who is released from prison on court-imposed conditions](179-parole-regulations-2002/paroleschform1a.jpg) Section 53(1), Parole Act 2002 To \[full name\]: Today, \[date\], you are released from \[name of prison\] where you have been serving a sentence(s) of imprisonment for a term of \[period\], which started on \[date\], for the offence(s) of \[specify offence(s)\]. Conditions of release You are released from \[name of prison\] on the conditions imposed by the court under section 93(1) of the Sentencing Act 2002. \*You are subject to the standard release conditions set out in section 14(1) of the Parole Act 2002 (which are also set out on this form). These standard release conditions apply from the date of your release and cease to apply on \[date\]. \*In addition to the standard release conditions, you are subject to special conditions. These conditions apply from the date of your release and cease to apply on \[date\]: \[state conditions\]. \*Delete if inapplicable. Recall to prison You are not liable to be recalled to prison to continue serving your sentence. Offence to breach conditions If you breach any of the conditions of your release without reasonable excuse, you may be charged with an offence under section 96(1) of the Sentencing Act 2002. If you are convicted, you may be sentenced to a term of imprisonment not exceeding 1 year or to a fine, not exceeding $2,000. Variation of conditions You may apply to the court that imposed your conditions of release to vary, suspend, or discharge any of your release conditions. For further information, speak to your probation officer. Dated at \[name of prison\] on \[date\]. (for) manager Standard release conditions You must comply with the following standard release conditions: (a) you must report in person to a probation officer in the probation area in which you are to reside as soon as practicable, and not later than 72 hours, after the release; and (b) you must report to a probation officer as and when required to do so by a probation officer, and must notify the probation officer of your residential address and the nature and place of your employment when asked to do so; and (c) you must not move to a new residential address in another probation area without the prior written consent of the probation officer; and (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and (f) you must not reside at any address at which a probation officer has directed you not to reside; and (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
+![Form 1 Release licence for offender subject to short-term sentence released from prison on conditions](179-parole-regulations-2002/paroleschform1a.jpg)
 
-![Form 1 Release licence for offender subject to short-term sentence who is released from prison on court-imposed conditions](179-parole-regulations-2002/paroleschform1b.jpg)
+![Form 1 Release licence for offender subject to short-term sentence released from prison on conditions](179-parole-regulations-2002/paroleschform1b.jpg) Section 53(1), Parole Act 2002 To \[full name\]: Today, \[date\], you are released from \[name of prison\] where you have been serving a sentence(s) of imprisonment for a term of \[period\], which started on \[date\], for the offence(s) of \[specify offence(s)\]. Conditions of release You are released from \[name of prison\] on the conditions imposed under section 93 of the Sentencing Act 2002. \*You are subject to the standard release conditions set out in section 14(1) of the Parole Act 2002 (which are also set out on this form). These standard release conditions apply from the date of your release and cease to apply on \[date\]. \*In addition to the standard release conditions, you are subject to special conditions. These conditions apply from the date of your release and cease to apply on \[date\]: \[state conditions\]. \*Delete if inapplicable. Recall to prison You are not liable to be recalled to prison to continue serving your sentence. Offence to breach conditions If you breach any of the conditions of your release without reasonable excuse, you may be charged with an offence under section 96(1) of the Sentencing Act 2002. If you are convicted, you may be sentenced to a term of imprisonment not exceeding 1 year or to a fine, not exceeding $2,000. Variation of conditions You may apply to the court that imposed your conditions of release to vary, suspend, or discharge any of your release conditions. For further information, speak to your probation officer. Dated at \[name of prison\] on \[date\]. (for) manager Standard release conditions You must comply with the following standard release conditions: (a) you must report in person to a probation officer in the probation area in which you are to reside as soon as practicable, and not later than 72 hours, after the release; and (b) you must report to a probation officer as and when required to do so by a probation officer, and must notify the probation officer of your residential address and the nature and place of your employment when asked to do so; and (c) you must not move to a new residential address in another probation area without the prior written consent of the probation officer; and (d) if consent is given under paragraph (c), you must report in person to a probation officer in the new probation area in which you are to reside as soon as practicable, and not later than 72 hours, after your arrival in the new area; and (e) if you intend to change your residential address within a probation area, you must give the probation officer reasonable notice before moving from your residential address (unless notification is impossible in the circumstances) and you must advise the probation officer of your new address; and (f) you must not reside at any address at which a probation officer has directed you not to reside; and (g) you must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed you not to engage or continue to engage; and (h) you must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed you not to associate; and (i) you must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
 
 <details><summary>Amendment history</summary>
 
 - Schedule form 1: substituted, on 1 October 2007, by [regulation 6](../2007/257-parole-amendment-regulations-2007.md#DLM972271) of the Parole Amendment Regulations 2007 (SR 2007/257).
+- Schedule form 1 heading: amended, on 14 December 2007, by [regulation 5(1)](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094390) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
+- Schedule form 1: amended, on 14 December 2007, by [regulation 5(2)](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094390) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
 - Forms 1, 2, 3, 4, 5, 6, 9, and 13 were amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “manager” for the word “superintendent” wherever it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
 </details>
@@ -446,6 +456,56 @@ Dated at \[*place*\] on \[*date*\].
 
 </details>
 
+<a id="DLM1141318"></a>
+
+### 18 Application for confidentiality order
+
+![Form 18 Application for confidentiality order](179-parole-regulations-2002/paroleschform18.jpg) Section 13AA, Parole Act 2002 To the Chairperson or Panel Convenor of the Parole Board: I \[full name\] of \[address\], \*chief executive/\*Commissioner of Police, apply for an order to be made under section 13AB of the Parole Act 2002 that the following information be kept confidential and not be disclosed or published: \[specify information\]. \*Delete if inapplicable. Grounds for application The grounds for the application are that— (a) the information specified above is relevant to a matter concerning \[full name of offender\] that is before the Parole Board or will be before the Parole Board (being a current matter); and (b) disclosure of the information may— (i) endanger the safety of the person who is the source of the information or of any other person; or (ii) prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial. Affidavit in support of application I attach to this application my affidavit sworn at \[place\] on \[date\]. In my affidavit I set out all the information that I believe is relevant to this application and specify the basis on which I am satisfied that the grounds set out above apply in this case. Dated at \[place\] on \[date\]. Applicant
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 18: added, on 14 December 2007, by [regulation 6](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094391) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
+
+</details>
+
+<a id="DLM1141321"></a>
+
+### 19 Confidentiality order
+
+![Form 19 Confidentiality order](179-parole-regulations-2002/paroleschform19a.jpg) Section 13AB, Parole Act 2002 On \[date\], I \[full name\], \*Chairperson/\*Panel Convenor of the Parole Board, considered an application for a confidentiality order to be made under section 13AB of the Parole Act 2002 in regard to a matter concerning \[full name of offender\] (the offender) that is before the Parole Board or will be before the Parole Board (the current matter). \*Delete if inapplicable. Under section 13AB of the Parole Act 2002, I make a confidentiality order in regard to the following information (the information) \[specify information\*\]: \*Information may be identified by reference to 1 or more documents. Under section 13AB of the Parole Act 2002, I— \*(a) forbid the disclosure or publication of the information other than to— (i) the members of the Parole Board involved in considering and determining the current matter; and (ii) the following officials who require access to the information to perform their functions in relation to the Parole Board’s determination of the current matter or the implementation of that determination: \[full name or position of each official\]: \*(b) forbid the disclosure or publication (other than to a person mentioned in paragraph (a)(i) or (ii)) of any particulars that identify, or may lead to the identification of, any person who is the source of the information: \*(c) require the members of the Parole Board involved in considering and determining the current matter to receive the information in the absence of any person other than— (i) any officials who are permitted access to the information under this order and whose presence the members consider necessary; and (ii) the person who is the source of the information, if that person gives oral evidence that is received by the Parole Board. \*Delete if inapplicable. Grounds for order The Parole Board makes this order because it is satisfied that— (a) the information is relevant to a current matter concerning the offender; and (b) disclosure of the information may— (i) endanger the safety of the person who is the source of the information or of any other person; or (ii) prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial. Dated at \[place\] on \[date\]. Chairperson or Panel Convenor of the Parole Board
+
+![Form 19 Confidentiality order](179-parole-regulations-2002/paroleschform19b.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 19: added, on 14 December 2007, by [regulation 6](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094391) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
+
+</details>
+
+<a id="DLM1141325"></a>
+
+### 20 Parole Board initiated interim recall order
+
+![Form 20 Parole Board initiated interim recall order](179-parole-regulations-2002/paroleschform20.jpg) Section 29B(5)(c), Parole Act 2002 The Parole Board required \[full name\] of \[address\], \[occupation\], (the offender) to attend a hearing on \[date\] under section 29B(2)(b) of the Parole Act 2002. The hearing related to the monitoring of conditions of the offender’s \*parole/\*compassionate release. \*Delete if inapplicable. The Parole Board orders, under section 29B(5)(c) of the Parole Act 2002, that the offender be detained in custody pending determination of an application for recall. Grounds for order The Parole Board is satisfied that— \*(a) the offender poses an undue risk to the safety of the community or to any person or class of persons: \*(b) the offender is likely to abscond before the determination of the application for recall: \*(c) the offender is subject to the special condition of residential restrictions, and— \*(i) a suitable residence in an area in which a residential restriction scheme is operated by the chief executive of the Department of Corrections is no longer available: \*(ii) the offender no longer wishes to be subject to residential restrictions. \*Delete if inapplicable. Dated at \[place\] on \[date\]. Chairperson or Panel Convenor of the Parole Board
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 20: added, on 14 December 2007, by [regulation 6](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094391) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
+
+</details>
+
+<a id="DLM1141328"></a>
+
+### 21 Warrant to arrest and detain released offender following Parole Board initiated interim recall order
+
+![Form 21 Warrant to arrest and detain released offender following Parole Board initiated interim recall order](179-parole-regulations-2002/paroleschform21.jpg) Section 29B(5)(c), Parole Act 2002 To every member of the police and to the manager of \[name of prison\]: \[Full name\] of \[address\], \[occupation\], (the offender), was released from \[name of prison\] on \[date\] in respect of a sentence(s) of imprisonment for a term of \[period\] for the offence(s) of \[specify offence(s)\]. Today I have made a Parole Board initiated interim recall order under section 29B(5)(c) of the Parole Act 2002 for the recall of the offender. You, the members of the police, are directed to arrest the offender and to deliver (or return) the offender to the manager of \[name of prison\]. And you, the manager, are directed to receive the offender into your custody and to detain the offender pending determination of an application for recall. Dated at \[place\] on \[date\]. Chairperson or Panel Convenor of the Parole Board
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 21: added, on 14 December 2007, by [regulation 6](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094391) of the Parole Amendment Regulations (No 2) 2007 (SR 2007/381).
+
+</details>
+
 Marie Shroff,
 
 Clerk of the Executive Council.
@@ -500,12 +560,14 @@ Date of notification in *Gazette*: 30 August 2007.
 
 ### 1 General
 
-This is an eprint of the Parole Regulations 2002. It incorporates all the amendments to the Parole Regulations 2002 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Parole Regulations 2002. It incorporates all the amendments to the Parole Regulations 2002 as at 14 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Parole Amendment Regulations (No 2) 2007](../2007/381-parole-amendment-regulations-no-2-2007.md#DLM1094380) (SR 2007/381)
 
 [Parole Amendment Regulations 2007](../2007/257-parole-amendment-regulations-2007.md#DLM972260) (SR 2007/257)
