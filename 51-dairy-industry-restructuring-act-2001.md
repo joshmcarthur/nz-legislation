@@ -9,9 +9,15 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2007-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 December 2007
 
 **Assent:** 26 September 2001
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Agriculture and Forestry.
 
@@ -76,6 +82,8 @@ The purpose of this Act is to—
 
 (1) In this Act, unless the context otherwise requires,—
 
+**allocation period** means the quota year or years for which export licences are allocated in accordance with [section 26](#DLM108991)
+
 **amalgamation date** means the date on which the new co-op amalgamation becomes effective
 
 **application period** means a period set by new co-op as an application period under section [75](#DLM109152)
@@ -90,9 +98,11 @@ The purpose of this Act is to—
 
 **capital notes** means the notes issued or to be issued by new co-op (or a wholly-owned subsidiary of new co-op) and defined as capital notes in the constitution of new co-op
 
-**chief executive** means the chief executive of the Ministry of Agriculture and Forestry or any other Ministry that has, with the authority of the Prime Minister, for the time being assumed responsibility for the administration of this Act
+**chief executive** means the chief executive of the Ministry
 
 **Commission** means the Commerce Commission established by section [8](../1986/5-commerce-act-1986.md#DLM87970) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)
+
+**competent authority** means the department of State that is for the time being responsible for the administration of the Animal Products Act 1999
 
 **control** has the meaning given by sections [5 to 7](../1993/105-companies-act-1993.md#DLM319999) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
@@ -123,14 +133,22 @@ The purpose of this Act is to—
 - (b) the published price on the date that an application is made or a notice of withdrawal is given plus 7.5% if the June price referred to in paragraph (a) exceeds the highest price in the price range; or
 - (c) the published price on the date that an application is made or a notice of withdrawal is given less 7.5% if the June price referred to in paragraph (a) is less than the lowest price in the price range
 
-**designated market** means a market for the time being listed in Schedule [5](#DLM110574) for a particular class or classes of dairy product in a particular jurisdiction or geographical area
+**designated market** means,—
+
+- (a) for the initial and interim licences, a market listed in [Schedule 5](#DLM110574); and
+- (b) for the licences that apply following the initial and interim licences, a market listed in [Schedule 5A](#DLM1125418)
+
+**eligible participant** means a person who—
+
+- (a) is eligible to hold an export licence; and
+- (b) collects at least 0.1% of total milk solids collected from farmers in New Zealand based on the most representative data of total milk solids collected in New Zealand in the latest year that data is available prior to an allocation period
 
 **export** means any shipment in any craft for transportation to a point outside New Zealand
 
 **export licence**, in respect of a designated market, means any of the following
 
 - (a) the initial licences of the Board:
-- (b) a licence allocated by an Order in Council made under section [26](#DLM108991) or section [29](#DLM108994)
+- (b) a licence allocated under [section 25](#DLM108990), [26](#DLM108991), or [29](#DLM108994)
 
 **exiting company** means any of—
 
@@ -138,14 +156,18 @@ The purpose of this Act is to—
 - (b) Westland Co-operative Dairy Co Limited, if that company has not amalgamated with new co-op (or a wholly-owned subsidiary of new co-op):
 - (c) New Zealands Premier Dairy Cooperative Limited
 
+**general export licence** means an export licence allocated under [section 26(5)](#DLM108991)
+
 **herd testing** means the testing of milk cows for the purpose of recording the production of individual cows in respect of milk or components of milk
+
+**holder**, in respect of an export licence, means the person recorded in the register of export licence holders kept under [section 29B](#DLM1124185)
 
 **independent processor**—
 
 - (a) means a processor of milk or milksolids or dairy products who is not an associated person of new co-op; and
 - (b) includes New Zealand Dairy Foods Limited and any associated person of that company other than new co-op
 
-**initial licence** means each licence conferred on the Board by section [24](#DLM108988) and continued under section [25](#DLM108990)
+**initial licence** means each licence conferred on the Board by section [24](#DLM108988)
 
 **initial period** has the meaning given by section [24](#DLM108988)
 
@@ -158,13 +180,30 @@ The purpose of this Act is to—
 
 **interconnected body corporate** has the meaning given by section [2(7)](../1986/5-commerce-act-1986.md#DLM87631) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)
 
+**interim licence** means, in respect of exports to designated markets in—
+
+- (a) Canada, the licence for the period beginning on the commencement of the Dairy Industry Restructuring Amendment Act 2007 and ending on 31 December 2007 for a quantity of butter not exceeding 2 000 tonnes; and
+- (b) the Dominican Republic, a licence for the period beginning on the commencement of the Dairy Industry Restructuring Amendment Act 2007 and ending on 31 December 2007 for a quantity of milk powder not exceeding 4 800 tonnes; and
+- (c) the European Communities—
+  - (i) as described in [section 25(2)(a)](#DLM108990), a licence for the period beginning on 1 January 2008 and ending on 31 December 2008 for the quantities described in that section; and
+  - (ii) as described in [section 25(2)(b)](#DLM108990), a licence for the period beginning on 1 January 2009 and ending on 31 December 2009 for the quantities described in that section; and
+  - (iii) as described in [section 25(2)(c)](#DLM108990), a licence for the period beginning on 1 January 2010 and ending on 31 December 2010 for the quantities described in that section
+
+**interim period** means the period for which an interim licence is valid
+
 **June price** means the price of a co-operative share determined as at 1 June by new co-op's board under its constitution
 
 **LIC** means Livestock Improvement Corporation Limited
 
 **LIC board** means the board of directors of LIC
 
+**marae** includes the area of land on which all buildings such as wharenui (meeting houses), wharekai (dining rooms), ablution blocks, and any other associated buildings are situated
+
+**milksolids** means the milk-fat and protein components of raw milk
+
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+**Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **new co-op** means the amalgamated company under the new co-op amalgamation; and includes any company resulting from a further amalgamation involving new co-op
 
@@ -180,6 +219,8 @@ The purpose of this Act is to—
 
 **peak notes** means the notes issued or to be issued by new co-op and defined as peak notes in the first constitution of new co-op
 
+**person eligible to hold an export licence** means a natural person, unincorporated body, or body corporate who is registered to export under [Part 5](../1999/93-animal-products-act-1999.md#DLM34802) of the Animal Products Act 1999
+
 **price range**, in relation to an application under section [73](#DLM109150) or a notice of withdrawal under section [97](#DLM109182), means the range of prices from 7.5% more than the published price at the time that the application is made or the notice is given to 7.5% less than the published price at that time
 
 **published price** means the price of a co-operative share set under section [77(1)](#DLM109154) or amended under section [77(2)](#DLM109154) as published by new co-op
@@ -187,6 +228,11 @@ The purpose of this Act is to—
 **qualifying company** has the meaning given by section 2A of the Dairy Board Act 1961
 
 **qualifying products or services** means Premier Sires, all nominated semen options, Sire Proving Scheme, contract mating scheme, AB Technician Services, MINDA, MINDA Herd Testing, GeneMark, identification tags, and FarmWise products and services, provided by LIC
+
+**quota year** means, for designated markets in—
+
+- (a) the European Communities, the United States of America, and the Dominican Republic, a period of 12 months beginning on 1 January and ending on 31 December; and
+- (b) Japan, a period of 12 months beginning on 1 April and ending on 31 March in the following year
 
 **season** means a period of 12 months beginning on 1 June in a year and ending on 31 May in the following year
 
@@ -210,6 +256,27 @@ The purpose of this Act is to—
 - (b) either of them has the power, directly or indirectly, to exercise, or control the exercise of, the rights to vote attached to 25% or more of the voting securities of the other; or
 - (c) one is a director of the other; or
 - (d) either of them is able, directly or indirectly, to exert a substantial degree of influence over the activities of the other.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **allocation period**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **chief executive**: substituted, on 15 December 2007, by [section 4(2)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **competent authority**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **designated market**: substituted, on 15 December 2007, by [section 4(3)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **eligible participant**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **export licence** paragraph (b): substituted, on 15 December 2007, by [section 4(4)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **general export licence**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **holder**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **initial licence**: amended, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **interim licence**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **interim period**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **marae**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **milksolids**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **Ministry**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **person eligible to hold an export licence**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) **quota year**: inserted, on 15 December 2007, by [section 4(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062948) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
 
 <a id="DLM108959"></a>
 
@@ -419,11 +486,17 @@ Sections 15M and 15N of the Dairy Board Act 1961 apply to shares that are surren
 
 (2) The Crown owns the rights to secure the economic benefits deriving from the tariff quotas referred to in subsection [(1)](#DLM108984).
 
-(3) Those rights in respect of designated markets described in Schedule [5](#DLM110574) are or will be allocated as provided by this subpart.
+(3) Those rights in respect of designated markets described in Schedules [5](#DLM110574) and [5A](#DLM1125418) are or will be allocated as provided by this subpart.
 
 (4) This subpart does not prevent the Crown from engaging in international trade negotiations for the purpose of establishing, amending, or terminating tariff quotas.
 
 1999 No 97 s 12
+
+<details><summary>Amendment history</summary>
+
+- Section 21(3): amended, on 15 December 2007, by [section 5](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062977) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
 
 <a id="DLM108985"></a>
 
@@ -433,15 +506,30 @@ Sections 15M and 15N of the Dairy Board Act 1961 apply to shares that are surren
 
 (2) Sections [24](#DLM108988) and [25](#DLM108990) confer initial export licences on the Board.
 
-(3) Sections [26 to 42](#DLM108991) contain provisions relating to further export licences, restrictions on dealing with export licences, enforcement, Ministerial directions on international obligations, and other miscellaneous provisions.
+(3) [Sections 26 to 42](#DLM108991) contain provisions relating to further export licences, restrictions on dealing with export licences, transferring export licences, enforcement, cost recovery, Ministerial directions on international obligations, and other miscellaneous provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(3): substituted, on 15 December 2007, by [section 6](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062978) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
 
 <a id="DLM108986"></a>
 
 #### 23 Restrictions on exports to designated markets
 
-A person must not export directly or indirectly to a designated market the dairy product described in Schedule [5](#DLM110574) in respect of that market except in accordance with a current export licence in respect of that product and market.
+(1) A person must not export directly or indirectly to a designated market any dairy product that is described in [Schedules 5](#DLM110574) and [5A](#DLM1125418) for that market unless he or she—
 
-1999 No 97 s 13
+- (a) is the holder of a current export licence; and
+- (b) exports product in accordance with that licence in respect to the product and market.
+
+(2) No export restrictions apply to a designated market listed in [Schedule 5](#DLM110574) after the expiry of the applicable initial and interim periods unless that designated market is listed in [Schedule 5A](#DLM1125418).
+
+<details><summary>Amendment history</summary>
+
+- Section 23: substituted, on 15 December 2007, by [section 7](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062979) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
 
 ### Export licences conferred on Board
 
@@ -464,11 +552,11 @@ A person must not export directly or indirectly to a designated market the dairy
 
 <a id="DLM108990"></a>
 
-#### 25 Continuation and reduction of licences in respect of designated markets in European Communities after initial period
+#### 25 Reduction of licences in respect of designated markets in European Communities during the interim period
 
-(1) The initial licences to export to designated markets in the European Communities continue after the expiry of the initial period for the reduced amounts of dairy product specified in subsection [(2)](#DLM108990).
+(1) The Board holds the interim licences to export to designated markets in the European Communities for the periods and the reduced amounts specified in [subsection (2)](#DLM108990).
 
-(2) The reductions applying to the initial licences for designated markets in the European Communities must result in each licence being,—
+(2) The reductions applying to the interim licences for designated markets in the European Communities must result in each licence being,—
 
 - (a) in the 12 months to 31 December 2008,—
   - (i) in the case of butter, for the lesser of 75% of the total available quantity and 57 500 tonnes of that butter:
@@ -483,23 +571,63 @@ A person must not export directly or indirectly to a designated market the dairy
   - (ii) in the case of cheese for processing, for the lesser of 25% of the total available quantity and 1 000 tonnes of that cheese:
   - (iii) in the case of cheddar cheese, for the lesser of 25% of the total available quantity and 1 750 tonnes of that cheese.
 
+<details><summary>Amendment history</summary>
+
+- Section 25 heading: substituted, on 15 December 2007, by [section 8(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062981) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 25(1): substituted, on 15 December 2007, by [section 8(2)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062981) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 25(2): amended, on 15 December 2007, by [section 8(3)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062981) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1124167"></a>
+
+#### 25A Export licence conferred on Board by section 24 or 25 must be recorded in register of export licence holders
+
+(1) The chief executive must record an export licence conferred on the Board by [section 24](#DLM108988) or [25](#DLM108990) in the register of export licence holders in accordance with [section 29B](#DLM1124185) as soon as reasonably practicable after the commencement of the Dairy Industry Restructuring Amendment Act 2007.
+
+(2) The Board must supply all necessary information to the chief executive for the purpose of subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 25A: inserted, on 15 December 2007, by [section 9](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062982) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
 <a id="DLM108991"></a>
 
 #### 26 Later allocation of export licences
 
-(1) The following are vested in, or revert to, the Crown, and must be reallocated or allocated by the Crown:
+(1) The following are vested in or revert to the Crown:
 
-- (a) any rights in respect of designated markets that become available as a result of the expiry of the initial period under section [24](#DLM108988):
-- (b) any rights in respect of designated markets in the European Communities that become available as a result of reductions under section [25](#DLM108990):
-- (c) any quantities that become available as a result of increases in rights in respect of designated markets after the initial period.
+- (a) any rights in respect of designated markets that become available as a result of the expiry of the initial period under [section 24](#DLM108988):
+- (b) any rights in respect of designated markets in the European Communities listed in [Schedule 5A](#DLM1125418) that become available as a result of reductions under [section 25](#DLM108990):
+- (c) any quantities that become available as a result of increases in rights in respect of designated markets listed in [Schedule 5A](#DLM1125418) after the initial periods, except where the quantities are reallocated in accordance with [section 27A(2)](#DLM1124170):
+- (d) any rights in respect of designated markets listed in [Schedule 5A](#DLM1125418) that become available at the expiry of any other allocations.
 
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, allocate new licences in respect of the rights or quantities that vest in, or revert to, the Crown.
+(2) Following the expiry of the initial and interim licences, export licences for the designated markets listed in [Schedule 5A](#DLM1125418) must be allocated or reallocated by, or on behalf of, the Crown.
 
-(3) Before making a recommendation under subsection [(2)](#DLM108991), the Minister must have regard to the purpose in section [21(1)](#DLM108984).
+(3) The Minister must, in accordance with the rules set out in [Schedule 5B](#DLM1125420), allocate export licences to multiple participants for the designated markets listed in [Schedule 5A](#DLM1125418) unless subsection (4) applies.
 
-(4) Subsection [(1)](#DLM108991) does not limit the Governor-General's power under subsection [(2)](#DLM108991) to allocate new licences in respect of those rights or quantities to the Board or new co-op.
+(4) If the Minister is satisfied that an allocation under subsection (3) is not appropriate, having regard to the purpose in [section 21(1)](#DLM108984), the Minister may recommend to the Governor-General that an Order in Council is made to allocate or reallocate export licences under subsection (7).
 
-1999 No 97 s 15
+(5) The Minister may allocate a general export licence for trade at the normal tariff (outside the terms of the quota), in respect of a designated market listed in [Schedule 5A](#DLM1125418), that may be used by any person eligible to hold an export licence for any quantity of the product for which the licence applies.
+
+(6) Subsection (5) applies subject to [section 29A](#DLM1124181).
+
+(7) The Governor-General may, by Order in Council made on the recommendation of the Minister, allocate or reallocate export licences in respect of designated markets listed in [Schedule 5A](#DLM1125418).
+
+(8) Before making an allocation under subsection (5), the Minister must—
+
+- (a) be satisfied that an allocation is appropriate in the circumstances; and
+- (b) have regard to the purpose in [section 21(1)](#DLM108984).
+
+(9) Subsection (1) does not limit the Minister's power under subsection (3) or (5), or the Governor-General's power under subsection (7), to allocate new licences in respect of those rights or quantities to the Board or new co-op.
+
+<details><summary>Amendment history</summary>
+
+- Section 26: substituted, on 15 December 2007, by [section 10](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062984) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
 
 <a id="DLM108992"></a>
 
@@ -511,6 +639,28 @@ A person must not export directly or indirectly to a designated market the dairy
 
 1999 No 97 s 16
 
+<a id="DLM1124170"></a>
+
+#### 27A Increases or reductions in rights to export to designated markets after initial period
+
+(1) This section applies if, after the initial period, there is an increase or reduction in rights to secure economic benefits from designated markets that are not allocated in an existing export licence.
+
+(2) An increase in a right to export to a designated market during the course of an allocation period accrues on a pro rata basis to the registered holders of export licences at the time the increase first becomes available for use.
+
+(3) A reduction in a right to export to a designated market during the course of an allocation period applies on a pro rata basis to the registered holders of export licences for that designated market at the time the volumes reduce.
+
+(4) In the case of interim licences held by the Board, the allocation period for any licence for a specified quantity is the period for which the licence is valid for that quantity.
+
+(5) An accrual under subsection (2) and a reduction under subsection (3) applies only for the remainder of the allocation period.
+
+(6) An accrual or reduction referred to in subsection (5) must be recorded in the register of export licence holders that is kept in accordance with [section 29B](#DLM1124185).
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 15 December 2007, by [section 11](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062986) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
 <a id="DLM108993"></a>
 
 #### 28 Restriction on transfer of initial licences
@@ -518,6 +668,40 @@ A person must not export directly or indirectly to a designated market the dairy
 (1) The Board may not transfer, sub-license, or otherwise dispose of an initial licence in respect of a designated market to any other person.
 
 (2) In order to comply with the restriction on transfer in subsection [(1)](#DLM108993) and for the purposes of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the Board must own any dairy products which it exports to designated markets.
+
+### Transferring export licences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2007, by [section 12](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062988) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1124174"></a>
+
+#### 28A Transferring export licences
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the purpose of governing the transfer of export licences or parts of export licences.
+
+(2) Export licences may be transferred only in accordance with regulations made in accordance with subsection (1).
+
+(3) The chief executive is responsible for administering the transfer of export licences.
+
+(4) Subsection (1) applies subject to [section 28](#DLM108993).
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 15 December 2007, by [section 12](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062988) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+### Revocation of initial licences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2007, by [section 13](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062991) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
 
 <a id="DLM108994"></a>
 
@@ -540,6 +724,293 @@ A person must not export directly or indirectly to a designated market the dairy
 
 1999 No 97 s 17
 
+### Quota trade completed before trade at normal tariff
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1124181"></a>
+
+#### 29A Quota trade completed before trade at normal tariff
+
+(1) This section applies to trade at the normal tariff (outside the terms of the quota) for the following markets:
+
+- (a) prepared edible fat to Japan:
+- (b) milk powder to the Dominican Republic.
+
+(2) For the markets listed in subsection (1), in any quota year, holders of export licences for trade at the normal tariff may not use those export licences until the quota for the market is filled in that quota year.
+
+(3) A quota is to be treated as filled when the competent authority has issued export certificates to all licence holders for at least 95% of each export licence holder's quantity of export licences.
+
+(4) The competent authority must publicly notify the industry when a quota is filled in accordance with subsection (3).
+
+(5) When a quota is filled, the competent authority must, as soon as is reasonably practicable,—
+
+- (a) publish a notice in the *Gazette* ; and
+- (b) notify the eligible participants in any manner that the competent authority considers effective and appropriate, including electronically.
+
+(6) An export licence holder may use the export licence for trade at the normal tariff only for the remainder of the quota year in which publication and notification are made in accordance with subsection (5).
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+### Maintaining register of licence holders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1124185"></a>
+
+#### 29B Register of export licence holders
+
+(1) The chief executive must—
+
+- (a) keep and maintain a register of export licence holders; and
+- (b) make the register available to the competent authority; and
+- (c) on receipt of a written request, allow a holder of an export licence to inspect information on the register that relates to his or her licence.
+
+(2) The register must contain the following information:
+
+- (a) the full name and address of the export licence holder:
+- (b) each designated market for which the holder holds an export licence:
+- (c) the volume of quota rights held in respect of each export licence for each quota year:
+- (d) the following dates for each export licence:
+  - (i) date of registration:
+  - (ii) date of commencement:
+  - (iii) date of expiry:
+- (e) the date of transfer, if any, of the export licence or part of the export licence:
+- (f) the full name and address of the previous holder of the export licence.
+
+(3) If a person holds more than 1 export licence for a designated market for the same quota year, each export licence must be registered separately.
+
+(4) This section does not apply to general export licences allocated under [section 26(5)](#DLM108991).
+
+<details><summary>Amendment history</summary>
+
+- Section 29B: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+### Powers of chief executive
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1124189"></a>
+
+#### 29C Power to authorise persons
+
+The chief executive may only authorise a person to exercise a power under [sections 29E to 29L](#DLM1124112) if that person has appropriate training, experience, or qualifications in the exercise of that power.
+
+<details><summary>Amendment history</summary>
+
+- Section 29C: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1124191"></a>
+
+#### 29D Power to require assistance
+
+The chief executive, or a person authorised by the chief executive, may call on any person for assistance in the exercise of any or all of the powers under [sections 29E to 29L](#DLM1124112).
+
+<details><summary>Amendment history</summary>
+
+- Section 29D: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1124112"></a>
+
+#### 29E Power of entry without search warrant
+
+(1) For the purpose of determining and monitoring compliance with the rules set out in [Schedule 5B](#DLM1125420), the chief executive, or a person authorised by the chief executive, may during business hours enter any place (other than a dwellinghouse or marae) without a search warrant.
+
+(2) Before entering any place under subsection (1), the chief executive or person authorised by the chief executive must—
+
+- (a) give the owner or occupier reasonable notice of his or her intention to enter the place, unless to do so would defeat the purpose of the entry; and
+- (b) if notice under paragraph (a) is not or cannot be given, leave in a prominent location at the place a written statement of—
+  - (i) the time and date of the entry; and
+  - (ii) the purpose of the entry; and
+  - (iii) the name of the person; and
+  - (iv) the address of the office to which inquiries should be made.
+
+(3) A person who exercises any power under this section must produce his or her evidence of authorisation—
+
+- (a) on first entering the place; and
+- (b) subsequently whenever reasonably required to do so by a person appearing to have charge of the place or any part of the place.
+
+<details><summary>Amendment history</summary>
+
+- Section 29E: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1124194"></a>
+
+#### 29F Power to examine, etc
+
+For the purpose of determining and monitoring compliance with the rules set out in [Schedule 5B](#DLM1125420), the chief executive, or a person authorised by the chief executive, may, at any place entered in accordance with [section 29E](#DLM1124112),—
+
+- (a) examine all things, and open containers, packages, and other things to inspect their contents:
+- (b) examine, inquire about, and copy any documents or other records (including records held in electronic or other form) and may—
+  - (i) remove documents or records to another place for a reasonable time for the purpose of copying them, or require the person having control of the documents or other records to forward them or a copy of them to the officer by way of post, courier post, fax, or other means acceptable to the chief executive or authorised person; and
+  - (ii) require a person who has control of or knowledge of the documents or records to reproduce or assist in reproducing in usable form information recorded or stored in a computer or other device or system; and
+  - (iii) direct the occupier to identify and hold any equipment, package, container, or document until any lawful direction of the chief executive, or a person authorised by the chief executive, has been complied with; and
+  - (iv) take photographs of any container, package, equipment, or thing.
+
+<details><summary>Amendment history</summary>
+
+- Section 29F: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1124196"></a>
+
+#### 29G Power to require information
+
+(1) For the purpose of determining and monitoring compliance with the rules set out in [Schedule 5B](#DLM1125420), the chief executive, or a person authorised by the chief executive, may require an eligible participant or an employee or agent of an eligible participant to provide any relevant information or documents or answer any relevant questions.
+
+(2) Any information, documents, or answers required under subsection (1) must be provided within a reasonable time to a person or place as directed by the chief executive, or a person authorised by the chief executive.
+
+(3) An eligible participant or an employee or agent of an eligible participant may not refuse to answer a question under subsection (1) on the ground that the answer would be likely to incriminate the eligible participant.
+
+(4) An incriminating answer under this section—
+
+- (a) may be used in civil or criminal proceedings against the eligible participant if it is a body corporate; but
+- (b) may not be used in civil or criminal proceedings against the employee or agent of the eligible participant who gave the incriminating answer.
+
+<details><summary>Amendment history</summary>
+
+- Section 29G: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1124198"></a>
+
+#### 29H Power to audit milk collection data
+
+(1) For the purpose of determining and monitoring compliance with the rules set out in [Schedule 5B](#DLM1125420), the chief executive, or a person authorised by the chief executive, may audit the milk collection data received from an eligible participant.
+
+(2) Participants must be notified of the possibility of an audit on a cost-recovery basis at the time of an application for an export licence.
+
+(3) Participants may be charged a fee for an audit carried out under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 29H: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+### Search warrants
+
+<a id="DLM1125401"></a>
+
+#### 29I Issue of search warrant
+
+(1) A District Court Judge, Community Magistrate, Justice of the Peace, or Registrar may issue a search warrant in the form set out in [Schedule 5D](#DLM1125426) in respect of any place if satisfied, on application in writing made on oath, that there are reasonable grounds for believing that there is at that place any thing—
+
+- (a) in respect of which an offence under [section 31(3)](#DLM108997) has been or is being committed; or
+- (b) that has been, is being, or is intended to be used by any person for the commission of an offence under [section 31(3)](#DLM108997); or
+- (c) that is evidence of the commission of an offence under [section 31(3)](#DLM108997) by any person.
+
+(2) The District Court Judge, Community Magistrate, Justice of the Peace, or Registrar may impose any reasonable conditions on the warrant that he or she thinks fit.
+
+(3) A search warrant must be directed to a member of the police by name or to every member of the police or to the chief executive or to a person authorised by the chief executive by name, but, in any of these cases, the warrant may be executed by any member of the police.
+
+<details><summary>Amendment history</summary>
+
+- Section 29I: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1125403"></a>
+
+#### 29J Entry and search powers when executing warrant
+
+(1) The chief executive or authorised person who executes the warrant may use any force that is reasonable to—
+
+- (a) enter an area that is to be searched; or
+- (b) break open or access an item that is to be seized.
+
+(2) The chief executive, or person authorised by the chief executive, who executes a search warrant may seize any item that—
+
+- (a) he or she has reasonable grounds to believe is evidence of an offence under this Act; or
+- (b) is found while he or she is lawfully—
+  - (i) exercising a search power; or
+  - (ii) in the place in which the item is found.
+
+(3) Subsection (2)(b) applies even if the seizure of the item is not authorised by the search warrant.
+
+(4) If it is not reasonably practicable to determine whether an item may be seized in accordance with a search warrant, the chief executive or authorised person may remove the item for the purpose of examination or processing to determine whether it may be seized.
+
+<details><summary>Amendment history</summary>
+
+- Section 29J: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1125405"></a>
+
+#### 29K Requirements when executing warrant
+
+(1) The chief executive, or a person authorised by the chief executive, who executes a search warrant must carry the warrant with him or her, and produce it for inspection, along with evidence of his or her identity,—
+
+- (a) on first entering the place specified in the warrant, to the person appearing to be in charge of the place; and
+- (b) whenever subsequently required to do so, at the place specified in the warrant, by any other person appearing to be in charge of the place or any part of the place.
+
+(2) If the occupier of the place is not present at the time the search warrant is executed, the chief executive or authorised person must leave in a prominent location at the place a written statement of the time and date of the search, a copy of the search warrant, the name of the chief executive or authorised person, and the address to which inquiries may be made.
+
+(3) If anything is seized in the execution of a search warrant, the chief executive or authorised person executing the search warrant must leave in a prominent location at the place, or deliver or send by registered mail to the occupier within 10 working days after the search, or a later date if an extension is approved by a District Court Judge, a written inventory of all things seized.
+
+(4) The chief executive or authorised person may make an application, at the time of making an application for a search warrant, for a waiver from subsections (2) and (3) if he or she believes that there are reasonable grounds for believing that compliance with those subsections would unduly prejudice any ongoing or subsequent investigations or endanger the safety of any person.
+
+(5) A waiver under subsection (4) may only be issued for a specified period up to 12 months.
+
+(6) The chief executive or authorised person who executed the search warrant must provide information to persons from whom items have been seized regarding—
+
+- (a) access to and the disposition of the seized items; and
+- (b) the right, under the Official Information Act 1982, to access documentation relating to the application for a search warrant and the exercise of a search power.
+
+(7) The chief executive or authorised person who is exercising a power of entry in relation to a marae, or a building associated with a marae, must have regard to the kawa of the marae so far as is practicable in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 29K: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1125407"></a>
+
+#### 29L Disposal of property seized under search warrant
+
+[Section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 applies to any property seized by a member of the police under a search warrant and, with any necessary modifications, to property seized under a search warrant by the chief executive, or a person authorised by the chief executive, subject to the following provisions:
+
+- (a) where a member of the police seized the item in question, it may be retained by the Commissioner of Police pending the trial of the person for the offence in respect of which the item was seized:
+- (b) where the chief executive, or a person authorised by the chief executive, seized the item in question, it may be retained by the chief executive pending the trial of the person for the offence in respect of which the item was seized:
+- (c) the item in question must be returned to the person from whom it was seized—
+  - (i) if no proceedings are taken in respect of an offence to which the item relates within 6 months after its seizure; or
+  - (ii) if proceedings are completed in respect of such an offence and no order of forfeiture is made in respect of the item:
+- (d) if any person is convicted of an offence to which the item relates, the Court may, if it thinks fit, order that the item be forfeited to the Crown or disposed of as the Court directs at the expense of the convicted person, and may order that the person pay any reasonable costs incurred by the Commissioner of Police or the chief executive in retaining the item.
+
+<details><summary>Amendment history</summary>
+
+- Section 29L: inserted, on 15 December 2007, by [section 14](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062992) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
 ### Enforcement
 
 <a id="DLM108996"></a>
@@ -556,9 +1027,26 @@ A person must not export directly or indirectly to a designated market the dairy
 
 #### 31 Offences
 
-Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $200,000 who exports a dairy product contrary to section [23](#DLM108986).
+(1) Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $200,000 who exports a dairy product contrary to section [23](#DLM108986).
+
+(2) Every person commits an offence against this Act, and is liable on summary conviction to the following fines, who does not provide the information or document required under [section 29G](#DLM1124196):
+
+- (a) a fine not exceeding $200,000; and
+- (b) a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
+
+(3) Every person commits an offence against this Act, and is liable for the following, who provides a false declaration in relation to milk collection data contrary to [Schedule 5B](#DLM1125420):
+
+- (a) a declaration by a court of competent jurisdiction that the person is not eligible for further allocations of export licences for a period determined by the court; and
+- (b) a fine not exceeding $200,000 or a term of imprisonment not exceeding 3 months, or both.
 
 1999 No 97 s 28; [1996 No 40](../1996/40-ozone-layer-protection-act-1996.md#DLM391468) ss [13](../1996/40-ozone-layer-protection-act-1996.md#DLM391910), [15](../1996/40-ozone-layer-protection-act-1996.md#DLM391912)
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): added, on 15 December 2007, by [section 15](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063009) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 31(3): added, on 15 December 2007, by [section 15](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063009) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
 
 <a id="DLM108998"></a>
 
@@ -728,9 +1216,15 @@ The Crown is not liable to any person for—
 
 (1) Sections [44 to 61](#DLM109114) describe the procedure by which LIC will be restructured into a co-operative company owned by purchasers of LIC products and services.
 
-(2) Sections [62 to 65](#DLM109136) contain regulation-making powers relating to herd testing, the provision of information to the core database, access to the core database, and disclosure of information by LIC.
+(2) [Sections 62 to 65A](#DLM109136) contain regulation-making powers relating to herd testing, the provision of information to the core database, access to the core database, disclosure of information by LIC, and regulations relating to a dairy industry entity other than LIC.
 
 (3) Sections [66 to 69](#DLM109140) provide for information to be supplied to the chief executive, offences, and deeming herd testing regulations to be made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(2): substituted, on 15 December 2007, by [section 16](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063010) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
 
 ### Restructuring plan for LIC
 
@@ -1007,17 +1501,43 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (b) prescribing the form of statutory declaration and who must provide it under section [66(4)](#DLM109140):
 - (c) setting rules about when and for how long information must be disclosed.
 
+<a id="DLM1125412"></a>
+
+#### 65A Regulations relating to dairy industry entity other than LIC
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the purposes set out in [sections 62 to 65](#DLM109136) in respect of any dairy industry entity, other than LIC, nominated by the Crown to manage the core database.
+
+(2) Regulations may be made under subsection (1) only—
+
+- (a) if the core database reverts to the Crown under [section 68(2)](#DLM109142); or
+- (b) if provisions of the constitution of LIC are amended or revoked in accordance with [section 51](#DLM109121); or
+- (c) if LIC makes an application under [section 52(2)](#DLM109122).
+
+<details><summary>Amendment history</summary>
+
+- Section 65A: inserted, on 15 December 2007, by [section 17](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063011) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
 <a id="DLM109140"></a>
 
 #### 66 Information to be supplied to chief executive
 
-(1) LIC must send a copy of the information that it is required to make publicly available by regulations under section [65](#DLM109139) to the chief executive within 20 working days of making it publicly available.
+(1) LIC or any other dairy industry entity nominated by the Crown to manage the core database must send a copy of the information that it is required to make publicly available by regulations under section [65](#DLM109139) to the chief executive within 20 working days of making it publicly available.
 
-(2) The chief executive may request (in writing) information, statements, or reports from LIC to monitor LIC's compliance with regulations made under section [65](#DLM109139).
+(2) The chief executive may request (in writing) information, statements, or reports from LIC or any other dairy industry entity nominated by the Crown to manage the core database to monitor LIC' s or that other dairy industry entity's compliance with regulations made under [section 65](#DLM109139).
 
-(3) LIC must comply with a request made under subsection [(2)](#DLM109140) within 20 working days of receiving the request or within any longer period allowed by the chief executive.
+(3) LIC or any other dairy industry entity nominated by the Crown to manage the core database must comply with a request made under subsection [(2)](#DLM109140) within 20 working days of receiving the request or within any longer period allowed by the chief executive.
 
 (4) Information, statements, or reports supplied to the chief executive under this section must be verified by statutory declaration in the form and by the persons prescribed by regulations made under section [65(b)](#DLM109139).
+
+<details><summary>Amendment history</summary>
+
+- Section 66(1): amended, on 15 December 2007, by [section 18(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063013) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 66(2): substituted, on 15 December 2007, by [section 18(2)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063013) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 66(3): amended, on 15 December 2007, by [section 18(1)](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063013) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
 
 <a id="DLM109141"></a>
 
@@ -3661,9 +4181,15 @@ Clauses 12.12 to 12.15 of the Board's constitution apply, with necessary modific
 
 <a id="DLM110574"></a>
 
-## Schedule 5 Designated markets
+## Schedule 5 Designated markets for initial and interim licences
 
 ss 5, 23
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 heading: substituted, on 15 December 2007, by [section 19](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063014) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
 
 |  |  |  |
 | --- | --- | --- |
@@ -3682,6 +4208,124 @@ ss 5, 23
 |  |  | (b) mascarpone, ricotta, feta, blue mould cheeses, and white mould cheeses, in each case in immediate packages having a net content not exceeding 12 kilograms; and |
 |  |  | (c) all other cheese in immediate packages having a net content not exceeding 3 kilograms (prepared for immediate consumption, not for further processing). |
 | Dominican Republic | Milk powder | Product which falls within the product description provided in Schedule XXIII /Dominican Republic of the World Trade Organization for entry under the tariff quota for milk powder of New Zealand origin, even if the product is destined for import into the Dominican Republic other than under the terms of that tariff quota. |
+
+<a id="DLM1125418"></a>
+
+## Schedule 5A Designated markets following expiry of initial and interim licences
+
+[ss 21(3)](#DLM108984), [23](#DLM108986),[26](#DLM108991)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5A: inserted, on 15 December 2007, by [section 20](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063015) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+| **Market** | **Product** | **Further product description** |
+| --- | --- | --- |
+| European Communities | Butter | Destined for import into the European Communities under the tariff quota for butter of New Zealand origin, as provided for in the Current Access Quotas part of Section I-B of Schedule CXL/European Communities of the World Trade Organization (this being the document circulated as WTO document G/L/65), including any amendment or any successor to that schedule. |
+| European Communities | Cheddar cheese | Destined for import into the European Communities under the tariff quota for cheddar cheese of New Zealand origin, as provided for in the Current Access Quotas part of Section I-B of Schedule CXL/European Communities of the World Trade Organization (this being the document circulated as WTO document G/L/65), including any amendment or any successor to that schedule. |
+| European Communities | Cheese for processing | Destined for import into the European Communities under the tariff quota for cheese for processing of New Zealand origin, as provided for in the Current Access Quotas part of Section I-B of Schedule CXL/European Communities of the World Trade Organization (this being the document circulated as WTO document G/L/65), including any amendment or any successor to that schedule. |
+| United States of America | Cheddar cheese | Product that falls within the product description provided in headnote 16 of Schedule XX/United States of America of the World Trade Organization for entry under the tariff quota for cheddar cheese of New Zealand origin, only including those quantities for which designated importer import licences are issued in accordance with United States of America law, and not including product destined for import into the United States of America other than under the terms of that tariff quota. |
+| United States of America | Low-fat cheese | Product that falls within the product description provided in headnote 21 of Schedule XX/United States of America of the World Trade Organization for entry under the tariff quota for low-fat cheese of New Zealand origin, not including product destined for import into the United States of America other than under the terms of that tariff quota. |
+| United States of America | NSPF cheese | Cheese and substitutes for cheese that fall within the product description provided in headnote 14 of Schedule XX/United States of America of the World Trade Organization for entry under the tariff quota for cheese of New Zealand origin, only including those quantities for which designated importer import licences are issued in accordance with United States of America law, and not including product destined for import into the United States of America other than under the terms of that tariff quota. |
+| United States of America | Other American-type cheese | Product that falls within the product description provided in headnote 17 of Schedule XX/United States of America of the World Trade Organization for entry under the tariff quota for other American-type cheese of New Zealand origin, only including those quantities for which designated importer import licences are issued in accordance with United States of America law, and not including product destined for import into the United States of America other than under the terms of that tariff quota. |
+| Japan | Prepared edible fat | Product falling within HS code 2106.90 that falls within the product description provided in Schedule XXXVIII/Japan of the World Trade Organization for entry under the tariff quota for prepared edible fat of New Zealand origin, including trade outside the terms of the quota. |
+| Dominican Republic | Milk powder | Product that falls within the product description provided in Schedule XXIII/Dominican Republic of the World Trade Organization for entry under the tariff quota for milk powder of New Zealand origin, including trade outside the terms of the quota. |
+
+<a id="DLM1125420"></a>
+
+## Schedule 5B Rules for allocation of export licences to multiple participants for designated markets in Schedule 5A
+
+[s 26(3)](#DLM108991)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5B: inserted, on 15 December 2007, by [section 20](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063015) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1124134"></a>
+
+#### 1
+
+Export licences are allocated to eligible participants on the basis of the percentage of total milksolids collected by eligible participants, or their employees, contractors, or agents, directly from dairy farmers in New Zealand in the most recent season for which data is available, or the average of the 2 or 3 most recent seasons.
+
+<a id="DLM1124135"></a>
+
+#### 2
+
+To be eligible to receive a share of export licences, participants must collect (or a participant's employees, contractors, or agents may collect) and acquire legal title in at least 0.1% of total milksolids collected from dairy farmers in New Zealand, based on—
+
+- (a) the most representative data of total milksolids collected in New Zealand, in the latest year for which data is available prior to an allocation period; and
+- (b) milksolids collection data submitted by each eligible participant by statutory declaration for—
+  - (i) the most recent season; and
+  - (ii) the previous season (if a participant wishes to use an average of the most recent 2 seasons for the purpose of assessing his or her eligibility to receive a share of export licences); and
+  - (iii) the season immediately prior to the season referred to in subparagraph (ii) (if a participant wishes to use an average of the most recent 3 seasons for the purpose of assessing his or her eligibility to receive a share of export licences).
+
+<a id="DLM1124136"></a>
+
+#### 3
+
+For the purposes of assessing the share of export licences, each participant must submit milk collection data to the chief executive or a person authorised by the chief executive by statutory declaration (as set out in [Schedule 5C](#DLM1125422)), including—
+
+- (a) data from the most recent season; and
+- (b) data from the previous season (if a participant wishes to use an average of the most recent 2 seasons for the purpose of assessing his or her share of export licences); and
+- (c) data from the season immediately prior to the season referred to in paragraph (b) (if a participant wishes to use an average of the most recent 3 seasons for the purpose of assessing his or her share of export licences).
+
+<a id="DLM1124137"></a>
+
+#### 4
+
+Each eligible participant receives an export licence in a market only if that participant's share of export licences in that market equates to a volume of 20 tonnes or more of product. Any volume of export licences that is available as a result of this rule will be allocated pro rata to the remaining eligible participants.
+
+<a id="DLM1124138"></a>
+
+#### 5
+
+The Minister must ensure all allocations of export licences are notified in the *Gazette*.
+
+<a id="DLM1124139"></a>
+
+#### 6
+
+An export licence is to be allocated for a period of 1 quota year.
+
+<a id="DLM1125422"></a>
+
+## Schedule 5C Form of statutory declaration
+
+[Schedule 5B](#DLM1125420)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5C: inserted, on 15 December 2007, by [section 20](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063015) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1125424"></a>
+
+### Form Form of statutory declaration
+
+![Image](51-dairy-industry-restructuring-act-2001/dairysch5cformv1.jpg) I, \[full name\], of \[address\], being the chief executive officer/director of \[name of company\], solemnly and sincerely declare that to the best of my knowledge, having made all reasonable inquiries,(a) the information attached to this declaration is a true copy of information that complies with the requirements of Schedule 5B; and (b) the \[specify statement(s), report(s), or information\] attached to this declaration is/are the \[statement(s), report(s), or information\] required to be supplied by the chief executive under Schedule 5B. Delete if inapplicable. And I make this solemn declaration conscientiously believing the same to be true and by virtue of the Oaths and Declarations Act 1957. Declared at \[place\] on \[date\] Registrar or Justice of the Peace or Solicitor or other person authorised to take a statutory declaration
+
+<a id="DLM1125426"></a>
+
+## Schedule 5D Search warrant
+
+[s 29I](#DLM1125401)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5D: inserted, on 15 December 2007, by [section 20](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063015) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
+<a id="DLM1125428"></a>
+
+### Form Search warrant
+
+![Image](51-dairy-industry-restructuring-act-2001/dairysch5dformv1.jpg) Section 29I, Dairy Industry Restructuring Act 2001 To every member of the police or To \[full name\], the chief executive officer of the Ministry of Agriculture and Forestry /person authorised by the chief executive /member of the police Delete if inapplicable. I am satisfied on an application in writing made on oath by \[full name\], the chief executive (or an authorised person under the Dairy Industry Restructuring Act 2001), that there is reasonable ground for believing that there is (or are) at \[describe place, dwellinghouse, or marae\] the following thing(s): in respect of which an offence against section 31(3) of the Dairy Industry Restructuring Act 2001 has been committed; or that is evidence of the commission of an offence against section 31(3) of the Dairy Industry Restructuring Act 2001; or that is intended to be used for the commission of an offence under section 31(3) of the Dairy Industry Restructuring Act 2001. \[Describe thing or things and, in respect of each, reference to offence concerned.\] I authorise you to enter and search that place on one occasion at any reasonable time within 14 days of the date of this warrant. I also authorise you to exercise all of the powers of the chief executive, or a person authorised by the chief executive, under sections 29E to 29L of the Dairy Industry Restructuring Act 2001 (or such of those powers as are specified). This warrant is issued subject to the following conditions: \[specify conditions\] Delete this sentence if no conditions apply. Issued at \[place\] on \[date\] District Court Judge or Community Magistrate or Justice of the Peace or Registrar (not being a member of the police)
 
 <a id="DLM110576"></a>
 
@@ -3956,18 +4600,16 @@ Omit from regulation [13](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 Revoke regulation 42.
 
-**Legislative history**
+**Notes**
 
-19 June 2001 Introduction (Bill 139-1)
+### 1 General
 
-26 June 2001 First reading and referral to Primary Production Committee
+This is an eprint of the Dairy Industry Restructuring Act 2001. It incorporates all the amendments to the Dairy Industry Restructuring Act 2001 as at 15 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-11 September 2001 Reported from Primary Production Committee (Bill 139-2)
+### 2 About this eprint
 
-18 September 2001 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-19 September 2001 Committee of the whole House (Bill 139-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-20 September 2001 Third reading
-
-26 September 2001 Royal assent
+[Dairy Industry Restructuring Amendment Act 2007](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1062940) (2007 No 107)
