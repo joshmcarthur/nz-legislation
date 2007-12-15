@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2007-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 15 December 2007
 
 **Assent:** 8 September 1999
 
@@ -3414,6 +3414,18 @@ The methods by which costs may be recovered under this Part are as follows:
 
 </details>
 
+<a id="DLM1128502"></a>
+
+#### 115A Application of section 115(1) to assurances in respect of export licences issued under Dairy Industry Restructuring Act 2001
+
+[Section 115(1)](#DLM35720) does not apply to assurances given in respect of export licences issued under the Dairy Industry Restructuring Act 2001 until the financial year beginning 1 July 2010.
+
+<details><summary>Amendment history</summary>
+
+- Section 115A: inserted, on 15 December 2007, by [section 22](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063018) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+</details>
+
 <a id="DLM35722"></a>
 
 #### 116 Three-yearly review of cost recovery
@@ -4567,12 +4579,14 @@ Section [94](#DLM35239)
 
 ### 1 General
 
-This is an eprint of the Animal Products Act 1999. It incorporates all the amendments to the Animal Products Act 1999 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Animal Products Act 1999. It incorporates all the amendments to the Animal Products Act 1999 as at 15 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Dairy Industry Restructuring Amendment Act 2007 (2007 No 107): [section 22](../2007/107-dairy-industry-restructuring-amendment-act-2007.md#DLM1063018)
 
 [Animal Products Amendment Act 2007](../2007/39-animal-products-amendment-act-2007.md#DLM967994) (2007 No 39)
