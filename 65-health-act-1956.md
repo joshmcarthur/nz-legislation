@@ -9,9 +9,15 @@ assent: "1956-10-25"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2007-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 December 2007
 
 **Assent:** 25 October 1956
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Health
 
@@ -2313,7 +2319,20 @@ A person commits an offence and is liable to imprisonment for a term not exceedi
 
 #### 74AA Medical laboratories to give notice of cases of notifiable disease
 
-*\[Not-in-force\]*
+(1) The person in charge of a medical laboratory must take all reasonably practicable steps to ensure that there are in place in it efficient systems for reporting to him or her (or to any other person for the time being in charge of it) the results of a test or other procedure undertaken in it that indicate that a person or thing is, has been, or may be or have been, infected with a notifiable disease.
+
+(2) The person for the time being in charge of a medical laboratory to whom results are reported under subsection (1) (or who himself or herself becomes aware of results of a kind to which that subsection applies) must immediately tell the health practitioner for whom the test or other procedure concerned was undertaken, and the Medical Officer of Health, of the infectious nature of the disease concerned.
+
+(3) A person who fails to comply with subsection (2)—
+
+- (a) commits an offence against this Act; and
+- (b) is liable to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $500 for every day on which it has continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 74AA: inserted, on 18 December 2007, by [section 8](../2006/86-health-amendment-act-2006.md#DLM404634) of the Health Amendment Act 2006 (2006 No 86).
+
+</details>
 
 <a id="DLM307229"></a>
 
@@ -5510,3 +5529,17 @@ Section [140(2)](#DLM308727)
 | Revocation of Notifiable Infectious Diseases Notice | 1955/48. |
 | The Infectious Diseases Notice 1955 | 1955/172. |
 | The Notifiable Infectious Diseases Notice 1956 | 1956/41. |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Health Act 1956. It incorporates all the amendments to the Health Act 1956 as at 18 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Health Amendment Act 2006](../2006/86-health-amendment-act-2006.md#DLM404611) (2006 No 86)
