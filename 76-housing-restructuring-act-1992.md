@@ -9,9 +9,15 @@ assent: "1992-08-18"
 
 # Housing Restructuring and Tenancy Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 December 2007
 
 **Assent:** 18 August 1992
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Housing.
 
@@ -878,15 +884,15 @@ The enactments specified in the Schedule to this Act are hereby amended in the m
 
 - (a) the prescribed proportion of the sum of the assessable incomes of the applicable persons concerned, up to the prescribed threshold (or the threshold prescribed for tenants of a category to which the tenant belongs); and
 - (b) the prescribed proportion of any amount by which that sum is greater than that threshold; and
-- (c) if any of the applicable persons is eligible to receive family support under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the prescribed proportion of the lesser of—
-  - (i) the total of the amounts that the applicable persons are eligible to receive as family support under that Subpart; and
+- (c) if any of the applicable persons is eligible to receive family tax credits under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the prescribed proportion of the lesser of—
+  - (i) the total of the amounts that the applicable persons are eligible to receive as family tax credits under that Subpart; and
   - (ii) a prescribed amount (or an amount calculated by a prescribed means).
 
 (3) A rent calculated by reference to benefit levels is the sum of—
 
 - (a) the prescribed proportion of the rate (before abatement) stated in paragraphs (a) to (j) of clause 1 of Schedule 9 of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) that would be appropriate if the tenant were a beneficiary; and
-- (b) if any of the applicable persons is eligible to receive family support under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the prescribed proportion of the lesser of—
-  - (i) the total of the amounts that the applicable persons are eligible to receive as family support under that Subpart; and
+- (b) if any of the applicable persons is eligible to receive family tax credits under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the prescribed proportion of the lesser of—
+  - (i) the total of the amounts that the applicable persons are eligible to receive as family tax credits under that Subpart; and
   - (ii) a prescribed amount (or an amount calculated by a prescribed means).
 
 (4) The income-related rent for any HNZ housing must not exceed its market rent for the time being.
@@ -898,8 +904,12 @@ The enactments specified in the Schedule to this Act are hereby amended in the m
 <details><summary>Amendment history</summary>
 
 - Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section [5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 46(2)(c): amended (with effect from 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 46(2)(c)(i): amended (with effect from 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 46(3)(b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “Income Tax Act 2004” for “Income Tax Act 1994”.
+- Section 46(3)(b)(i): amended (with effect from 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6) was amended, as from 12 October 2001, by section [77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) New Zealand Superannuation Act 2001 (2001 No 84) by inserting “and the New Zealand Superannuation Act 2001” after “Social Welfare (Transitional Provisions) Act 1990”.
 - Subsection (6) was amended, as from 15 April 2003, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) War Pensions Amendment Act 2003 (2003 No 18) by inserting “and Part 6 of the War Pensions Act 1954” after “Social Welfare (Transitional Provisions) Act 1990”.
 - Subsection (6) was amended, as from 21 April 2005, by section [9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting “New Zealand Superannuation and Retirement Income Act 2001” for “New Zealand Superannuation Act 2001”.
@@ -1553,18 +1563,26 @@ The proportion of 50% is prescribed for the purposes of section [46(2)(b)](#DLM2
 
 <a id="DLM270313"></a>
 
-#### 4 Proportion of family support
+#### 4 Proportion of family tax credit
 
 The proportion of 25% is prescribed for the purposes of sections [46(2)(c)](#DLM269812) and [46(3)(b)](#DLM269812).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4 heading: amended (with effect from 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
 <a id="DLM270314"></a>
 
-#### 5 Prescribed amount of family support
+#### 5 Prescribed amount of family tax credit
 
-The maximum rate of child support payable under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) in respect of an eldest dependent child who is under 16 is prescribed for the purposes of sections [46(2)(c)(ii)](#DLM269812) and [46(3)(b)(ii)](#DLM269812).
+The maximum rate of family tax credit payable under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) in respect of an eldest dependent child who is under 16 is prescribed for the purposes of sections [46(2)(c)(ii)](#DLM269812) and [46(3)(b)(ii)](#DLM269812).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 5 heading: amended (with effect from 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 2 clause 5: amended (with effect from 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Clause 5 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -1612,14 +1630,15 @@ For the purposes of section [49(1)(a)](#DLM269827), a person's weekly income inc
   - (ii) New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); or
   - (iii) a study grant; and
 - (b) amounts received from the Corporation or an insurer under the [Injury Prevention, Rehabilatation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) as weekly compensation for loss of earnings or potential earning capacity; and
-- (c) any family tax credit the person is eligible for under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
+- (c) any minimum family tax credit the person is eligible for under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
 <details><summary>Amendment history</summary>
 
 - Clause 9(a)(ii) was substituted, as from 12 October 2001, by section [77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) New Zealand Superannuation Act 2001 (2001 No 84).
 - Clause 9(b) was amended, as from 1 April 2002, by section [337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) Injury Prevention, Rehabilatation, and Compensation Act 2001 (2001 No 49), by substituting the words “the Corporation or an insurer under the Injury Prevention, Rehabilatation, and Compensation Act 2001” for the words “an insurer under the Accident Insurance Act 1998”. *See* Part [10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part [11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Clause 9(c) was substituted, as from 15 April 2003, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) War Pensions Amendment Act 2003 (2003 No 18).
 - Clause 9(a)(ii) was amended, as from 21 April 2005, by section [9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting the words “New Zealand Superannuation and Retirement Income Act 2001” for the words “New Zealand Superannuation Act 2001”.
+- Clause 9(c) was substituted, as from 15 April 2003, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) War Pensions Amendment Act 2003 (2003 No 18).
+- Schedule 2 clause 9(c): amended (with effect from 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Clause 9(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -1632,7 +1651,7 @@ For the purposes of section [49(1)(b)](#DLM269827), a person's weekly income doe
 
 - (a) an amount or payment—
   - (i) received as a benefit, allowance, or other payment under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) not referred to in clause [9(a)](#DLM270321); or
-  - (ii) received as a parental tax credit, child tax credit, or in-work payment under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
+  - (ii) received as a parental tax credit, child tax credit, or in-work tax credit under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
   - (iii) of a kind stated in any of subparagraphs (ii) to (xv) of paragraph (f) of the definition of income in section 3(1) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
 - (b) in the case of a person with a disability, the value of any regular disability support services supplied to the person; or
 - (c) the value of any regular disability support services supplied to any dependent child of the person who—
@@ -1641,6 +1660,7 @@ For the purposes of section [49(1)(b)](#DLM269827), a person's weekly income doe
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 10(a)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Paragraph (a)(ii) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Paragraph (a)(ii) was amended, as from 1 April 2006, by section [23(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299807) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting the words “, child tax credit, or in-work payment” for the words “or child tax credit”.
 
@@ -1797,3 +1817,17 @@ exceeds
 
 - (a) a tenancy of that housing; or
 - (b) a tenancy of some other HNZ housing that was replacement HNZ housing in relation to that housing.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Housing Restructuring and Tenancy Matters Act 1992. It incorporates all the amendments to the Housing Restructuring and Tenancy Matters Act 1992 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333)
