@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 19 December 2007
 
 **Assent:** 4 December 1964
 
@@ -12467,7 +12467,7 @@ Sections [61E](#DLM362802), [61EA](#DLM362856), [61FC](#DLM362912), [61FD](#DLM3
 
 <a id="DLM366926"></a>
 
-### 1 Preliminary
+### Part 1 Preliminary
 
 <a id="DLM366927"></a>
 
@@ -12628,39 +12628,43 @@ For the purposes of this Schedule—
 **Base rate** means—
 
 - (a) In relation to a single beneficiary under the age of 25 years, the maximum weekly rate of benefit he or she would have been entitled to receive, before any abatement or deduction, if he or she had attained the age of 25 years:
-- (b) In relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family support (divided by 52) that is payable in respect of a first dependent child, and substituting the words an eldest dependent child who is under 16 child under subpart KD of the Income Tax Act 2004:
+- (b) In relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 child under subpart KD of the Income Tax Act 2004:
 - (c) In relation to any other single beneficiary, the maximum weekly rate of benefit he or she would be entitled to receive before any abatement or deduction:
-- (d) In relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) of this definition applies), the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family support (divided by 52) that is paid in respect of a first dependent child, and substituting the words an eldest dependent child who is under 16 (if any) under subpart KD of the Income Tax Act 2004, plus the maximum weekly rate of benefit paid in respect of his or her spouse or partner:
+- (d) In relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) of this definition applies), the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under subpart KD of the Income Tax Act 2004, plus the maximum weekly rate of benefit paid in respect of his or her spouse or partner:
 - (da) In relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner in not entitled to an accommodation supplement under section [80C](#DLM364414) of this Act, the rate specified in paragraph (d) of this definition as if a rate of benefit were paid in respect of that spouse or partner:
 - (e) in relation to a single non-beneficiary with 1 or more dependent children,—
   - (i) the appropriate maximum weekly rate of unemployment benefit; plus
-  - (ii) the annual rate of family support (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable):
+  - (ii) the annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable):
 - (f) in relation to any other single non-beneficiary, the weekly rate of unemployment benefit at the rate in clause [1(b)](#DLM366597) of the Schedule 9 before any abatement or deduction:
 - (g) in relation to a non-beneficiary who is married or in a civil union or in a de facto relationship,—
   - (i) the appropriate maximum weekly rate of unemployment benefit; plus
-  - (ii) (if he or she has 1 or more dependent children) the maximum annual rate of family support (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable); plus
+  - (ii) (if he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable); plus
   - (iii) the maximum weekly rate of unemployment benefit that would have been payable in respect of his or her, spouse or partner
 
 <details><summary>Amendment history</summary>
 
 - base rate: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “subpart KD of the Income Tax Act 2004” for “Part KD of the Income Tax Act 1994” in both places they appear.
+- Schedule 18 part 1 clause 1 **base rate** paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - base rate: paragraph (b) of this definition was amended, as from 1 January 1998, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting “an eldest dependent child who is under 16” for “a first dependent child”.
+- Schedule 18 part 1 clause 1 **base rate** paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- base rate: paragraph (d) of this definition was amended, as from 1 April 2007, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or in a de facto relationship” after “union”.
 - base rate: paragraph (d) of this definition was amended, as from 1 October 1995, by section 40(2) Social Security Amendment Act 1996 (1996 No 20) by inserting “(not being a beneficiary to whom paragraph (da) of this definition applies)”.
 - base rate: paragraph (d) of this definition was amended, as from 1 January 1998, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting “an eldest dependent child who is under 16” for “a first dependent child”.
 - base rate: paragraph (d) of this definition was amended, as from 1 October 2004, by section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by inserting “(where he or she has 1 or more dependent children)” after “abatement or deduction, plus”. *See* sections [23 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of that Act as to the transitional provisions.
 - base rate: paragraph (d) of this definition was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by substituting “beneficiary who is married or in a civil union” for “married beneficiary”.
 - base rate: paragraph (d) of this definition was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or partner” after “spouse”.
-- base rate: paragraph (d) of this definition was amended, as from 1 April 2007, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or in a de facto relationship” after “union”.
 - base rate: paragraph (da) of this definition was inserted, as from 1 October 1995, by section 40(2) Social Security Amendment Act 1996 (1996 No 20).
 - base rate: paragraph (da) of this definition was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by substituting “beneficiary who is married or in a civil union” for “married beneficiary”.
 - base rate: paragraph (da) of this definition was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or partner” after “spouse” in both places it appears.
 - base rate: paragraph (da) of this definition was amended, as from 1 April 2007, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or in a de facto relationship” after “union”.
 - base rate: paragraph (e) of this definition was amended, as from 1 January 1998, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting “a first dependent child”, and substituting the words “an eldest dependent child who is under 16” for “a first dependent child”.
 - base rate: paragraphs (e) and (f) of this definition were substituted, as from 1 October 2004, by section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections [23 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of that Act as to the transitional provisions.
+- Schedule 18 part 1 clause 1 **base rate** paragraph (e)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - base rate: paragraph (g) of this definition was amended, as from 1 January 1998, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting “a first dependent child”, and substituting the words “an eldest dependent child who is under 16” for “a first dependent child”.
 - Base rate: paragraph (g) of this definition was substituted, as from 1 October 2004, by section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections [23 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of that Act as to the transitional provisions.
 - Base rate: paragraph (g) of this definition was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by substituting “non-beneficiary who is married or in a civil union” for “married non-beneficiary”.
 - base rate: paragraph (g) of this definition was amended, as from 1 April 2007, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or in a de facto relationship” after “union”.
+- Schedule 18 part 1 clause 1 **base rate** paragraph (g)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Base rate: paragraph (g)(iii) of this definition was amended, as from 26 April 2005, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) Social Security Amendment Act 2005 (2005 No 21) by inserting “or partner” after “spouse”.
 
 </details>
@@ -13368,7 +13372,7 @@ ss [61DB](#DLM362709), [61DD](#DLM362759), [61EA(3)](#DLM362856), [69C(1)](#DLM3
 
 <a id="DLM367716"></a>
 
-### 1 Asset limits
+### Part 1 Asset limits
 
 |  |  |  |
 | --- | --- | --- |
@@ -13379,7 +13383,7 @@ ss [61DB](#DLM362709), [61DD](#DLM362759), [61EA(3)](#DLM362856), [69C(1)](#DLM3
 
 <a id="DLM367718"></a>
 
-### 2 Per week Income limits
+### Part 2 Per week Income limits
 
 |  |  |  |
 | --- | --- | --- |
@@ -13392,7 +13396,7 @@ ss [61DB](#DLM362709), [61DD](#DLM362759), [61EA(3)](#DLM362856), [69C(1)](#DLM3
 
 <a id="DLM367720"></a>
 
-### 3 Per week Disability allowance income limits
+### Part 3 Per week Disability allowance income limits
 
 |  |  |  |
 | --- | --- | --- |
@@ -13418,13 +13422,15 @@ ss [61DB](#DLM362709), [61DD](#DLM362759), [61EA(3)](#DLM362856), [69C(1)](#DLM3
 
 ### 1 General
 
-This is an eprint of the Social Security Act 1964. It incorporates all the amendments to the Social Security Act 1964 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Social Security Act 1964. It incorporates all the amendments to the Social Security Act 1964 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
