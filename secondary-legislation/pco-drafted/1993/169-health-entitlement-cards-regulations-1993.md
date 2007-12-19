@@ -2,6 +2,7 @@
 title: "Health Entitlement Cards Regulations 1993"
 work: "secondary-legislation/pco-drafted/1993/169"
 number: "SR 1993/169"
+made: "1993-06-14"
 gazetted: "1993-06-17"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 December 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Health.
 
@@ -61,18 +68,7 @@ PURSUANT to section 52 of the Health and Disability Services Act 1993, section [
 **Family credit income** means the net income of any person (or, in the case of a married or partnered person, the combined income of the person and his or her spouse or partner) that—
 
 - (a) Is calculated in accordance with section [KD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
-- (b) Includes any **subpart KD credit** and any **family tax credit** (as those terms are defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) that was or is to be paid or credited to that person (or the spouse or partner, as the case may be) within the tax year to which the calculation relates:
-
-<details><summary>Amendment history</summary>
-
-- Family credit income: this definition was amended by section [13](../../../act/public/1999/62-taxation-parental-tax-credit-act-1999.md#DLM30013) Taxation (Parental Tax Credit) Act 1999 (1999 No 62) by substituting the words “Part KD credit” and “family tax credit” for the words “family credit” and “guaranteed minimum family income”, with application as from 1 October 1999.
-- Family credit income: this definition was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partner” after the word “spouse” in both places it appears.
-- Family credit income: this definition was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partnered” after the word “married”.
-- Family credit income: paragraphs (a) and (b) of this definition were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-- Family credit income: paragraph (b) of this definition this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart KD credit” for the words “Part KD credit”.
-- Family credit income: paragraph (b) of this definition this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-
-</details>
+- (b) Includes any **subpart KD credit** and any **minimum family tax credit** (as those terms are defined in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) that was or is to be paid or credited to that person (or the spouse or partner, as the case may be) within the tax year to which the calculation relates:
 
 **family income** means, as the case requires,—
 
@@ -288,6 +284,13 @@ PURSUANT to section 52 of the Health and Disability Services Act 1993, section [
 
 <details><summary>Amendment history</summary>
 
+- Family credit income: this definition was amended by section [13](../../../act/public/1999/62-taxation-parental-tax-credit-act-1999.md#DLM30013) Taxation (Parental Tax Credit) Act 1999 (1999 No 62) by substituting the words “Part KD credit” and “family tax credit” for the words “family credit” and “guaranteed minimum family income”, with application as from 1 October 1999.
+- Family credit income: this definition was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partner” after the word “spouse” in both places it appears.
+- Family credit income: this definition was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partnered” after the word “married”.
+- Family credit income: paragraphs (a) and (b) of this definition were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 2(1) **family credit income** paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 302](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172346) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Family credit income: paragraph (b) of this definition this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart KD credit” for the words “Part KD credit”.
+- Family credit income: paragraph (b) of this definition this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Assessable Income: this definition in the original subclause (1) was substituted, as from 1 July 1996, by regulation 2(1) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 - Family credit income: this definition in the original subclause (1) was inserted, as from 1 July 1996, by regulation 2(2) Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 - Family support income: this definition in the original subclause (1) was inserted, as from 1 February 1994, by regulation 2(4) Health Entitlement Cards Regulations 1993, Amendment No 1 (SR 1993/265).
@@ -1180,3 +1183,17 @@ These regulations, which come into force on 1 July 1993,—
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 17 June 1993.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Health Entitlement Cards Regulations 1993. It incorporates all the amendments to the Health Entitlement Cards Regulations 1993 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 302](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172346)
