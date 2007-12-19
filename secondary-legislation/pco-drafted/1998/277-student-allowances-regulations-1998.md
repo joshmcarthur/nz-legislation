@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2007-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2007
+**Version as at:** 19 December 2007
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -206,22 +206,8 @@ PURSUANT to sections [303](https://github.com/joshmcarthur/nz-legislation/blob/g
     - (A) The total of all amounts received by the student under merit grants:
     - (B) $750; or
   - (vii) Any student loan, within the meaning of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), received by the student; and
-- (d) Does not include any amount received by way of family support under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+- (d) Does not include any amount received by way of family tax credit under the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
 - (e) Does not include income from work that is a pre-requisite to a course:
-
-<details><summary>Amendment history</summary>
-
-- Personal income: this definition was amended, as from 7 October 2004, by regulation [3(1)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by substituting the word “and” for the word “but”.
-- Personal income: paragraph (aa) of this definition was inserted, as from 7 October 2004, by regulation [3(1)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
-- Personal income: paragraph (a)(via) of this definition was inserted, as from 1 April 2006, by regulation [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Personal income: paragraph (c)(i) of this definition was amended, as from 15 December 2006, by regulation [5](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418343) Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356) by inserting the expression “, childless,” after the word “single”. *See* regulation [4](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418342) of those regulations as to this amendment applying to allowances payable on and after 1 January 2007 whether granted before, on, or after that date.
-- Personal income: paragraph (c)(ii) of this definition was amended, as from 1 September 2005, by regulation [4(b)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254) by substituting the expression “Injury Prevention, Rehabilitation, and Compensation Act 2001” for the expression “Accident Rehabilitation and Compensation and Insurance Act 1992”. *See* regulation [3](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347847) [Student Allowances Amendment Regulations (No 3) 2005](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347840) as to this amendment applying to assessment and payment of allowances for weeks starting on or after 1 January 2006 (whether the allowances were first payable to the students before, on, or after that date).
-- Personal income: paragraph (c)(ii) of this definition was amended, as from 15 December 2006, by regulation [5](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418343) Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356) by inserting the expression “, childless,” after the word “single”. *See* regulation [4](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418342) of those regulations as to this amendment applying to allowances payable on and after 1 January 2007 whether granted before, on, or after that date.
-- Personal income: paragraph (c)(iii) of this definition was amended, as from 7 October 2004, by regulation [3(1)(c)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by inserting the words “except as provided in paragraph (aa),” before the word “lump”.
-- Personal income: paragraph (c)(v) of this definition was amended, as from 7 October 2004, by regulation [3(1)(d)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by inserting the words “except as provided in paragraph (aa),” before the word “amounts”.
-- Personal income: paragraph (d) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
-
-</details>
 
 **Programme** means,—
 
@@ -297,20 +283,8 @@ PURSUANT to sections [303](https://github.com/joshmcarthur/nz-legislation/blob/g
     - (A) The total of all amounts received by the spouse or partner under merit grants:
     - (B) $750; or
   - (v) Any student loan, within the meaning of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), received by the spouse or partner; and
-- (d) Does not include any amount received by way of family support under the Income Tax Act 1994; and
+- (d) Does not include any amount received by way of family tax credit under the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md); and
 - (e) Does not include income from work that is a pre-requisite to a course:
-
-<details><summary>Amendment history</summary>
-
-- Spousal income: this definition was amended, as from 7 October 2004, by regulation [3(6)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by substituting the word “and” for the word “but”.
-- Spousal income: this definition was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partner's” after the word “spousal”.
-- Spousal income: this definition was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partner” after the word “spouse” wherever it appears.
-- Spousal income: paragraph (aa) of this definition was inserted, as from 7 October 2004, by regulation [3(6)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
-- Spousal or partner's income: paragraph (a)(via) of this definition was inserted, as from 1 April 2006, by regulation [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Spousal income: paragraph (c)(i) of this definition was amended, as from 7 October 2004, by regulation [3(6)(c)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by inserting the words “except as provided in paragraph (aa),” before the word “lump”.
-- Spousal income: paragraph (c)(iii) of this definition was amended, as from 7 October 2004, by regulation [3(6)(d)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by inserting the words “except as provided in paragraph (aa),” before the word “amounts”.
-
-</details>
 
 **spouse**, in relation to an applicant for or the recipient of an allowance, means a person who is legally married to that applicant or recipient if—
 
@@ -387,6 +361,29 @@ PURSUANT to sections [303](https://github.com/joshmcarthur/nz-legislation/blob/g
 (2) Terms used in these regulations that are defined in section [302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act have the meanings given to them by that section.
 
 SR 1991/295, reg 2
+
+<details><summary>Amendment history</summary>
+
+- Personal income: this definition was amended, as from 7 October 2004, by regulation [3(1)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by substituting the word “and” for the word “but”.
+- Personal income: paragraph (aa) of this definition was inserted, as from 7 October 2004, by regulation [3(1)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
+- Personal income: paragraph (a)(via) of this definition was inserted, as from 1 April 2006, by regulation [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Personal income: paragraph (c)(i) of this definition was amended, as from 15 December 2006, by regulation [5](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418343) Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356) by inserting the expression “, childless,” after the word “single”. *See* regulation [4](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418342) of those regulations as to this amendment applying to allowances payable on and after 1 January 2007 whether granted before, on, or after that date.
+- Personal income: paragraph (c)(ii) of this definition was amended, as from 1 September 2005, by regulation [4(b)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254) by substituting the expression “Injury Prevention, Rehabilitation, and Compensation Act 2001” for the expression “Accident Rehabilitation and Compensation and Insurance Act 1992”. *See* regulation [3](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347847) [Student Allowances Amendment Regulations (No 3) 2005](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347840) as to this amendment applying to assessment and payment of allowances for weeks starting on or after 1 January 2006 (whether the allowances were first payable to the students before, on, or after that date).
+- Personal income: paragraph (c)(ii) of this definition was amended, as from 15 December 2006, by regulation [5](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418343) Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356) by inserting the expression “, childless,” after the word “single”. *See* regulation [4](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418342) of those regulations as to this amendment applying to allowances payable on and after 1 January 2007 whether granted before, on, or after that date.
+- Personal income: paragraph (c)(iii) of this definition was amended, as from 7 October 2004, by regulation [3(1)(c)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by inserting the words “except as provided in paragraph (aa),” before the word “lump”.
+- Personal income: paragraph (c)(v) of this definition was amended, as from 7 October 2004, by regulation [3(1)(d)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by inserting the words “except as provided in paragraph (aa),” before the word “amounts”.
+- Regulation 2(1) **personal income** paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by [section 305](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Personal income: paragraph (d) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Spousal income: this definition was amended, as from 7 October 2004, by regulation [3(6)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by substituting the word “and” for the word “but”.
+- Spousal income: this definition was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partner's” after the word “spousal”.
+- Spousal income: this definition was amended, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or partner” after the word “spouse” wherever it appears.
+- Spousal income: paragraph (aa) of this definition was inserted, as from 7 October 2004, by regulation [3(6)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
+- Spousal or partner's income: paragraph (a)(via) of this definition was inserted, as from 1 April 2006, by regulation [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Spousal income: paragraph (c)(i) of this definition was amended, as from 7 October 2004, by regulation [3(6)(c)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by inserting the words “except as provided in paragraph (aa),” before the word “lump”.
+- Spousal income: paragraph (c)(iii) of this definition was amended, as from 7 October 2004, by regulation [3(6)(d)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299) by inserting the words “except as provided in paragraph (aa),” before the word “amounts”.
+- Regulation 2(1) **spousal or partner's income** paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by [section 305](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
 
 <a id="DLM259986"></a>
 
@@ -1672,19 +1669,13 @@ At Wellington this 27th day of August 2007
 
 Pursuant to [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
-<a id="DLM972184"></a>
-
 #### 1 Title
 
 These regulations are the Student Allowances Amendment Regulations (No 2) 2007.
 
-<a id="DLM972185"></a>
-
 #### 2 Commencement
 
 These regulations come into force on 1 September 2007.
-
-<a id="DLM972187"></a>
 
 #### 4 Application
 
@@ -1700,12 +1691,14 @@ Date of notification in *Gazette*: 30 August 2007.
 
 ### 1 General
 
-This is an eprint of the Student Allowances Regulations 1998. It incorporates all the amendments to the Student Allowances Regulations 1998 as at 1 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 31 August 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Student Allowances Regulations 1998. It incorporates all the amendments to the Student Allowances Regulations 1998 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 305](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353)
 
 [Student Allowances Amendment Regulations (No 2) 2007](../2007/253-student-allowances-amendment-regulations-no-2-2007.md#DLM972178) (SR 2007/253).
