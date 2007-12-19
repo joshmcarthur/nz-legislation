@@ -10,7 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2007-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 December 2007
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -395,7 +397,7 @@ net unemployment benefit; and
 
 $119.00
 
-family support—a credit of tax under subpart [KD of the Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+family tax credit—a credit of tax under subpart [KD of the Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
 
 $84.00
 
@@ -439,7 +441,7 @@ $174.37
 
 $83.30
 
-70% of family support.
+70% of family tax credit.
 
 5
 
@@ -467,7 +469,7 @@ net unemployment benefit; and
 
 $166.00
 
-family support—a credit of tax under subpart [KD of the Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
+family tax credit—a credit of tax under subpart [KD of the Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); and
 
 $102.08
 
@@ -507,7 +509,7 @@ $202.89
 
 $116.20
 
-70% of family support.
+70% of family tax credit.
 
 5
 
@@ -596,6 +598,10 @@ If X is eligible for temporary additional support under regulations [6 to 8](#DL
 <details><summary>Amendment history</summary>
 
 - Examples 1 to 3 were substituted, as from 1 April 2006, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
+- Regulation 13 example 1 item 1: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Regulation 13 example 1 item 4: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Regulation 13 example 2 item 1: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Regulation 13 example 2 item 4: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -797,26 +803,27 @@ r [4](#DLM362490)
 
 <a id="DLM363608"></a>
 
-### 1 Standard costs if Part [2](#DLM363612) does not apply
+### Part 1 Standard costs if Part [2](#DLM363612) does not apply
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Applicant** |  | **Standard costs** |  |
 | 1 | Person who is a beneficiary | 70% of the total before any abatement on account of income or other deduction of the amount per week of |  |
 |  |  | (a) | the net rate of the 1 or more specified benefits payable to the person and his or her spouse or partner (if any): and |
-|  |  | (b) | any family support credit of tax payable to the person or the person's spouse or partner under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) |
+|  |  | (b) | any family tax credit payable to the person or the person's spouse or partner under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) |
 | 2 | Person who is a non-beneficiary payable to the person and to his or her spouse or partner (if any) | The amount in clause [1](#DLM362486), calculated as if an unemployment benefit were |  |
 
 <details><summary>Amendment history</summary>
 
 - Clause 1 was amended, as from 1 April 2006, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48) by substituting the word “amount” for the words “net rate”.
 - Clause 1(a) was amended, as from 1 April 2006, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48) by inserting the words “the net rate of” before the words “the 1 or more”.
+- Schedule 3 part 1 clause 1(b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
 <a id="DLM363612"></a>
 
-### 2 Standard costs if spouse or partner unlawfully in New Zealand
+### Part 2 Standard costs if spouse or partner unlawfully in New Zealand
 
 |  |  |
 | --- | --- |
@@ -870,12 +877,14 @@ Date of notification in *Gazette*: 15 December 2005.
 
 ### 1 General
 
-This is an eprint of the Social Security (Temporary Additional Support) Regulations 2005. It incorporates all the amendments to the Social Security (Temporary Additional Support) Regulations 2005 as at 26 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Social Security (Temporary Additional Support) Regulations 2005. It incorporates all the amendments to the Social Security (Temporary Additional Support) Regulations 2005 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351)
 
 [Social Security (Temporary Additional Support) Amendment Regulations (No 4) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/322-social-security-temporary-additional-support-amendment-regulations-no-4-2007.md) (SR 2007/322)
