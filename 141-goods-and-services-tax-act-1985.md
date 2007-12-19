@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 19 December 2007
 
 **Assent:** 3 December 1985
 
@@ -543,7 +543,7 @@ where—
 
 - (a) is the rate of tax specified in section [8(1)](#DLM82299) of this Act:
 
-**Tax invoice** means a document provided pursuant to section [24](#DLM83975) of this Act
+**Tax invoice** means a document provided pursuant to [sections 24](#DLM83975) and [24BA](#DLM1198226) of this Act
 
 **Tax payable** means an amount of tax calculated in accordance with section [19C](#DLM83461) and section [20](#DLM83479) of this Act; and includes—
 
@@ -650,6 +650,7 @@ where—
 - Section 2(1) **income year**: inserted, on 1 October 2007, by [section 283(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) **provisional tax**: inserted, on 1 October 2007, by [section 283(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) **return of income**: inserted, on 1 October 2007, by [section 283(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) **tax invoice**: amended, on 19 December 2007, by [section 271(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172269) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 2(1) **tax year**: inserted, on 1 October 2007, by [section 283(8)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) **taxable period**: amended, on 1 October 2007, by [section 283(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1) was amended by section [82(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section 12” for the expression “sections 12 and 13”, with application as from 1 October 1996.
@@ -1505,6 +1506,8 @@ Provided that to the extent that any supply is a supply of domestic goods and se
 - (a) an amount equal to the taxable value of the fringe benefit as determined by sections [CX 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [ND 1S to ND 1V](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), if paragraph [(b)](#DLM82442) does not apply; or
 - (b) nil, if the person would not have a deduction under section [20(3)](#DLM83479) relating to the supply of the fringe benefit if the consideration in money for the supply were given by paragraph [(a)](#DLM82442).
 
+Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to historical text.
+
 (7A) If goods and services are deemed to be supplied by a person under section [5(3)](#DLM81877), the consideration in money for the supply is treated as being the open market value of the supply.
 
 (8) Where goods and services are deemed to be supplied by a person under section [5(3)](#DLM81877) and the goods and services were acquired before 1 October 1986 or, where goods and services are treated as being supplied under section [21](#DLM83898), the consideration in money for either supply shall be deemed to be the lesser of—
@@ -1660,6 +1663,14 @@ Provided that to the extent that any supply is a supply of domestic goods and se
 - (c) the supplier has satisfied the Commissioner that the goods have been exported by the supplier to a place outside New Zealand; or
 - (d) subject to subsection [(4)](#DLM82734), the supplier will enter the goods for export under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) in the course of, or as a condition of, making the supply, and will export the goods; or
 - (e) subject to subsection [(4)](#DLM82734), the goods will be deemed to be entered for export under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and will be exported by the supplier in the course of, or as a condition of, making the supply; or
+- (eb) subject to subsection (4), the goods supplied—
+  - (i) are supplied to a recipient who is a non-resident; and
+  - (ii) have been entered for export under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) by the supplier or will be entered for export by the supplier in the course of or as a condition of making the supply; and
+  - (iii) are exported by the recipient; and
+  - (iv) are not intended by the recipient for later importation into New Zealand for use other than in making taxable supplies or exempt supplies, with the absence of such an intention being confirmed by the recipient in a document retained by the supplier; and
+  - (v) are not used or altered by the recipient before being exported, except to the extent necessary to prepare the goods for export; and
+  - (vi) leave New Zealand under an arrangement agreed by the supplier and the recipient at or before the time of the supply; and
+  - (vii) do not leave New Zealand in the possession of a passenger or crew member of an aircraft or ship; or
 - (f) goods that would otherwise have been exported are destroyed, die or cease to exist in circumstances beyond the control of both the supplier and the recipient; or
 - (g) subject to subsection [(6)](#DLM82734), the goods are supplied by a supplier who is licensed under section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), if—
   - (i) the supplier has been licensed by the Chief Executive of the New Zealand Customs Service to operate a sealed bag system; and
@@ -1679,9 +1690,10 @@ Provided that to the extent that any supply is a supply of domestic goods and se
   - (i) are wrought into, affixed to, attached to or otherwise form part of those other goods; or
   - (ii) are consumable goods that become unusable or worthless as a direct result of being used in the repair, renovation, modification or treatment process; or
 - (ka) the goods are supplied for use on, or the use of, a pleasure craft, being a temporary import within the meaning of section [116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), that cause or enable the craft to sail, or that ensure the safety of passengers and crew on the craft; or
-- (l) the goods are supplied as consumable stores for use outside New Zealand on—
-  - (i) an aircraft going to a destination outside New Zealand; or
-  - (ii) a fishing ship going outside New Zealand fisheries waters; or
+- (l) the goods supplied are consumable stores intended for use on—
+  - (i) an aircraft on a flight, or going, to a destination outside New Zealand; or
+  - (ii) a fishing ship outside, or going outside, New Zealand fisheries waters; or
+  - (iib) a ship, other than a pleasure craft, carrying consumable stores to a foreign-going ship or to a fishing ship that meets the requirements in subparagraph (ii); or
   - (iii) a foreign-going ship; or
   - (iv) a pleasure craft that is a temporary import within the meaning of section [116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) going to a destination outside New Zealand fisheries waters; or
 - (m) the supply to a registered person of a taxable activity, or part of a taxable activity, that is a going concern at the time of the supply, if—
@@ -1696,7 +1708,7 @@ Provided that to the extent that any supply is a supply of domestic goods and se
 - (a) the registered person, or another person associated with the registered person, has deducted, under section [20(3)](#DLM83479), input tax as defined in section [3A(1)(c)](#DLM81865) in respect of the goods; or
 - (b) the goods have been or will be reimported into New Zealand by the supplier.
 
-(4) If subsection [(1)(d)](#DLM82734) or [(1)(e)](#DLM82734) applies and the goods are not exported by the supplier within 28 days beginning on the day of the time of supply or a longer period that the Commissioner has allowed under subsection [(5)](#DLM82734), the supply of the goods must be charged with tax at the rate specified in section [8](#DLM82299) despite subsection [(1)(d)](#DLM82734) and [(1)(e)](#DLM82734) but subject to subsection [(1)(a)](#DLM82734), [(1)(b)](#DLM82734) and subsection [(5)](#DLM82734).
+(4) If subsection (1)(d), (e), or (eb) applies and the person required to export the goods does not do so within 28 days beginning on the day of the time of supply or a longer period that the Commissioner has allowed under subsection [(5)](#DLM82734), the supply of the goods must be charged with tax at the rate specified in section [8](#DLM82299) despite subsection (1)(d), (e), and (eb) but subject to subsection [(1)(a)](#DLM82734), [(1)(b)](#DLM82734) and subsection [(5)](#DLM82734).
 
 (5) The Commissioner may extend the 28-day period before a supply of goods is charged with tax at the rate specified in section [8](#DLM82299) if the Commissioner has determined, after the supplier has applied in writing, that—
 
@@ -1721,12 +1733,12 @@ Provided that to the extent that any supply is a supply of domestic goods and se
 
 **consumable stores** means—
 
-- (a) goods that passengers and crew on board an aircraft or a ship intend to consume; and
+- (a) goods that passengers and crew on board an aircraft or a ship have available to consume; and
 - (b) goods necessary to operate or maintain an aircraft or a ship, including fuel and lubricants but excluding spare parts and equipment.
 
 **fishing ship** has the meaning set out in section 2 of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)
 
-**foreign-going ship** means a ship, other than a **pleasure craft** or a **fishing ship**, going to a destination outside New Zealand
+**foreign-going ship** means a ship on a voyage, or going, to a destination outside New Zealand, other than a pleasure craft or a fishing ship.
 
 **New Zealand fisheries waters** has the meaning set out in section 2 of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
@@ -1793,11 +1805,20 @@ Provided that to the extent that any supply is a supply of domestic goods and se
 - Subsection (3) was repealed, as from 1 October 1989, by section [116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) Transit New Zealand Act 1989 (1989 No 75).
 - Subsections (4) and (5) were inserted, as from 3 December 1985, by section 9(10) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 11 was substituted, by section [90(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70886) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
+- Section 11(1)(eb): inserted (with effect from 17 May 2007), on 19 December 2007, by [section 273(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(f) was amended by section [62(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86463) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the words “both the supplier and the recipient” for the words “either the supplier or the recipient”, with application as from 24 October 2001.
 - Subsection (1)(j) was substituted, as from 3 April 2006, by section [288(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370727) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for supplies made as from 19 May 2005.
 - Subsection (1)(ka) was inserted, by section [240(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from 24 October 2001.
 - Subsection (1)(l) was substituted, by section [240(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from 24 October 2001.
+- Section 11(1)(l): amended (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(i): substituted (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(ii): substituted (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(iib): inserted (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(4): amended (with effect from 17 May 2007), on 19 December 2007, by [section 273(3)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(4): amended (with effect from 17 May 2007), on 19 December 2007, by [section 273(3)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (9) was amended, by section [240(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by inserting the definition “consumable stores”, with application as from 24 October 2001.
+- Section 11(9) **consumable stores** paragraph (a): amended (with effect from 24 October 2001), on 19 December 2007, by [section 273(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(9) **foreign-going ship**: substituted (with effect from 24 October 2001), on 19 December 2007, by [section 273(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (9) was amended, by section [240(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by amending the definition “foreign-going ship” by omitting the words “as those terms are defined in section 2 of the Maritime Transport Act 1994,”, with application as from 24 October 2001.
 - Subsection (9) was amended, by section [240(5)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by inserting the definition “pleasure craft”, with application as from 24 October 2001.
 - Subsection (9) was amended, by section [240(6)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by inserting the definition “ship”, with application as from 24 October 2001.
@@ -1836,7 +1857,7 @@ Provided that to the extent that any supply is a supply of domestic goods and se
   - (ii) the acceptance of an obligation to refrain from carrying on a taxable activity, to the extent that the activity would have occurred within New Zealand; or
 - (l) subject to subsection [(2)](#DLM83012), the services are the supply of information to a person who is a non-resident and who is outside New Zealand at the time the services are performed, if the services are supplied directly in connection with moveable personal property situated in New Zealand at the time the services are performed; or
 - (m) the services are supplied—
-  - (i) directly in connection with goods, the supply of which was subject to any one of section [11(1)(a) to (e)](#DLM82734); and
+  - (i) directly in connection with goods, the supply of which was subject to any one of [section 11(1)(a)](#DLM82734) to (eb); and
   - (ii) to a recipient who, when the services are performed, is a non-resident and outside New Zealand; or
 - (ma) the services relate to goods under warranty to the extent that the services are—
   - (i) provided under the warranty; and
@@ -1885,6 +1906,7 @@ Provided that to the extent that any supply is a supply of domestic goods and se
 - Subsection (1)(d) was amended by section [149(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “paragraphs (a) to (cb)” for the words “paragraphs (a) to (c)” with application to supplies made as from 25 November 2003.
 - Subsection (1)(k) and (l) were amended, as from 25 November 2003, by section [149(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a non-resident” for the words “not resident in New Zealand”.
 - Subsection (1)(m) was substituted, as from 25 November 2003, by section [149(4)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(m)(i): amended (with effect from 17 May 2007), on 19 December 2007, by [section 274](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172274) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(ma) was inserted by section [100(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149770) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 1 August 2002.
 - Subsection (1)(ma)(ii) was amended, as from 25 November 2003, by section [149(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a non-resident” for the words “not resident in New Zealand”.
 - Subsection (1)(p) was amended, as from 1 January 2005 by section [149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “New Zealand; or” for the words “New Zealand.” *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
@@ -2324,7 +2346,7 @@ by reference to the value of the goods as determined under subsection [(2)](#DLM
 
 #### 17 Special returns
 
-(1) Where goods are deemed to be supplied by a person pursuant to section [5(2)](#DLM81877) of this Act, the person selling the goods, whether or not that person is a registered person, shall, on or before the 28th day of the month following the month within which the sale was made,—
+(1) Where goods are deemed to be supplied by a person pursuant to section [5(2)](#DLM81877) of this Act, the person selling the goods, whether or not that person is a registered person, shall—
 
 - (a) Furnish to the Commissioner in the prescribed form a return showing—
   - (i) That person's name and address and, if registered, registration number; and
@@ -2338,12 +2360,19 @@ by reference to the value of the goods as determined under subsection [(2)](#DLM
 
 and the person selling the goods and the person whose goods were sold shall exclude from any return, other than a return required pursuant to this subsection, which either or both may be required to furnish under this Act, the tax charged on that supply of goods.
 
+(1B) A return that a person is required to furnish to the Commissioner under subsection (1) must be furnished on or before—
+
+- (a) the 28th of the month following the end of the month in which the relevant sale was made, if paragraphs (b) or (c) do not apply; or
+- (b) the 15th day of January, if November is the month in which the relevant sale was made; or
+- (c) the 7th day of May, if March is the month in which the relevant sale was made.
+
 (2) Any amount of tax charged on any supply of goods to which this section applies shall be deemed, for the purposes of this Act, to be tax payable and shall be recoverable as a debt due to the Crown.
 
 (3) A return must contain a notice of the assessment that must be made under section [92B](../1994/166-tax-administration-act-1994.md#DLM354432) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1): amended (with effect from 30 November 2007), on 19 December 2007, by [section 275(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172275) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1) was amended, as from 22 June 1987, by section 5 Goods and Services Tax Amendment Act 1987 (1987 No 103) by omitting “registered”.
 - Subsection (1) was amended, as from 8 August 1990, by section 5(1) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93) by substituting “last working day of the month” for “first day of the second month”.
 - Subsection (1) was amended, as from 31 March 2007, by section [293(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370740) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting “the 28th day” for “the last working day” with application for taxable periods ending as from 31 March 2007.
@@ -2351,6 +2380,7 @@ and the person selling the goods and the person whose goods were sold shall excl
 - Paragraph (a)(ii) was amended, as from 22 June 1987, by section 5(b) Goods and Services Tax Amendment Act 1987 (1987 No 103) by inserting “, if registered,”.
 - Subsection (1)(a)(vi) was substituted, as from 3 December 1985, by section 15(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (1)(c) was substituted, as from 19 December 1989, by section 10 Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 17(1B): inserted (with effect from 30 November 2007), on 19 December 2007, by [section 275(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172275) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3) was inserted, as from 21 December 2004, by section [147(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326444) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
 
 </details>
@@ -2578,7 +2608,7 @@ shall be deemed to have been deducted, or accounted for, as the case may be, pur
 
 (2) Notwithstanding any other provision in this Act, no deduction of and no deduction calculated under section [25(2)(b)](#DLM83995) or [(5)](#DLM83995) input tax shall be made in respect of a supply, unless—
 
-- (a) A tax invoice or debit note or credit note, in relation to that supply, has been provided in accordance with sections [24](#DLM83975) and [25](#DLM83995) of this Act and is held by the registered person making that deduction at the time that any return in respect of that supply is furnished; or
+- (a) A tax invoice or debit note or credit note, in relation to that supply, has been provided in accordance with [sections 24](#DLM83975), [24BA](#DLM1198226), and [25](#DLM83995) of this Act and is held by the registered person making that deduction at the time that any return in respect of that supply is furnished; or
 - (b) A tax invoice is not required to be issued pursuant to section [24(5)](#DLM83975) or section [24(6)](#DLM83975) of this Act, or a debit note or credit note is not required to be issued pursuant to section [25](#DLM83995) of this Act; or
 - (c) Sufficient records are maintained as required pursuant to section [24(7)](#DLM83975) of this Act where the supply is a supply of secondhand goods to which that section relates; or
 - (d) the supply is a supply of services that is treated by section [5B](#DLM82288) as being made by the recipient and the recipient has accounted for the output tax charged in respect of the supply:
@@ -2647,6 +2677,7 @@ Provided that a registered person who is entitled to deduct an amount from the o
 <details><summary>Amendment history</summary>
 
 - Subsection (2) (that part before paragraph (a)) was amended, as from 25 November 2003, by section [154(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words “and no deduction calculated under section 25(2)(b) or (5)” after the words “input tax”.
+- Section 20(2)(a): amended, on 19 December 2007, by [section 276](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172276) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(a) was amended, as from 3 December 1985, by section 17(1) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “and is held by the registered person making that deduction at the time that any return in respect of that supply is furnished”
 - Subsection (2)(b) was amended, as from 3 December 1985, by section 17(2) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words “section 25 of this Act; or” for the words “section 25 of this Act:”
 - Subsection (2)(c) was inserted, as from 3 December 1985, by section 17(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -3342,6 +3373,43 @@ Provided that this subsection shall not require that recipient to keep such reco
 - Subsection (7) proviso was inserted, as from 3 December 1985, by section 19(4) Goods and Services Tax Amendment Act 1986 (1986 No 43), and was amended, as from 28 September 1993, by section 3(1) Goods and Services Tax Amendment Act (No 2) 1993 (1993 No 31) by substituting the expression “$50” for the expression “$20”. *See* section 3(2) Goods and Services Tax Amendment Act (No 2) 1993 as to that section applying with respect to supplies of secondhand goods made on or after 28 September 1993.
 - Subsection (8) was inserted, as from 3 December 1985, by section 19(5) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsections (9) and (10) were inserted, as from 19 December 1989, by section 11(5) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+
+</details>
+
+<a id="DLM1198226"></a>
+
+#### 24BA Shared tax invoices
+
+(1) A shared invoice is a tax invoice, if the invoice contains the following particulars:
+
+- (a) the words “tax invoice” in a prominent place:
+- (b) the name and registration number of the principal supplier:
+- (c) the name and address of the recipient:
+- (d) the date upon which the tax invoice is issued:
+- (e) a description of the goods and services supplied:
+- (f) the consideration for the supply, inclusive of tax charged, and—
+  - (i) the tax charged, and the consideration for the supply, excluding tax charged; or
+  - (ii) where the amount of tax charged is the tax fraction of the consideration, a statement that the consideration includes a charge in respect of the tax.
+
+(2) A tax invoice under this section is treated as provided by each supplier.
+
+(3) Where a tax invoice to which this section applies has been issued in respect of a supply, the principal supplier must maintain sufficient records to enable the name, address, and registration number, if any, of the supply's supplier to be ascertained.
+
+(4) For the purposes of this section,—
+
+**principal supplier** means, for a shared invoice,—
+
+- (a) the supplier responsible for issuing the invoice, unless paragraph (b) applies:
+- (b) the representative member of a group of companies for the purposes of [section 55](#DLM84853)
+
+**shared invoice** means a single invoice for goods and services (other than goods deemed to be supplied pursuant to [section 5(2)](#DLM81877)) supplied by 2 or more suppliers, if the suppliers use a single invoice because they—
+
+- (a) have statutory obligations which make it practical to use a single invoice:
+- (b) are part of the same group of companies for the purposes of [section 55](#DLM84853).
+
+<details><summary>Amendment history</summary>
+
+- Section 24BA: inserted, on 19 December 2007, by [section 277](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172277) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -4388,10 +4456,15 @@ The obligations and liabilities under this Act of any person in respect of anyth
 
 #### 55 Group of companies
 
-(1) For the purposes of this Act, 2 or more companies (the **companies**) are eligible to be members of a group of companies at a time, if the companies are a group of companies, or are part of a group of companies, under section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) at that time, and—
+(1) For the purposes of this Act, 2 or more companies (the **companies**) are eligible to be a group of companies at a time if,—
 
-- (a) each of the companies is a registered person:
-- (b) the total value of taxable supplies made by the companies, in any 12-month period which includes that time, to persons other than the companies, is at least 75% of the total value of supplies made by the companies to persons other than the companies in that period.
+- (a) at the time and under [section IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, the companies—
+  - (i) are a group of companies:
+  - (ii) are part of a group of companies:
+  - (iii) would be a group of companies or part of a group of companies but for 1 or more of the companies being a portfolio tax rate entity; and
+- (b) the companies,—
+  - (i) at the time, are each a registered person:
+  - (ii) in a 12-month period that includes the time, make a total value of taxable supplies to persons other than the companies that is at least 75% of the total value of all supplies made in that period by the companies to persons other than the companies.
 
 (2) Where 2 or more companies apply to be members of a group of companies for the purposes of this section, and the Commissioner is satisfied that they are eligible to be members of a group of companies pursuant to subsection [(1)](#DLM84853) of this section, they shall be members of a group of companies from the beginning of such taxable period as is determined by the Commissioner.
 
@@ -4452,6 +4525,7 @@ the Commissioner may deem those registered persons to be members of a group, and
 
 <details><summary>Amendment history</summary>
 
+- Section 55(1): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 279(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172284) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1) proviso was inserted from 3 December 1985 by section 29(1) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (1) was substituted, as from 1 April 1992, by section 65(1) Income Tax Amendment Act (No 2) 1992 (1992 No 14)). *See* section 65(2) of that Act as to the application of that section with respect to supplies made on or after the 1 April 1992 and, for this purpose only, section [25](#DLM83995) of this Act shall be deemed to apply also with effect from such date.
 - Subsection (1) was amended by section 10(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116) by omitting the words “and, are”, with application with respect to supplies made on or after 1 April 1992.
@@ -5752,17 +5826,95 @@ This Act is the Taxation (Savings Investment and Miscellaneous Provisions) Act 2
 - (a) a taxable period that begins on or after the beginning of the registered person's income year corresponding to the 2008–09 tax year, if the registered person derives assessable income in that income year:
 - (b) a taxable period that begins on or after 1 April 2008, if paragraph (a) does not apply.
 
+**Taxation (Business Taxation and Remedial Matters) Act 2007**
+
+19 December 2007
+
+see section 2
+
+#### 1 Title
+
+This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) Section [284](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172291) is treated as coming into force on 1 April 1995.
+
+(3) Sections [286](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172293) and [287](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172295) are treated as coming into force on 1 April 1997.
+
+(4) Sections [241(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) and (3) and [269(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) are treated as coming into force on 1 April 1999.
+
+(5) Sections [281](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172288) and [282(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172289) are treated as coming into force on 1 April 2001.
+
+(6) Section [273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271), (4), and (5) are treated as coming into force on 24 October 2001.
+
+(7) Section [285](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172292) is treated as coming into force on 1 April 2002.
+
+(8) Section [269(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) is treated as coming into force on 1 April 2003.
+
+(9) Section [133(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171977) is treated as coming into force on 4 June 2004.
+
+(10) Section [288(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172297) is treated as coming into force on 16 November 2004.
+
+(11) Sections [6](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171716), [7](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171719), [8](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171720), [9](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171721), [10](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171722), [13](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171725), [18](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171733), [19](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171735), [22](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171744), [23](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171745), [24](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171746), [25](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171747), [35](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171770), [39](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171781), [40](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171782), [41](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171783), [54](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171799), [55](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171800), [56](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171801), [76](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171839), [77](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171840), [79](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171842), [102](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171929), [128](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171971), [154](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172016), [165](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172027), [167](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172030), [182(25)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), (28), (33), and (55), [185(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172137), [230(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) and (2), and [272(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172270) are treated as coming into force on 1 April 2005.
+
+(12) Section [129(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171972) is treated as coming into force on 1 July 2005.
+
+(13) Sections [176](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172040) and [177](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172041) are treated as coming into force on 1 April 2006.
+
+(14) Sections [130](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171973), [182(44)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), and [185(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172137) are treated as coming into force on 1 December 2006.
+
+(15) Sections [4](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171708), [16](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171731), [26](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171753), [27](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171754), [31](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171760), [32](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171761), [38](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171780), [43](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171787), [44](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171789), [45](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171790), [46](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171791), [47](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171792), [49](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171794), [58](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171803), [59](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171804), [60](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171805), [61](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171818), [62](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171819), [63](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171820), [64](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171821), [65](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171822), [66](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171823), [67](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171824), [68](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171825), [69](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171826), [70](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171827), [71](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171830), [72](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171832), [73](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171833), [74](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171834), [80](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171843), [81](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171845), [82](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171850), [83](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171851), [84](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171862), [85](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171866), [87](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171868), [88](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171869), [89](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171870), [90](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171876), [91](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171884), [92](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171885), [94](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171887), [95](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171888), [96](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171889), [97](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171892), [100](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171915), [104](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171935), [131](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171975), [132](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171976), [135(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171979), [136](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171980), [138](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171998), [140](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172001), [153](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172015), [178](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172042), [179(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172063) and (3), [181](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172065), [182(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), (6), (7), (8), (9), (10), (11), (12), (13), (14), (15), (16), (18), (19), (20), (22), (24), (27), (29), (30), (43), (45), (46), (47), [(48)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) and (b), (49), (50), (51), (52), (53), (54), and (56), [184](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172136), [189(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) and (5), [192](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172150), [193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152), [194(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153), [202](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172165), [210](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172178), [224(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) and (4), [227(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172199), [228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) and (3), [231(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205), [252(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237), [262(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254), [295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333), [299](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172339), [300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341), [302](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172346), [304](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351), and [305](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353) are treated as coming into force on 1 April 2007.
+
+(16) Sections [156(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172018) and (2), [256](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172247), [258](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172249), [273(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) and (3), and [274](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172274) are treated as coming into force on 17 May 2007.
+
+(17) Sections [50](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171795), [51](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171796), [52](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171797), [78](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171841), [101](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171918), and [182(17)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), (26), and (59) are treated as coming into force on 20 June 2007.
+
+(18) Sections [5](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171709), [12](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171724), [28](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171757), [29](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171758), [30](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171759), [34](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171769), [75](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171838), [98](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171894), [99](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171900), [103](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171930), [105](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171936), [106](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171937), [107](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171938), [108](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171941), [109](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171942), [110](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171951), [111](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171952), [112](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171953), [113](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171954), [114](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171955), [115](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171956), [116](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171957), [117](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171958), [118](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171959), [119](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171960), [120](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171962), [121](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171963), [122](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171964), [123](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171965), [124](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171967), [125](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171968), [126](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171969), [127](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171970), [134](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171978), [135(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171979), [139](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172000), [141](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172003), [142](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172004), [143](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172005), [144](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172006), [145](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172007), [146](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172008), [147](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172009), [148](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172010), [149](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172011), [150](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172012), [151](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172013), [152](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172014), [157](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172019), [158](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172020), [159](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172021), [160](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172022), [161](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172023), [162](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172024), [163](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172025), [164(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172026), [166(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172029), [168](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172032), [169](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172033), [170](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172034), [171](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172035), [172](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172036), [173](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172037), [174](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172038), [175](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172039), [179(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172063), [180](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172064), [182(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), (4), (23), (31), (35), (36), (37), (38), (39), (40), (41), and (42), [186](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172138), [190](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172147), [195](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172154), [196(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155), (2), and (4), [207(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), (5), (6), (8), and (9), [208(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172174), [236](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172212), [237](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172213), [238](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172214), [239](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172215), [240](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172216), [245](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172225), [246](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172226), [247](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172227), [248](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172229), [249](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172230), and [279(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172284) are treated as coming into force on 1 October 2007.
+
+(19) Section [275](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172275) is treated as coming into force on 30 November 2007.
+
+(20) Sections [191](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172148), [193(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) and (3), [194(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) and (3), [196(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) and (5), [201](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172164), [203(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172166), [204(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172168), [205](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172169), [206(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) and (3), [207(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), (3) , (4) , (7), and (10), [208(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172174), [211](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172179), [212](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180), [213](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172181), [214](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172182), [215](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172183), [216](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172184), [217](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172185), [218](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172186), [219](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187), [222](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172190), [223](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172191), [224(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194), (3), and (5), [227(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172199), [228(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200), [231(2) to (4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205), [241(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217), [242](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172218), [243](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221), [244](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172224), [250(1) to (3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232), [251](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172236), [252(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237), (3), and (4), [253](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172238), [254](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172239), [255](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172240), [257](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172248), [259](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172250), [260](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172251), [261](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252), [262(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254), [263](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172255), [264](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172256), [265](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172257), [266](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172258), [267](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172259), [269(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) and (4), [272(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172270), [278](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172283), [279(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172284), [290](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172304), [294](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172331), [307 to 318](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172356), [321 to 328](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172381), [330 to 342](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172400), [344 to 437](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172433), [438(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172636), [439 to 538](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172654), [540 to 549](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172919), [550(2) to (41)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) and (43) to (68), [551 to 553](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173053), [554(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173056) and (2), and [555 to 562](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173060) come into force on 1 April 2008.
+
+(21) Sections [14](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171726), [15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171730), [21](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171740), [36](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171771), [37](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171772), [137](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171982), [182(32)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [183](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172135), [197(1) to (3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156), [198](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172157), [303](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172348), [319](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172377), [320](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172380), [329](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172397), [343](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172426), [438(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172636), [539](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172918), [550(42)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953), and [554(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173056) come into force on 1 July 2008.
+
+(22) Sections [220(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188), [293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310), [297](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172336), and [298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337) come into force on the earlier of the following:
+
+- (a) a date to be fixed by the Governor-General by Order in Council:
+- (b) 1 April 2009.
+
+(23) Section [229](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172201) comes into force on the earlier of the following:
+
+- (a) a date to be fixed by the Governor-General by Order in Council:
+- (b) 1 April 2010.
+
+## Part 3 Amendments to other Acts and Regulations
+
+### Goods and Services Tax Act 1985
+
+#### 275 Special returns
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) *Amendment incorporated in the principal Act.*
+
+(3) Subsections (1) and (2) apply for taxable periods ending on or after 30 November 2007.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 271 to 279](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172269)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 214](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653), [215](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654)
 
