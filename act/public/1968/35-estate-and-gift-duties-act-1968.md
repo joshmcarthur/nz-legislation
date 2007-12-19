@@ -9,9 +9,15 @@ assent: "1968-11-25"
 
 # Estate and Gift Duties Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 December 2007
 
 **Assent:** 25 November 1968
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Inland Revenue Department.
 
@@ -1697,7 +1703,9 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 - (ka) any gift made by a local authority under section [298(3)(c)](../2002/84-local-government-act-2002.md#DLM174229) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) to a community trust to which that section applies where that gift constitutes—
   - (i) the proceeds of the sale of shares or equity securities referred to in that section; or
   - (ii) any income derived from or capital gain arising on such proceeds, if that income or gain is paid to that community trust before a date set by the Governor-General by Order in Council for the purposes of this subparagraph either in relation to that community trust or to community trusts generally:
-- (l) Any gift to the New Zealand Antarctic Institute for the purposes of the [New Zealand Antarctic Institute Act 1996](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM390267).
+- (l) Any gift to the New Zealand Antarctic Institute for the purposes of the [New Zealand Antarctic Institute Act 1996:](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM390267)
+- (m) any gift to the trustee of the Tokelau International Trust Fund, as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, for the purposes of that trust:
+- (n) any gift to the trustee of the Niue International Trust Fund, as defined in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, for the purposes of that trust.
 
 1947 No 63 ss [10B(6)](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246940), [45(2)](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM247294); 1949 No 20 s [3(1)](../1949/20-patriotic-and-canteen-funds-amendment-act-1949.md#DLM257447); 1950 No 20 s 20(3); 1954 No 14 s 22(2); 1955 No 105 s 47(a); 1962 No 37 s 13; 1963 No 54 s 25(2)
 
@@ -1725,6 +1733,10 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 - Subsection (2)(k) was inserted, with application in respect of gifts made as from 10 April 1995, by section 2 Estate and Gift Duties Amendment Act 1995 (1995 No 23).
 - Subsection (2)(ka) was inserted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Subsection (2)(l) was inserted, as from 1 July 1996, by section [18](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391307) New Zealand Antarctic Institute Act 1996 (1996 No 38).
+- Section 73(2)(l): amended (with effect from 1 April 1999), on 19 December 2007, by [section 269(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(m): added (with effect from 1 April 1999), on 19 December 2007, by [section 269(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(m): amended (with effect from 1 April 2003), on 19 December 2007, by [section 269(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(n): added (with effect from 1 April 2003), on 19 December 2007, by [section 269(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -3033,3 +3045,17 @@ Section [100](#DLM387465)
 - 1966, No 30-The Estate and Gift Duties Amendment Act 1966.
 - 1967, No 124-The Maori Affairs Amendment Act 1967: Section 89(3).
 - 1968, No 5-The Estate and Gift Duties Amendment Act 1968.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Estate and Gift Duties Act 1968. It incorporates all the amendments to the Estate and Gift Duties Act 1968 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 269](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266)
