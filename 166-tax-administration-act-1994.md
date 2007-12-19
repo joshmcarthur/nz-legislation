@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 19 December 2007
 
 **Assent:** 20 December 1994
 
@@ -5685,14 +5685,16 @@ If a conduit tax relief company attaches a conduit tax relief credit to a divide
 
 (3) The fund provider must claim a tax credit for the person for the member credit year by furnishing to the Commissioner a member credit claim in relation to the person, in the form prescribed by the Commissioner. The member credit claim must—
 
-- (a) contain the person's name, address, and tax file number, the amount of the person's member credit contributions for the member credit year, and any other information that the Commissioner may require; and
+- (a) contain the person's name, address, and (if known) tax file number, the amount of the person's member credit contributions for the member credit year, and any other information that the Commissioner may require; and
 - (b) be furnished on a date determined by the Commissioner.
 
-(4) The fund provider may claim a tax credit under section [KJ 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) for the person for an earlier member credit year, if, for the year, the provider meets the requirements of subsection [(2)(b)](#DLM351856) and [(c)](#DLM351856), and is satisfied that a tax credit has not previously been claimed for the same period as their claim. The claim must be in the form prescribed under subsection [(3)](#DLM351856), and contain the information required in subsection [(3)(a)](#DLM351856).
+(4) The fund provider may claim an amount of a tax credit under [section KJ 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 for the person if the provider meets the requirements of subsections (2)(b) and (c), and is satisfied that the amount of tax credit has not previously been claimed. A claim under this subsection may be supplementary to or included in a claim under subsection (3), and must be in the form prescribed under subsection (3).
 
 <details><summary>Amendment history</summary>
 
 - Section 68C was inserted, as from 1 July 2007, by section [56](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408508) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 68C(3)(a): amended (with effect from 1 July 2007), on 19 December 2007, by [section 18(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107181) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 68C(4): substituted (with effect from 1 July 2007), on 19 December 2007, by [section 18(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107181) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -17740,13 +17742,15 @@ This Act is the Taxation (Savings Investment and Miscellaneous Provisions) Act 2
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Tax Administration Act 1994 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Tax Administration Act 1994 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (KiwiSaver) Act 2007 (2007 No 110): [section 18(1) and (2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107181)
 
 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [sections 52–55](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504)
 
