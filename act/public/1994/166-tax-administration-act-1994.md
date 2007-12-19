@@ -9,7 +9,7 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2007-12-19B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 19 December 2007
 
@@ -266,6 +266,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - Business: this definition was amended by section [3(5)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression “section 152(18)” for the expression “section 220(18)”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
 </details>
+
+**business group amnesty** means an amnesty declared by the Commissioner under [section 226B](#DLM1191253)
 
 **Cardholder** is defined in section 83(7) for the purposes of that section
 
@@ -930,14 +932,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 </details>
 
-**Incremental late payment penalty** means a late payment penalty imposed under section [139B(2B)](#DLM356138)
-
-<details><summary>Amendment history</summary>
-
-- Incremental late payment penalty: this definition was inserted by section [3(26)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act
-- Incremental late payment penalty: this definition was amended by section [44(2)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86442) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the expression “section 139B(2B)” for the expression “section 139B(2)(b)”, with application in respect of late payment penalties imposed on and after 1 April 2002.
-
-</details>
+**Incremental late payment penalty** means a late payment penalty imposed under [section 139B(2)(b)](#DLM356138)
 
 **information holder** is defined in section [20B(1)](#DLM350419) for the purposes of sections [20B to 20F](#DLM350419)
 
@@ -957,14 +952,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **Information requisition** is defined in section [21(8)](#DLM350437) for the purposes of that section
 
-**Initial late payment penalty** means a late payment penalty imposed under section [139B(2A)](#DLM356138)
-
-<details><summary>Amendment history</summary>
-
-- Initial late payment penalty: this definition was inserted by section [3(28)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Initial late payment penalty: this definition was amended by section [44(3)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86442) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the expression “section 139B(2A)” for the expression “section 139B(2)(a)”, with application in respect of late payment penalties imposed on and after 1 April 2002.
-
-</details>
+**Initial late payment penalty** means a late payment penalty imposed under [section 139B(2)(a)](#DLM356138)
 
 **Inland Revenue Acts** means the Acts specified in the [Schedule](#DLM359333) to this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 to the Inland Revenue Department Act 1974
 
@@ -1491,20 +1479,13 @@ for the purposes of one or more return periods; and, where the context permits, 
   - (iv) the initiating notice is a disclosure notice:
   - (v) the initiating notice is a notice issued by the Commissioner rejecting an adjustment proposed by a disputant:
 - (b) the 2-month period starting on the date of issue of the initiating notice, if the initiating notice is a disputant's statement of position:
-- (c) the 4-month period starting on the date of issue of the initiating notice, if—
-  - (i) the initiating notice is a notice of disputable decision issued by the Commissioner and the notice is a notice of proposed adjustment issued by a disputant:
-  - (ii) the initiating notice is a notice revoking or varying a disputable decision that is not an assessment and the notice is a notice of proposed adjustment issued by a disputant:
-- (d) the 4-month period starting on the date on which the initiating notice is received at an office of the department, if the initiating notice is a notice of assessment issued by the taxpayer and the notice is a notice of proposed adjustment issued by the taxpayer under section [89DA](#DLM353169)
-
-<details><summary>Amendment history</summary>
-
-- Response period: this definition was inserted by section [3(52)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Response period: paragraph (ba) of this definition was inserted, by section [189(6)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
-- Response period: this definition was substituted, as from 21 December 2004, by section [88(7)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application: for notices issued in relation to GST return periods that commence on or after 1 April 2005; and for notices that are not issued in relation to GST return periods and that are issued on or after 1 April 2005.
-- Response period: paragraph (a) of this definition was substituted, as from 3 April 2006, by section [210(13)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for an initiating notice that is issued: in relation to a GST return period commencing on or after 1 April 2005; and on or after 1 April 2005, if the initiating notice is issued other than in relation to a GST return period.
-- Response period: paragraphs (c) and (d) of this definition were substituted, as from 3 April 2006, by section [210(13)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for an initiating notice that is issued: in relation to a GST return period commencing on or after 1 April 2005; and on or after 1 April 2005, if the initiating notice is issued other than in relation to a GST return period.
-
-</details>
+- (c) if the notice is a notice of proposed adjustment that is issued by a disputant and the initiating notice is either a notice of disputable decision issued by the Commissioner or a notice revoking or varying a disputable decision that is not an assessment,—
+  - (i) the 4-month period starting on the date of issue of the initiating notice, unless subparagraph (ii) applies; or
+  - (ii) the 1-year period starting on the date of issue of the initiating notice, if the notice of proposed adjustment relates solely to a claim for an amount of tax credit under section LH 2 of the Income Tax Act 2007:
+- (d) if the notice is a notice of proposed adjustment not relating solely to a claim for an amount of tax credit under section LH 2 of the Income Tax Act 2007 that is issued by a taxpayer under [section 89DA](#DLM353169) and the initiating notice is a notice of assessment issued by the taxpayer, the 4-month period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department:
+- (e) if the notice is a notice of proposed adjustment relating solely to a claim for an amount of tax credit under section LH 2 of the Income Tax Act 2007 that is issued by a taxpayer under [section 89DA](#DLM353169) and the initiating notice is a notice of assessment issued by the taxpayer,—
+  - (i) the 1-year period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department, if the taxpayer is not a member of an internal software development group and not a partner in a partnership to which [section 68E](#DLM1189157) applies; or
+  - (ii) the period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department and ending on the day that is 1 year after the latest day for any member of the taxpayer's internal software development group or for the taxpayer's partnership to furnish a return of income or joint return of income for the relevant tax year under [section 37](#DLM351161)
 
 **responsible department**, in sections [81(4)(f)](#DLM352409) and [(o)](#DLM352409), [82](#DLM352455) and [85](#DLM352681), means—
 
@@ -1741,17 +1722,13 @@ for the purposes of one or more return periods; and, where the context permits, 
 
 </details>
 
-**Tax agent** means a person who prepares the returns of income required to be furnished for 10 or more taxpayers and who—
+**tax agent** means a person who—
 
-- (a) Carries on a professional public practice; or
-- (b) Carries on any business in which returns of income are prepared; or
-- (c) Is the Maori Trustee:
-
-<details><summary>Amendment history</summary>
-
-- Tax agent: this definition was inserted by section [39(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424930) Taxation (Remedial Provisions) Act 1998 (1998 No 7) with application as from the 1997-98 income year.
-
-</details>
+- (a) is eligible under [section 34B(2)](#DLM1189134) to be a tax agent; and
+- (b) is listed by the Commissioner as a tax agent—
+  - (i) before the date on which the [Taxation (Business Taxation and Remedial Matters) Act 2007](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171700) receives the Royal assent:
+  - (ii) on or after the date on which that Act receives the Royal assent, after the person applies under [section 34B](#DLM1189134) to be listed by the Commissioner; and
+- (c) is not later removed by the Commissioner from the list of tax agents
 
 **tax contextual information** is defined in section [20F(3)](#DLM350431)
 
@@ -2002,7 +1979,14 @@ under the tax law
 <details><summary>Amendment history</summary>
 
 - Section 3(1) **base amount**: inserted, on 1 October 2007, by [section 210(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) **business group amnesty**: inserted, on 19 December 2007, by [section 188(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) **GST ratio**: inserted, on 1 October 2007, by [section 210(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) **incremental late payment penalty**: amended, on 19 December 2007, by [section 188(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Incremental late payment penalty: this definition was inserted by section [3(26)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act
+- Incremental late payment penalty: this definition was amended by section [44(2)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86442) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the expression “section 139B(2B)” for the expression “section 139B(2)(b)”, with application in respect of late payment penalties imposed on and after 1 April 2002.
+- Section 3(1) **initial late payment penalty**: amended, on 19 December 2007, by [section 188(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Initial late payment penalty: this definition was inserted by section [3(28)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Initial late payment penalty: this definition was amended by section [44(3)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86442) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the expression “section 139B(2A)” for the expression “section 139B(2)(a)”, with application in respect of late payment penalties imposed on and after 1 April 2002.
 - Section 3(1) **instalment date**: amended, on 1 October 2007, by [section 210(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Instalment date: this definition was amended by section [3(29)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression “120K” for the expression “121 and 122”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Instalment date: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
@@ -2012,9 +1996,21 @@ under the tax law
 - Section 3(1) **residual income tax** paragraph (a): amended, on 1 October 2007, by [section 210(12)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Residual income tax: this definition was substituted by section [3(51)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Residual income tax: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 3(1) **response period** paragraph (c): substituted, on 19 December 2007, by [section 188(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) **response period** paragraph (d): substituted, on 19 December 2007, by [section 188(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) **response period** paragraph (e): inserted, on 19 December 2007, by [section 188(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) **response period** paragraph (e)(i): amended, on 19 December 2007, by [section 188(5)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) **response period** paragraph (e)(ii): amended, on 19 December 2007, by [section 188(5)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Response period: this definition was inserted by section [3(52)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Response period: paragraph (ba) of this definition was inserted, by section [189(6)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Response period: this definition was substituted, as from 21 December 2004, by section [88(7)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application: for notices issued in relation to GST return periods that commence on or after 1 April 2005; and for notices that are not issued in relation to GST return periods and that are issued on or after 1 April 2005.
+- Response period: paragraph (a) of this definition was substituted, as from 3 April 2006, by section [210(13)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for an initiating notice that is issued: in relation to a GST return period commencing on or after 1 April 2005; and on or after 1 April 2005, if the initiating notice is issued other than in relation to a GST return period.
+- Response period: paragraphs (c) and (d) of this definition were substituted, as from 3 April 2006, by section [210(13)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for an initiating notice that is issued: in relation to a GST return period commencing on or after 1 April 2005; and on or after 1 April 2005, if the initiating notice is issued other than in relation to a GST return period.
 - Section 3(1) **second instalment date**: repealed, on 1 October 2007, by [section 210(14)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Second instalment date: this definition was amended by section [3(54)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression “section 120K” for the expression “sections 121 and 122”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Second instalment date: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 3(1) **tax agent**: substituted, on 19 December 2007, by [section 188(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Tax agent: this definition was inserted by section [39(1)](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424930) Taxation (Remedial Provisions) Act 1998 (1998 No 7) with application as from the 1997-98 income year.
 - Section 3(1) **third instalment date**: repealed, on 1 October 2007, by [section 210(17)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Third instalment date: this definition was amended by section [3(63)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression “section 120K” for the expression “sections 121 and 122”. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Third instalment date: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
@@ -3122,7 +3118,7 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 
 <a id="DLM350462"></a>
 
-#### 22 Keeping of business records
+#### 22 Keeping of business and other records
 
 (1) Without limiting the generality of subsection [(7)](#DLM350462), the records required to be kept and retained under subsection [(2)](#DLM350462) in respect of any business carried on during any income year by any person, shall contain—
 
@@ -3142,8 +3138,11 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 - (a) Carries on any business in New Zealand:
 - (b) Carries on any other activity (not being the carrying on of employment as an employee) in New Zealand for the purpose of deriving assessable income:
 - (c) Is a person to whom the SSCWT rules apply and who makes any specified superannuation contribution to a superannuation fund:
+- (cb) is a person to whom the RSCT rules apply and who makes a retirement scheme contribution to a retirement savings scheme:
 - (d) Makes, holds, or disposes of, for the purpose of deriving assessable income, any investment:
 - (e) Is an employer to whom the FBT rules apply or is a person who provides any fringe benefit to any person who, in relation to any employer to whom the FBT rules apply, is an employee:
+- (eb) has a tax credit under section LH 2 of the Income Tax Act 2007:
+- (ec) is a listed research provider under section LH 15 of that Act:
 - (f) Is a company that is an imputation credit account company or a dividend withholding payment account company or a branch equivalent tax account company or a branch equivalent tax account person or a policyholder credit account company or a policyholder credit account person:
 - (fb) is a resident foreign trustee of a foreign trust in any income year,—
 
@@ -3155,7 +3154,12 @@ shall keep in New Zealand sufficient records in the English language to enable t
 - (j) Every foreign withholding payment dividend received by the person; and
 - (k) Every credit and debit to the imputation credit account or the dividend withholding payment account or the branch equivalent tax account or the policyholder credit account of the person, and the amount of any imputation credit or any dividend withholding payment credit attached to dividends paid by the person; and
 - (kb) Every credit and debit to the Maori authority credit account of the person and the amount of the Maori authority credit attached to taxable Maori authority distributions and dividends paid by the person; and
+- (kc) the amount of the person's tax credit under section LH 2 of the Income Tax Act 2007; and
+- (kd) the person's compliance with section LH 15(1) of that Act, if the person is a listed research provider under section LH 15 of that Act, to show—
+  - (i) they meet the start-up requirements and the other continuing requirements; and
+  - (ii) the amounts derived and incurred by them in performing the research and development activities on behalf of other persons; and
 - (l) Every specified superannuation contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the specified superannuation contribution and the occasion of making it; and
+- (lb) every retirement scheme contribution, and the taxable value of that contribution, made by the person to any retirement savings scheme, those records to include, without limiting the generality of the preceding provisions of this paragraph, details of the recipient of the retirement scheme contribution and the occasion of making it; and
 - (m) the financial position of the foreign trust,—
 
 and shall retain in New Zealand all such records for a period of at least 7 years after the end of the income year, or (for paragraphs [(k)](#DLM350462) and [(kb)](#DLM350462)) imputation year, to which they relate:
@@ -3194,12 +3198,14 @@ Provided that the Commissioner may, on application in writing being made to the 
   - (iii) a record of—
     - (A) the assets and liabilities of the foreign trust; and
     - (B) all entries from day to day of all sums of money received and expended by the trustee in relation to the foreign trust and the matters in respect of which the receipt and expenditure takes place; and
-    - (C) if the trust carries on a business, the charts and codes of accounts, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each income year in the administration of the trust.
+    - (C) if the trust carries on a business, the charts and codes of accounts, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each income year in the administration of the trust:
+- (e) for the purposes of subsection (2)(kc), other documents evidencing research and development activities.
 
 1976 No 65 s 428; 1994 No 76 s 73
 
 <details><summary>Amendment history</summary>
 
+- Section 22 heading: amended, on 19 December 2007, by [section 189(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1) (before paragraph (a)) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (1) (before paragraph (a)) was amended, as from 1 April 2005, by section [211(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words “income year” for the words “tax year” with application as from the income year corresponding to the 2005-06 tax year.
 - Subsection (1)(c)(ii) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
@@ -3218,11 +3224,17 @@ Provided that the Commissioner may, on application in writing being made to the 
 - Subsection (2) (before paragraph (a)) was amended, as from 1 April 2005, by section [211(2)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the expression “(2B),” after the word “subsections”.
 - Subsection (2)(b), (d), (g) and (h) was substituted by section 432(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (2)(b), (d) and (g) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the word “assessable” for the word “gross”.
+- Section 22(2)(cb): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 189(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(eb): inserted, on 19 December 2007, by [section 189(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(ec): inserted, on 19 December 2007, by [section 189(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(f) was amended, as from 1 April 2005, by section [211(2)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words “credit account person:” for the words “credit account person,—”.
 - Subsection (2)(fb) was inserted, as from 1 April 2005, by section [211(2)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2)(h) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “allowable”.
 - Subsection (2)(kb) was inserted by section [86(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186598) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004–05 income year.
+- Section 22(2)(kc): inserted, on 19 December 2007, by [section 189(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(kd): inserted, on 19 December 2007, by [section 189(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(l) was amended, as from 1 April 2005, by section [211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words “making it; and” for the words “making it,—”.
+- Section 22(2)(lb): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 189(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(m) was inserted, as from 1 April 2005, by section [211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2) (after the paragraphs) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” with application as from the income year corresponding to the 2005-06 tax year.
 - Subsection (2) (after the paragraphs) was amended, as from 1 April 2005, by section [211(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words “income year, or (for paragraphs (k) and (kb)) imputation year,” for the words “tax year” with application as from the income year corresponding to the 2005-06 tax year.
@@ -3243,6 +3255,8 @@ Provided that the Commissioner may, on application in writing being made to the 
 - Subsection (7)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart MF or sections ME 15 to ME 24 of the Income Tax Act 2004” for the words “Part MF or sections ME 15 to ME 24 of the Income Tax Act 1994”.
 - Subsection (7)(c) was amended, as from 1 October 2006, by section [211(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words “this Act:” for the words “this Act.”.
 - Subsection (7)(d) was inserted, as from 1 October 2006, by section [211(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(7)(d)(iii)(C): amended, on 19 December 2007, by [section 189(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(7)(e: added, on 19 December 2007, by [section 189(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -3543,11 +3557,24 @@ Every recipient who receives from any payer a payment of resident withholding in
 
 #### 28B Investor advising portfolio tax rate entity of portfolio investor rate
 
-An investor who notifies a portfolio tax rate entity that the prescribed investor rate for the investor and a portfolio calculation period is less than 33% must provide the investor's tax file number to the entity at the time of the notice
+<details><summary>Amendment history</summary>
+
+- Section 28B: repealed (with effect from 1 October 2007), on 19 December 2007, by [section 190](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172147) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 28B: inserted, on 1 October 2007, by [section 176](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401593) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1189110"></a>
+
+#### 28C Person advising retirement savings scheme of retirement scheme prescribed rate
+
+A person who gives a notice that the retirement scheme prescribed rate for the person and an income year is less than 39% must include the person's tax file number in the notice.
 
 <details><summary>Amendment history</summary>
 
-- Section 28B: inserted, on 1 October 2007, by [section 176](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401593) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 28C: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 192](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172150) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -3567,6 +3594,10 @@ An investor who notifies a portfolio tax rate entity that the prescribed investo
 - (h) The aggregate of the amount of the dividend and the amount of any imputation credit attached to that dividend:
 - (i) Where a dividend withholding payment credit is attached to the dividend, the information required to be included in the shareholder dividend statement in accordance with section [30](#DLM350780):
 - (ia) When a conduit tax relief credit is attached to the dividend, the information required to be included in the shareholder dividend statement in accordance with section [30A](#DLM350782):
+- (ib) the amount, if any, of the dividend paid to a retirement savings scheme as a retirement scheme contribution for the shareholder:
+- (ic) the name of the retirement savings scheme to which any retirement scheme contribution was paid:
+- (id) the amount, if any, of imputation credit used to satisfy a liability of the company for retirement scheme contribution withholding tax:
+- (ie) the amount, if any, of imputation credit remaining after the company has used an imputation credit in satisfying a liability for retirement scheme contribution withholding tax:
 - (j) Such other information as may be required by the Commissioner.
 
 (1B) An Australian imputation credit account company must use, in a shareholder dividend statement, the term **New Zealand imputation credit** to describe the quantity referred to in subsection [(1)(g)](#DLM350771).
@@ -3592,6 +3623,10 @@ An investor who notifies a portfolio tax rate entity that the prescribed investo
 - Subsection (1) was amended by section [59(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39076) Taxation (Remedial Matters) Act 1999 (1999 No 98) by substituting the words “conduit tax relief credit” for the words “conduit tax relief amount”, with application to dividends paid as from 1 April 1998.
 - Subsection (1) was amended by section [59(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39076) Taxation (Remedial Matters) Act 1999 (1999 No 98) by substituting the words “conduit tax relief credit” for the words “conduit tax relief amount”, with application to dividends paid as from 1 April 1998.
 - Subsection (1)(ia) was inserted by section [59(2)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39076) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application to dividends paid as from 1 April 1998.
+- Section 29(1)(ib): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 29(1)(ic): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 29(1)(id): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 29(1)(ie): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1B) was inserted, as from 1 April 2003, by section [106](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232673) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Subsection (1C) was inserted, as from 3 April 2006, by section [213(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370279) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005-06 tax year.
 - Subsection (1C)(b) was amended, as from 3 April 2006, by section [177(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401595) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the words “date of the emigration time” for the words “emigration date” with application as from the 2005–06 income year.
@@ -3691,6 +3726,10 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - (c) the name and address, and the tax file number if the number is known by the Maori authority, of the member to whom the distribution is made:
 - (d) the amount of the distribution made to the member, including what portion is a taxable distribution and what portion is a non-taxable distribution:
 - (e) the amount of a Maori authority credit attached to the distribution or treated as being attached to the distribution under section [NF 8A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
+- (eb) the amount, if any, of the distribution paid to a retirement savings scheme as a retirement scheme contribution for the shareholder:
+- (ec) the name of the retirement savings scheme to which any retirement scheme contribution was paid:
+- (ed) the amount, if any, of Maori authority credit used to satisfy a liability of the company for retirement scheme contribution withholding tax:
+- (ee) the amount, if any, of Maori authority credit remaining after the company has used an imputation credit in satisfying a liability for retirement scheme contribution withholding tax:
 - (f) such other information as the Commissioner may require.
 
 (2) A notice is treated as having been given to a member if the notice is—
@@ -3705,6 +3744,10 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Section 31 was substituted by section [88(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186700) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004–05 income year.
 - Subsection (1)(e) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by adding the words “of the Income Tax Act 2004”.
 - Subsection (1)(e) was amended, as from 1 April 2005, by section [179](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401597) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the expression “section NF 8A” for the expression “section NF 8B”.
+- Section 31(1)(eb): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 194(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 31(1)(ec): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 194(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 31(1)(ed): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 194(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 31(1)(ee): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 194(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -3719,12 +3762,12 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 (2) A portfolio tax rate entity must give to an investor in the entity who has a portfolio investor exit period a notice giving information that the Commissioner considers relevant for each portfolio calculation period in which the portfolio exit period falls, if the portfolio calculation period is more than a day.
 
-(2B) A notice required by subsection (2) must be given by the end of the month following the quarter in which the portfolio investor exit period ends.
+(2B) A portfolio tax rate entity must give a notice required by subsection (1) or (2) before the end of the 1-month period beginning after the end of the period to which the notice relates.
 
-(3) If subsections (1) and (2) do not apply to an investor in a portfolio tax rate entity, the entity must give to the investor in the entity a notice giving information that the Commissioner considers relevant—
+(3) If subsections (1) and (2) do not apply to an investor in a portfolio tax rate entity, the entity must give to the investor information that the Commissioner considers relevant for each tax year in a notice—
 
-- (a) for each tax year; and
-- (b) by the 30 June after the end of the tax year.
+- (a) by the 30 June after the end of the tax year, if paragraph (b) does not apply; or
+- (b) by the end of the second month following the month in which the corresponding income year for the portfolio tax rate entity ends, if the corresponding income year ends after the tax year.
 
 (4) A portfolio tax rate entity must at least once in each tax year give a notice to an investor in the entity requesting that the investor provide the entity with the investor's prescribed investor rate.
 
@@ -3735,7 +3778,9 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Section 31B(1)(a): repealed, on 1 October 2007, by [section 52(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 31B(1)(b): repealed, on 1 October 2007, by [section 52(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 31B(2): substituted, on 1 October 2007, by [section 52(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(2B): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 195](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172154) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 31B(2B): inserted, on 1 October 2007, by [section 52(3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(3): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 195](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172154) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 31B(3)(a): amended, on 1 October 2007, by [section 52(4)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 31B(3)(b): amended, on 1 October 2007, by [section 52(5)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 31B(4): amended, on 1 October 2007, by [section 52(6)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
@@ -3871,11 +3916,13 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 <a id="DLM351027"></a>
 
-#### 33 Annual returns of income
+#### 33 Returns of income
 
-(1) In each tax year, a taxpayer, other than a taxpayer to whom section [33A](#DLM351039) applies or a portfolio tax rate entity, must furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed.
+(1) In each tax year, a taxpayer, other than a taxpayer to whom section [33A](#DLM351039) applies or a portfolio tax rate entity who makes payments of income tax under [section HL 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [HL 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, must furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed.
 
 (1B) In an income year, a trust, society or institution to which section [CW 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [CW 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies, may furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed if the trust, society or institution receives a taxable Maori authority distribution.
+
+(1C) A portfolio tax rate entity or portfolio investor proxy who makes payments of income tax under [section HL 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [HL 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 must furnish to the Commissioner the returns for which the entity is responsible under [section 57B](#DLM351593).
 
 (2) A return must contain a notice of the assessment required to be made under section [92](#DLM354189).
 
@@ -3887,13 +3934,16 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Section 33 was substituted by section 433 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (2) was substituted by section [8(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431931) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
 - Section 33 was substituted, by section [192](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116776) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Section 33 heading: amended (with effect from 1 October 2007), on 19 December 2007, by [section 196(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - The heading to section 33 was amended by section [89(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by omitting the words “by taxpayers” with application as from the 2004–05 income year.
+- Section 33(1): amended (with effect from 1 October 2007), on 19 December 2007, by [section 196(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33(1): amended, on 1 October 2007, by [section 182](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401601) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “each tax year” for the words “an income year”.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “preceding tax year” for the words “preceding income year”.
 - Subsection (1B) was inserted by section [89(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004–05 income year.
 - Subsection (1B) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section CW 34 or CW 35 of the Income Tax Act 2004” for the words “section CB 4(1)(c) or section CB 4(1)(e) of the Income Tax Act 1994”.
 - Subsection (1B) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “preceding tax year” for the words “preceding income year”.
+- Section 33(1C): inserted (with effect from 1 October 2007), on 19 December 2007, by [section 196(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3) was inserted by section [89(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004–05 income year.
 
 </details>
@@ -3953,6 +4003,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
   - (ii) *\[Repealed\]*
   - (iii) beneficiary income; or
 - (d) *\[Repealed\]*
+- (db) has an amount of tax credit under section LH 2 of the Income Tax Act 2007; or
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
 - (g) *\[Repealed\]*
@@ -4045,6 +4096,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Subsection (2)(cb)(ii) was repealed by section [126(3)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356046) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Subsection (2)(d) was substituted by section [75(3)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 2001-02 income year.
 - Subsection (2)(d), (e) and (g) were repealed by section [107(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2002-03 income year.
+- Section 33A(2)(db): inserted, on 19 December 2007, by [section 197(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(f) was repealed by section [126(3)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356046) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Subsection (2)(h) was repealed by section [107(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2003-04 income year.
 - Subsection (2)(i) was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
@@ -4090,6 +4142,80 @@ A share user under a share-lending arrangement who pays a replacement payment to
 A return purporting to be made by or on behalf of any person shall for all purposes be deemed to have been made by that person or by that person's authority, as the case may be, unless the contrary is proved.
 
 1976 No 65 s 18
+
+<a id="DLM1189134"></a>
+
+#### 34B Commissioner to list tax agents
+
+(1) The Commissioner must compile and maintain a list of persons who are tax agents.
+
+(2) A person is eligible to be a tax agent if the person—
+
+- (a) prepares the returns of income required to be furnished for 10 or more taxpayers; and
+- (b) is 1 of the following:
+  - (i) a practitioner carrying on a professional public practice:
+  - (ii) a person carrying on a business or occupation in which returns of income are prepared:
+  - (iii) the Maori Trustee.
+
+(3) A person who is not a tax agent and who is eligible to be a tax agent may give a notice (the **application**) to the Commissioner in a form approved by the Commissioner—
+
+- (a) stating that the person wishes to be listed as a tax agent; and
+- (b) providing the information required by subsection (11), if the person is not a natural person; and
+- (c) providing any other information required by the Commissioner.
+
+(4) The Commissioner may request further information from the person (the **applicant**) making the application and obtain information relating to the applicant from other persons before deciding whether to list the applicant as a tax agent.
+
+(5) The Commissioner must list the applicant as a tax agent if the Commissioner is satisfied by the available information that—
+
+- (a) the applicant is entitled to make the application; and
+- (b) listing the applicant as a tax agent would not adversely affect the integrity of the tax system.
+
+(6) An applicant is listed as a tax agent from the date given in the Commissioner's notice informing the applicant of the Commissioner's decision to list the applicant as a tax agent.
+
+(7) The Commissioner must refuse to list an applicant as a tax agent if the Commissioner is satisfied that—
+
+- (a) the applicant is not entitled to make the application:
+- (b) listing the applicant as a tax agent would adversely affect the integrity of the tax system.
+
+(8) The Commissioner may remove a person from the list of tax agents if the Commissioner is satisfied that—
+
+- (a) the applicant is not eligible to be a tax agent:
+- (b) continuing to list the applicant as a tax agent would adversely affect the integrity of the tax system.
+
+(9) Before refusing to put a person on the list of tax agents, or removing a person from the list, the Commissioner must—
+
+- (a) give notice to the person of the Commissioner's reasons for the proposed decision:
+- (b) consider any arguments against the proposed decision that are provided by the person within the period, beginning from the day of the notice,—
+  - (i) of 30 days, unless subparagraph (ii) or (iii) applies; or
+  - (ii) allowed by the Commissioner of less than 30 days, if the Commissioner considers such a period is necessary to protect the integrity of the tax system; or
+  - (iii) allowed by the Commissioner of more than 30 days, if the Commissioner considers such a period is appropriate in the circumstances.
+
+(10) A person listed as a tax agent is removed from the list on the date of the Commissioner's notice that informs the person of the Commissioner's decision to remove the person from the list.
+
+(11) An entity that is not a natural person must provide to the Commissioner the information described in subsection (12) if the entity—
+
+- (a) makes an application under subsection (3):
+- (b) is a tax agent who—
+  - (i) has not made an application under subsection (3) and has not previously provided information to the Commissioner as required by this subsection:
+  - (ii) has previously provided information to the Commissioner as required by this subsection and that information is inaccurate.
+
+(12) The information that subsection (11) requires an entity to provide to the Commissioner consists of the names of the following persons:
+
+- (a) each person having the duties of tax manager, chief financial officer, chief executive officer, or director, if the entity is a body corporate other than a closely-held company:
+- (b) each shareholder of the entity, if the entity is a closely-held company:
+- (c) each partner in the entity, if the entity is a partnership:
+- (d) each member of the entity, if the entity is an unincorporated body.
+
+(13) An entity that is a tax agent and is required by subsection (11) to provide information to the Commissioner must provide the information by—
+
+- (a) the day 12 months after the day on which the [Taxation (Business Taxation and Remedial Matters) Act 2007](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171700) receives the Royal assent, if the entity has not made an application under subsection (3) and has not previously provided information to the Commissioner as required by subsection (11):
+- (b) the end of the 12-month period beginning from the first day on which the information most recently provided to the Commissioner as required by subsection (11) is inaccurate.
+
+<details><summary>Amendment history</summary>
+
+- Section 34B: inserted, on 19 December 2007, by [section 199](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172159) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
 
 <a id="DLM351125"></a>
 
@@ -4335,6 +4461,8 @@ An employer that is not required to furnish an employer monthly schedule electro
 - (b) Cancel any existing extension of time arrangement granted under subsection [(4)](#DLM351161) for the tax years for which the tax agent has not furnished the required number of tax returns by the dates specified by the Commissioner; and
 - (c) Cancel any existing extension of time arrangement granted under subsection [(4)](#DLM351161) for one or more returns, but not necessarily all returns, for the tax years for which the tax agent has not furnished the required number of tax returns by the dates specified by the Commissioner.
 
+(4B) If the Commissioner extends under subsection (4) the time for a person listed as a tax agent to furnish a return of income for a taxpayer and the person ceases to be a tax agent before the extension of time would have expired, the Commissioner must extend the taxpayer's time for furnishing the return to a date of 31 March on or after the date that would have applied if the person had continued to be a tax agent.
+
 (5) For the purposes of subsections [(3)](#DLM351161) and [(4)](#DLM351161),—
 
 - (a) Where the return required to be furnished by any taxpayer is a return for a year ending on 31 March, the time for furnishing that return shall not be extended or further extended to a time later than the 31 March that immediately succeeds that 31 March:
@@ -4355,6 +4483,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Subsection (4A) was substituted, as from 20 May 1999, by section [66(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28938) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Subsection (4A) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year”.
 - Subsection (4A)(b) and (c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax years” for the words “income years” wherever they appear.
+- Section 37(4B): inserted, on 19 December 2007, by [section 200](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172163) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6) was substituted by section 435 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (6) was repealed by section [14(2)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431943) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
 
@@ -4483,7 +4612,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 (3) Subsection [(4)](#DLM351186) applies if, apart from this section, a person is not required to furnish a return of income for a tax year and—
 
 - (a) For the whole or part of the tax year the person is issued with a family certificate of entitlement under subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
-- (b) After the end of the income year, the person applies to the Commissioner for a subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) credit or a family tax credit for that tax year.
+- (b) After the end of the income year, the person applies to the Commissioner for a subpart [KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) credit or a minimum family tax credit for that tax year.
 
 (4) A person must furnish a return to the Commissioner for the income year, whether or not the person derived income in the tax year, together with—
 
@@ -4503,6 +4632,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Subsection (3), before the paragraphs, was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “a tax year” for the words “an income year” wherever they appear.
 - Subsection (3)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (3)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart KD of the Income Tax Act 2004” for the words “Part KD of the Income Tax Act 1994”.
+- Section 41(3)(b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 202(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172165) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (3)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “subpart KD” for the words “Part KD”.
 - Subsection (4), before the paragraphs, was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “gross”.
@@ -4582,6 +4712,41 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Subsection (8) was amended, by section [195(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116780) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by omitting the words “assessable income” with application as from the 2002-03 income year.
 - Subsection (8) was amended by section [95(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186709) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by omitting the expression “, HK 14,” with application as from the 2004–05 income year.
 - Subsection (8) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+
+</details>
+
+<a id="DLM1189140"></a>
+
+#### 41B Return by person claiming rebate on redundancy payment
+
+(1) A person allowed a rebate under section KC 6 of the Income Tax Act 2004 may apply to the Commissioner for a refund.
+
+(2) An application under subsection (1) must be made in the manner required by the Commissioner, be signed by the person, and be accompanied by—
+
+- (a) any information the Commissioner requires, including—
+  - (i) the amount of the payment that is a redundancy payment under section KC 6 of the Income Tax Act 2004; and
+  - (ii) the name of the payer of the redundancy payment; and
+  - (iii) the date on which the redundancy payment was made; and
+- (b) written verification of the details referred to in paragraph (a), in a document signed by the payer of the redundancy payment or other form satisfactory to the Commissioner.
+
+(3) An application for a refund must be made in the period—
+
+- (a) beginning after the date of the redundancy payment; and
+- (b) ending with the day that is 4 years after the date of the redundancy payment.
+
+(4) When the Commissioner has considered an application for a refund, the Commissioner must, by notice, inform the taxpayer of the amount of the rebate allowed under section KC 6 of the Income Tax Act 2004 and of the amount of refund allowed.
+
+(5) A refund allowed under subsection (1) must be paid as if it were tax paid in excess.
+
+(6) A refund allowed under subsection (1), to the extent it exceeds the correct amount of refund, is recoverable as an excess credit of tax under [section 142D](#DLM356673).
+
+(7) [Part 7](#DLM354985) does not apply to a refund or an excess refund made under this section.
+
+(8) [Part 9](#DLM356110) applies to applications made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 41B: inserted, on 19 December 2007, by [section 203(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172166) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -4997,6 +5162,51 @@ to the Commissioner a remittance certificate showing the amount of specified sup
 
 </details>
 
+<a id="DLM1189145"></a>
+
+#### 48B Reconciliation statement for retirement scheme contribution withholding tax
+
+(1) If a retirement scheme contributor has made a retirement scheme contribution to a retirement savings scheme for a person in an income year, the retirement scheme contributor, or the retirement savings scheme acting on behalf of the retirement scheme contributor, must deliver to the Commissioner a reconciliation statement for the income year showing the information required by—
+
+- (a) subsection (2), relating to the person; and
+- (b) subsection (3), relating to the retirement scheme contributor.
+
+(2) The reconciliation statement must show the following information for the income year relating to the person referred to in subsection (1):
+
+- (a) the total amount of retirement scheme contribution withholding tax payable on retirement scheme contributions; and
+- (b) the total amount of imputation credits and Maori authority credits used in meeting the liability for retirement scheme contribution withholding tax; and
+- (c) the total amount of retirement scheme contribution withholding tax paid or payable other than by using imputation credits and Maori authority credits; and
+- (d) the amount of each retirement scheme contribution subject to retirement scheme contribution withholding tax; and
+- (e) the rate used to calculate the retirement scheme contribution withholding tax on the retirement scheme contribution; and
+- (f) the retirement scheme contribution withholding tax for the retirement scheme contribution; and
+- (g) the amount of imputation credits attached to the retirement scheme contribution; and
+- (h) the amount of imputation credits used to meet the liability for retirement scheme contribution withholding tax on the retirement scheme contribution; and
+- (i) the amount of Maori authority credits attached to the retirement scheme contribution; and
+- (j) the amount of Maori authority credits used to meet the liability for retirement scheme contribution withholding tax on the retirement scheme contribution; and
+- (k) the amount of retirement scheme contribution withholding tax remaining owing on the retirement scheme contribution after the use of imputation credits and Maori authority credits; and
+- (l) the amount of retirement scheme contribution withholding tax on the retirement scheme contribution paid other than by the use of imputation credits and Maori authority credits; and
+- (m) the tax file number, if a rate of less than 39% is used to calculate the retirement scheme contribution withholding tax on a retirement scheme contribution; and
+- (n) the amount of the imputation credits or Maori authority credits attached to the retirement scheme contribution that are not used to meet the liability for retirement scheme contribution withholding tax; and
+- (o) the total amount of non-resident withholding tax payable on retirement scheme contributions; and
+- (p) the amount of each retirement scheme contribution that is non-resident withholding income; and
+- (q) any other particulars the Commissioner may require.
+
+(3) The reconciliation statement must show the following information for the income year relating to the retirement scheme contributor referred to in subsection (1):
+
+- (a) the total amount of retirement scheme contributions for which retirement scheme contribution withholding tax is payable; and
+- (b) the total amount of retirement scheme contribution withholding tax payable on retirement scheme contributions; and
+- (c) the total amount of imputation credits used in meeting the liability for retirement scheme contribution withholding tax; and
+- (d) the total amount of Maori authority credits used in meeting the liability for retirement scheme contribution withholding tax; and
+- (e) the total amount of retirement scheme contribution withholding tax paid or payable other than by using imputation credits and Maori authority credits.
+
+(4) The reconciliation statement required by subsection (1) for an income year must be received by the Commissioner on or before the end of the second month following the end of the income year.
+
+<details><summary>Amendment history</summary>
+
+- Section 48B: inserted, on 19 December 2007, by [section 206(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
 <a id="DLM351544"></a>
 
 #### 49 Non-resident withholding tax deduction certificates and annual reconciliations
@@ -5299,7 +5509,7 @@ Every authorised savings institution shall, not later than 15 May in each year,�
 (1) A person who is a portfolio tax rate entity or portfolio investor proxy in a tax year and who has not made an election under [section HL 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [HL 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 for the tax year must perform the responsibilities referred to in subsection (4)—
 
 - (a) for a portfolio calculation period in the tax year; and
-- (b) by the end of the month beginning from the end of the month in which the portfolio calculation period ends.
+- (b) by the day that is the end of the month beginning from the end of the portfolio calculation period.
 
 (2) A person who is a portfolio tax rate entity or portfolio investor proxy in a tax year and who has made an election under [section HL 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 for the tax year must perform the responsibilities of a provisional taxpayer under the provisional tax rules.
 
@@ -5307,10 +5517,16 @@ Every authorised savings institution shall, not later than 15 May in each year,�
 
 - (a) for an investor with a portfolio investor exit period in the tax year,—
   - (i) for the portfolio investor exit period; and
-  - (ii) by the end of the month beginning from the end of the month in which the portfolio investor exit period ends; and
+  - (ii) by the day given by subsection (3B) for the portfolio investor exit period; and
 - (b) for the investors who hold portfolio investor interests at the end of the tax year,—
   - (i) for the tax year; and
   - (ii) by the end of the month beginning from the end of the tax year.
+
+(7) A person who is required to perform responsibilities under subsection (3)(a) for a portfolio investor exit period must perform the responsibilities by the day that is—
+
+- (a) the end of the 1-month period beginning from the end of the portfolio investor exit period, if paragraphs (b) and (c) do not apply; or
+- (b) the 15 January following the end of the portfolio investor exit period, if the portfolio investor exit period ends in November; or
+- (c) the end of the month beginning from the end of the month in which the portfolio investor exit period ends, if the day given by paragraph (a) does not exist.
 
 (4) The responsibilities of a person for each period are to—
 
@@ -5318,7 +5534,7 @@ Every authorised savings institution shall, not later than 15 May in each year,�
   - (i) the amount of the portfolio entity tax liability of the person for the period; and
   - (ii) *\[Repealed\]*
   - (iii) further information that the Commissioner considers relevant; and
-- (b) pay an amount of income tax equal to the portfolio entity tax liability of the person for the period.
+- (b) pay an amount of income tax for the tax year equal to the portfolio entity tax liability of the person for the period.
 
 (5) A person who is a portfolio tax rate entity or portfolio investor proxy in a tax year must file for the tax year a return in the prescribed form showing—
 
@@ -5335,13 +5551,28 @@ Every authorised savings institution shall, not later than 15 May in each year,�
   - (ii) the person is a portfolio tax rate entity or portfolio investor proxy at the end of that corresponding income year; or
 - (c) by the end of the second month following the month in which the entity ceases to be a portfolio tax rate entity or portfolio investor proxy, if the person ceases to be a portfolio tax rate entity or portfolio investor proxy in the corresponding year.
 
+(7) A person who is a portfolio tax rate entity or portfolio investor proxy and makes a payment of income tax under [section HL 23B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 for a period in an income year that is not included in a return required by subsection (3) must file a tax return for the period—
+
+- (a) in the prescribed form showing—
+  - (i) the amount of the payment for the period; and
+  - (ii) the information concerning the payment that would be required in a return under subsection (3); and
+  - (iii) further information that the Commissioner considers relevant; and
+- (b) by the day that is—
+  - (i) the end of the month beginning from the end of the month in which the period ends, if subparagraph (ii) does not apply; or
+  - (ii) the 15 January following the end of the period, if the period ends in November.
+
 <details><summary>Amendment history</summary>
 
 - Section 57B: inserted, on 1 October 2007, by [section 188](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401608) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 57B(1)(b): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 207(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 57B(3)(a)(ii): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 207(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 57B first subsection (7): inserted (with effect from 1 October 2007), on 19 December 2007, by [section 207(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 57B(4)(a)(ii): repealed, on 1 October 2007, by [section 55(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408507) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 57B(4)(b): amended (with effect from 1 October 2007), on 19 December 2007, by [section 207(8)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 57B(6)(a): substituted, on 1 October 2007, by [section 55(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408507) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 57B(6)(b): substituted, on 1 October 2007, by [section 55(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408507) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 57B(6)(c): added, on 1 October 2007, by [section 55(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408507) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 57B second subsection (7): added (with effect from 1 October 2007), on 19 December 2007, by [section 207(9)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -5466,6 +5697,8 @@ Provided that, unless the Commissioner requires, no person shall be required to 
 
 (1B) A resident foreign trustee of a foreign trust who makes the disclosure required by section [59B](#DLM351802) is exempt from the requirements of subsection [(1)](#DLM351807).
 
+(1C) A portfolio tax rate entity that does not make payments of tax under [section HL 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 is required to make a disclosure under subsection (1) in the prescribed form by the due date for the entity's return under [section 57B](#DLM351593) for the tax year.
+
 (2) The Commissioner may exempt any person or class of persons from the requirements of subsection [(1)](#DLM351807) where, in the opinion of the Commissioner, disclosure by that person or class or classes of persons is not necessary for the administration of the international tax rules.
 
 (3) The Commissioner may at any time cancel any exemption granted to any person or class or classes of persons under subsection [(2)](#DLM351807).
@@ -5481,6 +5714,7 @@ Provided that, unless the Commissioner requires, no person shall be required to 
 - Subsection (1) was amended, as from 1 April 2005, by section [131](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356052) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words “attributing interest in a foreign investment fund” for the words “interest in a foreign investment fund”.
 - Subsection (1)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (1B) was inserted, as from 1 October 2006, by section [222](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370297) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 61(1C): inserted (with effect from 1 October 2007), on 19 December 2007, by [section 208(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172174) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -5695,6 +5929,60 @@ If a conduit tax relief company attaches a conduit tax relief credit to a divide
 - Section 68C was inserted, as from 1 July 2007, by section [56](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408508) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 68C(3)(a): amended (with effect from 1 July 2007), on 19 December 2007, by [section 18(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107181) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 68C(4): substituted (with effect from 1 July 2007), on 19 December 2007, by [section 18(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107181) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1189156"></a>
+
+#### 68D Statements in relation to research and development tax credits: single persons
+
+(1) This section applies to a person who—
+
+- (a) is not a member of an internal software development group; and
+- (b) is not a partner in a partnership to which [section 68E](#DLM1189157) applies.
+
+(2) The person must furnish, in the form and electronic format prescribed by the Commissioner, a statement in relation to research and development tax credits under section LH 2 of the Income Tax Act 2007 that they claim for a tax year.
+
+(3) The statement described in subsection (2) must be furnished to the Commissioner no later than—
+
+- (a) the day that is 30 days after the last day for furnishing a return of income for the relevant tax year under [section 37](#DLM351161); or
+- (b) the day that is 2 years after the last day for furnishing a return of income for the relevant tax year under [section 37](#DLM351161), if—
+  - (i) that tax year is the 2008–09 or 2009–10 tax year; and
+  - (ii) the person has not claimed, in a return of income for that tax year, research and development tax credits under section LH 2 of the Income Tax Act 2007.
+
+(4) A person is treated as complying with this section for the purposes of section LH 2(1)(d) of the Income Tax Act 2007 before the last day for furnishing a statement under subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 68D: inserted, on 19 December 2007, by [section 209(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172175) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="DLM1189157"></a>
+
+#### 68E Statements in relation to research and development tax credits: internal software development groups and partnerships
+
+(1) This section applies to—
+
+- (a) an internal software development group:
+- (b) a partnership that chooses to apply this section.
+
+(2) The nominated member of an internal software development group or the partnership must furnish, in the electronic format prescribed by the Commissioner, a statement in relation to research and development tax credits under section LH 2 of the Income Tax Act 2007 that the members of the internal software development group or partners of the partnership claim for a tax year.
+
+(3) The statement described in subsection (2) must be furnished to the Commissioner no later than—
+
+- (a) the day that is—
+  - (i) 30 days after the latest day for any member of the internal software group or for the partnership to furnish a return of income or joint return of income for the relevant tax year under [section 37](#DLM351161); or
+  - (ii) such later day that the Commissioner may allow, if the Commissioner considers that a failure to meet the requirements of subparagraph (i) is a result of simple oversight; or
+- (b) the day that is 2 years after the latest day for any member of the internal software group or for the partnership to furnish a return of income or joint return of income for the relevant tax year under [section 37](#DLM351161), if—
+  - (i) that tax year is the 2008–09 or 2009–10 tax year; and
+  - (ii) no member or partner has claimed, in a return of income for that tax year, research and development tax credits under section LH 2 of the Income Tax Act 2007.
+
+(4) A member of an internal software development group and a partner in a partnership are treated as complying with this section for purposes of section LH 2(1)(d) of the Income Tax Act 2007 before the last day for furnishing a statement under subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 68E: inserted, on 19 December 2007, by [section 209(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172175) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -6174,7 +6462,7 @@ In addition to the returns mentioned in sections [33](#DLM351027), [41 to 44](#D
 - (c) The amounts of the source deductions or withholding deductions made in relation to the annual gross income for the tax year; and
 - (d) The amount of earner premium or earner levy deducted in respect of the person; and
 - (e) A calculation of the income tax liability of the person, including any tax payable or refund due; and
-- (ea) For a person to whom a certificate of entitlement has been issued under section [KD 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), particulars relating to family support and family plus; and
+- (ea) For a person to whom a certificate of entitlement has been issued under section [KD 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), particulars relating to Working for Families tax credits; and
 - (f) Any further particulars the Commissioner considers necessary.
 
 (3) Information required under subsection [(2)(ea)](#DLM352158) may be placed on a separate form and still remain part of the income statement.
@@ -6186,6 +6474,7 @@ In addition to the returns mentioned in sections [33](#DLM351027), [41 to 44](#D
 - Subsection (2)(a) and (b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by inserting the words “for the tax year” after the words “annual gross income”.
 - Subsection (2)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “annual gross income for the tax year” for the words “gross annual income”.
 - Subsection (2)(d) was amended, as from 1 April 2002, by section [338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by inserting, after the word “premium”, the words “or earner levy”. *See* Part [10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part [11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 80E(2)(ea): amended (with effect from 1 April 2007), on 19 December 2007, by [section 210(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172178) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(ea) was inserted by section [66(2)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39084) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from the 1999-2000 income year.
 - Subsection (2)(ea) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (3) was inserted by section [66(3)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39084) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from the 1999-2000 income year.
@@ -6485,16 +6774,28 @@ is conclusive of whether an event referred to in this Part has occurred.
 
 <a id="DLM352453"></a>
 
-#### 81B Disclosure of information concerning actions of tax advisor
+#### 81B Disclosure of information concerning tax advisor or person acting as tax agent
 
-Despite section [81](#DLM352409), the Commissioner may supply information to an approved advisor group about an action or omission—
+(1) Despite section [81](#DLM352409), the Commissioner may supply information to an approved advisor group about an action or omission—
 
 - (a) by a person who is, or purports to be, a member of the approved advisor group; and
 - (b) that the Commissioner considers to be a breach of a member's responsibilities under sections [20B to 20G](#DLM350419).
 
+(2) Despite [section 81](#DLM352409), the Commissioner may supply information about a person to an association or group if—
+
+- (a) the person is, or purports to be, a member of the association or group as a person who is in a business of preparing tax returns for other people; and
+- (b) the members of the association or group are subject to—
+  - (i) a professional code of conduct; and
+  - (ii) a disciplinary process that enforces compliance with the code of conduct; and
+- (c) the information—
+  - (i) is relevant to a decision of the Commissioner removing the person from the list of tax agents or refusing to list the person as a tax agent:
+  - (ii) in the Commissioner's opinion, is or would be relevant to a decision referred to in subparagraph (i).
+
 <details><summary>Amendment history</summary>
 
 - Section 81B was inserted, as from 21 June 2005, by section [134](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356055) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 81B heading: substituted, on 19 December 2007, by [section 221(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172189) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81B(2): added, on 19 December 2007, by [section 221(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172189) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -7033,11 +7334,11 @@ Where information is supplied to the Commissioner under section [85B(2)](#DLM352
 
 <a id="DLM352853"></a>
 
-#### 85G Disclosure of information in relation to family income assistance
+#### 85G Disclosure of information in relation to Working for Families tax credits
 
 (1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the department currently responsible for administering the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for the purpose of providing to the Commissioner information that the chief executive of that department considers necessary to enable the Commissioner to—
 
-- (a) commence paying family support credit payments to a qualifying person who has ceased to be entitled to a specified benefit, or as the case may be, ceased to be entitled to be paid a subpart KD credit under section [KD 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
+- (a) commence paying family tax credit payments to a qualifying person who has ceased to be entitled to a specified benefit, or as the case may be, ceased to be entitled to be paid a subpart KD credit under section [KD 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
 - (b) contact a person in order to invite the person to—
   - (i) apply for a credit of tax under section KD 2 or sections [KD 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [KD 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act; or
   - (ii) provide additional information so that the Commissioner may calculate the credit of tax:
@@ -7071,6 +7372,8 @@ Where information is supplied to the Commissioner under section [85B(2)](#DLM352
 <details><summary>Amendment history</summary>
 
 - Section 85G was inserted, as from 1 April 2005, by section [27(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299813) Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 85G heading: amended (with effect from 1 April 2007), on 19 December 2007, by [section 224(1)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85G(1)(a): amended (with effect from 1 April 2007), on 19 December 2007, by [section 224(1)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -7092,7 +7395,7 @@ Where information is supplied to the Commissioner under section [85B(2)](#DLM352
 
 <a id="DLM352869"></a>
 
-#### 85GC Use of information supplied under section 85GA
+#### 85GC Use of information supplied under section 85GB
 
 (1) If information is supplied to the Commissioner under section [85GB](#DLM352867), the Commissioner may use the information in connection with the exercise or performance of any of the Commissioner's duties, functions, or powers under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
 
@@ -7101,6 +7404,7 @@ Where information is supplied to the Commissioner under section [85B(2)](#DLM352
 <details><summary>Amendment history</summary>
 
 - Sections 85GB and 85GC were inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Section 85GC heading: amended, on 19 December 2007, by [section 225](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172197) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -7662,11 +7966,21 @@ then, in those circumstances,—
 
 #### 89J Where Commissioner accepts adjustment proposed by disputant
 
-If the Commissioner accepts, or is deemed to accept, an adjustment proposed by a disputant, and section [89L](#DLM353304) does not apply, the Commissioner must include or take account of the adjustment in a notice of assessment issued to the disputant.
+(1) If the Commissioner accepts or is deemed to accept an adjustment proposed by a disputant, and [section 89L](#DLM353304) does not apply, the Commissioner must include or take account of the adjustment in—
+
+- (a) a notice of assessment issued to the disputant; and
+- (b) any further notice of assessment or further amended assessment issued to the disputant.
+
+(2) Despite subsection (1), the Commissioner may issue a notice of assessment or an amended assessment that does not include or take into account an adjustment that the Commissioner has accepted, or is deemed to have accepted, if the Commissioner considers that the disputant in relation to the adjustment—
+
+- (a) was fraudulent:
+- (b) wilfully misled the Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Part 4A (comprising sections 89A to 89M) was inserted, as from 1 October 1996, by section [11](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392963) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 89J(1): substituted, on 19 December 2007, by [section 226](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172198) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 89J(2): added, on 19 December 2007, by [section 226](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172198) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -8036,6 +8350,7 @@ Provided that the acceptance by the Commissioner of a method under the provisos 
 
 - (a) How the yield to maturity method applies to a financial arrangement or class of financial arrangements under section [EW 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
 - (b) How the straight line method applies to a financial arrangement or class of financial arrangements under section [EW 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
+- (bb) the method that may be applied to determine the income derived or expenditure incurred for a financial arrangement or class of financial arrangements under section EW 15B(5)(c) or EW 15D(2)(d) of the Income Tax Act 2004:
 - (c) The market, the method, and the source of information, that a person may use to determine market value under section [EW 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
 - (d) The method for determining the income derived or expenditure incurred for a financial arrangement or class of financial arrangements under section [EW 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
 - (e) The alternative method that may be applied to determine the income derived or expenditure incurred for a financial arrangement or class of financial arrangements under either section [EW 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [EW 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
@@ -8065,6 +8380,7 @@ Provided that the acceptance by the Commissioner of a method under the provisos 
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “financial arrangements rules in subpart EW of the Income Tax Act 2004” for the words “accrual rules in Part EH Division 2 of the Income Tax Act 1994”.
 - Subsection (1)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section EW 16 of the Income Tax Act 2004” for the words “section EH 34(1)”.
 - Subsection (1)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section EW 17 of the Income Tax Act 2004” for the words “section EH 35”.
+- Section 90AC(1)(bb): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 227(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172199) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section EW 18 of the Income Tax Act 2004” for the words “section EH 36”.
 - Subsection (1)(d) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section EW 20 of the Income Tax Act 2004” for the words “section EH 38(1)”.
 - Subsection (1)(e) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section EW 16(2) or EW 20(2) of the Income Tax Act 2004” for the words “section EH 34(2) or EH 38(2)”.
@@ -8739,20 +9055,34 @@ Within 30 days of issuing a determination under section [91AAF](#DLM353642), the
 - (a) a type of attributing interest in a FIF for which a person may use the fair dividend rate method to calculate FIF income from the interest; or
 - (b) a type of attributing interest in a FIF for which a person may not use the fair dividend rate method to calculate FIF income from the interest.
 
-(2) In making a determination, the Commissioner must take into account the economic relationships created by the arrangement and the principles that—
+(2) In making a determination, the Commissioner may take into account the following:
 
-- (a) the fair dividend rate method may be used to calculate FIF income from an arrangement giving an investor an interest in the business profits and losses of a FIF:
-- (b) the fair dividend rate method should not be used to calculate FIF income from an arrangement giving an investor a return that is not dependent on the business profits and losses of a FIF.
+- (a) the principle that the fair dividend rate method should not be used for an attributing interest in a FIF that is economically equivalent to a loan denominated in New Zealand dollars:
+- (b) the extent to which the assets of a FIF—
+  - (i) are loans, fixed rate shares as defined in [section LF 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, or arrangements with a fixed economic return:
+  - (ii) are denominated in New Zealand dollars:
+  - (iii) have a value in New Zealand dollars that is substantially unaffected by variations in currency exchange rates:
+- (c) the compliance costs incurred by a person required to use the fair dividend rate method:
+- (d) arrangements affecting the assets of a FIF and interests held directly or indirectly in a FIF.
 
-(3) A determination made by the Commissioner under this section may be made for tax years that are specified in the determination but may not apply to a taxpayer for a date before the date of the determination unless the taxpayer would, in the absence of the determination, be subject to a shortfall penalty relating to the date and a tax position that is affected by the determination.
+(3) A determination may be made for income years specified in the determination.
+
+(3B) A determination does not apply for a person and an income year beginning before the date of the determination unless the person chooses that the determination apply for the income year.
 
 (4) A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
 
-(5) A determination made by the Commissioner under this section must be published in the *Gazette* within 30 days of the making of the determination.
+(5) The Commissioner must:
+
+- (a) notify the making of a determination in the *Gazette* within 30 days of the date of the determination; and
+- (b) publish the determination in a publication of the department as soon as possible.
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAO was inserted, as from 1 April 2007, by section [193](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401614) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 91AAO(2): substituted (with effect from 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(3): substituted (with effect from 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(3B): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(5): substituted (with effect from 1 April 2007), on 19 December 2007, by [section 228(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -8828,8 +9158,8 @@ In this Part—
   - (iv) section [91AAD](#DLM353636) or [91AAE](#DLM353638) in relation to livestock; or
   - (v) any of sections [91AAF to 91AAM](#DLM353642) in relation to depreciation; or
   - (vi) section [EA 3(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) in relation to accrual expenditure; or.
-- (f) Any Order in Council or regulation made under section [225](#DLM359308) of this Act or under any of the Acts listed in paragraphs [(a) to (e)](#DLM353688) of this subsection, except—
-  - (i) Any provision to the extent that it is or could be the subject of a determination referred to in paragraph [(e)](#DLM353688); or
+- (f) Any Order in Council or regulation made under section [225](#DLM359308) of this Act or under any of the Acts listed in paragraphs (a) to (eb) of this subsection, except—
+  - (i) Any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e) or (eb); or
   - (ii) Regulation [5(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) of the [Income Tax (Withholding Payments) Regulations 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) (which relates to exemption certificates for non-resident contractors), or any successor to that regulation.
 
 (1A) The Commissioner may make a binding ruling under section [91GB](#DLM354162).
@@ -8843,6 +9173,12 @@ In this Part—
 - (c) Prosecute any person; or
 - (d) Recover any debt owing by any person.
 
+(4) Despite subsection (1), the Commissioner may not make a binding ruling on the following provisions and matters:
+
+- (a) whether a person meets the eligibility requirements in section LH 3 of the Income Tax Act 2007:
+- (b) whether expenditure or depreciation loss meets the requirements of the definition of **eligible expenditure** in section LH 4 of that Act:
+- (c) whether an activity meets the requirements of the definition of research and development activities in section LH 7 of that Act.
+
 <details><summary>Amendment history</summary>
 
 - Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
@@ -8853,7 +9189,10 @@ In this Part—
 - Subsection (1)(e)(vi) was inserted, as from 23 September 1997, by section [74(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412697) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Subsection (1)(e)(iA) was substituted, as from 20 May 1999, by section [76(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28957) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Subsection (1)(eb) was inserted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 91C(1)(f): amended (with effect from 1 April 2005), on 19 December 2007, by [section 230(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91C(1)(f)(i): amended (with effect from 1 April 2005), on 19 December 2007, by [section 230(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1A) was inserted, as from 20 May 1999, by section [76(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28957) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91C(4): added, on 19 December 2007, by [section 230(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -10162,6 +10501,27 @@ by the partnership or the other group of persons, as the case may be.
 
 </details>
 
+<a id="DLM1189183"></a>
+
+#### 98B Assessment of retirement scheme contribution withholding tax
+
+(1) The Commissioner may, for any person who is chargeable with retirement scheme contribution withholding tax under section NEB 2 of the Income Tax Act 2004, make an assessment of the amount of the retirement scheme contribution on which, in the Commissioner's judgment, retirement scheme contribution withholding tax ought to be imposed and an assessment of the amount of that tax.
+
+(2) The person is liable to pay the tax so assessed except to the extent that the person establishes in proceedings challenging the assessment that the assessment is excessive or that the person is not chargeable with the tax assessed.
+
+(3) [Sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948) shall apply, so far as may be, with respect to an assessment made under subsection (1) of this section as if—
+
+- (a) in those sections, the term **taxpayer** included a person who is chargeable with retirement scheme contribution withholding tax; and
+- (b) in [section 113](#DLM354948), the term **tax already assessed** included retirement scheme contribution withholding tax already assessed under subsection (1) of this section.
+
+(4) An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, and [Part 8A](#DLM355922) of this Act shall apply accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 98B: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 231(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
 <a id="DLM354603"></a>
 
 #### 99 Assessment of resident withholding tax deductions
@@ -10471,6 +10831,12 @@ the Commissioner may not amend the assessment so as to increase the amount asses
 
 (1A) Unless subsection [(2)](#DLM354691) or section [108B](#DLM354915) applies, the Commissioner must not issue an income statement under Part [3A](#DLM352126) if 4 years have passed since the end of the tax year that follows the tax year to which the income statement would apply.
 
+(1B) Despite subsection (1), the Commissioner may not amend an assessment so as to increase an amount of research and development tax credit under section LH 2 of the Income Tax Act 2007 if—
+
+- (a) a taxpayer furnishes an income tax return for the 2008–09 or a later tax year; and
+- (b) 1 year has passed from the end of the tax year in which the taxpayer provides the tax return; and
+- (c) the taxpayer has not issued a notice of proposed adjustment to the Commissioner for an amount of research and development tax credit for the relevant tax year within the relevant response period.
+
 (1B) *\[Repealed\]*
 
 (2) If the Commissioner is of the opinion that a tax return provided by a taxpayer—
@@ -10499,6 +10865,8 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 - Subsection (1)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (1A) was inserted by section [28(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431977) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to income statements issued as from the 1999-2000 income year.
 - Subsection (1A) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” in both places they appear.
+- Section 108 first subsection (1B): inserted, on 19 December 2007, by [section 232(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172207) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 108 first subsection (1B)(b): amended, on 19 December 2007, by [section 232(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172207) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1B) was inserted, by section [213(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116802) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
 - Subsection (1B) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (1B) was repealed, as from 1 October 2005, by section [144(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356079) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.
@@ -10552,7 +10920,7 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 - (a) The time bar occurring under section 25 of the Income Tax Act 1976 after the period of 4 years from the end of the year in which the notice of original assessment was issued; and
 - (b) The time bar occurring under section [107A](#DLM354688) after the period of 4 years from the end of the year in which the notice of original assessment was issued; and
 - (c) The time bar occurring under section [108](#DLM354691) (as that section applied before it was amended by section [29](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392982) of the [Tax Administration Amendment Act (No 2) 1996](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392948)) after the period of 4 years from the end of the year in which the notice of original assessment was issued; and
-- (d) The time bar occurring under section [108](#DLM354691) (as amended by section [29](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392982) of the [Tax Administration Amendment Act (No 2) 1996](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392948)) after the period of 4 years from the end of the tax year in which the taxpayer provides a return of income; and
+- (d) The time bar occurring under [section 108(1)](#DLM354691) (as amended by section [29](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392982) of the [Tax Administration Amendment Act (No 2) 1996](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392948)) after the period of 4 years from the end of the tax year in which the taxpayer provides a return of income; and
 - (e) The time bar occurring under the former section [31](../1985/141-goods-and-services-tax-act-1985.md#DLM84366) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) (as that section applied on 30 September 1996) after the period of 4 years from the end of the month in which the GST return was provided or, as the case may be, the assessment made; and
 - (f) The time bar occurring under section [108A(1)](#DLM354908) after the period of 4 years from the end of the GST return period in which the GST tax return was provided.
 - (g) *\[Repealed\]*
@@ -10565,6 +10933,7 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 - Subsection (1B) was inserted, as from 21 December 2004, by section [116(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326400) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005.
 - Subsection (2) was amended, as from 18 December 2006, by section [194(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401617) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the words “An agreement under subsection (1)(a)” for the words “A waiver under subsection (1)”.
 - Subsection (2B) was inserted, as from 18 December 2006, by section [194(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401617) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 108B(3)(d): amended, on 19 December 2007, by [section 233(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172208) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3)(d) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
 - Subsection (3)(f) was amended, as from 21 December 2004, by section [116(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326400) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “in which the GST tax return was provided.” for the words “for which the GST return was provided or, as the case may be, the assessment made; and” with application for GST return periods beginning on or after 1 April 2005.
 - Subsection (3)(g) was repealed, as from 21 December 2004, by section [116(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326400) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for GST return periods beginning on or after 1 April 2005.
@@ -10683,7 +11052,7 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 
 #### 113 Commissioner may at any time amend assessments
 
-(1) Subject to section [89N](#DLM353314), the Commissioner may from time to time, and at any time, amend an assessment as the Commissioner thinks necessary in order to ensure its correctness, notwithstanding that tax already assessed may have been paid.
+(1) Subject to [sections 89N](#DLM353314) and [113D](#DLM1191205), the Commissioner may from time to time, and at any time, amend an assessment as the Commissioner thinks necessary in order to ensure its correctness, notwithstanding that tax already assessed may have been paid.
 
 (2) If any such amendment has the effect of imposing any fresh liability or increasing any existing liability, notice of it shall be given by the Commissioner to the taxpayer affected.
 
@@ -10691,6 +11060,7 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 
 <details><summary>Amendment history</summary>
 
+- Section 113(1): amended, on 19 December 2007, by [section 234(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172209) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1) was amended, as from 21 December 2004, by section [118(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326402) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “Subject to section 89N, the Commissioner may from time to time, and at any time, amend” for the words “The Commissioner may from time to time and at any time make all such alterations in or additions to” with application to amendments for which notices are issued on or after 1 April 2005.
 - Subsection (2) was amended, as from 21 December 2004, by section [118(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326402) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the word “amendment” for the words “alteration or addition” with application to amendments for which notices are issued on or after 1 April 2005.
 
@@ -10739,6 +11109,18 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 <details><summary>Amendment history</summary>
 
 - Sections 113B and 113C were inserted, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+
+</details>
+
+<a id="DLM1191205"></a>
+
+#### 113D Amended assessments for research and development tax credits
+
+If a taxpayer has issued a notice of proposed adjustment for their claim for an amount of research and development tax credit under section LH 2 of the Income Tax Act 2007 within the relevant response period, the Commissioner may not amend an assessment so as to increase the amount of tax credit by more than the adjustment proposed in the notice of proposed adjustment
+
+<details><summary>Amendment history</summary>
+
+- Section 113D: inserted, on 19 December 2007, by [section 235(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172210) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -11273,19 +11655,23 @@ The Governor-General may from time to time, by Order in Council,—
 (1) In a tax year other than a transitional year, and for the purposes of this Part, a new provisional taxpayer's residual income tax is treated as due and payable—
 
 - (a) in 3 equal instalments on the interest instalment dates B, D, and F for the taxpayer's corresponding income year, if [section MB 8(8)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 applies:
-- (b) in 2 equal instalments on the interest instalment dates C and F for the taxpayer's corresponding income year if [section MB 8(8)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies:
+- (b) in 2 equal instalments on the interest instalment dates, for the corresponding year,—
+  - (i) D and F, if section RC 9(9)(b)(i) applies; or
+  - (ii) C and F, if section RC 9(9)(b)(ii) applies:
 - (c) in 1 instalment on the interest instalment date F for the taxpayer's corresponding income year, if [section MB 8(8)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) applies.
 
 (2) In this section, a reference to an instalment classified by the letters A to F is a reference to an instalment date in the table in schedule 13, [part A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
 
 **Example**
 
-![Example section 120KC](166-tax-administration-act-1994/taxs120kcexample.jpg) Example: Section 120KC Mr Yellow, who has a March balance date, decides to change to a May balance date. The transitional year is 14 months long. He starts business on 31 July, estimating provisional tax at $15,000 for the income year. At the end of the year, Mr Yellow's residual income tax is $20,000. He is not subject to GST.<br>2007 2008 Transitional year<br>Apr May Jun Jul Aug Sept Oct Nov Dec Jan Feb Mar Apr May Jun starts business (no instalment) first instalment second instalment (final instalment)<br>Instalments in transitional year: 28th day of 5th, 9th, and 13th months after balance date, and final instalment on 28th day of month following fmal month in transitional year (s MB 20(2) and schedule 13, part B Income Tax Act 2004). But first business day falls within 30 days of the date that would be the first instalment, 28 August (s MB 20(4)(a) of that Act), so no instalment is due. The April instalment only is due on 7 May. Amounts payable on the instalment dates are calculated under s MB 22 of that Act. First instalment due 15 January: $15,000 x 4/14 = $4,285 Second instalment due 7 May: $15,000 x 8/14 - $4,285 = $4,286 Final instalment due 28 June: $15,000 - $8,571 = $6,429. Three interest start dates apply: 16 January, 29 April, and 29 June (s 20KD(2)). First instalment 15 January on RIT: $20,000 x 4/14 = $5,714 interest payable from 16 January on: ($5,714 - $4,285) = $1,429 Second instalment 7 May on RIT: $20,000 x 4/14 = $5,714 interest payable from 8 May on: ($5,714 - $4,286) = $1,428 Final instalment 28 June on RIT: $20,000 - ($5,714 + $5,714) = $8,572 interest payable from 29 June on RIT: ($8,572 - $6,429) = $2,143.
+![Example: Section 120KD](166-tax-administration-act-1994/taxs120kcexample.jpg) Example: Section 120KD Mr Yellow, who has a March balance date, decides to change to a May balance date. The transitional year is 14 months long. He starts business on 31 July, estimating provisional tax at $15,000 for the income year. At the end of the year, Mr Yellow's residual income tax is $20,000. He is not subject to GST. 2007 2008 Transitional year Apr May Jun Jul Aug Sept Oct Nov Dec Jan Feb Mar Apr May Jun starts business (no instalment) first instalment second instalment (final instalment) Instalments in transitional year: 28th day of 5th, 9th, and 13th months after balance date, and final instalment on 28th day of month following fmal month in transitional year (s MB 20(2) and schedule 13, part B Income Tax Act 2004). But first business day falls within 30 days of the date that would be the first instalment, 28 August (s MB 20(4)(a) of that Act), so no instalment is due. The April instalment only is due on 7 May. Amounts payable on the instalment dates are calculated under s MB 22 of that Act. First instalment due 15 January: $15,000 x 4/14 = $4,285 Second instalment due 7 May: $15,000 x 8/14 - $4,285 = $4,286 Final instalment due 28 June: $15,000 - $8,571 = $6,429. Three interest start dates apply: 16 January, 29 April, and 29 June (s 20KD(2)). First instalment 15 January on RIT: $20,000 x 4/14 = $5,714 interest payable from 16 January on: ($5,714 - $4,285) = $1,429 Second instalment 7 May on RIT: $20,000 x 4/14 = $5,714 interest payable from 8 May on: ($5,714 - $4,286) = $1,428 Final instalment 28 June on RIT: $20,000 - ($5,714 + $5,714) = $8,572 interest payable from 29 June on RIT: ($8,572 - $6,429) = $2,143.
 
 <details><summary>Amendment history</summary>
 
 - Section 120KC: inserted, on 1 October 2007, by [section 243(1)](#DLM355166)of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 120KC example: substituted, on 1 October 2007, by [section 196(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 120KC(1)(b): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 236(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172212) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Example heading: substituted (with effect from 1 October 2007), on 19 December 2007, by [section 237](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172213) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Example: substituted, on 1 October 2007, by [section 196(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -11293,9 +11679,9 @@ The Governor-General may from time to time, by Order in Council,—
 
 #### 120KD Provisional tax instalments in transitional years
 
-(1) For a transitional year to which schedule 13, [part B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 applies, the residual income tax of a provisional taxpayer, other than a person to whom [section 120KE(1)](#DLM355315) applies, is due and payable as determined under [sections MB 20 to MB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
+(1) For a transitional year to which schedule 13, [part B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 applies, the residual income tax of a provisional taxpayer, other than a person to whom [section 120KE(1)](#DLM355315) or (3) applies, is due and payable as determined under [sections MB 20 to MB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
 
-(2) A provisional taxpayer in a transitional year is liable for use of money interest for unpaid tax in relation to the instalments of provisional tax payable in the months set out in schedule 13, [part B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004. The date interest starts is the day after the 28th day of the month on which an instalment is payable.
+(2) A provisional taxpayer in a transitional year is liable for use of money interest for unpaid tax in relation to the instalments of provisional tax payable in the months set out in schedule 13, [part B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004. The date interest starts is the day after the day on which payment of the instalment is due under section RC 21 of that Act.
 
 (3) For the purposes of calculating the amount of interest due in relation to an instalment of provisional tax other than a final instalment, the amount of residual income tax payable on the instalment date is calculated using the formula—
 
@@ -11312,12 +11698,15 @@ The Governor-General may from time to time, by Order in Council,—
 
 **Example**
 
-![Example section 120KD](166-tax-administration-act-1994/taxs120kdexample.jpg) Example: Section 120KD<br>Dr Beige starts the income year (March balance date) using a GST ratio to determine the amount of provisional tax payable. He makes payments in June and August. On 10 September 2007, Dr Beige decides to change his determination method. He must then estimate his residual income tax for the income year (s MB 17(5) Income Tax Act 2004), and pay 2 instalments under the estimation method on instalment dates D and F (s MB 6(5) of that Act). Dr Beige provides a return for the income year that shows residual income tax of $30,000. Four interest start dates apply: for credit interest, the interest start date is 11 September 2007 (s 120KE(6)): for debit interest, the interest start dates are: 11 September for unpaid instalments under the GST ratio method (s 120KE(7)) 16 January 2008 for unpaid instalments under estimation method (s 120C(1)(a)(i)(A)) 8 May 2008 for unpaid instalments under estimation method (s 120C(1)(a)(i)(A)). 2007 2008-01-22 Apr May Jun Jul Aug Sept Oct Nov Dec Jan Feb Mar Apr May Ratio payments $2,000 $2,500 Changes determination method on 10 September Estimates provisional tax for year of $10,500 Estimate instalments $3,000 Files return for year and RIT is $30,000 Balance is $25,500 ($30,000 - $4,500) Estimation instalments: interest calculated on unpaid tax of: on 16 Jan 2008 on $9,750 ($12,750 - $3,000) (s 120C(2)(b)) on 8 May 2008 on $9,750 ($12,750 - $3,000) (s 120C(2)(b)).
+![Example: Section 120KE](166-tax-administration-act-1994/taxs120kdexample.jpg) Example: Section 120KE Dr Beige starts the income year (March balance date) using a GST ratio to determine the amount of provisional tax payable. He makes payments in June and August. On 10 September 2007, Dr Beige decides to change his determination method. He must then estimate his residual income tax for the income year (s MB 17(5) Income Tax Act 2004), and pay 2 instalments under the estimation method on instalment dates D and F (s MB 6(5) of that Act). Dr Beige provides a return for the income year that shows residual income tax of $30,000. Four interest start dates apply: for credit interest, the interest start date is 11 September 2007 (s 120KE(6)): for debit interest, the interest start dates are: 11 September for unpaid instalments under the GST ratio method (s 120KE(7)) 16 January 2008 for unpaid instalments under estimation method (s 120C(1)(a)(i)(A)) 8 May 2008 for unpaid instalments under estimation method (s 120C(1)(a)(i)(A)). 2007 2008-01-22 Apr May Jun Jul Aug Sept Oct Nov Dec Jan Feb Mar Apr May Ratio payments $2,000 $2,500 Changes determination method on 10 September Estimates provisional tax for year of $10,500 Estimate instalments $3,000 Files return for year and RIT is $30,000 Balance is $25,500 ($30,000 - $4,500) Estimation instalments: interest calculated on unpaid tax of: on 16 Jan 2008 on $9,750 ($12,750 - $3,000) (s 120C(2)(b)) on 8 May 2008 on $9,750 ($12,750 - $3,000) (s 120C(2)(b)).
 
 <details><summary>Amendment history</summary>
 
 - Section 120KD: inserted, on 1 October 2007, by [section 243(1)](#DLM355166)of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 120KD example: substituted, on 1 October 2007, by [section 197(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 120KD(1): amended (with effect from 1 October 2007), on 19 December 2007, by [section 238(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172214) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KD(2): amended (with effect from 1 October 2007), on 19 December 2007, by [section 238(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172214) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Example heading: substituted (with effect from 1 October 2007), on 19 December 2007, by [section 239](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172215) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Example: substituted, on 1 October 2007, by [section 197(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -11350,9 +11739,11 @@ The Governor-General may from time to time, by Order in Council,—
 
 (5) Subsections (6) and (7) apply if, under [section MB 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, a provisional taxpayer changes the way they determine the amount of provisional tax.
 
-(6) For credit interest, the taxpayer is entitled to use of money interest from the later of—
+(6) A taxpayer is not entitled to use of money interest for overpaid tax under [section 120D](#DLM355139) until the later of—
 
-- (a) the day after the date set out in [section MB 17(2) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), as applicable:
+- (a) the day after the date—
+  - (i) on which they notify the Commissioner under section RC 18(2); or
+  - (ii) set out in section RC 18(3) (as the case may be):
 - (b) the day after their last ratio instalment date.
 
 (7) For debit interest, the taxpayer is liable for use of money interest—
@@ -11365,6 +11756,7 @@ The Governor-General may from time to time, by Order in Council,—
 <details><summary>Amendment history</summary>
 
 - Section 120KE: inserted, on 1 October 2007, by [section 243(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370418) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120KE(6): substituted (with effect from 1 October 2007), on 19 December 2007, by [section 240(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172216) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -12752,7 +13144,7 @@ The purposes of this Part are—
 
 <a id="DLM356114"></a>
 
-#### 139A Late filing penalties
+#### 139A Late filing penalty for certain returns
 
 (1) This section applies to tax returns required to be furnished under sections [33](#DLM351027), [41 to 44](#DLM351186), and [79](#DLM352122) (in this Part, **annual tax returns**), the annual imputation return required to be furnished under section [69(1)](#DLM351858) and [(1B)(a)](#DLM351858) by an Australian imputation credit account company that is not required to furnish a return of income for a tax year, the reconciliation statement required to be provided under regulation 3 of the Accident Rehabilitation and Compensation Insurance (Earnings Definitions) Regulations 1992, and the employer monthly schedule required to be provided under section [NC 15(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
@@ -12779,9 +13171,17 @@ The purposes of this Part are—
 - (a) Send notice to a taxpayer that a late filing penalty may be imposed if a return specified in the notice is not filed; or
 - (b) Publicly notify that a late filing penalty may be imposed on taxpayers who omit to file the required return.
 
+(6) In the case of a late filing penalty for failing to file an employer monthly schedule by the due date, the Commissioner must—
+
+- (a) give notice to the taxpayer that a late filing penalty will be payable for a further failure to file an employer monthly schedule on time, if the taxpayer has filed on time all employer monthly schedules due for filing in the period—
+  - (i) beginning with the later of 1 April 1999 and the day 12 months before the due date; and
+  - (ii) ending before the due date; or
+- (b) give notice to the taxpayer that the penalty is payable, if the taxpayer has not filed on time all employer monthly schedules due for filing in the period referred to in paragraph (a).
+
 <details><summary>Amendment history</summary>
 
 - Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section [43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 139A heading: amended (with effect from 1 April 1999), on 19 December 2007, by [section 241(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1) was amended, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114), by inserting the words “or any successor to that regulation made under the Accident Insurance Act 1998”.
 - Subsection (1) was substituted, by section [32(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431981) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for the 1999-2000 and subsequent income years.
 - Subsection (1) was amended, as from 1 April 2003, by section [128(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words “the annual imputation return required to be furnished under section 69(1) and (1B)(a) by an Australian imputation credit account company that is not required to furnish a return of income for an income year,” before the words “the reconciliation statement”.
@@ -12797,6 +13197,7 @@ The purposes of this Part are—
 - Subsection (5) was amended by section [128(4)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words “annual imputation return or” before the words “employer monthly schedule”.
 - Subsection (5) was amended, as from 21 December 2004, by section [124](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326409) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words “annual imputation return or”.
 - Subsection (5)(a) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “written”.
+- Section 139A(6): added (with effect from 1 April 1999), on 19 December 2007, by [section 241(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -12950,6 +13351,9 @@ The purposes of this Part are—
 - (aa) in respect of an instalment date and a taxpayer to whom [sections MB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [MB 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 applies, means the lesser of—
   - (i) the amount calculated as payable under [sections MB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [MB 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act; and
   - (ii) the amount calculated as payable under [sections MB 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and [MB 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act if the taxpayer's residual income tax is substituted for item **residual income tax** in the formula in [section MB 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act.
+- (ab) for an instalment date and a taxpayer to whom section RC 11 of the Income Tax Act 2007 applies, means the lesser of—
+  - (i) the amount calculated under section RC 11 of that Act:
+  - (ii) the amount calculated as payable under section RC 11 of that Act, if the GST ratio is substituted for a GST ratio which is calculated using the taxpayer's residual income tax for the tax year and taxable supplies for the corresponding income year:
 - (b) In respect of a Commissioner-set instalment date, means the provisional tax payable on the Commissioner-set instalment date in accordance with section [119(4)(a)](#DLM354968).
 
 <details><summary>Amendment history</summary>
@@ -12975,6 +13379,7 @@ The purposes of this Part are—
 - Section 139C(2) **provisional tax payable** paragraph (aa)(ii): amended, on 1 October 2007, by [section 247(3)(d)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 139C(2) **provisional tax payable** paragraph (aa)(ii): amended, on 1 October 2007, by [section 247(3)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - provisional tax payable: paragraph (aa)(ii) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by inserting the words “of that Act” after the words “section MB 5A” and after the words “MB 5A(7)”.
+- Section 139C(2) **provisional tax payable** paragraph (ab): inserted (with effect from 1 October 2007), on 19 December 2007, by [section 245(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172225) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -13023,12 +13428,34 @@ For the purposes of determining a person's liability to pay a late payment penal
 - (a) further income tax that gives rise to the liability for further imputation penalty tax:
 - (b) additional income tax that gives rise to the liability for further imputation penalty tax.
 
+(3) The amount given by subsection (2) for the year ending 31 March 2010 is reduced by the amount of imputation penalty tax payable under [section 140BB](#DLM1191223).
+
 <details><summary>Amendment history</summary>
 
 - Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section [43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Subsection (1) was amended, as from 16 November 2004, by section [146(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356081) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by inserting the words “or additional income tax under section ME 9C of that Act” after the words “debit balance”.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Subsection (2) was substituted, as from 16 November 2004, by section [146(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356081) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 140B(3): added (with effect from 1 October 2007), on 19 December 2007, by [section 246 (1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172226) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="DLM1191223"></a>
+
+#### 140BB Imputation penalty tax payable in some circumstances
+
+(1) This section applies when a company has an end of year debit balance under section OA 3(3) and (4) of the Income Tax Act 2007 for its imputation credit account as at 31 March 2010, if the company is treated, for the purposes of this section, as only having—
+
+- (a) credits and balances to the extent to which they arise from memorandum account debits, credits, and balances, refunds, tax, tax credits, transfers, withholdings, or other items dealt with, arising, or calculated using an old company tax rate; and
+- (b) debits and balances to the extent to which the company has, as provided by section OZ 8 of the Income Tax Act 2007, attached imputation credits in excess of the 30/70 imputation ratio or the 30/70 combined imputation and dividend withholding payment ratio.
+
+(2) The company is liable for a special tax known as imputation penalty tax.
+
+(3) The amount of imputation penalty tax is 10% of the positive difference between zero and the end of year debit balance described in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 140BB: inserted (with effect from 1 October 2007), on 19 December 2007, by [section 247(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172227) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -13040,10 +13467,32 @@ For the purposes of determining a person's liability to pay a late payment penal
 
 (2) The amount of the dividend withholding payment penalty tax payable by a company is 10% of the amount of further dividend withholding payment that gives rise to the liability for the dividend withholding payment penalty tax.
 
+(3) The amount given by subsection (2) for the year ending 31 March 2010 is reduced by the amount of dividend withholding payment penalty tax payable under [section 140CA](#DLM1191227).
+
 <details><summary>Amendment history</summary>
 
 - Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section [43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Subsection (1) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 140C(3): added (with effect from 1 October 2007), on 19 December 2007, by [section 248(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172229) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="DLM1191227"></a>
+
+#### 140CA FDP penalty tax payable in some circumstances
+
+(1) This section applies when a company has an end of year debit balance under section OA 3(3) and (4) of the Income Tax Act 2007 for its FDP account as at 31 March 2010, if the company is treated, for the purposes of this section, as only having—
+
+- (a) credits and balances to the extent to which they arise from memorandum account debits, credits, and balances, refunds, tax, tax credits, transfers, withholdings, or other items dealt with, arising, or calculated using an old company tax rate; and
+- (b) debits and balances to the extent to which the company has, as provided by section OZ 8 of the Income Tax Act 2007, attached imputation credits in excess of the 30/70 FDP ratio or the 30/70 combined imputation and FDP ratio.
+
+(2) The company is liable to a special tax known as FDP penalty tax.
+
+(3) The amount of imputation penalty tax is 10% of the positive difference between zero and the end of year debit balance described in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 140CA: inserted (with effect from 1 October 2007), on 19 December 2007, by [section 249(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172230) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -13157,6 +13606,18 @@ the Commissioner may, for the purpose of imposing a penalty, treat an amount up 
 
 the Commissioner may, for the purpose of imposing a penalty, treat an amount up to the refund, or increased refund, of tax as though it were tax paid by the taxpayer referred to in paragraph [(a)](#DLM356406) in the return period, and in so doing reduce that taxpayer's tax shortfall.
 
+(7C) Subsection (7D) applies if—
+
+- (a) the Commissioner makes an adjustment to a taxpayer's tax position (**taxpayer A**) for a tax credit under section LH 2 of the Income Tax Act 2007 relating to internal software development as that term is defined in section LH 17 of that Act; and
+- (b) the adjustment described in paragraph (a) results in a tax shortfall; and
+- (c) the Commissioner makes an adjustment to another taxpayer's tax position (**taxpayer B**) for a tax credit under section LH 2 of that Act relating to internal software development as defined in section LH 17 of that Act; and
+- (d) the adjustment described in paragraph (c) is for the same tax year as the adjustment described in paragraph (a); and
+- (e) for taxpayer B, an entitlement to an amount of refund or increased refund of tax (the **refund amount**) results from the adjustment described in paragraph (c); and
+- (f) for the period to which the adjustments described in paragraphs (a) and (c) relate, taxpayer A and taxpayer B are members of the same internal software development group, as that term is defined in section LH 17 of that Act; and
+- (g) the tax credits described in paragraphs (a) and (c) relate to expenditure or depreciation loss under subpart LH incurred while taxpayer A and taxpayer B are members of the same internal software development group, as that term is defined in section LH 17 of that Act.
+
+(7D) If this subsection applies because of subsection (7C) of this Act, then, for the purposes of imposing a penalty, the Commissioner may treat an amount that is less than or equal to taxpayer B's refund amount, described in subsection (7C)(e), as an amount of tax paid by taxpayer A. Treating the amount as tax paid by taxpayer A for the purposes of imposing a penalty reduces taxpayer A's shortfall.
+
 (8) The Commissioner may treat the companies in a wholly-owned group as if they were a single taxpayer for the purposes of determining a tax shortfall.
 
 (9) If, in the application of subsection [(6)](#DLM356406), 2 types of tax have different return periods, the Commissioner may, for the purpose of determining a tax shortfall, specify that part of one or more return periods for one of the tax types is to be treated as the same return period for the other tax type.
@@ -13198,6 +13659,8 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 - Subsection (5) was substituted by section [92(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section [66(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412675) of that Act as to the application of this amendment as from 1 April 1997.
 - Subsection (7)(c) was amended by section [74(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70839) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “section OD 8(1)” for the expression “section OD 8”, with application as from 10 October 2000.
 - Subsection (7)(c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 141(7C): inserted, on 19 December 2007, by [section 250(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141(7D): inserted, on 19 December 2007, by [section 250(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (9) was amended by section [92(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412924) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by substituting the words “If, in the application of subsection (6),” for the word “If”. *See* section [66(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412675) of that Act as to the application of this amendment as from 1 April 1997.
 - Subsection (11) was substituted by section 474(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (11) was repealed, by section [227](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116818) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
@@ -13262,6 +13725,16 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 
 (1B) A taxpayer does not take an unacceptable tax position merely by making a mistake in the calculation or recording of numbers in a return.
 
+(1C) A taxpayer does not take an unacceptable tax position if—
+
+- (a) the taxpayer adopts IFRSs for the purposes of financial reporting before the 2007–08 income year; and
+- (b) the taxpayer's tax position relates to a period—
+  - (i) starting on and including the first day of the first income year for which a person adopts IFRSs for the purposes of financial reporting; and
+  - (ii) finishing on and including the last day of the 2006–07 income year; and
+- (c) a tax shortfall for a return period in the period described in paragraph (b) arises from actual or potential accounting under IFRSs; and
+- (d) the tax shortfall is due to an application of IFRSs which, if viewed objectively, passes the standard of being about as likely as not to represent acceptable accounting practice under IFRSs; and
+- (e) the taxpayer has fully-disclosed the IFRS-related tax position.
+
 (2) A taxpayer is liable to pay a shortfall penalty if the taxpayer takes an unacceptable tax position and the tax shortfall arising from the taxpayer's tax position is more than both—
 
 - (a) $20,000; and
@@ -13311,6 +13784,7 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 - Subsection (1) was substituted by section [94(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412926) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section [66(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412675) of that Act as to the application of this amendment as from 1 April 1997.
 - Subsection (1) was substituted by section [125(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186767) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Subsection (1B) was inserted by section [125(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186767) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
+- Section 141B(1C): inserted (with effect from 1 April 2007), on 19 December 2007, by [section 252(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2) was substituted by section [125(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186767) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Subsection (3) was amended by section 475(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words “that is shown as tax paid or payable, or as net losses of the taxpayer, or as a refund to which the taxpayer is entitled, in a tax return provided on time by the taxpayer for the return period.” for the words after paragraph (b) with application as from the 1997-98 income year.
 - Subsection (3) was amended by section [94(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412926) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by omitting the words “on time”. *See* section [66(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412675) of that Act as to the application of this amendment as from 1 April 1997.
@@ -13489,6 +13963,62 @@ Despite [sections 141A to 141E](#DLM356427), a provisional taxpayer who uses a G
 
 </details>
 
+<a id="DLM1191236"></a>
+
+#### 141ED Not paying employer monthly schedule amount
+
+(1) A taxpayer is liable to pay a shortfall penalty (referred to as a penalty for not paying employer monthly schedule amount) if—
+
+- (a) the taxpayer—
+  - (i) completes an employer monthly schedule showing an amount of tax (the **returned amount**) payable by the taxpayer to the Commissioner for the return period; and
+  - (ii) provides the employer monthly schedule to the Commissioner; and
+  - (iii) fails to pay to the Commissioner by the due date an amount owing to the Commissioner (the **unpaid amount**) of the returned amount; and
+- (b) the Commissioner, after the due date for the returned amount, gives to the taxpayer a notice (the **Commissioner's notice**)—
+  - (i) that the taxpayer is liable to pay a penalty for failing to pay the unpaid amount by the due date and how the penalty is calculated; and
+  - (ii) of the circumstances in which further penalties will be imposed and how a further penalty will be calculated; and
+  - (iii) of actions that the taxpayer may take to avoid the imposition of further penalties; and
+- (c) subsection (3) does not apply to the taxpayer.
+
+(2) Before giving to the taxpayer the first Commissioner's notice in relation to the returned amount, the Commissioner must give to the taxpayer a notice that a penalty may be imposed under this section if the unpaid amount is not paid.
+
+(3) A taxpayer is not liable to pay a penalty for not paying employer monthly schedule amount in relation to an unpaid amount if—
+
+- (a) the taxpayer is a receiver or liquidator—
+  - (i) appointed after the end of the return period referred to in subsection (1)(a); and
+  - (ii) having insufficient funds available to pay the unpaid amount:
+- (b) the taxpayer—
+  - (i) agrees with the Commissioner, before the penalty date under subsection (4) for the due amount, to an instalment arrangement (the **instalment arrangement**), of the same type as an instalment arrangement referred to in [section 177B](#DLM358355), to pay the unpaid amount; and
+  - (ii) pays the unpaid amount under the instalment arrangement.
+
+(4) A penalty payable for not paying employer monthly schedule amount in relation to an unpaid amount has a due date (the **penalty date**) that is—
+
+- (a) the date of the Commissioner's notice, if the penalty is the first penalty in relation to the returned amount; or
+- (b) one month after the penalty date for the preceding penalty, if paragraph (a) does not apply.
+
+(5) The amount of the penalty for not paying employer monthly schedule amount in relation to an unpaid amount is—
+
+- (a) 10% of the unpaid amount on the day before the penalty date, if the taxpayer—
+  - (i) fails to agree to an instalment arrangement with the Commissioner before the day that is 1 month after the penalty date; and
+  - (ii) fails to pay the unpaid amount before the day that is 1 month after the penalty date; or
+- (b) 10% of the unpaid amount on the day before the penalty date, if the taxpayer—
+  - (i) agrees to an instalment arrangement with the Commissioner before the penalty date; and
+  - (ii) fails to comply with the instalment arrangement before the day that is 1 month after the penalty date; or
+- (c) 5% of the unpaid amount on the day before the penalty date, if—
+  - (i) the taxpayer pays the unpaid amount, or agrees to an instalment arrangement with the Commissioner, after the penalty date and before the day that is 1 month after the penalty date; and
+  - (ii) paragraph (b) does not apply.
+
+(6) A taxpayer may be liable to pay more than 1 penalty for not paying employer monthly schedule amount arising from an employer monthly schedule.
+
+(7) The maximum amount of penalties under this section that may be imposed is 150% of the returned amount that is unpaid when the first penalty is imposed under this section.
+
+(8) If the penalty date for a penalty would, in the absence of this subsection, be a date in a month that does not exist in the month, the penalty date is the date of the last day in the month.
+
+<details><summary>Amendment history</summary>
+
+- Section 141ED: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 255(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172240) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
 <a id="DLM356485"></a>
 
 #### 141F Commissioner to determine portions in which shortfall penalty payable by taxpayer and officers of taxpayer
@@ -13633,7 +14163,9 @@ one shortfall penalty, calculated in accordance with this Part, may be imposed i
 
 (3) The level by which the shortfall penalty is reduced—
 
-- (a) For pre-notification disclosure is 75%:
+- (a) for pre-notification disclosure is—
+  - (i) 100%, if the shortfall penalty is for not taking reasonable care, for taking an unacceptable tax position, or for an unacceptable interpretation; or
+  - (ii) 75%, if subparagraph (i) does not apply:
 - (b) For post-notification disclosure is 40%.
 
 (4) A taxpayer is deemed to have been notified of a pending tax audit or investigation, or that the tax audit or investigation has started, if—
@@ -13658,6 +14190,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 - Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section [43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Subsection (1) was amended by section [130(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186775) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the expression “141EB” for the expression “141E” with application to an arrangement that a taxpayer enters into as from 26 March 2003.
+- Section 141G(3)(a): substituted (with effect from 17 May 2007), on 19 December 2007, by [section 256(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172247) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -13707,19 +14240,27 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 #### 141J Limitation on reduction of shortfall penalty
 
-If—
+(1) This section applies to a shortfall penalty payable by a taxpayer if—
 
-- (a) A taxpayer who is liable to pay a shortfall penalty makes a voluntary disclosure in accordance with section [141G](#DLM356604) or section [141H](#DLM356609); and
-- (b) The shortfall penalty is payable in respect of a temporary tax shortfall,—
+- (a) the taxpayer makes a voluntary disclosure; and
+- (b) the shortfall penalty is payable in respect of a temporary tax shortfall; and
+- (c) the shortfall penalty would be reduced under [section 141G](#DLM356604) or [141H](#DLM356609) in the absence of this section.
 
-the shortfall penalty—
+(2) The shortfall penalty is reduced by—
 
-- (c) Is to be reduced only once; and
-- (d) Will be reduced by 75%.
+- (a) 100%, if—
+  - (i) the shortfall penalty is for not taking reasonable care, for taking an unacceptable tax position, or for taking a tax position involving an unacceptable interpretation of a tax law; and
+  - (ii) the tax shortfall is voluntarily disclosed under [section 141G](#DLM356604) before notification of a pending tax audit or investigation; or
+- (b) 75%, if paragraph (a) does not apply.
+
+(3) A shortfall penalty to which this section applies is not reduced under any other section.
 
 <details><summary>Amendment history</summary>
 
 - Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section [43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 141J(1): substituted (with effect from 17 May 2007), on 19 December 2007, by [section 258(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172249) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141J(2): added (with effect from 17 May 2007), on 19 December 2007, by [section 258(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172249) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141J(3): added (with effect from 17 May 2007), on 19 December 2007, by [section 258(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172249) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
 
@@ -14081,7 +14622,8 @@ Deferrable tax is due and payable on the day which is the 30th day after the las
 - (c) A deduction of non-resident withholding tax:
 - (d) A deduction of resident withholding tax:
 - (e) A deduction of specified superannuation contribution withholding tax.
-- (f) a deduction of contribution that was payable under subpart [1](../2006/40-kiwisaver-act-2006.md#DLM379030) of Part 3 of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
+- (f) a deduction of contribution that was payable under subpart [1](../2006/40-kiwisaver-act-2006.md#DLM379030) of Part 3 of the KiwiSaver Act 2006:
+- (g) a deduction of retirement scheme contribution withholding tax.
 
 (6) No company is to be treated as having committed an offence under subsection [(1)(e)](#DLM356691) for knowingly not making a deduction of dividend withholding payment in respect of a dividend derived, if—
 
@@ -14114,7 +14656,9 @@ is liable on each occasion the person is convicted of that type of offence to—
 - Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section [43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section [2(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Subsection (2) was substituted, as from 25 November 2003, by section [134](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232915) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2003-04 income year.
 - Subsection (5)(b) was amended, as from 1 April 2002, by section [338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by adding the words “or a combined tax and earner levy deduction”. *See* Part [10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part [11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 143A(5)(f): amended (with effect from 1 April 2007), on 19 December 2007, by [section 262(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (5)(f) was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Section 143A(5)(g): added (with effect from 1 April 2007), on 19 December 2007, by [section 262(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6)(b)(i) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 
 </details>
@@ -17350,6 +17894,66 @@ An account called the Listed PAYE Intermediary Bank Account is established by th
 
 </details>
 
+<a id="DLM1191253"></a>
+
+#### 226B Business group amnesties
+
+(1) The Commissioner may declare an amnesty (a **business group amnesty**) under this section in relation to a group of persons, each of whom carries on a type of activity as the person's main business (the **affected business**), if the Commissioner considers that declaring the amnesty is consistent with—
+
+- (a) protection of the integrity of the tax system; and
+- (b) collection over time of the highest net revenue that is practicable within the law.
+
+(2) The Commissioner, when declaring a business group amnesty, must announce the days that begin and end the period for which the business group amnesty is available.
+
+(3) The Commissioner may change a day that begins or ends the period for which a business group amnesty is available by an announcement made on or before the day.
+
+(4) A person is eligible to benefit from a business group amnesty if the person—
+
+- (a) is carrying on the affected business when the amnesty becomes available; and
+- (b) has carried on the affected business throughout the period of 3 income years ending before the income year in which the amnesty becomes available; and
+- (c) has not previously benefited from a business group amnesty; and
+- (d) has not been notified of a pending tax audit or investigation before the amnesty becomes available.
+
+(5) During the period for which a business group amnesty is available, a person may give a notice to the Commissioner in a form prescribed by the Commissioner—
+
+- (a) stating that the person wishes to benefit from the amnesty; and
+- (b) stating that the person is carrying on the affected business; and
+- (c) stating the period for which, and the place at which, the person has carried on the affected business as a business; and
+- (d) providing a statement of assets and liabilities for the income year ending before the income year in which the business group amnesty becomes available; and
+- (e) giving details of actions and omissions relating to the business that the person considers might give rise to an assessment, amended assessment, or prosecution if the person did not benefit from the amnesty; and
+- (f) providing any other information required by the Commissioner.
+
+(6) A person who is eligible under subsection (4) and gives a notice under subsection (5) is a person (an affected person) who benefits from the amnesty.
+
+(7) The Commissioner may, as if the business group amnesty were not declared,—
+
+- (a) investigate the financial affairs of an affected person for the period of—
+  - (i) the income year ending before the income year in which the Commissioner declares the amnesty; and
+  - (ii) the income year in which the Commissioner declares the amnesty; and
+- (b) make an assessment or amended assessment of the affected person for the income years referred to in paragraph (a).
+
+(8) After an affected person gives a notice under subsection (5), the Commissioner must not, in relation to income years before the income years referred to in subsection (7)(a),—
+
+- (a) begin an investigation of the income and deductions of the affected person relating to the affected business:
+- (b) make an assessment or amended assessment of the affected person based on figures for income and deductions relating to the affected business that differ from the figures for income and deductions relating to the affected business included by the affected person in a return of income provided before the date of the notice under subsection (5), except if subsection (10) applies.
+
+(9) After an affected person gives a notice under subsection (5), the Commissioner must not begin under this or another Act a prosecution of the affected person for an action or omission before or in giving the notice if—
+
+- (a) the affected person provides information relating to the action or omission to the Commissioner; and
+- (b) subsection (10) does not apply.
+
+(10) The Commissioner may make an assessment, make an amended assessment, or bring a prosecution, that would otherwise be contrary to subsection (8) or (9), if the assessment or prosecution arises from an investigation of which the person is given notice, and that the Commissioner begins, before the affected person gives the notice under subsection (5).
+
+(11) The Commissioner must report in writing to the Minister on the results of a business group amnesty in a report accompanying a report under [section 141L](#DLM356635).
+
+(12) The Minister must lay a copy of the report before the House of Representatives at the same time as the report under [section 141L](#DLM356635).
+
+<details><summary>Amendment history</summary>
+
+- Section 226B: inserted, on 19 December 2007, by [section 268](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172260) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
 <a id="DLM359324"></a>
 
 ## Part 14 Transitional provisions and savings
@@ -17738,6 +18342,330 @@ This Act is the Taxation (Savings Investment and Miscellaneous Provisions) Act 2
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
+**Taxation (Business Taxation and Remedial Matters) Act 2007**
+
+19 December 2007
+
+see section 2
+
+#### 1 Title
+
+This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) Section [284](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172291) is treated as coming into force on 1 April 1995.
+
+(3) Sections [286](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172293) and [287](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172295) are treated as coming into force on 1 April 1997.
+
+(4) Sections [241(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) and [(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) and [269(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) are treated as coming into force on 1 April 1999.
+
+(5) Sections [281](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172288) and [282(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172289) are treated as coming into force on 1 April 2001.
+
+(6) Section [273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271), [(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271), and [(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) are treated as coming into force on 24 October 2001.
+
+(7) Section [285](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172292) is treated as coming into force on 1 April 2002.
+
+(8) Section [269(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) is treated as coming into force on 1 April 2003.
+
+(9) Section [133(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171977) is treated as coming into force on 4 June 2004.
+
+(10) Section [288(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172297) is treated as coming into force on 16 November 2004.
+
+(11) Sections [6](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171716), [7](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171719), [8](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171720), [9](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171721), [10](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171722), [13](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171725), [18](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171733), [19](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171735), [22](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171744), [23](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171745), [24](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171746), [25](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171747), [35](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171770), [39](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171781), [40](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171782), [41](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171783), [54](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171799), [55](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171800), [56](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171801), [76](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171839), [77](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171840), [79](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171842), [102](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171929), [128](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171971), [154](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172016), [165](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172027), [167](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172030), [182(25)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(28)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(33)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), and [(55)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [185(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172137), [230(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) and [(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204), and [272(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172270) are treated as coming into force on 1 April 2005.
+
+(12) Section [129(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171972) is treated as coming into force on 1 July 2005.
+
+(13) Sections [176](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172040) and [177](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172041) are treated as coming into force on 1 April 2006.
+
+(14) Sections [130](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171973), [182(44)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), and [185(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172137) are treated as coming into force on 1 December 2006.
+
+(15) Sections [4](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171708), [16](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171731), [26](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171753), [27](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171754), [31](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171760), [32](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171761), [38](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171780), [43](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171787), [44](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171789), [45](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171790), [46](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171791), [47](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171792), [49](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171794), [58](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171803), [59](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171804), [60](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171805), [61](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171818), [62](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171819), [63](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171820), [64](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171821), [65](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171822), [66](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171823), [67](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171824), [68](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171825), [69](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171826), [70](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171827), [71](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171830), [72](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171832), [73](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171833), [74](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171834), [80](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171843), [81](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171845), [82](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171850), [83](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171851), [84](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171862), [85](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171866), [87](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171868), [88](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171869), [89](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171870), [90](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171876), [91](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171884), [92](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171885), [94](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171887), [95](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171888), [96](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171889), [97](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171892), [100](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171915), [104](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171935), [131](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171975), [132](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171976), [135(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171979), [136](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171980), [138](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171998), [140](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172001), [153](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172015), [178](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172042), [179(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172063) and [(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172063), [181](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172065), [182(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(7)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(8)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(9)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(10)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(11)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(12)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(13)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(14)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(15)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(16)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(18)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(19)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(20)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(22)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(24)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(27)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(29)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(30)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(43)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(45)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(46)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(47)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(48)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) and [(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(49)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(50)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(51)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(52)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(53)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(54)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), and [(56)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [184](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172136), [189(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) and [(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146), [192](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172150), [193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152), [194(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153), [202](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172165), [210](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172178), [224(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194) and [(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194), [227(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172199), [228(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200) and [(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200), [231(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205), [252(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237), [262(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254), [295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333), [299](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172339), [300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341), [302](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172346), [304](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351), and [305](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353) are treated as coming into force on 1 April 2007.
+
+(16) Sections [156(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172018) and [(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172018), [256](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172247), [258](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172249), [273(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) and [(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271), and [274](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172274) are treated as coming into force on 17 May 2007.
+
+(17) Sections [50](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171795), [51](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171796), [52](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171797), [78](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171841), [101](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171918), and [182(17)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(26)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), and [(59)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) are treated as coming into force on 20 June 2007.
+
+(18) Sections [5](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171709), [12](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171724), [28](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171757), [29](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171758), [30](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171759), [34](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171769), [75](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171838), [98](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171894), [99](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171900), [103](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171930), [105](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171936), [106](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171937), [107](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171938), [108](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171941), [109](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171942), [110](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171951), [111](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171952), [112](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171953), [113](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171954), [114](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171955), [115](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171956), [116](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171957), [117](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171958), [118](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171959), [119](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171960), [120](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171962), [121](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171963), [122](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171964), [123](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171965), [124](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171967), [125](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171968), [126](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171969), [127](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171970), [134](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171978), [135(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171979), [139](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172000), [141](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172003), [142](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172004), [143](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172005), [144](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172006), [145](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172007), [146](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172008), [147](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172009), [148](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172010), [149](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172011), [150](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172012), [151](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172013), [152](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172014), [157](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172019), [158](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172020), [159](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172021), [160](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172022), [161](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172023), [162](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172024), [163](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172025), [164(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172026), [166(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172029), [168](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172032), [169](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172033), [170](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172034), [171](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172035), [172](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172036), [173](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172037), [174](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172038), [175](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172039), [179(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172063), [180](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172064), [182(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(23)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(31)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(35)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(36)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(37)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(38)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(39)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(40)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [(41)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), and [(42)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [186](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172138), [190](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172147), [195](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172154), [196(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155), [(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155), and [(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155), [207(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), [(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), [(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), [(8)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), and [(9)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), [208(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172174), [236](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172212), [237](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172213), [238](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172214), [239](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172215), [240](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172216), [245](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172225), [246](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172226), [247](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172227), [248](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172229), [249](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172230), and [279(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172284) are treated as coming into force on 1 October 2007.
+
+(19) Section [275](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172275) is treated as coming into force on 30 November 2007.
+
+(20) Sections [191](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172148), [193(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) and [(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152), [194(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) and [(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153), [196(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) and [(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155), [201](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172164), [203(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172166), [204(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172168), [205](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172169), [206(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) and [(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171), [207(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), [(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), [(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), [(7)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), and [(10)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172173), [208(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172174), [211](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172179), [212](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180), [213](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172181), [214](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172182), [215](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172183), [216](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172184), [217](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172185), [218](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172186), [219](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187), [222](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172190), [223](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172191), [224(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194), [(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194), and [(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172194), [227(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172199), [228(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172200), [231(2) to (4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172205), [241(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217), [242](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172218), [243](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221), [244](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172224), [250(1) to (3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172232), [251](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172236), [252(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237), [(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237), and [(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237), [253](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172238), [254](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172239), [255](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172240), [257](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172248), [259](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172250), [260](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172251), [261](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172252), [262(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254), [263](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172255), [264](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172256), [265](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172257), [266](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172258), [267](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172259), [269(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266) and [(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172266), [272(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172270), [278](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172283), [279(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172284), [290](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172304), [294](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172331), [307 to 318](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172356), [321 to 328](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172381), [330 to 342](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172400), [344 to 437](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172433), [438(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172636), [439 to 538](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172654), [540 to 549](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172919), [550(2) to (41)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) and [(43) to (68)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953), [551 to 553](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173053), [554(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173056) and [(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173056), and [555 to 562](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173060) come into force on 1 April 2008.
+
+(21) Sections [14](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171726), [15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171730), [21](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171740), [36](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171771), [37](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171772), [137](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171982), [182(32)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067), [183](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172135), [197(1) to (3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156), [198](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172157), [303](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172348), [319](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172377), [320](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172380), [329](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172397), [343](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172426), [438(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172636), [539](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172918), [550(42)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953), and [554(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173056) come into force on 1 July 2008.
+
+(22) Sections [220(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188), [293](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172310), [297](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172336), and [298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337) come into force on the earlier of the following:
+
+- (a) a date to be fixed by the Governor-General by Order in Council:
+- (b) 1 April 2009.
+
+(23) Section [229](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172201) comes into force on the earlier of the following:
+
+- (a) a date to be fixed by the Governor-General by Order in Council:
+- (b) 1 April 2010.
+
+## Part 2 Amendments to Tax Administration Act 1994
+
+#### 188 Interpretation
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) *Amendment incorporated in the principal Act*
+
+(3) *Amendment incorporated in the principal Act*
+
+(4) *Amendment incorporated in the principal Act*
+
+(5) *Amendment incorporated in the principal Act*
+
+(6) *Amendment incorporated in the principal Act*
+
+(7) Subsection (4) applies for the 2008–09 and 2009–10 income years.
+
+(8) Subsection (5) applies for the 2010–11 and later income years.
+
+#### 189 Keeping of business records
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) *Amendment incorporated in the principal Act*
+
+(3) *Amendment incorporated in the principal Act*
+
+(4) *Amendment incorporated in the principal Act*
+
+(5) *Amendment incorporated in the principal Act*
+
+(6) *Amendment incorporated in the principal Act*
+
+(7) Subsections (1) to (6) apply for the 2008–09 and later income years.
+
+#### 197 Annual returns of income not required
+
+(1) After section 33A(1)(a)(iiib), the following is inserted:
+
+> - (iiic) a personal service rehabilitation payment for a claimant under the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
+
+.
+
+2008-07-01
+
+Skeleton Tax Administration Act 1994
+
+remove text from subprovs (1)-(3) once this amendment has been compiled — replace with “amendment incorporated in principal act”
+
+(2) In section 33A(1)(a)(iv), “(iiib)” is replaced by “(iiic)”.
+
+(3) Section 33A(2)(d)(i) is replaced by the following:
+
+> - (i) a schedular payment, if it is not—
+>   - (A) an amount or proportion of a schedular payment for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007:
+>   - (B) income that is a personal service rehabilitation payment for a claimantunder the Injury Prevention, Rehabilitation, and Compensation Act 2001:
+
+.
+
+(4) *Amendment incorporated in the principal Act*
+
+(5) Subsection (4) applies for the 2008–09 and later income years.
+
+#### 202 Annual returns by persons who receive subpart KD credit
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2007–08 and later income years.
+
+#### 209 New sections 68D and 68E inserted
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+#### 210 Particulars to be included in income statement
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2007–08 and later income years.
+
+#### 224 Disclosure of information in relation to family income assistance
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) In section 85G(1)(a) and (4)(a) and (b), “family assistance credit” is replaced by “WFF tax credit” in all places in which it appears.
+
+2008-04-01
+
+Skeleton Tax Administration Act 1994
+
+remove text from subprovs (2) and (3) once this amendment has been compiled — replace with “amendment incorporated in principal act”
+
+(3) In section 85G(6), the defined term **family assistance credit** is replaced by the following:
+
+> **WFF tax credit** means an interim instalment of WFF tax credit
+
+.
+
+(4) Subsection (1) applies for the 2007–08 and later income years.
+
+(5) Subsections (2) and (3) apply for the 2008–09 and later income years.
+
+#### 230 Taxation laws in respect of which binding rulings may be made
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) *Amendment incorporated in the principal Act*
+
+(3) *Amendment incorporated in the principal Act*
+
+(4) Subsections (1) and (2) apply for the 2005–06 and later income years.
+
+(5) Subsection (3) applies for the 2008–09 and later income years.
+
+#### 232 Time bar for amendment of income tax assessment
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) *Amendment incorporated in the principal Act*
+
+(3) Subsection (1) applies for the 2008–09 and 2009–10 income years.
+
+(4) Subsection (2) applies for the 2010–11 and later income years.
+
+#### 233 Extension of time bars
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+#### 234 Commissioner may at any time amend assessments
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+#### 235 New section 113D inserted
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+#### 236 Residual income tax of new provisional taxpayer
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+#### 238 Provisional tax instalments in transitional years
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) *Amendment incorporated in the principal Act*
+
+(3) Subsections (1) and (2) apply for the 2008–09 and later income years.
+
+#### 240 Provisional tax and rules on use of money interest
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+#### 241 Late filing penalties
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) In section 139A(5), the words before paragraph (a) are replaced by the following:
+
+> (5) Except in the case of a late filing penalty resulting from an employer monthly schedule or from a tax return required under sections 16 to 18 of the Goods and Services Tax Act 1985, the Commissioner must, not less than 30 days before imposing a late filing penalty,—
+
+.
+
+2008-04-01
+
+Skeleton Tax Administration Act 1994
+
+remove text from subprov (2) once this amendment has been compiled — replace with “amendment incorporated in principal act”
+
+(3) *Amendment incorporated in the principal Act*
+
+(4) Subsections (1) and (3) apply for employer monthly schedules due on or after 1 April 1999.
+
+(5) Subsection (2) applies for a tax return required to be furnished under sections 16 to 18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008.
+
+#### 245 Late payment penalty and provisional tax
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+#### 246 Imputation penalty tax payable where end of year debit balance
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+#### 247 New section 140BB inserted
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+#### 248 Dividend withholding payment penalty tax payable where end of year debit balance
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+#### 249 New section 140CA inserted
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for the 2008–09 and later income years.
+
+#### 250 Tax shortfalls
+
+(1) In section 141(7)(b), “or a reduction in tax to pay” is inserted after “refund of tax”.
+
+2008-04-01
+
+Skeleton Tax Administration Act 1994
+
+remove text from subprovs (1)—(3) once this amendment has been compiled — replace with “amendment incorporated in principal act”
+
+(2) In section 141(7), in the words after paragraph (c), “or reduction,” is inserted after “increased refund,”.
+
+(3) After section 141(7), the following is inserted:
+
+> (7B) The Commissioner may exercise the discretion under subsection (7) in relation to a taxpayer and an associated person having a different return period if—
+>
+> - (a) subsection (7) would apply to the taxpayer in the absence of this subsection if the associated person's return period were the same as the taxpayer's return period; and
+> - (b) the taxpayer's return period affected by the adjustment referred to in subsection (7)(a) overlaps the associated person's return period affected by the adjustment referred to in subsection (7)(b); and
+> - (c) the taxpayer's tax position is not an abusive tax position and does not involve evasion or a similar act.
+
+(4) *Amendment incorporated in the principal Act*
+
+(5) Subsections (1) to (3) apply for tax positions taken on or after 1 April 2008.
+
+(6) Subsection (4) applies for the 2008–09 and later income years.
+
+#### 255 New section 141ED inserted
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for tax positions taken on or after 1 April 2008.
+
+#### 256 Reduction in penalty for voluntary disclosure of tax shortfall
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for voluntary disclosures made on or after 17 May 2007.
+
+#### 258 Limitation on reduction of shortfall penalty
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) Subsection (1) applies for voluntary disclosures made on or after 17 May 2007.
+
 **Notes**
 
 ### 1 General
@@ -17751,6 +18679,8 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): [section 18(1) and (2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107181)
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [Part 2](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172139)
 
 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [sections 52–55](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504)
 
