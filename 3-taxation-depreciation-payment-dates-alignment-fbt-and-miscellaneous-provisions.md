@@ -9,9 +9,15 @@ assent: "2006-04-03"
 
 # Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/3/en/2007-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/3/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 December 2007
 
 **Assent:** 3 April 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -411,41 +417,25 @@ After section [CE 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 #### 18 New heading and section CE 12 inserted
 
-After section CE 11, the following is added:
+<details><summary>Amendment history</summary>
 
-> ### Tax credits
->
-> #### CE 12 Tax credits under section LD 1B added to caregiver's income
->
-> **When this section applies**
->
-> (1) This section applies if a person is allowed under section LD 1B (Tax deductions from certain accident compensation payments: credit allowed to caregiver) a credit against the person's income tax liability for payments that the person receives for providing attendant care (as defined in Schedule 1, clause 12 of the Injury Prevention, Rehabilitation, and Compensation Act 2001) for a period in an income year.
->
-> **Income**
->
-> (2) An amount equal to the credit is income of the person in the income year.
->
-> income, income year, payment
+- Section 18: repealed, on 19 December 2007, by [section 292](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172308) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-.
+</details>
 
-2008-04-01
-
-[s CE 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM368857"></a>
 
 #### 19 Benefits, pensions, compensation, and government grants
 
-In section CF 1(2), in paragraph (f) of the definition of **accident compensation payment,** “of that Act” is replaced by “of that Act:” and the following is added:
+<details><summary>Amendment history</summary>
 
-> - (g) a payment under section 81(1)(b) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 paid by the Corporation (as defined in that Act) to a claimant for an income year
+- Section 19: repealed, on 19 December 2007, by [section 292](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172308) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-.
+</details>
 
-2008-04-01
-
-[s CF 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM368858"></a>
 
@@ -633,23 +623,13 @@ In section CF 1(2), in paragraph (f) of the definition of **accident compensatio
 
 #### 26 New section CW 28B inserted
 
-After section [CW 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the following is inserted:
+<details><summary>Amendment history</summary>
 
-> #### CW 28B Payment to claimant of certain accident compensation payments
->
-> **When this section applies**
->
-> (1) This section applies if a person receives a payment referred to in paragraph (g) of the definition of the term **accident compensation payment** in section CF 1(2) (Benefits, pensions, compensation, and government grants).
->
-> **Exempt income**
->
-> (2) The payment is exempt income of the person if the total amount of payments referred to in subsection (1) paid for the income year to the person is equal to or less than the total amount of payments paid for the income year by the person for attendant care (as defined in Schedule 1, clause 12 of the Injury Prevention, Rehabilitation, and Compensation Act 2001).
->
-> accident compensation payment, exempt income, income year, payment.
+- Section 26: repealed, on 19 December 2007, by [section 292](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172308) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-2008-04-01
+</details>
 
-[s CW 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM368875"></a>
 
@@ -1026,11 +1006,13 @@ In section [DE 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 #### 47 Heading to subpart DF
 
-In the heading to subpart [DF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), “**grants**” is replaced by “**grants and compensation**”.
+<details><summary>Amendment history</summary>
 
-2008-04-01
+- Section 47: repealed, on 19 December 2007, by [section 292](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172308) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-[Subpart DF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM369121"></a>
 
@@ -1046,29 +1028,13 @@ In the heading to subpart [DF](https://github.com/joshmcarthur/nz-legislation/bl
 
 #### 49 New section DF 4 added
 
-After section [DF 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the following is added:
+<details><summary>Amendment history</summary>
 
-> #### DF 4 Payment for attendant care by claimant receiving type of accident compensation payments
->
-> **When this section applies**
->
-> (1) This section applies if a person receives for an income year a payment of assessable income that is an accident compensation payment under paragraph (g) of the definition of that term in section CF 1(2) (Benefits, pensions, compensation, and government grants).
->
-> **Deduction**
->
-> (2) The person is allowed a deduction for the amount of a payment paid for the income year by the claimant to a caregiver for attendant care (as defined in Schedule 1, clause 12 of the Injury Prevention, Rehabilitation, and Compensation Act 2001).
->
-> **Link with subpart DA**
->
-> (3) This section supplements the general permission and overrides the capital limitation and private limitation for the amount described in subsection (2). The other general limitations still apply.
->
-> accident compensation payment, assessable income, capital limitation, general limitation, general permission, income year, payment, private limitation
+- Section 49: repealed, on 19 December 2007, by [section 292](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172308) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-.
+</details>
 
-2008-04-01
-
-[s DF 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM369125"></a>
 
@@ -2876,27 +2842,13 @@ After section [LB 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 #### 127 New section LD 1B inserted
 
-After section [LD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the following is inserted:
+<details><summary>Amendment history</summary>
 
-> #### LD 1B Tax deductions from certain accident compensation payments: credit allowed to caregiver
->
-> (1) This section applies if a person
->
-> - (a) receives payments
->   - (i) that are accident compensation payments, under paragraph (g) of the definition of that term in section CF 1(2), in respect of attendant care (as defined in Schedule 1, clause 12 of the Injury Prevention, Rehabilitation, and Compensation Act 2001) for a period; and
->   - (ii) from which a tax deduction is made under the Income Tax (Withholding Payments) Regulations 1979; and
-> - (b) pays to a caregiver payments for the provision to the person of attendant care for the period.
->
-> (2) The caregiver is allowed a credit against the caregiver's income tax liability for the tax year corresponding to the caregiver's income year that includes the period.
->
-> (3) The amount of the credit allowed under subsection (2) is the total tax deductions corresponding to the amount of the payments referred to in subsection (1)(a) that, excluding the tax deductions, equals the lesser of the following:
->
-> - (a) the total for the period of payments referred to in subsection (1)(a), excluding tax deductions:
-> - (b) the total for the period of payments referred to in subsection (1)(b), excluding adjustments under section CE 12.
+- Section 127: repealed, on 19 December 2007, by [section 292](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172308) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-2008-04-01
+</details>
 
-[s LD 1B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM369498"></a>
 
@@ -5752,17 +5704,13 @@ After section [NF 8A](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 #### 192 Meaning of source deduction payment: shareholder-employees of close companies
 
-(1) In section [OB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the section heading is replaced by “**Meaning of source deduction payment**”.
+<details><summary>Amendment history</summary>
 
-2008-04-01
+- Section 192: repealed, on 19 December 2007, by [section 292](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172308) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-[s OB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
 
-(2) In section [OB 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), “GC 14D” is replaced by “GC 14D, or an amount paid to a caregiver from monies paid to a claimant in respect of attendant care (as defined in Schedule 1, clause 12 of the Injury Prevention, Rehabilitation, and Compensation Act 2001) from which a tax deduction has been made under the Income Tax (Withholding Payments) Regulations 1979”.
-
-2008-04-01
-
-[s OB 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM370216"></a>
 
@@ -6354,45 +6302,25 @@ After section [30A](../1994/166-tax-administration-act-1994.md#DLM350782), the f
 
 #### 215 Annual returns of income not required
 
-(1) After section [33A(1)(a)(iiib)](../1994/166-tax-administration-act-1994.md#DLM351039), the following is inserted:
+<details><summary>Amendment history</summary>
 
-> - (iiic) income of a claimant that is a payment under section 81(1)(b) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 in respect of attendant care (as defined in Schedule 1, clause 12 of that Act) from which a tax deduction has been made in accordance with the Income Tax (Withholding Payments) Regulations 1979; or
+- Section 215: repealed, on 19 December 2007, by [section 292](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172308) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-.
+</details>
 
-2008-04-01
-
-[s 33A(1)(a)(iiic)](../1994/166-tax-administration-act-1994.md#DLM351039)
-
-(2) In section [33A(1)(a)(iv)](../1994/166-tax-administration-act-1994.md#DLM351039), “(iiib)” is replaced by “(iiic)”.
-
-2008-04-01
-
-[s 33A(1)(a)(iv)](../1994/166-tax-administration-act-1994.md#DLM351039)
+*\[Repealed\]*
 
 <a id="DLM370284"></a>
 
 #### 216 New section 33C inserted
 
-After section [33B](../1994/166-tax-administration-act-1994.md#DLM351120), the following is inserted:
+<details><summary>Amendment history</summary>
 
-> #### 33C Return not required for certain providers of attendant care services
->
-> (1) A natural person who derives income in an income year from providing attendant care services is not required to furnish a return of income for the income year if
->
-> - (a) the attendant care services are provided to a claimant who receives a payment under section 81(1)(b) of the Injury Prevention, Rehabilitation, and Compensation Act 2001; and
-> - (b) in accordance with the Income Tax (Withholding Payments) Regulations 1979, a tax deduction was made by the Corporation from each payment referred to in paragraph (a); and
-> - (c) the taxable income of the natural person for the income year does not exceed $9,500.
->
-> (2) In this section,
->
-> **attendant care services** means services that are the provision of attendant care as defined in Schedule 1, clause 12 of the Injury Prevention, Rehabilitation, and Compensation Act 2001
->
-> **Corporation** has the meaning provided in section 6 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+- Section 216: repealed, on 19 December 2007, by [section 292](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172308) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-2008-04-01
+</details>
 
-[s 33C](../1994/166-tax-administration-act-1994.md#DLM348342)
+*\[Repealed\]*
 
 <a id="DLM370290"></a>
 
@@ -8374,16 +8302,16 @@ s [204(2)](#DLM370252)
 >
 > For the purposes of counting months under this schedule, the number is reckoned as set out in section MB 20(5).
 
-**Legislative history**
+**Notes**
 
-19 May 2005 Introduction (Bill 268-1)
+### 1 General
 
-9 June 2005 First reading and referral to Finance and Expenditure Committee
+This is an eprint of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006. It incorporates all the amendments to the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-13 March 2006 Reported from Finance and Expenditure Committee (Bill 268-2)
+### 2 About this eprint
 
-16 March 2006 Second reading
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
-21 March 2006 Committee of the whole House (Bill 268-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-22 March 2006 Third reading
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 292](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172308)
