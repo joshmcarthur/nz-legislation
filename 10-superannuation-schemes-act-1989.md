@@ -9,9 +9,15 @@ assent: "1989-03-22"
 
 # Superannuation Schemes Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/10/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/10-superannuation-schemes-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/10/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 December 2007
 
 **Assent:** 22 March 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Treasury
 
@@ -95,6 +101,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 </details>
 
+**participation agreement** has the meaning given to it in [section 4(1)](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006
+
 **Registered superannuation scheme** or **registered scheme** means a superannuation scheme that, for the time being, is registered under this Act
 
 **Solicitor** means a person enrolled as a barrister and solicitor of the Court under or by virtue of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
@@ -116,6 +124,12 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 **Trust deed** means the trust deed that sets out the trusts governing a superannuation scheme, as amended from time to time.
 
 (2) For the purposes of this Act and any regulations made under this Act, a superannuation scheme shall be deemed to operate on the principle of unallocated funding if the contributions to the scheme are not allocated on a defined basis to individual members.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **participation agreement**: inserted, on 19 December 2007, by [section 105](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107347) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
 
 <a id="DLM143741"></a>
 
@@ -286,7 +300,9 @@ shall be effected otherwise than by way of amendment to the trust deed in accord
 
 #### 9BAA When Government Actuary may approve transfers without consent of members and beneficiaries
 
-(1) The requirement in section [9B](#DLM143758) to obtain the written consent of all the members and beneficiaries of a scheme does not apply if the Government Actuary approves the transfer under this section.
+(1) The requirement in section [9B](#DLM143758) to obtain the written consent of all or any of the members and beneficiaries of a scheme does not apply if the Government Actuary approves the transfer under this section.
+
+(1B) This section applies despite anything to the contrary in a scheme's trust deed.
 
 (2) The Government Actuary may approve the transfer if, and only if, the Government Actuary is satisfied that—
 
@@ -301,11 +317,19 @@ shall be effected otherwise than by way of amendment to the trust deed in accord
 - (a) have regard to the likely effect of the new scheme on benefits to members and beneficiaries as a whole; and
 - (b) have regard to any other matter that the Government Actuary considers relevant.
 
+(4B) For a transfer that the Government Actuary has approved,—
+
+- (a) each relevant member of the old scheme is treated as offering to be a member of the new scheme on the terms and conditions for that new scheme; and
+- (b) the trustee of the new scheme is treated as accepting the member's offer.
+
 (5) The Government Actuary may publish, in any form that the Government Actuary considers fit, guidance as to matters that the Government Actuary considers relevant under this section (including principles that the Government Actuary may use to decide whether to approve the transfer).
 
 <details><summary>Amendment history</summary>
 
 - Sections 9BAA and 9BAB were inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Section 9BAA(1): amended, on 19 December 2007, by [section 106(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107350) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 9BAA(1B): inserted, on 19 December 2007, by [section 106(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107350) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 9BAA(4B): inserted, on 19 December 2007, by [section 106(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107350) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -371,6 +395,24 @@ shall be effected otherwise than by way of amendment to the trust deed in accord
 
 - Section 9C was inserted, as from 1 April 1992, by section 21 Human Rights Commission Amendment Act 1992 (1992 No 16).
 - Subsection (2) has been amended by substituting a reference to the Human Rights Act (1993 No 82), being the corresponding enactment in force, for a reference to the repealed Human Rights Commission Act 1977 (1977 No 49)
+
+</details>
+
+<a id="DLM1144410"></a>
+
+#### 9D Implied term as to reduction of scheme insurance upon transfer out of complying superannuation fund
+
+(1) This section applies to a registered superannuation scheme (**scheme A**) if—
+
+- (a) scheme A provides or facilitates the provision of insurance (the **scheme insurance**) to a member or other beneficiary (the **person**); and
+- (b) the benefit of the scheme insurance is calculated by reference to contributions for the person held by a complying superannuation fund (the **contributions**); and
+- (c) an amount of contributions is transferred out of the complying superannuation fund to a complying superannuation fund or KiwiSaver scheme (other than scheme A).
+
+(2) A term is implied into the trust deed of scheme A. That term must have the effect of allowing the benefit of the person's scheme insurance to be reduced in proportion to the amount of contributions transferred out of the complying superannuation fund to a complying superannuation fund or KiwiSaver scheme (other than scheme A).
+
+<details><summary>Amendment history</summary>
+
+- Section 9D: inserted, on 19 December 2007, by [section 107](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107351) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -926,12 +968,16 @@ Notwithstanding the repeal of the Superannuation Schemes Act 1976 (as amended by
 
 (1) A person may apply to the Government Actuary for approval of a registered scheme as a complying superannuation fund for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
-(2) The application must be accompanied by all information relevant to the Government Actuary dealing with the application under section [35](#DLM144060).
+(2) The application must be accompanied by all information necessary to satisfy the Government Actuary of the matters referred to in [section 35](#DLM144060).
+
+(3) The application must include a copy of any participation agreements that have been ratified by employers of employees in the scheme as applicable to the registered scheme.
 
 <details><summary>Amendment history</summary>
 
 - Sections 34 to 45 were repealed, as from 1 October 1992, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) Superannuation Schemes Amendment Act 1992 (1992 No 131).
 - Sections 34 to 36 were inserted, as from 18 December 2006, by section [237](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401696) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 34(2): substituted (with effect from 1 April 2007), on 19 December 2007, by [section 108(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107357) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 34(3): added, on 19 December 2007, by [section 108(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107357) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -941,14 +987,16 @@ Notwithstanding the repeal of the Superannuation Schemes Act 1976 (as amended by
 
 (1) The Government Actuary must complete consideration of whether or not the relevant registered scheme is approved as a complying superannuation fund, within 28 days after receiving an application from a person under section [34](#DLM144057) and the relevant information required to accompany the application. The Government Actuary must approve a registered scheme if—
 
-- (a) the registered scheme and any relevant participation agreement evidence rules that subject the following to complying fund rules:
+- (a) the registered scheme and any relevant participation agreement contain rules that subject the following to complying fund rules:
   - (i) relevant contributions:
   - (ii) returns on relevant contributions:
   - (iii) relevant benefits; and
 - (b) *\[Repealed\]*
 - (c) the registered scheme has at least 20 members, treating all interests in the registered scheme or account held by persons associated under section [OD 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) as being held by 1 person; and
 - (d) the registered scheme is registered on or before 1 July 2007; and
-- (e) any relevant participation agreement is entered into on or before 1 July 2007.
+- (e) any relevant participation agreement is—
+  - (i) an agreement entered into on or before 1 July 2007:
+  - (ii) an agreement (the **successor participation agreement**) entered into after 1 July 2007, if it succeeds and replaces a participation agreement (the **prior agreement**) entered into on or before 1 July 2007 or entered into after 1 July 2007 as a successor participation agreement for an earlier prior agreement.
 
 (2) The Government Actuary must notify the person whether or not the relevant registered scheme is approved as a complying superannuation fund for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) as soon as practicable after completing consideration under subsection [(1)](#DLM144060).
 
@@ -956,12 +1004,22 @@ Notwithstanding the repeal of the Superannuation Schemes Act 1976 (as amended by
 
 (4) Approval notified under subsections [(2)](#DLM144060) and [(3)](#DLM144060) is effective on and after the date the Government Actuary must complete consideration under subsection [(1)](#DLM144060), or earlier, if consideration is completed earlier. The notices must contain the date on and after which approval is effective, under this subsection.
 
+(5) For the purposes of subsection (1)(e),—
+
+- (a) **participation agreement** includes a trust deed:
+- (b) a participation agreement (**agreement A**) succeeds and replaces another participation agreement if—
+  - (i) agreement A succeeds and replaces the other participation agreement due to the merger or acquisition of a party to the other participation agreement; or
+  - (ii) all relevant members of a scheme covered by agreement A transfer by virtue of [section 9BAA](#DLM143762) of the Superannuation Schemes Act 1989 to a scheme covered by the other participation agreement.
+
 <details><summary>Amendment history</summary>
 
 - Sections 34 to 45 were repealed, as from 1 October 1992, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) Superannuation Schemes Amendment Act 1992 (1992 No 131).
 - Sections 34 to 36 were inserted, as from 18 December 2006, by section [237](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401696) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 35(1)(a): amended (with effect from 1 July 2007), on 19 December 2007, by [section 109(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107358) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Subsection (1)(a) was substituted, as from 21 May 2007, by section [71(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408535) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19). *See* section [71(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408535) and [(3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408535) of that Act for the application provisions.
 - Subsection (1)(b) was repealed, as from 21 May 2007, by section [71(1)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408535) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19). *See* section [71(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408535) and [(3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408535) of that Act for the application provisions.
+- Section 35(1)(e): substituted (with effect from 1 July 2007), on 19 December 2007, by [section 109(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107358) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 35(5): added (with effect from 1 July 2007), on 19 December 2007, by [section 109(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107358) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -985,6 +1043,18 @@ Notwithstanding the repeal of the Superannuation Schemes Act 1976 (as amended by
 
 - Sections 34 to 45 were repealed, as from 1 October 1992, by section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/131-superannuation-schemes-amendment-act-1992.md) Superannuation Schemes Amendment Act 1992 (1992 No 131).
 - Sections 34 to 36 were inserted, as from 18 December 2006, by section [237](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401696) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+</details>
+
+<a id="DLM1144427"></a>
+
+#### 41 Transitional provision relating to lodging of participation agreements
+
+The trustees of every scheme that has been approved as a complying superannuation fund before the date of commencement of this section must send to the Government Actuary, within 28 days after that commencement date, a copy of any participation agreements that have been ratified by employers of employees in the scheme as applicable to the complying superannuation fund.
+
+<details><summary>Amendment history</summary>
+
+- First section 41: inserted, on 19 December 2007, by [section 110(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107363) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -1482,7 +1552,7 @@ The following matters must be specified in the annual report:
 - (l) the names of, and any changes to, the directors of any corporate trustee since the last annual report:
 - (m) if any of the benefits payable from the scheme are based on the investment return of scheme assets, a statement of the crediting rate or rates applied during the year:
 - (n) the registration date of the most recent prospectus for the scheme if a prospectus is required by the [Securities Act 1978:](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
-- (o) If the registered scheme is a complying superannuation fund for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md),—
+- (o) If the registered scheme is a complying superannuation fund,—
   - (i) the market value of assets subject to complying fund rules; and
   - (ii) the number of members to which the assets relate; and
   - (iii) the value of withdrawals subject to complying fund rules.
@@ -1494,6 +1564,7 @@ The following matters must be specified in the annual report:
 - Clause 1(f) was amended, as from 15 April 2004, by section [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) Superannuation Schemes Amendment Act 2004 (2004 No 33) by inserting the words “equalled or” before the word “exceeded”.
 - Clause 1(l) to (n) was inserted, as from 15 April 2004, by section [9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/33-superannuation-schemes-amendment-act-2004.md) Superannuation Schemes Amendment Act 2004 (2004 No 33).
 - Clause 1(n) was amended, as from 18 December 2006, by section [238](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401900) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the expression “1978:” for the expression “1978.”.
+- Schedule 2 clause 1(o): amended, on 19 December 2007, by [section 111(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107369) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Clause 1(o) was inserted, as from 18 December 2006, by section [238](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401900) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
@@ -1568,3 +1639,17 @@ Section [32](#DLM144055)
 - Schedule 4 was amended, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by omitting so much as relates to the “Credit Contracts Act 1981”. *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Superannuation Schemes Act 1989. It incorporates all the amendments to the Superannuation Schemes Act 1989 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 105 to 111](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107347)
