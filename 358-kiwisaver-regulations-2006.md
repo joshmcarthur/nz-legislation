@@ -2,6 +2,7 @@
 title: "KiwiSaver Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/358"
 number: "SR 2006/358"
+made: "2006-11-27"
 gazetted: "2006-11-30"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2006-11-30"
 
 # KiwiSaver Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2007-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 December 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered by the Ministry of Economic Development.
 
@@ -74,15 +81,27 @@ The documents provided in the application must—
 
 <a id="DLM418397"></a>
 
-#### 6 Purpose of annual report and annual return regulations
+#### 6 Purpose of annual return regulations
 
-Regulations [7 to 9](#DLM418398) provide for the annual report required under section [123](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the Act and the annual return required under section [125](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379136) of the Act.
+[Regulations 8](#DLM418399) and [9](#DLM418800) provide for the annual return required under [section 125](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379136) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: substituted, on 19 December 2007, by [section 113](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107372) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
 
 <a id="DLM418398"></a>
 
 #### 7 When annual report must be provided to Government Actuary
 
-The trustees of a KiwiSaver scheme must provide to the Government Actuary the annual report for the scheme within 28 days after its completion under section [123](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the Act and, if only abridged accounts are contained in the report, a copy of the annual accounts.
+<details><summary>Amendment history</summary>
+
+- Regulation 7: revoked, on 19 December 2007, by [section 114](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107374) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM418399"></a>
 
@@ -90,7 +109,7 @@ The trustees of a KiwiSaver scheme must provide to the Government Actuary the an
 
 (1) The trustees of a KiwiSaver scheme must provide the annual return for the scheme to the Government Actuary on or before 31 May 2008, and 31 May in each subsequent year.
 
-(2) The annual return must relate to the 12-month period ending on the immediately preceding 31 March. 9
+(2) The annual return must relate to the 12-month period ending on the immediately preceding 31 March.
 
 <a id="DLM418800"></a>
 
@@ -274,7 +293,7 @@ Each scheme provider agreement must cover the following matters (without limitin
 
 (3) Each instalment of the fee subsidy must be paid to the person who is the provider of the member's KiwiSaver scheme on each instalment date.
 
-(4) The provider must credit each instalment of the fee subsidy on a pro rata basis across the investment products of the KiwiSaver scheme to which the member has subscribed or been allocated.
+(4) The provider must use the contribution allocation for the member to credit each instalment of the fee subsidy across the investment products of the KiwiSaver scheme to which the member has subscribed or been allocated.
 
 (5) However, if the member has subscribed or been allocated to more than 1 investment product of a KiwiSaver scheme and 1 or more of those investment products contain unvested employer contributions or any other contributions that are not fully vested in the member, the provider of the KiwiSaver scheme must, to the extent practicable, credit the fee subsidy on a pro rata basis across only the investment products that do not contain those sorts of contributions.
 
@@ -283,6 +302,7 @@ Each scheme provider agreement must cover the following matters (without limitin
 <details><summary>Amendment history</summary>
 
 - Regulations 20 to 29 were inserted, as from 1 July 2007, by regulation [4](../2007/152-kiwisaver-amendment-regulations-2007.md#DLM439239) KiwiSaver Amendment Regulations 2007 (SR 2007/152).
+- Regulation 20(4): amended, on 19 December 2007, by [section 115](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107375) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -300,11 +320,15 @@ Each scheme provider agreement must cover the following matters (without limitin
 
 #### 21 Mortgage diversion facility
 
-The purpose of regulations [22 to 29](#DLM418827) is to provide for a mortgage diversion facility that allows contributions to be withdrawn from KiwiSaver schemes, and applied towards the payment of amounts that are secured by a mortgage over a member's principal residence, if the provider and the mortgagee choose to participate in the mortgage diversion facility.
+(1) The purpose of regulations [22 to 29](#DLM418827) is to provide for a mortgage diversion facility that allows contributions to be withdrawn from KiwiSaver schemes and complying superannuation funds, and applied towards the payment of amounts that are secured by a mortgage over a member's principal residence, if the provider and the mortgagee choose to participate in the mortgage diversion facility.
+
+(2) For the purposes of [regulations 22 to 29](#DLM418827), a reference to a KiwiSaver scheme is treated as including a reference to a complying superannuation fund and a reference to KiwiSaver contributions is treated as including a reference to complying superannuation fund contributions.
 
 <details><summary>Amendment history</summary>
 
 - Regulations 20 to 29 were inserted, as from 1 July 2007, by regulation [4](../2007/152-kiwisaver-amendment-regulations-2007.md#DLM439239) KiwiSaver Amendment Regulations 2007 (SR 2007/152).
+- Regulation 21(1): amended, on 19 December 2007, by [section 116(1)](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107376) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Regulation 21(2): added, on 19 December 2007, by [section 116(2)](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107376) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -401,13 +425,14 @@ A member of a KiwiSaver scheme whose mortgagee has agreed to participate in the 
 A provider of a KiwiSaver scheme who receives the information referred to in regulation [26](#DLM418836) must, if the provider agrees to participate in the mortgage diversion facility in respect of the member of the KiwiSaver scheme,—
 
 - (a) ensure that the member meets the criterion in section [229(2)(c)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379480) of the Act (which requires a 12-month minimum period before KiwiSaver contributions can be diverted); and
-- (b) ensure that each amount forwarded to the member's mortgagee complies with section [229(2)(i)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379480) of the Act (which requires the amount to be capped at no more than half of the person's contribution rate and to be a fixed dollar amount); and
+- (b) ensure that each amount forwarded to the member's mortgagee complies with section [229(2)(i)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379480) of the Act; and
 - (c) ensure that employer contributions are not diverted; and
 - (d) forward the diverted amount to the mortgagee as soon as practicable after receiving the amount.
 
 <details><summary>Amendment history</summary>
 
 - Regulations 20 to 29 were inserted, as from 1 July 2007, by regulation [4](../2007/152-kiwisaver-amendment-regulations-2007.md#DLM439239) KiwiSaver Amendment Regulations 2007 (SR 2007/152).
+- Regulation 27(b): amended, on 19 December 2007, by [section 117](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107377) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -446,6 +471,42 @@ The terms and conditions of the mortgage diversion facility referred to in these
 <details><summary>Amendment history</summary>
 
 - Regulations 20 to 29 were inserted, as from 1 July 2007, by regulation [4](../2007/152-kiwisaver-amendment-regulations-2007.md#DLM439239) KiwiSaver Amendment Regulations 2007 (SR 2007/152).
+
+</details>
+
+### Qualifying person for withdrawal for purpose of purchase of first home
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 19 December 2007, by [section 118](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107378) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1141414"></a>
+
+#### 30 Qualifying person
+
+For the purposes of [clause 8(3)(c)(ii)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379497) of schedule 1 of the KiwiSaver Act 2006, a person is a qualifying person if they hold a notice that complies with [regulation 31](#DLM1141415) and they have given their KiwiSaver scheme provider a copy of that notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30: added, on 19 December 2007, by [section 118](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107378) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1141415"></a>
+
+#### 31 Notice
+
+For the purposes of [regulation 30](#DLM1141414), a notice complies with this regulation if the notice—
+
+- (a) is in the name of the person:
+- (b) is signed by the Minister of Housing or a delegate:
+- (c) states that the Minister of Housing or delegate is satisfied that the income, assets, and liabilities of the person represent a financial position that would be expected of a person that has never held an estate in land (whether alone or as a joint tenant or tenant in common).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31: added, on 19 December 2007, by [section 118](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107378) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -928,3 +989,17 @@ These regulations come into force on 1 December 2006.
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 November 2006.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the KiwiSaver Regulations 2006. It incorporates all the amendments to the KiwiSaver Regulations 2006 as at 19 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 113 to 118](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107372)
