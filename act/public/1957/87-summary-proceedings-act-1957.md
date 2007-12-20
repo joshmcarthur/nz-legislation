@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2007-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 20 December 2007
 
 **Assent:** 24 October 1957
 
@@ -7239,7 +7239,7 @@ Section [6](#DLM311147)
 
 <a id="DLM314308"></a>
 
-### 1 Indictable offences under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
+### Part 1 Indictable offences under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
 
 |  |  |
 | --- | --- |
@@ -7367,7 +7367,7 @@ Section [6](#DLM311147)
 
 <a id="DLM314314"></a>
 
-### 2 Indictable offences under other enactments
+### Part 2 Indictable offences under other enactments
 
 | Title of Act | Section of Act | Offence |
 | --- | --- | --- |
@@ -7447,11 +7447,14 @@ Section [6](#DLM311147)
 |  | 216 | Bribery |
 |  | 217 | Treating |
 |  | 218 | Undue influence |
-|  | 219 | Payments for exhibition of election notices |
+|  |  |  |
 |  | 220 | Providing money for illegal purposes |
-|  | 221 | Advertisements for candidates and political parties |
+|  |  |  |
 |  | 221A | Electoral advertisements |
 |  | 222 | Procurement of voting by unqualified voters |
+| Electoral Finance Act 2007 | 65 | Requirements for election advertisements that promote parties or candidates |
+|  | 68 | Payment for exhibition of election advertisement |
+|  | 138 | Providing money for illegal purposes |
 | The [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) |  |  |
 | The [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) | 124(1) | Offences involving knowledge in relation to objectionable publications |
 |  | 127(4) | Offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable |
@@ -7617,6 +7620,9 @@ Section [6](#DLM311147)
 - The reference to the District Courts Act 1947 was amended by section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125) by substituting the word “District” for the word “Magistrates'”.
 - The reference to the Domestic Violence Act 1995 was inserted, as from 1 July 1996, by section 6 Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87). *See* clause [2](../../../secondary-legislation/pco-drafted/1996/147-summary-proceedings-amendment-act-commencement-order-no-2-1996.md#DLM212166) [Summary Proceedings Amendment Act Commencement Order (No 2) 1996](../../../secondary-legislation/pco-drafted/1996/147-summary-proceedings-amendment-act-commencement-order-no-2-1996.md#DLM212161) (SR 1996/147).
 - The reference to the Electoral Act 1956 was substituted, as from 15 November 2000, by section [81](../2000/48-referenda-postal-voting-act-2000.md#DLM74677) Referenda (Postal Voting) Act 2000 (2000 No 48) for the reference to the Electoral Act 1993.
+- Schedule 1 Part 2 Electoral Act 1993 section 219: repealed, on 20 December 2007, by section [150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 (2007 No 111).
+- Schedule 1 Part 2 Electoral Act 1993 section 221: repealed, on 20 December 2007, by section [150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 (2007 No 111).
+- Schedule 1 Part 2 Electoral Finance Act 2007: inserted, on 20 December 2007, by section [150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 (2007 No 111).
 - The reference to the Estate and Gift Duties Act 1968 (1968 No 35) was inserted, as from 1 January 1969, by section [95(6)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387445) of that Act. This reference was repealed by section 2(1)(b) Summary Proceedings Amendment Act 1996 (1996 No 66) with application as from the 1997-98 income year.
 - The reference to the Films, Videos, and Publications Classification Act 1993 was inserted, as from 22 February 2005, by section [46(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333759) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - The reference to the Financial Reporting Act 1993 was inserted, as from 1 July 1994, by section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106).
@@ -8082,13 +8088,15 @@ Section [214(1)](#DLM314306)
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 20 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Electoral Finance Act 2007 (2007 No 111): [section 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
