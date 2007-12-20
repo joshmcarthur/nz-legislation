@@ -9,9 +9,15 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2007-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 December 2007
 
 **Assent:** 17 August 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -55,19 +61,6 @@ This Act may be cited as the Electoral Act 1993.
 - (a) Means a person of or over the age of 18 years; but
 - (b) Where a writ has been issued for an election, includes, on or after the Monday immediately before polling day, a person under the age of 18 years if that person's 18th birthday falls in the period beginning on that Monday and ending on polling day:
 
-**anonymous**,—
-
-- (a) in relation to a constituency candidate donation as defined in section [210(9)](#DLM310304), means a donation that is made in such a way that the candidate does not know who made the donation:
-- (b) in relation to a party donation (as that term is defined in section [214F](#DLM310369)), means a donation that is made in such a way that none of the following knows who made the donation:
-  - (i) the candidates of the party to which the donation is made:
-  - (ii) the persons involved in the administration of the affairs of that party
-
-<details><summary>Amendment history</summary>
-
-- anonymous: this definition was inserted, as from 28 February 2002, by section [3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) Electoral Amendment Act 2002 (2002 No 1).
-
-</details>
-
 **Bribery** has the meaning assigned to that term by section [216](#DLM310400) of this Act
 
 **By-election** means any election other than a general election
@@ -101,7 +94,7 @@ This Act may be cited as the Electoral Act 1993.
 
 **Constituency candidate** means a person who has been nominated as a candidate for a seat in the House of Representatives representing an electoral district
 
-**Corrupt practice** means any act declared by this Act to be a corrupt practice
+**corrupt practice** means any act declared by this Act or the Electoral Finance Act 2007 to be a corrupt practice
 
 **Corrupt Practices List**, in relation to any district, means the Corrupt Practices List made out for that district under section [100](#DLM309131) of this Act
 
@@ -134,17 +127,6 @@ This Act may be cited as the Electoral Act 1993.
 **District** or **electoral district** or **electorate** means a General electoral district or a Maori electoral district constituted under this Act
 
 **Election** means an election of a member of the House of Representatives
-
-**election expenses**,—
-
-- (a) in relation to a candidate at an election, has the meaning given to it in section [213](#DLM310318):
-- (b) in relation to a party that is registered under Part [4](#DLM308569), has the meaning given to it in section [214B](#DLM310339)
-
-<details><summary>Amendment history</summary>
-
-- Election expenses: this definition was substituted, as from 28 February 2002, by section [3(2)](../2002/1-electoral-amendment-act-2002.md#DLM128680) Electoral Amendment Act 2002 (2002 No 1).
-
-</details>
 
 **Elector**, in relation to any district, means a person registered, or qualified to be registered, as an elector of that district
 
@@ -194,7 +176,7 @@ This Act may be cited as the Electoral Act 1993.
 
 </details>
 
-**Illegal practice** means any act declared by this Act to be an illegal practice
+**illegal practice** means any act declared by this Act or the Electoral Finance Act 2007 to be an illegal practice
 
 **issuing officer**, in relation to a polling place, means the manager of the polling place or a person authorised, under section [158(3)(a)](#DLM309695), to issue ballot papers in the polling place
 
@@ -391,6 +373,17 @@ he or she shall not by reason of that membership be deemed to be a public servan
 
 1956 No 107 s 2; 1975 No 28 s 6(2)(a), (b); 1979 No 12 s 3(a), (b); 1980 No 29 ss 2(1)-(4), 3(2), 5(2), (3); 1981 No 120 s 44(2); 1983 No 104 s 2(1); 1986 No 16 s 7(1); 1988 No 34 s 12; [1988 No 159](../1988/159-external-relations-act-1988.md#DLM138397) s [14(1)](../1988/159-external-relations-act-1988.md#DLM138741); 1990 No 1 s 2(1), (3)-(6)
 
+<details><summary>Amendment history</summary>
+
+- Section 3(1) **anonymous**: repealed, on 20 December 2007, by [section 4(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
+- anonymous: this definition was inserted, as from 28 February 2002, by section [3(4)](../2002/1-electoral-amendment-act-2002.md#DLM128680) Electoral Amendment Act 2002 (2002 No 1).
+- Section 3(1) **corrupt practice**: substituted, on 20 December 2007, by [section 4(2)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 3(1) **election expenses**: repealed, on 20 December 2007, by [section 4(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
+- Election expenses: this definition was substituted, as from 28 February 2002, by section [3(2)](../2002/1-electoral-amendment-act-2002.md#DLM128680) Electoral Amendment Act 2002 (2002 No 1).
+- Section 3(1) **illegal practice**: substituted, on 20 December 2007, by [section 4(3)](../2007/113-electoral-amendment-act-2007.md#DLM1093345) of the Electoral Amendment Act 2007 (2007 No 113).
+
+</details>
+
 <a id="DLM308101"></a>
 
 ## Part 1 Electoral Commission
@@ -399,12 +392,13 @@ he or she shall not by reason of that membership be deemed to be a public servan
 
 #### 4 Electoral Commission
 
-(1) For the purposes of this Act, there is hereby established a Commission to be called the Electoral Commission.
+(1) For the purposes of this Act and the Electoral Finance Act 2007, there is hereby established a Commission to be called the Electoral Commission.
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1): amended, on 20 December 2007, by [section 5](../2007/113-electoral-amendment-act-2007.md#DLM1093350) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subsection (2) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -432,7 +426,7 @@ The principal functions of the Electoral Commission shall be—
 - (a) To carry out such duties in relation to the registration of political parties and political party logos as are prescribed by Part [4](#DLM308569) of this Act:
 - (b) To supervise political parties' compliance with the financial disclosure requirements of this Act:
 - (ba) To carry out such duties in relation to Parliamentary election programmes as are prescribed by Part [6](../1989/25-broadcasting-act-1989.md#DLM158148) of the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364):
-- (c) To supervise political parties' compliance with the requirements of this Act relating to the filing of returns of election expenses:
+- (c) to supervise political parties' and third parties' compliance with the requirements of the Electoral Finance Act 2007:
 - (d) To promote public awareness of electoral matters by means of the conduct of education and information programmes or by other means:
 - (e) To consider and report to the Minister or to the House of Representatives on electoral matters referred to the Electoral Commission by the Minister or the House of Representatives.
 
@@ -440,6 +434,7 @@ The principal functions of the Electoral Commission shall be—
 
 - Section 5 was substituted, as from 6 December 1995, by section [3](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370810) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Paragraph (ba) was inserted, as from 1 July 1996, by section [2](../1996/54-electoral-amendment-act-no-2-1996.md#DLM392939) Electoral Amendment Act (No 2) 1996 (1996 No 54).
+- Section 5(c): substituted, on 20 December 2007, by [section 6](../2007/113-electoral-amendment-act-2007.md#DLM1093351) of the Electoral Amendment Act 2007 (2007 No 113).
 
 </details>
 
@@ -505,12 +500,9 @@ The Electoral Commission must act independently in performing its statutory func
 
 (3A) That person is not an employee of the Commission, despite section [10](../2004/115-crown-entities-act-2004.md#DLM329649) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(4) The Electoral Commission shall, for the purposes of its jurisdiction under sections [69 to 80](../1989/25-broadcasting-act-1989.md#DLM158150) of the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364), consist of—
+(4) *\[Repealed\]*
 
-- (a) The members who hold office under subsection [(1)](#DLM308116) of this section; and
-- (b) Two persons (not being public servants directly connected with the administration of this Act or the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) or members of the House of Representatives), who shall be appointed by the Governor-General on the nomination of the House of Representatives, as members of the Electoral Commission, one of those members being nominated to represent the Government and one to represent Opposition parties.
-
-(5) For the purposes of its jurisdiction under section [80A](../1989/25-broadcasting-act-1989.md#DLM158913) of the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364), the Electoral Commission consists only of the members who hold office under subsection [(1)](#DLM308116).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -520,8 +512,10 @@ The Electoral Commission must act independently in performing its statutory func
 - Subsections (2A) and (2B) were inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 - Subsection (3) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 - Subsection (3A) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 8(4): repealed, on 20 December 2007, by [section 7(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093352) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subsection (4) was inserted, as from 1 July 1996, by section [3](../1996/54-electoral-amendment-act-no-2-1996.md#DLM392940) Electoral Amendment Act (No 2) 1996 (1996 No 54). *See* section [10](../1996/54-electoral-amendment-act-no-2-1996.md#DLM392947) of that Act as to the transitional provision relating to membership of the Electoral Commission.
 - Subsection (4) was amended, as from 7 December 2004, by section [4(1)](../2004/99-electoral-amendment-act-2004.md#DLM322665) Electoral Amendment Act 2004 (2004 No 99) by substituting the words “sections 69 to 80” for the expression “Part 6”.
+- Section 8(5): repealed, on 20 December 2007, by [section 7(2)](../2007/113-electoral-amendment-act-2007.md#DLM1093352) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subsection (5) was inserted, as from 7 December 2004, by section [4(2)](../2004/99-electoral-amendment-act-2004.md#DLM322665) Electoral Amendment Act 2004 (2004 No 99).
 
 </details>
@@ -536,16 +530,9 @@ The appointment of a Judge as a member of the Electoral Commission, or service b
 
 #### 10 Term of office
 
-(1) *\[Repealed\]*
-
-(1A) A member of the Electoral Commission appointed under section [8(4)(b)](#DLM308116) holds office for 12 months or any shorter period stated in the notice of appointment, despite section [32(1)(b)](../2004/115-crown-entities-act-2004.md#DLM329959) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
-
-(2) *\[Repealed\]*
-
-(3) Section [32(3)](../2004/115-crown-entities-act-2004.md#DLM329959) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not apply to a member of the Electoral Commission appointed under section [8(4)(b)](#DLM308116).
-
 <details><summary>Amendment history</summary>
 
+- Section 10: repealed, on 20 December 2007, by [section 8](../2007/113-electoral-amendment-act-2007.md#DLM1093353) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subsection (1) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 - Subsection (1A) was inserted, as from 1 July 1996, by section [4(1)](../1996/54-electoral-amendment-act-no-2-1996.md#DLM392941) Electoral Amendment Act (No 2) 1996 (1996 No 54).
 - Subsection (1A) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
@@ -555,32 +542,28 @@ The appointment of a Judge as a member of the Electoral Commission, or service b
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM308134"></a>
 
-#### 11 Vacation of office of additional members who hold office for purposes of jurisdiction under Part [6](../1989/25-broadcasting-act-1989.md#DLM158148) of [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364)
-
-(1) A member of the Electoral Commission appointed under section [8(4)(b)](#DLM308116) may be removed for just cause by the Governor-General acting upon an address from the House of Representatives.
-
-(2) **Just cause**—
-
-- (a) includes misconduct, inability to perform the functions of office, and neglect of duty; but
-- (b) excludes breach of any of the collective duties of the board or the individual duties of members (unless the act or omission that constitutes the breach comes within paragraph [(a)](#DLM308134)).
-
-(3) Section [39](../2004/115-crown-entities-act-2004.md#DLM329966) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not apply to that member.
+#### 11 Vacation of office of additional members who hold office for purposes of jurisdiction under Part 6 of Broadcasting Act 1989
 
 <details><summary>Amendment history</summary>
 
+- Section 11: repealed, on 20 December 2007, by [section 9](../2007/113-electoral-amendment-act-2007.md#DLM1093354) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subsections (1) and (2) were substituted, as from 6 December 1995, by section [6(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370813) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Subsection (3A) was inserted, as from 1 July 1996, by section [5](../1996/54-electoral-amendment-act-no-2-1996.md#DLM392942) Electoral Amendment Act (No 2) 1996 (1996 No 54).
 - Section 11 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM308139"></a>
 
 #### 11A Appointment of deputies
 
-(1) In this section, appointed member means a member of the Electoral Commission who has been appointed under section [8(1)(c)](#DLM308116) or section [8(1)(d)](#DLM308116) or section [8(4)(b)](#DLM308116).
+(1) In this section, appointed member means a member of the Electoral Commission who has been appointed under section [8(1)(c)](#DLM308116) or section [8(1)(d)](#DLM308116).
 
 (2) An appointed member may appoint any person as the deputy of the member.
 
@@ -596,6 +579,7 @@ The appointment of a Judge as a member of the Electoral Commission, or service b
 <details><summary>Amendment history</summary>
 
 - Sections 11A to 11C were inserted, as from 28 February 2002, by section [4](../2002/1-electoral-amendment-act-2002.md#DLM130201) Electoral Amendment Act 2002 (2002 No 1).
+- Section 11A(1): amended, on 20 December 2007, by [section 10](../2007/113-electoral-amendment-act-2007.md#DLM1093355) of the Electoral Amendment Act 2007 (2007 No 113).
 
 </details>
 
@@ -705,9 +689,15 @@ The provisions of Schedule [1](#DLM310834) to this Act shall have effect in rela
 
 #### 18 Chief Electoral Officer
 
-There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) some fit person to be Chief Electoral Officer, who shall be an employee of the Department of Justice and, under the direction of the Minister and of the Secretary for Justice, shall be charged with the duty of carrying the provisions of this Act (except those of Parts [4](#DLM308569) and [5](#DLM308817)) into effect.
+There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) some fit person to be Chief Electoral Officer, who shall be an employee of the Department of Justice and, under the direction of the Minister and of the Secretary for Justice, shall be charged with the duty of carrying the provisions of this Act (except those of Parts [4](#DLM308569) and [5](#DLM308817)) and the Electoral Finance Act 2007 into effect.
 
 1956 No 107 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 18: amended, on 20 December 2007, by [section 11](../2007/113-electoral-amendment-act-2007.md#DLM1093356) of the Electoral Amendment Act 2007 (2007 No 113).
+
+</details>
 
 <a id="DLM308160"></a>
 
@@ -1723,9 +1713,10 @@ Subject to the provisions of this Act, the following persons, and no others, sha
   - (ii) if the party wishes to be able to use for the purposes of this Act an abbreviation of its name, set out the name of that abbreviation; and
   - (iii) set out the name and address of the applicant and the capacity in which he or she makes the application; and
   - (iv) if the applicant is not the secretary of the party, set out the name and address of the secretary of the party; and
-  - (v) set out the name and address of the person, being a person who is eligible for appointment under section [214D](#DLM310359), who is to be appointed as the auditor of the party, and be accompanied by that person's signed consent to the appointment; and
+  - (v) set out the name and address of the person, being a person who is eligible for appointment under [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007, who is to be appointed as the auditor of the party, and be accompanied by that person's signed consent to the appointment; and
   - (vi) be accompanied by evidence, in a form approved by the Electoral Commission, that the party has at least 500 current financial members who are eligible to enrol as electors; and
   - (vii) be accompanied by a declaration, made by the secretary of the party in the manner provided by section [9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) that the party has at least 500 current financial members who are eligible to enrol as electors; and
+  - (viii) set out in the form required by the Electoral Commission the name, address, and contact details of the person, being a person eligible for appointment under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007, who is to be appointed as the financial agent of the party, and be accompanied by that person's signed consent to the appointment; and
 - (ca) must be accompanied by a declaration made by the secretary of the party in the manner provided by section [9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552), which declaration must state that the party intends, at general elections,—
   - (i) to submit a list of candidates under section [127](#DLM309429); or
   - (ii) to have 1 or more constituency candidates stand for the party or for a related political party; or
@@ -1738,13 +1729,21 @@ Subject to the provisions of this Act, the following persons, and no others, sha
 
 (4) Notwithstanding subsection [(3)](#DLM308572) of this section, the Electoral Commission shall not be obliged to deal with any application for registration if it receives notice in writing withdrawing the application from a person entitled to apply for the registration of that party and the Electoral Commission is satisfied that the application is made by that person on behalf of the party.
 
+(5) For the purposes of subsection (2)(c)(v) and (viii), **address** means,—
+
+- (a) in relation to an individual, the full address of the place where that person usually lives:
+- (b) in relation to a body corporate or unincorporated, the full address of its principal place of business or head office.
+
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(c)(v) was substituted, as from 6 December 1995, by section [15(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370822) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Subsection (2)(c) was substituted, as from 28 February 2002, by section [13(1)](../2002/1-electoral-amendment-act-2002.md#DLM130218) Electoral Amendment Act 2002 (2002 No 1). *See* section [13(2)](../2002/1-electoral-amendment-act-2002.md#DLM130218) and section [103](../2002/1-electoral-amendment-act-2002.md#DLM131140) of that Act for transitional provisions.
+- Section 63(2)(c)(v): amended, on 20 December 2007, by [section 12(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093357) of the Electoral Amendment Act 2007 (2007 No 113).
+- Subsection (2)(c)(v) was substituted, as from 6 December 1995, by section [15(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370822) Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 63(2)(c)(viii): added, on 20 December 2007, by [section 12(2)](../2007/113-electoral-amendment-act-2007.md#DLM1093357) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subsection (2)(ca) was inserted, as from 28 February 2002, by section [13(1)](../2002/1-electoral-amendment-act-2002.md#DLM130218) Electoral Amendment Act 2002 (2002 No 1). *See* section [13(2)](../2002/1-electoral-amendment-act-2002.md#DLM130218) of that Act for transitional provisions.
 - Subsection (2)(d) was inserted, as from 6 December 1995, by section [15(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370822) Electoral Amendment Act (No 2) 1995 (1995 No 61). *See* section [15(4)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370822) and [(5)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370822) of that Act as to applications prior to the commencement of this paragraph.
 - Subsection (4) was inserted, as from 6 December 1995, by section [15(3)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370822) Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 63(5): added, on 20 December 2007, by [section 12(3)](../2007/113-electoral-amendment-act-2007.md#DLM1093357) of the Electoral Amendment Act 2007 (2007 No 113).
 
 </details>
 
@@ -1881,7 +1880,7 @@ The Electoral Commission shall refuse an application for the registration of the
 - (c) To notify the Electoral Commission whenever a new Secretary of the party is appointed; and
 - (d) To notify the Electoral Commission if the number of current financial members of the party who are eligible to enrol as electors falls below 500; and
 - (e) Subject to subsection [(4)](#DLM308591) of this section, to notify the Electoral Commission by way of a declaration in the manner provided by section [9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) whenever there is any change in the details recorded in the Register of Political Parties in respect of the party under subsection [(1)(a)(iii)](#DLM308591) of this section; and
-- (f) to notify the Electoral Commission whenever the party changes the auditor of the party by appointing another person, being a person who is eligible for appointment under section [214D](#DLM310359), as the auditor of the party, and to provide the Electoral Commission with the name and address of that person, and that person's signed consent to the appointment.
+- (f) *\[Repealed\]*
 
 (4) Where changes in the description of component parties are notified to the Chief Electoral Officer under section [127(3A)](#DLM309429) or section [128A](#DLM309445) of this Act, it shall not be necessary for the Secretary of the party also to notify those changes to the Electoral Commission in accordance with subsection [(3)(e)](#DLM308591) of this section.
 
@@ -1889,6 +1888,7 @@ The Electoral Commission shall refuse an application for the registration of the
 
 - Section 67 was substituted, and section 67A was inserted, as from 6 December 1995, by section [20](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370827) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Subsection (3)(e) was amended, as from 28 February 2002, by section [16](../2002/1-electoral-amendment-act-2002.md#DLM130221) Electoral Amendment Act 2002 (2002 No 1) by adding the word “; and”.
+- Section 67(3)(f): repealed, on 20 December 2007, by [section 13](../2007/113-electoral-amendment-act-2007.md#DLM1093359) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subsection (3)(f) was inserted, as from 28 February 2002, by section [16](../2002/1-electoral-amendment-act-2002.md#DLM130221) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
@@ -4006,8 +4006,8 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 
 (4) In every other case the deposit must be returned to the secretary of the party on whose behalf the deposit is paid, but only after the Electoral Commission has received—
 
-- (a) a duly completed return under section [214C](#DLM310356) in respect of that party; and
-- (b) the auditor's report under section [214E](#DLM310363) that relates to that return.
+- (a) a duly completed return under [section 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 in respect of that party; and
+- (b) the auditor's report obtained under [section 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 that relates to that return.
 
 (5) For the purposes of subsection [(3)(b)](#DLM309440), a party wins a constituency seat if—
 
@@ -4017,6 +4017,8 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 <details><summary>Amendment history</summary>
 
 - Section 127A was inserted, as from 28 February 2002, by section [46](../2002/1-electoral-amendment-act-2002.md#DLM130294) Electoral Amendment Act 2002 (2002 No 1).
+- Section 127A(4)(a): amended, on 20 December 2007, by [section 14(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093360) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 127A(4)(b): amended, on 20 December 2007, by [section 14(2)](../2007/113-electoral-amendment-act-2007.md#DLM1093360) of the Electoral Amendment Act 2007 (2007 No 113).
 
 </details>
 
@@ -4030,6 +4032,9 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 - (b) if the list is not lodged with the Chief Electoral Officer by noon on nomination day; or
 - (c) if the list does not contain the name of at least 1 candidate; or
 - (d) if the list is not accompanied by the declaration required by section [127(3A)](#DLM309429); or
+- (da) if the list is submitted by a party that—
+  - (i) is listed as a third party under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007; or
+  - (ii) has submitted a non-contest declaration under [section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 and is awaiting a decision on whether it is to be listed as a third party under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of that Act; or
 - (e) if the deposit required by section [127A](#DLM309440) is not paid by noon on nomination day.
 
 (2) Where—
@@ -4043,8 +4048,9 @@ the Chief Electoral Officer shall delete the name of that person from the list a
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(c) was substituted, and subsection (1)(d) was inserted, as from 6 December 1995, by section [36](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370843) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Subsection (1) was substituted, as from 28 February 2002, by section [47](../2002/1-electoral-amendment-act-2002.md#DLM130296) Electoral Amendment Act 2002 (2002 No 1).
+- Subsection (1)(c) was substituted, and subsection (1)(d) was inserted, as from 6 December 1995, by section [36](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370843) Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 128(1)(da): inserted, on 20 December 2007, by [section 15](../2007/113-electoral-amendment-act-2007.md#DLM1093361) of the Electoral Amendment Act 2007 (2007 No 113).
 
 </details>
 
@@ -4384,12 +4390,13 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 (3) The deposit of an unsuccessful candidate is forfeit and must be paid into the Crown Bank Account if the candidate receives in total less than 5% of the total number of votes received by constituency candidates in the district.
 
-(4) In every other case, the deposit of a constituency candidate must be returned to the person who paid it, but only after the Chief Electoral Officer has received a duly completed return under section [210](#DLM310304) in respect of that candidate.
+(4) In every other case, the deposit of a constituency candidate must be returned to the person who paid it, but only after the Chief Electoral Officer has received from that candidate duly completed returns under [sections 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) and [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007.
 
 1956 No 107 s 81; 1990 No 1 s 39(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 144(4): amended, on 20 December 2007, by [section 16](../2007/113-electoral-amendment-act-2007.md#DLM1093362) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subsection (3) was substituted and subsection 4 was inserted, as from 28 February 2002, by section [56](../2002/1-electoral-amendment-act-2002.md#DLM130610) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
@@ -4403,6 +4410,9 @@ Immediately after receiving a writ requiring an election to be held in a distric
 - (a) If the nomination paper and the consent of the candidate are not lodged with the Returning Officer not later than noon on nomination day; or
 - (b) If the nomination paper does not state that the candidate is a registered elector of a specified electoral district, or, where section [49](#DLM308521) of this Act applies, is a qualified elector of a specified electoral district; or
 - (c) If the nomination paper is not signed by at least 2 registered electors of the district for which the nomination is made; or
+- (ca) if the nomination paper indicates that the candidate is a candidate for a political party that—
+  - (i) is listed as a third party under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007; or
+  - (ii) has submitted a non-contest declaration under [section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 and is awaiting a decision on whether it is to be listed as a third party under that Act; or
 - (d) If the required deposit is not paid as required by this Act.
 
 (2) Subject to the concurrence of the Chief Electoral Officer, the Returning Officer shall not accept the nomination of any constituency candidate if the Returning Officer is not satisfied, by such evidence (if any) as the Returning Officer requires, that the name under which the candidate is nominated is—
@@ -4426,6 +4436,7 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 <details><summary>Amendment history</summary>
 
+- Section 145(1)(ca): inserted, on 20 December 2007, by [section 17](../2007/113-electoral-amendment-act-2007.md#DLM1093363) of the Electoral Amendment Act 2007 (2007 No 113).
 - The references to sections 20 and 21 of the Births, Deaths, and Registration Act 1995 replaced, as from 1 September 1995, earlier references to sections 17 and 17A of the Births and Deaths Registration Act 1951.
 - Subsection (3) was substituted, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
 - Subsection (4) was repealed, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -4571,11 +4582,12 @@ Sections [146B to 146L](#DLM309609) provide an alternative to the procedures set
 
 (3) If an unsuccessful constituency candidate nominated in a bulk nomination schedule receives in total less than 5% of the total number of votes received by constituency candidates in the district for which the unsuccessful candidate was nominated, the amount of the deposit paid under subsection [(1)](#DLM309617) in respect of that unsuccessful candidate is forfeit and must be paid into the Crown Bank Account.
 
-(4) After deducting any amounts forfeit under subsection [(3)](#DLM309617), the Chief Electoral Officer must return the remainder (if any) of the amount paid under subsection [(1)](#DLM309617) to the party secretary, but only if the Chief Electoral Officer has received a return under section [210](#DLM310304) in respect of every constituency candidate nominated in the bulk nomination schedule.
+(4) After deducting any amounts forfeit under subsection [(3)](#DLM309617), the Chief Electoral Officer must return the remainder (if any) of the amount paid under subsection [(1)](#DLM309617) to the party secretary, but only if the Chief Electoral Officer has received from every constituency candidate nominated in the bulk nomination schedule duly completed returns under [sections 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) and [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Sections 146A to 146L were inserted, as from 28 February 2002, by section [57](../2002/1-electoral-amendment-act-2002.md#DLM130611) Electoral Amendment Act 2002 (2002 No 1).
+- Section 146F(4): amended, on 20 December 2007, by [section 18](../2007/113-electoral-amendment-act-2007.md#DLM1093364) of the Electoral Amendment Act 2007 (2007 No 113).
 
 </details>
 
@@ -4589,6 +4601,9 @@ Sections [146B to 146L](#DLM309609) provide an alternative to the procedures set
 - (b) if the intention to lodge the schedule has not been notified under section [146B](#DLM309609); or
 - (c) if the schedule is not lodged with the Chief Electoral Officer by noon on the day before nomination day; or
 - (d) if the schedule does not contain the declaration required by section [146E(2)](#DLM309615); or
+- (da) if the schedule is lodged by a party that—
+  - (i) is listed as a third party under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007; or
+  - (ii) has submitted a non-contest declaration under [section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007 and is awaiting a decision on whether it is to be listed as a third party; or
 - (e) if the deposit required by section [146F(1)](#DLM309617) is not paid by noon on the day before nomination day.
 
 (2) The Chief Electoral Officer must not accept the nomination of a candidate listed on a bulk nomination schedule in any case where a Returning Officer would be required to reject the nomination of that candidate under section [145(2)](#DLM309600) if the candidate had been nominated under section [143](#DLM309493); and the provisions of subsections [(2) to (5)](#DLM309600) of section 145 apply accordingly with all necessary modifications.
@@ -4605,6 +4620,7 @@ Sections [146B to 146L](#DLM309609) provide an alternative to the procedures set
 <details><summary>Amendment history</summary>
 
 - Sections 146A to 146L were inserted, as from 28 February 2002, by section [57](../2002/1-electoral-amendment-act-2002.md#DLM130611) Electoral Amendment Act 2002 (2002 No 1).
+- Section 146G(1)(da): inserted, on 20 December 2007, by [section 19](../2007/113-electoral-amendment-act-2007.md#DLM1093365) of the Electoral Amendment Act 2007 (2007 No 113).
 
 </details>
 
@@ -6616,7 +6632,7 @@ Provided that, before declaring any candidates to be elected under subsection [(
 
 #### 197 Interfering with or influencing voters
 
-(1) Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $5,000 who at an election—
+(1) Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $20,000 who at an election—
 
 - (a) In any way interferes with any elector, either in the polling place or while the elector is on the way to the polling place with the intention of influencing the elector or advising the elector as to the elector's vote:
 - (b) At any time on polling day before the close of the poll in or in view or hearing of any public place holds or takes part in any demonstration or procession having direct or indirect reference to the poll by any means whatsoever:
@@ -6667,6 +6683,7 @@ Provided that, before declaring any candidates to be elected under subsection [(
 
 <details><summary>Amendment history</summary>
 
+- Section 197(1): amended, on 20 December 2007, by [section 20](../2007/113-electoral-amendment-act-2007.md#DLM1093366) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subsection (1)(a) was amended, as from 28 February 2002, by section [101(1)](../2002/1-electoral-amendment-act-2002.md#DLM131138) Electoral Amendment Act 2002 (2002 No 1) by substituting the word “place” for the word “booth” in both places where it appears.
 - Subsection (1)(f) was amended, as from 6 December 1995, by section [69(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370876) Electoral Amendment Act (No 2) 1995 (1995 No 61) by omitting the words “or piece of a ballot paper”.
 - Subsection (1)(h) was amended, as from 6 December 1995, by section [69(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370876) Electoral Amendment Act (No 2) 1995 (1995 No 61) by omitting the words “or imitation piece of a ballot paper”.
@@ -6826,104 +6843,71 @@ Every person who commits an offence against section [203](#DLM310085) of this Ac
 
 ### Candidates' election expenses
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 20 December 2007, by [section 21(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
+
+</details>
+
 <a id="DLM310096"></a>
 
 #### 206 Periods for claiming and paying expenses
 
-Subject to such exceptions as are permitted by this Act, it is hereby declared as follows:
-
-- (a) No claim against a candidate, or against any agent of a candidate, in respect of any election expenses shall be recoverable unless it is sent in to the candidate within 20 working days after the day on which the candidate returned is declared to be elected:
-- (b) All election expenses incurred by or on behalf of a candidate shall be paid within 40 working days after the day on which the candidate returned is declared to be elected, and not otherwise:
-- (c) Every person who makes any payment in breach of any of the provisions of this section is guilty of an illegal practice.
-
-1956 No 107 s 133
-
 <details><summary>Amendment history</summary>
 
+- Section 206: repealed, on 20 December 2007, by [section 21(2)(a)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Paragraph (a) was amended, as from 28 February 2002, by section [82(a)](../2002/1-electoral-amendment-act-2002.md#DLM130691) Electoral Amendment Act 2002 (2002 No 1) by substituting the expression “20 working days” for the expression “30 days”.
 - Paragraph (b) was amended, as from 28 February 2002, by section [82(b)](../2002/1-electoral-amendment-act-2002.md#DLM130691) Electoral Amendment Act 2002 (2002 No 1) by substituting the expression “40 working days” for the expression “60 days”.
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM310099"></a>
 
 #### 207 Procedure where claim disputed
 
-(1) If a candidate, in the case of a claim for election expenses sent in to him or her within the time limited by this Act, disputes it, or fails to pay it within the said period of 40 working days, the claim shall be deemed to be a disputed claim, and the claimant may, if he or she thinks fit, within 20 working days after the expiration of the said 40 working days, bring an action for the disputed claim in any Court of competent jurisdiction.
-
-(2) Any sum paid by the candidate in pursuance of the judgment or order of the Court in any such action shall be deemed to be paid within the time limited by this Act.
-
-1956 No 107 s 134
-
 <details><summary>Amendment history</summary>
 
+- Section 207: repealed, on 20 December 2007, by [section 21(2)(a)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subsection (1) was amended, as from 28 February 2002, by section [83](../2002/1-electoral-amendment-act-2002.md#DLM130692) Electoral Amendment Act 2002 (2002 No 1) by substituting the expression “40 working days” for the expression “60 days” in both places where it occurs. It was further amended by substituting the expression “20 working days” for the expression “30 days”.
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310301"></a>
 
 #### 208 Leave to pay claim after time limited
 
-(1) On cause shown to the satisfaction of a District Court, the Court may, on application by the claimant or by the candidate, grant leave to the candidate to pay a disputed claim, or to pay a claim for any election expenses, although sent in after the time limited by this Act.
+<details><summary>Amendment history</summary>
 
-(2) Any sum specified in the order granting that leave may be paid by the candidate, and when so paid shall be deemed to be paid within the time limited by this Act.
+- Section 208: repealed, on 20 December 2007, by [section 21(2)(a)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 
-1956 No 107 s 135
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM310302"></a>
 
 #### 209 Payments to be vouched by bill
 
-Every payment made in respect of any election expenses shall, except when less than $50, be vouched by a bill stating the particulars, and by a receipt.
-
-1956 No 107 s 136; 1983 No 104 s 21(1)
-
 <details><summary>Amendment history</summary>
 
+- Section 209: repealed, on 20 December 2007, by [section 21(2)(a)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 209 was amended, as from 28 February 2002, by section [84](../2002/1-electoral-amendment-act-2002.md#DLM130693) Electoral Amendment Act 2002 (2002 No 1) by substituting the expression “$50” for the expression “$20”.
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310304"></a>
 
 #### 210 Return of election expenses
 
-(1) Within 70 working days after polling day, every constituency candidate at the election must transmit to the Returning Officer a return setting out—
-
-- (a) the constituency candidate's election expenses; and
-- (b) the name and address of each person who made a constituency candidate donation to the constituency candidate and the amount of each such donation; and
-- (c) if an anonymous constituency candidate donation is made to the constituency candidate, and the amount of that donation exceeds $1,000, the amount of each such donation.
-
-(2) Every return under subsection [(1)](#DLM310304) must be on a form provided by the Chief Electoral Officer.
-
-(3) Where the candidate is outside New Zealand on the day on which the candidate returned is declared elected, the return shall be transmitted by the candidate to the Chief Electoral Officer within 15 working days after the date of the candidate's return to New Zealand.
-
-(4) Every candidate who fails to transmit the return to the Chief Electoral Officer within the time prescribed by this section shall be liable on summary conviction to a fine not exceeding $1,000, and, if he or she has been elected, to a further fine not exceeding $400 for every day on which he or she sits or votes in the House of Representatives until the return is transmitted.
-
-(5) Every candidate who transmits a return that is false in any material particular—
-
-- (a) Is, if the candidate transmits the return knowing that the return is false in any material particular, guilty of a corrupt practice; and
-- (b) Is, in any other case, guilty of an illegal practice, unless the candidate proves—
-  - (i) That he or she had no intention to mis-state or conceal the facts; and
-  - (ii) That he or she took all reasonable steps in the circumstances to ensure that the information was accurate.
-
-(6) Every person charged with an offence against subsection [(5)(a)](#DLM310304) of this section may be convicted of an offence against subsection [(5)(b)](#DLM310304) of this section.
-
-(7) It shall be the duty of the Chief Electoral Officer to see that the provisions of this section are faithfully complied with.
-
-(8) Where the Chief Electoral Officer believes that any person has committed an offence against this section, the Chief Electoral Officer shall report the facts on which that belief is based to the Police.
-
-(9) In subsection [(1)](#DLM310304) of this section, the term **constituency candidate donation**, in relation to a constituency candidate at an election,—
-
-- (a) Means a donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things) of a sum or value of more than $1,000 (such amount being inclusive of any goods and services tax and of a series of donations made by or on behalf of any one person that aggregate more than $1,000) made to the constituency candidate, or to any person on the constituency candidate's behalf, for use by or on behalf of the constituency candidate in the campaign for his or her election; and
-- (b) Includes, where goods or services are provided to the constituency candidate, or to any person on the constituency candidate's behalf, under a contract at 90 percent or less of their reasonable market value, the amount of the difference between the contractual price of the goods or services and the reasonable market value of those goods or services; but
-- (c) Does not include the labour of any person which is provided to the constituency candidate free of charge by that person.
-
-1956 No 107 s 137; 1983 No 104 s 22; 1990 No 1 s 72(1)
-
 <details><summary>Amendment history</summary>
 
+- Section 210: repealed, on 20 December 2007, by [section 21(2)(a)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 210 was substituted, as from 6 December 1995, by section [75](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370882) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Subsections (1) and (2) were substituted, as from 28 February 2002, by section [85(1)](../2002/1-electoral-amendment-act-2002.md#DLM130694) Electoral Amendment Act 2002 (2002 No 1).
 - Subsection (3) was amended, as from 28 February 2002, by section [85(3)](../2002/1-electoral-amendment-act-2002.md#DLM130694) Electoral Amendment Act 2002 (2002 No 1) by substituting the expression “15 working days” for the expression “21 days”.
@@ -6932,52 +6916,33 @@ Every payment made in respect of any election expenses shall, except when less t
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM310311"></a>
 
 #### 210A Time limit for prosecutions
 
-(1) A prosecution against a candidate for an offence against subsection [(4)](#DLM310304) or subsection [(5)](#DLM310304) of section 210 must be commenced within 6 months after the expiry of the period within which the candidate is required by section [210](#DLM310304) to transmit a return.
-
-(2) However, if the person to be charged has been reported by the High Court in its report on the trial of an election petition to have been proved guilty of an offence against subsection [(4)](#DLM310304) or subsection [(5)](#DLM310304) of section 210, a prosecution must be commenced within whichever of the following periods is the later to expire:
-
-- (a) the period specified in subsection [(1)](#DLM310311) for the bringing of prosecutions:
-- (b) 3 months after the date of the report.
-
-(3) This section applies whether the person is proceeded against summarily or on indictment.
-
 <details><summary>Amendment history</summary>
 
+- Section 210A: repealed, on 20 December 2007, by [section 21(2)(a)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 210A was inserted, as from 28 February 2002, by section [86](../2002/1-electoral-amendment-act-2002.md#DLM130695) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310313"></a>
 
 #### 211 Return to be available for public inspection
 
-(1) The Chief Electoral Officer must keep every return received under section [210](#DLM310304) for the period beginning with the date of the receipt of the return and ending with the close of polling day for the second general election that takes place after the date on which the return was received by the Chief Electoral Officer.
-
-(2) During that period each return must be open for inspection by any person on payment of any charges that may be made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and, at the expiration of that period, the Chief Electoral Officer must cause each return to be destroyed.
-
-(3) The Chief Electoral Officer—
-
-- (a) must, as soon as practicable after receiving a return for a district, send a copy of the return—
-  - (i) to the Returning Officer for the district; and
-  - (ii) to the Electoral Commission; and
-- (b) may make copies of the returns publicly available by any means and for any time that the Chief Electoral Officer considers appropriate.
-
-(4) Each Returning Officer must keep the copy of the return received, under subsection [(3)(a)(i)](#DLM310313), for the period beginning with the date of the receipt of the copy and ending with the earlier of the following dates:
-
-- (a) the date on which the period of 6 months after that receipt expires:
-- (b) the date on which the Returning Officer's employment expires.
-
-(5) During the relevant period under subsection [(4)](#DLM310313), the Returning Officer must keep the copy of the return open for inspection by any person on payment of any charges that may be made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and, at the expiration of the relevant period, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) must cause the copy to be destroyed.
-
 <details><summary>Amendment history</summary>
 
+- Section 211: repealed, on 20 December 2007, by [section 21(2)(a)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 211 was substituted and section 212 was repealed, as from 28 February 2002, by section [87(1)](../2002/1-electoral-amendment-act-2002.md#DLM130697) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310315"></a>
 
@@ -6996,53 +6961,9 @@ Every payment made in respect of any election expenses shall, except when less t
 
 #### 213 Maximum amount of election expenses
 
-(1) Subject to this section and to sections [214](#DLM310331) and 214A, in this Act,—
-
-**election activity**, in relation to a candidate at an election in any district, means an activity—
-
-- (a) which is carried out by the candidate or with the candidate's authority; and
-- (b) which comprises—
-  - (i) advertising of any kind; or
-  - (ii) radio or television broadcasting; or
-  - (iii) publishing, issuing, distributing, or displaying addresses, notices, posters, pamphlets, handbills, billboards, and cards; and
-- (c) which—
-  - (i) relates to the campaign for the return of the candidate in the candidate's capacity as a candidate for the district and not to the candidate—
-    - (A) in his or her capacity as a member of Parliament or as the holder of any other office; or
-    - (B) in any other capacity; or
-  - (ii) encourages or persuades or appears to encourage or persuade voters not to vote for a candidate or for a party registered under Part [4](#DLM308569); or
-  - (iii) both; and
-- (d) which takes place within the 3 months immediately preceding polling day
-
-**election expenses**, in relation to a candidate at an election,—
-
-- (a) means expenses that are incurred by or on behalf of the candidate in respect of any election activity; and
-- (b) includes expenses that are incurred by or on behalf of the candidate, before or after the 3 months immediately preceding polling day, in respect of any election activity; and
-- (c) includes the reasonable market value of any materials applied in respect of any election activity which are given to the candidate or which are provided to the candidate free of charge or below reasonable market value; and
-- (d) includes the cost of any printing or postage in respect of any election activity, whether or not the expenses in respect of the printing or postage are incurred by or on behalf of the candidate; but
-- (e) does not include the cost of any of the following:
-  - (i) travel:
-  - (ii) the conduct of any survey or public opinion poll:
-  - (iii) the labour of any person which is provided to the candidate free of charge by that person:
-  - (iv) the replacement of any materials that, during their application in respect of an election activity, have been destroyed or rendered unusable by 1 or more persons (other than the candidate or any person acting on his or her behalf) or by the occurrence of an event beyond the control of the candidate and any person acting on his or her behalf.
-
-(2) The total election expenses of a candidate shall not,—
-
-- (a) In the case of a candidate at a general election, exceed $20,000 (which sum shall be inclusive of goods and services tax); or
-- (b) In the case of a candidate at a by-election, exceed $40,000 (which sum shall be inclusive of goods and services tax).
-
-(3) Every candidate or other person who directly or indirectly pays or knowingly aids or abets any person in paying for or on account of any election expenses any sum in excess of the maximum amount prescribed by this section is,—
-
-- (a) If the act is done with knowledge that the payment is in excess of the maximum amount prescribed by this section, guilty of a corrupt practice; and
-- (b) In any other case, guilty of an illegal practice unless the candidate or other person proves that he or she took all reasonable steps to ensure that the election expenses did not exceed the maximum amount prescribed by this section.
-
-(4) Where any activity of the kind described in paragraphs (a) to (c) of the definition of the term **election activity** (as set out in subsection [(1)](#DLM310318) of this section) is, in relation to a candidate at an election, carried on both before and within the 3 months immediately preceding polling day, the expenses incurred in respect of the activity (being expenses incurred by or on behalf of the candidate) shall be properly apportioned so that a fair proportion of those expenses is attributed to the carrying on of the activity in those 3 months, and the fair proportion of those expenses, but no other portion of those expenses, shall be election expenses.
-
-(5) Nothing in this section shall be construed as validating any use of public money that would otherwise be unlawful.
-
-1956 No 107 s 139; 1990 No 1 s 74(1)
-
 <details><summary>Amendment history</summary>
 
+- Section 213: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subsection (1) was amended, as from 6 December 1995, by section [77(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370884) Electoral Amendment Act (No 2) 1995 (1995 No 61) by substituting the expression “sections 214 and 214A” for the expression “section 214”.
 - Election activity: this definition was amended, as from 6 December 1995, by section [77(2)(a)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370884) Electoral Amendment Act (No 2) 1995 (1995 No 61) by omitting the words “and in relation to a candidate included in a list submitted pursuant to section 127 of this Act”.
 - Election activity: paragraph (b) was amended, as from 6 December 1995, by section [77(2)(b)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370884) Electoral Amendment Act (No 2) 1995 (1995 No 61) by omitting the words “or as a candidate included in a list submitted under section 127 or both capacities”.
@@ -7053,22 +6974,25 @@ Every payment made in respect of any election expenses shall, except when less t
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM310331"></a>
 
 #### 214 Apportionment of election expenses
 
-(1) Where any election activity relates exclusively to campaigns for the return of 2 or more candidates, any election expenses in respect of that election activity shall be apportioned in relation to the coverage provided by that election activity in relation to each of those candidates.
+<details><summary>Amendment history</summary>
 
-(2) Notwithstanding subsection [(1)](#DLM310331) of this section, where any candidate receives less than 10 percent of the coverage provided by any election activity, that expense shall not be included in the election expenses of that candidate.
+- Section 214: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 
-(3) For the purposes of this section, coverage provided by any election activity shall be calculated in such manner as is appropriate in relation to the form of election activity.
+</details>
 
-1956 No 107 s 139A; 1990 No 1 s 74
+*\[Repealed\]*
 
 ### Advertising
 
 <details><summary>Amendment history</summary>
 
+- Heading: repealed, on 20 December 2007, by [section 21(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 214A and the heading “Advertising” were inserted, as from 6 December 1995, by section [78](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370885) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 
 </details>
@@ -7077,27 +7001,21 @@ Every payment made in respect of any election expenses shall, except when less t
 
 #### 214A Advertisements for party lists
 
-Where any advertisement that is published or caused or permitted to be published in any newspaper, periodical, poster, or handbill, or is broadcast or caused or permitted to be broadcast over any radio or television station,—
-
-- (a) Encourages or persuades or appears to encourage or persuade voters to vote for any party listed on the part of the ballot paper that relates to the party vote; and
-- (b) Gives more than 10 percent of the coverage provided in the advertisement to a person who is a candidate at any election in any district in a manner which either—
-  - (i) Features that candidate in his or her capacity as a list candidate; or
-  - (ii) Features that candidate as endorsing or supporting the party or its party list; and
-- (c) Is or is to be published or broadcast in the district in which the person described in paragraph [(b)](#DLM310334) of this section is a candidate,—
-
-the cost of the publishing or broadcasting of that advertisement shall form part of the candidate's election expenses unless that advertisement is published or broadcast to more or less the same extent in 10 other electoral districts in addition to the electoral district referred to in paragraph [(c)](#DLM310334) of this subsection.
-
 <details><summary>Amendment history</summary>
 
+- Section 214: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 214A and the heading “Advertising” were inserted, as from 6 December 1995, by section [78](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370885) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 214A was amended, as from 28 February 2002, by section [89](../2002/1-electoral-amendment-act-2002.md#DLM131104) Electoral Amendment Act 2002 (2002 No 1) by inserting the word “poster,” after the word “periodical,”.
 
 </details>
 
+*\[Repealed\]*
+
 ### Political parties' election expenses
 
 <details><summary>Amendment history</summary>
 
+- Heading: repealed, on 20 December 2007, by [section 21(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214B and 214C and the heading “Political parties election expenses” were inserted, as from 6 December 1995, by section [79](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370886) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 
 </details>
@@ -7106,222 +7024,117 @@ the cost of the publishing or broadcasting of that advertisement shall form part
 
 #### 214B Maximum amount of parties' election expenses
 
-(1) Subject to this section, in this Act,—
-
-**Election activity**, in relation to a party that is registered under Part [4](#DLM308569) of this Act, means an activity—
-
-- (a) Which is carried out by the party or with the party's authority; and
-- (b) Which comprises—
-  - (i) Advertising of any kind; or
-  - (ii) Radio or television broadcasting; or
-  - (iii) Publishing, issuing, distributing, or displaying addresses, notices, posters, pamphlets, handbills, billboards, and cards; and
-- (c) Which—
-  - (i) Encourages or persuades or appears to encourage or persuade voters to vote for the party; or
-  - (ii) Encourages or persuades or appears to encourage or persuade voters not to vote for any other party registered under Part [4](#DLM308569) of this Act; or
-  - (iii) Both; and
-- (d) Which takes place within the 3 months immediately preceding polling day:
-
 <details><summary>Amendment history</summary>
 
-- Election activity: paragraph (c)(ii) of this definition was substituted, as from 28 February 2002, by section [90(1)](../2002/1-electoral-amendment-act-2002.md#DLM131105) Electoral Amendment Act 2002 (2002 No 1).
-
-</details>
-
-**Election expenses**, in relation to a party that is registered under Part [4](#DLM308569) of this Act,—
-
-- (a) Means expenses that are incurred by or on behalf of the party in respect of any election activity; and
-- (b) Includes expenses that are incurred by or on behalf of the party, before or after the 3 months immediately preceding polling day, in respect of any election activity; and
-- (c) Includes the reasonable market value of any materials applied in respect of any election activity which are given to the party or which are provided to the party free of charge or below reasonable market value; and
-- (d) Includes the cost of any printing or postage in respect of any election activity, whether or not the expenses in respect of the printing or postage are incurred by or on behalf of the party; but
-- (e) does not include the cost of any of the following:
-  - (i) travel:
-  - (ii) the conduct of any survey or public opinion poll:
-  - (iii) the labour of any person which is provided to the party free of charge by that person:
-  - (iv) the replacement of any materials that, during their application in respect of an election activity, have been destroyed or rendered unusable by 1 or more persons (other than a person acting on behalf of the party) or by the occurrence of an event beyond the control of any person acting on behalf of the party; an.
-- (f) Does not include expenditure relating exclusively to the election expenses of any of that party's individual constituency candidates under section [213](#DLM310318) of this Act; and
-- (g) Does not include allocations of time and money made to political parties by the body responsible for such allocations under the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364).
-
-<details><summary>Amendment history</summary>
-
-- Election expenses: paragraph (e) of this definition was substituted, as from 28 February 2002, by section [90(2)](../2002/1-electoral-amendment-act-2002.md#DLM131105) Electoral Amendment Act 2002 (2002 No 1).
-
-</details>
-
-(2) In the case of a general election, the total election expenses of a party that is registered under Part [4](#DLM308569) of this Act shall not,—
-
-- (a) If the party is listed in the part of the ballot paper that relates to the party vote, exceed $1,000,000 plus $20,000 for each constituency contested by a candidate for that party (which sum shall be inclusive of goods and services tax); and
-- (b) If the party is not listed in the part of the ballot paper that relates to the party vote, exceed $20,000 for each constituency contested by a candidate for that party (which sum shall be inclusive of goods and services tax).
-
-(3) Every person who directly or indirectly pays or knowingly aids or abets any person in paying for or on account of any election expenses any sum in excess of the maximum amount prescribed by this section is,—
-
-- (a) If the act is done with knowledge that the payment is in excess of the maximum amount prescribed by this section, guilty of a corrupt practice; and
-- (b) In any other case, guilty of an illegal practice unless the person proves that he or she took all reasonable steps to ensure that the election expenses did not exceed the maximum amount prescribed by this section.
-
-(4) Where any activity of the kind described in paragraphs (a) to (c) of the definition of the term election activity (as set out in subsection (1) of this section) is, in relation to a party that is registered under Part [4](#DLM308569) of this Act, carried on both before and within the 3 months immediately preceding polling day, the expenses incurred in respect of the activity (being expenses incurred by or on behalf of the party) shall be properly apportioned so that a fair proportion of those expenses is attributed to the carrying on of the activity in those 3 months, and the fair proportion of those expenses, but no other portion of those expenses, shall be election expenses.
-
-(5) Nothing in this section shall be construed as validating any use of public money that would otherwise be unlawful.
-
-<details><summary>Amendment history</summary>
-
+- Section 214B: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214B and 214C and the preceding heading were inserted, as from 6 December 1995, by section [79](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370886) Electoral Amendment Act (No 2) 1995 (1995 No 41).
 - Subsections (4) and (5) were inserted, as from 1 July 1996, by section [6](../1996/54-electoral-amendment-act-no-2-1996.md#DLM392943) Electoral Amendment Act (No 2) 1996 (1996 No 54).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM310348"></a>
 
 #### 214BA Periods for claiming and paying expenses
 
-(1) No claim against a party that is registered under Part [4](#DLM308569) in respect of any election expenses is recoverable unless it is sent in to the secretary of the party within 20 working days after the day on which the declaration required by section [193(5)](#DLM310045) is made.
-
-(2) All election expenses incurred by or on behalf of a party that is registered under Part [4](#DLM308569) must be paid within 40 working days after the day on which that declaration is made, and not otherwise.
-
-(3) Every person who makes any payment in breach of any of the provisions of this section is guilty of an illegal practice.
-
-(4) This section is subject to sections [214BB](#DLM310350) and [214BC](#DLM310352).
-
 <details><summary>Amendment history</summary>
 
+- Section 214BA: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214BA to 214BD were inserted, as from 28 February 2002, by section [91](../2002/1-electoral-amendment-act-2002.md#DLM131107) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310350"></a>
 
 #### 214BB Procedure if claim disputed
 
-(1) If a party that is registered under Part [4](#DLM308569), in the case of a claim for election expenses sent in to the secretary of the party within the time limited by this Act, disputes it, or fails to pay it within the period of 40 working days specified in section [214BA(2)](#DLM310348), then—
-
-- (a) the claim is to be treated as a disputed claim; and
-- (b) the claimant may, if he or she thinks fit, within 20 working days after the expiration of that period of 40 working days, bring an action for the disputed claim in any court of competent jurisdiction.
-
-(2) Any sum paid by the party in accordance with the judgment or order of the court in any such action is to be treated as paid within the time limited by this Act.
-
 <details><summary>Amendment history</summary>
 
+- Section 214BB: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214BA to 214BD were inserted, as from 28 February 2002, by section [91](../2002/1-electoral-amendment-act-2002.md#DLM131107) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310352"></a>
 
 #### 214BC Leave to pay claim after time limited
 
-(1) On cause shown to the satisfaction of a District Court, the Court may, on application by the claimant or by the party that is registered under Part [4](#DLM308569), grant leave to that registered party to pay a disputed claim, or to pay a claim for any election expenses, although sent in after the time limited by this Act.
-
-(2) Any sum specified in the order granting that leave may be paid by that registered party, and when so paid is to be treated as paid within the time limited by this Act.
-
 <details><summary>Amendment history</summary>
 
+- Section 214BC: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214BA to 214BD were inserted, as from 28 February 2002, by section [91](../2002/1-electoral-amendment-act-2002.md#DLM131107) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310354"></a>
 
 #### 214BD Payments to be vouched by bill
 
-Every payment made in respect of any election expenses of a party that is registered under Part [4](#DLM308569), other than a payment that is less than $100, must be vouched by a bill stating the particulars, and by a receipt.
-
 <details><summary>Amendment history</summary>
 
+- Section 214BD: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214BA to 214BD were inserted, as from 28 February 2002, by section [91](../2002/1-electoral-amendment-act-2002.md#DLM131107) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310356"></a>
 
 #### 214C Return of election expenses
 
-(1) Within 50 working days after the day on which the result of an election of candidates whose names appear on the party lists is declared by the Chief Electoral Officer in accordance with section [193(5)](#DLM310045), the secretary of each political party registered under Part [4](#DLM308569) must ensure that the Electoral Commission receives a return of the party's election expenses (which return must be on a form provided by the Electoral Commission) and the auditor's report which has been obtained under section [214E](#DLM310363) and which relates to that return.
-
-(2) Every secretary of a political party registered under Part [4](#DLM308569) who fails, without reasonable excuse, to comply with subsection [(1)](#DLM310356) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
-
-(3) Every Secretary of a political party registered under Part [4](#DLM308569) of this Act who forwards to the Electoral Commission under subsection [(1)](#DLM310356) of this section a return that is false in any material particular—
-
-- (a) Is, if the Secretary forwards the return knowing that the return is false in any material particular, guilty of a corrupt practice and is liable on conviction on indictment to imprisonment for a term not exceeding one year or to a fine not exceeding $20,000, or to both; and
-- (b) Is, in any other case, guilty of an illegal practice and is liable on conviction on indictment to a fine not exceeding $20,000, unless the Secretary proves—
-  - (i) That he or she had no intention to mis-state or conceal the facts; and
-  - (ii) That he or she took all reasonable steps in the circumstances to ensure that the information in the return was accurate.
-
-(4) Every person charged with an offence against subsection [(3)(a)](#DLM310356) of this section may be convicted of an offence against subsection [(3)(b)](#DLM310356) of this section.
-
-(5) It shall be the duty of the Electoral Commission to see that the provisions of this section are complied with.
-
-(6) Where the Electoral Commission believes that any person has committed an offence against subsection [(2)](#DLM310356) or subsection [(3)](#DLM310356) of this section, the Electoral Commission shall report the facts on which that belief is based to the Police.
-
 <details><summary>Amendment history</summary>
 
+- Section 214C: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214B and 214C and the preceding heading were inserted, as from 6 December 1995, by section [79](#DLM308838) Electoral Amendment Act (No 2) 1995 (1995 No 41). *See* section [80(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371010) [Electoral Amendment Act (No 2) 1995](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370803) (1995 No 61) as to the commencement or provisions relating to auditors.
 - Subsections (1) and (2) were substituted, as from 28 February 2002, by section [92](../2002/1-electoral-amendment-act-2002.md#DLM131112) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM310359"></a>
 
 #### 214D Appointment of auditors
 
-(1) Every party registered under Part [4](#DLM308569) of this Act shall appoint an auditor.
-
-(2) None of the following persons may be appointed or act as an auditor under subsection [(1)](#DLM310359) of this section:
-
-- (a) An employee or partner of a candidate:
-- (b) An officer or employee of a political party:
-- (c) A body corporate:
-- (d) A person who, by virtue of section [199(1)](105-companies-act-1993.md#DLM320887) of the [Companies Act 1993](105-companies-act-1993.md#DLM319569), may not be appointed or act as auditor of a company:
-- (e) A Returning Officer or Deputy Returning Officer:
-- (f) A candidate or agent of a candidate.
-
-(2A) On the registration of a political party under section [67](#DLM308591), the person named, under section [63(2)(c)(v)](#DLM308572), in the party's application for registration as the party's auditor is to be taken to have been appointed under subsection [(1)](#DLM310359).
-
-(3) Where an auditor appointed or taken to have been appointed by a party under subsection [(1)](#DLM310359) ceases, or does not commence, for any reason to hold office as such or becomes ineligible as provided in subsection [(2)](#DLM310359), the party must, without delay, appoint another auditor.
-
 <details><summary>Amendment history</summary>
 
+- Section 214D: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214D to 214L were inserted, as from 1 April 1996, by sections [79](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370886) and [80(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371010) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Subsection (2A) was inserted, as from 28 February 2002, by section [93](../2002/1-electoral-amendment-act-2002.md#DLM131113) Electoral Amendment Act 2002 (2002 No 1).
 - Subsection (3) was substituted, as from 28 February 2002, by section [93](../2002/1-electoral-amendment-act-2002.md#DLM131113) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM310363"></a>
 
 #### 214E Auditor's report
 
-(1) Every Secretary of a political party registered under Part [4](#DLM308569) of this Act shall, before transmitting to the Electoral Commission the return required by section [214C(1)](#DLM310356) of this Act, obtain from the auditor appointed by the party under section [214D](#DLM310359) of this Act a report on that return.
-
-(2) The auditor must state in the report—
-
-- (a) the position shown by the return in respect of the requirement that the party's total election expenses not exceed the maximum amount prescribed by section [214B](#DLM310339); and
-- (b) either—
-  - (i) whether, in the auditor's opinion, the position stated under paragraph [(a)](#DLM310363) is correct; or
-  - (ii) that the auditor has been unable to form an opinion as to whether the position stated under paragraph [(a)](#DLM310363) is correct.
-
-(3) The auditor shall make such examinations as the auditor considers necessary.
-
-(4) The auditor shall specify in the report any case in which—
-
-- (a) *\[Repealed\]*
-- (b) The auditor has not received from the party or the Secretary of the party all the information that the auditor requires to carry out his or her duties:
-- (c) Proper records of the party's election expenses have not, in the auditor's opinion, been kept by the party or the Secretary of the party.
-
-(5) The auditor—
-
-- (a) Shall have access at all reasonable times to all records, documents, and accounts which relate to the party's election expenses and which are held by the party or the Secretary of the party; and
-- (b) May require the party or the Secretary of the party to provide such information and explanations as, in the auditor's opinion, may be necessary to enable the auditor to prepare the report.
-
 <details><summary>Amendment history</summary>
 
+- Section 214E: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214D to 214L were inserted, as from 1 April 1996, by sections [79](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370886) and [80(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371010) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Subsection (2) was substituted, as from 28 February 2002, by section [94(1)](../2002/1-electoral-amendment-act-2002.md#DLM131114) Electoral Amendment Act 2002 (2002 No 1).
 - Subsection (4)(a) was repealed, as from 28 February 2002, by section [94(2)](../2002/1-electoral-amendment-act-2002.md#DLM131114) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
+*\[Repealed\]*
+
 ### Disclosure of donations to political parties
 
 <details><summary>Amendment history</summary>
 
+- Heading: repealed, on 20 December 2007, by [section 21(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - The above heading was inserted, as from 1 April 1996, by sections [79](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370886) and [80(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371010) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 
 </details>
@@ -7330,126 +7143,78 @@ Every payment made in respect of any election expenses of a party that is regist
 
 #### 214F Interpretation
 
-In sections [214G to 214J](#DLM310377),—
-
-**party donation**, in relation to a party registered under Part [4](#DLM308569),—
-
-- (a) means a donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things)—
-  - (i) which is received by or on behalf of the party by any person or body of persons involved in the administration of the affairs of the party; and
-  - (ii) which, either on its own or when aggregated with all other such donations made in the same year by the same person exceeds $10,000 in sum or value (inclusive of goods and services tax); and
-- (b) includes, where goods or services are provided to the party under a contract at 90% or less of their reasonable market value, the amount of the difference between the contractual price of the goods or services and the reasonable market value of those goods or services; but
-- (c) does not include the labour of any person which is provided to the party free of charge by that person; and
-- (d) does not include any constituency candidate donation that is included in a return made by a constituency candidate under section [210](#DLM310304)
-
-**year** means a period of 12 months beginning on 1 January and ending with 31 December.
-
 <details><summary>Amendment history</summary>
 
+- Section 214F: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214D to 214L were inserted, as from 1 April 1996, by sections [79](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370886) and [80(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371010) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - National donation: paragraph (a)(ii) was amended, as from 1 April 1996, by section 2 Electoral Amendment Act 1996 (1996 No 8) by substituting the expression “$10,000” for the expression “S1,000”.
 - Sections 214F to 214L were substituted, as from 28 February 2002, by section [95](../2002/1-electoral-amendment-act-2002.md#DLM131115) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM310377"></a>
 
 #### 214G Return of party donations
 
-(1) Every secretary of a political party registered under Part [4](#DLM308569) must ensure that the Commission receives by 30 April in each year—
-
-- (a) a return (which must be on a form provided by the Electoral Commission) setting out—
-  - (i) the name and address of each person who made a party donation in the year ending with the immediately preceding 31 December and the amount of each such donation; and
-  - (ii) the amount of each anonymous donation made in the year ending with the immediately preceding 31 December (being a donation that, by virtue of paragraph (a)(ii) of the definition of party donation in section 214F, is a party donation); and
-- (b) the auditor's report on the return referred to in paragraph [(a)](#DLM310377) (being the report obtained under section [214H](#DLM310380)).
-
-(2) Every secretary of a political party registered under Part [4](#DLM308569) must keep proper records of donations received by the party.
-
-(3) Every secretary of a political party registered under Part [4](#DLM308569) who fails, without reasonable excuse, to comply with subsection [(1)](#DLM310377) or subsection [(2)](#DLM310377) commits an offence and is liable on summary conviction to a fine not exceeding $20,000.
-
-(4) Every secretary of a political party registered under Part [4](#DLM308569) who forwards to the Electoral Commission under subsection [(1)(a)](#DLM310377) a return that is false in any material particular—
-
-- (a) is, if the secretary forwards the return knowing that the return is false in any material particular, guilty of a corrupt practice and is liable on conviction on indictment to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000, or to both; and
-- (b) is, in any other case, guilty of an illegal practice and is liable on conviction on indictment to a fine not exceeding $20,000, unless the secretary proves—
-  - (i) that he or she had no intention to mis-state or conceal the facts; and
-  - (ii) that he or she took all reasonable steps in the circumstances to ensure that the information in the return was accurate.
-
-(5) Every person charged with an offence against subsection [(4)(a)](#DLM310377) may be convicted of an offence against subsection [(4)(b)](#DLM310377).
-
-(6) Despite anything in subsection [(1)](#DLM310377), where a secretary of a political party is required to make under that subsection a return of party donations that relates to the year in which the political party became registered under Part [4](#DLM308569), that return must relate to the period beginning with the date of the registration of that political party under Part [4](#DLM308569) and ending with 31 December of that year.
-
 <details><summary>Amendment history</summary>
 
+- Section 214G: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214D to 214L were inserted, as from 1 April 1996, by sections [79](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370886) and [80(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371010) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Sections 214F to 214L were substituted, as from 28 February 2002, by section [95](../2002/1-electoral-amendment-act-2002.md#DLM131115) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310380"></a>
 
 #### 214H Auditor's report
 
-(1) Every secretary of a political party registered under Part [4](#DLM308569) must, before the Electoral Commission receives the return required by section [214D](#DLM310359), obtain from the auditor appointed under section [214G(1)(a)](#DLM310377) a report on the return.
-
-(2) The auditor must state in the report whether or not, in the auditor's opinion, the return fairly reflects the party donations received by the party.
-
-(3) The auditor must make any examinations that the auditor considers necessary.
-
-(4) The auditor must specify in the report any case in which—
-
-- (a) the return does not, in the auditor's opinion, fairly reflect the party donations received by the party:
-- (b) the auditor has not received from the secretary of the party all the information that the auditor requires to carry out his or her duties:
-- (c) proper records of party donations received by the party have not, in the auditor's opinion, been kept by the secretary of the party.
-
-(5) The auditor—
-
-- (a) must have access at all reasonable times to all records, documents, and accounts which relate to the party donations received by the party and which are held by the secretary of the party; and
-- (b) may require the secretary of the party to provide any information and explanations that, in the auditor's opinion, may be necessary to enable the auditor to prepare the report.
-
 <details><summary>Amendment history</summary>
 
+- Section 214H: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214D to 214L were inserted, as from 1 April 1996, by sections [79](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370886) and [80(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371010) Electoral Amendment Act (No 2) 1995 (1995 No 61). *See* section [80(3)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371010) of that Act as to the commencement of provisions relating to electorate agents, and donations in sections [214H](#DLM310380) and [214I](#DLM310383) of this Act.
 - Sections 214F to 214L were substituted, as from 28 February 2002, by section [95](../2002/1-electoral-amendment-act-2002.md#DLM131115) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM310383"></a>
 
 #### 214I Duties of Electoral Commission
 
-(1) It is the duty of the Electoral Commission to see that the provisions of section [214G(1)](#DLM310377) are complied with.
-
-(2) If the Electoral Commission believes that any person has committed an offence against section [214G(3)](#DLM310377) or section [214G(4)](#DLM310377), the Electoral Commission must report the facts upon which that belief is based to the police.
-
 <details><summary>Amendment history</summary>
 
+- Section 214I: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214D to 214L were inserted, as from 1 April 1996, by sections [79](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370886) and [80(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371010) Electoral Amendment Act (No 2) 1995 (1995 No 61). *See* section [80(3)](#DLM308839) of that Act as to the commencement of provisions relating to electorate agents, and donations in sections [214H](#DLM310380) and [214I](#DLM310383) of this Act.
 - Sections 214F to 214L were substituted, as from 28 February 2002, by section [95](../2002/1-electoral-amendment-act-2002.md#DLM131115) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM310386"></a>
 
 #### 214J Inspection of returns and audit reports
 
-(1) The Electoral Commission must, 3 working days after it receives any duly completed document specified in subsection [(2)](#DLM310386), make the document available for public inspection, without payment, at any time between 9 am and 4 pm, on any day on which the office of the Electoral Commission is open.
-
-(2) The documents referred to in subsection [(1)](#DLM310386) are—
-
-- (a) returns of election expenses and auditors' reports received by the Electoral Commission under section [214C(1)](#DLM310356):
-- (b) returns of constituency candidate election expenses received by the Electoral Commission under section [211(3)(a)(ii)](#DLM310313):
-- (c) returns of party donations and auditors' reports received by the Electoral Commission under section [214G(1)](#DLM310377).
-
 <details><summary>Amendment history</summary>
 
+- Section 214J: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214D to 214L were inserted, as from 1 April 1996, by sections [79](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370886) and [80(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371010) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Sections 214F to 214L were substituted, as from 28 February 2002, by section [95](../2002/1-electoral-amendment-act-2002.md#DLM131115) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
+*\[Repealed\]*
+
 ### General provisions relating to returns
 
 <details><summary>Amendment history</summary>
 
+- Heading: repealed, on 20 December 2007, by [section 21(1)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - This heading was inserted, as from 28 February 2002, by section [95](../2002/1-electoral-amendment-act-2002.md#DLM131115) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
@@ -7458,37 +7223,29 @@ In sections [214G to 214J](#DLM310377),—
 
 #### 214K Obligation to file nil returns
 
-To avoid any doubt, the requirement to ensure that the Commission receives a return under section [214C](#DLM310356) or section [214G(1)(a)](#DLM310377) applies even though the person required to ensure that the return is received considers that there is no relevant information to disclose, in which case the person must ensure that the Electoral Commission receives a nil return.
-
 <details><summary>Amendment history</summary>
 
+- Section 214K: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214D to 214L were inserted, as from 1 April 1996, by sections [79](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370886) and [80(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371010) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Sections 214F to 214L were substituted, as from 28 February 2002, by section [95](../2002/1-electoral-amendment-act-2002.md#DLM131115) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310394"></a>
 
 #### 214L Obligation to retain records necessary to verify returns
 
-(1) For the purposes of this section, the person responsible for submitting a return is as follows:
-
-- (a) in the case of a return required by section [210](#DLM310304) to be transmitted by a constituency candidate, the constituency candidate:
-- (b) in the case of a return of a party's election expenses required by section [214C](#DLM310356), the secretary of the party:
-- (c) in the case of a return required by section [214G](#DLM310377), the secretary of the party.
-
-(2) The person responsible for submitting a return of the kind specified in any of paragraphs [(a) to (c)](#DLM310394) of subsection (1) must take all reasonable steps to ensure that all records, documents, and accounts that are reasonably necessary to enable the return to be verified are retained until the expiry of the period within which a prosecution may be commenced under this Act in relation to the return or in relation to any matter to which the return relates.
-
-(3) Every person commits an offence who, being a person responsible for submitting a return, fails, without reasonable excuse, to comply with the requirements of subsection [(2)](#DLM310394).
-
-(4) Every person who commits an offence against subsection [(3)](#DLM310394) is liable on summary conviction to a fine not exceeding $20,000.
-
 <details><summary>Amendment history</summary>
 
+- Section 214L: repealed, on 20 December 2007, by [section 21(2)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 214D to 214L were inserted, as from 1 April 1996, by sections [79](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370886) and [80(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371010) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Sections 214F to 214L were substituted, as from 28 February 2002, by section [95](../2002/1-electoral-amendment-act-2002.md#DLM131115) Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310397"></a>
 
@@ -7590,58 +7347,46 @@ or who, upon or in consequence of any such gift or procurement as aforesaid, pro
 
 #### 219 Payments for exhibition of election notices
 
-(1) No payment or contract for payment shall for the purpose of promoting or procuring the election of a candidate or candidates at an election be made to an elector on account of the exhibition of, or the use of any house, land, building, or premises for the exhibition of, any address, poster, or notice, unless it is the ordinary business of the elector to exhibit for payment posters and advertisements and the payment or contract is made in the ordinary course of that business.
+<details><summary>Amendment history</summary>
 
-(2) If any payment or contract for payment is knowingly made in contravention of this section before, during, or after an election, the person making the payment or contract and, if he or she knew it to be in contravention of this Act, any person receiving the payment or being a party to the contract is guilty of an illegal practice.
+- Section 219: repealed, on 20 December 2007, by [section 21(2)(c)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 
-1956 No 107 s 144
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM310406"></a>
 
 #### 220 Providing money for illegal purposes
 
-Where any person knowingly provides money for any purpose which is contrary to the provisions of this Act, or for any election expenses incurred in excess of the maximum amount allowed by this Act, or for repaying any money expended in any such payment or expenses, that person is guilty of an illegal practice.
+Where any person knowingly provides money for any purpose which is contrary to the provisions of this Act, or for repaying any money expended in any such payment, that person is guilty of an illegal practice.
 
 1956 No 107 s 147
+
+<details><summary>Amendment history</summary>
+
+- Section 220: amended, on 20 December 2007, by [section 23](../2007/113-electoral-amendment-act-2007.md#DLM1093369) of the Electoral Amendment Act 2007 (2007 No 113).
+
+</details>
 
 <a id="DLM310407"></a>
 
 #### 221 Advertisements for candidates and political parties
 
-(1) Subject to subsections [(2)](#DLM310407) and [(3)](#DLM310407) of this section, no person shall publish or cause or permit to be published in any newspaper, periodical, poster, or handbill, or broadcast or cause or permit to be broadcast over any radio or television station, any advertisement which—
-
-- (a) Is used or appears to be used to promote or procure the election of a constituency candidate; or
-- (b) Encourages or persuades or appears to encourage or persuade voters to vote for a party registered under Part [4](#DLM308569) of this Act.
-
-(2) A person may publish or cause or permit to be published an advertisement of the kind described in subsection [(1)(a)](#DLM310407) of this section if—
-
-- (a) The publication of that advertisement is authorised in writing by the candidate or the candidate's agent or, in the case of an advertisement relating to more than one candidate, the candidates or the party to which they belong; and
-- (b) The advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published and the address of his or her place of residence or business.
-
-(3) A person may publish or cause or permit to be published an advertisement of the kind described in subsection [(1)(b)](#DLM310407) of this section if—
-
-- (a) The publication of that advertisement is authorised in writing by the Secretary of the party or his or her delegate; and
-- (b) The advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published and the address of his or her place of residence or business.
-
-(4) Subject to subsections [(2)](#DLM310407) and [(3)](#DLM310407) of this section, every person is guilty of an illegal practice who wilfully contravenes any provision of subsection [(1)](#DLM310407) of this section.
-
-(5) A candidate or the Secretary of a party or his or her delegate shall not be liable for an illegal practice under this section committed by an agent without the consent or connivance of the candidate or of the Secretary of a party or his or her delegate, as the case may be.
-
-(6) Nothing in this section shall restrict the publication of any news or comments relating to an election in a newspaper or other periodical or in a radio or television broadcast made by a broadcaster within the meaning of section [2](../1989/25-broadcasting-act-1989.md#DLM155371) of the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364).
-
-1956 No 107 s 147A(1), (3)-(5); 1977 No 128 s 10; 1990 No 1 s 75(b)
-
 <details><summary>Amendment history</summary>
 
+- Section 221: repealed, on 20 December 2007, by [section 21(2)(c)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 221 was substituted, as from 6 December 1995, by section [81](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371011) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310409"></a>
 
 #### 221A Electoral advertisements
 
-(1) Subject to subsection [(2)](#DLM310409) of this section, no person shall publish or cause or permit to be published in any newspaper, periodical, poster, or handbill, or broadcast or cause or permit to be broadcast over any radio or television station, any advertisement relating to an election unless the advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published and the address of that person's place of residence or business.
+(1) Subject to subsection [(2)](#DLM310409) of this section, no person shall publish or cause or permit to be published in any newspaper, periodical, poster, or handbill, or broadcast or cause or permit to be broadcast over any radio or television station, any advertisement relating to an election (not being an election advertisement as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) of the Electoral Finance Act 2007) unless the advertisement contains a statement setting out the true name of the person for whom or at whose direction it is published and the address of that person's place of residence or business.
 
 (2) Subsection [(1)](#DLM310409) of this section shall not apply to any advertisement published or broadcast, or caused or permitted to be published or broadcast, by the Chief Electoral Officer, the Chief Registrar of Electors, the Electoral Commission, or any other agency charged with responsibilities in relation to the conduct of any official publicity or information campaign to be conducted on behalf of the Government of New Zealand and relating to electoral matters or the conduct of any general election or by-election and which either contains a statement indicating that the advertisement has been authorised by that officer or agency, or contains a symbol indicating that the advertisement has been authorised by that officer or agency.
 
@@ -7652,6 +7397,7 @@ Where any person knowingly provides money for any purpose which is contrary to t
 <details><summary>Amendment history</summary>
 
 - Section 221A was inserted, as from 6 December 1995, by section [82](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371012) Electoral Amendment Act (No 2) 1995 (1996 No 61).
+- Section 221A(1): amended, on 20 December 2007, by [section 22](../2007/113-electoral-amendment-act-2007.md#DLM1093368) of the Electoral Amendment Act 2007 (2007 No 113).
 
 </details>
 
@@ -7659,26 +7405,14 @@ Where any person knowingly provides money for any purpose which is contrary to t
 
 #### 221B Display of advertisement of a specified kind
 
-(1) During the period beginning 2 months before polling day and ending with the close of the day before polling day, the display of an advertisement of a specified kind is not subject to—
-
-- (a) any prohibition or restriction imposed in any other enactment or bylaw, or imposed by any local authority, that applies in relation to the period when an advertisement of a specified kind may be displayed; or
-- (b) any prohibition or restriction imposed in any bylaw, or imposed by any local authority, that applies in relation to the content or language used in an advertisement of a specified kind.
-
-(2) In this section **advertisement of a specified kind** means an advertisement displayed in a public place or on private property that does not exceed 3 square metres in size and that—
-
-- (a) encourages or persuades or appears to encourage or persuade voters to vote for a party registered under Part [4](#DLM308569); or
-- (b) is used or appears to be used to promote or procure the election of a constituency candidate; but
-- (c) does not include—
-  - (i) an advertisement published in any newspaper, periodical, or handbill, or in any poster less than 150 square centimetres in size; or
-  - (ii) an advertisement broadcast over any television station or by any electronic means of communication.
-
-(3) Nothing in this section limits or prevents the display before polling day of any advertisement relating to an election that complies with any prohibition or restriction imposed in any enactment or bylaw, or imposed by any local authority.
-
 <details><summary>Amendment history</summary>
 
+- Section 221B: repealed, on 20 December 2007, by [section 21(2)(c)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Section 221B was inserted, as from 7 December 2004, by section [8](../2004/99-electoral-amendment-act-2004.md#DLM322672) Electoral Amendment Act 2004 (2004 No 99).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310414"></a>
 
@@ -7706,15 +7440,24 @@ Every person is guilty of an illegal practice who induces or procures to vote at
 
 (1) Every person who is guilty of any corrupt practice or any illegal practice shall be liable on conviction on indictment,—
 
-- (a) In the case of a corrupt practice, to imprisonment for a term not exceeding one year or to a fine not exceeding $4,000, or to both:
-- (b) In the case of an illegal practice, to a fine not exceeding $3,000.
+- (a) In the case of a corrupt practice, to imprisonment for a term not exceeding 2 years or to a fine not exceeding $40,000, or to both:
+- (b) In the case of an illegal practice, to a fine not exceeding $10,000.
 
-(2) Nothing in this section applies in relation to a corrupt practice under any provision of sections [201](#DLM310078), [214C](#DLM310356), and 214G of this Act, or under section [43](101-citizens-initiated-referenda-act-1993.md#DLM318680) of the [Citizens Initiated Referenda Act 1993](101-citizens-initiated-referenda-act-1993.md#DLM317192), or under section [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) of the [Compulsory Retirement Savings Scheme Referendum Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md).
+(2) Nothing in this section applies in relation to a corrupt practice under any of the following:
+
+> - (a) [section 201](#DLM310078); or
+> - (b) the Electoral Finance Act 2007; or
+> - (c) [section 43](101-citizens-initiated-referenda-act-1993.md#DLM318680) of the Citizens Initiated Referenda Act 1993; or
+> - (d) [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) of the Compulsory Retirement Savings Scheme Referendum Act 1997.
 
 1956 No 107 s 150; 1990 No 1 s 76(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 224(1)(a): amended, on 20 December 2007, by [section 24(1)(a)](../2007/113-electoral-amendment-act-2007.md#DLM1093370) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 224(1)(a): amended, on 20 December 2007, by [section 24(1)(b)](../2007/113-electoral-amendment-act-2007.md#DLM1093370) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 224(1)(b): amended, on 20 December 2007, by [section 24(2)](../2007/113-electoral-amendment-act-2007.md#DLM1093370) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 224(2): substituted, on 20 December 2007, by [section 24(3)](../2007/113-electoral-amendment-act-2007.md#DLM1093370) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subsection (2) was substituted, as from 6 December 1995, by section [83](../1995/61-electoral-amendment-act-no-2-1995.md#DLM371013) Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Subsection (2) was amended, as from 29 May 1997, by section [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) Compulsory Retirement Savings Scheme Referendum Act 1997 (1997 No 13) by inserting the words “, or under section 54 of the Compulsory Retirement Savings Scheme Referendum Act 1997”.
 - Subsection (2) was amended, as from 28 February 2002, by section [96](../2002/1-electoral-amendment-act-2002.md#DLM131128) Electoral Amendment Act 2002 (2002 No 1) by substituting the expression “214G” for the expression “214I”.
@@ -7738,6 +7481,37 @@ A prosecution against any person for a corrupt practice or an illegal practice s
 Provided that where the person charged has been reported by the High Court in its report on the trial of an election petition to have been proved guilty of the offence, a prosecution shall be commenced within 6 months after the offence was committed or within 3 months after the date of the report, whichever period is the later to expire.
 
 1956 No 107 s 152
+
+<a id="DLM1117375"></a>
+
+#### 226A Power to issue search warrants in respect of illegal practice
+
+(1) A search warrant may be issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957 in respect of an illegal practice that constitutes an offence under this Act that—
+
+- (a) has been committed; or
+- (b) is suspected to have been committed; or
+- (c) is believed to be intended to be committed.
+
+(2) Subsection (1) applies even though the offence is not punishable by imprisonment.
+
+(3) Where a search warrant is issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957, as provided for by subsection (1), the following provisions of that Act apply so far as they are applicable and with any necessary modifications:
+
+- (a) [section 198A](../1957/87-summary-proceedings-act-1957.md#DLM314014):
+- (b) [section 198B](../1957/87-summary-proceedings-act-1957.md#DLM314016):
+- (c) [section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018).
+
+(4) It is declared that a person who, under [section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the Summary Proceedings Act 1957 (as applied by subsection (3)), has custody of any thing seized under a warrant provided for by subsection (1), may disclose any information contained in or derived from the thing only—
+
+- (a) for the purposes of [section 199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of that Act (as so applied); or
+- (b) for the purposes of investigating or prosecuting an offence; or
+- (c) for the purpose of an appeal or other application that relates to an offence; or
+- (d) for the purposes of complying with any enactment or any order or direction of a court of competent jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Section 226A: inserted, on 20 December 2007, by [section 25](../2007/113-electoral-amendment-act-2007.md#DLM1093371) of the Electoral Amendment Act 2007 (2007 No 113).
+
+</details>
 
 <a id="DLM310425"></a>
 
@@ -8383,57 +8157,27 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 267A Regulations relating to advertisement of a specified kind
 
-(1) The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, make regulations regulating—
-
-- (a) all or any of the following matters in relation to an advertisement of a specified kind:
-  - (i) design:
-  - (ii) layout:
-  - (iii) shape:
-  - (iv) colour:
-- (b) the procedures to be followed by any person before displaying an advertisement of a specified kind.
-
-(2) Regulations made under subsection [(1)(a)](#DLM310490)—
-
-- (a) may be made only for the purpose of ensuring that an advertisement of a specified kind does not endanger the safety of road users; and
-- (b) apply only during the period beginning 2 months before polling day and ending with the close of the day before polling day.
-
-(3) Regulations made under subsection [(1)](#DLM310490) may—
-
-- (a) impose different requirements for an advertisement of a specified kind depending on how it is published:
-- (b) override or modify any other enactment and any bylaw or other instrument.
-
-(4) In this section, **advertisement of a specified kind** has the same meaning as in section [221B(2)](#DLM310411).
-
-(5) This section is subject to section [267B](#DLM310493).
-
 <details><summary>Amendment history</summary>
 
+- Section 267A: repealed, on 20 December 2007, by [section 21(2)(c)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 267A and 267B were inserted, as from 7 December 2004, by section [9](../2004/99-electoral-amendment-act-2004.md#DLM322674) Electoral Amendment Act 2004 (2004 No 99).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310493"></a>
 
 #### 267B Requirements before Minister can recommend that regulations be made
 
-(1) The Minister may not recommend the making of any regulations under section [267A(1)(a)](#DLM310490) unless—
-
-- (a) the Minister has consulted with the Minister who is for the time being responsible for the administration of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); and
-- (b) the Minister is satisfied that the regulations do not restrict the rights of candidates and political parties any more than is reasonably necessary to ensure that an advertisement of a specified kind does not endanger the safety of road users; and
-- (c) the recommendation is agreed by at least half of the parliamentary leaders of all political parties represented in Parliament; and
-- (d) the members of Parliament of the political parties whose parliamentary leaders agree with the Minister's recommendation comprise at least 75% of all members of Parliament.
-
-(2) The Minister may not recommend the making of any regulations under section [267A(1)(b)](#DLM310490) unless—
-
-- (a) the Minister has consulted with the Minister of Local Government; and
-- (b) the recommendation is agreed by at least half of the parliamentary leaders of all political parties represented in Parliament; and
-- (c) the members of Parliament of the political parties whose parliamentary leaders agree with the Minister's recommendation comprise at least 75% of all members of Parliament.
-
 <details><summary>Amendment history</summary>
 
+- Section 267B: repealed, on 20 December 2007, by [section 21(2)(c)](../2007/113-electoral-amendment-act-2007.md#DLM1093367) of the Electoral Amendment Act 2007 (2007 No 113).
 - Sections 267A and 267B were inserted, as from 7 December 2004, by section [9](../2004/99-electoral-amendment-act-2004.md#DLM322674) Electoral Amendment Act 2004 (2004 No 99).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310495"></a>
 
@@ -8694,14 +8438,15 @@ Section [14](#DLM308151)
 
 #### 1 Conflict of interest disclosure rules do not apply to additional members who hold office for purposes of jurisdiction under Part [6](../1989/25-broadcasting-act-1989.md#DLM158148) of [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364)
 
-Sections [62 to 72](../2004/115-crown-entities-act-2004.md#DLM329995) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) do not apply to a member of the Electoral Commission appointed under section [8(4)(b)](#DLM308116).
-
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 1: repealed, on 20 December 2007, by [section 26](../2007/113-electoral-amendment-act-2007.md#DLM1093373) of the Electoral Amendment Act 2007 (2007 No 113).
 - Subclause (1) was amended, as from 1 April 2003, by section [4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words “Remuneration Authority” for the words “Higher Salaries Commission”.
 - Clause 1 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM310838"></a>
 
@@ -9158,3 +8903,17 @@ Section [284](#DLM310833)
 - The item referring to the Electoral Amendment Act 1993 was inserted, as from 26 August 1993, by section 31 Electoral Amendment Act 1993 (1993 No 98).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Electoral Act 1993. It incorporates all the amendments to the Electoral Act 1993 as at 20 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Electoral Amendment Act 2007](../2007/113-electoral-amendment-act-2007.md#DLM1093338) (2007 No 113)
