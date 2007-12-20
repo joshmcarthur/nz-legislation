@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2007-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 20 December 2007
 
 **Assent:** 27 May 1989
 
@@ -107,6 +107,11 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **Commission** means the Broadcasting Commission established by section [35](#DLM158011) of this Act
 
+**election programme**,—
+
+- (a) in the definition of **advertising programme** and in [sections 8](#DLM157421) and [21](#DLM157457), means a programme broadcast under [Part 6](#DLM158148); and
+- (b) in [Part 6](#DLM158148), has the meaning given to it by [section 69](#DLM158150)
+
 **Individual** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <details><summary>Amendment history</summary>
@@ -165,6 +170,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **election programme**: inserted, on 20 December 2007, by [section 4](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093328) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 2(1) **total operating revenue**: repealed, on 20 September 2007, by [section 4(1)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037)of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Section 2(1) **total revenue**: inserted, on 20 September 2007, by [section 4(2)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037)of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Subsection (2) was inserted, as from 28 August 1990, by section [3(3)](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222618) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
@@ -282,36 +288,50 @@ This Part of this Act is based on the following principles:
 
 #### 8 Right of complainant to refer formal complaint to Authority
 
-(1) Subject to section [9](#DLM157426) of this Act, where—
+(1) A complainant must refer the complaint directly to the Authority if the complaint is that an election programme did not meet 1 or more of the standards in [section 4(1)(a)](#DLM157413) to (c) and (e).
 
-- (a) The complainant, in respect of a complaint under section [6(1)(a)](#DLM157417) of this Act, is dissatisfied with the decision or with the action taken by the broadcaster; or
-- (b) Except as provided in subsection (1A) of this section, the complaint is a complaint about a programme (other than an election programme broadcast pursuant to Part [6](#DLM158148) of this Act) and the broadcaster has not, within 20 working days after receiving the complaint, notified the complainant of—
-  - (i) The decision of the broadcaster; or
-  - (ii) The action taken by the broadcaster in relation to the complaint; or
-- (ba) The complaint is a complaint about an election programme broadcast pursuant to Part [6](#DLM158148) of this Act and the broadcaster has not, within 48 hours after receiving the complaint, notified the complainant of—
-  - (i) The decision of the broadcaster; or
-  - (ii) The action taken by the broadcaster in relation to the complaint; or
-- (c) The complaint constitutes an allegation that a broadcaster has failed to comply with section [4(1)(c)](#DLM157413) of this Act,—
+(1A) A complainant may refer the complaint directly to the Authority if—
 
-the complainant may refer the complaint to the Authority.
+- (a) the complaint is that a broadcaster failed to comply with [section 4(1)(c)](#DLM157413); and
+- (b) the complainant chooses to refer the complaint directly to the Authority.
 
-(1A) Where, within 20 working days after receiving the complaint, the broadcaster gives to the complainant a written notice—
+(1B) A complainant may refer the complaint to the Authority if the complainant—
 
-- (a) Stating that the broadcaster will be unable to make, within the prescribed period of 20 working days, a decision with regard to the complaint; and
-- (b) Giving the reasons why the broadcaster will be unable to make the decision within the prescribed time,—
+- (a) made the complaint under [section 6(1)(a)](#DLM157417); and
+- (b) is dissatisfied with—
+  - (i) the decision of the broadcaster; or
+  - (ii) the action taken by the broadcaster.
 
-subsection [(1)(b)](#DLM157421) of this section shall have effect in relation to that complaint as if, for the expression “20 working days”, there were substituted the expression “40 working days”.
+(1C) A complainant may refer the complaint to the Authority if—
 
-(2) Subsection [(1)](#DLM157421) of this section shall apply in respect of a complaint about an advertising programme only where neither the broadcaster nor the advertiser recognise, in relation to that complaint, the jurisdiction of the Advertising Standards Complaints Board (a board appointed by the Advertising Standards Authority Incorporated).
+- (a) the complaint is about a programme other than an election programme; and
+- (b) at least 20 working days have passed since the broadcaster received the complaint; and
+- (c) the broadcaster has not notified the complainant of—
+  - (i) the decision of the broadcaster; or
+  - (ii) the action taken by the broadcaster; and
+- (d) the broadcaster—
+  - (i) has not given the complainant a notice under subsection (1D); or
+  - (ii) has given the complainant a notice under subsection (1D) but has not complied with the statement under subsection (1D)(c).
+
+(1D) A broadcaster that receives a complaint under [section 6](#DLM157417) may give the complainant a notice in writing or electronically within 20 working days after receiving the complaint—
+
+- (a) stating that the broadcaster will be unable to make a decision or take action on the complaint within 20 working days after receiving the complaint; and
+- (b) stating the reasons why the broadcaster will be unable to do so; and
+- (c) stating that the broadcaster will tell the complainant about its decision or action on the complaint within 40 working days after the broadcaster received the complaint.
+
+(2) Subsections (1) to (1D) shall apply in respect of a complaint about an advertising programme only where neither the broadcaster nor the advertiser recognise, in relation to that complaint, the jurisdiction of the Advertising Standards Complaints Board (a board appointed by the Advertising Standards Authority Incorporated).
 
 (3) Except as provided in subsection [(2)](#DLM157421) of this section, nothing in this section entitles a complainant to refer a complaint about an advertising programme to the Authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 8 was substituted, as from 1 July 1993, by section [4(1)](../1993/69-broadcasting-amendment-act-1993.md#DLM303779) Broadcasting Amendment Act 1993 (1993 No 69).
-- Subsection (1)(b) was substituted, as from 1 July 1996, by section [4(1)](../1996/53-broadcasting-amendment-act-1996.md#DLM392911) Broadcasting Amendment Act 1996 (1996 No 53).
-- Subsection (1)(ba) was inserted, as from 1 July 1996, by section [4(1)](../1996/53-broadcasting-amendment-act-1996.md#DLM392911) Broadcasting Amendment Act 1996 (1996 No 53).
-- Subsection (1A) was inserted, as from 1 July 1996, by section [4(2)](../1996/53-broadcasting-amendment-act-1996.md#DLM392911) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 8(1): substituted, on 20 December 2007, by [section 5(1)](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093331) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 8(1A): substituted, on 20 December 2007, by [section 5(1)](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093331) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 8(1B): inserted, on 20 December 2007, by [section 5(1)](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093331) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 8(1C): inserted, on 20 December 2007, by [section 5(1)](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093331) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 8(1D): inserted, on 20 December 2007, by [section 5(1)](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093331) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 8(2): amended, on 20 December 2007, by [section 5(2)](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093331) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 
 </details>
 
@@ -319,15 +339,31 @@ subsection [(1)(b)](#DLM157421) of this section shall have effect in relation to
 
 #### 9 Time limits
 
-(1) The Authority shall not accept a complaint referred to it under section [8(a)](#DLM157421) of this Act after the expiry of the period of 20 working days beginning with the first working day after the day on which the complainant received from the relevant broadcaster notice of its decision in relation to the complaint.
+(1) The Authority must not accept a complaint made outside the period specified for the complaint in this section.
 
-(2) The Authority shall not accept a complaint referred to it under section [8(b)](#DLM157421) of this Act after the expiry of the period of 60 working days beginning with the first working day after the day on which the programme to which the complaint relates was broadcast.
+(2) A complaint under [section 8(1)](#DLM157421) must be made to the Authority in the period—
 
-(3) The Authority shall not accept a complaint referred to it under section [8(c)](#DLM157421) of this Act after the expiry of the period of 20 working days beginning with the first working day after the day on which the programme to which the complaint relates was broadcast.
+- (a) starting on the first working day after the broadcast of the programme that the complaint is about; and
+- (b) ending 60 working days later.
+
+(3) A complaint under [section 8(1A)](#DLM157421) must be made to the Authority in the period—
+
+- (a) starting on the first working day after the broadcast of the programme that the complaint is about; and
+- (b) ending 20 working days later.
+
+(4) A complaint under [section 8(1B)](#DLM157421) must be made to the Authority in the period—
+
+- (a) starting on the first working day after the day on which the complainant received notice of the broadcaster's decision or action on the complaint; and
+- (b) ending 20 working days later.
+
+(5) A complaint under [section 8(1C)](#DLM157421) must be made to the Authority in the period—
+
+- (a) starting on the first working day after the broadcast of the programme that the complaint is about; and
+- (b) ending 60 working days later.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 1 July 1996, by section [5](../1996/53-broadcasting-amendment-act-1996.md#DLM392912) Broadcasting Amendment Act 1996 (1996 No 53) by substituting the expression “60” for the expression “80”.
+- Section 9: substituted, on 20 December 2007, by [section 6](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093332) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 
 </details>
 
@@ -628,7 +664,10 @@ shall be admissible in evidence against any person in any Court or in any inquir
 (1) The functions of the Authority shall be—
 
 - (a) To receive and determine complaints from persons who are dissatisfied with the outcome of complaints made to broadcasters under section [6(1)(a)](#DLM157417) of this Act; and
-- (b) To receive and determine complaints from persons where the complaint constitutes an allegation that a broadcaster has failed to comply with section [4(1)(c)](#DLM157413) of this Act, and the complainant has elected to refer the complaint to the Authority in the first instance; and
+- (b) to receive and determine complaints that election programmes did not meet 1 or more of the standards in [section 4(1)(a)](#DLM157413) to (c) and (e); and
+- (ba) to receive and determine complaints when—
+  - (i) the complaint is that a broadcaster failed to comply with [section 4(1)(c)](#DLM157413); and
+  - (ii) the complainant has chosen to refer the complaint directly to the Authority; and
 - (c) To publicise its procedures in relation to complaints; and
 - (d) To issue to any or all broadcasters, advisory opinions relating to broadcasting standards and ethical conduct in broadcasting; and
 - (e) To encourage the development and observance by broadcasters of codes of broadcasting practice appropriate to the type of broadcasting undertaken by such broadcasters, in relation to—
@@ -656,6 +695,8 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 <details><summary>Amendment history</summary>
 
+- Section 21(1)(b): substituted, on 20 December 2007, by [section 7](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093334) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 21(1)(ba): inserted, on 20 December 2007, by [section 7](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093334) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Subsection (1)(e)(vii) was inserted, as from 1 July 2000, by section [4(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53457) Broadcasting Amendment Act 2000 (2000 No 3).
 - Subsection (3) was inserted, as from 1 July 1993, by section [5](../1993/69-broadcasting-amendment-act-1993.md#DLM303780) Broadcasting Amendment Act 1993 (1993 No 69).
 - Subsection (4) was inserted, as from 1 July 2000, by section [4(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53457) Broadcasting Amendment Act 2000 (2000 No 3).
@@ -1820,7 +1861,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
   - (i) Broadcast for a fee or other consideration; and
   - (ii) relating solely to 1 named constituency candidate at an election; and
   - (iii) Used or appearing to be used to promote or procure the election of the candidate; and
-  - (iv) Broadcast by the candidate or with the candidate's authority within the 3 months preceding polling day for the election; or
+  - (iv) Broadcast by the candidate or with the candidate's authority within the election period; or
 - (d) Any advertisement placed by the Electoral Commission or by the Chief Registrar of Electors, the Chief Electoral Officer, a Registrar of Electors, a Returning Officer, or other official for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
 - (e) Any non-partisan advertisement broadcast, as a community service, by the broadcaster.
 
@@ -1839,6 +1880,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 - Subsection (1) was amended, as from 1 July 1996, by section [18(1)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) Broadcasting Amendment Act 1996 (1996 No 53) by substituting the expression “subsections (2) and (2A)” for the expression “subsection (2)”.
 - Subsection (2)(a) was substituted, as from 7 December 2004, by section [6(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) Broadcasting Amendment Act 2004 (2004 No 100).
 - Subsection (2)(c)(ii) was substituted, as from 7 December 2004, by section [6(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70(2)(c)(iv): amended, on 20 December 2007, by [section 8](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093335) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Subsection (2)(d) was substituted, as from 1 July 1996, by section [18(2)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) Broadcasting Amendment Act 1996 (1996 No 53).
 - Subsections (2A) and (2B) were inserted, as from 1 July 1996, by section [18(3)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) Broadcasting Amendment Act 1996 (1996 No 53).
 - Subsection (4) was inserted, as from 7 December 2004, by section [6(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) Broadcasting Amendment Act 2004 (2004 No 100).
@@ -3061,12 +3103,14 @@ Section [90](#DLM158933)
 
 ### 1 General
 
-This is an eprint of the Broadcasting Act 1989. It incorporates all the amendments to the Broadcasting Act 1989 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Broadcasting Act 1989. It incorporates all the amendments to the Broadcasting Act 1989 as at 20 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Broadcasting Amendment Act (No 2) 2007](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093321) (2007 No 112)
 
 [Broadcasting Amendment Act 2007](../2007/42-broadcasting-amendment-act-2007.md#DLM968030) (2007 No 42)
