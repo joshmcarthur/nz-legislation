@@ -10,9 +10,9 @@ gazetted: "1998-05-14"
 
 # Education (Early Childhood Centres) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/85/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/85/en/2007-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 31 December 2007
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -734,6 +734,37 @@ The licensee of a licensed centre must ensure that there are kept for each child
 - (c) People who are not involved in anything beyond food preparation and serving, administrative duties, and maintenance are not to be counted for the purposes of Schedule [3](#DLM248114):
 - (d) While at lunch, or having breaks or non-child contact time, staff members are not to be counted as staff for the purposes of Schedule [3](#DLM248114).
 
+<a id="DLM1125200"></a>
+
+#### 36A Fifty percent qualification requirement for teacher-led centres
+
+(1) In this regulation,—
+
+**excluded centre** means a kohanga reo affiliated to Te Kohanga Reo National Trust or a playcentre affiliated to the New Zealand Playcentre Federation (other than a kohanga reo or playcentre that has been approved by the Secretary, after consultation with Te Kohanga Reo National Trust or the relevant playcentre association, as a centre that is to comply with the qualification requirements for a teacher-led centre)
+
+**recognised qualification** means an early childhood education teaching qualification recognised by the New Zealand Teachers Council for registration purposes
+
+**required staff** means,—
+
+- (a) in relation to a centre (other than a centre in respect of which a probationary licence is in force), the total number of adults required to satisfy the minimum staffing requirements in [Schedule 3](#DLM248114) that apply in respect of the maximum number of children who may attend the centre at any one time (as specified in the licence for the centre):
+- (b) in relation to a centre in respect of which a probationary licence is in force, the total number of adults required to satisfy the minimum staffing requirements in Schedule 3 that apply in respect of the maximum number of children for the time being enrolled to attend the centre at any one time
+
+**teacher-led centre** means any centre that is not an excluded centre.
+
+(2) The licensee of every teacher-led centre must ensure that at least 50% of the required staff of that centre hold a recognised qualification.
+
+(3) For the purposes of applying subclause (2),—
+
+- (a) 1 member of the required staff of a teacher-led centre who is enrolled in a course of study that, if passed, will result in the award of a recognised qualification within 12 months may be counted as holding a recognised qualification:
+- (b) a person who holds a recognised qualification and is rostered to work at more than 1 centre may be counted as a member of the required staff at no more than 2 centres to which qualification requirements apply:
+- (c) if the application of subclause (2) results in a number of required staff who must hold a recognised qualification that is less than a whole number, the number must be rounded up to the next whole number.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36A: inserted, on 31 December 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/365-education-early-childhood-centres-amendment-regulations-2007.md) of the Education (Early Childhood Centres) Amendment Regulations 2007 (SR 2007/365).
+
+</details>
+
 <a id="DLM247795"></a>
 
 #### 37 Maximum numbers of children
@@ -986,12 +1017,14 @@ Date of notification in *Gazette*: 14 May 1998.
 
 ### 1 General
 
-This is an eprint of the Education (Early Childhood Centres) Regulations 1998. It incorporates all the amendments to the Education (Early Childhood Centres) Regulations 1998 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Education (Early Childhood Centres) Regulations 1998. It incorporates all the amendments to the Education (Early Childhood Centres) Regulations 1998 as at 31 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Education (Early Childhood Centres) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/365-education-early-childhood-centres-amendment-regulations-2007.md) (SR 2007/365)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../../../act/public/2006/55-insolvency-act-2006.md#DLM387857)
