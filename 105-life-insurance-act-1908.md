@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Life Insurance Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 4 August 1908
 
@@ -995,8 +995,8 @@ Every fine imposed by this Part of this Act shall, unless otherwise provided, be
 - (a) Commence or continue any action or other proceedings against any company to which this section applies:
 - (b) Issue any execution, attach any debt, or otherwise enforce or seek to enforce any judgment or order obtained in respect of any company to which this section applies:
 - (c) Petition for the winding up of any company to which this section applies:
-- (d) Foreclose, enter into possession, sell, appoint a receiver, or take or continue any power or rights whatsoever under or in pursuance of any mortgage, charge, debenture, instrument, or other security over the property of any company to which this section applies:
-- (e) Determine or forfeit any tenancy, distrain for rent, re-take, or re-enter any premises or take or continue any power or rights whatsoever under or in pursuance of any lease, tenancy, or agreement to let or lease, against any company to which this section applies.
+- (d) enter into possession, sell, appoint a receiver, or take or continue any power or rights whatsoever under or in pursuance of any mortgage, charge, debenture, instrument, or other security over the property of any company to which this section applies:
+- (e) Determine or forfeit any tenancy, re-take, or re-enter any premises or take or continue any power or rights whatsoever under or in pursuance of any lease, tenancy, or agreement to let or lease, against any company to which this section applies.
 
 (3) Notwithstanding the provisions of subsection [(2)](#DLM170042) of this section, an action or any proceedings may be brought against any company to which this section applies for the purpose of determining whether any right or liability exists if the leave of the judicial manager of that company or of the Court has first been obtained.
 
@@ -1007,6 +1007,8 @@ Every fine imposed by this Part of this Act shall, unless otherwise provided, be
 <details><summary>Amendment history</summary>
 
 - Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section [18](../1983/50-life-insurance-amendment-act-1983.md#DLM74000) Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40B(2)(d): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 40B(2)(e): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -2399,12 +2401,14 @@ Section [3](#DLM169574)
 
 ### 1 General
 
-This is an eprint of the Life Insurance Act 1908. It incorporates all the amendments to the Life Insurance Act 1908 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Life Insurance Act 1908. It incorporates all the amendments to the Life Insurance Act 1908 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
