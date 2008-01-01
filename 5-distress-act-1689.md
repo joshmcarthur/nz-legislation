@@ -2,15 +2,28 @@
 title: "Distress Act 1689"
 work: "act/imperial/1689/5"
 number: "1689 No 5"
+assent: "1988-07-28"
 ---
 
 <a id="DLM11120"></a>
 
 # Distress Act 1689
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1689/5-distress-act-1689.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1689/5-distress-act-1689.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1689/5-distress-act-1689.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1689/5/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1689/5-distress-act-1689.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1689/5-distress-act-1689.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1689/5-distress-act-1689.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1689/5/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 Source: New Zealand Parliamentary Library, International Documents Collection
+
+<details><summary>Amendment history</summary>
+
+- Distress Act 1689: ceased to have effect as part of the laws of New Zealand, on 1 January 2008, pursuant to [section 365(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 An Act for enabling the sale of goods distrained for rent in case the rent be not paid in a reasonable time.
 
@@ -25,3 +38,17 @@ Whereas the most ordinary and ready way for recovery of arrears of rent is by di
 #### 2 Sheaves or cocks of corn loose, etc or hay, in any barn, etc may be detained, and if not replevied, sold. Corn, etc not to be removed by person distraining, to the damage of owner, from the place where seized.
 
 And whereas noe sheaves or cocks of corne loose or in the straw or hay in any barne or granary or on any hovell stack or rick can by the law be distrained or otherwise secured for rent whereby landlords are oftentimes cousened and deceived by their tenants who sell their corne graine and hay to strangers and remove the same from the premisses chargeable with such rent and thereby avoid the payment of the same bee it further enacted by the authoritie aforesaid that for remedying the said practice and deceit it shall and may from and after the said first day of June be lawfull to and for any person or persons haveing rent arreare and due upon any such demise lease or contract as aforesaid to seize and secure any sheaves or cocks of corne or corne loose or in the straw or hay lying or being in any barne or granary or upon any hovell stack or rick or otherwise upon any part of the land or ground (footnote: Pound O) charged with such rent and to locke up or detaine the same in the place where the same shall be found for or in the nature of a distresse until the same shall be replevyed upon such security to be given as aforesaid and in default of replevying the same as aforesaid within the time aforesaid to sell the same after such appraisment thereof to be made soe as neverthelesse such corne graine or hay soe distrained as aforesaid be not removed by the person or (footnote: and O) persons distraineing to the damage of the owner thereof out of the place where the same shall be found and seized but be kept there (as impounded) untill the same shall be replevyed or sold in default of replevying the same within the time aforesaid
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Distress Act 1689. It incorporates all the amendments to the Act as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 365(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
