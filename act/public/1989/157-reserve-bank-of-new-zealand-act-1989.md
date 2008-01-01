@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 20 December 1989
 
@@ -3592,10 +3592,10 @@ Subject to section [142](#DLM201511) of this Act, every statutory manager of a r
 - (a) Commence or continue any action or other proceedings, including proceedings by way of counterclaim, against that registered bank:
 - (b) Issue any execution, attach any debt, or otherwise enforce or seek to enforce any judgment or order obtained in respect of that registered bank:
 - (c) Take any steps to put that registered bank into liquidation or voluntary administration:
-- (d) Foreclose, enter into possession, sell, or appoint a receiver of the property of that registered bank or property in respect of which the registered bank has an equity of redemption:
+- (d) enter into possession, sell, or appoint a receiver of the property of that registered bank or property in respect of which the registered bank has an equity of redemption:
 - (e) Exercise or continue any power or rights under, or in pursuance of, any mortgage, charge, debenture, instrument, or other security over the property of that registered bank:
 - (f) Claim or recover, pursuant to any retention of title clause, hire purchase agreement, mortgage, lease, or security, any property in the possession of the registered bank:
-- (g) Determine or forfeit any tenancy, distrain for rent, retake or re-enter any premises, or exercise or continue any power or rights under or in pursuance of any lease, against that registered bank:
+- (g) Determine or forfeit any tenancy, retake or re-enter any premises, or exercise or continue any power or rights under or in pursuance of any lease, against that registered bank:
 - (h) Exercise any right of set-off against that registered bank.
 
 (2) Notwithstanding subsection [(1)](#DLM201245) of this section, an action or proceeding may be commenced or continued against a registered bank for the purpose of determining whether any right or liability exists if the leave of the statutory manager or the High Court is first obtained.
@@ -3631,6 +3631,8 @@ Subject to section [142](#DLM201511) of this Act, every statutory manager of a r
 
 - Subsection (1)(c) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 122(1)(c): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 122(1)(d): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 122(1)(g): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Subsection (5) was amended, as from 26 April 1999, by section [3(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23516) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “, and the time at which,”.
 - Subsection (5) was substituted, as from 21 August 2003, by section [35(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections [49 to 52](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM203001) of that Act as to the transitional provisions.
 - Subsection (6) was amended, as from 26 April 1999, by section [3(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23516) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words “, and the time at which,”.
@@ -5939,13 +5941,15 @@ Section [186(1)](#DLM202446)
 
 ### 1 General
 
-This is an eprint of the Reserve Bank of New Zealand Act 1989. It incorporates all the amendments to the Reserve Bank of New Zealand Act 1989 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Reserve Bank of New Zealand Act 1989. It incorporates all the amendments to the Reserve Bank of New Zealand Act 1989 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 [Reserve Bank of New Zealand Amendment Act 2007](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968494) (2007 No 76)
 
