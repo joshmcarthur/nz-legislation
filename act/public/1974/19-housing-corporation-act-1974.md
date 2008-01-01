@@ -9,9 +9,15 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 29 June 1974
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Housing Corporation of New Zealand.
 
@@ -571,8 +577,8 @@ Schedule [1A](#DLM412493) applies to the Corporation.
 - (a) Act as an agent for the Crown, or for any Government department, or for any other person or body, and in return for such services charge any fees or other remuneration that may be agreed on between the Corporation and the principal; and
 - (b) *\[Repealed\]*
 - (c) Acting through a solicitor, or through a person acting under the supervision of a solicitor, draw or prepare for or on behalf of any other person—
-  - (i) Any conveyance within the meaning of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of any real or personal property; or
-  - (ii) Any deed within the meaning of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) relating to any real or personal property; or
+  - (i) Any conveyance within the meaning of the Property Law Act 2007 of any real or personal property; or
+  - (ii) Any deed within the meaning of the Property Law Act 2007 relating to any real or personal property; or
   - (iii) Any tenancy agreement or lease, or any agreement evidencing any tenancy or lease—
 
 and may provide any legal advice or legal services attendant upon any such work, and in return for such work, advice, or services may charge any fees or other remuneration that may be agreed on between the Corporation and the person for or on behalf of whom it is acting.
@@ -594,6 +600,8 @@ and may provide any legal advice or legal services attendant upon any such work,
 - Subsection (4)(b) was amended, as from 29 April 1987, by section 3 Housing Corporation Amendment Act 1987 (1987 No 68) by inserting the word “; and”.
 - Subsection (4)(b) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 - Subsection (4)(c) was inserted, as from 29 April 1987, by section 3 Housing Corporation Amendment Act 1987 (1987 No 68).
+- Section 19(4)(c)(i): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 19(4)(c)(ii): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Subsection (6) was inserted, as from 1 July 2001, by section [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) Housing Corporation Amendment Act 2001 (2001 No 37).
 - Subsection (6) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
@@ -2536,3 +2544,17 @@ Section [50(2)](#DLM412430)
 - 1965, No 47—The [State Advances Corporation Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) (other than sections [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) and [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of that Act ).
 - 1970, No 11—The State Advances Corporation Amendment Act 1970.
 - 1972, No 104—The State Advances Corporation Amendment Act 1972.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Housing Corporation Act 1974. It incorporates all the amendments to the Housing Corporation Act 1974 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
