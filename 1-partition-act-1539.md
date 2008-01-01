@@ -2,15 +2,28 @@
 title: "Partition Act 1539"
 work: "act/imperial/1539/1"
 number: "1539 No 1"
+assent: "1988-07-28"
 ---
 
 <a id="DLM10947"></a>
 
 # Partition Act 1539
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1539/1-partition-act-1539.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1539/1-partition-act-1539.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1539/1-partition-act-1539.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1539/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1539/1-partition-act-1539.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1539/1-partition-act-1539.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1539/1-partition-act-1539.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1539/1/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 Source: New Zealand Parliamentary Library, International Documents Collection
+
+<details><summary>Amendment history</summary>
+
+- Partition Act 1539: ceased to have effect as part of the laws of New Zealand, on 1 January 2008, pursuant to [section 365(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 An Acte for joynt Tenants & Tenants in comon.
 
@@ -25,3 +38,17 @@ FORASMUCHE as by the comen lawes of this Realme, diverse of the Kings subjects b
 #### 2 After partition each shall have aid of the other
 
 PROVIDED alwaye and be it enacted, that everye of the saide joynt tenants or tenantes in comen and their heires after suche particon made, shall and may have ayde of the other, or of their heires, to the intent to deraigne the warrantye paramounte and to recover for the rate as is used betwene coparceners after particon made by the order of the comen lawe; any thinge in this acte conteyned to the contarie nothwithstandinge.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Partition Act 1539. It incorporates all the amendments to the Act as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 365(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
