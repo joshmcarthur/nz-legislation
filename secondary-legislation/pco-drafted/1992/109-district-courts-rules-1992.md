@@ -2,6 +2,7 @@
 title: "District Courts Rules 1992"
 work: "secondary-legislation/pco-drafted/1992/109"
 number: "SR 1992/109"
+made: "1992-05-25"
 gazetted: "1992-05-27"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1992-05-27"
 
 # District Courts Rules 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/109/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/109/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered in the Department of Justice.
 
@@ -3434,9 +3441,15 @@ If any party wishes to deny the right of any other party to claim as executor or
 
 #### 206 Denial of contract
 
-A bare denial of a contract shall be construed only as a denial of the making of the contract in fact, and not of its legality or sufficiency in law, whether with reference to the Statute of Frauds 1677 or the [Contracts Enforcement Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/23-contracts-enforcement-act-1956.md) or otherwise.
+A bare denial of a contract shall be construed only as a denial of the making of the contract in fact, and not of its legality or sufficiency in law, whether with reference to [subpart 2](../../../act/public/2007/91-property-law-act-2007.md#DLM969141) of Part 2 of the Property Law Act 2007 (which requires certain contracts to be in writing) or otherwise.
 
 [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), r [183](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 206: amended, on 1 January 2008, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/387-district-courts-property-law-act-2007-amendment-rules-2007.md) of the District Courts (Property Law Act 2007) Amendment Rules 2007 (SR 2007/387).
+
+</details>
 
 <a id="DLM156932"></a>
 
@@ -7006,7 +7019,7 @@ the facts alleged in the statement of claim shall be verified by or on behalf of
   - (xx) sections [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md):
   - (xxi) *\[Revoked\]*
   - (xxii) [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
-  - (xxiii) sections [126F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [126G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [129C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), and [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md):
+  - (xxiii) [sections 313](../../../act/public/2007/91-property-law-act-2007.md#DLM969549), [316](../../../act/public/2007/91-property-law-act-2007.md#DLM969553), [334](../../../act/public/2007/91-property-law-act-2007.md#DLM969593), [341](../../../act/public/2007/91-property-law-act-2007.md#DLM969601), and [357](../../../act/public/2007/91-property-law-act-2007.md#DLM969630) of the Property Law Act 2007:
   - (xxiv) section 66 of the Public Trust Office Act 1957:
   - (xxv) [Secondhand Dealers and Pawnbrokers Act 2004](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111):
   - (xxvi) [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md):
@@ -7027,6 +7040,7 @@ the facts alleged in the statement of claim shall be verified by or on behalf of
 - Subclause (1)(a)(vi) was substituted, as from 31 March 2005, by section [414](../../../act/public/2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72). *See* subpart [4](../../../act/public/2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
 - Subclause (1)(a)(via) was inserted, as from 1 February 2005, by rule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/467-district-courts-amendment-rules-no-2-2004.md) District Courts Amendment Rules (No 2) 2004 (SR 2004/467).
 - Subsection (1)(a)(xxi) was revoked, as from 1 April 2005, by section [89](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305677) Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
+- Rule 452(1)(a)(xxiii): substituted, on 1 January 2008, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/387-district-courts-property-law-act-2007-amendment-rules-2007.md) of the District Courts (Property Law Act 2007) Amendment Rules 2007 (SR 2007/387).
 - Subsection (1)(a)(xxv) was amended, as from 1 April 2005, by section [89](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305677) Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70) by substituting the words “Secondhand Dealers and Pawnbrokers Act 2004” for the words “Secondhand Dealers Act 1963”.
 
 </details>
@@ -13958,3 +13972,17 @@ These rules have, wherever practicable, been aligned with the corresponding prov
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 27 May 1992.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Rules 1992. It incorporates all the amendments to the District Courts Rules 1992 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+District Courts (Property Law Act 2007) Amendment Rules 2007 (SR 2007/387)
