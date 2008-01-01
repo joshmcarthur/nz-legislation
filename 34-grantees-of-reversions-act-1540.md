@@ -2,15 +2,28 @@
 title: "Grantees of Reversions Act 1540"
 work: "act/imperial/1540/34"
 number: "1540 No 34"
+assent: "1988-07-28"
 ---
 
 <a id="DLM10966"></a>
 
 # Grantees of Reversions Act 1540
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1540/34-grantees-of-reversions-act-1540.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1540/34-grantees-of-reversions-act-1540.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1540/34-grantees-of-reversions-act-1540.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1540/34/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1540/34-grantees-of-reversions-act-1540.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1540/34-grantees-of-reversions-act-1540.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1540/34-grantees-of-reversions-act-1540.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1540/34/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 New Zealand Parliamentary Library, International Document Collection
+
+<details><summary>Amendment history</summary>
+
+- Grantees of Reversions Act 1540: ceased to have effect as part of the laws of New Zealand, on 1 January 2008, pursuant to [section 365(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 Graunties of Reversions
 
@@ -25,3 +38,17 @@ WHERE bifore this tyme divers aswell temporall as ecclesiasticall and religiouse
 #### 2 Lessees may have action of covenant, etc against such grantees.
 
 MOREOVER be it enacted by auctoritie aforesaid that all fermours lesses and grantees of lordeshipps manours landis tenementis rentis personnages tithes portions or anny other hereditamentis for terme of yeres life or lyfes their executours administratours and assigneis, shall and may have like action avantage and remedy againste all and everie personne and personnes and bodies politike their heires successours and assigneis, whiche have or shal have any gifte or graunte of our Souveraine Lorde the Kinge or of anny other personne or personnes of the revision of the same manours landis tentis and other hereditamentis so letten or any pcell thereof, for any condition convenant or agreament conteynid or expressid in the indenture of their leasse and leasses as the same leases or anny of them might and shulde have had against their said leassours and grauntours their heires or successours; all benefites and advantages of recoveres by reason of anny warraunty in deede or in lawe by voucher or otherwise onely exceptid.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Grantees of Reversions Act 1540. It incorporates all the amendments to the Act as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 365(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
