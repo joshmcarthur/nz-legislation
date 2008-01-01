@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 14 October 1999
 
@@ -2375,11 +2375,17 @@ Personal Property Security Act 1993 s 20(1) (Saskatchewan)
 - (a) A secured party has applied the collateral under section [108](#DLM47101), and the value of the money, account receivable, negotiable instrument, or investment security exceeds—
   - (i) The amount of the debt owed to the secured party by the debtor (where the collateral secures payment); or
   - (ii) The monetary value of the obligation owed to the secured party (where the collateral secures performance of an obligation):
-- (b) A secured party has sold the collateral under section [109](#DLM47103), and the net proceeds of the sale exceed—
-  - (i) The amount of the debt owed to the secured party by the debtor (where the collateral secures payment); or
-  - (ii) The monetary value of the obligation owed to the secured party (where the collateral secures performance of an obligation).
+- (b) a secured party has sold the collateral under [section 109](#DLM47103), and the net proceeds of the sale exceed the sum of the amounts required to be paid under [section 116A](#DLM1127308) (if any) and—
+  - (i) the amount of the debt owed to the secured party by the debtor (if the collateral secures payment); or
+  - (ii) the monetary value of the obligation owed to the secured party (if the collateral secures performance of an obligation).
 
 (2) In subsection [(1)(b)](#DLM46791), **net proceeds**, in relation to a sale of collateral, means net proceeds of the sale after deducting the reasonable costs and expenses of the secured party of, and incidental to, taking possession of, holding, storing, repairing, maintaining, valuing, and preparing the sale of, and selling, the collateral.
+
+<details><summary>Amendment history</summary>
+
+- Section 104(1)(b): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 ### Application
 
@@ -2411,12 +2417,12 @@ This Part does not apply to a receiver within the meaning of section [2(1)](../1
 
 #### 107 When contracting out of certain provisions in this Part permitted
 
-(1) The parties to a security agreement may contract out of sections [108](#DLM47101), [109](#DLM47103), [111(1)](#DLM47106), [112](#DLM47107), [114(1)(a)](#DLM47109), [117(1)(c)](#DLM47112), [120(1)](#DLM47116), [122](#DLM47118), [133](#DLM47131), and [134](#DLM47133).
+(1) The parties to a security agreement may contract out of sections [108](#DLM47101), [109](#DLM47103), [111(1)](#DLM47106), [112](#DLM47107), [114(1)(a)](#DLM47109),  [120(1)](#DLM47116), [122](#DLM47118), [133](#DLM47131), and [134](#DLM47133).
 
 (2) The parties to a security agreement may contract out of the debtor's right to—
 
 - (a) receive a statement of account under section [116](#DLM47111):
-- (b) recover surplus under section [119](#DLM47114):
+- (b) *\[Repealed\]*
 - (c) receive notice of a secured party's proposal to retain collateral under section [120(2)](#DLM47116):
 - (d) object to a secured party's proposal to retain collateral under section [121](#DLM47117):
 - (e) not have goods damaged when a secured party removes an accession under section [125](#DLM47122):
@@ -2424,13 +2430,19 @@ This Part does not apply to a receiver within the meaning of section [2(1)](../1
 - (g) refuse permission to remove an accession under section [127](#DLM47124):
 - (h) receive notice of the removal of an accession under section [129](#DLM47126):
 - (i) apply to the Court for an order concerning the removal of an accession under section [131](#DLM47128):
-- (j) redeem collateral under section [132](#DLM47130).
+- (j) *\[Repealed\]*
 
 (3) The parties to a security agreement may contract out of the secured party's right to apply to a court for an order in respect of the removal of an accession under section [128](#DLM47125).
+
+(4) The provisions of this section, as in force immediately before the commencement of the Property Law Act 2007, continue to apply to a security agreement that was entered into before that commencement.
 
 <details><summary>Amendment history</summary>
 
 - Section 107 was substituted, as from 1 May 2002, by section [9](../2001/23-personal-property-securities-amendment-act-2001.md#DLM90777) Personal Property Securities Amendment Act 2001 (2001 No 23). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/63-personal-property-securities-amendment-act-commencement-order-2002.md#DLM115737) [Personal Property Securities Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/63-personal-property-securities-amendment-act-commencement-order-2002.md#DLM115732) (SR 2002/63).
+- Section 107(1): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 107(2)(b): repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 107(2)(j): repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 107(4): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -2450,7 +2462,7 @@ Personal Property Security Act 1993 s 57(2)(c) (Saskatchewan)
 
 #### 109 Secured party may take possession of and sell collateral
 
-(1) A secured party with priority over all other secured parties may take possession of and sell collateral when—
+(1) A secured party may take possession of and sell collateral when—
 
 - (a) The debtor is in default under the security agreement; or
 - (b) The collateral is at risk.
@@ -2458,6 +2470,12 @@ Personal Property Security Act 1993 s 57(2)(c) (Saskatchewan)
 (2) In subsection [(1)](#DLM47103), collateral is **at risk** if the secured party has reasonable grounds to believe that the collateral has been or will be destroyed, damaged, endangered, disassembled, removed, concealed, sold, or otherwise disposed of contrary to the provisions of the security agreement.
 
 [1997 No 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) s [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md); Personal Property Security Act 1993 s 58(2)(a) (Saskatchewan)
+
+<details><summary>Amendment history</summary>
+
+- Section 109(1): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM47105"></a>
 
@@ -2470,6 +2488,24 @@ A secured party who exercises a power of sale of collateral under section [109](
 - (c) Any person who has given the secured party notice that that person claims an interest in the collateral.
 
 [1997 No 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) s [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md)
+
+<a id="DLM1125789"></a>
+
+#### 110A No defence or indemnity
+
+(1) It is not a defence to a proceeding against a secured party for a breach of the duty imposed by [section 110](#DLM47105) that the secured party was acting as the agent of, or under a power of attorney from, the debtor or any former debtor.
+
+(2) A secured party is not entitled to compensation or indemnity from the collateral or from the debtor, any former debtor, or any guarantor for any liability arising from a breach of the duty imposed by [section 110](#DLM47105).
+
+(3) This section applies despite anything to the contrary in any instrument or in any rule of law.
+
+1952 No 51 [s 103B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 110A: inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM47106"></a>
 
@@ -2510,12 +2546,39 @@ Personal Property Security Act 1993 s 59(3) (Saskatchewan)
 (2) Subsection [(1)](#DLM47109) does not apply if—
 
 - (a) The collateral may perish within 10 working days of the secured party taking possession, or
-- (b) The secured party believes on reasonable grounds that the collateral will decline substantially in value if it is not disposed of immediately after default; or
+- (b) The secured party believes on reasonable grounds that the collateral will decline substantially in value if it is not disposed of immediately; or
 - (c) The cost of care and storage of the collateral is disproportionately large in relation to its value; or
 - (d) The collateral is foreign currency; or
-- (e) For any other reason, a court on an *ex parte* application is satisfied that a notice is not required.
+- (e) the collateral consists of inventory; or
+- (f) the security interest arises under an instrument creating a charge on the property of a body corporate that comprises all, or substantially all, of the assets of the body corporate (whether or not there is a collateral security interest in the collateral securing the same debt or obligation); or
+- (g) after the secured party takes possession of the collateral, every person entitled to receive notice under subsection (1) consents in writing to the immediate sale of the collateral; or
+- (h) a court grants leave to the secured party to sell collateral under [section 109](#DLM47103) without complying with subsection (1).
+
+(3) If a security interest is over collateral and some, but not all, of the collateral is described in subsection (2), the secured party may sell the collateral described in subsection (2) under [section 109](#DLM47103) without complying with subsection (1).
+
+(4) If the security interest is created or provided for by a mortgage over goods,
+
+- (a) [sections 128 to 136](../2007/91-property-law-act-2007.md#DLM969299) of the Property Law Act 2007 apply; and
+- (b) the notice that is given under subsection (1) must be—
+  - (i) in the form prescribed by regulations made under that Act (instead of being in the form prescribed by regulations made under this Act); and
+  - (ii) given to the persons referred to in [sections 128 and 130](../2007/91-property-law-act-2007.md#DLM969299) of the Property Law Act 2007 (instead of to the persons referred to in subsection (1)).
+
+(5) In subsection (4), **mortgage** has the same meaning as in [section 4](../2007/91-property-law-act-2007.md#DLM968969) of the Property Law Act 2007.
 
 Personal Property Security Act 1993 s 59(6), (16) (Saskatchewan)
+
+<details><summary>Amendment history</summary>
+
+- Section 114(2)(b): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)(e): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)(f): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)(g): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)(h): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 114(3): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 114(4): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 114(5): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM47110"></a>
 
@@ -2535,6 +2598,29 @@ If collateral is sold by a secured party under section [109](#DLM47103), the sec
 
 [1997 No 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) s [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md)
 
+<a id="DLM1127308"></a>
+
+#### 116A Secured party selling collateral must pay prior ranking secured parties
+
+(1) A secured party who has sold collateral under [section 109](#DLM47103) must, before applying the net proceeds of the sale towards the satisfaction of the debt or other obligation secured by the security interest of the secured party, apply the net proceeds of the sale towards satisfying the claims of any person who has registered a financing statement in the name of the debtor over the collateral that is sold if—
+
+- (a) the registration was effective immediately before the collateral was sold; and
+- (b) the security interest relating to that registration had priority over the security interest of the secured party who sold the collateral.
+
+(2) The security interests to which subsection (1) applies must be paid in the order of their priority as determined by [Part 7](#DLM46724) or by [Part 8](#DLM46763).
+
+(3) The persons who must be paid under subsection (1) are entitled to recover the amount that must be paid from the secured party.
+
+(4) In this section, **net proceeds** has the same meaning as in [section 104(2)](#DLM46791).
+
+(5) This section is subject to [sections 153](../2007/91-property-law-act-2007.md#DLM969327) and [154](../2007/91-property-law-act-2007.md#DLM969330) of the Property Law Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 116A: inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
+
 <a id="DLM47112"></a>
 
 #### 117 Distribution of surplus
@@ -2551,7 +2637,15 @@ If collateral is sold by a secured party under section [109](#DLM47103), the sec
 
 (3) Subsection [(1)](#DLM47112) applies despite the extinguishment of a security interest under section [115](#DLM47110).
 
+(4) This section is subject to [sections 153](../2007/91-property-law-act-2007.md#DLM969327) and [154](../2007/91-property-law-act-2007.md#DLM969330) of the Property Law Act 2007.
+
 Personal Property Security Act 1993 s 60(2) (Saskatchewan)
+
+<details><summary>Amendment history</summary>
+
+- Section 117(4): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM47113"></a>
 
@@ -4260,6 +4354,8 @@ This is an eprint of the Personal Properties Securities Act 1999. It incorporate
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 [Personal Property Securities Amendment Act 2007](../2007/72-personal-property-securities-amendment-act-2007.md#DLM968448) (2007 No 72)
 
