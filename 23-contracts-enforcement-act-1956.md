@@ -9,11 +9,23 @@ assent: "1956-10-19"
 
 # Contracts Enforcement Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/23-contracts-enforcement-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/23-contracts-enforcement-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/23-contracts-enforcement-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/23/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/23-contracts-enforcement-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/23-contracts-enforcement-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/23-contracts-enforcement-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/23/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 19 October 1956
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Ministry of Justice
+
+<details><summary>Amendment history</summary>
+
+- Contracts Enforcement Act 1956: repealed, on 1 January 2008, by [section 366(a)](../2007/91-property-law-act-2007.md#DLM969646) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 An Act to reform the law relating to the enforcement of certain contracts
 
@@ -97,3 +109,17 @@ Subject to the provisions of this Act, it is hereby declared that the provisions
 #### 7 Act to bind the Crown
 
 This Act shall bind the Crown.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Contracts Enforcement Act 1956. It incorporates all the amendments to the Contracts Enforcement Act 1956 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 366(a)](../2007/91-property-law-act-2007.md#DLM969646)
