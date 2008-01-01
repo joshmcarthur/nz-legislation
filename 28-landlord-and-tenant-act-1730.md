@@ -2,13 +2,26 @@
 title: "Landlord and Tenant Act 1730"
 work: "act/imperial/1730/28"
 number: "1730 No 28"
+assent: "1988-07-28"
 ---
 
 <a id="DLM11162"></a>
 
 # Landlord and Tenant Act 1730
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1730/28-landlord-and-tenant-act-1730.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1730/28-landlord-and-tenant-act-1730.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1730/28-landlord-and-tenant-act-1730.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1730/28/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1730/28-landlord-and-tenant-act-1730.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1730/28-landlord-and-tenant-act-1730.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1730/28-landlord-and-tenant-act-1730.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1730/28/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Landlord and Tenant Act 1730: ceased to have effect as part of the laws of New Zealand, on 1 January 2008, pursuant to [section 365(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 An Act for the more effectual preventing frauds committed by tenants, and for the more easy recovery of rents, and renewal of leases.
 
@@ -35,3 +48,17 @@ And whereas the remedy for recovering rents seck, rents of assize and chief rent
 #### 6 Chief leases may be renewed without surrendering all the under leases
 
 And whereas many persons hold considerable estates by leases for lives or years, and lease out the same in parcels to several under tenants: and whereas many of those leases cannot by law be renewed without a surrender of all the under leases derived out of the same, so that it is in the power of any such under tenants to prevent or delay the renewing of the principal lease, by refusing to surrender their under leases, notwithstanding they have covenanted so to do, to the great prejudice of their immediate landlords the first lessees: For preventing such inconveniencies, and for making the renewal of leases more easy for the future, be it enacted by the authority aforesaid, that in case any lease shall be duly surrendered in order to be renewed, and a new lease made and executed by the chief landlord or landlords, the same new lease shall without a surrender of all or any the under leases be as good and valid to all intents and purposes as if all the under leases derived thereout had been likewise surrendered at or before the taking of such new lease; and all and every person and persons in whom any estate for life or lives or for years, shall from time to time be vested by virtue of such new lease, and his, her and their executors and administrators, shall be intitled to the rents, covenants and duties, and have like remedy for recovery thereof, and the under lessees shall hold and enjoy the messuages, lands and tenements, in the respective under leases comprised, as if the original leases, out of which the respective under leases are derived, had been still kept on foot and continued, and the chief landlord and landlords shall have and be intitled to such and the same remedy, by distress or entry in and upon the messuages, lands, tenements and hereditaments comprised in any such under lease, for the rents and duties reserved by such new lease, so far as the same exceed not the rents and duties reserved in the lease out of which such under lease was derived, as they would have had in case such former lease had been still continued, or as they would have had in case the respective under leases had been renewed under such new principal lease; any law, custom or usage to the contrary hereof notwithstanding.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Landlord and Tenant Act 1730. It incorporates all the amendments to the Act as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 365(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
