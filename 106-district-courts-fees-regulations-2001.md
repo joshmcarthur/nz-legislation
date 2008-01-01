@@ -2,6 +2,7 @@
 title: "District Courts Fees Regulations 2001"
 work: "secondary-legislation/pco-drafted/2001/106"
 number: "SR 2001/106"
+made: "2001-05-28"
 gazetted: "2001-05-31"
 ---
 
@@ -9,11 +10,17 @@ gazetted: "2001-05-31"
 
 # District Courts Fees Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/106/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/106/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department for Courts.
 
-Pursuant to section [123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 <a id="DLM29908"></a>
 
@@ -40,10 +47,16 @@ These regulations come into force on 15 October 2001.
 
 (1) These regulations apply to—
 
-- (a) any civil proceedings taken in a District Court under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); and
-- (b) any proceedings under section [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) (which relates to the service of notices).
+- (a) any civil proceedings taken in a District Court under the District Courts Act 1947; and
+- (b) any proceedings under [section 357](../../../act/public/2007/91-property-law-act-2007.md#DLM969630) of the Property Law Act 2007 (which relates to orders dispensing with, or directing the manner of, service of notices, cross-notices, or other documents).
 
 (2) Subject to subclause [(1)](#DLM29912), these regulations do not apply to proceedings under an enactment other than the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) unless the enactment otherwise provides.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1)(b): substituted, on 1 January 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/388-district-courts-fees-property-law-act-2007-amendment-regulations-2007.md) of the District Courts Fees (Property Law Act 2007) Amendment Regulations 2007 (SR 2007/388).
+
+</details>
 
 <a id="DLM29913"></a>
 
@@ -285,3 +298,17 @@ The District Court Fees Regulations 1997 are consequentially revoked.
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 31 May 2001.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the District Courts Fees Regulations 2001. It incorporates all the amendments to the regulations as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[District Courts Fees (Property Law Act 2007) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/388-district-courts-fees-property-law-act-2007-amendment-regulations-2007.md) (SR 2007/388)
