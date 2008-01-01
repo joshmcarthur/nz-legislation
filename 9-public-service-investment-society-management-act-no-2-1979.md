@@ -9,9 +9,15 @@ assent: "1979-07-05"
 
 # Public Service Investment Society Management Act (No 2) 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/9/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/9/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 5 July 1979
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the \[Ministry of Justice\].
 
@@ -120,8 +126,8 @@ This Act binds the Crown.
 - (a) Bring or continue any action or other proceedings (other than proceedings under the proviso to section [10(1)](#DLM31525) of this Act) against any body corporate to which this Act applies:
 - (b) Issue any execution, attach any debt, or otherwise enforce or seek to enforce any judgment or order obtained in respect of any body corporate to which this Act applies:
 - (c) Petition for the winding up of any body corporate to which this Act applies:
-- (d) Foreclose, enter into possession, sell, appoint a receiver, or take or continue any power or rights whatsoever under or in pursuance of any mortgage, charge, debenture, instrument, or other security over the property of any body corporate to which this Act applies:
-- (e) Determine or forfeit any tenancy, distrain for rent, re-take or re-enter any premises or take or continue any power or rights whatsoever under or in pursuance of any lease, tenancy, or agreement to let or lease, against any body corporate to which this Act applies.
+- (d) enter into possession, sell, appoint a receiver, or take or continue any power or rights whatsoever under or in pursuance of any mortgage, charge, debenture, instrument, or other security over the property of any body corporate to which this Act applies:
+- (e) Determine or forfeit any tenancy, re-take or re-enter any premises or take or continue any power or rights whatsoever under or in pursuance of any lease, tenancy, or agreement to let or lease, against any body corporate to which this Act applies.
 
 (2) Notwithstanding the provisions of subsection [(1)](#DLM31520) of this section, an action or any proceedings may be brought against any body corporate to which this Act applies for the purpose of determining whether any right or liability exists if the leave of the statutory manager of that body corporate or of the Court has first been obtained.
 
@@ -137,6 +143,8 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1)(d): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 6(1)(e): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Subsection (1)(e) was amended, as from 13 January 1981, by section 3 Public Service Investment Society Management (No 2) Amendment Act 1980 (1980 No 91) by inserting the words “, against any body corporate to which this Act applies”.
 
 </details>
@@ -455,3 +463,17 @@ Section 4(b)
 Section 25(4)
 
 Sections 41, 130 to 135, 152 to 162, subsections (2) and (2A) of section 354, and Part 7.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Public Service Investment Society Management Act (No 2) 1979. It incorporates all the amendments to the Public Service Investment Society Management Act (No 2) 1979 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
