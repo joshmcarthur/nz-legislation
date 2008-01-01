@@ -9,9 +9,15 @@ assent: "1989-09-25"
 
 # Maori Affairs Restructuring Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/68/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/68/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 25 September 1989
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Iwi Transition Agency.
 
@@ -788,7 +794,7 @@ Notwithstanding anything in the foregoing provisions of this Part of this Act or
 
 (4) If the money available is insufficient to pay the lessee the full amount of the compensation to which the lessee is entitled, the deficiency shall be paid as an advance out of public money appropriated by Parliament or money otherwise available for the purposes of this Part of this Act, and the land in respect of which any such advance is made shall be charged with the payment of the amount so advanced, together with interest at a rate to be fixed by the Minister of Finance. Where the land so charged is comprised in 2 or more separate titles, the Court, on the application of the chief executive, shall apportion the charge between the lands comprised in the several titles or may exclude from the charge the area or areas comprised in any of those titles.
 
-(5) In respect of any charge imposed under this section, the chief executive may execute a memorial of charge against the land affected, and any such memorial of charge may be registered against the title to the land by the District Land Registrar or the Registrar of Deeds, as the case may be, of the land registration district in which the land is situated; and when so registered the memorial of charge shall have the same force and effect as if it were a valid mortgage to Her Majesty of all the land described in it to secure the repayment of the principal money and the payment of interest; and the power of sale and all other powers expressed by the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), as the case may be, in respect of mortgages, shall be implied in the memorial.
+(5) In respect of any charge imposed under this section, the chief executive may execute a memorial of charge against the land affected, and any such memorial of charge may be registered against the title to the land by the District Land Registrar or the Registrar of Deeds, as the case may be, of the land registration district in which the land is situated; and when so registered the memorial of charge shall have the same force and effect as if it were a valid mortgage to Her Majesty of all the land described in it to secure the repayment of the principal money and the payment of interest; and the power of sale and all other powers implied by the Property Law Act 2007 in mortgages over land, shall be implied in the memorial.
 
 (6) The principal money secured under any such memorial of charge shall be due upon a date to be specified in it in that behalf. Interest at the rate fixed in accordance with subsection [(4)](#DLM170618) of this section shall be payable on the dates to be specified in the memorial.
 
@@ -796,6 +802,7 @@ Notwithstanding anything in the foregoing provisions of this Part of this Act or
 
 - Subsection (1A) was inserted, as from 20 June 1991, by section 5 Maori Affairs Restructuring Amendment Act 1991 (1991 No 42).
 - The words “chief executive” (of the Ministry of Maori Development) were substituted, as from 1 January 1992, for the words “General-Manager” (of the Iwi Transition Agency) pursuant to section [9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 43(5): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -1682,3 +1689,17 @@ Section [13(2)](#DLM170441)
 - 1979, No 136—The [Maori Purposes Act 1979](../1979/136-maori-purposes-act-1979.md#DLM35097): Sections [4 to 9](../1979/136-maori-purposes-act-1979.md#DLM35606), and [11](../1979/136-maori-purposes-act-1979.md#DLM35614) and [12](../1979/136-maori-purposes-act-1979.md#DLM35616) (RS Vol 8, p 357).
 - 1980, No 67—The [Maori Purposes Act 1980](../1980/67-maori-purposes-act-1980.md#DLM38540): Sections [4](../1980/67-maori-purposes-act-1980.md#DLM38552) and [5](../1980/67-maori-purposes-act-1980.md#DLM38554) (RS Vol 8, p 359).
 - 1982, No 124—The [Maori Purposes Act 1982](../1982/124-maori-purposes-act-1982.md#DLM63913): Sections [10](../1982/124-maori-purposes-act-1982.md#DLM63936) and [11](../1982/124-maori-purposes-act-1982.md#DLM63938).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Maori Affairs Restructuring Act 1989. It incorporates all the amendments to the Maori Affairs Restructuring Act 1989 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
