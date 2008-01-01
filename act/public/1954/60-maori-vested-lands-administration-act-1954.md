@@ -9,9 +9,15 @@ assent: "1954-09-29"
 
 # Maori Vested Lands Administration Act 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/60/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/60/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 29 September 1954
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to provide for the administration of certain land vested in the Maori Trustee and certain other Maori land subject to leases conferring on the lessees rights to compensation for improvements
 
@@ -1185,9 +1191,15 @@ That the lessee will not allow pigs to roam at large over the said land but will
 
 #### 18
 
-That the lessee will pay all costs and expenses incurred in the preparation and completion of these presents and all costs and expenses incurred by the lessor in relation to any notice or any proceeding under the provisions of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) relating to forfeiture and relief against forfeiture (notwithstanding that, and whatever the means by which, such forfeiture may be avoided):
+That the lessee will pay all costs and expenses incurred in the preparation and completion of these presents and all costs and expenses incurred by the lessor in relation to any notice or any proceeding under the provisions of the Property Law Act 2007 relating to cancellation of leases (despite that, and whatever the means by which, such cancellation may be avoided):
 
 Provided that in relation to any proceedings as aforesaid the costs and expenses shall be borne as the Court may order.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM288345"></a>
 
@@ -1285,7 +1297,13 @@ Provided that in the exercise of such rights the lessor shall cause as little in
 
 #### 31
 
-That if the lessee shall at any time make default in the performance of any of the covenants conditions or provisions on the part of the lessee herein expressed or implied it shall be lawful for the lessor (without prejudice to any right of re-entry or other right) to perform any such covenant condition or provision on behalf of the lessee (and if necessary for so doing to enter upon the said premises) and all money paid and expenses incurred in so doing and also all costs incurred by the lessor in connection therewith shall be forthwith repaid to the lessor by the lessee together with interest thereon at the rate of $10 percent per annum and shall be recoverable by distress under the Distress and Replevin Act 1908 or otherwise as if the same were rent in arrear hereby reserved and it shall be lawful for the lessor or the agent of the lessor at all times for the purpose aforesaid and for the purpose of viewing the demised premises to enter upon the said premises with such workmen and other persons as the lessor or the agent of the lessor shall think fit and to remain there for such time as in the circumstances shall be reasonable and proper.
+That if the lessee shall at any time make default in the performance of any of the covenants conditions or provisions on the part of the lessee herein expressed or implied it shall be lawful for the lessor (without prejudice to any right of re-entry or other right) to perform any such covenant condition or provision on behalf of the lessee (and if necessary for so doing to enter upon the said premises) and all money paid and expenses incurred in so doing and also all costs incurred by the lessor in connection therewith shall be forthwith repaid to the lessor by the lessee together with interest thereon at the rate of $10 percent per annum and it shall be lawful for the lessor or the agent of the lessor at all times for the purpose aforesaid and for the purpose of viewing the demised premises to enter upon the said premises with such workmen and other persons as the lessor or the agent of the lessor shall think fit and to remain there for such time as in the circumstances shall be reasonable and proper.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 31: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM288358"></a>
 
@@ -1297,7 +1315,13 @@ That in case the rent payable hereunder or any part thereof shall be unpaid on a
 
 #### 33
 
-It is hereby declared that the covenants powers and conditions implied in leases by the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) shall be implied herein except in so far as the same are hereby modified or negatived.
+It is hereby declared that the covenants powers and conditions implied in leases by [sections 218](../2007/91-property-law-act-2007.md#DLM969422) and [219](../2007/91-property-law-act-2007.md#DLM969423) of the Property Law Act 2007 shall be implied herein except in so far as the same are hereby modified or negatived.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 33: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM288360"></a>
 
@@ -1324,3 +1348,17 @@ Section [77](#DLM288313)
 - 1951, No 75—The [Maori Purposes Act 1951](../1951/75-maori-purposes-act-1951.md#DLM264192): Section [9](../1951/75-maori-purposes-act-1951.md#DLM264512).
 - 1952, No 70—The [Maori Purposes Act 1952](../1952/70-maori-purposes-act-1952.md#DLM275619): Section [6](../1952/70-maori-purposes-act-1952.md#DLM275633).
 - 1953, No 112—The [Maori Purposes Act 1953](../1953/112-maori-purposes-act-1953.md#DLM283859): Section [29](../1953/112-maori-purposes-act-1953.md#DLM284302).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Maori Vested Lands Administration Act 1954. It incorporates all the amendments to the Maori Vested Lands Administration Act 1954 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
