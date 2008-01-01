@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 24 October 1947
 
@@ -1308,19 +1308,13 @@ Provided that the Courts shall not, except as in this Act provided, have jurisdi
 
 #### 32 Landlord's right where rent is in arrear or premises deserted
 
-(1) If the rent payable by any tenant holding any land by the week, or month, or quarter, or any longer term not exceeding 3 years, is in arrear for 10 days in the case of a weekly tenancy, or 21 days in the case of a monthly tenancy, or 30 days in the case of a quarterly tenancy, or 42 days in the case of a tenancy for any such longer term, and if no right of re-entry for non-payment of rent has been expressly reserved to the landlord by agreement, the landlord shall be entitled, subject to the provisions of subsection [(3)](#DLM243630) hereof, without any formal demand or re-entry, to an order for recovery of the land
-
-(2) If a tenant holding any land under a demise or agreement, either written or verbal, is in arrear for 2 months in the payment of rent and deserts the premises leaving the same uncultivated or unoccupied so that no sufficient distress can be had to countervail the arrears of rent, then, subject to the provisions of the next succeeding subsection, and, although no right of re-entry for deserting the premises or for non-payment of rent may have been expressly conferred on the landlord, the landlord shall be entitled to an order for recovery of the land.
-
-(3) If at any time before the execution of any warrant issued in pursuance of an order made under the foregoing provisions of this section the full amount of the rent due to the date of judgment and all costs including the costs of the order and of the warrant (if any) is paid, the proceedings shall cease, and if a warrant has been issued, it shall be withdrawn.
-
-1928 No 14 ss 181, 182
-
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 21 October 1949, by section [48(2)(b)](../1949/51-statutes-amendment-act-1949.md#DLM260550) Statutes Amendment Act 1949 (1949 No 51) by omitting the words “A tenant holding land on any tenancy shall, for the purposes of this section, be deemed to be holding the land on a monthly tenancy unless he proves that there is an agreement for a tenancy of some other duration”.
+- Section 32: repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 96).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM243632"></a>
 
@@ -3199,29 +3193,13 @@ Where goods have been seized under a warrant of distress, and some third person 
 
 #### 95 Claims for rent where goods seized under execution
 
-(1) The landlord of a tenement in which goods are taken in execution under this Act, or his agent, may claim the rent thereof at any time within 5 days from the date of the taking, or before the removal of the goods, by delivering to the bailiff a writing signed by the landlord or his agent stating the nature of the tenancy, the amount of rent claimed to be in arrear, and the period in respect of which the rent is due.
+<details><summary>Amendment history</summary>
 
-(2) If such claim is made, the bailiff shall, in addition to the levy under the warrant, distrain for the rent so claimed and the cost of such distress, and shall not, within 5 days next after the distress, sell any part of the goods seized unless—
+- Section 95: repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 96).
 
-- (a) The goods are of a perishable nature; or
-- (b) The person whose goods have been seized so requests in writing.
+</details>
 
-(3) The bailiff shall afterwards sell under the execution and distress such of the goods as will satisfy—
-
-- (a) First, the costs of and incidental to the sale;
-- (b) Next, the claim of the landlord not exceeding—
-  - (i) In a case where the tenement is let by the week, 8 weeks' rent;
-  - (ii) In a case where the tenement is let for any other term less than a year, the rent of 2 terms of payment;
-  - (iii) In any other case, 12 months' rent; and
-- (c) Lastly, the amount for which the warrant issued.
-
-(4) If replevin is made of the goods seized, the bailiff shall nevertheless sell such portion thereof as will satisfy the costs of and incidental to the sale under the execution and the amount for which the warrant issued.
-
-(5) In any event the surplus of the sale, if any, and the residue of the goods shall be returned to the execution debtor.
-
-(6) The fees and expenses of the bailiff for keeping possession and for sale under any such distress shall be the same as would have been payable if the distress had been an execution of the Court, and no other fees shall be demanded or taken in respect thereof.
-
-1928 No 14 ss 134, 135; County Courts Act 1934, s 134 (UK)
+*\[Repealed\]*
 
 ### Garnishee proceedings
 
@@ -3939,16 +3917,12 @@ Section [28A](#DLM243274)
 
 <a id="DLM244492"></a>
 
-### 1
+### Part 1
 
 | Section of [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) | Offence |
 | --- | --- |
 |  | *Part [5](../1961/43-crimes-act-1961.md#DLM328518)—Crimes Against Public Order* |
 | [80](../1961/43-crimes-act-1961.md#DLM328548) \_\_\_\_ | Oath to commit offence |
-| [82](../1961/43-crimes-act-1961.md#DLM328554) \_\_\_\_ | Seditious conspiracy |
-| [83](../1961/43-crimes-act-1961.md#DLM328555) \_\_\_\_ | Seditious statements |
-| [84](../1961/43-crimes-act-1961.md#DLM328556) \_\_\_\_ | Publication of seditious documents |
-| [85](../1961/43-crimes-act-1961.md#DLM328557) \_\_\_\_ | Use of apparatus for making seditious documents or statements |
 | [90](../1961/43-crimes-act-1961.md#DLM328567) \_\_\_\_ | Riotous damage |
 |  | *Part [6](../1961/43-crimes-act-1961.md#DLM328728)—Crimes Affecting the Administration of Law and Justice* |
 | [104](../1961/43-crimes-act-1961.md#DLM328751) \_\_\_\_ | Corruption and bribery of law enforcement officer |
@@ -3984,12 +3958,13 @@ Section [28A](#DLM243274)
 - Part 1 of this Schedule was amended, as from 1 September 1993, by section 5(2) Crimes Amendment Act 1993 (1993 No 46) by inserting the item relating to s 105B of the Crimes Act 1961.
 - Part 1 was amended, as from 1 October 2003, by section [34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39) by substituting the heading and all the items under the heading relating to Part 10 of the Crimes Act 1961.
 - The item relating to section 142 of the Crimes Act 1961 was repealed, as from 20 May 2005, by section [10](../2005/41-crimes-amendment-act-2005.md#DLM346419) Crimes Amendment Act 2005 (2005 No 41).
+- Schedule 1A Part 1 items 82–85: repealed, on 1 January 2008, by [section 6(2)](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981011) of the Crimes (Repeal of Seditious Offences) Amendment Act 2007 (2007 No 96).
 
 </details>
 
 <a id="DLM244497"></a>
 
-### 2
+### Part 2
 
 <a id="DLM244498"></a>
 
@@ -4103,12 +4078,16 @@ Section [125](#DLM244486)
 
 ### 1 General
 
-This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the District Courts Act 1947 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the District Courts Act 1947 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Crimes (Repeal of Seditious Offences) Amendment Act 2007 (2007 No 96): [section 6(2)](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981011)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
