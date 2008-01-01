@@ -9,9 +9,15 @@ assent: "1979-08-06"
 
 # Contractual Remedies Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/11-contractual-remedies-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/11-contractual-remedies-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/11/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/11-contractual-remedies-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/11-contractual-remedies-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/11/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 6 August 1979
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -207,7 +213,7 @@ If a contract expressly provides for a remedy in respect of misrepresentation or
 
 (4) This section shall be read subject—
 
-- (a) In the case of a mortgage of land, to section [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md):
+- (a) In the case of a mortgage of land, to [subpart 8](../2007/91-property-law-act-2007.md#DLM969389) of [Part 3](../2007/91-property-law-act-2007.md#DLM969231) of the Property Law Act 2007:
 - (b) *\[Repealed\]*
 - (c) In the case of a contract for the supply of goods or services to a consumer, to section [46](../1993/91-consumer-guarantees-act-1993.md#DLM312867) of the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052).
 
@@ -215,6 +221,7 @@ If a contract expressly provides for a remedy in respect of misrepresentation or
 
 <details><summary>Amendment history</summary>
 
+- Section 11(4)(a): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Subsection (4)(b) was repealed, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
 - Subsection (4)(c) was inserted, as from 1 April 1994, by section [53](../1993/91-consumer-guarantees-act-1993.md#DLM312887) Consumer Guarantees Act 1993 (1993 No 91).
 
@@ -296,12 +303,13 @@ Except as provided in sections [4(3)](#DLM31581), [6(2)](#DLM31584), and [14](#D
 - (d) The [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md):
 - (e) The [Frustrated Contracts Act 1944](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/20-frustrated-contracts-act-1944.md):
 - (f) The [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md):
-- (g) Sections [117 to 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) (which relate to relief against forfeiture under leases):
+- (g) [sections 253 to 260](../2007/91-property-law-act-2007.md#DLM969460) of the Property Law Act 2007 (which relate to relief against cancellation of leases for breach of covenant or condition):
 - (ga) The [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052):
 - (h) Any other enactment so far as it prescribes or governs terms of contracts or remedies available in respect of contracts, or governs the enforcement of contracts.
 
 <details><summary>Amendment history</summary>
 
+- Section 15(g): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Paragraph (ga) was inserted, as from 1 April 1994, by section [54](../1993/91-consumer-guarantees-act-1993.md#DLM312888) Consumer Guarantees Act 1993 (1993 No 91).
 
 </details>
@@ -311,3 +319,17 @@ Except as provided in sections [4(3)](#DLM31581), [6(2)](#DLM31584), and [14](#D
 #### 16 Application of Act
 
 This Act shall not apply to any contract made before the commencement of this Act.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Contractual Remedies Act 1979. It incorporates all the amendments to the Contractual Remedies Act 1979 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
