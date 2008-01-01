@@ -9,9 +9,15 @@ assent: "1997-12-10"
 
 # Maori Reserved Land Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/101/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/101/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 10 December 1997
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in Te Puni Kokiri
 
@@ -632,7 +638,7 @@ Sections [3(2)](#DLM418650), [5 to 10](#DLM418654), [12](#DLM418669)
   - (iii) A child of an existing beneficiary:
 - (i) A person who purchases the lessee's interest in the lease at a public auction, being a public auction conducted—
   - (i) By or for a mortgagee pursuant to a power of sale contained in a mortgage; and
-  - (ii) After the mortgagee has given to the lessor, not less than 20 working days before the auction, notice in writing of the public auction and of the terms and conditions of sale and, where the sale is to be conducted under section [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) by a Registrar of the High Court, of the redemption price stated by the mortgagee in the application for sale:
+  - (ii) After the mortgagee has given to the lessor, not less than 20 working days before the auction, notice in writing of the public auction and of the terms and conditions of sale and, where the sale is to be conducted under [sections 187 to 198](../2007/91-property-law-act-2007.md#DLM969371) of the Property Law Act 2007 by a Registrar of the High Court, of the discharge sum nominated by the mortgagee in the application for sale:
 - (j) A person who purchases the lessee's interest in the lease at a public auction (not being a public auction of the kind described in paragraph [(i)](#DLM419040)) on that interest being knocked down to that person at that auction after the lessee has given to the lessor, not less than 20 working days before the auction, notice in writing of the public auction and of the terms and conditions of sale:
 - (k) A person who purchases the lessee's interest—
   - (i) After that interest has failed to sell at a public auction of the kind described in paragraph [(i)](#DLM419040) or paragraph [(j)](#DLM419040); and
@@ -645,6 +651,12 @@ Sections [3(2)](#DLM418650), [5 to 10](#DLM418654), [12](#DLM418669)
 - (a) In relation to a lessee that is a company or trustee, existing on 21 August 1996:
 - (b) In relation to a beneficiary or a shareholder, existing on 21 August 1996:
 - (c) In relation to a person that does not come within paragraph [(a)](#DLM419040) or paragraph [(b)](#DLM419040), existing at the commencement of the Maori Reserved Land Amendment Act 1997.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(1)(i)(ii): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM419043"></a>
 
@@ -3515,3 +3527,17 @@ section [33](#DLM419020)
 ## Schedule 5
 
 The present Government recognises that Maori for a number of years have not been obtaining fair market rents for their land. This is an issue that has to be addressed by the present Government in the future. It is an issue that will be dealt with by the present Government as part of its consideration of historical grievances
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Maori Reserved Land Amendment Act 1997. It incorporates all the amendments to the Maori Reserved Land Amendment Act 1997 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
