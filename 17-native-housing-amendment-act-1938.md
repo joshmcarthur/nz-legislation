@@ -2,16 +2,22 @@
 title: "Maori Housing Amendment Act 1938"
 work: "act/public/1938/17"
 number: "1938 No 17"
-assent: "1938-09-15"
+assent: "1938-09-16"
 ---
 
 <a id="DLM224191"></a>
 
 # Maori Housing Amendment Act 1938
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/17-native-housing-amendment-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1938/17-native-housing-amendment-act-1938.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1938/17-native-housing-amendment-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/public/1938/17/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/17-native-housing-amendment-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1938/17-native-housing-amendment-act-1938.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1938/17-native-housing-amendment-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/public/1938/17/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 16 September 1938
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Maori Development/Te Puni Kokiri.
 
@@ -474,7 +480,7 @@ Provided that no such collateral charge shall be created without the prior conse
 
 (7) A memorial of charge amended under this section or any variation or discharge of any such memorial may be registered against the title to the land affected under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134). Where any orders of Court which constitute the title of or confer title on the person whose interest is charged are not so registered, the memorial of charge may be deposited with the Registrar of the Maori Land Court for filing with the orders of the Court. If the said orders or subsequent orders which affect the interest charged are subsequently registered it shall be the duty of the Registrar of the Maori Land Court to send the memorial of charge with the orders for registration and to notify the chief executive that he has done so.
 
-(8) When so registered or deposited a memorial of charge under this section shall have the same force and effect as if it were a valid mortgage to Her Majesty the Queen of all the land therein described to secure the repayment of the principal money and the payment of interest thereon; and the power of sale and all other powers conferred under by the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) in respect of mortgages shall be implied in the memorial of charge. The production of any certificate of title shall not be necessary for the purpose of registering a memorial of charge under this section against the land in that title.
+(8) When so registered or deposited a memorial of charge under this section shall have the same force and effect as if it were a valid mortgage to Her Majesty the Queen of all the land therein described to secure the repayment of the principal money and the payment of interest thereon; and the power of sale and all other powers implied in mortgages over land by the Property Law Act 2007 shall be implied in the memorial of charge. The production of any certificate of title shall not be necessary for the purpose of registering a memorial of charge under this section against the land in that title.
 
 (9) Any encumbrance registered before the registration of a memorial of charge under this section shall have priority over the memorial of charge:
 
@@ -493,6 +499,7 @@ Provided that in so far as any registered prior mortgage secures any money that 
 - Subsections (2) and (3) were substituted, and subsections (4) to (11) were inserted, as from 22 October 1959, by section [33(1)(a)](../1959/90-maori-purposes-act-1959.md#DLM324003) Maori Purposes Act 1959 (1959 No 90).
 - Subsections (2), (3), (5), (7), (10) and (11) were amended, as from 1 October 1989, by section [13(1)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170441) Maori Affairs Restructuring Act 1989 (1989 No 68) by substituting the words “General Manager” for the word “Board”.
 - Subsections (2), (3), (5), (7), (10) and (11) were further amended, as from 1 January 1992, by section [9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) Ministry of Maori Development Act 1991 (1991 No 145) by substituting the words “chief executive” for the words “General Manager”.
+- Section 21(8): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -670,3 +677,17 @@ Any proceedings under the principal Act (including this Act) for the recovery of
 #### 33 Validation of acts done in anticipation of this Act
 
 All acts of any nature done before the passing of this Act that by virtue of this Act would have been valid and lawful if they had been done after the passing of this Act shall be deemed to have been validly and lawfully done, and, in so far as they are subsisting at the passing of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the appropriate provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Maori Housing Amendment Act 1938. It incorporates all the amendments to the Maori Housing Amendment Act 1938 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
