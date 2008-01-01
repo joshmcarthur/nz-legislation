@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2007-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 November 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 18 November 2002
 
@@ -1051,11 +1051,12 @@ No action may be brought against the Crown or the Registrar for any loss or dama
 
 (3) A person notified under subsection [(2)(b)](#DLM159568) must replace the affected long-term certified emission reduction unit within 30 days of receiving the notice.
 
-(4) Section [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) applies, with all necessary modifications, to any notice required under subsection [(2)(b)](#DLM159568).
+(4) [Sections 354 to 361](../2007/91-property-law-act-2007.md#DLM969625) of the Property Law Act 2007 apply, with all necessary modifications, to any notice required under subsection [(2)(b)](#DLM159568).
 
 <details><summary>Amendment history</summary>
 
 - Sections 30A to 30D were inserted, as from 14 November 2006, by section [24](../2006/59-climate-change-response-amendment-act-2006.md#DLM390480) Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 30C(4): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -2572,7 +2573,7 @@ Waste
 
 ### 1 General
 
-This is an eprint of the Climate Change Response Act 2002. It incorporates all the amendments to the Climate Change Response Act 2002 as at 19 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Climate Change Response Act 2002. It incorporates all the amendments to the Climate Change Response Act 2002 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -2581,5 +2582,7 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Climate Change Response Act Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/336-climate-change-response-act-commencement-order-2007.md#DLM981493) (SR 2007/336)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 [Climate Change Response Amendment Act 2006](../2006/59-climate-change-response-amendment-act-2006.md#DLM390412) (2006 No 59)
