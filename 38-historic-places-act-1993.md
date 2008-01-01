@@ -9,9 +9,15 @@ assent: "1993-05-17"
 
 # Historic Places Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/38-historic-places-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/38-historic-places-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/38/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/38-historic-places-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/38-historic-places-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/38/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 17 May 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Conservation.
 
@@ -268,7 +274,13 @@ Without limiting any of the provisions of the [Resource Management Act 1991](../
 
 (8) Nothing in this Act shall require the Trust to negotiate or agree with any person to enter into or execute any heritage covenant.
 
-(9) Nothing in section [126G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) applies to any heritage covenant entered into in accordance with this Act.
+(9) Nothing in [sections 316 to 318](../2007/91-property-law-act-2007.md#DLM969553) of the Property Law Act 2007 applies to any heritage covenant entered into in accordance with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(9): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM300602"></a>
 
@@ -2427,3 +2439,17 @@ Section [118(2)](#DLM301645)
 | 1991, No 69—The [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) | By adding to the definition of the term “prohibited activity” the words “; and includes any activity prohibited by section 105(2)(b) of the Historic Places Act 1993”.<br>By inserting in section [61(2)(a)](../1991/69-resource-management-act-1991.md#DLM233389), after subparagraph [(ii)](../1991/69-resource-management-act-1991.md#DLM233389), the following subparagraph:<br>- (iia) Relevant entry in the Historic Places Places Register; and<br>.<br>By inserting in section [66(2)(c)](../1991/69-resource-management-act-1991.md#DLM233620), after subparagraph [(ii)](../1991/69-resource-management-act-1991.md#DLM233620), the following subparagraph:<br>- (iia) Relevant entry in the Historic Places Register; and<br>.<br>By inserting in section [74(2)(b)](../1991/69-resource-management-act-1991.md#DLM233671), after subparagraph [(ii)](../1991/69-resource-management-act-1991.md#DLM233671), the following subparagraph:<br>- (iia) Relevant entry in the Historic Places Register; and<br>.<br>By repealing so much of Part [1](../1991/69-resource-management-act-1991.md#DLM242025) of Schedule 8 as relates to section 25F(1) of the Valuation of Land Act 1951 and to the Historic Places Act 1980. |
 | 1991, No 150—The Building Act 1991 | By adding to section 30 the following subsection:<br>(4) The territorial authority shall advise the Historic Places Trust of any application for a project information memorandum within 5 days of the receipt of the application, where the application affects any registered historic place, historic area, wahi tapu, or wahi tapu area.<br>By inserting in subsection (2)(b) and also in subsection (5) of section 31, after the word “classify”, the words “or register”.<br>By adding to section 33 the following subsection:<br>(6) The territorial authority shall advise the Historic Places Trust of any application for a building consent within 5 days of the receipt of the application, where—<br>- (a) The application affects any registered historic place, historic area, wahi tapu, or wahi tapu area; and<br>- (b) The applicant has not previously applied to the territorial authority for a project information memorandum that conforms with the application for the building consent.<br>By repealing so much of Schedule 4 as relates to the Historic Places Act 1980. |
 | 1992, No 142—The [Finance Amendment Act 1992](../1992/142-public-finance-amendment-act-1992.md#DLM288888) | By repealing so much of Schedule [2](../1992/142-public-finance-amendment-act-1992.md#DLM289859) as relates to the Historic Places Act 1980. |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Historic Places Act 1993. It incorporates all the amendments to the Historic Places Act 1993 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
