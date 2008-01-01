@@ -10,23 +10,27 @@ gazetted: "2007-08-23"
 
 # Education (2008 School Staffing) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/228/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/228/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 1 January 2008
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Anand Satyanand, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
-
-This order is administered by the Ministry of Education.
-
-<a id="DLM445429"></a>
-
-## Preamble
+**Order in Council**
 
 At Wellington this 20th day of August 2007
 
-Pursuant to section [91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+The Education (2008 School Staffing) Order 2007 is administered by the Ministry of Education.
+
+Pursuant to [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+
+**Order**
 
 <a id="DLM445432"></a>
 
@@ -44,7 +48,7 @@ This order comes into force on 17 September 2007.
 
 #### 3 Application
 
-This order applies only to state schools, and only to the 2008 school year.
+This order applies only to State schools, and only to the 2008 school year.
 
 <a id="DLM445435"></a>
 
@@ -56,7 +60,7 @@ This order applies only to state schools, and only to the 2008 school year.
 
 #### 4 Purpose of this order
 
-(1) The purpose of this order is, in accordance with section [91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, to limit the financial liability of the Crown arising out of its obligation under section [91C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to pay the salaries of all regular teachers employed at payrolled schools.
+(1) The purpose of this order is, in accordance with [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, to limit the financial liability of the Crown arising out of its obligation under [section 91C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to pay the salaries of all regular teachers employed at payrolled schools.
 
 (2) To that end, this order prescribes limitations on the number of regular teachers who may be employed at payrolled schools during the school year to which this order applies.
 
@@ -64,19 +68,19 @@ This order applies only to state schools, and only to the 2008 school year.
 
 #### 5 Overview of this order
 
-(1) Part [1](#DLM445435) contains preliminary provisions.
+(1) [Part 1](#DLM445435) contains preliminary provisions.
 
-(2) Part [2](#DLM445535) specifies the limitations prescribed by this order.
+(2) [Part 2](#DLM445535) specifies the limitations prescribed by this order.
 
-(3) Part [3](#DLM445549) sets out components of the limitations.
+(3) [Part 3](#DLM445549) sets out components of the limitations.
 
-(4) Part [4](#DLM445586) requires school rolls to be estimated, ascertained, notified, and confirmed for the purposes of this order.
+(4) [Part 4](#DLM445586) requires school rolls to be estimated, ascertained, notified, and confirmed for the purposes of this order.
 
-(5) Part [5](#DLM445598) contains special provisions relating to specified schools and types of schools.
+(5) [Part 5](#DLM445598) contains special provisions relating to specified schools and types of schools.
 
-(6) Part [6](#DLM445606) provides for exemptions from the limitations.
+(6) [Part 6](#DLM445606) provides for exemptions from the limitations.
 
-(7) Part [7](#DLM445625) revokes earlier school staffing orders.
+(7) [Part 7](#DLM445625) revokes earlier school staffing orders.
 
 (8) This clause is intended only as a guide to the general scheme and effect of this order.
 
@@ -100,32 +104,32 @@ This order applies only to state schools, and only to the 2008 school year.
 
 **BLENNZ** means the Blind & Low Vision Education Network NZ
 
-**Board**, in relation to a state school, means the school's Board
+**board**, in relation to a State school, means the school's board
 
-**entitlement transfer agreement** has the meaning set out in clause [42](#DLM445570)
+**entitlement transfer agreement** has the meaning set out in [clause 42](#DLM445570)
 
-**Form 1 to 7 school** means a composite school that offers primary education (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)) to the extent only of the 2 years immediately before secondary education (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md))
+**Form 1 to 7 school** means a composite school that offers primary education (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964) to the extent only of the 2 years immediately before secondary education (as defined in section 2 of the Education Act 1964)
 
 **FTTE** means full-time teacher equivalent
 
-**guaranteed minimum formula staffing**, in relation to a high school, or area school, means the school's formula-generated staffing allowance (in FTTEs) ascertained under clause [44](#DLM445580) by reference to its provisional rolls
+**guaranteed minimum formula staffing**, in relation to a high school, or area school, means the school's formula-generated staffing allowance (in FTTEs) ascertained under [clause 44](#DLM445580) by reference to its provisional rolls
 
 **high school** means a school that is a secondary school or a Form 1 to 7 school
 
 **kura teina** means a unit that—
 
-- (a) operates in accordance with Te Aho Matua (as defined in section [155A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act), or in accordance with a similar approach to teaching and learning; and
+- (a) operates in accordance with Te Aho Matua (as defined in [section 155A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act), or in accordance with a similar approach to teaching and learning; and
 - (b) is, with the approval of the Minister, provided with governance, management, mentoring, and professional support by a kura tuakana; and
 - (c) may, but need not, be on the same site or sites as the kura tuakana
 
-**kura tuakana**, in relation to a kura teina, means the school that, with the approval of the Minister, provides governance, management, mentoring, and professional support for the kura teina, because the school is a Kura Kaupapa Maori established under section [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and is, in the Minister's opinion,—
+**kura tuakana**, in relation to a kura teina, means the school that, with the approval of the Minister, provides governance, management, mentoring, and professional support for the kura teina, because the school is a Kura Kaupapa Māori established under [section 155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and is, in the Minister's opinion,—
 
 - (a) a school of high quality, in the light of reports on the school prepared by the Education Review Office; and
 - (b) capable of providing governance, management, mentoring, and professional support for the kura teina
 
-**Maori-medium student** means a student of the school for whom the curriculum is taught in Maori for more than 12.5 hours per week
+**Māori-medium student** means a student of the school for whom the curriculum is taught in Māori for more than 12.5 hours per week
 
-**middle management allowance**, in relation to a high school or an area school, means an allowance allocated by the Board to a teacher for undertaking duties in the school recognised by the Board as middle management activities
+**middle management allowance**, in relation to a high school or an area school, means an allowance allocated by the board to a teacher for undertaking duties in the school recognised by the board as middle management activities
 
 **other regular teacher** means a regular teacher who is not a permanently appointed regular teacher
 
@@ -139,22 +143,32 @@ This order applies only to state schools, and only to the 2008 school year.
 
 **restricted composite school** means an intermediate school that the Minister has authorised to enrol students up to, and including, year 10
 
-**salary unit**, in relation to the holder of a teaching position at a school, means an entitlement to a salary element in addition to the salary otherwise payable to the holder, allocated to the holder by the Board
+**salary unit**, in relation to the holder of a teaching position at a school, means an entitlement to a salary element in addition to the salary otherwise payable to the holder, allocated to the holder by the board
 
-**secondary student** means a student of year 9 or above special education authority means—
+**secondary student** means a student of year 9 or above
 
-- (a) an agreement or direction under section [9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act that a person should be enrolled at a special school; and
+**senior management allowance**, in relation to a high school, means an allowance allocated by the board to a teacher for undertaking duties in the school recognised by the board as senior management activities
+
+**special education authority** means—
+
+- (a) an agreement or direction under [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act that a person should be enrolled at a special school; and
 - (b) in relation to a particular special school, an agreement that a person should be enrolled, or a direction to enrol a person, at that school
 
 **special education student with high needs** means a student who has been classified by the Secretary as having high needs
 
 **special education student with very high needs** means a student who has been classified by the Secretary as having very high needs
 
-**special school** means a special school established under section [98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+**special school** means a special school established under [section 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964
 
 **teacher** includes a principal or deputy or assistant principal (however described).
 
-(2) In this order, unless the context otherwise requires, any term or expression that is defined in section [91A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and used, but not defined, in this order has the same meaning as in that section.
+(2) In this order, unless the context otherwise requires, any term or expression that is defined in [section 91A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and used, but not defined, in this order has the same meaning as in that section.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1) **senior management allowance**: inserted, on 1 January 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
+
+</details>
 
 <a id="DLM445493"></a>
 
@@ -162,33 +176,33 @@ This order applies only to state schools, and only to the 2008 school year.
 
 In this order, unless the context otherwise requires,—
 
-**Maori-medium roll** means the number of a school's Maori-medium students
+**Māori-medium roll** means the number of a school's Māori-medium students
 
-**March rolls** means the rolls confirmed, or stated to have effect as confirmed, for a school by the Secretary under clause [52](#DLM445592) or [53](#DLM445593)
+**March rolls** means the rolls confirmed, or stated to have effect as confirmed, for a school by the Secretary under [clause 52](#DLM445592) or [53](#DLM445593)
 
 **March special education list** means a school's special education list determined by the Secretary as at 1 March 2008
 
-**non-Maori-medium roll** means the number of a school's students left after its Maori-medium roll has been subtracted from its roll (as determined under Part [4](#DLM445586))
+**non-Māori-medium roll** means the number of a school's students left after its Māori-medium roll has been subtracted from its roll (as determined under [Part 4](#DLM445586))
 
-**October rolls**, in relation to a primary school, means the rolls estimated for the school by the Secretary under clause [54](#DLM445594)
+**October rolls**, in relation to a primary school, means the rolls estimated for the school by the Secretary under [clause 54](#DLM445594)
 
 **primary roll** means the number of a school's students, if any, in years 0 to 8
 
-**provisional rolls** means the rolls estimated for a school by the Secretary under clause [50](#DLM445589)
+**provisional rolls** means the rolls estimated for a school by the Secretary under [clause 50](#DLM445589)
 
 **provisional special education list** means a school's special education list determined by the Secretary as at 1 July 2007
 
-**school roll** means all the students enrolled at a school, including Maori-medium students and special education students
+**school roll** means all the students enrolled at a school, including Māori-medium students and special education students
 
 **secondary roll** means the number of a school's students, if any, in year 9 or above
 
-**special education list** or list means the list of special education students classified by the Secretary as having high or very high needs under the ongoing and reviewable resourcing schemes administered by the Ministry
+**special education list** or **list** means the list of special education students classified by the Secretary as having high or very high needs under the ongoing and reviewable resourcing schemes administered by the Ministry
 
-**specialist instruction roll**, in relation to a school, means the number obtained by a calculation made in accordance with clause [9](#DLM445523)
+**specialist instruction roll**, in relation to a school, means the number obtained by a calculation made in accordance with [clause 9](#DLM445523)
 
 **total roll**, in relation to a school, means the sum of a school's primary roll (if any) and its secondary roll (if any)
 
-**weighted roll** means the number obtained by a calculation made in accordance with clause [8](#DLM445522).
+**weighted roll** means the number obtained by a calculation made in accordance with [clause 8](#DLM445522).
 
 <a id="DLM445522"></a>
 
@@ -238,7 +252,7 @@ For the purposes of this order, the employment of a teacher for—
 
 #### 11 Years of schooling in primary, area, or special schools
 
-(1) In the situation in subclause [(2)](#DLM445532), a student is, in the year in which the student first enrols at a primary, area, or special school,—
+(1) In the situation in subclause (2), a student is, in the year in which the student first enrols at a primary, area, or special school,—
 
 - (a) a year 1 student, if enrolment was on or before 30 June; or
 - (b) a year 0 student, if enrolment was on or after 1 July.
@@ -251,7 +265,7 @@ For the purposes of this order, the employment of a teacher for—
 
 #### 12 Years of schooling in intermediate schools
 
-(1) A student to whom clause [11(1)](#DLM445532) and [(2)](#DLM445532) apply is a year 7 student in the year in which the student first enrols at an intermediate school.
+(1) A student to whom [clause 11(1) and (2)](#DLM445532) apply is a year 7 student in the year in which the student first enrols at an intermediate school.
 
 (2) Any other student who enrols at an intermediate school is, in the year in which the student first enrols at the school, a student of the year that, in the principal's opinion, is most appropriate for a student of that student's maturity, and educational and intellectual achievements.
 
@@ -278,142 +292,181 @@ For the purposes of this order, the employment of a teacher for—
 
 #### 14 Employment of regular teachers
 
-(1) The Board of a school must not employ a permanently appointed regular teacher whose employment generates a number of FTTEs greater than the sum of any of the following that apply to the school:
+(1) The board of a school must not employ a permanently appointed regular teacher whose employment generates a number of FTTEs greater than the sum of any of the following that apply to the school:
 
-- (a) its entitlement staffing, calculated in accordance with clause [26](#DLM445552):
-- (b) any tuakana-teina allowance under clause [34](#DLM445561):
-- (c) any activity centre allowance under clause [36](#DLM445563):
-- (d) any attached teen parent unit allowance under clause [37](#DLM445564).
+- (a) its entitlement staffing, calculated in accordance with [clause 26](#DLM445552):
+- (b) any tuakana-teina allowance under [clause 34](#DLM445561):
+- (c) any activity centre allowance under [clause 36](#DLM445563):
+- (d) any attached teen parent unit allowance under [clause 37](#DLM445564).
 
-(2) A Board must not employ other regular teachers if the total of the FTTEs generated by their employment would exceed the number of FTTEs by which the school's total regular staffing allowance under clause [25](#DLM445551) at that time exceeds the number of FTTEs generated by the employment of the permanently appointed regular teachers already then employed at the school.
+(2) A board must not employ other regular teachers if the total of the FTTEs generated by their employment would exceed the number of FTTEs by which the school's total regular staffing allowance under [clause 25](#DLM445551) at that time exceeds the number of FTTEs generated by the employment of the permanently appointed regular teachers already then employed at the school.
 
-(3) The Board of a primary school or an intermediate school must not employ a permanently appointed regular teacher without the consent of the Secretary if the school's formula-generated staffing allowance, calculated in accordance with clause [44](#DLM445580) as based on its provisional rolls, exceeds, by 1,0 or more FTTEs, its formula-generated staffing allowance based on, as the case may be,—
+(3) The board of a primary school or an intermediate school must not employ a permanently appointed regular teacher without the consent of the Secretary if the school's formula-generated staffing allowance, calculated in accordance with [clause 44](#DLM445580) as based on its provisional rolls, exceeds, by 1 or more FTTEs, its formula-generated staffing allowance based on, as the case may be,—
 
 - (a) the primary school's October rolls; or
 - (b) the intermediate school's March rolls.
 
-(4) The Board of a secondary school or an area school must not employ a permanently appointed regular teacher without the consent of the Secretary if the school's guaranteed minimum formula staffing exceeds, by 1.0 or more FTTEs, its formula generated staffing allowance as generated by its March rolls.
+(4) The board of a secondary school or an area school must not employ a permanently appointed regular teacher without the consent of the Secretary if the school's guaranteed minimum formula staffing exceeds, by 1 or more FTTEs, its formula-generated staffing allowance as generated by its March rolls.
 
-(5) Subclauses [(1)](#DLM445537) and [(2)](#DLM445537) are subject to clauses [64](#DLM445609) and [65](#DLM445610).
+(5) Subclauses (1) and (2) are subject to [clauses 64](#DLM445609) and [65](#DLM445610).
 
 <a id="DLM445538"></a>
 
 #### 15 Employment involving salary units
 
-A Board must not employ regular teachers to whom salary units have been allocated (whether permanently or otherwise) if the total of those salary units would exceed the number of salary units calculated for the school under whichever of clause [16](#DLM445539), [17](#DLM445540), or [18](#DLM445541) applies to the school.
+A board must not employ regular teachers to whom salary units have been allocated (whether permanently or otherwise) if the total of those salary units would exceed the number of salary units calculated for the school under whichever of [clause 16](#DLM445539), [17](#DLM445540), or [18](#DLM445541) applies to the school.
 
 <a id="DLM445539"></a>
 
 #### 16 Number of salary units calculated for primary, intermediate (except restricted composite), or special schools
 
-(1) The number referred to in clause [15](#DLM445538) is calculated for a primary school, a special school, or an intermediate school which is not a restricted composite school, by—
+(1) The number referred to in [clause 15](#DLM445538) is calculated for a primary school, a special school, or an intermediate school which is not a restricted composite school, by—
 
 - (a) subtracting 1 from the school's formula-generated staffing allowance; and
 - (b) multiplying the resulting difference by 0.72; and
 - (c) subtracting 0.77 from the resulting product; and
 - (d) if the resulting difference is not a whole number, correcting it to the nearest whole number.
 
-(2) For a primary school, a special school, or an intermediate school which is not a restricted composite school, that is in receipt of a special education staffing allowance calculated under clause [27](#DLM445553), the calculation in subclause [(1)](#DLM445539) must be modified by adding the number of salary units generated by the following calculation to the resulting difference in subclause [(1)(c)](#DLM445539):
+(2) For a primary school, a special school, or an intermediate school which is not a restricted composite school, that is in receipt of a special education staffing allowance calculated under [clause 27](#DLM445553), the calculation in subclause (1) must be modified by adding the number of salary units generated by the following calculation to the resulting difference in subclause (1)(c):
 
-- (a) add the number of FTTEs of the school's special education staffing allowance to the number of FTTEs, if any, of the school's special education management allowance calculated under clause [28](#DLM445554); and
+- (a) add the number of FTTEs of the school's special education staffing allowance to the number of FTTEs, if any, of the school's special education management allowance calculated under [clause 28](#DLM445554); and
 - (b) multiply the resulting sum by 0.72; and
 - (c) if the resulting product is not a whole number, correct it to the nearest whole number.
 
-(3) For a primary school that is in receipt of a tuakana-teina allowance under clause [34](#DLM445561), the calculation in subclause [(1)](#DLM445539) must be modified by adding the number of salary units that the Secretary has determined, under clause [34](#DLM445561), to be part of the allowance to the resulting difference in subclause [(1)(c)](#DLM445539).
+(3) For a primary school that is in receipt of a tuakana-teina allowance under [clause 34](#DLM445561), the calculation in subclause (1) must be modified by adding the number of salary units that the Secretary has determined, under clause 34, to be part of the allowance to the resulting difference in subclause (1)(c).
 
-(4) For Kelston Deaf Education Centre, van Asch Deaf Education Centre, and BLENNZ, the calculation in subclause [(1)](#DLM445539) must be modified by adding the number of salary units specified opposite its name in the second column of Schedule [5](#DLM445635) to the resulting difference in subclause [(1)(c)](#DLM445539).
+(4) For Kelston Deaf Education Centre, van Asch Deaf Education Centre, and BLENNZ, the calculation in subclause (1) must be modified by adding the number of salary units specified opposite its name in the second column of [Schedule 5](#DLM445635) to the resulting difference in subclause (1)(c).
 
-(5) For a school to which 2 or more of subclauses [(2) to (4)](#DLM445539) apply, the modifications provided for in those subclauses are cumulative.
+(5) For a school to which 2 or more of subclauses (2) to (4) apply, the modifications provided for in those subclauses are cumulative.
 
 <a id="DLM445540"></a>
 
 #### 17 Number of salary units calculated for high schools
 
-(1) The number referred to in clause [15](#DLM445538) is calculated for a high school by—
+(1) The number referred to in [clause 15](#DLM445538) is calculated for a high school by—
 
 - (a) subtracting 1 from the school's formula-generated staffing allowance; and
 - (b) multiplying the resulting difference by 1.2; and
 - (c) adding 8 to the resulting product; and
 - (d) if the resulting sum is not a whole number, correcting it to the nearest whole number.
 
-(2) For a high school that is in receipt of a special education staffing allowance calculated under clause [27](#DLM445553), the calculation in subclause [(1)](#DLM445540) must be modified by adding the number of salary units generated by the following calculation to the resulting sum in subclause [(1)(c)](#DLM445540):
+(2) For a high school that is in receipt of a special education staffing allowance calculated under [clause 27](#DLM445553), the calculation in subclause (1) must be modified by adding the number of salary units generated by the following calculation to the resulting sum in subclause (1)(c):
 
-- (a) add the number of FTTEs of the school's special education staffing allowance to the number of FTTEs, if any, of the school's special education management allowance calculated under clause [28](#DLM445554); and
+- (a) add the number of FTTEs of the school's special education staffing allowance to the number of FTTEs, if any, of the school's special education management allowance calculated under [clause 28](#DLM445554); and
 - (b) multiply the resulting sum by 1.2; and
 - (c) if the resulting product is not a whole number, correct it to the nearest whole number.
 
-(3) For a high school that has an activity centre allowance under clause [36](#DLM445563) and is listed in the first column of Schedule [2](#DLM445629), the calculation in subclause [(1)](#DLM445540) must be modified by adding the number of salary units specified in the third column of that schedule opposite the name of the school to the resulting sum in subclause [(1)(c)](#DLM445540).
+(3) For a high school that has an activity centre allowance under [clause 36](#DLM445563) and is listed in the first column of [Schedule 2](#DLM445629), the calculation in subclause (1) must be modified by adding the number of salary units specified in the third column of that schedule opposite the name of the school to the resulting sum in subclause (1)(c).
 
-(4) For a high school that has an approved teen parent unit, the calculation in subclause [(1)](#DLM445540) must be modified by adding the number of salary units specified in the third column of Schedule [3](#DLM445631) opposite the approved maximum roll of the unit in the first column of that schedule to the resulting sum in subclause [(1)(c)](#DLM445540).
+(4) For a high school that has an approved teen parent unit, the calculation in subclause (1) must be modified by adding the number of salary units specified in the third column of [Schedule 3](#DLM445631) opposite the approved maximum roll of the unit in the first column of that schedule to the resulting sum in subclause (1)(c).
 
-(5) For a high school that has a principal grading roll, calculated in accordance with clause [24](#DLM445548), of greater than 1 400, the calculation in subclause [(1)](#DLM445540) must be modified by adding, to the resulting sum in subclause [(1)(c)](#DLM445540),—
+(5) For a high school that has a principal grading roll, calculated in accordance with [clause 24](#DLM445548), of greater than 1 400, the calculation in subclause (1) must be modified by adding, to the resulting sum in subclause (1)(c),—
 
 - (a) 9 salary units, if the principal grading roll is no greater than 1 600; or
 - (b) 12 salary units, if the principal grading roll is greater than 1 600.
 
-(6) For a school to which 2 or more of subclauses [(2) to (5)](#DLM445540) apply, the modifications provided for in those subclauses are cumulative.
+(6) For a school to which 2 or more of subclauses (2) to (5) apply, the modifications provided for in those subclauses are cumulative.
 
 <a id="DLM445541"></a>
 
 #### 18 Number of salary units calculated for area schools or restricted composite schools
 
-(1) For an area school, the number referred to in clause [15](#DLM445538) is calculated by—
+(1) For an area school, the number referred to in [clause 15](#DLM445538) is calculated by—
 
 - (a) subtracting 1 from the school's formula-generated staffing allowance; and
 - (b) multiplying the resulting difference by 1.09; and
 - (c) adding 2.6 to the resulting product; and
 - (d) if the resulting sum is not a whole number, correcting it to the nearest whole number.
 
-(2) For a restricted composite school, the number referred to in clause [15](#DLM445538) is calculated by—
+(2) For a restricted composite school, the number referred to in [clause 15](#DLM445538) is calculated by—
 
-- (a) adding the school's formula-generated staffing allowance for its secondary roll to the school's formula generated staffing allowance for its primary roll; and
+- (a) adding the school's formula-generated staffing allowance for its secondary roll to the school's formula-generated staffing allowance for its primary roll; and
 - (b) subtracting 1 from the resulting sum; and
 - (c) multiplying the resulting difference by 1.09; and
 - (d) adding 2.6 to the resulting product; and
 - (e) if the resulting sum is not a whole number, correcting it to the nearest whole number.
 
-(3) For an area school or restricted composite school that is in receipt of a special education staffing allowance calculated under clause [27](#DLM445553), subclause [(1)](#DLM445541) or [(2)](#DLM445541) (as the case may be) must be modified by adding the number of salary unite generated by the following calculation to the resulting sum in subclause [(1)(c)](#DLM445541) or [(2)(d)](#DLM445541) respectively:
+(3) For an area school or restricted composite school that is in receipt of a special education staffing allowance calculated under [clause 27](#DLM445553), subclause (1) or (2) (as the case may be) must be modified by adding the number of salary units generated by the following calculation to the resulting sum in subclause (1)(c) or (2)(d) respectively:
 
-- (a) add the number of FTTEs of the school's special education staffing allowance to the number of FTTEs, if any, of the school's special education management allowance under clause [28](#DLM445554); and
+- (a) add the number of FTTEs of the school's special education staffing allowance to the number of FTTEs, if any, of the school's special education management allowance under [clause 28](#DLM445554); and
 - (b) multiply the resulting sum by 1.09; and
 - (c) if the resulting product is not a whole number, correct it to the nearest whole number.
 
-(4) For an area school that is in receipt of a tuakana-teina allowance under clause [34](#DLM445561), the calculation in subclause [(1)](#DLM445541) must be modified by adding the number of salary units that the Secretary has determined, under clause [34](#DLM445561), to be part of the allowance to the resulting sum in subclause [(1)(c)](#DLM445541).
+(4) For an area school that is in receipt of a tuakana-teina allowance under [clause 34](#DLM445561), the calculation in subclause (1) must be modified by adding the number of salary units that the Secretary has determined, under [clause 34](#DLM445561), to be part of the allowance to the resulting sum in subclause (1)(c).
 
-(5) For a school to which both subclauses [(3)](#DLM445541) and [(4)](#DLM445541) apply, the modifications provided for in those subclauses are cumulative.
+(5) For a school to which both subclauses (3) and (4) apply, the modifications provided for in those subclauses are cumulative.
 
 <a id="DLM445542"></a>
 
 #### 19 Employment of part-time teachers at high schools and area schools
 
-The Board of a high school or an area school must not employ a part-time teacher for 0.9 or more of an FTTE.
+The board of a high school or an area school must not employ a part-time teacher for 0.9 or more of an FTTE.
 
 <a id="DLM445543"></a>
 
-#### 20 Employment involving middle management allowances at high schools and area schools
+#### 20 Employment involving senior management allowances at high schools
 
-(1) The Board of a high school or an area school must not employ regular teachers to whom middle management allowances have been allocated (whether permanently or otherwise) if the total of those allowances would exceed the number of middle management allowances calculated for the school under subclause [(2)](#DLM445543) or [(3)](#DLM445543).
+(1) The board of a high school must not employ regular teachers to whom senior management allowances have been allocated (whether permanently or otherwise) if the total of these allowances would exceed the number of senior management allowances calculated for the school under subclause (2).
 
-(2) The number referred to in subclause [(1)](#DLM445543) is calculated for a high school by—
+(2) The number referred to in subclause (1) is calculated for a high school by—
+
+- (a) subtracting 1 from the school's management time allowance (as determined in accordance with [clause 47](#DLM445584)); and
+- (b) multiplying the resulting difference by 0.18; and
+- (c) adding 2 to the resulting product; and
+- (d) if the resulting sum is not a whole number, correcting it to the next whole number.
+
+(3) Despite subclause (1), a board of a high school must not allocate a senior management allowance in respect of any date in the period beginning on the first day of the 2008 school year and ending on 1 July 2008.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20: substituted, on 1 January 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
+
+</details>
+
+<a id="DLM1132005"></a>
+
+#### 20A Employment involving middle management allowances in high schools
+
+(1) The board of a high school must not employ a regular teacher to whom middle management allowances have been allocated (whether permantently or otherwise) if the total of those allowances would exceed the number of middle management allowances calculated for the school under subclause (2) or (3).
+
+(2) If the calculation is being made as at a date in the period beginning on the first day of the 2008 school year and ending on 1 July 2008, the number referred to in subclause (1) is calculated by—
 
 - (a) subtracting 1 from the school's formula-generated staffing allowance; and
 - (b) multiplying the resulting difference by 0.5; and
 - (c) adding 4 to the resulting product; and
 - (d) if the resulting sum is not a whole number, correcting it to the nearest whole number.
 
-(3) The number referred to in subclause [(1)](#DLM445543) is calculated for an area school by—
+(3) If the calculation is being made as at a date in the period beginning on 2 July 2008 and ending at the end of the 2008 school year, the number referred to in subclause (1) is calculated by—
 
-- (a) adding, in FTTEs,—
-  - (i) the sum which is the item in [clause 45(2)(f)](#DLM445581) (relating to calculation of the curriculum delivery allowance); and
-  - (ii) the number which is the item obtained by the calculation in whichever of [clause 45(2)(g) or (h)](#DLM445581) applies to the school; and
-  - (iii) the additional guidance allowance calculated in accordance with clause [48](#DLM445585); and
+- (a) subtracting 1 from the school's formula-generated staffing allowance; and
+- (b) multiplying the resulting difference by 0.525; and
+- (c) adding 5 to the resulting product; and
+- (d) after rounding the sum resulting from the calculation in paragraph (c) to the nearest whole number, adding the integer part of the quotient obtained by dividing the number of special education students on the school's special education list by 5.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20A: inserted, on 1 January 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
+
+</details>
+
+<a id="DLM1132006"></a>
+
+#### 20B Employment involving middle management allowances in area schools
+
+(1) The board of an area school must not employ regular teachers to whom middle management allowances have been allocated (whether permanently or otherwise) if the total of those allowances would exceed the number of middle management allowances calculated for the school under subclause (2).
+
+(2) The number referred to in subclause (1) is calculated by—
+
+- (a) adding in FTTEs,—
+  - (i) the sum that is the item in [clause 45(2)(c)](#DLM445581) (relating to the calculation of the curriculum delivery allowance); and
+  - (ii) the number that is the item obtained by the calculation in whichever of [clause 45(2)(d) or (e)](#DLM445581) applies to the school; and
+  - (iii) the additional guidance allowance calculated in accordance with [clause 48](#DLM445585); and
 - (b) multiplying the resulting sum by 0.6; and
 - (c) if the resulting product is not a whole number, correcting it to the nearest whole number.
 
 <details><summary>Amendment history</summary>
 
-- Clause 20(3)(a)(i): amended, on 1 November 2007, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
-- Clause 20(3)(a)(ii): amended, on 1 November 2007, by [clause 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+- Clause 20B: inserted, on 1 January 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
 
 </details>
 
@@ -423,19 +476,19 @@ The Board of a high school or an area school must not employ a part-time teacher
 
 #### 21 Employment of principals
 
-(1) The Board of a school must not employ more than 1 principal for the school at any time.
+(1) The board of a school must not employ more than 1 principal for the school at any time.
 
-(2) A combined Board established under section [110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act must not employ more than 1 principal for each school that the combined Board administers at that time.
+(2) A combined board established under [section 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act must not employ more than 1 principal for each school that the combined board administers at that time.
 
-(3) Subclauses [(1)](#DLM445545) and [(2)](#DLM445545) do not prevent the appointment of a principal during the term of his or her predecessor in office.
+(3) Subclauses (1) and (2) do not prevent the appointment of a principal during the term of his or her predecessor in office.
 
 <a id="DLM445546"></a>
 
 #### 22 Employment of deputy or assistant principals at primary and intermediate schools
 
-(1) The Board of a primary or intermediate school that employs a deputy or assistant principal must do so in accordance with this clause.
+(1) The board of a primary or intermediate school that employs a deputy or assistant principal must do so in accordance with this clause.
 
-(2) The maximum number of deputy or assistant principals (however described) that the Board may employ is—
+(2) The maximum number of deputy or assistant principals (however described) that the board may employ is—
 
 - (a) 2, if the school has no more than 21 FTTEs; or
 - (b) 3, if the school has more than 21 FTTEs.
@@ -444,11 +497,11 @@ The Board of a high school or an area school must not employ a part-time teacher
 
 #### 23 Employment of associate principals at high schools
 
-(1) A Board may employ an associate principal for a school only if it is a high school.
+(1) A board may employ an associate principal for a school only if it is a high school.
 
-(2) A Board which employs an associate principal must do so in accordance with this clause.
+(2) A board which employs an associate principal must do so in accordance with this clause.
 
-(3) The Board—
+(3) The board—
 
 - (a) must not employ an associate principal if the school's roll is no more than 1 400; but
 - (b) may employ 1 associate principal if the school's roll is more than 1 400.
@@ -457,9 +510,9 @@ The Board of a high school or an area school must not employ a part-time teacher
 
 #### 24 Grades for principals
 
-(1) A Board must not employ a principal at a grade higher than the grade specified in the first column of Schedule [1](#DLM445627) opposite the roll range in which the school's principal grading roll calculated under subclause [(2)](#DLM445548) lies.
+(1) A board must not employ a principal at a grade higher than the grade specified in the first column of [Schedule 1](#DLM445627) opposite the roll range in which the school's principal grading roll calculated under subclause (2) lies.
 
-(2) The principal grading roll for a school is the greater of (a) and (b), after any applicable weighting in accordance with subclause (3) or adjustment in accordance with subclause [(4)](#DLM445548)—
+(2) The principal grading roll for a school is the greater of (a) and (b), after any applicable weighting in accordance with subclause (3) or adjustment in accordance with subclause (4)—
 
 - (a) the sum of the school's provisional rolls, as adjusted, and its provisional special education list:
 - (b) the sum of the school's March special education list and,—
@@ -475,7 +528,7 @@ The Board of a high school or an area school must not employ a part-time teacher
 
 (4) In this clause, a reference to a roll as **adjusted** is a reference to that roll minus its list, if any.
 
-(5) In determining, under subclauses [(2) to (4)](#DLM445548), the roll range for 2008, the roll of any kura tuakana is the sum of the number of students on the roll of the kura tuakana and the number of students on the rolls of any associated kura teina.
+(5) In determining, under subclauses (2) to (4), the roll range for 2008, the roll of any kura tuakana is the sum of the number of students on the roll of the kura tuakana and the number of students on the rolls of any associated kura teina.
 
 (6) In determining the roll range for 2008, the roll of a restricted composite school is the sum of the number of students, if any, enrolled in years 7 to 10 at the school.
 
@@ -497,6 +550,8 @@ A school's total regular staffing allowance (in FTTEs) is the number obtained by
   - (iii) any special education management allowance:
   - (iv) any supplementary learning support time allowance:
   - (v) any beginning teacher allowance:
+  - (va) any head of department beginning teacher time allowance:
+  - (vb) any overseas teacher time allowance:
   - (vi) any resource teacher support allowance:
   - (vii) any supplementary learning support teacher support allowance:
   - (viii) any classroom release time allowance:
@@ -511,23 +566,30 @@ A school's total regular staffing allowance (in FTTEs) is the number obtained by
   - (xvii) the sum of any additional entitlements arising from an entitlement transfer agreement; and
 - (b) subtracting from the resulting sum any entitlements that must be deducted as a result of an entitlement transfer agreement.
 
+<details><summary>Amendment history</summary>
+
+- Clause 25(a)(va): inserted, on 1 January 2008, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
+- Clause 25(a)(vb): inserted, on 1 January 2008, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
+
+</details>
+
 <a id="DLM445552"></a>
 
 #### 26 Entitlement staffing
 
-(1) A primary, intermediate, or special school's entitlement staffing as at any date in 2008 prior to the Secretary giving notice to the Board of the March rolls is its formula-generated staffing allowance, ascertained in accordance with clause [44](#DLM445580), based on its provisional rolls.
+(1) A primary, intermediate, or special school's entitlement staffing as at any date in 2008 prior to the Secretary giving notice to the board of the March rolls is its formula-generated staffing allowance, ascertained in accordance with [clause 44](#DLM445580), based on its provisional rolls.
 
-(2) A primary, intermediate, or special school's entitlement staffing as at any date in 2008 after the Secretary's notice to the Board of the March rolls is the greater of—
+(2) A primary, intermediate, or special school's entitlement staffing as at any date in 2008 after the Secretary's notice to the board of the March rolls is the greater of—
 
-- (a) its formula-generated staffing allowance, ascertained in accordance with clause [44](#DLM445580), based on its provisional rolls; and
-- (b) its formula-generated staffing allowance, ascertained in accordance with clause [44](#DLM445580), based on its March rolls.
+- (a) its formula-generated staffing allowance, ascertained in accordance with [clause 44](#DLM445580), based on its provisional rolls; and
+- (b) its formula-generated staffing allowance, ascertained in accordance with [clause 44](#DLM445580), based on its March rolls.
 
-(3) A secondary or area school's entitlement staffing as at any date in 2008 prior to the Secretary giving notice to the Board of the March rolls is its guaranteed minimum formula staffing.
+(3) A secondary or area school's entitlement staffing as at any date in 2008 prior to the Secretary giving notice to the board of the March rolls is its guaranteed minimum formula staffing.
 
-(4) A secondary or area school's entitlement staffing as at any date in 2008 after the Secretary's notice to the Board of the March rolls is the greater of—
+(4) A secondary or area school's entitlement staffing as at any date in 2008 after the Secretary's notice to the board of the March rolls is the greater of—
 
 - (a) its guaranteed minimum formula staffing; and
-- (b) its formula-generated staffing allowance, ascertained in accordance with clause [44](#DLM445580), based on its March rolls.
+- (b) its formula-generated staffing allowance, ascertained in accordance with [clause 44](#DLM445580), based on its March rolls.
 
 <a id="DLM445553"></a>
 
@@ -554,7 +616,7 @@ A school's supplementary learning support time allowance (in FTTEs), if any, is 
 
 #### 30 Beginning teacher allowance
 
-(1) In this clause, **qualifying beginning teacher** means a beginning teacher—
+(1) In this clause and in [clause 30A](#DLM1132012), **qualifying beginning teacher** means a beginning teacher—
 
 - (a) in his or her first 12 months of teaching and who is employed for 0.5 of an FTTE or more; or
 - (b) in his or her second 12 months of teaching and who is employed full-time.
@@ -564,7 +626,30 @@ A school's supplementary learning support time allowance (in FTTEs), if any, is 
 - (a) the product of 0.2 and the number of qualifying beginning teachers, if any, then employed at the school full-time; and
 - (b) the product of 0.1 and the number of other qualifying beginning teachers, if any, then employed at the school.
 
-(3) A school that employs a qualifying beginning teacher who has completed 12 months' teaching has a beginning teacher allowance (in FTTEs) calculated by adding, to any amount obtained from the calculation in subclause [(2)](#DLM445556), the product of 0.1 and the number of qualifying beginning teachers, if any, then employed full-time at the school.
+(3) A school that employs a qualifying beginning teacher who has completed 12 months' teaching has a beginning teacher allowance (in FTTEs) calculated by adding, to any amount obtained from the calculation in subclause (2), the product of 0.1 and the number of qualifying beginning teachers, if any, then employed full-time at the school.
+
+<details><summary>Amendment history</summary>
+
+- Clause 30(1): amended, on 1 January 2008, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
+
+</details>
+
+<a id="DLM1132012"></a>
+
+#### 30A Head of department beginning teacher time allowance for high schools
+
+A high school that employs qualifying beginning teachers who have completed less than 12 months' teaching has a head of department beginning teacher time allowance (in FTTEs) calculated by—
+
+- (a) adding—
+  - (i) the number of qualifying beginning teachers, if any, then employed at the school full time; and
+  - (ii) the number of other qualifying beginning teachers, if any, then employed at the school; and
+- (b) multiplying the resulting sum by 0.04.
+
+<details><summary>Amendment history</summary>
+
+- Clause 30A: inserted, on 1 January 2008, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
+
+</details>
 
 <a id="DLM445558"></a>
 
@@ -574,14 +659,58 @@ A school's resource teacher support allowance is 0.05 of an FTTE for each full-t
 
 - (a) resource teacher: learning and behaviour:
 - (b) resource teacher: literacy:
-- (c) resource teacher: literacy (Maori):
-- (d) resource teacher: Maori.
+- (c) resource teacher: literacy (Māori):
+- (d) resource teacher: Māori.
 
 <a id="DLM445559"></a>
 
 #### 32 Supplementary learning support teacher support allowance
 
 A school's supplementary learning support teacher support allowance is 0.05 of an FTTE for each teacher employed as a supplementary learning support teacher for 0.6 of an FTTE or more.
+
+<a id="DLM1132018"></a>
+
+#### 32A Overseas teacher time allowance for schools other than high schools
+
+(1) In this clause, **qualifying overseas-trained teacher** means a teacher—
+
+- (a) who has—
+  - (i) qualifications that are recognised for New Zealand teacher registration; and
+  - (ii) been appointed to his or her first teaching position in a New Zealand State or State integrated school; and
+  - (iii) completed less than 10 weeks' teaching in a New Zealand State or State integrated school; and
+  - (iv) been employed full time from within the school's total regular staffing allowance; and
+  - (v) been appointed for a minimum of 10 weeks; and
+- (b) in respect of whom the school employing the teacher has not, in the 2008 school year, been eligible for the beginning teacher time allowance.
+
+(2) A school other than a high school that employs a qualifying overseas-trained teacher has an overseas teacher time allowance in respect of that teacher of 0.1 FTTE for a maximum period of 10 weeks.
+
+<details><summary>Amendment history</summary>
+
+- Clause 32A: inserted, on 1 January 2008, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
+
+</details>
+
+<a id="DLM1132020"></a>
+
+#### 32B Overseas teacher time allowance for high schools
+
+(1) In this clause, **qualifying overseas-trained teacher** means a teacher—
+
+- (a) who has—
+  - (i) qualifications that are recognised for New Zealand teacher registration; and
+  - (ii) been appointed to his or her first teaching position in a New Zealand State or State integrated school; and
+  - (iii) completed less than 10 weeks' teaching in a New Zealand State or State integrated school; and
+  - (iv) been employed full time from within the school's total regular staffing allowance; and
+  - (v) been appointed for a minimum of 20 weeks; and
+- (b) in respect of whom the school employing the teacher has not, in the 2008 school year, been eligible for the beginning teacher allowance.
+
+(2) A high school that employs a qualifying overseas-trained teacher has an overseas teacher time allowance in respect of that teacher of 0.1 FTTE for a maximum period of 20 weeks.
+
+<details><summary>Amendment history</summary>
+
+- Clause 32B: inserted, on 1 January 2008, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
+
+</details>
 
 <a id="DLM445560"></a>
 
@@ -593,9 +722,9 @@ A primary, intermediate, or special school's classroom release time allowance (i
   - (i) its entitlement staffing:
   - (ii) any special education staffing allowance:
   - (iii) any special education management allowance:
-  - (iv) the number of FTTEs for the time being represented by any senior teacher appointed in accordance with clause [74](#DLM445620) to carry out special duties at normal schools:
+  - (iv) the number of FTTEs for the time being represented by any senior teacher appointed in accordance with [clause 74](#DLM445620) to carry out special duties at normal schools:
   - (v) the number of FTTEs for the time being represented by any supernumerary teachers who have elected to be redeployed in the school or approved for redeployment from another school:
-  - (vi) any tuakana-teina allowance under clause [34](#DLM445561):
+  - (vi) any tuakana-teina allowance under [clause 34](#DLM445561):
   - (vii) the sum of any additional entitlements arising from an entitlement transfer agreement; and
 - (b) subtracting from the resulting sum—
   - (i) any entitlements that must be deducted as a result of an entitlement transfer agreement; and
@@ -610,31 +739,39 @@ A primary, intermediate, or special school's classroom release time allowance (i
 The tuakana-teina allowance, if any, of a school that is the kura tuakana for a kura teina, is an allowance—
 
 - (a) determined by the Secretary in the light of the Secretary's assessment of the number of teachers required for the kura teina; and
-- (b) of not less than 1.0 FTTE and 1.0 salary unit.
+- (b) of not less than 1 FTTE and 1 salary unit.
 
 <a id="DLM445562"></a>
 
 #### 35 Specialist classroom teacher time allowance for high schools
 
-A high school's specialist classroom teacher time allowance, if any, is 0.16 of an FTTE.
+(1) For a high school with a provisional roll of 1 200 or fewer students, the high school's specialist classroom teacher time allowance, if any, is 0.16 of an FTTE.
+
+(2) For a high school with a provisional roll of greater than 1 200 students, the high school's specialist classroom teacher time allowance, if any, is 0.32 of an FTTE.
+
+<details><summary>Amendment history</summary>
+
+- Clause 35: substituted, on 1 January 2008, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
+
+</details>
 
 <a id="DLM445563"></a>
 
 #### 36 Activity centre allowance for high schools
 
-A high school's activity centre allowance (in FTTEs), if any, is the number specified opposite its name in the second column of Schedule [2](#DLM445629).
+A high school's activity centre allowance (in FTTEs), if any, is the number specified opposite its name in the second column of [Schedule 2](#DLM445629).
 
 <a id="DLM445564"></a>
 
 #### 37 Teen parent unit allowance for high schools
 
-A high school with a teen parent unit approved by the Minister is entitled to a staffing allowance of the number of FTTEs and salary units shown in the second and third columns of Schedule [3](#DLM445631) opposite the number in the first column that accords with the approved maximum roll of that school's teen parent unit.
+A high school with a teen parent unit approved by the Minister is entitled to a staffing allowance of the number of FTTEs and salary units shown in the second and third columns of [Schedule 3](#DLM445631) opposite the number in the first column that accords with the approved maximum roll of that school's teen parent unit.
 
 <a id="DLM445565"></a>
 
 #### 38 Te Atakura allowance for high schools and area schools
 
-A high school's or area school's Te Atakura allowance (in FTTEs), if any, is the product of 0.5 and the number of permanently employed teachers (other than beginning teachers) then employed at the school in the teaching of te reo Maori who, before 1993, successfully completed training at a college of education under the Te Atakura scheme.
+A high school's or area school's Te Atakura allowance (in FTTEs), if any, is the product of 0.5 and the number of permanently employed teachers (other than beginning teachers) then employed at the school in the teaching of te reo Māori who, before 1993, successfully completed training at a college of education under the Te Atakura scheme.
 
 <a id="DLM445566"></a>
 
@@ -662,7 +799,7 @@ A high school to which a full-time permanently appointed itinerant teacher of a 
 
 #### 41 Attached unit allowance for special schools
 
-A special school's attached unit allowance, if any, is the number of FTTEs and salary units specified in the third and fourth columns of Schedule [6](#DLM445637) opposite its name and the name of its attached unit in the appropriate columns of that schedule.
+A special school's attached unit allowance, if any, is the number of FTTEs and salary units specified in the third and fourth columns of [Schedule 6](#DLM445637) opposite its name and the name of its attached unit in the appropriate columns of that schedule.
 
 ### Adjustments to schools' total regular staffing entitlements through transfer of staffing entitlements between schools
 
@@ -672,7 +809,7 @@ A special school's attached unit allowance, if any, is the number of FTTEs and s
 
 (1) In this order,—
 
-**entitlement transfer agreement** means a written agreement between the Boards of school A and school B to the effect that—
+**entitlement transfer agreement** means a written agreement between the boards of school A and school B to the effect that—
 
 - (a) school A will relinquish to school B a specified number of FTTEs, salary units, or both, of teacher entitlements (the **entitlements**); and
 - (b) school B will use the entitlements to sustain the employment at school B of 1 or more teachers to teach 1 or more specified subjects to students enrolled at school A
@@ -688,9 +825,9 @@ A special school's attached unit allowance, if any, is the number of FTTEs and s
 
 (3) A school must not enter into an entitlement transfer agreement relating to tuition in technology or another specialist subject.
 
-(4) A school may enter into an entitlement transfer agreement relating to instrumental or vocal music only with one of the secondary schools or high schools listed in the first column of Schedule [4](#DLM445633).
+(4) A school may enter into an entitlement transfer agreement relating to instrumental or vocal music only with one of the secondary schools or high schools listed in the first column of [Schedule 4](#DLM445633).
 
-(5) A school listed in the first column of Schedule [4](#DLM445633) must not, under entitlement transfer agreements entered into with 1 or more other schools for the 2008 school year, relinquish a total number of FTTEs of teacher entitlements relating to tuition in instrumental or vocal music that exceeds the number of FTTEs specified in the second column of that schedule opposite the name of the school.
+(5) A school listed in the first column of [Schedule 4](#DLM445633) must not, under entitlement transfer agreements entered into with 1 or more other schools for the 2008 school year, relinquish a total number of FTTEs of teacher entitlements relating to tuition in instrumental or vocal music that exceeds the number of FTTEs specified in the second column of that schedule opposite the name of the school.
 
 (6) An agreement between 3 or more schools about the relinquishment and use of entitlements must be treated as a number of entitlement transfer agreements between various pairs of those schools.
 
@@ -698,7 +835,7 @@ A special school's attached unit allowance, if any, is the number of FTTEs and s
 
 #### 43 Application of clause 42 to special education
 
-Clause [42](#DLM445570) applies to entitlements in relation to special education teachers in the same way as it applies to entitlements in relation to other teachers.
+[Clause 42](#DLM445570) applies to entitlements in relation to special education teachers in the same way as it applies to entitlements in relation to other teachers.
 
 ### Formula-generated staffing allowance
 
@@ -708,74 +845,53 @@ Clause [42](#DLM445570) applies to entitlements in relation to special education
 
 A school's formula-generated staffing allowance (in FTTEs) is the sum of—
 
-- (a) its curriculum delivery allowance under clause [45](#DLM445581); and
-- (b) its management time allowance under clause [47](#DLM445584); and
-- (c) its additional guidance allowance under clause [48](#DLM445585) (if any).
+- (a) its curriculum delivery allowance under [clause 45](#DLM445581); and
+- (b) its management time allowance under [clause 47](#DLM445584); and
+- (c) its additional guidance allowance under [clause 48](#DLM445585) (if any).
 
 <a id="DLM445581"></a>
 
 #### 45 Curriculum delivery allowance
 
-(1) A school's curriculum delivery allowance (in FTTEs) is the sum obtained by adding each of the items in subclause [(2)](#DLM445581) that apply to the school and, if the resulting sum is not exactly divisible by 0.1, rounding it up to 1 decimal place.
+(1) A school's curriculum delivery allowance (in FTTEs) is the sum obtained by adding each of the items in subclause (2) that apply to the school and, if the resulting sum is not exactly divisible by 0.1, rounding it up to 1 decimal place.
 
 (2) The items are, in relation to a school,—
 
-- (a) if it is a primary school, an intermediate school (other than a restricted composite school), or a special school and the calculation is being made as at a date in the period beginning on the first day of the 2008 school year and ending on 22 April 2008, the greater of 1 and the sum of—
-  - (i) the number of students in years 1 to 3 on its Maori-medium roll divided by 18; and
-  - (ii) the number of any students in years 1 to 3 on its non-Maori-medium roll divided by 23; and
-  - (iii) the number of any students in years 4 to 8 on its Maori-medium roll divided by 18; and
-  - (iv) the number of any students in years 4 to 8 on its non-Maori-medium roll divided by 29:
-- (b) if it is a primary school, an intermediate school (other than a restricted composite school), or a special school and the calculation is being made as at a date in the period beginning on 23 April 2008 and ending at the end of the 2008 school year, the greater of 1 and the sum of—
-  - (i) the number of any students in years 0 and 1 on its Maori-medium roll divided by 18; and
-  - (ii) the number of any students in years 0 and 1 on its non-Maori-medium roll divided by 18; and
-  - (iii) the number of any students in years 2 and 3 on its Maori-medium roll divided by 18; and
-  - (iv) the number of any students in years 2 and 3 on its non-Maori-medium roll divided by 23; and
-  - (v) the number of any students in years 4 to 8 on its Maori-medium roll divided by 18; and
-  - (vi) the number of any students in years 4 to 8 on its non-Maori-medium roll divided by 29:
-- (c) if it is a high school, an area school, or a restricted composite school and the calculation is being made as at a date in the period beginning on the first day of the 2008 school year and ending on 22 April 2008, the greater of 1 and the sum of—
-  - (i) the number of any students in years 1 to 3 on its Maori-medium roll divided by 20; and
-  - (ii) the number of any students in years 1 to 3 on its non-Maori-medium roll divided by 23; and
-  - (iii) the number of any students in years 4 to 8 on its Maori-medium roll divided by 20; and
-  - (iv) the number of any students in years 4 to 8 on its non-Maori-medium roll divided by 29:
-- (d) if it is a high school, an area school, or a restricted composite school and the calculation is being made as at a date in the period beginning on 23 April 2008 and ending at the end of the 2008 school year, the greater of 1 and the sum of—
-  - (i) the number of any students in years 0 and 1 on its Maori-medium roll divided by 18; and
-  - (ii) the number of any students in years 0 and 1 on its non-Maori-medium roll divided by 18; and
-  - (iii) the number of any students in years 2 and 3 on its Maori-medium roll divided by 20; and
-  - (iv) the number of any students in years 2 and 3 on its non-Maori-medium roll divided by 23; and
-  - (v) the number of any students in years 4 to 8 on its Maori-medium roll divided by 20; and
-  - (vi) the number of any students in years 4 to 8 on its non-Maori-medium roll divided by 29:
-- (e) if it is a special school, the sum of—
-  - (i) the number of any students in years 9 and 10 on its Maori-medium roll divided by 18; and
-  - (ii) the number of any students in years 9 and 10 on its non-Maori-medium roll divided by 23.5; and
-  - (iii) the number of any year 11 students on its Maori-medium roll divided by 18; and
-  - (iv) the number of any year 11 students on its nonMaori-medium roll divided by 23; and
-  - (v) the number of any year 12 students on its Maori-medium roll divided by 18; and
-  - (vi) the number of any year 12 students on its nonMaori-medium roll divided by 18; and
-  - (vii) the number of any students of year 13 or above on its Maori-medium roll divided by 17; and
-  - (viii) the number of any students of year 13 and above on its non-Maori-medium roll divided by 17:
-- (f) if it is a high school, an area school, or a restricted composite school, the sum of—
-  - (i) the number of any students in years 9 and 10 on its Maori-medium roll divided by 20; and
-  - (ii) the number of any students in years 9 and 10 on its non-Maori-medium roll divided by 23.5; and
-  - (iii) the number of any year 11 students on its Maori-medium roll divided by 20; and
-  - (iv) the number of any year 11 students on its nonMaori-medium roll divided by 23; and
-  - (v) the number of any year 12 students on its Maori-medium roll divided by 18; and
-  - (vi) the number of any year 12 students on its nonMaori-medium roll divided by 18; and
-  - (vii) the number of any students of year 13 or above on its Maori-medium roll divided by 17; and
-  - (viii) the number of any students of year 13 and above on its non-Maori-medium roll divided by 17:
-- (g) if it has a secondary roll and that roll is 200 or less, the number obtained by—
+- (a) if it has a primary roll and the calculation is being made as at a date in the period beginning on the first day of the 2008 school year and ending on 22 April 2008, the greater of 1 and the sum of—
+  - (i) the number of any students in years 1 to 3 on its Māori-medium roll divided by 18; and
+  - (ii) the number of any students in years 1 to 3 on its non-Māori-medium roll divided by 23; and
+  - (iii) the number of any students in years 4 to 8 on its Māori-medium roll divided by 18; and
+  - (iv) the number of any students in years 4 to 8 on its non-Māori-medium roll divided by 29:
+- (b) if it has a primary roll and the calculation is being made as at a date in the period beginning on 23 April 2008 and ending at the end of the 2008 school year, the greater of 1 and the sum of—
+  - (i) the number of any students in years 0 and 1 on its Māori-medium roll divided by 18; and
+  - (ii) the number of any students in years 0 and 1 on its non-Māori-medium roll divided by 18; and
+  - (iii) the number of any students in years 2 and 3 on its Māori-medium roll divided by 18; and
+  - (iv) the number of any students in years 2 and 3 on its non-Māori-medium roll divided by 23; and
+  - (v) the number of any students in years 4 to 8 on its Māori-medium roll divided by 18; and
+  - (vi) the number of any students in years 4 to 8 on its non-Māori-medium roll divided by 29:
+- (c) the sum of—
+  - (i) the number of any students in years 9 and 10 on its Māori-medium roll divided by 20; and
+  - (ii) the number of any students in years 9 and 10 on its non-Māori-medium roll divided by 23.5; and
+  - (iii) the number of any students in year 11 on its Māori-medium roll divided by 20; and
+  - (iv) the number of any students in year 11 on its non-Māori-medium roll divided by 23; and
+  - (v) the number of any students in year 12 on its Māori-medium roll divided by 18; and
+  - (vi) the number of any students in year 12 on its non-Māori-medium roll divided by 18; and
+  - (vii) the number of any students in year 13 and above on its Māori-medium roll divided by 17; and
+  - (viii) the number of any students in year 13 and above on its non-Māori-medium roll divided by 17:
+- (d) if it has a secondary roll and that roll is 200 or less, the number obtained by—
   - (i) multiplying that roll by 0.0035; and
   - (ii) adding 0.5 to the resulting product; and
   - (iii) multiplying the resulting sum by the number of levels of full-time secondary students (to a maximum of 5) on its secondary roll:
-- (h) if its secondary roll is greater than 200, the product of 1.2 and the number of levels of full-time secondary students (to a maximum of 5) on its secondary roll:
-- (i) the quotient obtained by dividing its specialist instruction roll (if any) by 120.
+- (e) if it has a secondary roll and that roll is greater than 200, the product of 1.2 and the number of levels of full-time secondary students (to a maximum of 5) on its secondary roll:
+- (f) the quotient obtained by dividing its specialist instruction roll (if any) by 120.
 
-(3) In this clause and clause [48](#DLM445585), **number of levels of full-time secondary students** means the number of years from years 9 to 13 at which the number of students enrolled in that year is greater than 0, where the roll for year 13 is taken as the sum of the rolls for years 13 to 15.
+(3) In this clause and [clause 48](#DLM445585), **number of levels of full-time secondary students** means the number of years from years 9 to 13 at which the number of students enrolled in that year is greater than 0, where the roll for year 13 is taken as the sum of the rolls for years 13 to 15.
 
-(4) This clause is subject to clause [46](#DLM445583).
+(4) This clause is subject to [clause 46](#DLM445583).
 
 <details><summary>Amendment history</summary>
 
-- Clause 45(2): substituted, on 1 November 2007, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+- Clause 45(2): substituted, on 1 January 2008, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
 
 </details>
 
@@ -783,14 +899,14 @@ A school's formula-generated staffing allowance (in FTTEs) is the sum of—
 
 #### 46 Adjustments to calculation of curriculum delivery allowance for any school with primary roll
 
-(1) For a school with a primary roll of 176 or greater, if the sum referred to in clause [45(2)(a)](#DLM445581) or, as the case may be, [clause 45(2)(b), 45(2)(c), or 45(2)(d)](#DLM445581) is less than 7, the sum must be replaced by 7.
+(1) For a school with a primary roll of 176 or greater, if the sum referred to in [clause 45(2)(a)](#DLM445581) or, as the case may be, [clause 45(2)(b)](#DLM445581) is less than 7, the sum must be replaced by 7.
 
-(2) For a school that has a primary roll that is less than 176, if the sum referred to in clause [45(2)(a)](#DLM445581) or, as the case may be, [clause 45(2)(b), 45(2)(c), or 45(2)(d)](#DLM445581) does not result in a quotient of 25 or smaller when the school's primary roll is divided by the sum's integer value, the sum must be increased to the first whole number that will ensure that the quotient so obtained is 25 or smaller.
+(2) For a school that has a primary roll that is less than 176, if the sum referred to in [clause 45(2)(a)](#DLM445581) or, as the case may be, clause 45(2)(b) does not result in a quotient of 25 or smaller when the school's primary roll is divided by the sum's integer value, the sum must be increased to the first whole number that will ensure that the quotient so obtained is 25 or smaller.
 
 <details><summary>Amendment history</summary>
 
-- Clause 46(1): amended, on 1 November 2007, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
-- Clause 46(2): amended, on 1 November 2007, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) of the Education (2008 School Staffing) Amendment Order 2007 (SR 2007/312).
+- Clause 46(1): amended, on 1 January 2008, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
+- Clause 46(2): amended, on 1 January 2008, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) of the Education (2008 School Staffing) Amendment Order (No 2) 2007 (SR 2007/395).
 
 </details>
 
@@ -798,7 +914,7 @@ A school's formula-generated staffing allowance (in FTTEs) is the sum of—
 
 #### 47 Management time allowance
 
-(1) A school's management time allowance (in FTTEs) is the sum obtained by adding each of the items in subclause [(2)](#DLM445584) that apply to the school to the number in subclause (3), (4), or (5) that applies to the school and, if the resulting sum is not exactly divisible by 0.1, rounding it down to 1 decimal place.
+(1) A school's management time allowance (in FTTEs) is the sum obtained by adding each of the items in subclause (2) that apply to the school to the number in subclause (3), (4), or (5) that applies to the school and, if the resulting sum is not exactly divisible by 0.1, rounding it down to 1 decimal place.
 
 (2) The items are, in relation to a school,—
 
@@ -824,7 +940,7 @@ A school's formula-generated staffing allowance (in FTTEs) is the sum of—
 - (f) 0.7, if the school's roll is 156 or more but less than 187; or
 - (g) 0.8, if the school's roll is 187 or more but less than 219; or
 - (h) 0.9, if the school's roll is 219 or more but less than 250; or
-- (i) 1.0, if the school's roll is 250 or more.
+- (i) 1, if the school's roll is 250 or more.
 
 (5) The number is, in relation to any school other than a primary school,—
 
@@ -836,7 +952,7 @@ A school's formula-generated staffing allowance (in FTTEs) is the sum of—
 - (f) 0.7, if the school's roll is 156 or more but less than 187; or
 - (g) 0.8, if the school's roll is 187 or more but less than 219; or
 - (h) 0.9, if the school's roll is 219 or more but less than 250; or
-- (i) 1.0, if the school's roll is 250 or more.
+- (i) 1, if the school's roll is 250 or more.
 
 (6) For the purposes of the calculation in subclause (5), a restricted composite school's roll is the sum of the number of students, if any, enrolled in years 7 to 10 at the school.
 
@@ -862,7 +978,7 @@ A school's formula-generated staffing allowance (in FTTEs) is the sum of—
 
 (2) The additional guidance allowance (in FTTEs) of a high school, area school, restricted composite school, or special school is, if its secondary roll is greater than 200, the product, correct to 1 decimal place, of 0.45 and the number of levels of full-time secondary students (to a maximum of 5) on its secondary roll.
 
-(3) In this clause, number of levels of full-time secondary students has the meaning given to it in clause [45](#DLM445581).
+(3) In this clause, **number of levels of full-time secondary students** has the meaning given to it in [clause 45](#DLM445581).
 
 <a id="DLM445586"></a>
 
@@ -874,32 +990,32 @@ A school's formula-generated staffing allowance (in FTTEs) is the sum of—
 
 #### 49 Boards must estimate rolls
 
-(1) As soon as practicable after the commencement of this order, the Board of every primary school must give the Secretary, on a form provided by the Secretary for the purpose, written notice of—
+(1) As soon as practicable after the commencement of this order, the board of every primary school must give the Secretary, on a form provided by the Secretary for the purpose, written notice of—
 
-- (a) the school's actual roll and Maori-medium roll (in the Board's opinion) as at 1 July 2007; and
-- (b) the school's likely roll and Maori-medium roll (in the Board's opinion) as at 1 March 2008.
+- (a) the school's actual roll and Māori-medium roll (in the board's opinion) as at 1 July 2007; and
+- (b) the school's likely roll and Māori-medium roll (in the board's opinion) as at 1 March 2008.
 
-(2) As soon as practicable after the commencement of this order, the Board of every other school must give the Secretary, on a form provided by the Secretary for the purpose, written notice of the school's likely roll and Maori-medium roll (in the Board's opinion) as at 1 March 2008.
+(2) As soon as practicable after the commencement of this order, the board of every other school must give the Secretary, on a form provided by the Secretary for the purpose, written notice of the school's likely roll and Māori-medium roll (in the board's opinion) as at 1 March 2008.
 
 <a id="DLM445589"></a>
 
 #### 50 Secretary must estimate and notify provisional rolls
 
-(1) As soon as practicable after the commencement of this order, the Secretary must give the Board of every school written notice of the rolls estimated for that school under subclause [(2)](#DLM445589), [(3)](#DLM445589), or [(4)](#DLM445589) (as the case may be).
+(1) As soon as practicable after the commencement of this order, the Secretary must give the board of every school written notice of the rolls estimated for that school under subclause (2), (3), or (4) (as the case may be).
 
-(2) The Secretary must estimate the roll and Maori-medium roll of every primary school as at 10 October 2008.
+(2) The Secretary must estimate the roll and Māori-medium roll of every primary school as at 10 October 2008.
 
-(3) The Secretary must estimate the roll and Maori-medium roll of every intermediate school, restricted composite school, high school, and special school as at 1 March 2008.
+(3) The Secretary must estimate the roll and Māori-medium roll of every intermediate school, restricted composite school, high school, and special school as at 1 March 2008.
 
 (4) The Secretary must, in relation to every area school,—
 
 - (a) estimate the roll of the school by adding the Secretary's estimate of the number of year 0 and year 1 students as at 10 October 2008 and the number of year 2 to year 15 students as at 1 March 2008; and
-- (b) estimate the Maori-medium roll of the school by adding the Secretary's estimates of the number of year 0 and year 1 Maori-medium students as at 10 October 2008 and the number of year 2 to year 15 Maori-medium students as at 1 March 2008.
+- (b) estimate the Māori-medium roll of the school by adding the Secretary's estimates of the number of year 0 and year 1 Māori-medium students as at 10 October 2008 and the number of year 2 to year 15 Māori-medium students as at 1 March 2008.
 
-(5) The Secretary must not estimate a school's roll or Maori-medium roll under subclauses [(2) to (4)](#DLM445589) without considering—
+(5) The Secretary must not estimate a school's roll or Māori-medium roll under subclauses (2) to (4) without considering—
 
-- (a) the notice, if any, given by the school under clause [49](#DLM445588); and
-- (b) all written evidence and argument the Board supplied with the notice.
+- (a) the notice, if any, given by the school under [clause 49](#DLM445588); and
+- (b) all written evidence and argument the board supplied with the notice.
 
 ### Ascertaining, notifying, and confirming March and October rolls from March 2008 onwards
 
@@ -907,56 +1023,56 @@ A school's formula-generated staffing allowance (in FTTEs) is the sum of—
 
 #### 51 Board must ascertain and notify March rolls
 
-As soon as practicable after 1 March 2008, the Board of every school must give the Secretary, on a form provided by the Secretary for the purpose, written notice of the school's roll and Maori-medium roll as at 1 March 2008.
+As soon as practicable after 1 March 2008, the board of every school must give the Secretary, on a form provided by the Secretary for the purpose, written notice of the school's roll and Māori-medium roll as at 1 March 2008.
 
 <a id="DLM445592"></a>
 
-#### 52 Secretary must confirm March rolls if notice received from Board
+#### 52 Secretary must confirm March rolls if notice received from board
 
-(1) This clause applies where the Secretary receives a notice under clause [51](#DLM445591) from a Board before 11 March 2008.
+(1) This clause applies where the Secretary receives a notice under [clause 51](#DLM445591) from a board before 11 March 2008.
 
-(2) Where this clause applies, the Secretary must, as soon as practicable, take any steps he or she thinks fit to verify the numbers notified by the Board.
+(2) Where this clause applies, the Secretary must, as soon as practicable, take any steps he or she thinks fit to verify the numbers notified by the board.
 
-(3) If the Secretary is satisfied that the numbers notified are accurate, he or she must give the Board written notice that,—
+(3) If the Secretary is satisfied that the numbers notified are accurate, he or she must give the board written notice that,—
 
 - (a) for any school other than an area school, confirms those numbers as the rolls; or
-- (b) for an area school, confirms those numbers, with the addition of eleven-twelfths of the number of year 1 students and year 1 Maori-medium students (rounded up to the next whole number if it is not already a whole number), as the rolls.
+- (b) for an area school, confirms those numbers, with the addition of eleven-twelfths of the number of year 1 students and year 1 Māori-medium students (rounded up to the next whole number if it is not already a whole number), as the rolls.
 
-(4) If the Secretary is satisfied that the numbers notified are not accurate, at any time prior to 15 April 2008 he or she must give the Board written notice that—
+(4) If the Secretary is satisfied that the numbers notified are not accurate, at any time prior to 15 April 2008 he or she must give the board written notice that—
 
-- (a) states that he or she is satisfied that the numbers notified by the Board are not accurate; and
-- (b) specifies his or her best estimate of the school's roll and Maori-medium roll as at 1 March 2008; and
+- (a) states that he or she is satisfied that the numbers notified by the board are not accurate; and
+- (b) specifies his or her best estimate of the school's roll and Māori-medium roll as at 1 March 2008; and
 - (c) states that,—
   - (i) for any school other than an area school, that estimate will have effect as the school's confirmed rolls; or
-  - (ii) for an area school, that estimate, with the addition of eleven-twelfths of the number of year 1 students and year 1 Maori-medium students (rounded up to the next whole number if it is not already a whole number), will have effect as the school's confirmed rolls.
+  - (ii) for an area school, that estimate, with the addition of eleven-twelfths of the number of year 1 students and year 1 Māori-medium students (rounded up to the next whole number if it is not already a whole number), will have effect as the school's confirmed rolls.
 
 <a id="DLM445593"></a>
 
-#### 53 Secretary must ascertain March rolls if notice not received from Board
+#### 53 Secretary must ascertain March rolls if notice not received from board
 
-(1) This clause applies where the Secretary does not receive a notice under clause [51](#DLM445591) from a Board before 11 March 2008.
+(1) This clause applies where the Secretary does not receive a notice under [clause 51](#DLM445591) from a board before 11 March 2008.
 
-(2) Where this clause applies, the Secretary must, as soon as practicable, take any steps he or she thinks fit to ascertain the school's roll and Maori-medium roll as at 1 March 2008.
+(2) Where this clause applies, the Secretary must, as soon as practicable, take any steps he or she thinks fit to ascertain the school's roll and Māori-medium roll as at 1 March 2008.
 
-(3) The Secretary must give the Board at any time prior to 15 April 2008 written notice that—
+(3) The Secretary must give the board at any time prior to 15 April 2008 written notice that—
 
-- (a) states that he or she did not receive a notice under clause [51](#DLM445591) from the Board before 11 March 2008; and
-- (b) specifies his or her best estimate of the school's roll and Maori-medium roll as at 1 March 2008; and
+- (a) states that he or she did not receive a notice under [clause 51](#DLM445591) from the board before 11 March 2008; and
+- (b) specifies his or her best estimate of the school's roll and Māori-medium roll as at 1 March 2008; and
 - (c) states that,—
   - (i) for any school other than an area school, that estimate will have effect as the school's confirmed rolls; or
-  - (ii) for an area school, that estimate, with the addition of eleven-twelfths of the number of year 1 students and year 1 Maori-medium students (rounded up to the next whole number if it is not already a whole number), will have effect as the school's confirmed rolls.
+  - (ii) for an area school, that estimate, with the addition of eleven-twelfths of the number of year 1 students and year 1 Māori-medium students (rounded up to the next whole number if it is not already a whole number), will have effect as the school's confirmed rolls.
 
 <a id="DLM445594"></a>
 
 #### 54 Secretary must estimate primary school rolls as at 10 October 2008
 
-(1) As soon as practicable after 10 March 2008, the Secretary must give the Board of every primary school written notice of the roll and Maori-medium roll estimated for that school as at 10 October 2008.
+(1) As soon as practicable after 10 March 2008, the Secretary must give the board of every primary school written notice of the roll and Māori-medium roll estimated for that school as at 10 October 2008.
 
-(2) The Secretary's estimate of the school's 10 October 2008 roll must not be less than the number obtained by adding the non-Maori-medium roll component of its March rolls and eleven-twelfths of the number of year 1 students in that component (rounded up to the next whole number if it is not already a whole number).
+(2) The Secretary's estimate of the school's 10 October 2008 roll must not be less than the number obtained by adding the non-Māori-medium roll component of its March rolls and eleven-twelfths of the number of year 1 students in that component (rounded up to the next whole number if it is not already a whole number).
 
-(3) The Secretary's estimate of the school's 10 October 2008 Maori-medium roll must not be less than the number obtained by adding the non-Maori-medium roll component of its March rolls and eleven-twelfths of the number of year 1 students in that component (rounded up to the next whole number if it is not already a whole number).
+(3) The Secretary's estimate of the school's 10 October 2008 Māori-medium roll must not be less than the number obtained by adding the non-Māori-medium roll component of its March rolls and eleven-twelfths of the number of year 1 students in that component (rounded up to the next whole number if it is not already a whole number).
 
-(4) If the Secretary receives a notice under clause [51](#DLM445591) from a primary school's Board before 11 March 2008, he or she must not estimate the school's roll or Maori-medium roll as at 10 October 2008 under subclauses [(2)](#DLM445594) and [(3)](#DLM445594) without considering that notice and all written evidence and argument the Board supplied with that notice.
+(4) If the Secretary receives a notice under [clause 51](#DLM445591) from a primary school's board before 11 March 2008, he or she must not estimate the school's roll or Māori-medium roll as at 10 October 2008 under subclauses (2) and (3) without considering that notice and all written evidence and argument the board supplied with that notice.
 
 ### How certain types of students are treated for purposes of determining rolls
 
@@ -966,16 +1082,16 @@ As soon as practicable after 1 March 2008, the Board of every school must give t
 
 A foreign student must not be included in any roll or special education list for the purposes of this order unless he or she is a student—
 
-- (a) of a kind or description exempted (under a notice under section [4C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act having effect in 2007) from the payment of all the amount required by section [4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to be paid; or
-- (b) in respect of whom all the amount required by section [4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to be paid has been or is to be paid by the Ministry of Foreign Affairs and Trade.
+- (a) of a kind or description exempted (under a notice under [section 4C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act having effect in 2007) from the payment of all the amount required by [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to be paid; or
+- (b) in respect of whom all the amount required by [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to be paid has been or is to be paid by the Ministry of Foreign Affairs and Trade.
 
 <a id="DLM445597"></a>
 
 #### 56 Part-time students enrolled in high schools or in area schools
 
-(1) Every part-time student enrolled or to be enrolled at a high school or area school must be treated as a fraction of a fulltime student calculated, for each year level, by dividing by 20 the number of hours of tuition the student receives or is to receive in a normal week (a result for a year level that is not a whole number being increased, for that year level, to the next whole number).
+(1) Every part-time student enrolled or to be enrolled at a high school or area school must be treated as a fraction of a full-time student calculated, for each year level, by dividing by 20 the number of hours of tuition the student receives or is to receive in a normal week (a result for a year level that is not a whole number being increased, for that year level, to the next whole number).
 
-(2) Clause [55](#DLM445596) overrides subclause [(1)](#DLM445597).
+(2) [Clause 55](#DLM445596) overrides subclause (1).
 
 <a id="DLM445598"></a>
 
@@ -987,16 +1103,16 @@ A foreign student must not be included in any roll or special education list for
 
 #### 57 Provisions in Parts 2 and 3 that apply to schools in this Part
 
-(1) A special school listed in any of Schedules [7 to 10](#DLM445639) has any 1 or more of the following allowances and entitlements that apply to the school:
+(1) A special school listed in any of [Schedules 7 to 10](#DLM445639) has any 1 or more of the following allowances and entitlements that apply to the school:
 
-- (a) any special education staffing allowance calculated under clause [27](#DLM445553):
-- (b) any special education management allowance calculated under clause [28](#DLM445554):
-- (c) any beginning teacher allowance calculated under clause [30](#DLM445556):
-- (d) any classroom release time allowance calculated under clause [33](#DLM445560):
-- (e) any attached unit allowance as shown in Schedule [6](#DLM445637) opposite its name and the name of its attached unit in the appropriate columns of that schedule:
+- (a) any special education staffing allowance calculated under [clause 27](#DLM445553):
+- (b) any special education management allowance calculated under [clause 28](#DLM445554):
+- (c) any beginning teacher allowance calculated under [clause 30](#DLM445556):
+- (d) any classroom release time allowance calculated under [clause 33](#DLM445560):
+- (e) any attached unit allowance as shown in [Schedule 6](#DLM445637) opposite its name and the name of its attached unit in the appropriate columns of that schedule:
 - (f) any entitlements arising from an entitlement transfer agreement.
 
-(2) Except as provided in subclause [(1)](#DLM445600) and in clauses [42](#DLM445570) and [43](#DLM445578), Parts [2](#DLM445535) and [3](#DLM445549) do not apply to a special school that is listed in any of Schedules [7 to 10](#DLM445639).
+(2) Except as provided in subclause (1) and in [clauses 42](#DLM445570) and [43](#DLM445578), [Parts 2](#DLM445535) and [3](#DLM445549) do not apply to a special school that is listed in any of [Schedules 7 to 10](#DLM445639).
 
 ### Entitlement staffing, principal's grade, and salary units of schools listed in Schedules 7 to 10
 
@@ -1004,27 +1120,27 @@ A foreign student must not be included in any roll or special education list for
 
 #### 58 Health camps
 
-The entitlement staffing, principal's grade, and salary units of a school at a health camp specified in the first column of Schedule [7](#DLM445639) are as specified opposite its name in the appropriate columns of that schedule.
+The entitlement staffing, principal's grade, and salary units of a school at a health camp specified in the first column of [Schedule 7](#DLM445639) are as specified opposite its name in the appropriate columns of that schedule.
 
 <a id="DLM445603"></a>
 
 #### 59 Child, Youth and Family residential centre
 
-The entitlement staffing, principal's grade, and salary units of a school at a Child, Youth and Family residential centre specified in the first column of Schedule [8](#DLM445641) are as specified opposite its name in the appropriate column of that schedule.
+The entitlement staffing, principal's grade, and salary units of a school at a Child, Youth and Family residential centre specified in the first column of [Schedule 8](#DLM445641) are as specified opposite its name in the appropriate column of that schedule.
 
 <a id="DLM445604"></a>
 
 #### 60 Residential schools
 
-The entitlement staffing, principal's grade, and salary units of a special residential school specified in the first column of Schedule [9](#DLM445643) are as specified opposite its name in the appropriate column of that schedule.
+The entitlement staffing, principal's grade, and salary units of a special residential school specified in the first column of [Schedule 9](#DLM445643) are as specified opposite its name in the appropriate column of that schedule.
 
 <a id="DLM445605"></a>
 
 #### 61 Regional hospital and health schools
 
-(1) The entitlement staffing, principal's grade, and salary units of a regional hospital and health school specified in the first column of Schedule [10](#DLM445645) are as specified opposite its name in the appropriate column of that schedule.
+(1) The entitlement staffing, principal's grade, and salary units of a regional hospital and health school specified in the first column of [Schedule 10](#DLM445645) are as specified opposite its name in the appropriate column of that schedule.
 
-(2) The additional salary units of a regional hospital and health school specified in the first column of Schedule [11](#DLM445647) are as specified opposite its name in the second column of that schedule.
+(2) The additional salary units of a regional hospital and health school specified in the first column of [Schedule 11](#DLM445647) are as specified opposite its name in the second column of that schedule.
 
 <a id="DLM445606"></a>
 
@@ -1034,121 +1150,121 @@ The entitlement staffing, principal's grade, and salary units of a special resid
 
 #### 62 Special reason
 
-The Secretary may exempt a Board, in respect of a school it administers, from the limitations imposed by this order if there is a special reason for an exemption for the school, being a reason that applies only to the school or to some other schools, but not being a reason that applies to all other schools.
+The Secretary may exempt a board, in respect of a school it administers, from the limitations imposed by this order if there is a special reason for an exemption for the school, being a reason that applies only to the school or to some other schools, but not being a reason that applies to all other schools.
 
 <a id="DLM445608"></a>
 
 #### 63 Board-funded teachers
 
-The Secretary may exempt a Board, in respect of a school it administers, from the limitations imposed by this order if the Minister has given consent to the Board under section [91F(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+The Secretary may exempt a board, in respect of a school it administers, from the limitations imposed by this order if the Minister has given consent to the board under [section 91F(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
 
 <a id="DLM445609"></a>
 
 #### 64 Overriding of clause 14(1) and (2) for supernumerary teachers after notice of provisional rolls
 
-(1) A Board may continue to employ any permanently appointed regular teacher who, following receipt of the Secretary's notice of the school's provisional rolls, has become supernumerary.
+(1) A board may continue to employ any permanently appointed regular teacher who, following receipt of the Secretary's notice of the school's provisional rolls, has become supernumerary.
 
-(2) This clause overrides clause [14(1)](#DLM445537) and [(2)](#DLM445537).
+(2) This clause overrides [clause 14(1) and (2)](#DLM445537).
 
 <a id="DLM445610"></a>
 
 #### 65 Overriding of clause 14(1) and (2) based on employment over all of 2008 school year
 
-(1) A Board may employ more permanently appointed regular teachers than is permitted under clause [14(1)](#DLM445537), and may employ more other regular teachers than is permitted under clause [14(2)](#DLM445537), if,—
+(1) A board may employ more permanently appointed regular teachers than is permitted under [clause 14(1)](#DLM445537), and may employ more other regular teachers than is permitted under clause 14(2), if,—
 
-- (a) at some other time during the 2008 school year, the Board has employed, or will employ, fewer regular teachers than the prescribed number; and
-- (b) the employment of those teachers does not, at any time, cause the number of regular teachers employed by the Board at the school to exceed by more than 10% the number of FTTEs that the Board is entitled to employ at the school under clause [14(1)](#DLM445537) or [(2)](#DLM445537); and
-- (c) the net effect during the 2008 school year of employing the additional teachers does not result in the school's Board employing regular teachers representing a greater number of FTTEs than it is entitled to employ over that school year.
+- (a) at some other time during the 2008 school year, the board has employed, or will employ, fewer regular teachers than the prescribed number; and
+- (b) the employment of those teachers does not, at any time, cause the number of regular teachers employed by the board at the school to exceed by more than 10% the number of FTTEs that the board is entitled to employ at the school under [clause 14(1) or (2)](#DLM445537); and
+- (c) the net effect during the 2008 school year of employing the additional teachers does not result in the school's board employing regular teachers representing a greater number of FTTEs than it is entitled to employ over that school year.
 
-(2) This clause overrides clause [14(1)](#DLM445537) and [(2)](#DLM445537).
+(2) This clause overrides [clause 14(1) and (2)](#DLM445537).
 
 <a id="DLM445611"></a>
 
 #### 66 Suspension of clause 65 if 10% limit exceeded
 
-(1) The Secretary may notify a Board, in writing, that clause [65](#DLM445610) does not apply to it if the circumstances in subclause [(2)](#DLM445611) exist.
+(1) The Secretary may notify a board, in writing, that [clause 65](#DLM445610) does not apply to it if the circumstances in subclause (2) exist.
 
-(2) The circumstances are that, contrary to clause [65](#DLM445610), the Board employs a regular teacher whose employment causes the number of regular teachers employed at the school to exceed by more than 10% the number of FTTEs that the Board is entitled to employ at the school.
+(2) The circumstances are that, contrary to [clause 65](#DLM445610), the board employs a regular teacher whose employment causes the number of regular teachers employed at the school to exceed by more than 10% the number of FTTEs that the board is entitled to employ at the school.
 
-(3) Clause [65](#DLM445610) does not apply to a Board that receives a notice under subclause [(1)](#DLM445611) from the date of receipt of the notice until the date on which the notice ceases to apply in accordance with subclause [(4)](#DLM445611).
+(3) [Clause 65](#DLM445610) does not apply to a board that receives a notice under subclause (1) from the date of receipt of the notice until the date on which the notice ceases to apply in accordance with subclause (4).
 
-(4) A notice under subclause [(1)](#DLM445611) applies from the date on which it is received by the Board until the date on which the number of regular teachers employed by the Board at the school during the year up to that date equals the number of FTTEs that the Board was entitled to employ at the school under clause [14(1)](#DLM445537) or [(2)](#DLM445537) during that period.
+(4) A notice under subclause (1) applies from the date on which it is received by the board until the date on which the number of regular teachers employed by the board at the school during the year up to that date equals the number of FTTEs that the board was entitled to employ at the school under [clause 14(1) or (2)](#DLM445537) during that period.
 
 <a id="DLM445612"></a>
 
 #### 67 Exemption for surplus to carry over until 31 March 2008
 
-(1) If the circumstances in subclause [(2)](#DLM445612) exist, a Board is exempted until 31 March 2008 from the limitations imposed by clause [14](#DLM445537) in respect of any surplus as if the exemption were an exemption calculated under clause [65](#DLM445610).
+(1) If the circumstances in subclause (2) exist, a board is exempted until 31 March 2008 from the limitations imposed by [clause 14](#DLM445537) in respect of any surplus as if the exemption were an exemption calculated under [clause 65](#DLM445610).
 
-(2) The circumstances are that the Board employed fewer regular teachers at the school during the 2007 school year than equated to the number of FTTEs that the Board was entitled to employ under a provision set out in clause [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/225-education-2007-school-staffing-order-2006.md) of the [Education (2007 School Staffing) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/225-education-2007-school-staffing-order-2006.md).
+(2) The circumstances are that the board employed fewer regular teachers at the school during the 2007 school year than equated to the number of FTTEs that the board was entitled to employ under a provision set out in [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/225-education-2007-school-staffing-order-2006.md) of the Education (2007 School Staffing) Order 2006.
 
-(3) In this clause, **surplus** means a positive number which is obtained by subtracting the number of FTTEs that the Board employed at a school during the 2007 school year from the number it was entitled to employ at the school under clause [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/225-education-2007-school-staffing-order-2006.md) of the [Education (2007 School Staffing) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/225-education-2007-school-staffing-order-2006.md).
+(3) In this clause, **surplus** means a positive number which is obtained by subtracting the number of FTTEs that the board employed at a school during the 2007 school year from the number it was entitled to employ at the school under [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/225-education-2007-school-staffing-order-2006.md) of the Education (2007 School Staffing) Order 2006.
 
 <a id="DLM445614"></a>
 
 #### 68 Roll increases
 
-The Secretary may exempt a Board, in respect of a school it administers, from the limitations imposed by this order if there has been an unusual increase in the number of students enrolled at the school.
+The Secretary may exempt a board, in respect of a school it administers, from the limitations imposed by this order if there has been an unusual increase in the number of students enrolled at the school.
 
 <a id="DLM445615"></a>
 
 #### 69 Time allowance for teachers on long-term training
 
-The Secretary may exempt a Board, in respect of a school it administers, from the limitations imposed by this order if the Secretary considers that the school needs a long-term training course allowance of up to 1 FTTE for each teacher absent on a long-term training course.
+The Secretary may exempt a board, in respect of a school it administers, from the limitations imposed by this order if the Secretary considers that the school needs a long-term training course allowance of up to 1 FTTE for each teacher absent on a long-term training course.
 
 <a id="DLM445616"></a>
 
 #### 70 Resource teachers
 
-(1) The Secretary may exempt a Board, in respect of a school it administers, from the limitations imposed by this order in any 1 or more of the following circumstances:
+(1) The Secretary may exempt a board, in respect of a school it administers, from the limitations imposed by this order in any 1 or more of the following circumstances:
 
 - (a) students enrolled at the school or at other schools have particular educational needs that can and should be met by the employment of 1 or more resource teachers: learning and behaviour:
-- (b) students enrolled at the school have particular educational needs that can and should be met by the employment of 1 or more resource teachers: literacy or resource teachers: literacy (Maori):
-- (c) students enrolled at the school have particular educational needs that can and should be met by the employment of 1 or more resource teachers: Maori.
+- (b) students enrolled at the school have particular educational needs that can and should be met by the employment of 1 or more resource teachers: literacy or resource teachers: literacy (Māori):
+- (c) students enrolled at the school have particular educational needs that can and should be met by the employment of 1 or more resource teachers: Māori.
 
-(2) The maximum number of FTTEs in respect of which the Secretary may grant an exemption under subclause [(1)](#DLM445616) (on a national basis and across all state schools of any type) is,—
+(2) The maximum number of FTTEs in respect of which the Secretary may grant an exemption under subclause (1) (on a national basis and across all State schools of any type) is,—
 
-- (a) in respect of resource teachers: learning and behaviour, the number obtained by dividing the total number of year 0 to year 10 students enrolled at state schools by 750:
-- (b) in respect of resource teachers: literacy (which includes resource teachers: literacy (Maori)), 121:
-- (c) in respect of resource teachers: Maori, 53.
+- (a) in respect of resource teachers: learning and behaviour, the number obtained by dividing the total number of year 0 to year 10 students enrolled at State schools by 750:
+- (b) in respect of resource teachers: literacy (which includes resource teachers: literacy (Māori)), 121:
+- (c) in respect of resource teachers: Māori, 53.
 
 <a id="DLM445617"></a>
 
 #### 71 Supplementary learning support teachers
 
-(1) The Secretary may exempt a Board, in respect of a school it administers, from the limitations imposed by this order if either or both of the following circumstances exist:
+(1) The Secretary may exempt a board, in respect of a school it administers, from the limitations imposed by this order if either or both of the following circumstances exist:
 
 - (a) the students enrolled at the school have particular educational needs that can and should be met by the employment of 1 or more supplementary learning support teachers, each of whom is employed as a supplementary learning support teacher for 0.6 of an FTTE or more:
-- (b) students enrolled at another school, or at other schools, in the area have particular needs that can and should be met by the appointment of 1 or more supplementary learning support teachers, each of whom is employed as a supplementary learning support teacher for 0.6 of an FTTE or more, and the school administered by the Board provides a base from which the supplementary learning support teacher or teachers can serve the other school or schools.
+- (b) students enrolled at another school, or at other schools, in the area have particular needs that can and should be met by the appointment of 1 or more supplementary learning support teachers, each of whom is employed as a supplementary learning support teacher for 0.6 of an FTTE or more, and the school administered by the board provides a base from which the supplementary learning support teacher or teachers can serve the other school or schools.
 
-(2) The sum of the following (on a national basis across all state schools of any type) must not exceed 150:
+(2) The sum of the following (on a national basis across all State schools of any type) must not exceed 150:
 
-- (a) the number of FTTEs in respect of which the Secretary grants exemptions for supplementary learning support teachers, under subclause [(1)](#DLM445617); and
-- (b) the total staffing (in FTTEs) for the supplementary learning support time allowance calculated under clause [29](#DLM445555).
+- (a) the number of FTTEs in respect of which the Secretary grants exemptions for supplementary learning support teachers, under subclause (1); and
+- (b) the total staffing (in FTTEs) for the supplementary learning support time allowance calculated under [clause 29](#DLM445555).
 
 <a id="DLM445618"></a>
 
 #### 72 Protection of supernumerary teachers
 
-The Secretary may exempt a Board, in respect of a school it administers, from the limitations imposed by this order, if the exemption is necessary to preserve the continued employment of any permanently appointed regular teacher employed by the Board immediately before 1 January 2008 who is for the time being supernumerary, having been declared surplus by virtue of amalgamation, merger, change of status, closure, or a fall in the roll of the school.
+The Secretary may exempt a board, in respect of a school it administers, from the limitations imposed by this order, if the exemption is necessary to preserve the continued employment of any permanently appointed regular teacher employed by the board immediately before 1 January 2008 who is for the time being supernumerary, having been declared surplus by virtue of amalgamation, merger, change of status, closure, or a fall in the roll of the school.
 
 <a id="DLM445619"></a>
 
 #### 73 Reading recovery in primary and area schools
 
-(1) The Secretary may exempt the Board of a primary or area school, in respect of a school it administers, from the limitations imposed by this order if any 1 or more of the following circumstances exist:
+(1) The Secretary may exempt the board of a primary or area school, in respect of a school it administers, from the limitations imposed by this order if any 1 or more of the following circumstances exist:
 
 - (a) the school participates in the training of reading recovery teachers:
 - (b) because of the size or location of the school, the students of the school need to have a reading recovery teacher based at the school:
 - (c) the school provides a base from which its reading recovery teacher can serve both that school and other schools in the area.
 
-(2) The maximum number of FTTEs in respect of which an exemption under subclause [(1)](#DLM445619) may be granted (on a national basis and across all primary and area schools) is 260.
+(2) The maximum number of FTTEs in respect of which an exemption under subclause (1) may be granted (on a national basis and across all primary and area schools) is 260.
 
 <a id="DLM445620"></a>
 
 #### 74 Normal and model schools
 
-The Secretary may exempt a Board, in respect of a normal or model school it administers, from the limitations imposed by this order to ensure that the school is able—
+The Secretary may exempt a board, in respect of a normal or model school it administers, from the limitations imposed by this order to ensure that the school is able—
 
 - (a) to recruit and retain sufficient skilled and experienced teachers to carry out the special functions of normal and model schools; and
 - (b) to carry out the extra work required by the performance of those functions.
@@ -1157,7 +1273,7 @@ The Secretary may exempt a Board, in respect of a normal or model school it admi
 
 #### 75 Protection of specified programmes in high schools and area schools
 
-The Secretary may exempt a Board, in respect of a high school or an area school it administers, from the limitations imposed by this order if the Secretary believes that—
+The Secretary may exempt a board, in respect of a high school or an area school it administers, from the limitations imposed by this order if the Secretary believes that—
 
 - (a) the school's staffing has been (or, but for the exemption, would be) affected by a fall in its roll; and
 - (b) it is desirable to grant an exemption (sufficient to restore the school's staffing to its 2007 level or some lower level) in order to protect a specified programme of instruction, the continued provision of which would otherwise be at risk.
@@ -1166,22 +1282,22 @@ The Secretary may exempt a Board, in respect of a high school or an area school 
 
 #### 76 Protection of associate principals in high schools
 
-The Secretary may exempt a Board, in respect of a high school it administers, from the limitations imposed by this order if the Secretary believes that—
+The Secretary may exempt a board, in respect of a high school it administers, from the limitations imposed by this order if the Secretary believes that—
 
 - (a) the school's entitlement to an associate principal has been (or, but for the exemption, would be) affected by a reorganisation, change in attendance, closure, amalgamation, or change in class of the school; and
-- (b) it is desirable to exempt the Board from the limitation in order to preserve the position.
+- (b) it is desirable to exempt the board from the limitation in order to preserve the position.
 
 <a id="DLM445623"></a>
 
 #### 77 Deaf and hearing-impaired students
 
-The Secretary may exempt the Boards of Kelston Deaf Education Centre and Van Asch Deaf Education Centre from the limitations relating to staffing entitlements and salary units imposed by this order to the extent specified in Schedule [12](#DLM445649).
+The Secretary may exempt the Boards of Kelston Deaf Education Centre and Van Asch Deaf Education Centre from the limitations relating to staffing entitlements and salary units imposed by this order to the extent specified in [Schedule 12](#DLM445649).
 
 <a id="DLM445624"></a>
 
 #### 78 Blind and vision-impaired students
 
-(1) The Secretary may exempt the Board of BLENNZ from the limitations relating to staffing entitlements and salary units imposed by this order to the extent specified in Schedule [12](#DLM445649).
+(1) The Secretary may exempt the Board of BLENNZ from the limitations relating to staffing entitlements and salary units imposed by this order to the extent specified in [Schedule 12](#DLM445649).
 
 (2) The Secretary may exempt the Board of BLENNZ from the limitations imposed by this order if the students at the school have particular educational needs that can and should be met by the employment of not more than 24 resource teachers: visually impaired.
 
@@ -1209,11 +1325,10 @@ The following orders are revoked:
 
 ## Schedule 1 Grades for principals' positions
 
-cl [24](#DLM445548)
+[cl 24](#DLM445548)
 
-|  |  |
-| --- | --- |
 | **Principal's grade** | **Roll range** |
+| --- | --- |
 | U1 | 1–50 |
 | U2 | 51–100 |
 | U3 | 101–150 |
@@ -1233,11 +1348,10 @@ cl [24](#DLM445548)
 
 ## Schedule 2 Activity centre allowance
 
-cl [36](#DLM445563)
+[cl 36](#DLM445563)
 
-|  |  |  |
-| --- | --- | --- |
 | **School** | **Staffing (FTTEs)** | **Salary units** |
+| --- | --- | --- |
 | Aotea College | 2.0 | 2 |
 | Bayfield High School | 2.0 | 2 |
 | Gisborne Girls' High School | 2.0 | 2 |
@@ -1257,11 +1371,10 @@ cl [36](#DLM445563)
 
 ## Schedule 3 Teen parent unit allowance
 
-cl [37](#DLM445564)
+[cl 37](#DLM445564)
 
-|  |  |  |
-| --- | --- | --- |
 | **Approved maximum roll** | **Staffing (FTTEs)** | **Salary units** |
+| --- | --- | --- |
 | 20 | 2.0 | 2 |
 | 25 | 2.5 | 2 |
 | 30 | 3.0 | 3 |
@@ -1271,11 +1384,10 @@ cl [37](#DLM445564)
 
 ## Schedule 4 Instrumental and vocal music tuition
 
-cl [42(4)](#DLM445570) and [(5)](#DLM445570)
+[cl 42(4), (5)](#DLM445570)
 
-|  |  |
-| --- | --- |
 | **School** | **Staffing (FTTEs)** |
+| --- | --- |
 | Auckland Grammar School | 4.0 |
 | Freyberg High School | 2.0 |
 | Geraldine High School | 5.0 |
@@ -1299,11 +1411,10 @@ cl [42(4)](#DLM445570) and [(5)](#DLM445570)
 
 ## Schedule 5 Provision of additional salary units for resource teachers
 
-cl [16(4)](#DLM445539)
+[cl 16(4)](#DLM445539)
 
-|  |  |
-| --- | --- |
 | **School** | **Additional salary units** |
+| --- | --- |
 | Kelston Deaf Education Centre | 49 |
 | van Asch Deaf Education Centre | 43 |
 | BLENNZ | 22 |
@@ -1312,22 +1423,20 @@ cl [16(4)](#DLM445539)
 
 ## Schedule 6 Units attached to special schools
 
-cl [41](#DLM445568)
+[cl 41](#DLM445568)
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | **School** | **Attached unit** | **Entitlement staffing in FTTEs** | **Salary units** |
+| --- | --- | --- | --- |
 | Central Regional Health School | Lower North Youth Justice Residence | 8.6 | 5 |
 
 <a id="DLM445639"></a>
 
 ## Schedule 7 Entitlement staffing, etc, of special schools at children's health camps
 
-cl [58](#DLM445602)
+[cl 58](#DLM445602)
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | **School** | **Entitlement staffing in FTTEs** | **Principal's grade** | **Salary units** |
+| --- | --- | --- | --- |
 | Glenelg | 2.6 | U1 | 0 |
 | Health Camp School (Otago Southland) | 2.6 | U1 | 0 |
 | Northland | 2.6 | U1 | 0 |
@@ -1339,22 +1448,20 @@ cl [58](#DLM445602)
 
 ## Schedule 8 Entitlement staffing, etc, of special schools at Child, Youth and Family residential centre
 
-cl [59](#DLM445603)
+[cl 59](#DLM445603)
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | **School** | **Entitlement staffing in FTTEs** | **Principal's grade** | **Salary units** |
+| --- | --- | --- | --- |
 | Kingslea | 13.9 | U4 | 7 |
 
 <a id="DLM445643"></a>
 
 ## Schedule 9 Entitlement staffing, etc, for special residential schools
 
-cl [60](#DLM445604)
+[cl 60](#DLM445604)
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | **School** | **Entitlement staffing in FTTEs** | **Principal's grade** | **Salary units** |
+| --- | --- | --- | --- |
 | Felix Donnelly College | 16.3 | U4 | 7 |
 | Halswell Residential College | 10.3 | U4 | 7 |
 | McKenzie Residential School | 5.5 | U4 | 4 |
@@ -1366,11 +1473,10 @@ cl [60](#DLM445604)
 
 ## Schedule 10 Entitlement staffing, etc, for regional hospital and health schools
 
-cl [61(1)](#DLM445605)
+[cl 61(1)](#DLM445605)
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | **School** | **Entitlement staffing in FTTEs** | **Principal's grade** | **Salary units** |
+| --- | --- | --- | --- |
 | Central Regional Health School | 12.8 | U5 | 8 |
 | Northern Regional Health School | 25.3 | U6 | 17 |
 | Southern Regional Health School | 11.8 | U4 | 7 |
@@ -1379,11 +1485,10 @@ cl [61(1)](#DLM445605)
 
 ## Schedule 11 Provision of additional salary units for regional hospital and health schools
 
-cl [61(2)](#DLM445605)
+[cl 61(2)](#DLM445605)
 
-|  |  |
-| --- | --- |
 | **School** | **Additional salary units** |
+| --- | --- |
 | Central Regional Health School | 9 |
 | Northern Regional Health School | 18 |
 | Southern Regional Health School | 8 |
@@ -1394,32 +1499,15 @@ cl [61(2)](#DLM445605)
 
 cls [77](#DLM445623), [78(1)](#DLM445624)
 
-|  |  |  |
-| --- | --- | --- |
 | **Schools** | **Additional staffing in FTTEs** | **Salary units** |
+| --- | --- | --- |
 | **Kelston and van Asch Deaf Education Centres** |  |  |
 | Deaf and hearing impaired (includes regional co-ordinator positions) | 107.5 | 50 |
+|  |  |  |
 | **BLENNZ** |  |  |
 | Itinerant teachers of the blind and vision-impaired | 11.0 | 10 |
 
-Diane Morcom,
-
-Clerk of the Executive Council.
-
-<a id="DLM445652"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 17 September 2007, sets limitations on the numbers of teachers who may be employed at payrolled schools during the 2008 school year.
-
-The changes (other than minor drafting changes) from the order relating to the 2007 school year are as follows:
-
-- • This order gives effect to new teacher/student ratios for year 0 and year 1 level. On and after 23 April 2008 the ratio for Maori-medium students for year 0 and year 1 will change from 1 teacher per 20 students to 1 teacher per 18 students. On and after 23 April 2008 the ratio for non-Maori-medium students for year 0 and year 1 will change from 1 teacher per 23 students to 1 teacher per 18 students (see clause [45](#DLM445581)).
-- • This order requires the Board of every primary school to, as soon as practicable after the commencement of this order, estimate the school's likely roils as at 1 March 2008 (see clause [49](#DLM445588)). This is a change from the requirement to estimate the likely rolls as at 1 July each year.
-- • Drafting changes have been made to clause [50](#DLM445589) to make clear the manner in which the Secretary must estimate the rolls of area schools.
-- • The staffing entitlements etc of the Health Camp School (Otago Southland) are reduced.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -1429,12 +1517,47 @@ Date of notification in *Gazette*: 23 August 2007.
 
 ### 1 General
 
-This is an eprint of the Education (2008 School Staffing) Order 2007. It incorporates all the amendments to the Education (2008 School Staffing) Order 2007 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Education (2008 School Staffing) Order 2007. The reprint incorporates all the amendments to the Education (2008 School Staffing) Order 2007 as at 1 January 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Education (2008 School Staffing) Amendment Order (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) (SR 2007/395)
 
 [Education (2008 School Staffing) Amendment Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) (SR 2007/312)
