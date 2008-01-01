@@ -9,9 +9,15 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 13 October 2003
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -985,7 +991,13 @@ Consumer Credit Code s 36A (Appendix to Consumer Credit (Queensland) Act 1994 (Q
 
 (3) A consumer credit contract must not prohibit the full prepayment of the contract.
 
-(4) Nothing in section [81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) limits this section or section [51](#DLM213103).
+(4) Nothing in [sections 97 to 99](../2007/91-property-law-act-2007.md#DLM969267) of the Property Law Act 2007 limits this section or [section 51](#DLM213103).
+
+<details><summary>Amendment history</summary>
+
+- Section 50(4): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM213103"></a>
 
@@ -2899,16 +2911,16 @@ Repeal the definition of **deferred payment disposition** in section [61E](https
 
 Repeal so much of Schedules [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) as relate to the Credit Contracts Act 1981.
 
-**Legislative history**
+**Notes**
 
-17 September 2002 Introduction (Bill 2-1)
+### 1 General
 
-18 February 2003 First reading and referral to Commerce Committee
+This is an eprint of the Credit Contracts and Consumer Finance Act 2003. It incorporates all the amendments to the Credit Contracts and Consumer Finance Act 2003 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-5 August 2003 Reported from Commerce Committee (Bill 2-2)
+### 2 About this eprint
 
-14 August 2003 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-16, 18 September 2003 Committee of the whole House (Bill 2-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-7 October 2003 Third reading
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
