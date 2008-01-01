@@ -9,9 +9,15 @@ assent: "1978-10-05"
 
 # Trustee Companies Management Amendment Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/39/en/1978-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/39/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 5 October 1978
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to amend the Trustee Companies Management Act 1975
 
@@ -114,9 +120,15 @@ Until such date as the Minister may for the time being specify in respect of tha
 - (a) Bring or continue any action or other proceedings against a substitute company (other than pursuant to section 18 of the principal Act):
 - (b) Issue any execution, attach any debt, or otherwise enforce or seek to enforce any judgment or order obtained in respect of a substitute company or any property thereof:
 - (c) Petition for the winding up of a substitute company:
-- (d) Foreclose, enter into possession, distrain for rent, sell, appoint a receiver, or take or continue any power or rights whatsoever under or in pursuance of any mortgage, charge, debenture, instrument, or other security over any property of a substitute company:
+- (d) enter into possession, sell, appoint a receiver, or take or continue any power or rights whatsoever under or in pursuance of any mortgage, charge, debenture, instrument, or other security over any property of a substitute company:
 
 Provided that, with the consent of the directors of the substitute company, an action or proceeding may be brought against the company for the purpose of determining whether any right or liability exists or the extent thereof.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(d): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="LMS985982"></a>
 
@@ -200,8 +212,16 @@ Provided that nothing in this section shall derogate from—
 
 (3) Every reference (whether in writing or not) to the amount of the initial capital of the Group Investment Fund constituted by the Deed, made before the commencement of this Act in respect of the sale or purchase or proposed sale or purchase of units in the Fund, shall be deemed to have been a reference to the amount of the initial capital that was in fact subscribed.
 
-**Legislative history**
+**Consolidation notes**
 
-1978-10-05 Royal assent
+### 1 General
 
-This Act is administered in the Department of Justice.
+This is a consolidation of the Trustee Companies Management Amendment Act 1978 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
