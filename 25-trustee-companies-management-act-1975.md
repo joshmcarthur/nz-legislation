@@ -9,9 +9,15 @@ assent: "1975-08-15"
 
 # Trustee Companies Management Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 15 August 1975
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -92,7 +98,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 - (a) Bring or continue any action or proceeding, or exercise any other power, right, or remedy against that trustee company or associated company for recovery or repayment thereof notwithstanding that he may have made or be entitled to make demand therefor, or that the time for repayment (whether fixed by contract or otherwise) may have arrived; or
 - (b) Issue any execution, attach any debt, or otherwise enforce or seek to enforce any security or any judgment or order obtained against that trustee company or associated company; or
 - (c) Petition for the winding up of that trustee company or associated company; or
-- (d) Foreclose, enter into possession, distrain for rent, sell, appoint a receiver, or exercise or continue the exercise of any power or right under or in pursuance of any mortgage, charge, debenture, instrument, or other security relating to his investment:
+- (d) enter into possession, sell, appoint a receiver, or exercise or continue the exercise of any power or right under or in pursuance of any mortgage, charge, debenture, instrument, or other security relating to his investment:
 
 Provided that, with the consent of the Board, an action or proceeding may be brought against the trustee company or associated company for the purpose of determining whether any right or liability exists.
 
@@ -106,6 +112,7 @@ Provided that, with the consent of the Board, an action or proceeding may be bro
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 9 December 1976, by section 2 Trustee Companies Management Amendment Act 1976 (1976 No 127) by inserting the words “for the time being”.
+- Section 4(2)(d): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -436,3 +443,17 @@ The [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislatio
 ## Schedule Provisions of Companies Act 1955 which do not apply to companies to which this Act applies
 
 Sections 130 to 135 (both inclusive) and 152 to 162 (both inclusive), and Part 7.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Trustee Companies Management Act 1975. It incorporates all the amendments to the Trustee Companies Management Act 1975 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
