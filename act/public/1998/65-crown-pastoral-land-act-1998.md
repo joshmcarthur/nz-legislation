@@ -9,9 +9,15 @@ assent: "1998-06-23"
 
 # Crown Pastoral Land Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 23 June 1998
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in Land Information New Zealand
 
@@ -476,7 +482,7 @@ An occupation licence gives the holder the exclusive right of pasturage over the
 - (a) Has been given notice of the application; and
 - (b) Has an adequate opportunity to appear and be heard in relation to it.
 
-(4) Section [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) is not available in respect of a forfeiture under subsection [(2)(c)](#DLM427008) of this section.
+(4) [Sections 244 to 257](../2007/91-property-law-act-2007.md#DLM969451) of the Property Law Act 2007 is not available in respect of a forfeiture under subsection (2)(c) of this section.
 
 (5) Section [105](../1948/64-land-act-1948.md#DLM252176) of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) does not apply to a breach of a reviewable instrument committed after the commencement of this Act.
 
@@ -484,6 +490,12 @@ An occupation licence gives the holder the exclusive right of pasturage over the
 
 - (a) In contravention of section [100](../1948/64-land-act-1948.md#DLM252167) of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) or section [15(1)](#DLM427002) or section [16(1)](#DLM427004) of this Act, in its application to the land; or
 - (b) In contravention of any provision of or covenant contained in the instrument.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(4): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM427010"></a>
 
@@ -1684,3 +1696,17 @@ Section [104](../1948/64-land-act-1948.md#DLM252173)
 - 1972, No 73—The Land Amendment Act 1972. (RS Vol 23, p 731.)
 - 1977, No 51—The [Land Amendment Act 1977](../1977/51-land-amendment-act-1977.md#DLM442927): Section [5](../1977/51-land-amendment-act-1977.md#DLM442941) (RS Vol 23, p 733)
 - 1979, No 57—The [Land Amendment Act 1979](../1979/57-land-amendment-act-1979.md#DLM34640): Sections [3](../1979/57-land-amendment-act-1979.md#DLM34647) and [4](../1979/57-land-amendment-act-1979.md#DLM34649) (RS Vol 23, p 734.)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Crown Pastoral Land Act 1998. It incorporates all the amendments to the Crown Pastoral Land Act 1998 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
