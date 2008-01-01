@@ -9,9 +9,9 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 1 April 1990
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Ministry of Defence
+This Act is administered by the Ministry of Defence
 
 An Act—
 
@@ -2230,9 +2230,15 @@ As soon as practicable after the end of each financial year, the Chief of Defenc
 
 (2) All arms, equipment, uniforms, and other public property of any kind supplied by the Crown to any member of the Armed Forces shall, unless issued to that member for retention by that member permanently, be presumed to remain the property of the Crown in the absence of proof to the contrary.
 
-(3) All property of the Crown of any kind for the time being in the possession of a member of the Armed Forces shall be exempt from distress and from seizure in execution.
+(3) All property of the Crown of any kind for the time being in the possession of a member of the Armed Forces shall be exempt from seizure in execution.
 
 1971 No 52 s 80
+
+<details><summary>Amendment history</summary>
+
+- Section 92(3): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM206915"></a>
 
@@ -2507,12 +2513,14 @@ Section [105(2)](#DLM206946)
 
 ### 1 General
 
-This is an eprint of the Defence Act 1990. It incorporates all the amendments to the Defence Act 1990 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Defence Act 1990. It incorporates all the amendments to the Defence Act 1990 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 [Defence Amendment Act 2007](../2007/51-defence-amendment-act-2007.md#DLM968182) (2007 No 51)
