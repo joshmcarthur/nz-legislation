@@ -9,9 +9,15 @@ assent: "1919-10-29"
 
 # Official Appointments and Documents Act 1919
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1919/18-official-appointments-and-documents-act-1919.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1919/18-official-appointments-and-documents-act-1919.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1919/18-official-appointments-and-documents-act-1919.md) · [Official version](https://www.legislation.govt.nz/act/public/1919/18/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1919/18-official-appointments-and-documents-act-1919.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1919/18-official-appointments-and-documents-act-1919.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1919/18-official-appointments-and-documents-act-1919.md) · [Official version](https://www.legislation.govt.nz/act/public/1919/18/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 29 October 1919
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Internal Affairs
 
@@ -41,10 +47,25 @@ This Act may be cited as the Official Appointments and Documents Act 1919.
 
 (3) No proof shall be required of the handwriting or official status of the Clerk or Acting Clerk of the Executive Council certifying in pursuance of this section.
 
-(4) Notwithstanding anything to the contrary in the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) or the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other Act, it shall not be necessary that the signature of the Minister of the Crown executing any deed or other instrument or approving or consenting to the same in pursuance of this section, or of the Clerk or Acting Clerk of the Executive Council certifying as provided by this section, be attested by a witness.
+(4) Notwithstanding anything to the contrary in the Property Law Act 2007 or the Land Transfer Act 1952 or any other Act, it shall not be necessary that the signature of the Minister of the Crown executing any deed or other instrument or approving or consenting to the same in pursuance of this section, or of the Clerk or Acting Clerk of the Executive Council certifying as provided by this section, be attested by a witness.
 
 <details><summary>Amendment history</summary>
 
+- Section 3(4): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - In subsection (4) the Property Law Act 1952 and the Land Transfer Act 1952, being the corresponding enactments in force, have been substituted for the repealed Property Law Act 1908 and the repealed Land Transfer Act 1915.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Official Appointments and Documents Act 1919. It incorporates all the amendments to the Official Appointments and Documents Act 1919 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
