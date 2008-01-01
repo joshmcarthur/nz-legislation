@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 4 June 1996
 
@@ -8598,6 +8598,10 @@ at which the greatest number of units of the goods is sold where, in the opinion
 
 Sections [68](#DLM378608), [70](#DLM378610), [73](#DLM378618), [75](#DLM378623)
 
+|  |
+| --- |
+| *The complete“Schedule 3” is not available on this website. For the latest version of “Schedule 3” see www.customs.govt.nz.* |
+
 |  |  |
 | --- | --- |
 | Notes— |  |
@@ -8617,6 +8621,7 @@ Sections [68](#DLM378608), [70](#DLM378610), [73](#DLM378618), [75](#DLM378623)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 1 January 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/345-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345).
 - Schedule 3 was amended, as from 15 May 1998, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/18-customs-and-excise-amendment-act-1998.md) Customs and Excise Amendment Act 1998 (1998 No 18).
 - Schedule 3 was amended, as from 1 June 1998, by clause 2 Excise and Excise-Equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 1997, by revoking so much of the schedule that relates to Excise item numbers 99.10.25F, 99.10.50G, 99.20.10C, 99.20.20L, 99.25.10E, 99.25.20B, 99.30.21D, 99.30.26E, 99.30.32K, 99.30.47H, 99.30.58C, 99.30.62A, 99.35.20H, 99.35.40B, 99.35.50K, 99.42.02F, 99.42.03D, 99.42.05L, 99.42.06J, 99.42.08E, 99.42.09C, 99.43.02B, 99.43.03L, 99.43.05G, 99.43.06E, 99.43.08A, 99.43.09K, 99.45.10F, 99.45.15G, 99.45.20C, 99.45.25D, 99.45.30L, 99.45.35A, 99.45.40H, 99.45.45J, 99.45.72F, 99.45.76J, 99.45.78E, 99.45.80G, 99.45.85H, 99.45.90D, 99.50.11H 99.50.14B, 99.50.40A, 99.50.50J, 99.50.60F, 99.50.65G, 99.50.75D, and 99.50.85A, and Tariff items 2106.90.39, 2106.90.49, 2106.90.59, 2106.90.69, 2106.90.79, 2106.90.89, 2203.00.12, 2203.00.22, 2203.00.31, 2203.00.39, 2204.21.12, 2204.29.12, 2204.10.01, 2204.10.18, 2204.21.18, 2204.29.18, 2205.10.11, 2205.10.32, 2205.90.11, 2205.90.32, 2205.10.19, 2205.10.38, 2205.90 19, 2205.90.38, 2206.00.08, 2206.00.18, 2206.00.28, 2206.00.37, 2206.00.47, 2206.00.57, 2206.00.68, 2206.00.79, 2206.00.89, 2207.10.19, 2207.10.29, 2207.20.39, 2208.20.04, 2208.20.08, 2208.30.04, 2208.30.08, 2208.40.04, 2208.40.08, 2208.50.04, 2208.50.08, 2208.60.19, 2208.60.29, 2208.20.19, 2208.90.48, 2208.90.56, 2208.90.60, 2208.90.67, 2208.90.79, 2208.90.89, 2208.20.29, 2208.30.19, 2208.40.19, 2208.50.19, 2208.60.99, 2208.90.99, 2208.70.30, 2208.70.40, 2208.70.50, 2208.70.60, 2208.70.70, 2208.70.80, 2208.90.05, 2208.90.08, 3302.10.39, 3302.10.49, 3302.10.59, 3302.10.69, 3302.10.79, and 3302.10.89, and inserted the Excise item numbers and Tariff items and rates of duty specified in the Schedule of that order.
 - Schedule 3 was amended, as from 1 December 1998, by clause 2 Excise and Excise-Equivalent Duties (Tobacco Products Indexation) Amendment Order 1998 (SR 1998/337).
@@ -9060,12 +9065,14 @@ Section [308](#DLM380210)
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/345-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
