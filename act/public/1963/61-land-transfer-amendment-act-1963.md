@@ -9,7 +9,9 @@ assent: "1963-10-23"
 
 # Land Transfer Amendment Act 1963
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/61-land-transfer-amendment-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/61-land-transfer-amendment-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/61/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/61-land-transfer-amendment-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/61-land-transfer-amendment-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/61/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 23 October 1963
 
@@ -215,9 +217,16 @@ the Registrar shall refuse the application in respect of the land or of that par
 - (b) The Registrar shall take no further action in respect of the application until the applicant so agrees or until the estate or interest of the caveator is discharged, surrendered, or otherwise extinguished; and
 - (c) If the applicant so agrees, the caveat shall be deemed to have lapsed and the Registrar shall mark it as having lapsed under this subsection; and any certificate of title issued to the applicant shall be made subject to every such estate or interest as aforesaid.
 
-(2) Where any land in respect of which an application has been lodged is subject to a registered mortgage, the applicant shall be deemed to be the registered proprietor of the land for the purposes of section [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act and to be the owner of the land and the mortgagor for the purposes of section [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md).
+(2) Where any land in respect of which an application has been lodged is subject to a registered mortgage, the applicant shall be deemed to be the registered proprietor of the land for the purposes of [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act and to be the owner of the land and the mortgagor for the purposes of [subpart 5](../2007/91-property-law-act-2007.md#DLM969287) of [Part 3](../2007/91-property-law-act-2007.md#DLM969231) of the Property Law Act 2007.
 
-(3) Where under this section the applicant agrees to take title subject to any mortgage and a certificate of title is issued to him under section [15](#DLM349496) of this Act subject to that mortgage, the provisions of section [96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act and of section [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) shall not, in relation to that mortgage, apply with respect to any transfer of the land, whether by the applicant or by any person deriving title through or under him.
+(3) Where under this section the applicant agrees to take title subject to any mortgage and a certificate of title is issued to him under [section 15](#DLM349496) of this Act subject to that mortgage, the provisions of [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act and of [subpart 8](../2007/91-property-law-act-2007.md#DLM969389) of [Part 3](../2007/91-property-law-act-2007.md#DLM969231) of the Property Law Act 2007 shall not, in relation to that mortgage, apply with respect to any transfer of the land, whether by the applicant or by any person deriving title through or under him.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 11(3): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM349487"></a>
 
@@ -436,3 +445,17 @@ No application shall be made under section [3](#DLM349467) of this Act—
 <a id="DLM349917"></a>
 
 ## Schedule
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transfer Amendment Act 1963. It incorporates all the amendments to the Land Transfer Amendment Act 1963 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
