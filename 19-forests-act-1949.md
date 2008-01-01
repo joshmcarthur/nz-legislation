@@ -9,9 +9,15 @@ assent: "1949-10-11"
 
 # Forests Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 11 October 1949
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Forestry
 
@@ -2327,13 +2333,15 @@ A landowner intending to enter into, vary, or cancel a forest sink covenant must
 
 <a id="DLM257124"></a>
 
-#### 67ZC Section [126G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) does not apply to forest sink covenants
+#### 67ZC Sections 316 to 318 of Property Law Act 2007 do not apply to forest sink covenants
 
-Nothing in section [126G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) applies to any forest sink covenant entered into in accordance with this Act.
+Nothing in [sections 316 to 318](../2007/91-property-law-act-2007.md#DLM969553) of the Property Law Act 2007 applies to any forest sink covenant entered into in accordance with this Act.
 
 <details><summary>Amendment history</summary>
 
 - Part 3B (comprising sections 67W to 67ZU) was inserted, as from 14 November 2006, by section [31(4)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390495) Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67ZC heading: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 67ZC: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -3145,3 +3153,17 @@ The plan shall specify—
 - Clause 10(2)(e) was amended, as from 2 September 1996, by section 3 Forests Amendment Act (No 2) 1996 (1996 No 124) by substituting the words “5 nursery-raised seedlings” for the words “5 seedlings”.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Forests Act 1949. It incorporates all the amendments to the Forests Act 1949 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
