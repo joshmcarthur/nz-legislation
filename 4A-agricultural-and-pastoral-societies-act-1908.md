@@ -9,9 +9,15 @@ assent: "1908-08-04"
 
 # Agricultural and Pastoral Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/4A-agricultural-and-pastoral-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/4A-agricultural-and-pastoral-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/4A-agricultural-and-pastoral-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/4A/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/4A-agricultural-and-pastoral-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/4A-agricultural-and-pastoral-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/4A-agricultural-and-pastoral-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/4A/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 4 August 1908
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Agriculture.
 
@@ -103,7 +109,7 @@ If such lands are not suitable for the purposes herein mentioned, the society ma
 
 (2) The 2 last preceding sections apply to all lands acquired by any society under the provisions of this section.
 
-(3) The committee of management of the society shall have full power, if it thinks fit, to appoint a subcommittee, to consist of not fewer than 3 persons, who may be entrusted with the management of any lands and buildings heretofore or hereafter purchased or otherwise acquired under this Act, with full power to enter into and execute contracts in the name and on behalf of the society for letting the whole or any part thereof, to sue and distrain for rents, and do all things necessary in or about such management.
+(3) The committee of management of the society shall have full power, if it thinks fit, to appoint a subcommittee, to consist of not fewer than 3 persons, who may be entrusted with the management of any lands and buildings heretofore or hereafter purchased or otherwise acquired under this Act, with full power to enter into and execute contracts in the name and on behalf of the society for letting the whole or any part thereof, to sue for rents, and do all things necessary in or about such management.
 
 (4) All money arising from the letting of any such lands or buildings shall be applied, first, in the payment of all necessary outgoings in connection with the land or buildings and, secondly, in payment of any interest, principal, or other money payable in accordance with the terms of any mortgage or other loan raised under this Act; and, after payment of such interest, principal, or other money, shall be applied to the general purposes of the society.
 
@@ -111,6 +117,7 @@ If such lands are not suitable for the purposes herein mentioned, the society ma
 
 <details><summary>Amendment history</summary>
 
+- Section 8(3): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Subsection (4) was substituted, as from 21 November 1973, by section 2 Agricultural and Pastoral Societies Amendment Act 1973 (1973 No 48).
 
 </details>
@@ -315,3 +322,17 @@ The Governor-General may from time to time, by Order in Council, make regulation
 | 1893, No 8— | The Agricultural and Pastoral Societies Act 1877 Amendment Act 1893 |
 | 1900, No 13— | The Agricultural and Pastoral Societies Act Amendment Act 1900 |
 | 1903, No 70— | The Agricultural and Pastoral Societies Amendment Act 1903 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Agricultural and Pastoral Societies Act 1908. It incorporates all the amendments to the Agricultural and Pastoral Societies Act 1908 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
