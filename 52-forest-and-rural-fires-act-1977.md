@@ -9,9 +9,9 @@ assent: "1977-11-21"
 
 # Forest and Rural Fires Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/52/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/52-forest-and-rural-fires-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/52/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 21 November 1977
 
@@ -1540,19 +1540,17 @@ for the time they are required for or engaged on the work.
 - (a) The costs of control, restriction, suppression or extinction of the fire may be recovered from that person by the Fire Authority or the New Zealand Fire Service Commission or the eligible landholder or eligible landholders of the forest area affected, as the case may be, incurring those costs pursuant to fire control measures under this Act; and
 - (b) Any loss in, or diminution of, value of that property, and any consequential loss or damage not too remote in law, may be recovered from that person by the owner of the property.
 
-(1A) To avoid doubt, section [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1774/78-fires-prevention-metropolis-act-1774.md) of the [Fires Prevention (Metropolis) Act 1774](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1774/78-fires-prevention-metropolis-act-1774.md) (Imp) does not apply—
-
-- (a) in determining, for the purposes of this section, responsibility for the outbreak or threat of outbreak of fire; or
-- (b) to a recovery made under this section.
+(1A) *\[Repealed\]*
 
 (2) The amount of the costs so recoverable may be wholly or partially established by agreement, or by a Rural Fire Mediator, or by proceedings under section [48(4)](#DLM443534) of this Act.
 
 (3) This section shall be deemed to be supplementary to and not in substitution for any other rights of recovery that may exist in law or by enactment or otherwise howsoever.
 
-(4) Before imposing any levy under section [46](#DLM443524) or section [46A](#DLM443528) of this Act, a Fire Authority shall reasonably endeavour to recovery its costs pursuant to this section.
+(4) Before imposing any levy under section [46](#DLM443524) or section [46A](#DLM443528) of this Act, a Fire Authority shall reasonably endeavour to recover its costs pursuant to this section.
 
 <details><summary>Amendment history</summary>
 
+- Section 43(1A): repealed, on 1 January 2008, by [section 365(4)(b)](#DLM969645) of the Property Law Act 2007 (2007 No 91).
 - Subsection (1A) was inserted, as from 17 May 2005, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/53-forest-and-rural-fires-amendment-act-2005.md) Forest and Rural Fires Amendment Act 2005 (2005 No 53).
 - Subsection (4) was amended, as from 1 July 1986, by section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/18-fire-service-amendment-act-1986.md) Fire Service Amendment Act 1986 (1986 No 18) by omitting the words “or section 47”.
 - Subsection (4) was amended, as from 2 September 1996, by section 11 Forest and Rural Fires Amendment Act 1996 (1996 No 123) by inserting the words “or section 46A”.
@@ -2265,16 +2263,81 @@ The following enactments are hereby repealed:
 - (d) The Forest and Rural Fires Amendment Act 1963:
 - (e) So much of Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) to the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) as relates to the Forest and Rural Fires Act 1955.
 
+**Property Law Act 2007**
+
+2007-10-04
+
+see section 2
+
+<a id="DLM968965"></a>
+
+#### 1 Title
+
+This Act is the Property Law Act 2007.
+
+<a id="DLM968966"></a>
+
+#### 2 Commencement
+
+This Act comes into force on 1 January 2008.
+
+<a id="DLM968968"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is to restate, reform, and codify (in part) certain aspects of the law relating to real and personal property.
+
+## Part 7 Miscellaneous provisions
+
+### District Courts' jurisdiction, regulations, consequential amendments, repeals, etc, and savings and transitional provisions
+
+<a id="DLM969645"></a>
+
+#### 365 Imperial enactments relating to property no longer part of law of New Zealand
+
+(1) The enactments to which this section applies cease to have effect as part of the law of New Zealand.
+
+(2) This section applies to the enactments specified under the heading “Enactments Relating to Property” in [Schedule 1](../1988/112-imperial-laws-application-act-1988.md#DLM135091) of the Imperial Laws Application Act 1988, namely—
+
+- (a) (1267) 52 Hen 3 (The Statute of Marlborough), c 23:
+- (b) (1289-90) 18 Edw 1, St 1—(Quia Emptores), c 1, c 3:
+- (c) (1539) 31 Hen 8, c 1—The Partition Act 1539:
+- (d) (1540) 32 Hen 8, c 32—The Partition Act 1540:
+- (e) (1540) 32 Hen 8, c 34—The Grantees of Reversions Act 1540, except section 3:
+- (f) (1689) 2 Will and Mar, Sess 1, c 5—The Distress Act 1689, except sections 3 and 4:
+- (g) (1705) 4 and 5 Anne, c 3—The Administration of Justice Act 1705: sections 9 and 10:
+- (h) (1709) 8 Anne, c 18—The Landlord and Tenant Act 1709: sections 1, 4, 6, and 7:
+- (i) (1730) 4 Geo 2, c 28—The Landlord and Tenant Act 1730: sections 2, 4, 5, and 6:
+- (j) (1737) 11 Geo 2, c 19—The Distress for Rent Act 1737: sections 1, 2, 7, 8, 11, 14, 16, and 17:
+- (k) (1832) 2 and 3 Will 4, c 71—The Prescription Act 1832: sections 1, 2, and 4 to 8:
+- (l) (1851) 14 and 15 Vict, c 25—The Landlord and Tenant Act 1851: sections 1 to 4.
+
+(3) This section also applies to the following enactments specified under the heading “Other Enactments” in [Schedule 1](../1988/112-imperial-laws-application-act-1988.md#DLM135091) of the Imperial Laws Application Act 1988:
+
+- (a) (1774) 14 Geo 3, c 78—The Fires Prevention (Metropolis) Act 1774: section 83, and section 86 \[as amended by the Statute Law Revision Act 1861 (24 and 25 Vict c 101)\]:
+- (b) (1828) 9 Geo 4, c 14—The Statute of Frauds Amendment Act 1828: section 6.
+
+(4) [Schedule 1](../1988/112-imperial-laws-application-act-1988.md#DLM135091) of the Imperial Laws Application Act 1988 is consequentially amended by repealing the heading referred to in subsection [(2)](#DLM969645) and so much of that schedule as relates to the enactments to which this section applies, and the following are consequentially repealed:
+
+- (a) [section 3(2)](../1962/140-innkeepers-act-1962.md#DLM345327) of the Innkeepers Act 1962; and
+- (b) *Amendment incorporated in the principal Act*
+
+(5) [Sections 17 to 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) and [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 apply to the enactments to which this section applies as if those enactments were Acts of the Parliament of New Zealand.
+
+1952 No 51 [s 155(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1999 No 55 [s 112(2), (3)](../1999/55-extradition-act-1999.md#DLM27331); 2001 No 31 [s 22(2)](../2001/31-habeas-corpus-act-2001.md#DLM92209), (3)
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Forest and Rural Fires Act 1977. It incorporates all the amendments to the Forest and Rural Fires Act 1977 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Forest and Rural Fires Act 1977. It incorporates all the amendments to the Forest and Rural Fires Act 1977 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 365(4)(b)](#DLM969645)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
