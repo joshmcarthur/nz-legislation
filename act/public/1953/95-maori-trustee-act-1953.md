@@ -9,9 +9,9 @@ assent: "1953-11-26"
 
 # Maori Trustee Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/95-maori-trustee-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/95-maori-trustee-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/95-maori-trustee-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/95/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/95-maori-trustee-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/95-maori-trustee-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/95-maori-trustee-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/95/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 26 November 1953
 
@@ -1390,7 +1390,7 @@ Notwithstanding any enactment or rule of law to the contrary, the Maori Trustee 
 
 (1) Where by this or any other Act any money advanced by the Maori Trustee out of the General Purposes Fund or any other money is created a charge in favour of the Maori Trustee on any land, the Maori Trustee may sign and seal a memorial of charge against the land affected.
 
-(2) Any such memorial of charge may be registered against the title to that land by the District Land Registrar or Registrar of Deeds, as the case may be, of the Land Registration District in which the land is situated; and when so registered the memorial of charge shall have the same force and effect as if it were a valid mortgage to the Maori Trustee of all the land therein described to secure the repayment of the principal money and the payment of interest thereon; and the power of sale and all other powers expressed by the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), as the case may be, in respect of mortgages, shall be implied in the memorial.
+(2) Any such memorial of charge may be registered against the title to that land by the District Land Registrar or Registrar of Deeds, as the case may be, of the Land Registration District in which the land is situated; and when so registered the memorial of charge shall have the same force and effect as if it were a valid mortgage to the Maori Trustee of all the land therein described to secure the repayment of the principal money and the payment of interest thereon; and the power of sale and all other powers implied in mortgages over land by the Property Law Act 2007 shall be implied in the memorial.
 
 (2A) The principal money secured under any such memorial of charge shall be due upon a date to be named therein in that behalf, and interest shall be payable thereon at a rate to be specified therein, being not more than the rate chargeable under this Act in respect of money advanced from the Common Fund of the Maori Trustee's Account on the security of freehold lands.
 
@@ -1400,6 +1400,7 @@ Notwithstanding any enactment or rule of law to the contrary, the Maori Trustee 
 
 <details><summary>Amendment history</summary>
 
+- Section 49(2): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Subsection (2) was substituted by section [12](../1969/127-maori-purposes-act-1969.md#DLM394016) Maori Purposes Act 1969 (1969 No 127).
 - Subsections (2A), and (2B) were inserted by section [12](../1969/127-maori-purposes-act-1969.md#DLM394016) Maori Purposes Act 1969 (1969 No 127).
 
@@ -1473,12 +1474,14 @@ Section [53(1)](#DLM282964)
 
 ### 1 General
 
-This is an eprint of the Maori Trustee Act 1953. It incorporates all the amendments to the Maori Trustee Act 1953 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Maori Trustee Act 1953. It incorporates all the amendments to the Maori Trustee Act 1953 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
