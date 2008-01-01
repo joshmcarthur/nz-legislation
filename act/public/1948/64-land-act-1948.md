@@ -9,9 +9,15 @@ assent: "1948-12-02"
 
 # Land Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 2 December 1948
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to consolidate and amend certain enactments of the Parliament of New Zealand relating to the lands of the Crown in New Zealand
 
@@ -654,7 +660,7 @@ The Commissioner may, under section [41](https://github.com/joshmcarthur/nz-legi
 - (b) To remove or expel, or cause to be removed or expelled, all trespassers and intruders on and persons unlawfully occupying Crown land, and to remove or cause to be removed therefrom all livestock, goods, chattels, and effects whatsoever of such persons, and such livestock, goods, chattels, and effects to impound in some public pound, and sell by public auction, if the same are not replevied or redeemed within 21 days after being so impounded by payment of all expenses incurred by the removal and impounding thereof and incidental thereto, and also of all penalties which may have been incurred in consequence of the trespass or intrusion by such livestock, goods, chattels, and effects; and the proceeds of any sale (after payment of the costs thereof, of the removal and impounding of such livestock, goods, chattels, and effects and incidental thereto, and of all penalties aforesaid) shall be paid to the person entitled thereto on application to the Commissioner:
 - (c) To ascertain the limits of and to define, according to the laws in force relating thereto, the boundaries of all Crown land held under or affected by any lease or licence:
 - (d) To enter on any Crown land in order to take possession thereof in the name of Her Majesty:
-- (e) To distrain, sue for, and recover money due to the Crown for rent, or for use and occupation in respect of any Crown land, or for injury or damage done to any Crown land by wrongful entry or occupation, or by wrongful removal therefrom of anything the property of Her Majesty:
+- (e) To sue for and recover money due to the Crown for rent, or for use and occupation in respect of any Crown land, or for injury or damage done to any Crown land by wrongful entry or occupation, or by wrongful removal therefrom of anything the property of Her Majesty:
 - (f) To enforce contracts respecting sales, leases, licences, or other disposition of Crown land, and to compel payment of money due to the Crown in respect thereof:
 - (g) To determine any determinable contracts respecting Crown land:
 - (h) To resume possession of Crown land on non-performance of contracts:
@@ -668,6 +674,12 @@ The Commissioner may, under section [41](https://github.com/joshmcarthur/nz-legi
 (4) All documents which require to be executed for the purposes of this Act by or on behalf of Her Majesty, or by or on behalf of the Board, may, unless otherwise provided by this Act, be executed by the Commissioner and, if so executed, shall be as valid and effectual as if executed by or on behalf of Her Majesty, or by or on behalf of the Board, as the case may be.
 
 1924 No 31 ss 34, 35
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1)(e): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM251186"></a>
 
@@ -2110,9 +2122,15 @@ Provided that the Commissioner may in his discretion allow such further time for
 
 (3) The rent for the period elapsing between the date of the lease or licence (or other date on which the rent begins to accrue) and the due date of the first half-yearly payment shall be payable, at the option of the Board, either with the first half-yearly payment or at the due date of the next succeeding half-yearly payment, or on such other date as the Board determines.
 
-(4) The rent may be recovered in like manner as any rent is recoverable by law, and, in case the same is levied by distress, an order by the Commissioner shall be a sufficient warrant and authority to distrain, any law or enactment to the contrary notwithstanding.
+(4) The rent may be recovered in like manner as any rent is recoverable by law.
 
 1924 No 31 ss 88(b), 196(4), 263, 264
+
+<details><summary>Amendment history</summary>
+
+- Section 84(4): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM252117"></a>
 
@@ -4386,3 +4404,17 @@ Section [116(3)](#DLM252417)
 - This Schedule was amended, as from 1 July 1996, by section 5 Survey Amendment Act 1996 (1996 No 5) by substituting the words “Director-General within the meaning of section 2 of the Survey Act 1986” for the words “Director-General of Survey and Land Information”.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Act 1948. It incorporates all the amendments to the Land Act 1948 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
