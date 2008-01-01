@@ -2,6 +2,7 @@
 title: "Property Law (Mortgagees' Sales) Regulations 1983"
 work: "secondary-legislation/pco-drafted/1983/44"
 number: "SR 1983/44"
+made: "1983-03-21"
 gazetted: "1983-03-24"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1983-03-24"
 
 # Property Law (Mortgagees' Sales) Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/44-property-law-mortgagees-sales-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/44-property-law-mortgagees-sales-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/44-property-law-mortgagees-sales-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/44/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/44-property-law-mortgagees-sales-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/44-property-law-mortgagees-sales-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/44-property-law-mortgagees-sales-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/44/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Property Law (Mortgagees' Sales) Regulations 1983: revoked, on 1 January 2008, by [regulation 10](../2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md#DLM1061048) of the Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007 (SR 2007/380).
+
+</details>
 
 PURSUANT to section [104AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) (as inserted by section 7 of the Property Law Amendment Act 1982 and renumbered by section 2(2) of the Property Law Amendment Act (No 2) 1982), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -74,3 +87,17 @@ The changes do not affect the right of the mortgagee under section [92(3)](https
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 24 March 1983.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Property Law (Mortgagees' Sales) Regulations 1983. It incorporates all the amendments to the Property Law (Mortgagees' Sales) Regulations 1983 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007 (SR 2007/363): [regulation 10](../2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md#DLM1061048)
