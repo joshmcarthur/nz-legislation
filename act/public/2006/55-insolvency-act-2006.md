@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 7 November 2006
 
@@ -2633,11 +2633,17 @@ The Assignee may recover money paid by a bankrupt, whether before or after adjud
 - (a) an insolvent transaction:
 - (b) an insolvent charge:
 - (c) an insolvent gift:
-- (d) an alienation of property with intent to defraud creditors to which section [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) applies:
+- (d) a disposition of property to which [subpart 6](../2007/91-property-law-act-2007.md#DLM969604) of [Part 6](../2007/91-property-law-act-2007.md#DLM969557) (setting aside of dispositions that prejudice creditors) of the Property Law Act 2007 applies:
 - (e) a transaction at undervalue:
 - (f) a contribution by the bankrupt to the property of another person.
 
 (2) Broadly, the effect of this subpart is that the irregular transactions listed in subsection [(1)(a) to (d)](#DLM386947) may be cancelled on the Assignee's initiative, and that, in appropriate cases, the Assignee may recover property or money from a party to an irregular transaction with the bankrupt.
+
+<details><summary>Amendment history</summary>
+
+- Section 192(1)(d): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM386948"></a>
 
@@ -2793,7 +2799,7 @@ A gift that is made within 2 years immediately before the bankrupt's adjudicatio
 - (a) an insolvent transaction:
 - (b) an insolvent charge:
 - (c) an insolvent gift:
-- (d) an alienation of property with intent to defraud a creditor to which section [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) applies.
+- (d) a disposition of property to which [subpart 6](../2007/91-property-law-act-2007.md#DLM969604) of [Part 6](../2007/91-property-law-act-2007.md#DLM969557) (setting aside of dispositions that prejudice creditors) of the Property Law Act 2007 applies.
 
 (2) The Assignee who wishes to cancel an irregular transaction to which this section applies must—
 
@@ -2820,6 +2826,12 @@ A gift that is made within 2 years immediately before the bankrupt's adjudicatio
 (6) An irregular transaction that is not automatically cancelled may still be cancelled by the Court on the Assignee's application.
 
 1967 No 54 s [58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 206(1)(d): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM386968"></a>
 
@@ -6487,7 +6499,7 @@ s [445](#DLM387857)
 
 <a id="DLM387878"></a>
 
-### 1 Amendments to Acts
+### Part 1 Amendments to Acts
 
 <a id="DLM387879"></a>
 
@@ -6815,11 +6827,7 @@ Section [60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 ###### [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) (1952 No 51)
 
-Definition of **bankruptcy** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md): omit “Part 17 of the Insolvency Act 1967” and substitute “Part 6 of the Insolvency Act 2006”.
-
-Section [104PPA(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md): insert “that has been perfected at the time specified in section 74 of the Personal Property Securities Act 1999” after “interest”.
-
-Section [104PPA(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md): omit “does not arise” and substitute “is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the mortgagee became such a mortgagee and that arises”.
+*\[Repealed\]*
 
 <a id="DLM387915"></a>
 
@@ -6969,6 +6977,7 @@ Clause [5(2)](84-weathertight-homes-resolution-services-act-2006.md#DLM404437) o
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 **Property Law Act 1952**: item repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - “Weathertight Homes Resolution Services Act 2002”: this item was amended, as from 1 April 2007, by section [127(3)(a)](84-weathertight-homes-resolution-services-act-2006.md#DLM404184) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting “2006 (2006 No 84)” for “2002 (2002 No 47)”. *See* sections [128 to 160](84-weathertight-homes-resolution-services-act-2006.md#DLM404186) of that Act for the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426343) [Weathertight Homes Resolution Services Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426338) (SR 2007/21).
 - “Weathertight Homes Resolution Services Act 2002”: this item was amended, as from 1 April 2007, by section [127(3)(b)](84-weathertight-homes-resolution-services-act-2006.md#DLM404184) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting “63(a)” for “55(2)(a)”. *See* sections [128 to 160](84-weathertight-homes-resolution-services-act-2006.md#DLM404186) of that Act for the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426343) [Weathertight Homes Resolution Services Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426338) (SR 2007/21).
 - “Weathertight Homes Resolution Services Act 2002”: this item was amended, as from 1 April 2007, by section [127(3)(c)](84-weathertight-homes-resolution-services-act-2006.md#DLM404184) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting “32” for “24”. *See* sections [128 to 160](84-weathertight-homes-resolution-services-act-2006.md#DLM404186) of that Act for the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426343) [Weathertight Homes Resolution Services Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426338) (SR 2007/21).
@@ -6979,7 +6988,7 @@ Clause [5(2)](84-weathertight-homes-resolution-services-act-2006.md#DLM404437) o
 
 <a id="DLM387937"></a>
 
-### 2 Amendments to Regulations
+### Part 2 Amendments to Regulations
 
 <a id="DLM387938"></a>
 
@@ -7021,7 +7030,7 @@ Regulation [17(1)(b)(ii)](../../../secondary-legislation/pco-drafted/1999/373-we
 
 ### 1 General
 
-This is an eprint of the Insolvency Act 2006. It incorporates all the amendments to the Insolvency Act 2006 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Insolvency Act 2006. It incorporates all the amendments to the Insolvency Act 2006 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -7029,4 +7038,6 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-[Insolvency Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/332-insolvency-act-2006-commencement-order-2007.md#DLM981315): (SR 2007/332)
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
+
+[Insolvency Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/332-insolvency-act-2006-commencement-order-2007.md#DLM981315) (SR 2007/332)
