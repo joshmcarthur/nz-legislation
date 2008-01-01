@@ -9,9 +9,9 @@ assent: "1969-10-02"
 
 # Administration Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 2 October 1969
 
@@ -742,7 +742,13 @@ unless that intention is further signified by words expressly or by necessary im
 
 (2) For the purposes of this section every will which is re-executed or confirmed or revived by any codicil shall be deemed to have been made at the time when it was first made, and not at the time when it was re-executed or confirmed or revived.
 
-(3) This subsection inserted section [149(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md).
+(3) [Section 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the Property Law Act 1952 continues to apply to a will made before 1 January 1971 as if that section had not been repealed by the Property Law Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(3): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM392853"></a>
 
@@ -829,16 +835,13 @@ No person appointed an administrator upon an application made by him as the atto
 
 #### 43 Administrator's right to distrain
 
-(1) An administrator may distrain for arrears of a rentcharge due or accruing to the deceased in his lifetime on the land affected or charged therewith, so long as the land remains in the possession of the person liable to pay the rentcharge or of the persons deriving title under him, and in like manner as the deceased might have done had he been living.
+<details><summary>Amendment history</summary>
 
-(2) An administrator may distrain upon land for arrears of rent due or accruing to the deceased in like manner as the deceased might have done had he been living. Any such arrears may be distrained for after the termination of the lease or tenancy as if the term or interest had not determined, if the distress is made—
+- Section 43: repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
-- (a) Within 6 months after the termination of the lease or tenancy; and
-- (b) During the continuance of the possession of the lessee or tenant from whom the arrears were due.
+</details>
 
-(3) The enactments relating to distress for rent shall apply to any distress made pursuant to subsection [(2)](#DLM392865) of this section.
-
-Administration of Estates Act 1925, s 26(3), (4) (UK)
+*\[Repealed\]*
 
 <a id="DLM392866"></a>
 
@@ -1969,7 +1972,7 @@ Section [84(2)](#DLM393346), [(3)](#DLM393346)
 
 ### 1 General
 
-This is an eprint of the Administration Act 1969. It incorporates all the amendments to the Administration Act 1969 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Administration Act 1969. It incorporates all the amendments to the Administration Act 1969 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1978,5 +1981,7 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
