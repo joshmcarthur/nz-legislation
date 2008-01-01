@@ -9,9 +9,15 @@ assent: "1955-10-20"
 
 # Maori Reserved Land Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/38-maori-reserved-land-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/38-maori-reserved-land-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/38-maori-reserved-land-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/38/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/38-maori-reserved-land-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/38-maori-reserved-land-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/38-maori-reserved-land-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/38/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 20 October 1955
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Maori Development
 
@@ -1505,14 +1511,6 @@ And the lessee doth hereby covenant with the lessor as follows:
   Provided that any such consent shall not be unreasonably or arbitrarily withheld in the case of a reputable assignee subtenant or underlessee.
 
 - (5.) That the lessee will forthwith erect and put upon the boundaries of the land herein demised or upon such boundaries upon which no substantial fence exists a sufficient fence within the meaning of the [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806).
-
-<details><summary>Amendment history</summary>
-
-- In clause 5 the Fencing Act 1978 has been substituted for the repealed Fencing Act 1908.
-- In clause 8, the Noxious Weeds Act 1950 was repealed and replaced by the Noxious Plants Act 1978.
-
-</details>
-
 - (6.) That the lessee will at all times during the continuance of the said term repair and keep and maintain in good and substantial repair all buildings and other erections and every description of improvement now or hereafter standing or being upon the hereby demised land and will renew all such parts thereof as shall become decayed or unserviceable and the lessee will during the term and at intervals of not more than 5 years paint in a workmanlike manner all the outside woodwork and ironwork of all buildings (including the roof) now or hereafter to be erected upon the land hereby demised with two coats of proper oil colour in other than thermal regions and of proper thermal paint in thermal regions.
 - (7.) That the lessee will insure and keep insured to the full insurable value thereof all buildings of an insurable nature for the time being erected upon the demised land in the names of the lessor and the lessee for their respective rights and interests in some responsible insurance office in New Zealand to be approved by the lessor and in the event of the said buildings or any of them being destroyed or damaged by fire all money received under and by virtue of any such insurances shall forthwith be expended in reinstating or repairing the building or buildings so destroyed or damaged.
 - (8.) That the lessee will use the most approved modern methods to suppress and eradicate all noxious weeds and plants that are such by law from time to time in the district in which the said land is situate growing on the said land or upon the near half of any adjoining road and will grub up and destroy all gorse growing as aforesaid otherwise than in or upon the true line of fence without contribution from the lessor and will duly and punctually comply with all directions of the lessor or his agent as to the methods to be used or otherwise and also with all the provisions of the Noxious Weeds Act 1950:
@@ -1521,7 +1519,7 @@ And the lessee doth hereby covenant with the lessor as follows:
 
 - (9.) That the lessee will at all times during the continuance of the said term keep clean and open all ditches drains and water courses on the said land.
 - (10.) That the lessee will not during the term hereby created carry on or permit to be carried on on the demised land any noxious noisome or offensive art trade business occupation or manufacture.
-- (11.) That the lessee will pay all costs and expenses incurred in the preparation and completion of these presents and all costs and expenses incurred by the lessor in relation to any notice or any proceeding under the provisions of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) relating to forfeiture and relief against forfeiture (notwithstanding that, and whatever the means by which, such forfeiture may be avoided):
+- (11.) That the lessee will pay all costs and expenses incurred in the preparation and completion of these presents and all costs and expenses incurred by the lessor in relation to any notice or any proceeding under the provisions of the Property Law Act 2007 relating to cancellation of leases (despite that, and whatever the means by which, such cancellation may be avoided):
 
   Provided that in relation to any proceedings as aforesaid the costs and expenses shall be borne as the Court may order.
 
@@ -1534,15 +1532,25 @@ And it is hereby mutually agreed and declared by and between the parties hereto 
 - (13.) That upon the expiry by effluxion of time of the term hereby created the lessee shall if he has complied with all the terms covenants and conditions of this lease have the right to obtain in accordance with the provisions of Part [3](#DLM290218) of the Act a renewal of his lease at a rent to be determined in accordance with the provisions of the said Part [3](#DLM290218) for a term of 21 years computed from the expiry of the term hereby created and subject to the same terms covenants and provisions of this lease, including this present provision for renewal and all provisions ancillary or related thereto.
 - (14.) That if the lessee elects not to accept a renewed lease or fails to execute a renewed lease within one month after the same is tendered to him for the purpose, the right to a new lease of the land shall as soon as practicable be put up to public competition by public tender in accordance with the provisions of Part [3](#DLM290218) of the Act, and the rights of the lessee with respect to the improvements shall be determined by reference to the provisions of Part [3](#DLM290218) of the Act, and not otherwise.
 - (15.) The lessor may at all reasonable times during the continuance of the term hereby created enter upon the said land by any agent officer or servant of the lessor for the purpose of viewing the state and condition thereof and of the buildings and erections thereon.
-- (16.) That if the lessee shall at any time make default in the performance of any of the covenants conditions or provisions on the part of the lessee herein expressed or implied it shall be lawful for the lessor (without prejudice to any right of re-entry or other right) to perform any such covenant condition or provision on behalf of the lessee (and if necessary for so doing to enter upon the said premises) and all money paid and expenses incurred in so doing and also all costs incurred by the lessor in connection therewith shall be forthwith repaid to the lessor by the lessee together with interest thereon at the rate of ten dollars ($10) percent per annum and shall be recoverable by distress under the [Distress and Replevin Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/47-distress-and-replevin-act-1908.md) or otherwise as if the same were rent in arrear hereby reserved and it shall be lawful for the lessor or the agent of the lessor at all reasonable times for the purpose aforesaid and for the purpose of viewing the demised premises to enter upon the said premises with such workmen and other persons as the lessor or the agent of the lessor shall think fit and to remain there for such time as in the circumstances shall be reasonable and proper.
+- (16.) That if the lessee shall at any time make default in the performance of any of the covenants conditions or provisions on the part of the lessee herein expressed or implied it shall be lawful for the lessor (without prejudice to any right of re-entry or other right) to perform any such covenant condition or provision on behalf of the lessee (and if necessary for so doing to enter upon the said premises) and all money paid and expenses incurred in so doing and also all costs incurred by the lessor in connection therewith shall be forthwith repaid to the lessor by the lessee together with interest thereon at the rate of ten dollars ($10) percent per annum and shall be recoverable as if the same were rent in arrear hereby reserved and it shall be lawful for the lessor or the agent of the lessor at all reasonable times for the purpose aforesaid and for the purpose of viewing the demised premises to enter upon the said premises with such workmen and other persons as the lessor or the agent of the lessor shall think fit and to remain there for such time as in the circumstances shall be reasonable and proper.
 - (17.) That in case the rent payable hereunder or any part thereof shall be unpaid on any day on which the same ought to be paid and shall remain unpaid for thirty (30) days thereafter whether the same shall have been lawfully demanded or not or in case the lessee becomes bankrupt or compounds with or assigns his estate for the benefit of his creditors or in case of the breach non-observance or non-performance by the lessee of any covenant condition or restriction herein on the lessee's part contained or implied then and in every such case it shall be lawful for the lessor forthwith or at any time thereafter without notice or suit to enter upon any part of the said demised land in the name of the whole and thereby to determine the estate of the lessee under these presents but without releasing the lessee from liability in respect of any breach of any of the said covenants conditions and restrictions.
-- (18.) It is hereby declared that the covenants powers and conditions implied in leases by the Property Law Act 1952 shall be implied herein except in so far as the same are hereby modified or negatived.
+- (18.) It is hereby declared that the covenants powers and conditions implied in leases (other than registered or unregistered short-term leases) by the Property Law Act 2007 shall be implied herein except in so far as the same are hereby modified or negatived.
 
 ###### Schedule
 
 *Description of Land*
 
 ![Image](38-maori-reserved-land-act-1955/act_nzl_pub.1955_038_end_sch.second_frm.a_parag.97_gph.98_v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- In clause 5 the Fencing Act 1978 has been substituted for the repealed Fencing Act 1908.
+- In clause 8, the Noxious Weeds Act 1950 was repealed and replaced by the Noxious Plants Act 1978.
+- Schedule 2 form A clause 11: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Schedule 2 form A clause 16: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Schedule 2 form A clause 18: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM290480"></a>
 
@@ -1561,13 +1569,6 @@ And the lessee doth hereby covenant with the lessor as follows:
   Provided that such consent shall not be unreasonably or arbitrarily withheld in the case of a reputable assignee subtenant or underlessee.
 
 - (4.) That the lessee will forthwith erect and put upon the boundaries of the land herein demised or upon such boundaries upon which no substantial fence exists a sufficient fence within the meaning of the [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806).
-
-<details><summary>Amendment history</summary>
-
-- In clause 4 the Fencing Act 1978 has been substituted for the Fencing Act 1908.
-
-</details>
-
 - (5.) That the lessee will at all times during the continuance of the said term repair and keep and maintain in good and substantial repair all buildings and other erections fences gates hedges culverts dams drains crossings fixtures stockyards and every description of improvement now or hereafter standing or being upon or growing on the hereby demised land and will renew all such parts thereof as shall become decayed or unserviceable and the lessee will during the term and at intervals of not more than 5 years paint in a workmanlike manner all the outside woodwork and ironwork of all buildings (including the roof) now or hereafter to be erected upon the land hereby demised with 2 coats of proper oil colour in other than thermal regions and of proper thermal paint in thermal regions.
 - (6.) That the lessee will insure and keep insured to the full insurable value thereof all buildings of an insurable nature for the time being erected upon the demised land in the names of the lessor and the lessee for their respective rights and interests in some responsible insurance office in New Zealand to be approved by the lessor and in the event of the said buildings or any of them being destroyed or damaged by fire all money received under and by virtue of any such insurances shall forthwith be expended in reinstating or repairing the building or buildings so destroyed or damaged.
 - (7.) That the lessee will during the term cultivate use and manage all such parts of the said land as now are or shall hereafter be broken up and converted into tillage in a proper and husbandmanlike manner and will not impoverish or waste the same but will keep the same in good heart and condition and will at the end or sooner determination of the term leave all such parts of the said land as shall be broken up in good permanent English grasses and clovers of the descriptions and in the proportions usually sown in the district.
@@ -1581,15 +1582,8 @@ And the lessee doth hereby covenant with the lessor as follows:
 - (12.) That the lessee will in a husbandmanlike manner and at the proper season for so doing in each year topdress so much of the land herein demised as shall be laid down in pasture with artificial manure suitable to the nature of the soil and of a quantity normally used in the district.
 - (13.) That the lessee will not during the said term take or permit or suffer to be taken from the said land or any part thereof more than 3 crops other than grass in successive years and will at the end or sooner determination of the said term leave the said land laid down in good permanent English grasses and clovers as provided by clause [7](#DLM290480) hereof.
 - (14.) That the lessee will at his own cost and expense do all things necessary to comply with the provisions of the Agricultural Pests Destruction Act 1967 and to keep the said land free and clear of rabbits and other noxious vermin and will indemnify the lessor against all and any contribution or contributions costs charges and expenses which the lessor may be called upon or compelled to pay under the said Act.
-
-<details><summary>Amendment history</summary>
-
-- In clause 14 the Agricultural Pests Destruction Act 1967 has been substituted for the Rabbits Act 1955.
-
-</details>
-
 - (15.) That the lessee will not allow pigs to roam at large over the said land but will at all times keep them in proper pig proof enclosures.
-- (16.) That the lessee will pay all costs and expenses incurred in the preparation and completion of these presents and all costs and expenses incurred by the lessor in relation to any notice or any proceeding under the provisions of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) relating to forfeiture and relief against forfeiture (notwithstanding that, and whatever the means by which, such forfeiture may be avoided):
+- (16.) That the lessee will pay all costs and expenses incurred in the preparation and completion of these presents and all costs and expenses incurred by the lessor in relation to any notice or any proceeding under the provisions of the Property Law Act 2007 relating to cancellation of leases (despite that, and whatever the means by which, such cancellation may be avoided):
 
   Provided that in relation to any proceedings as aforesaid the costs and expenses shall be borne as the Court may order.
 
@@ -1604,12 +1598,6 @@ And the lessee doth hereby covenant with the lessor as follows:
 
 - (20.) That in burning off or lighting fires upon the demised premises the lessee shall in all respects comply with the provisions of the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) and shall use every care and precaution to prevent fires from spreading to adjoining properties and will indemnify the lessor and the owners against all claims for damage caused by any fire lit by the lessee or his agents and so spreading as aforesaid and against all contributions costs charges and expenses which the lessor or the owners may be compelled to pay pursuant to the provisions of the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) or otherwise howsoever.
 
-<details><summary>Amendment history</summary>
-
-- In clause 20 the Forest and Rural Fires Act 1977 has been substituted for the Forest and Rural Fires Act 1955.
-
-</details>
-
 And it is hereby mutually agreed and declared by and between the parties hereto as follows:
 
 - (21.) That upon the expiry by effluxion of time of the term hereby created the lessee shall if he has complied with all the terms covenants and conditions of this lease have the right to obtain in accordance with the provisions of Part [3](#DLM290218) of the Act a renewal of his lease at a rent to be determined in accordance with the provisions of the said Part [3](#DLM290218) for a term of 21 years computed from the expiry of the term hereby created and subject to the same terms covenants and provisions of this lease including this present provision for renewal and all provisions ancillary or related thereto.
@@ -1619,20 +1607,27 @@ And it is hereby mutually agreed and declared by and between the parties hereto 
 
   Provided that in the exercise of such rights the lessor shall cause as little interference as possible with the lessee's user of the said land and provided further that the lessor shall pay a fair compensation to the lessee for all loss or damage sustained by the lessee by the exercise of any such powers by the lessor. The amount of any such compensation shall in default of agreement be determined by 2 arbitrators and in case the arbitrators cannot agree, by their umpire, in accordance with the provisions of the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276); and these presents shall for the purpose be deemed to be a submission under that Act.
 
-<details><summary>Amendment history</summary>
-
-- The Arbitration Act 1996 replaced an earlier reference to the Arbitration Act 1908.
-
-</details>
-
-- (25.) That if the lessee shall at any time make default in the performance of any of the covenants conditions or provisions on the part of the lessee herein expressed or implied it shall be lawful for the lessor (without prejudice to any right of re-entry or other right) to perform any such covenant condition or provision on behalf of the lessee (and if necessary for so doing to enter upon the said premises) and all money paid and expenses incurred in so doing and also all costs incurred by the lessor in connection therewith shall be forthwith repaid to the lessor by the lessee together with interest thereon at the rate of ten dollars ($10) percent per annum and shall be recoverable by distress under the [Distress and Replevin Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/47-distress-and-replevin-act-1908.md) or otherwise as if the same were rent in arrear hereby reserved and it shall be lawful for the lessor or the agent of the lessor at all reasonable times for the purpose aforesaid and for the purpose of viewing the demised premises to enter upon the said premises with such workmen and other persons as the lessor or the agent of the lessor shall think fit and to remain there for such time as in the circumstances shall be reasonable and proper.
-- (26.) That in case the rent hereunder or any part thereof shall be unpaid on any day on which the same ought to be paid and shall remain unpaid for thirty (30) days thereafter whether the same shall have been lawfully demanded or not or in case the lessee becomes bankrupt or compounds with or assigns his estate for the benefit of his creditors or in case of the breach non-observance or non-performance by the lessee of any covenant condition or restriction herein on the lessee's part contained or implied then and in every such case it shall be lawful for the lessor forthwith or at any time thereafter without notice or suit to enter upon any part of the said demised land in the name of the whole and thereby to determine the estate of the lessee under these presents but without releasing the lessee from liability in respect of any breach of any of the said covenants conditions and restrictions. 27. It is hereby declared that the covenants powers and conditions implied in leases by the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) shall be implied herein except in so far as the same are hereby modified or negatived.
+- (25.) That if the lessee shall at any time make default in the performance of any of the covenants conditions or provisions on the part of the lessee herein expressed or implied it shall be lawful for the lessor (without prejudice to any right of re-entry or other right) to perform any such covenant condition or provision on behalf of the lessee (and if necessary for so doing to enter upon the said premises) and all money paid and expenses incurred in so doing and also all costs incurred by the lessor in connection therewith shall be forthwith repaid to the lessor by the lessee together with interest thereon at the rate of ten dollars ($10) percent per annum and shall be recoverable as if the same were rent in arrear hereby reserved and it shall be lawful for the lessor or the agent of the lessor at all reasonable times for the purpose aforesaid and for the purpose of viewing the demised premises to enter upon the said premises with such workmen and other persons as the lessor or the agent of the lessor shall think fit and to remain there for such time as in the circumstances shall be reasonable and proper.
+- (26.) That in case the rent hereunder or any part thereof shall be unpaid on any day on which the same ought to be paid and shall remain unpaid for thirty (30) days thereafter whether the same shall have been lawfully demanded or not or in case the lessee becomes bankrupt or compounds with or assigns his estate for the benefit of his creditors or in case of the breach non-observance or non-performance by the lessee of any covenant condition or restriction herein on the lessee's part contained or implied then and in every such case it shall be lawful for the lessor forthwith or at any time thereafter without notice or suit to enter upon any part of the said demised land in the name of the whole and thereby to determine the estate of the lessee under these presents but without releasing the lessee from liability in respect of any breach of any of the said covenants conditions and restrictions.
+- (27.) It is hereby declared that the covenants powers and conditions implied in leases (other than registered or unregistered short-term leases) by the Property Law Act 2007 shall be implied herein except in so far as the same are hereby modified or negatived.
 
 ###### Schedule
 
 *Description of Land*
 
 ![Image](38-maori-reserved-land-act-1955/act_nzl_pub.1955_038_end_sch.second_frm.b_parag.107_gph.108_v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- In clause 4 the Fencing Act 1978 has been substituted for the Fencing Act 1908.
+- In clause 14 the Agricultural Pests Destruction Act 1967 has been substituted for the Rabbits Act 1955.
+- Schedule 2 form B clause 16: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- In clause 20 the Forest and Rural Fires Act 1977 has been substituted for the Forest and Rural Fires Act 1955.
+- In clause 24 the Arbitration Act 1996 replaced an earlier reference to the Arbitration Act 1908.
+- Schedule 2 form B clause 25: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Schedule 2 form B clause 27: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM290486"></a>
 
@@ -1681,3 +1676,17 @@ Section [93](#DLM290472)
 - 1950, No 98—The Maori Purposes Act 1950: Section 9.
 - 1951, No 75—The [Maori Purposes Act 1951](../1951/75-maori-purposes-act-1951.md#DLM264192): Sections [27](../1951/75-maori-purposes-act-1951.md#DLM264535), [28](../1951/75-maori-purposes-act-1951.md#DLM264537), [29](../1951/75-maori-purposes-act-1951.md#DLM264539), [30](../1951/75-maori-purposes-act-1951.md#DLM264541), and [39](../1951/75-maori-purposes-act-1951.md#DLM264557), and Schedule [2](../1951/75-maori-purposes-act-1951.md#DLM264562).
 - 1953, No 94—The Maori Affairs Act 1953: Section 144.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Maori Reserved Land Act 1955. It incorporates all the amendments to the Maori Reserved Land Act 1955 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
