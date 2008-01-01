@@ -2,6 +2,7 @@
 title: "Medicines Regulations 1984"
 work: "secondary-legislation/pco-drafted/1984/143"
 number: "SR 1984/143"
+made: "1984-06-05"
 gazetted: "1984-06-07"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Health.
 
@@ -3976,14 +3983,15 @@ Amending or replacing this Part may affect designated prescriber regulations und
 
 r 45A(1)(a)(i)
 
-![Image](143-medicines-regulations-1984/reg_nzl_pub.2004_300_end_sch.1_gph.7_v1.jpg)
+![Form 1 Application for licence to operate pharmacy made (by employee or agent) on behalf of company](143-medicines-regulations-1984/reg_nzl_pub.2004_300_end_sch.1_gph.7_v1.jpg) Important information Before filling out this application please note the following important information: • this form may be used by an employee or agent who is making an application on behalf of a company: • you must make yourself familiar with the provisions of the Medicines Act 1981 and the Medicines Regulations 1984, in particular those provisions relating to licensing and operating pharmacies: • the following must accompany this application: • the prescribed fee: • a completed statutory declaration: • it is an offence to make a false statutory declaration: • the licensing authority may require you to supply additional information at a later date (see section 55B of the Medicines Act 1981). If you do not supply that information within 30 days of the request, this application will lapse. Please complete the following: Applicant and company I, \[full name of employee or agent of company\], \[specify position in company\], make this application for a licence to operate a pharmacy on behalf of \[name of company\], which— (a) was incorporated in New Zealand on \[specify date of incorporation\]; and (b) has the following board members: \[specify the full names of all board members\]. The address of the company is \[specify address\]. The following persons are nominated to be responsible persons for the purposes of the licence under the Medicines Act 1981: \[specify full names, dates of birth, and positions held\]. Street address and description of pharmacy The street address of the pharmacy to which this application relates is \[specify street address\]. The pharmacy will comprise the following part or parts of that street address: \[specify the part or parts of the street address that are to be a pharmacy or attach a line drawing showing the part or parts\]. Interests held in pharmacy (Note: Before filling out this part of the form please read section 5A of the Medicines Act 1981, which sets out the meaning of holding an interest in a pharmacy.) The following person(s) or company (or companies) hold an interest in the pharmacy (as defined in section 5A of the Medicines Act 1981) to which this application relates: \[specify name(s) of person(s) or company (or companies), their address(es), and the particulars of the interest held (or specify "none" if applicable)\]. The following person(s) who hold an interest in the pharmacy to which this applicaton relates is a (or are) practioner(s) (or registered midwife (midwives)) (or designated prescriber(s)): \[specify the name of the interest holder(s) and his or her relevant position (or specify “none” if applicable)\]. Eligibility to hold licence \*The share capital of the company is more than 50% owned by \[specify full name of pharmacist\] who is a pharmacist† (or \[specify full names of pharmacists\] who are pharmacists) and effective control of the company is vested in the above-named pharmacist (or pharmacists). †In this context, a pharmacist— (a) means a health practitioner who is, or is deemed to be, registered with the Pharmacy Council established by the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of pharmacy; and (b) includes an administrator of the estate of a deceased pharmacist, and an assignee within the meaning of the Insolvency Act 1967 of the estate of a pharmacist, until— (i) the expiry of the period of 1 year after the date of the death of the deceased pharmacist, or the date on which the pharmacist was adjudicated bankrupt; or (ii) subject to any conditions that the licensing authority proposes, the extended period or periods permitted by the licensing authority. or \*The pharmacy to which this application relates is in a hospital owned or operated by the company. \[Specify details.\] or \*\[Specify other ground in section 55D(2) of the Medicines Act 1981 that makes the company eligible to hold a licence.\] \*Delete if inapplicable. Practices and procedures for pharmacists working in pharmacy The following practices and procedures will be in place to ensure that any pharmacist\* who is employed or engaged in duties in the pharmacy to which this application relates is not requested or required to act in a way that is inconsistent with the applicable professional or ethical standards of the pharmacy practice: \[specify relevant practices and procedures\]. \*In this context, a pharmacist means a health practitioner who is, or is deemed to be, registered with the Pharmacy Council established by the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of pharmacy. Other pharmacies The company operates the following pharmacy (or pharmacies): \[specify name(s) and address(es) of pharmacy (or pharmacies) (or specify “none” if applicable)\]. \[Specify number, or specify “none” if applicable\] of those pharmacies are (or is) currently for sale. \*Mortgagee in possession The company is a mortgagee in possession† of the pharmacy to which this application relates. \*Delete if inapplicable. †For the purposes of this application a mortgagee in possession has the same meaning as in section 4 of the Property Law Act 2007. Signature of applicant Declaration I, \[full name of agent or employee of the company\], of \[place\], \[occupation\], solemnly and sincerely declare that the statements made in the above application are true and correct. I make this solemn declaration conscientiously believing the same to be true and by virtue of the Oaths and Declarations Act 1957. Declared at this day of 20 , before me: Justice of the Peace (or other person authorised to take a statutory declaration)
 
-![Image](143-medicines-regulations-1984/reg_nzl_pub.2004_300_end_sch.1_gph.8_v1.jpg)
+![Form 1 Application for licence to operate pharmacy made (by employee or agent) on behalf of company](143-medicines-regulations-1984/reg_nzl_pub.2004_300_end_sch.1_gph.8_v1.jpg)
 
-![Image](143-medicines-regulations-1984/reg_nzl_pub.2004_300_end_sch.1_gph.9_v1.jpg)
+![Form 1 Application for licence to operate pharmacy made (by employee or agent) on behalf of company](143-medicines-regulations-1984/medicinessch2form1ac.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 1A: amended, on 1 January 2008, by [regulation 4](../2007/382-medicines-property-law-act-2007-amendment-regulations-2007.md#DLM1061546) of the Medicines (Property Law Act 2007) Amendment Regulations 2007 (SR 2007/382).
 - Forms 1A and 1B were inserted, as from 18 September 2004, by regulation [10](../2004/300-medicines-amendment-regulations-2004.md#DLM286462) Medicines Amendment Regulations 2004 (SR 2004/300). *See* regulation [12](../2004/300-medicines-amendment-regulations-2004.md#DLM286464) of those Regulations for the transitional provision.
 
 </details>
@@ -4341,3 +4349,17 @@ These regulations replace the Restricted Drugs Regulations 1964, and those provi
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 7 June 1984.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Medicines Regulations 1984. It incorporates all the amendments to the Medicines Regulations 1984 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Medicines (Property Law Act 2007) Amendment Regulations 2007](../2007/382-medicines-property-law-act-2007-amendment-regulations-2007.md#DLM1061537) (SR 2007/382)
