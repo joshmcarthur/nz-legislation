@@ -9,9 +9,15 @@ assent: "2007-09-25"
 
 # Protection of Personal and Property Rights Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/90/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/90/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 25 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Justice.
 
@@ -447,7 +453,7 @@ Section 103 is repealed and the following sections are substituted:
 >
 > #### 103C Effect of attorney's actions, etc, before notice of revocation or suspension received
 >
-> (1) This section applies, instead of section 135(1) to (5) of the Property Law Act 1952, to enduring powers of attorney executed before or after the commencement of section 18 of the Protection of Personal and Property Rights Amendment Act 2007, but subject to section 135(6)(b) of the Property Law Act 1952.
+> (1) This section applies, instead of [section 20(1) to (4)](91-property-law-act-2007.md#DLM969127) of the Property Law Act 2007, to enduring powers of attorney executed before or after the commencement of section 18 of the Protection of Personal and Property Rights Amendment Act 2007, but subject to [section 20(5)(b)](91-property-law-act-2007.md#DLM969127) of the Property Law Act 2007.
 >
 > (2) An enduring power of attorney continues in force until notice of an event revoking the power is received by the attorney.
 >
@@ -469,6 +475,14 @@ Section 103 is repealed and the following sections are substituted:
 > (7) A person who knowingly gives a false certificate commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 >
 > (8) **An event revoking the power of attorney** means any event described in section 106(1) in which the enduring power of attorney ceases to have effect.
+
+When compiling, remove \<insertwords\> tags from 103C(1) in PPPR Act; they will be irrelevant and inaccurate in that enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: amended, on 1 January 2008, by [section 364(1)](91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM968947"></a>
 
@@ -578,29 +592,36 @@ Schedule 3 is repealed.
 
 <a id="DLM968958"></a>
 
-#### 26 Consequential amendment to section 135 of Property Law Act 1952
+#### 26 Consequential amendment to section 20 of Property Law Act 2007
 
-Section 135 of the Property Law Act 1952 is amended by adding the following subsection:
+Section 20 of the Property Law Act 2007 is amended by adding the following subsection:
 
-> (6) If the power of attorney is an enduring power of attorney within the meaning of Part 9 of the Protection of Personal and Property Rights Act 1988,—
+> (5) If the power of attorney is an enduring power of attorney within the meaning of Part 9 of the Protection of Personal and Property Rights Act 1988,—
 >
-> - (a) section 103C of that Act applies to it instead of subsections (1) to (5); but
-> - (b) if a certificate of non-revocation of the power of attorney was given in respect of the enduring power of attorney before the commencement of section 18 of the Protection of Personal and Property Rights Amendment Act 2007, subsections (1) to (5) of this section apply to the certificate instead of section 103C of the Protection of Personal and Property Rights Act 1988.
+> - (a) section 103C of that Act applies to it instead of subsections (1) to (4); but
+> - (b) if a certificate of non-revocation of the power of attorney was given in respect of the enduring power of attorney before the commencement of section 18 of the Protection of Personal and Property Rights Amendment Act 2007, subsections (1) to (4) of this section apply to the certificate instead of section 103C of the Protection of Personal and Property Rights Act 1988.
 
 2008-09-25
 
-[Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+[s 20](91-property-law-act-2007.md#DLM969127)
 
-**Legislative history**
+<details><summary>Amendment history</summary>
 
-21 November 2006 Introduction (Bill 94-1)
+- Section 26 heading: amended, on 1 January 2008, by [section 364(1)](91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 26: amended, on 1 January 2008, by [section 364(1)](91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
-7 December 2006 First reading and referral to Social Services Committee
+</details>
 
-1 June 2007 Reported from Social Services Committee (Bill 94-2)
+**Notes**
 
-11 September 2007 Second reading
+### 1 General
 
-12 September 2007 Committee of the whole House (Bill 94-3)
+This is an eprint of the Protection of Personal and Property Rights Amendment Act 2007. It incorporates all the amendments to the Protection of Personal and Property Rights Amendment Act 2007 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 5 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-18 September 2007 Third reading
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](91-property-law-act-2007.md#DLM969644)
