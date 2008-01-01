@@ -9,9 +9,15 @@ assent: "1972-09-21"
 
 # Unit Titles Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/15-unit-titles-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/15-unit-titles-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/15/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/15-unit-titles-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/15-unit-titles-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/15/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 21 September 1972
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -642,11 +648,17 @@ Provided that nothing in this subsection shall prevent the body corporate from c
 (1) After the deposit of a unit plan to which this Part of this Act applies, and until the cancellation thereof,—
 
 - (a) No right of forfeiture or re-entry (whether for non-payment of rent or otherwise) shall be exercisable by the lessor:
-- (b) No right of distress (whether for non-payment of rent or otherwise) shall be exercisable by the lessor otherwise than in accordance with subsection [(2)](#DLM406099) of this section.
+- (b) *\[Repealed\]*
 
 (2) Where the proprietor of any unit becomes liable under the provisions of subsection [(1)](#DLM406098) of section 26 of this Act to pay to the lessor any sum (whether in respect of rent or other money payable under the lease) the lessor may enforce payment of the sum in the same manner as he would have been able to if the sum had been rent in arrear from the date on which the liability of that proprietor to pay arose and that proprietor had been the lessee under the lease:
 
 Provided that nothing in this subsection shall entitle, empower, or authorise the lessor to forfeit or determine that proprietor's interest under the lease.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1)(b): repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM406200"></a>
 
@@ -679,11 +691,17 @@ Provided that no such notice shall be required in case of non-payment of rent.
 - (b) Cancel the certificate of title to each of the units; and
 - (c) Enter a memorial of the expiry of the term upon the lease and upon the outstanding duplicate thereof and upon the lessor's certificate of title; and for this purpose the outstanding copy of the lease and of the lessor's certificate of title shall be delivered to the Registrar when the certificate of expiry is lodged with him.
 
-(4) Where the body corporate has applied to the Court for any relief under section [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), it may serve a copy of the application on the Registrar.
+(4) Where the body corporate has applied to the Court for any relief under [section 264](../2007/91-property-law-act-2007.md#DLM969472) of the Property Law Act 2007, it may serve a copy of the application on the Registrar.
 
 (5) Notwithstanding the provisions of subsection [(3)](#DLM406201) of this section, where a copy of an application has been served on the Registrar under subsection [(4)](#DLM406201) of this section he shall not register a certificate of expiry without an order from the Court:
 
 Provided that he may register such a certificate if the proprietors who are together entitled to exercise more than one-third of the votes on an ordinary resolution request him in writing to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(4): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM406202"></a>
 
@@ -1828,3 +1846,17 @@ Section [5(1)(g)](#DLM406048)
 </details>
 
 ![Image](15-unit-titles-act-1972/act_nzl_pub.1972_015_end_sch.fourth_frm.110_gph.111_v2.jpg) PURSUANT to section 5(1)(g) of the Unit Titles Act 1972, I, ...................., the chief executive of the ................... territorial authority, hereby certify that every building shown on unit plan number................... has been erected, and all other development work has been carried out, to the extent necessary to enable all the boundaries of every unit and the common property shown on the plan to be physically measured. \*I further certify that the said plan is consistent with proposed unit development plan number.................... ................... \[chief executive\] \*To be included only where the certificate is given in respect of a stage unit plan under Part I of the Unit Titles Amendment Act 1979.\]
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Unit Titles Act 1972. It incorporates all the amendments to the Unit Titles Act 1972 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
