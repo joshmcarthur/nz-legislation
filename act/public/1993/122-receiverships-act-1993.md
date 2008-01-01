@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 28 September 1993
 
@@ -145,10 +145,9 @@ but does not include a receiver
 
 whether or not the person appointed is empowered to sell any of the property in receivership; but does not include—
 
-- (c) A mortgagee who, whether personally or through an agent, exercises a power—
-  - (i) To receive income from mortgaged property; or
-  - (ii) To enter into possession or assume control of mortgaged property; or
-  - (iii) To sell or otherwise alienate mortgaged property; or
+- (c) a mortgagee who, whether personally or through an agent, exercises a power to—
+  - (i) enter into possession of mortgaged property in a manner referred to in [section 137](../2007/91-property-law-act-2007.md#DLM969310) of the Property Law Act 2007; or
+  - (ii) sell or otherwise alienate mortgaged property; or
 - (d) An agent of any such mortgagee:
 
 **Registrar**, in relation to—
@@ -181,6 +180,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 
 - Section 2(1) **Official Assignee**: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 2(1) **preferential claims**: amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 2(1) **receiver** paragraph (c): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -311,17 +311,15 @@ unless the deed or agreement expressly provides otherwise.
 
 <a id="DLM327715"></a>
 
-#### 9 Application of section [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) to receivers
+#### 9 Application of section 92 of Property Law Act 1952 to receivers
 
-(1) Nothing in section [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) applies to—
+<details><summary>Amendment history</summary>
 
-- (a) The appointment of a receiver by a mortgagee; or
-- (b) The entering into possession of property by a receiver; or
-- (c) The payment of money secured by a debenture.
+- Section 9: repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
-(2) Section [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) applies to the exercise by a receiver appointed by or under a deed or agreement of a power of sale in relation to land.
+</details>
 
-(3) For the purposes of subsection [(2)](#DLM327715) of this section, section [92(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) applies to a receiver exercising a power of sale under a debenture as if the receiver was a mortgagee exercising a power of sale conferred by a mortgage of land.
+*\[Repealed\]*
 
 <a id="DLM327716"></a>
 
@@ -641,6 +639,15 @@ must report that fact to the Registrar.
 
 (2A) The receiver must apply the accounts receivable and inventory as set out in subsection (2) before paying the claims of any person under a security interest, other than a security interest referred to in subsection (2)(b).
 
+(2B) For the purposes of subsection (2)(a), if an amount of an expense or of remuneration—
+
+- (a) is payable partly in relation to the accounts receivable or inventory concerned and partly in relation to other property,—
+  - (i) the amount must be fairly and equitably apportioned between the accounts receivable or inventory and the other property; and
+  - (ii) the proportion relating to the accounts receivable or inventory must be taken into account; and
+  - (iii) the proportion relating to the other property must be disregarded:
+- (b) is payable only in relation to property other than the accounts receivable or inventory concerned, the amount must be disregarded:
+- (c) is not payable in relation to any particular property, only a fair and equitable proportion of the amount must be taken into account.
+
 (3) In the application of Schedule [7](105-companies-act-1993.md#DLM323545) to the [Companies Act 1993](105-companies-act-1993.md#DLM319569) in accordance with subsection [(2)](#DLM327741) of this section,—
 
 - (a) References to a liquidator are to be read as references to a receiver:
@@ -665,6 +672,7 @@ must report that fact to the Registrar.
 - Subsection (2) was amended, as from 1 May 2002, by section [5(2)(b)](../2001/24-receiverships-amendment-act-2001.md#DLM91098) Receiverships Amendment Act 2001 (2001 No 24) by inserting the words “from those assets” before the words “any claim”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115729) [Receiverships Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115724) (SR 2002/62).
 - Subsection (2) was amended, as from 1 May 2002, by section [5(2)(c)](../2001/24-receiverships-amendment-act-2001.md#DLM91098) Receiverships Amendment Act 2001 (2001 No 24) by inserting the word “interest” after the word “security”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115729) [Receiverships Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115724) (SR 2002/62).
 - Section 30(2A): inserted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(2B): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 30(3)(d): added, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(3)(e): added, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (5) was inserted, as from 1 May 2002, by section [5(3)](../2001/24-receiverships-amendment-act-2001.md#DLM91098) Receiverships Amendment Act 2001 (2001 No 24). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115729) [Receiverships Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/62-receiverships-amendment-act-commencement-order-2002.md#DLM115724) (SR 2002/62).
@@ -702,11 +710,12 @@ must report that fact to the Registrar.
 
 (2) Priority as between persons referred to in subsection [(1)(a)](#DLM327750), and as between persons referred to in subsection [(1)(b)](#DLM327750), must be determined according to the applicable law (including Part [7](../1999/126-personal-property-securities-act-1999.md#DLM46724) or Part [8](../1999/126-personal-property-securities-act-1999.md#DLM46763) of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599)) as if, in the case of persons referred to in subsection [(1)(a)](#DLM327750), their security interests had not been extinguished.
 
-(3) If, in the case of a distribution of the surplus to a grantor, the grantor cannot be found after reasonable inquiry by the receiver, the provisions of section [102A(2) to (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) apply with all necessary modifications as if references in that section to “the mortgagee” and “the mortgagor” were references to “the receiver” and “the grantor” respectively.
+(3) If, in the case of a distribution of the surplus to a grantor, the grantor cannot be found after reasonable inquiry by the receiver, the provisions of [section 186(2) to (5)](../2007/91-property-law-act-2007.md#DLM969369) of the Property Law Act 2007 apply with all necessary modifications as if references in that section to “the mortgagee” and “the mortgagor” were references to “the receiver” and “the grantor” respectively.
 
 <details><summary>Amendment history</summary>
 
 - Sections 30B to 30D were inserted, as from 15 December 2005, by section [4](../2005/112-receiverships-amendment-act-2005.md#DLM362284) Receiverships Amendment Act 2005 (2005 No 112). *See* section [5](../2005/112-receiverships-amendment-act-2005.md#DLM362288) of that Act for the transitional provisions.
+- Section 30B(3): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -1347,13 +1356,15 @@ Copies of the documents required by sections [8(3)](#DLM327714), [11(4)](#DLM327
 
 ### 1 General
 
-This is an eprint of the Receiverships Act 1993. It incorporates all the amendments to the Receiverships Act 1993 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Receiverships Act 1993. It incorporates all the amendments to the Receiverships Act 1993 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
 
