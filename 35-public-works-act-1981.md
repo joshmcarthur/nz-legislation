@@ -9,9 +9,15 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 3 October 1981
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in Land Information New Zealand
 
@@ -4826,7 +4832,7 @@ where—
 
 (2) While a certificate is so registered, no transfer, conveyance, mortgage, lease, or other instrument affecting the land or any estate or interest therein, or any part of it, shall be registered or lodged with the District Land Registrar without the prior written consent of the Minister.
 
-(3) In addition to all other powers and remedies conferred on the Crown by any Act, agreement, or instrument, the Crown shall, for the recovery of the money specified in any certificate registered under subsection [(1)](#DLM48319) of this section against the title of any land, have the same powers and remedies under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), as the case may be, as if the certificate were a mortgage of the land.
+(3) In addition to all other powers and remedies conferred on the Crown by any Act, agreement, or instrument, the Crown shall, for the recovery of the money specified in any certificate registered under subsection [(1)](#DLM48319) of this section against the title of any land, have the same powers and remedies under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the Property Law Act 2007, as the case may be, as if the certificate were a mortgage of the land.
 
 (4) On the payment of all money for the time being secured by any certificate registered under subsection [(1)](#DLM48319) of this section, the Minister shall without fee deposit with the District Land Registrar a release of the certificate; and the District Land Registrar shall, without fee, register the release.
 
@@ -4834,6 +4840,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 221(3): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Subsection (1) was amended, as from 1 April 1988, by section 68 Public Works Amendment Act 1988 (1988 No 43) by inserting the word “in”.
 
 </details>
@@ -5608,3 +5615,17 @@ Section [248(1)](#DLM48604)
 - 1977, No 169-The Public Works Amendment Act 1977.
 - 1978, No 43-The [Local Government Amendment Act 1978](../1978/43-local-government-amendment-act-1978.md#DLM21245): Part [2](../1978/43-local-government-amendment-act-1978.md#DLM21253) of Schedule 2.
 - 1979, No 59-The [Local Government Amendment Act 1979](../1979/59-local-government-amendment-act-1979.md#DLM34653): So much of Part [3](../1979/59-local-government-amendment-act-1979.md#DLM34678) of Schedule 3 as relates to the Public Works Act 1928, the Finance Act 1938, the Public Works Amendment Act 1947, the Public Works Amendment Act 1948, and the Public Works Amendment Act 1960.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Public Works Act 1981. It incorporates all the amendments to the Public Works Act 1981 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
