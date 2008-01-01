@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 4 August 1908
 
@@ -8380,12 +8380,13 @@ If any party wishes to deny the right of any other party to claim as executor or
 
 #### 183 Denial of contract
 
-A bare denial of a contract shall be construed only as a denial of the making of the contract in fact, and not of its legality or sufficiency in law, whether with reference to the Statute of Frauds 1677 or the [Contracts Enforcement Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/23-contracts-enforcement-act-1956.md) or otherwise.
+A bare denial of a contract shall be construed only as a denial of the making of the contract in fact, and not of its legality or sufficiency in law, whether with reference to [subpart 2](../2007/91-property-law-act-2007.md#DLM969141) of Part 2 of the Property Law Act 2007 (which requires certain contracts to be in writing) or otherwise.
 
-1908 No 89 Schedule 2 r 142
+1908 No 89 Schedule 2 [r 142](#DLM149350)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 183: amended, on 1 January 2008, by [rule 4](../../../secondary-legislation/pco-drafted/2007/386-high-court-property-law-act-2007-amendment-rules-2007.md#DLM1061648) of the High Court (Property Law Act 2007) Amendment Rules 2007 (SR 2007/386).
 - The High Court Rules were substituted, as from 1 January 1986, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
@@ -15516,7 +15517,7 @@ SR 1956/216 r 10
   - (xvi) Section [12(1) (a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md):
   - (xvia) sections [128](../1999/126-personal-property-securities-act-1999.md#DLM47125), [131](../1999/126-personal-property-securities-act-1999.md#DLM47128), [167](../1999/126-personal-property-securities-act-1999.md#DLM47195), [168](../1999/126-personal-property-securities-act-1999.md#DLM47197), [179](../1999/126-personal-property-securities-act-1999.md#DLM47624), [181](../1999/126-personal-property-securities-act-1999.md#DLM47626), [182](../1999/126-personal-property-securities-act-1999.md#DLM47627), and [186](../1999/126-personal-property-securities-act-1999.md#DLM47633) of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599):
   - (xvii) The [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
-  - (xviii) Sections [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), and [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md):
+  - (xviii) [sections 126](../2007/91-property-law-act-2007.md#DLM969297), [136](../2007/91-property-law-act-2007.md#DLM969307), [244](../2007/91-property-law-act-2007.md#DLM969451), [248](../2007/91-property-law-act-2007.md#DLM969455), [253](../2007/91-property-law-act-2007.md#DLM969460), [254](../2007/91-property-law-act-2007.md#DLM969461), [258](../2007/91-property-law-act-2007.md#DLM969465), [261](../2007/91-property-law-act-2007.md#DLM969469), and [357](../2007/91-property-law-act-2007.md#DLM969630) of the Property Law Act 2007:
   - (xix) The [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
   - (xx) The [Reciprocal Enforcement of Judgments Act 1934](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216422):
   - (xxi) Section [44C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
@@ -15554,6 +15555,7 @@ SR 1956/216 r 10
 - Subclause (1)(a)(vi) was substituted, as from 1 July 1994, by rule [13](../../../secondary-legislation/pco-drafted/1994/135-high-court-amendment-rules-1994.md#DLM192161) High Court Amendment Rules 1994 (SR 1994/135).
 - Subclause (1)(a)(via) was inserted, as from 1 July 1994, by rule [13](../../../secondary-legislation/pco-drafted/1994/135-high-court-amendment-rules-1994.md#DLM192161) High Court Amendment Rules 1994 (SR 1994/135).
 - Subclause (1)(a)(xiva) was inserted, as from 1 January 1993, by rule 11 High Court Amendment Rules (No 2) 1992 (SR 1992/318).
+- Schedule 2 rule 458D(1)(a)(xviii): substituted, on 1 January 2008, by [rule 5](../../../secondary-legislation/pco-drafted/2007/386-high-court-property-law-act-2007-amendment-rules-2007.md#DLM1061649) of the High Court (Property Law Act 2007) Amendment Rules 2007 (SR 2007/386).
 - Subclause (1)(ba) was inserted, as from 1 January 1989, by rule 16(2) High Court Amendment Rules (No 2) 1988 (SR 1988/269).
 - Subclause (1)(bb) was inserted, as from 1 June 1990, by rule 10 High Court Amendment Rules 1990 (SR 1990/66).
 - Subclause (1A) was inserted, as from 1 October 1990, by rule 2 High Court Amendment Rules (No 2) 1990 (SR 1990/187).
@@ -26160,7 +26162,7 @@ The person who has applied for an order appointing the Official Assignee to be a
 
 #### 843 Repayment of deposits after order of adjudication
 
-(1) If an order of adjudication is made after the Official Assignee is appointed receiver and manager, the Official Assignee must repay to the creditor the deposits made under rules 840 and 841 out of the proceeds of the estate.
+(1) If an order of adjudication is made after the Official Assignee is appointed receiver and manager, the Official Assignee must repay to the creditor the deposits made under [rules 840](#DLM158702) and [841](#DLM158705) out of the proceeds of the estate.
 
 (2) If there are insufficient proceeds in the estate to pay the Official Assignee's fees and expenses as receiver and manager, the Official Assignee may keep all or any part of the deposits as payment of those fees and expenses.
 
@@ -30422,19 +30424,13 @@ At Wellington this 15th day of October 2007
 
 Pursuant to [section 51C](#DLM146607) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
-<a id="DLM974064"></a>
-
 #### 1 Title
 
 These rules are the High Court Amendment (Wills Act 2007) Rules 2007.
 
-<a id="DLM974065"></a>
-
 #### 2 Commencement
 
 These rules come into force on 1 November 2007.
-
-<a id="DLM974067"></a>
 
 #### 4 Wills to which these rules apply
 
@@ -30443,8 +30439,6 @@ These rules come into force on 1 November 2007.
 (2) These rules do not apply to the wills of persons who die before 1 November 2007, except [rule 6](#DLM974121), which does apply to the wills of persons who die before 1 November 2007.
 
 (3) The High Court Rules set out in Schedule 2 of the Judicature Act 1908 before their amendment by these rules, except for the amendment in [rule 6](#DLM974121), apply to the wills of persons who die before 1 November 2007.
-
-<a id="DLM974121"></a>
 
 #### 6 Rule 651 substituted
 
@@ -30484,13 +30478,15 @@ Date of notification in *Gazette*: 18 October 2007.
 
 ### 1 General
 
-This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Judicature Act 1908 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Judicature Act 1908 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[High Court (Property Law Act 2007) Amendment Rules 2007](../../../secondary-legislation/pco-drafted/2007/386-high-court-property-law-act-2007-amendment-rules-2007.md#DLM1061639) (SR 2007/386)
 
 [High Court Amendment Rules (No 4) 2007](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974332) (SR 2007/325)
 
