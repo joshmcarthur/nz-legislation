@@ -2,15 +2,28 @@
 title: "Landlord and Tenant Act 1709"
 work: "act/imperial/1709/18"
 number: "1709 No 18"
+assent: "1988-07-28"
 ---
 
 <a id="DLM11147"></a>
 
 # Landlord and Tenant Act 1709
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1709/18-landlord-and-tenant-act-1709.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1709/18-landlord-and-tenant-act-1709.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1709/18-landlord-and-tenant-act-1709.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1709/18/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1709/18-landlord-and-tenant-act-1709.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1709/18-landlord-and-tenant-act-1709.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1709/18-landlord-and-tenant-act-1709.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1709/18/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 Source: New Zealand Parliamentary Library, International Documents Collection
+
+<details><summary>Amendment history</summary>
+
+- Landlord and Tenant Act 1709: ceased to have effect as part of the laws of New Zealand, on 1 January 2008, pursuant to [section 365(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 An Act for the better security of rents and to prevent frauds committed by tenants.
 
@@ -37,3 +50,17 @@ And whereas tenants per auter vie and lessees for years or at will frequently ho
 #### 7 Limitation of such distress
 
 Provided that such distress be made within the space of six calendar months after the determination of such lease and during the continuance of such landlords title or interest and during the possession of the tenant from whom such arrears became due
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Landlord and Tenant Act 1709. It incorporates all the amendments to the Act as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 365(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
