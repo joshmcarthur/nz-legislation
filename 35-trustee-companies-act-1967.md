@@ -9,9 +9,9 @@ assent: "1967-10-26"
 
 # Trustee Companies Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 26 October 1967
 
@@ -306,7 +306,7 @@ Where by any power of attorney any trustee company is appointed attorney by any 
 
 #### 13 Powers of attorney in favour of trustee company
 
-(1) The provisions of section [134](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) and subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), and [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of section 135 of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), and of section 399 of the Companies Act 1955, shall extend and apply, as the case may require, to every power of attorney by which any trustee company is appointed by any person, company, or corporation.
+(1) The provisions of [sections 19](../2007/91-property-law-act-2007.md#DLM969126) and [20](../2007/91-property-law-act-2007.md#DLM969127) of the Property Law Act 2007 and [section 343](../1993/105-companies-act-1993.md#DLM322880) of the Companies Act 1993, shall extend and apply, as the case may require, to every power of attorney by which any trustee company is appointed by any person, company, or corporation.
 
 (2) Where any trustee company executes any document as attorney, it shall not be obligatory for the company, nor shall any person require the company, to furnish evidence by way of statutory declaration that no notice or information of the revocation of the power of attorney by death or otherwise has been received by the company.
 
@@ -315,6 +315,12 @@ Where by any power of attorney any trustee company is appointed attorney by any 
 (4) Any trustee company, acting or paying money in good faith under or in pursuance of any power of attorney, shall not be liable for any such act or payment by reason of the fact that at the time of the payment or act the person who gave the power of attorney was dead or had done some act to avoid the power, if this fact was not known to the company at the time of its so acting or paying.
 
 1957 No 36 ss 116, 117; 1962 No 5 (Private), s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM381465"></a>
 
@@ -515,7 +521,7 @@ Notice shall be taken judicially without further proof of—
 
 #### 24 Trustee company may evidence and register dealings in land when acting in different capacities
 
-(1) Notwithstanding anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or any rule of law or other enactment to the contrary, it shall be lawful for any trustee company, in any case where it is registered as the proprietor of any estate or share or interest in land by virtue of its appointment or status as administrator or trustee under this Act or under any other Act or under any will or deed or order or instrument, or in any case where it is otherwise so registered as proprietor, to transfer, assign, convey, mortgage, or lease the estate, share, or interest or any part thereof, or to grant easements in respect of the same, to itself in any other capacity, and to enter into covenants and agreements in respect of any such transaction with itself in the one capacity so as to bind itself in the other capacity as fully and effectually in all respects as if it were a separate person in each capacity, and every such covenant and agreement shall be binding upon or (as the case may be) operative in favour of any assignee of the trustee company taking from it in any such capacity.
+(1) Notwithstanding anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or any rule of law or other enactment to the contrary, it shall be lawful for any trustee company, in any case where it is registered as the proprietor of any estate or share or interest in land by virtue of its appointment or status as administrator or trustee under this Act or under any other Act or under any will or deed or order or instrument, or in any case where it is otherwise so registered as proprietor, to transfer, assign, convey, mortgage, or lease the estate, share, or interest or any part thereof, or to grant easements in respect of the same, to itself in any other capacity, and to enter into covenants and agreements in respect of any such transaction with itself in the one capacity so as to bind itself in the other capacity as fully and effectually in all respects as if it were a separate person in each capacity, and every such covenant and agreement shall be binding upon or (as the case may be) operative in favour of any assignee of the trustee company taking from it in any such capacity.
 
 (2) In this section the term **trustee** shall be deemed to include a trustee company in its own corporate capacity, whether as trustee of funds comprised in a Group Investment Fund and the various investments of any such Fund or otherwise howsoever.
 
@@ -524,6 +530,12 @@ Notice shall be taken judicially without further proof of—
 (4) Upon any such transfer, assignment, conveyance, mortgage, lease, or grant being registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), no person thereafter having dealings in respect of the estate, share, or interest or in respect of the transfer, assignment, conveyance, mortgage, lease, or grant shall be affected by any notice of trust contained in or evidenced by the transfer, assignment, conveyance, mortgage, lease, or grant, nor shall any person be concerned to see or inquire whether the trustee company possessed lawful authority to enter into the transaction.
 
 1957 No 36 s 127
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM381485"></a>
 
@@ -1090,13 +1102,15 @@ Section [48](#DLM381749)
 
 ### 1 General
 
-This is an eprint of the Trustee Companies Act 1967. It incorporates all the amendments to the Trustee Companies Act 1967 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Trustee Companies Act 1967. It incorporates all the amendments to the Trustee Companies Act 1967 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
 
