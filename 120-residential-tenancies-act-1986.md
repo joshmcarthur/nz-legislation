@@ -9,9 +9,15 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 17 December 1986
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Housing
 
@@ -308,7 +314,7 @@ This Act shall not apply in the following cases:
 
 - (a) Where the premises are commercial premises:
 - (b) Where the whole or a substantial part of the tenant's income is derived from the use of the premises for agricultural, pastoral, horticultural, or other similar purposes:
-- (ba) Where the premises are let for a fixed-term tenancy of at least 5 years and the tenancy agreement expressly provides that this Act shall not apply:
+- (ba) Where the premises are let for a fixed-term tenancy of at least 5 years, the tenancy was granted before the commencement, on 1 January 2008, of the Property Law Act 2007, and the tenancy agreement expressly provides that this Act shall not apply:
 - (c) Where the premises constitute part of a Corrections prison or police jail:
 - (d) Where the premises constitute part of any hospital, home, or other institution for the care of sick, disabled, or aged persons:
 - (e) Where the premises constitute part of Police barracks, or Police cells and lock-ups:
@@ -328,7 +334,11 @@ This Act shall not apply in the following cases:
 - (q) Where the tenant's interest in the premises is a stratum estate in leasehold under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md):
 - (r) Where the tenancy arises wholly from or depends wholly upon the ownership by the tenant of any shares in a company that owns the premises:
 - (s) Where the tenancy agreement, not being in the nature of a domestic or family arrangement, expressly provides that the tenant will not occupy the premises personally but will sublet the premises either for commercial gain or to provide accommodation for any of the tenant's employees, and the tenancy is granted and taken genuinely for that purpose and not for the purpose of evading all or any of the provisions of this Act:
-- (t) Where the premises comprise bare land (with or without facilities) on which the tenant has the right under the tenancy agreement to place or erect a mobile home, caravan, or other means of shelter.
+- (t) Where the premises comprise bare land (with or without facilities) on which the tenant has the right under the tenancy agreement to place or erect a mobile home, caravan, or other means of shelter:
+- (u) if the tenancy has been entered into by a leasing authority under [section 7(1)(e)](../1969/141-public-bodies-leases-act-1969.md#DLM394879), (f), (g), or (h) of the Public Bodies Leases Act 1969:
+- (v) if the Maori Trustee has leased a Maori reserve or township land under [section 26](../1955/38-maori-reserved-land-act-1955.md#DLM290219) of the Maori Reserved Land Act 1955:
+- (w) if the lease provides for a perpetual right of renewal:
+- (x) if the lease is of land on which a dwellinghouse is erected and the lessee is entitled (whether beneficially or as trustee), on or before the termination of the tenancy, to remove the dwellinghouse or to receive compensation in respect of it.
 
 Residential Tenancies Act 1978–1981 (South Australia), s 7
 
@@ -336,8 +346,45 @@ Residential Tenancies Act 1978–1981 (South Australia), s 7
 
 - Paragraph (b) was substituted, as from 1 May 1996, by section [3(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373643) Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Paragraph (ba) was inserted, as from 1 December 1996, by section [3(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373643) Residential Tenancies Amendment Act 1996 (1996 No 7) but shall not apply to any tenancy that commenced before that date.
+- Section 5(ba): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Paragraph (c) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “Corrections prison or police jail” for the words “penal institution of a kind specified in section 4(1) of the Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Paragraph (j) was substituted, as from 1 April 1990, by section [230(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) Sale of Liquor Act 1989 (1989 No 63).
+- Section 5(t): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 5(u): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 5(v): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 5(w): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 5(x): added, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
+
+<a id="DLM1130100"></a>
+
+#### 5A Certain excluded long fixed-term tenancies remain subject to repealed sections of Property Law Act 1952
+
+(1) This section applies to a fixed-term tenancy of at least 5 years, and to which this Act does not apply because the tenancy—
+
+- (a) commenced before 1 December 1996 and is one to which [section 6](#DLM95005) of this Act, as repealed by [section 4(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373644) of the Residential Tenancies Amendment Act 1996, continues to apply in accordance with [section 4(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373644) of that Amendment Act; or
+- (b) commenced on or after 1 December 1996 and before 1 January 2008 (which is the date on which the Property Law Act 2007 came into force) and is one to which [section 5(ba)](#DLM95000) of this Act applies.
+
+(2) The tenancy—
+
+- (a) remains subject to [sections 104A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [104B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [107B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), and [116A to 116M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) (except section [116B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)) of the Property Law Act 1952 (the **specified sections of the 1952 Act**), so far as those sections were applicable to the tenancy immediately before the commencement, on 1 January 2008, of the Property Law Act 2007, and as if those sections had not been repealed by that Act; and
+- (b) is subject to subsections (3) to (6).
+
+(3) No covenant or agreement, whether entered into before or after the commencement, on 19 September 1975, of the Property Law Amendment Act 1975 has, from that commencement, any force or effect to deprive the lessor or lessee of any dwellinghouse of any right, power, privilege, or other benefit provided for in any of the specified sections of the 1952 Act.
+
+(4) Subsection (3) does not apply in respect of any lease of a dwellinghouse if the rent thereby reserved does not exceed 50% of the equitable rent of the dwellinghouse.
+
+(5) Subsection (6) applies to a person who makes an assertion, for the purposes of subsection (4), that the rent reserved by the lease of a dwellinghouse does not exceed 50% of the equitable rent of that dwellinghouse.
+
+(6) It is for the person to prove the assertion by showing that the rent does not exceed 50% of the equitable rent of the dwellinghouse within the preceding period of 12 months as determined by a District Court—
+
+- (a) on an application for the purpose by the person; and
+- (b) applying section 8 of the Rent Appeal Act 1973.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -1527,13 +1574,14 @@ the landlord may, on the same date, give a copy of the notice to the subtenant, 
 - (d) Without limiting paragraph [(c)](#DLM95526) of this section, but subject to paragraph [(e)](#DLM95526) of this section, in the case of a fixed-term tenancy, the mortgagee or other person shall have the same right to give notice terminating the tenancy as the landlord would have had if the tenancy had been a periodic tenancy:
 - (e) Paragraph [(d)](#DLM95526) of this section shall not apply where the mortgagee or other person is bound by the tenancy or consented in writing to its creation.
 
-(2) Subsection [(1)](#DLM95526) of this section shall apply notwithstanding anything to the contrary in the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) or the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment.
+(2) Subsection [(1)](#DLM95526) of this section shall apply notwithstanding anything to the contrary in the Property Law Act 2007 or the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment.
 
 Residential Tenancies Act, 1978-1981 (South Australia), s 61(1)(c) to (c2)
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(b) was amended, as from 1 May 1996, by section [10(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373657) Residential Tenancies Amendment Act 1996 (1996 No 7) by inserting the expression “, 21A,”.
+- Section 58(2): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -1963,7 +2011,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 (3) The Tribunal shall have jurisdiction to make an order for the recovery by any person of any residential premises to which this Act applies, or the eviction of any person from any such premises, regardless of the value of the premises or the amount of any rent payable for the premises.
 
-(4) The Tribunal shall have and may exercise, in respect of tenancy agreements, all the jurisdiction and powers conferred on the High Court by section [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) (which relates to the granting of relief to the tenant against the landlord's refusal to grant a renewal of a tenancy agreement or to assign the landlord's interest in the premises).
+(4) In respect of tenancy agreements, the Tribunal has jurisdiction to exercise, and may exercise, all the powers conferred on a court by [section 264](../2007/91-property-law-act-2007.md#DLM969472) of the Property Law Act 2007 (which relates to the granting of relief to the tenant against the landlord's refusal to enter into a renewal of a tenancy agreement or to sell the landlord's interest in the premises to the tenant).
 
 (5) The Tribunal shall not have jurisdiction to require any landlord or any tenant under a tenancy agreement to which this Act applies to pay any sum, or to do any work to a value, or otherwise to incur any expenditure, in excess of $12,000.
 
@@ -1976,6 +2024,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 <details><summary>Amendment history</summary>
 
 - Subsection (2)(o) was amended, as from 18 August 1992, by section [19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) Residential Tenancies Amendment Act 1992 (1992 No 79) by substituting the words “chief executive” for the words “Director-General”.
+- Section 77(4): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -3218,11 +3267,17 @@ The Governor-General may from time to time, by Order in Council made on the advi
 
 <a id="DLM96424"></a>
 
-#### 142 Effect on [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+#### 142 Effect of Property Law Act 2007
 
-(1) Nothing in Part [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) shall apply to any tenancy to which this Act applies.
+(1) Nothing in [Part 4](../2007/91-property-law-act-2007.md#DLM969393) of the Property Law Act 2007 applies to a tenancy to which this Act applies.
 
-(2) The provisions of Part [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), so far as they were applicable to any fixed-term tenancy or service tenancy immediately before the commencement of this Act, shall continue to apply to that tenancy, but shall be read subject to the provisions of this Act.
+(2) However, the Tribunal, in exercising its jurisdiction in accordance with [section 85](#DLM95589) of this Act, may look to [Part 4](../2007/91-property-law-act-2007.md#DLM969393) of the Property Law Act 2007 as a source of the general principles of law relating to a matter provided for in that Part (which relates to leases of land).
+
+<details><summary>Amendment history</summary>
+
+- Section 142: substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM96425"></a>
 
@@ -3328,3 +3383,17 @@ Section [144(3)](#DLM96427)
 | 1957, No 36-The Public Trust Office Act 1957 (Reprinted 1976, Vol 5, p 4361) | By omitting from section 121 the words “Notwithstanding any statutory provision or”, and substituting the words “Subject to the Residential Tenancies Act 1986 but notwithstanding any other enactment or rule of”. |
 | 1957, No 87-The [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (RS Vol 9, p 583) | By inserting in Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1, before the item relating to the Trade Marks Act 1953, the following item:<br>The Residential Tenancies Act 1986 /10/Giving false evidence. |
 | 1969, No 47—The Legal Aid Act 1969 (Reprinted 1975, Vol 3, p 2111) |  |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Residential Tenancies Act 1986. It incorporates all the amendments to the Residential Tenancies Act 1986 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
