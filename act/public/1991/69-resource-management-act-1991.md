@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 22 July 1991
 
@@ -1607,7 +1607,7 @@ and **may use** has a corresponding meaning.
 - (ca) Effected by a transfer under section [23](../1986/124-state-owned-enterprises-act-1986.md#DLM98067) of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) or a resumption under section [27D](../1986/124-state-owned-enterprises-act-1986.md#DLM98405) of that Act; or
 - (cb) Effected by any vesting in or transfer or gift of any land to the Crown or any local authority or administering body (as defined in section 2 of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)) for the purposes (other than administrative purposes) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) to that Act; or
 - (cc) Effected by transfer or gift of any land to the New Zealand Historic Places Trust or the Queen Elizabeth the Second National Trust for the purposes of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or the [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800); or
-- (d) Effected by any transfer, exchange, or other disposition of land made by an order under section [129B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) (which relates to the granting of access to land-locked land).
+- (d) Effected by any transfer, exchange, or other disposition of land made by an order under [subpart 3](../2007/91-property-law-act-2007.md#DLM969578) of Part 6 of the Property Law Act 2007 (which relates to the granting of access to landlocked land).
 
 (2) Subsection [(1)](#DLM231942) does not apply in respect of Maori land within the meaning of the [Maori Land Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) unless that Act otherwise provides.
 
@@ -1617,6 +1617,7 @@ and **may use** has a corresponding meaning.
 - Subsection (1)(c) was amended, as from 7 July 1993, by section [9(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) Resource Management Amendment Act 1993 (1993 No 65) by omitting the words “, or a resumption under section 27D of the State-Owned Enterprises Act 1986”.
 - The reference in subsection (1)(c) to “section 338 of the Maori Land Act 1993” has been substituted, as from 1 July 1993, for a reference to “section 439 of the Maori Affairs Act 1953” pursuant to section [362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) Te Ture Whenua Maori/Maori Land Act 1993 (1993 No 4).
 - Subsection (1)(ca), (cb), and (cc) were inserted, as from 7 July 1993, by section [9(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) Resource Management Amendment Act 1993 (1993 No 65).
+- Section 11(1)(d): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Subsection (2) was amended, as from 7 July 1993, by section [9(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303308) Resource Management Amendment Act 1993 (1993 No 65) by substituting the words “Maori Land Act 1993” for the words “Maori Affairs Act 1953”.
 
 </details>
@@ -18933,12 +18934,14 @@ The Minister of Conservation may—
 
 ### 1 General
 
-This is an eprint of the Resource Management Act 1991. It incorporates all the amendments to the Resource Management Act 1991 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Resource Management Act 1991. It incorporates all the amendments to the Resource Management Act 1991 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 [Resource Management Amendment Act 2007](../2007/77-resource-management-amendment-act-2007.md#DLM968504) (2007 No 77)
