@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Trustee Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 25 October 1956
 
@@ -736,9 +736,11 @@ the security shall be deemed to be an investment that could properly be made in 
 - (a) In the case of a sale of the land or a lease thereof with an optional or compulsory purchasing clause, the sale price for the land is not less than the value thereof as so ascertained:
 - (b) In the case of an exchange, it is prudent for the trustee to make the exchange, having regard to the respective values (as so ascertained) of the pieces of land being exchanged, the interests of the beneficiaries to whom he is responsible, and all the circumstances of the case.
 
-(6A) Where a person dies intestate as to any personal chattels within the meaning of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) and leaves a husband or wife, or a surviving de facto partner (as defined in section [2(1)](../1969/52-administration-act-1969.md#DLM392635) of that Act) entitled to succeed on the intestacy, the trustee of the intestate's estate must not, without the consent of the Court or of the husband or wife or partner, sell those chattels, unless a sale is required for purposes of administration owing to want of other assets.
+(6A) Where a person dies intestate as to any personal chattels within the meaning of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) and leaves a husband or wife, or civil union partner, or a surviving de facto partner (as defined in section [2(1)](../1969/52-administration-act-1969.md#DLM392635) of that Act) entitled to succeed on the intestacy, the trustee of the intestate's estate must not, without the consent of the Court or of the husband or wife, civil union partner, or surviving de facto partner, sell those chattels, unless a sale is required for purposes of administration owing to want of other assets.
 
 (6AA) If there is more than 1 person whose consent would be required under subsection [(6A)](#DLM305099), the consent of each of them is required.
+
+(6AB) If, under a marriage settlement of land, there is a tenant for life in possession, a trustee may exercise a power conferred by subsection (1)(a) or (b) only at the request in writing of the tenant for life.
 
 (6B) Where upon inquiry the Court is satisfied that a partition of the real estate of a deceased person would be advantageous to the parties interested therein, the Court may order a partition or may appoint one or more arbitrators to effect a partition, and to exercise in regard thereto, under its directions and control, such powers as it thinks fit; and if the report and final award of the arbitrator are approved by the Court, the trustee shall, by conveyance or transfer, give effect to the same accordingly.
 
@@ -759,6 +761,8 @@ Provided that this subsection shall not apply to any property of a wasting or sp
 - Subsections (6A) and (6B) were inserted by section 6(2) of the Trustee Amendment Act 1968.
 - In subsection (6A), the Administration Act 1969 has been substituted for the repealed Administration Act 1952.
 - Subsection (6A) was substituted, and subsection (6AA) was inserted, as from 1 February 2002, by section [12](../2001/6-administration-amendment-act-2001.md#DLM88139) Administration Amendment Act 2001 (2001 No 6).
+- Section 14(6A): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 14(6AB): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Subsection (7) was added by section 5 of the Trustee Amendment Act 1957.
 - Subsection (7) (that part before the proviso) was amended by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of 1988 No 119.
 
@@ -2715,12 +2719,14 @@ Section [89(2)](#DLM305825)
 
 ### 1 General
 
-This is an eprint of the Trustee Act 1956. It incorporates all the amendments to the Trustee Act 1956 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Trustee Act 1956. It incorporates all the amendments to the Trustee Act 1956 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 240, 241](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401903)
