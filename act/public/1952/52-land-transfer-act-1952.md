@@ -9,9 +9,15 @@ assent: "1952-10-23"
 
 # Land Transfer Act 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/52-land-transfer-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/52-land-transfer-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/52/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/52-land-transfer-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/52-land-transfer-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/52/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 23 October 1952
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Land Transfer Act is administered in the Ministry of Justice.
 
@@ -1887,19 +1893,19 @@ Where the Registrar issues a certificate of title for any access strip under sec
 
 #### 90F Creating and noting land covenants
 
-(1) Any covenant that may be contained in an instrument to which section [126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) applies—
+(1) Any covenant that may be contained in an instrument to which [section 307](../2007/91-property-law-act-2007.md#DLM969536) of the Property Law Act 2007 applies—
 
 - (a) may also be created in the same way as an easement may be created under section [90A](#DLM270638) or section [90B](#DLM270647); but
-- (b) subject to section [126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), has effect only as a deed *inter partes*.
+- (b) subject to [section 307](../2007/91-property-law-act-2007.md#DLM969536) of the Property Law Act 2007, has effect only as a deed *inter partes*.
 
 (2) Sections [90A to 90E](#DLM270638) apply with any necessary modifications to covenants created under subsection [(1)](#DLM270670), subject to the following exceptions:
 
 - (a) sections [90A(5)](#DLM270638) and [90B(6)](#DLM270647) operate only to create covenants with effect only as a deed *inter partes*:
 - (b) sections [90A(6)](#DLM270638) and [90B(7)](#DLM270647) do not apply.
 
-(3) Sections [63 to 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), and [126G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) apply to covenants created under subsection [(1)](#DLM270670).
+(3) [Sections 4](../2007/91-property-law-act-2007.md#DLM968969), [8(1) and (2)(c)](../2007/91-property-law-act-2007.md#DLM969113), [23(2)](../2007/91-property-law-act-2007.md#DLM969136), [275 to 279](../2007/91-property-law-act-2007.md#DLM969490), [301 to 307](../2007/91-property-law-act-2007.md#DLM969530), and [316 to 318](../2007/91-property-law-act-2007.md#DLM969553) of the Property Law Act 2007 apply to covenants created under subsection [(1)](#DLM270670).
 
-(4) A notification under section [126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) does not give a covenant created under subsection [(1)](#DLM270670) any greater force than it would have had if created in some other way.
+(4) A notification under [section 307](../2007/91-property-law-act-2007.md#DLM969536) of the Property Law Act 2007 does not give a covenant created under subsection [(1)](#DLM270670) any greater force than it would have had if created in some other way.
 
 (5) Subsection [(4)](#DLM270670) is for the avoidance of doubt.
 
@@ -1908,6 +1914,10 @@ Where the Registrar issues a certificate of title for any access strip under sec
 - Sections 90B to 90F were inserted, as from 29 September 1961, by section 3 Land Transfer Amendment Act 1961 (1961 No 9).
 - Sections 90 to 90F were substituted, as from 26 August 2002, by section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11). *See* section [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) (2002 No 11) as to the transitional provisions relating to easements. See clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/216-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) [Land Transfer (Computer Registers And Electronic Lodgement) Amendment Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/216-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) (SR 2002/216).
 - Subsection (1) was substituted, as from 17 May 2005, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md) Land Transfer Amendment Act 2005 (2005 No 58).
+- Section 90F(1): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 90F(1)(b): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 90F(3): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 90F(4): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -1965,19 +1975,13 @@ The Registrar, upon cancelling any grant or certificate by endorsement as afores
 
 #### 96 Implied covenant in transfer of equity of redemption
 
-(1) In every transfer of land subject to a mortgage there shall be implied a covenant on the part of the transferee to and with the transferor to pay the interest or other payments thereafter to become due by virtue of that mortgage at the time and in manner therein specified for payment thereof, and to pay the principal sum when and as the same becomes due, and to keep harmless and indemnified the transferor in respect of all such payments, and in respect of all liability on account of the future observance of the covenants and conditions on the part of the transferor in the mortgage expressed or implied.
-
-(2) Nothing in this section shall render an executor or administrator or trustee personally liable in respect of the estate of a deceased person or in respect of the property subject to a trust, as the case may be, except to the extent of the property under his control as such executor or administrator or trustee:
-
-Provided that this subsection shall not apply unless, before the execution of the transfer, or, in the case of a transfer executed for the purpose of carrying into effect a contract of sale and purchase between the parties, before the execution of the contract by the transferor, the transferor receives from the transferee or some person acting in his behalf notice in writing of the capacity in which the transferee is acquiring the land.
-
-1915 No 35 s 88
-
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 7 October 1966, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/37-land-transfer-amendment-act-1966.md) Land Transfer Amendment Act 1966 (1966 No 37). *See* also section [11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) of the [Land Transfer Amendment Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) (1963 No 61).
+- Section 96: repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM270682"></a>
 
@@ -1997,9 +2001,13 @@ Provided that nothing in this section shall prevent a Court of competent jurisdi
 
 #### 98 Implied covenants in transfer of lease
 
-In every transfer of a lease as aforesaid there shall be implied a covenant by and on the part of the transferee with the transferor that the transferee will thenceforth pay the rent by the said lease reserved, and observe and perform all the covenants in the said lease expressed or implied on the part of the lessee to be observed and performed; and will indemnify and keep harmless the transferor and his representatives from and against all action, suits, claims, and expenses in respect of the non-payment of the said rent, or the breach or non-observance or non-performance of the said covenants or any of them.
+<details><summary>Amendment history</summary>
 
-1915 No 35 s 91
+- Section 98: repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM270684"></a>
 
@@ -2072,7 +2080,7 @@ A mortgage under this Act shall have effect as security, but shall not operate a
 - (b) the person who is to take the mortgage; and
 - (c) the nature of the debt secured by the mortgage; and
 - (d) the covenants and conditions (if any); and
-- (e) the priority amount under section [80A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) (if any).
+- (e) the stated priority limit under [section 92](../2007/91-property-law-act-2007.md#DLM969256) of the Property Law Act 2007 (if any).
 
 (3) A mortgage instrument must be executed by the registered proprietor.
 
@@ -2091,6 +2099,7 @@ A mortgage under this Act shall have effect as security, but shall not operate a
 <details><summary>Amendment history</summary>
 
 - Sections 101 to 103 were substituted, as from 26 August 2002, by section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/216-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) [Land Transfer (Computer Registers And Electronic Lodgement) Amendment Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/216-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) (SR 2002/216).
+- Section 101(2)(e): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -2162,30 +2171,27 @@ A mortgage under this Act shall have effect as security, but shall not operate a
 
 #### 104 Application of purchase money
 
-(1) The purchase money to arise from the sale by the mortgagee of any mortgaged land, estate, or interest shall be applied—
-
-- (a) Firstly, in payment of the expenses occasioned by the sale:
-- (b) Secondly, in payment of the money then due or owing to the mortgagee:
-- (c) Thirdly, in payment of subsequent registered mortgages or encumbrances (if any) in the order of their priority:
-- (d) Fourthly, the surplus (if any) shall be paid to the mortgagor.
-
-(2) Where the surplus cannot be paid to the mortgagor by reason of his not being found after reasonable inquiry by the mortgagee as to his whereabouts, the surplus may be paid to the Secretary to the Treasury in accordance with section [102A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), and the provisions of that section shall apply accordingly.
-
-1915 No 35 s 108
-
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 8 December 1971, by section 3(2) Property Law Amendment Act 1971 (1971 No 121).
+- Section 104: repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM271007"></a>
 
 #### 105 Transfer by mortgagee
 
-Upon the registration of any transfer executed by a mortgagee for the purpose of any such sale as aforesaid, the estate or interest of the mortgagor therein expressed to be transferred shall pass to and vest in the purchaser, freed and discharged from all liability on account of the mortgage, or of any estate or interest except an estate or interest created by any instrument which has priority over the mortgage or which by reason of the consent of the mortgagee is binding on him.
+Upon the registration of any transfer executed by a mortgagee for the purpose of exercising a power of sale over any land, the estate or interest of the mortgagor therein expressed to be transferred shall pass to and vest in the purchaser, freed and discharged from all liability on account of the mortgage, or of any estate or interest except an estate or interest created by any instrument which has priority over the mortgage or which by reason of the consent of the mortgagee is binding on him.
 
 1915 No 35 s 109; 1939 No 7 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 105: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 ### Rights and remedies of mortgagees
 
@@ -2193,29 +2199,37 @@ Upon the registration of any transfer executed by a mortgagee for the purpose of
 
 #### 106 Mortgagee may, after default, enter into possession
 
-The mortgagee, upon default in payment of the principal sum, interest, annuity, or rentcharge secured by any mortgage, or of any part thereof, may enter into possession of the mortgaged land by receiving the rents and profits thereof, or may bring an action for possession of the said land either before or after entering into the receipt of the rents and profits thereof, and either before or after any sale of the land is effected under the power of sale given or implied in his mortgage.
+<details><summary>Amendment history</summary>
 
-1915 No 35 s 105
+- Section 106: repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM271010"></a>
 
 #### 107 Mortgagee may distrain on tenant to the amount of his rent
 
-Besides his remedy against the mortgagor, every mortgagee shall be entitled, after the principal sum, interest, annuity, or rentcharge, or any part thereof, has become in arrear for 21 days, and after 7 days have elapsed from the date of application for the payment thereof to the occupier or tenant, to enter upon the mortgaged land and distrain and sell the goods and chattels of that occupier or tenant, and to retain thereout the money so in arrear and all costs and expenses occasioned by the distress and sale:
+<details><summary>Amendment history</summary>
 
-Provided that no occupier or tenant occupying the land shall be liable to pay to any mortgagee a greater sum than the amount of rent which, at the time of making the distress, is then due from the occupier or tenant to the mortgagor, or to the person claiming the said land under the mortgagor, and any amount so paid shall be held to be *pro tanto* in satisfaction of the said rent.
+- Section 107: repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
-1915 No 35 s 106
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM271011"></a>
 
 #### 108 Mortgagee to have remedies of a lessor for recovery of premises
 
-(1) Every mortgagee of land under this Act shall, as against the mortgagor and those claiming through or under him, if default has been made in payment of the interest or annual or principal sum secured by any mortgage or any part thereof for the time specified expressly or by statutory implication in the instrument, have all the like remedies for obtaining possession of the mortgaged land as are by law given to a landlord against a lessee or tenant whose term is expired or rent in arrear.
+<details><summary>Amendment history</summary>
 
-(2) No right of recovery of possession by any lessor or mortgagee of land under this Act shall extend to bar the right of any mortgagee of any lease or any part thereof who is not in possession, if that mortgagee pays all rent in arrear and all costs and damages sustained by the lessor or person entitled to exercise that right of recovery, and performs all the covenants and agreements which on the part and behalf of the first lessee are and ought to be performed.
+- Section 107: repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
-1915 No 35 ss 118, 119
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM271012"></a>
 
@@ -2239,9 +2253,13 @@ Provided that no occupier or tenant occupying the land shall be liable to pay to
 
 #### 110 Mortgagee of leasehold after entry liable for rent
 
-Every mortgagee of leasehold land under this Act, or any person claiming the land as a purchaser or otherwise from or under any such mortgagee, after entering into possession of the land or the rents and profits thereof, shall, during that possession and to the extent of any rents and profits which may be received by him, become and be subject and be liable to the lessor of the land, or the person for the time being entitled to the lessor's estate or interest in the land, to the same extent as the lessee or tenant was subject to and liable for prior to that mortgagee or other person entering into possession of the land or the rents and profits thereof.
+<details><summary>Amendment history</summary>
 
-1915 No 35 s 120.
+- Section 110: repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
+
+*\[Repealed\]*
 
 ### Discharge of mortgage
 
@@ -2276,7 +2294,7 @@ Every mortgagee of leasehold land under this Act, or any person claiming the lan
 
 #### 112 Discharge of mortgage where remedies thereunder are statute barred
 
-(1) Notwithstanding anything to the contrary in section [64](#DLM270471) of this Act, on application made to the High Court by the registered proprietor of any estate or interest in land that is subject to a registered mortgage, the Court, if it is satisfied that any action by the mortgagee for payment of the money secured by the mortgage would be barred by the provisions of the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) or any other statute of limitation, and that but for the provisions of the said section 64 the remedies of the mortgagee in respect of the mortgaged land would be likewise barred, may, in its discretion, make an order directing the mortgage to be discharged, and upon the production of an office copy of the order the Registrar shall enter a memorandum thereof in the register and on the outstanding instrument of title, and when the entry is made the mortgage shall be deemed to be discharged.
+(1) Notwithstanding anything to the contrary in section [64](#DLM270471) of this Act, on application made to the High Court by the registered proprietor of any estate or interest in land that is subject to a registered mortgage, the Court, if it is satisfied that any action by the mortgagee for payment of the moneys secured by the mortgage would be barred by the provisions of the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) or any other statute of limitation, and that but for the provisions of the said section 64 the remedies of the mortgagee in respect of the mortgaged land would be likewise barred, may, in its discretion, make an order directing the mortgage to be discharged, and upon the production of an office copy of the order the Registrar shall enter a memorandum thereof in the register and on the outstanding instrument of title, and when the entry is made the mortgage shall be deemed to be discharged.
 
 (2) Before making any order under this section the Court may direct such notice to be given by public advertisement or otherwise as it thinks fit, and may direct any person to be served with notice of the proceedings.
 
@@ -2320,7 +2338,7 @@ Upon proof of the death of the annuitant, or of the occurrence of the event or c
 
 #### 115 Form and registration of leases
 
-(1) A lease instrument is required for the purposes of registering under this Act the lease or demise of any land for a life or lives, or for a term of not less than 3 years.
+(1) A lease instrument is required for the purposes of registering under this Act the lease or demise of any land.
 
 (2) A lease instrument must contain the following information:
 
@@ -2337,11 +2355,13 @@ Upon proof of the death of the annuitant, or of the occurrence of the event or c
 
 (4) If the land or estate or interest to be leased is subject to a mortgage, the consent of the mortgagee must be obtained.
 
-(5) A lease instrument may be registered even though it is for a term of less than 3 years, but no lease or agreement for lease for a period less than 3 years is void merely because no lease instrument has been executed or registered.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Sections 115 and 116 were substituted, as from 26 August 2002, by section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/216-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) [Land Transfer (Computer Registers And Electronic Lodgement) Amendment Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/216-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) (SR 2002/216).
+- Section 115(1): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 115(5): repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -2750,13 +2770,14 @@ the licensee under the new licence may, on applying for registration of the new 
 (2) On the registration of the new licence, the Registrar must record against it the mortgage or mortgages specified in the request in the order of their registered priority, and in that event—
 
 - (a) The new licence shall be deemed to be subject to the mortgage or mortgages; and
-- (b) Section [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) applies as if the licensee had acquired the licence by conveyance or transfer subject to the mortgage or mortgages recorded against it.
+- (b) [subpart 8](../2007/91-property-law-act-2007.md#DLM969389) of Part 3 of the Property Law Act 2007 applies as if the licensee had acquired the licence by conveyance or transfer subject to the mortgage or mortgages recorded against it.
 
 (3) References in any mortgage or mortgages recorded against a new licence pursuant to this section to the licence or to the estate or interest of the licensee under it shall be deemed to be references to the new licence or, as the case may be, to the estate or interest of the licensee under it.
 
 <details><summary>Amendment history</summary>
 
 - Part 7A (comprising sections 121A to 121P) was inserted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 121L(2)(b): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -3127,7 +3148,7 @@ So long as a caveat under section [136](#DLM271225) remains in force the Registr
 
 - (a) The transfer is expressed to be made in pursuance of either—
   - (i) A power of sale conferred on the transferor by virtue of a registered mortgage of that estate or interest; or
-  - (ii) The power conferred on the Registrar of the High Court by section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) in respect of a registered mortgage of that estate or interest—
+  - (ii) The power conferred on the Registrar of the High Court by [section 196](../2007/91-property-law-act-2007.md#DLM969382) of the Property Law Act 2007 in respect of a registered mortgage of that estate or interest—
 
   (in either case hereafter in this subsection referred to as the empowering mortgage); and
 
@@ -3155,6 +3176,7 @@ So long as a caveat under section [136](#DLM271225) remains in force the Registr
 - Section 141 was substituted, as from 4 November 1982, by section 2 Land Transfer Amendment Act 1982 (1982 No 22).
 - Subsection (1) was amended, as from 17 May 2005, by section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md) Land Transfer Amendment Act 2005 (2005 No 58) by substituting the words “under section 137” for the words “in form N”.
 - Subsection (3)(a) was substituted, as from 11 June 1985, by section 2 Land Transfer Amendment Act 1985 (1985 No 90).
+- Section 141(3)(a)(ii): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Subsection (3)(d) was repealed, as from 26 August 2002, by section [50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/216-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) [Land Transfer (Computer Registers And Electronic Lodgement) Amendment Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/216-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) (SR 2002/216).
 - Subsection (4) was amended, as from 1 February 1999, by section 43(1) Land Transfer (Automation) Amendment Act 1998 (1998 No 123) by omitting the words “District Land”.
 - Subsection (5) was inserted, as from 26 August 2002, by section [50(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/216-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) [Land Transfer (Computer Registers And Electronic Lodgement) Amendment Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/216-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) (SR 2002/216).
@@ -3677,13 +3699,14 @@ If a certification has been given in relation to an instrument to which section 
 - (a) the instrument had been made in writing; and
 - (b) the instrument had been duly executed by every party specified for the purpose in regulations made under this Act.
 
-(4) When an instrument certified under section [164A](#DLM271617) is registered, the provisions of section [49A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) must be regarded as having been fully satisfied.
+(4) When an instrument certified under section [164A](#DLM271617) is registered, the provisions of [section 25](../2007/91-property-law-act-2007.md#DLM969144) of the Property Law Act 2007 must be regarded as having been fully satisfied.
 
 (5) Subsection [(4)](#DLM271625) is for the avoidance of doubt.
 
 <details><summary>Amendment history</summary>
 
 - Sections 164A to 164E were inserted, as from 1 June 2002, by section [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 164E(4): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -3978,7 +4001,7 @@ the amount of that compensation, together with all costs incurred in testing or 
 
 (2) A certificate signed by the Minister of Finance, verifying the fact of any payment out of the Crown Bank Account, shall be prima facie proof that such payment was made as aforesaid.
 
-(3) All money recovered in any action as aforesaid shall be paid to the credit of the Crown Bank Account.
+(3) All moneys recovered in any action as aforesaid shall be paid to the credit of the Crown Bank Account.
 
 1915 No 35 s 190; 1930 No 6 s 53(3), (4); [1931 No 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/5-finance-act-1931-no-2.md) s [25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/5-finance-act-1931-no-2.md)
 
@@ -5229,9 +5252,13 @@ Any declaration made for the purposes of this Act may be made before a Justice o
 
 #### 244 Property Law Act 1952 to be subject to this Act
 
-The [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) shall, as regards land under this Act, be read and construed so as not to conflict with the provisions of this Act.
+<details><summary>Amendment history</summary>
 
-1915 No 35 s 1(2)
+- Section 244: repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM272483"></a>
 
@@ -5536,10 +5563,16 @@ Section [90A(2)](#DLM270638)
 
 Section [103](#DLM271000)
 
-- (1) That the mortgagor will duly and punctually pay all principal, interest, and other money secured by and will perform and observe all the covenants and conditions contained or implied in any mortgage having priority to the postponed mortgage.
-- (2) That if the mortgagor makes default in the payment of any money secured by or in the performance or observance of any of the covenants and conditions contained or implied in any mortgage having priority to the postponed mortgage, it shall be lawful for but not obligatory upon the mortgagee to pay that money and perform or observe those covenants or conditions, and the provisions of paragraph [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of Schedule 4 to the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) shall, with the necessary modifications, apply with respect to all money so paid and all expenses incurred in performing or observing the covenants or conditions of the prior mortgage.
+- (1) That the mortgagor will duly and punctually pay all principal, interest, and other moneys secured by and will perform and observe all the covenants and conditions contained or implied in any mortgage having priority to the postponed mortgage.
+- (2) That if the mortgagor makes default in the payment of any moneys secured by or in the performance or observance of any of the covenants and conditions contained or implied in any mortgage having priority to the postponed mortgage, it shall be lawful for but not obligatory upon the mortgagee to pay those moneys and perform or observe those covenants or conditions, and [clause 10](../2007/91-property-law-act-2007.md#DLM969666) of Part 1 of Schedule 2 of the Property Law Act 2007 applies (with all necessary modifications) to all moneys so paid and all expenses incurred in performing or observing the covenants or conditions of the prior mortgage.
 - (3) That compliance with the provisions of any mortgage having priority to the postponed mortgage which relate to insurance against loss or damage by fire or earthquake shall be deemed, so far as it extends, to be compliance with any provisions as to such insurance contained or implied in the postponed mortgage.
 - (4) That any provisions in the postponed mortgage referring to any particular mortgage having priority thereto shall be deemed to refer to any mortgage at any time having priority to the postponed mortgage.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 paragraph (2): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM272837"></a>
 
@@ -5547,18 +5580,24 @@ Section [103](#DLM271000)
 
 Section [155](#DLM271283)
 
-- The words **will insure** imply that the covenantor will insure, in the joint names of the covenantor and covenantee, and, so long as the term expressed in the instrument has not expired, will keep insured in those joint names in some public insurance office, to be approved by the covenantee, against loss or damage by fire to the full amount specified in the instrument, or, if no amount is specified, then to their full insurable value, all buildings, tenements, or premises erected on the land and of a nature or kind capable of being insured against loss or damage by fire; and that the covenantor will, at the request of the covenantee, hand over to and deposit with him the policy of every such insurance, and produce to him the receipt or receipts for the annual or other premiums payable on account thereof; and also that all money to be received under or by virtue of any such insurance shall, in the event of loss or damage by fire, be laid out and expended in making good the loss or damage: Provided also that if default is made in the observance or performance of the last-mentioned covenant, it shall be lawful for the covenantee, without prejudice nevertheless to, and concurrently with, the powers granted him by the instrument or by this Act provided, to insure those buildings, tenements, and premises, and the costs and charges of that insurance shall, until the covenantor's liability under the instrument is discharged, be a charge upon the said land.
+- The words **will insure** imply that the covenantor will insure, in the joint names of the covenantor and covenantee, and, so long as the term expressed in the instrument has not expired, will keep insured in those joint names in some public insurance office, to be approved by the covenantee, against loss or damage by fire to the full amount specified in the instrument, or, if no amount is specified, then to their full insurable value, all buildings, tenements, or premises erected on the land and of a nature or kind capable of being insured against loss or damage by fire; and that the covenantor will, at the request of the covenantee, hand over to and deposit with him the policy of every such insurance, and produce to him the receipt or receipts for the annual or other premiums payable on account thereof; and also that all moneys to be received under or by virtue of any such insurance shall, in the event of loss or damage by fire, be laid out and expended in making good the loss or damage: Provided also that if default is made in the observance or performance of the last-mentioned covenant, it shall be lawful for the covenantee, without prejudice nevertheless to, and concurrently with, the powers granted him by the instrument or by this Act provided, to insure those buildings, tenements, and premises, and the costs and charges of that insurance shall, until the covenantor's liability under the instrument is discharged, be a charge upon the said land.
 - The words **paint outside every alternate year** imply that the covenantor will in every alternate year during the continuance of the term mentioned in the instrument paint all the outside woodwork and ironwork belonging to the hereditaments and premises mentioned in the instrument with 2 coats of proper oil colours in a workmanlike manner.
 - The words **paint and paper inside every third year** imply that the covenantor will in every third year during the continuance of the term mentioned in the instrument paint the inside wood, iron, and other works then or usually painted, with 2 coats of proper oil colours in a workmanlike manner, and also repaper with paper of equal quality such parts of the premises as are then papered, and also wash, stop, whiten, or colour such parts of the premises as are then whitened or coloured respectively.
 - The words **will fence** imply that the covenantor will, during the continuance of the term mentioned in the instrument, erect and put up on the boundaries of the land therein mentioned, or upon the boundaries upon which no substantial fence then exists, a good and substantial fence.
 - The word **cultivate** implies that the covenantor will at all times during the continuance of the term mentioned in the instrument cultivate, use, and manage, in a proper and husbandlike manner, all such parts of the land therein mentioned as are or shall be broken up or converted into tillage, and will not impoverish or waste the same.
 - The words **That the lessee will not use the said premises as a shop** imply that the covenantor will not convert, use, or occupy the hereditaments and premises mentioned in the instrument, or any part thereof, into or as a shop, warehouse, or other place for carrying on any trade or business whatsoever, or permit or suffer the said hereditaments and premises, or any part thereof, to be used for any such purpose, or otherwise than as a private dwellinghouse, without the consent in writing of the covenantee.
 - The words **will not carry on offensive trades** imply that no noxious noisome, or offensive art, trade, business, or occupation or calling shall at any time during the said term be used, exercised, carried on, permitted, or suffered by the covenantor in or upon the hereditaments and premises mentioned in the instrument, and that no act, matter, or thing whatsoever shall at any time during the said term be done in or upon the said hereditaments and premises, or any part thereof, which shall or may be or grow to the annoyance, nuisance, grievance, damage, or disturbance of the occupiers or owners of the adjoining lands and hereditaments.
-- The words **will not without leave assign or sublet** imply, subject always to Part [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), that the covenantor will not, during the continuance of the term mentioned in the instrument, assign, transfer, demise, sublet, or set over, or otherwise by any act or deed procure the lands or premises therein mentioned, or any of them, or any part thereof, to be assigned, transferred, demised, sublet, or set over unto any person whomsoever without the consent in writing of the covenantee first had and obtained.
+- The words **will not without leave assign or sublet** imply, subject always to [Part 4](../2007/91-property-law-act-2007.md#DLM969393) of the Property Law Act 2007, that the covenantor will not, during the continuance of the term mentioned in the instrument, assign, transfer, demise, sublet, or set over, or otherwise by any act or deed procure the lands or premises therein mentioned, or any of them, or any part thereof, to be assigned, transferred, demised, sublet, or set over unto any person whomsoever without the consent in writing of the covenantee first had and obtained.
 - The words **will not cut timber** imply that the covenantor will not cut down, fell, injure, or destroy any growing or living timber or timberlike trees standing and being upon the hereditaments and premises mentioned in the instrument, without the consent in writing of the covenantee.
 - The words **will carry on the business of a publican and conduct the same in an orderly manner** imply that the covenantor will at all times during the continuance of the term mentioned in the instrument use, exercise, and carry on in and upon the premises therein mentioned the trade or business of a licensed victualler or publican and retailer of spirits, wines, ale, beer, and porter, and keep open and use the messuage, tenement, or inn and buildings standing and being upon the land mentioned in the instrument as and for an inn or publichouse for the reception, accommodation, or entertainment of travellers, guests, and other persons resorting thereto or frequenting the same, and manage and conduct that trade or business in a quiet and orderly manner; and will not do, commit, or permit, or suffer to be done or committed, any act, matter, or thing whatsoever whereby, or by means whereof, any licence shall or may be forfeited, or become void, or liable to be taken away, suppressed, or suspended in any manner howsoever.
 - The words **will apply for renewal of licence** imply that the covenantor will from time to time during the continuance of the term mentioned in the instrument, at the proper times for that purpose, apply for and endeavour to obtain at his own expense all such licences as are or may be necessary for carrying on the trade or business of a licensed victualler or publican in and upon the hereditaments and premises mentioned in the instrument, and keeping the therein-mentioned messuage, tenement, or inn open as and for an inn or public house.
 - The words **will facilitate the transfer of licence** imply that the covenantor will, at the expiration or other sooner determination of the term mentioned in the instrument, sign and give such notice or notices, and allow such notice or notices of a renewal or transfer of any licence as may be required by law to be affixed to the therein-mentioned messuage, tenement, or inn, to be thereto affixed, and remain so affixed during such time or times as are necessary or expedient in that behalf; and generally will do and perform all such further acts, matters, and things as are necessary to enable the covenantee or any other person authorised by him to obtain the renewal of any licence, or any new licence, or the transfer of any licence then existing and in force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 **will not without leave assign or sublet**: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM272850"></a>
 
@@ -5655,3 +5694,17 @@ Section [245](#DLM272483)
 - The item relating to the Land Transfer (Foreign Governments) Act 1945 was inserted, as from 1 January 1953, by section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/90-finance-act-1954.md) Finance Act 1954 (1954 No 90).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transfer Act 1952. It incorporates all the amendments to the Land Transfer Act 1952 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
