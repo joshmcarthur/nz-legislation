@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2007-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 1 November 1961
 
@@ -1925,7 +1925,13 @@ he may by a written order signed by him give to any member of the Police the lik
 
 Criminal Code (1954), s 52 (Canada)
 
-### Seditious offences
+### Offence of oath to commit offence
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 January 2008, by [section 4](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981008) of the Crimes (Repeal of Seditious Offences) Amendment Act 2007 (2007 No 96).
+
+</details>
 
 <a id="DLM328548"></a>
 
@@ -1945,76 +1951,61 @@ Criminal Code (1954), s 52 (Canada)
 
 #### 81 Seditious offences defined
 
-(1) A seditious intention is an intention—
+<details><summary>Amendment history</summary>
 
-- (a) To bring into hatred or contempt, or to excite disaffection against, Her Majesty, or the Government of New Zealand, or the administration of justice; or
-- (b) To incite the public or any persons or any class of persons to attempt to procure otherwise than by lawful means the alteration of any matter affecting the Constitution, laws, or Government of New Zealand; or
-- (c) To incite, procure, or encourage violence, lawlessness, or disorder; or
-- (d) To incite, procure, or encourage the commission of any offence that is prejudicial to the public safety or to the maintenance of public order; or
-- (e) To excite such hostility or ill will between different classes of persons as may endanger the public safety.
+- Section 81: repealed, on 1 January 2008, by [section 5](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981009) of the Crimes (Repeal of Seditious Offences) Amendment Act 2007 (2007 No 96).
 
-(2) Without limiting any other legal justification, excuse, or defence available to any person charged with any offence, it is hereby declared that no one shall be deemed to have a seditious intention only because he intends in good faith—
+</details>
 
-- (a) To show that Her Majesty has been misled or mistaken in her measures; or
-- (b) To point out errors or defects in the Government or Constitution of New Zealand, or in the administration of justice; or to incite the public or any persons or any class of persons to attempt to procure by lawful means the alteration of any matter affecting the Constitution, laws, or Government of New Zealand; or
-- (c) To point out, with a view to their removal, matters producing or having a tendency to produce feelings of hostility or ill will between different classes of persons.
-
-(3) A seditious conspiracy is an agreement between 2 or more persons to carry into execution any seditious intention.
-
-(4) For the purposes of sections [83 to 85](#DLM328555) of this Act,—
-
-**To publish** means to communicate to the public or to any person or persons, whether in writing, or orally, or by any representation, or by any means of reproduction whatsoever
-
-**Statement** includes words, writing, pictures, or any significant expression or representation whatsoever; and also includes any reproduction, by any means whatsoever, of any statement.
-
-1908 No 32 s 118(1), (2), (5)
+*\[Repealed\]*
 
 <a id="DLM328554"></a>
 
 #### 82 Seditious conspiracy
 
-Every one is liable to imprisonment for a term not exceeding 2 years who is a party to any seditious conspiracy.
+<details><summary>Amendment history</summary>
 
-1908 No 32 s 119
+- Section 82: repealed, on 1 January 2008, by [section 5](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981009) of the Crimes (Repeal of Seditious Offences) Amendment Act 2007 (2007 No 96).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM328555"></a>
 
 #### 83 Seditious statements
 
-Every one is liable to imprisonment for a term not exceeding 2 years who makes or publishes, or causes or permits to be made or published, any statement that expresses any seditious intention.
+<details><summary>Amendment history</summary>
 
-1908 No 32 ss 118(3), (4), 119
+- Section 83: repealed, on 1 January 2008, by [section 5](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981009) of the Crimes (Repeal of Seditious Offences) Amendment Act 2007 (2007 No 96).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM328556"></a>
 
 #### 84 Publication of seditious documents
 
-(1) Every one is liable to imprisonment for a term not exceeding 2 years who, with a seditious intention,—
+<details><summary>Amendment history</summary>
 
-- (a) Prints, publishes, or sells; or
-- (b) Distributes or delivers to the public or to any person or persons; or
-- (c) Causes or permits to be printed, published, or sold, or to be distributed or delivered as aforesaid; or
-- (d) Has in his possession for sale, or for distribution or delivery as aforesaid; or
-- (e) Brings or causes to be brought or sent into New Zealand,—
+- Section 84: repealed, on 1 January 2008, by [section 5](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981009) of the Crimes (Repeal of Seditious Offences) Amendment Act 2007 (2007 No 96).
 
-any document, statement, advertisement, or other matter that expresses any seditious intention.
+</details>
 
-(2) Any constable may seize any document, statement, or advertisement, or any other written or printed matter, in respect of which an offence under this section is committed or is reasonably suspected by him to have been committed.
-
-1908 No 32 ss 118(4), 119
+*\[Repealed\]*
 
 <a id="DLM328557"></a>
 
 #### 85 Use of apparatus for making seditious documents or statements
 
-Every one is liable to imprisonment for a term not exceeding 2 years who, having in his possession or under his control any printing press, or any mechanical, photographic, or electrical apparatus, or any other apparatus whatsoever,—
+<details><summary>Amendment history</summary>
 
-- (a) Uses it; or
-- (b) Causes or permits it to be used—
+- Section 85: repealed, on 1 January 2008, by [section 5](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981009) of the Crimes (Repeal of Seditious Offences) Amendment Act 2007 (2007 No 96).
 
-for printing, making, or publishing, or for facilitating the printing, making, or publishing of, any document, statement, advertisement, or other matter that expresses or will express any seditious intention.
+</details>
 
-1908 No 32 ss 118(4), 119
+*\[Repealed\]*
 
 ### Unlawful assemblies, riots, and breaches of the peace
 
@@ -11353,7 +11344,7 @@ s [312D(1)](#DLM330958)
 
 ### 1 General
 
-This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Crimes Act 1961 as at 20 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Crimes Act 1961 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -11362,5 +11353,7 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 47](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034486)
+
+Crimes (Repeal of Seditious Offences) Amendment Act 2007 (2007 No 96): [sections 4](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981008) and [5](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981009)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
