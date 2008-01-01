@@ -2,15 +2,28 @@
 title: "Distress For Rent Act 1737"
 work: "act/imperial/1737/19"
 number: "1737 No 19"
+assent: "1988-07-28"
 ---
 
 <a id="DLM11178"></a>
 
 # Distress For Rent Act 1737
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1737/19-distress-for-rent-act-1737.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1737/19-distress-for-rent-act-1737.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1737/19-distress-for-rent-act-1737.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1737/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1737/19-distress-for-rent-act-1737.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/imperial/1737/19-distress-for-rent-act-1737.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/imperial/1737/19-distress-for-rent-act-1737.md) · [Official version](https://www.legislation.govt.nz/act/imperial/1737/19/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 Source: New Zealand Parliamentary Library, International Document Collection
+
+<details><summary>Amendment history</summary>
+
+- Distress For Rent Act 1737: ceased to have effect as part of the laws of New Zealand, on 1 January 2008, pursuant to [section 365(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 An Act for the more effectual securing the payment of rents, and preventing frauds by tenants
 
@@ -63,3 +76,17 @@ And whereas landlords are often great sufferers by tenants running away in arrea
 #### 17 Tenants may appeal from the Justices
 
 Provided always, that such proceedings of the said Justices shall be examinable in a summary way by the next Justice or Justices of Assize of the respective counties, in which such lands or premisses lie; and if they lie in the City of *London* or County of *Middlesex*, by the Judges of the Courts of *King's Bench* or *Common Pleas;* and if in the Counties Palatine of *Chester*, *Lancaster* or *Durham*, then before the Judges thereof; and if in *Wales*, then before the Courts of Grand-sessions respectively; who are hereby respectively impowered to order restitution to be made to such tenant, together with his or her expences and costs, to be paid by the lessor or landlord, lessors or landlords, if they shall see cause for the same; and in case they shall affirm the Act of the said Justices, to award costs not exceeding five pounds for the frivolous appeal.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Distress For Rent Act 1737. It incorporates all the amendments to the Act as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 365(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
