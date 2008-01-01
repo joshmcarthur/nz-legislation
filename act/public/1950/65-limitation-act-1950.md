@@ -9,9 +9,15 @@ assent: "1950-12-01"
 
 # Limitation Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/65-limitation-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/65-limitation-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/65/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/65-limitation-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/65-limitation-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/65/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 1 December 1950
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -73,7 +79,7 @@ This Act may be cited as the Limitation Act 1950, and shall come into force on t
 
 Provided that a person becoming entitled to any estate or interest by virtue of a special power of appointment shall not be deemed to claim through the appointor.
 
-(5) References in this Act to a right of action to recover land shall include references to a right to enter into possession of the land or, in the case of rentcharges, to distrain for arrears of rent; and references to the bringing of such an action shall include references to the making of such an entry or distress.
+(5) References in this Act to a right of action to recover land shall include references to a right to enter into possession of the land or distress and references to the bringing of such an action shall include references to the making of such an entry or distress.
 
 (6) References in this Act to the possession of land shall, in the case of rentcharges, be construed as references to the receipt of rent; and references to the date of dispossession or discontinuance of possession of land shall, in the case of rentcharges, be construed as references to the date of the last receipt of rent.
 
@@ -90,6 +96,7 @@ Limitation Act 1939, s 31 (UK)
 <details><summary>Amendment history</summary>
 
 - A reference to the Mental Health Act 1969 in subsection (3) was substituted, as from 1 April 1970, for a reference to the Mental Health Act 1911 pursuant to section 129(1) Mental Health Act 1969 (1969 No 16). That reference was in turn substituted, as from 1 November 1992, for a reference to the Mental Health (Compulsory Assessment and Treatment) Act 1992 pursuant to section [137(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 2(5): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -348,16 +355,20 @@ Limitation Act 1939, s 11 (UK)
 
 #### 16 Limitation of redemption actions
 
-(1) Notwithstanding anything contained in section [81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), or in any other enactment, when a mortgagee of land has been in possession of any of the mortgaged land for a period of 12 years, no action to redeem the land of which the mortgagee has been so in possession shall thereafter be brought by the mortgagor or any person claiming through him.
+(1) This section applies to a mortgage of land—
 
-(2) This section shall not apply in respect of any land that is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+- (a) only if none of that land is subject to the Land Transfer Act 1952; and
+- (b) only if, and after, the mortgagee has been in possession of all or any of that land for 12 years.
+
+(2) After the mortgage has become one to which this section applies, no action to redeem the land of which the mortgagee has been so in possession may be brought by, or by a person claiming through, the mortgagor.
+
+(3) This section overrides anything to the contrary in [section 97](../2007/91-property-law-act-2007.md#DLM969267) of the Property Law Act 2007 or in any other enactment.
 
 Limitation Act 1939, s 12 (UK)
 
 <details><summary>Amendment history</summary>
 
-- The reference to section 81 Property Law Act 1952 in subsection (1) was substituted, as from 1 January 1953, for a reference to the repealed section 70 Property Law Act 1908 pursuant to section [155(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) Property Law Act 1952 (1952 No 51).
-- The reference to the Land Transfer Act 1952 was substituted, as from 1 January 1953, for a reference to the Land Transfer Act 1915 pursuant to section [245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) Land Transfer Act 1952 (1952 No 52).
+- Section 16: substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -381,9 +392,15 @@ Limitation Act 1939, s 16 (UK)
 
 #### 19 Limitation of actions to recover rent
 
-No action shall be brought, or distress made, to recover arrears of rent or damages in respect thereof, after the expiration of 6 years from the date on which the arrears became due.
+No action shall be brought to recover arrears of rent or damages in respect thereof, after the expiration of 6 years from the date on which the arrears became due.
 
 Limitation Act 1939, s 17
+
+<details><summary>Amendment history</summary>
+
+- Section 19: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 ### Actions to recover money secured by a mortgage or charge or to recover proceeds of the sale of land
 
@@ -393,11 +410,9 @@ Limitation Act 1939, s 17
 
 (1) No action shall be brought to recover any principal sum of money secured by a mortgage or other charge on property, whether real or personal, or to recover proceeds of the sale of land (not being the proceeds of the sale of land held upon trust for sale), after the expiration of 12 years from the date when the right to receive the money accrued.
 
-(2) No foreclosure action in respect of mortgaged personal property shall be brought after the expiration of 12 years from the date on which the right to foreclose accrued:
+(2) *\[Repealed\]*
 
-Provided that, if after that date the mortgagee was in possession of the mortgaged property, the right to foreclose on the property which was in his possession shall not, for the purposes of this subsection, be deemed to have accrued until the date on which his possession discontinued.
-
-(3) The right to receive any principal sum of money secured by a mortgage or other charge and the right to foreclose on any personal property subject to the mortgage or charge shall not be deemed to accrue so long as the property subject to the mortgage or charge comprises any future interest or any life insurance policy which has not matured or been determined.
+(3) The right to receive any principal sum of money secured by a mortgage or other charge shall not be deemed to accrue so long as the property subject to the mortgage or charge comprises any future interest or any life insurance policy which has not matured or been determined.
 
 (4) No action to recover arrears of interest payable in respect of any sum of money secured by a mortgage or other charge or payable in respect of proceeds of the sale of land, or to recover damages in respect of such arrears, shall be brought after the expiration of 6 years from the date on which the interest became due:
 
@@ -409,6 +424,13 @@ Provided that—
 (5) This section shall not apply to any mortgage or charge on a ship.
 
 Limitation Act 1939, s 18 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2): repealed, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 20(3): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 ### Actions in respect of trust property or the personal estate of deceased persons
 
@@ -490,12 +512,7 @@ Limitation Act 1939, s 22 (UK)
 
 #### 25 Fresh accrual of action on acknowledgment or part payment
 
-(1) Where there has accrued any right of action to recover land or any right of a mortgagee of personal property to bring a foreclosure action in respect of the property, and—
-
-- (a) The person in possession of the land or personal property acknowledges the title of the person to whom the right of action has accrued; or
-- (b) In the case of a foreclosure or other action by a mortgagee, the person in possession as aforesaid or the person liable for the mortgage debt makes any payment in respect thereof, whether of principal or interest,—
-
-the right shall be deemed to have accrued on and not before the date of the acknowledgment or the last payment.
+(1) If a right of action to recover land has accrued, and the person in possession of the land acknowledges the title of the person to whom the right of action has accrued, the right is deemed to have accrued on, and not before, the date of the acknowledgment.
 
 (2) The last preceding subsection shall apply to a right of action to recover land accrued to a person entitled to an estate or interest taking effect on the determination of an entailed interest against whom time is running under section [15](#DLM262496) of this Act, and on the making of the acknowledgment that section shall cease to apply to the land.
 
@@ -509,6 +526,7 @@ Limitation Act 1939, s 23 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - The reference to the Land Transfer Act 1952 in subsection (3) was substituted, as from 1 January 1953, for a reference to the repealed Land Transfer Act 1915 pursuant to section [245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) Land Transfer Act 1952 (1952 No 52).
 
 </details>
@@ -529,7 +547,7 @@ Limitation Act 1939, s 24 (UK)
 
 (1) An acknowledgment of the title to any land or mortgaged personalty by any person in possession thereof shall bind all other persons in possession during the ensuing period of limitation.
 
-(2) A payment in respect of a mortgage debt by the mortgagor or any person in possession of the mortgaged property shall, so far as any right of the mortgagee to foreclose or otherwise to recover the property is concerned, bind all other persons in possession of the mortgaged property during the ensuing period of limitation.
+(2) A payment in respect of a mortgage debt by the mortgagor or any person in possession of the mortgaged property shall, so far as any right of the mortgagee to recover the property is concerned, bind all other persons in possession of the mortgaged property during the ensuing period of limitation.
 
 (3) Where 2 or more mortgagees are by virtue of the mortgage in possession of the mortgaged land, an acknowledgment of the mortgagor's title or of his equity of redemption by one of the mortgagees shall bind only him and his successors and shall not bind any other mortgagee or his successors, and, where the mortgagee by whom the acknowledgment is given is entitled to a part of the mortgaged land and not to any ascertained part of the mortgage debt, the mortgagor shall be entitled to redeem that part of the land on payment, with interest, of the part of the mortgage debt which bears the same proportion to the whole of the debt as the value of the part of the land bears to the whole of the mortgaged land.
 
@@ -548,6 +566,12 @@ Provided that a payment made after the expiration of the period of limitation pr
 (8) In this section the expression **successor** in relation to any mortgagee or person liable in respect of any debt or claim means his personal representatives and any other person on whom the rights under the mortgage or, as the case may be, the liability in respect of the debt or claim devolve, whether on death or bankruptcy or the disposition of property or the determination of a limited estate or interest in settled property or otherwise.
 
 Limitation Act 1939, s 25 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(2): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 ### Fraud and mistake
 
@@ -763,3 +787,17 @@ Section [35(2)](#DLM262646)
 - Parts of this Schedule relating to the Crown Suits Act 1908, the Auckland Electric Power Board Act 1921-22, the Counties Amendment Act 1927, the Post and Telegraph Act 1928, the Hospitals Amendment Act 1936, and the Hutt Valley Drainage Act 1948 have been omitted, as those Acts were repealed by section [34(1)](54-crown-proceedings-act-1950.md#DLM261993) Crown Proceedings Act 1950 (1950 No 54), section 111 Auckland Electric Power Board Act 1978 (1978 No 11)(L), section 453(1) Counties Act 1956 (1956 No 64), section 250(1) Post Office Act 1959 (1959 No 30), section 158(1) Hospitals Act 1957 (1957 No 40), and section [88(1)(a)](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM65283) Hutt Valley Drainage Act 1967 (1967 No 13)(L) respectively.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Limitation Act 1950. It incorporates all the amendments to the Limitation Act 1950 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
