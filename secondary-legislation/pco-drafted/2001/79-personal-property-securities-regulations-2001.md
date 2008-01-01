@@ -2,6 +2,7 @@
 title: "Personal Property Securities Regulations 2001"
 work: "secondary-legislation/pco-drafted/2001/79"
 number: "SR 2001/79"
+made: "2001-04-23"
 gazetted: "2001-04-26"
 ---
 
@@ -9,11 +10,27 @@ gazetted: "2001-04-26"
 
 # Personal Property Securities Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Economic Development.
+**Version as at:** 1 January 2008
 
-Pursuant to section [190](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47638) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 23rd day of April 2001
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Economic Development.
+
+Pursuant to [section 190](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47638) of the Personal Property Securities Act 1999, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM24894"></a>
 
@@ -45,13 +62,13 @@ In these regulations, unless the context otherwise requires,—
 
 **authorised user** means a person who has log-on access to the register
 
-**change demand** means a financing change statement that is entered in the register under section [165](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47193) of the Act
+**change demand** means a financing change statement that is entered in the register under [section 165](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47193) of the Act
 
 **change demand PIN**, in relation to a change demand, means the unique access code assigned to it
 
 **chassis number**, in relation to a motor vehicle, means any numbers or letters, or any combination of numbers or letters, stamped directly on to a metal panel, or a component, that are part of the permanent structure of the motor vehicle, and that are intended to identify the vehicle
 
-**Civil Aviation Rules** means the ordinary rules made under Part [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+**Civil Aviation Rules** means the ordinary rules made under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
 
 **debtor PIN**, in relation to a financing statement, means the unique access code assigned to the debtor to whom the financing statement relates
 
@@ -70,7 +87,7 @@ In these regulations, unless the context otherwise requires,—
 
 **registration number**, in relation to a motor vehicle, means any numbers or letters, or any combination of numbers or letters, shown on the registration plate issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
-**secured party** includes a secured party group to which regulation [7](#DLM26040) applies
+**secured party** includes a secured party group to which [regulation 7](#DLM26040) applies
 
 **serial-numbered goods** means a motor vehicle or an aircraft
 
@@ -115,11 +132,11 @@ The Registrar must treat 1 or more secured parties to whom a financing statement
 
 (1) In addition to any data requirements specified in the Act,—
 
-- (a) every financing statement must contain all of the data specified in Part [1](#DLM26062) of Schedule 1 that is applicable; and
-- (b) every financing change statement that is not a change demand must contain all of the data specified in Parts [1](#DLM26062) and [2](#DLM26081) of Schedule 1 that is applicable; and
-- (c) every change demand must contain all of the data specified in Part [3](#DLM26087) of Schedule 1 that is applicable.
+- (a) every financing statement must contain all of the data specified in [Part 1](#DLM26062) of Schedule 1 that is applicable; and
+- (b) every financing change statement that is not a change demand must contain all of the data specified in [Parts 1](#DLM26062) and [2](#DLM26081) of Schedule 1 that is applicable; and
+- (c) every change demand must contain all of the data specified in [Part 3](#DLM26087) of Schedule 1 that is applicable.
 
-(2) In addition to the data referred to in subclause [(1)](#DLM26041), a financing statement, financing change statement, or a change demand may contain any further details that the register allows.
+(2) In addition to the data referred to in subclause (1), a financing statement, financing change statement, or a change demand may contain any further details that the register allows.
 
 <a id="DLM26042"></a>
 
@@ -138,7 +155,7 @@ A person who is not the sole debtor and who enters a change demand in the regist
 - (c) the collateral to which the change demand relates:
 - (d) the grounds for the change demand:
 - (e) the nature of the amendment sought:
-- (f) details of the Registrar's notification of the outcome of the change demand procedure.
+- (f) details of the Registrar’s notification of the outcome of the change demand procedure.
 
 <a id="DLM26044"></a>
 
@@ -164,10 +181,10 @@ The Registrar may certify a copy of a registered financing statement as a true c
 
 An authorised user may search the register only if the authorised user has—
 
-- (a) confirmed that the search is to be carried out in accordance with section [173](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47611) of the Act; and
+- (a) confirmed that the search is to be carried out in accordance with [section 173](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47611) of the Act; and
 - (b) either—
-  - (i) entered into an arrangement with the Registrar, under regulation [22(1)](#DLM26059), for the payment of the prescribed fee; or
-  - (ii) paid the prescribed fee in accordance with regulation [22(2)](#DLM26059).
+  - (i) entered into an arrangement with the Registrar, under [regulation 22(1)](#DLM26059), for the payment of the prescribed fee; or
+  - (ii) paid the prescribed fee in accordance with [regulation 22(2)](#DLM26059).
 
 <a id="DLM26048"></a>
 
@@ -204,7 +221,7 @@ For the purposes of making a search by reference to the serial number of serial-
 - (a) is contained in a current registration; and
 - (b) matches the search criteria provided by an authorised user.
 
-(2) For the purposes of section [171](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47608) of the Act, a printed search result may be obtained by requesting an electronic copy of the file containing the search result.
+(2) For the purposes of [section 171](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47608) of the Act, a printed search result may be obtained by requesting an electronic copy of the file containing the search result.
 
 <a id="DLM26052"></a>
 
@@ -214,7 +231,7 @@ For the purposes of making a search by reference to the serial number of serial-
 
 #### 18 Access to register
 
-Without limiting section [138](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47154) of the Act, access to all or any part of the register may be limited or denied if—
+Without limiting [section 138](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47154) of the Act, access to all or any part of the register may be limited or denied if—
 
 - (a) there is a fault affecting the register:
 - (b) in the opinion of the Registrar, the integrity of the register is, or has been, or may be, compromised.
@@ -240,18 +257,18 @@ The Registrar may disclose access information only if—
 
 (1) The fees set out below are payable for the following matters:
 
-- (a) for registering a financing statement under section [141](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47160) of the Act, $3:
-- (b) for renewing the registration of a financing statement under section [154](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47178) of the Act, $3:
+- (a) for registering a financing statement under [section 141](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47160) of the Act, $3:
+- (b) for renewing the registration of a financing statement under [section 154](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47178) of the Act, $3:
 - (c) for a search of the register, $1:
 - (d) for sending a verification statement by post, $10:
 - (e) for a certified copy of a registered financing statement, $25.
 
-(2) The fees prescribed in subclause [(1)](#DLM26056) are inclusive of goods and services tax.
+(2) The fees prescribed in subclause (1) are inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted, as from 1 July 2004, by regulation [3](../2004/133-personal-property-securities-amendment-regulations-2004.md#DLM257862) Personal Property Securities Amendment Regulations 2004 (SR 2004/133).
-- Subclause (1)(b) was amended, as from 1 July 2007, by regulation [4](../2007/136-personal-property-securities-amendment-regulations-2007.md#DLM437847) Personal Property Securities Amendment Regulations 2007 (SR 2007/136) by substituting “$3” for “$5”.
+- Regulation 21(1): substituted, on 1 July 2004, by [regulation 3](../2004/133-personal-property-securities-amendment-regulations-2004.md#DLM257862) of the Personal Property Securities Amendment Regulations 2004 (SR 2004/133).
+- Regulation 21(1)(b): amended, on 1 July 2007, by [regulation 4](../2007/136-personal-property-securities-amendment-regulations-2007.md#DLM437847) of the Personal Property Securities Amendment Regulations 2007 (SR 2007/136).
 
 </details>
 
@@ -272,23 +289,29 @@ The Registrar may disclose access information only if—
 
 #### 23 Forms
 
-(1) The forms set out in Schedule [2](#DLM26095) are the forms that must be used for the matters under the Act to which the forms relate.
+(1) The forms set out in [Schedule 2](#DLM26095) are the forms that must be used for the matters under the Act to which the forms relate.
+
+(1A) A prescribed form does not include any notes stated to be not part of that form.
 
 (2) A prescribed form may be varied as the circumstances of any particular case may require.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1A): inserted, on 1 January 2008, by [regulation 4](../2007/362-personal-property-securities-amendment-regulations-no-2-2007.md#DLM1061022) of the Personal Property Securities Amendment Regulations (No 2) 2007 (SR 2007/362).
+
+</details>
 
 <a id="DLM26061"></a>
 
 ## Schedule 1 Data required in financing statements, financing change statements, and change demands
 
-r [8(1)](#DLM26041)
+[r 8(1)](#DLM26041)
 
 <a id="DLM26062"></a>
 
-### 1 Financing statements (including financing change statements)
+## Part 1 Financing statements (including financing change statements)
 
-<a id="DLM26063"></a>
-
-###### Data entry for debtor
+### Data entry for debtor
 
 <a id="DLM26064"></a>
 
@@ -304,19 +327,19 @@ If a financing statement relates to more than 1 debtor, each debtor must be iden
 
 - (a) the first name of the debtor:
 - (b) the middle name of the debtor (if any) or, if the debtor has more than 1 middle name,—
-  - (i) all the debtor's middle names, which must be listed in order of their appearance on the official document referred to in subclause [(2)](#DLM26065); or
-  - (ii) as many of the debtor's middle names as the register allows, which must be listed in order of their appearance on the official document referred to in subclause [(2)](#DLM26065):
+  - (i) all the debtor’s middle names, which must be listed in order of their appearance on the official document referred to in subclause (2); or
+  - (ii) as many of the debtor’s middle names as the register allows, which must be listed in order of their appearance on the official document referred to in subclause (2):
 - (c) the last name of the debtor.
 
-(2) For the purposes of this clause and clauses [3 to 5](#DLM26067), the debtor's name must be the same as the debtor's name that appears on an official document such as a birth certificate, marriage certificate, certificate of New Zealand citizenship, passport, driver's licence, or other similar official document evidencing the name currently used by the debtor.
+(2) For the purposes of this clause and [clauses 3 to 5](#DLM26067), the debtor’s name must be the same as the debtor’s name that appears on an official document such as a birth certificate, marriage certificate, certificate of New Zealand citizenship, passport, driver’s licence, or other similar official document evidencing the name currently used by the debtor.
 
-(3) To avoid doubt, in this clause and clause [3](#DLM26067), the **last name**, in relation to a debtor, means the surname of the debtor.
+(3) To avoid doubt, in this clause and [clause 3](#DLM26067), the **last name**, in relation to a debtor, means the surname of the debtor.
 
 <a id="DLM26067"></a>
 
 #### 3 Debtor whose full name consists of 1 word
 
-If the debtor is an individual whose full name consists of only 1 word, that word must be entered as both the debtor's first and last names.
+If the debtor is an individual whose full name consists of only 1 word, that word must be entered as both the debtor’s first and last names.
 
 <a id="DLM26068"></a>
 
@@ -328,7 +351,7 @@ If the debtor is an individual who is married and who uses both the name adopted
 
 #### 5 Name of debtor: individual carrying on business
 
-If the debtor is an individual who carries on business as a sole trader under a name or style other than the debtor's own name, the debtor's own name.
+If the debtor is an individual who carries on business as a sole trader under a name or style other than the debtor’s own name, the debtor’s own name.
 
 <a id="DLM26070"></a>
 
@@ -337,14 +360,14 @@ If the debtor is an individual who carries on business as a sole trader under a 
 If the debtor is an organisation, the following data:
 
 - (a) if the debtor is incorporated under an enactment, the statutory or registered name of the organisation:
-- (b) if paragraph [(a)](#DLM26070) is not applicable, the name of the organisation as set out in its constitution or other document defining its constitution:
-- (c) if paragraphs [(a)](#DLM26070) and [(b)](#DLM26070) are not applicable, the trading name of the organisation or the name by which it is commonly known (if it does not have a trading name).
+- (b) if paragraph (a) is not applicable, the name of the organisation as set out in its constitution or other document defining its constitution:
+- (c) if paragraphs (a) and (b) are not applicable, the trading name of the organisation or the name by which it is commonly known (if it does not have a trading name).
 
 <a id="DLM26071"></a>
 
 #### 7 Type of organisation
 
-If the debtor is an organisation, 1 of the following:
+If the debtor is an organisation, one of the following:
 
 - (a) a company:
 - (b) an incorporated society:
@@ -356,9 +379,7 @@ If the debtor is an organisation, 1 of the following:
 - (h) a trust:
 - (i) other.
 
-<a id="DLM26072"></a>
-
-###### Data entry for description of collateral
+### Data entry for description of collateral
 
 <a id="DLM26073"></a>
 
@@ -380,7 +401,7 @@ If the debtor is an organisation, 1 of the following:
 - (l) all present and after-acquired property:
 - (m) all present and after-acquired property, except.
 
-(2) A further description must be provided for all collateral that has not been assigned to the collateral type described in subclause [(1)(l)](#DLM26073).
+(2) A further description must be provided for all collateral that has not been assigned to the collateral type described in subclause (1)(l).
 
 <a id="DLM26074"></a>
 
@@ -399,12 +420,12 @@ If the debtor is an organisation, 1 of the following:
   - (ii) if it has a registration mark and a nationality mark, those marks; and
   - (iii) if it has a serial number provided by the manufacturer of the aircraft, that number.
 
-(2) To avoid doubt, subclause [(1)](#DLM26074)—
+(2) To avoid doubt, subclause (1)—
 
-- (a) applies to serial-numbered goods that are consumer goods or equipment and that are included in the collateral types described in clause [8(1)(l)](#DLM26073) and [(m)](#DLM26073); but
+- (a) applies to serial-numbered goods that are consumer goods or equipment and that are included in the collateral types described in [clause 8(1)(l) and (m)](#DLM26073); but
 - (b) does not apply to serial-numbered goods that are inventory.
 
-(3) The marks and numbers referred to in subclause [(1)(e)](#DLM26074) must be given as they appear in the certificate of registration issued by the Director of Civil Aviation for that aircraft.
+(3) The marks and numbers referred to in subclause (1)(e) must be given as they appear in the certificate of registration issued by the Director of Civil Aviation for that aircraft.
 
 <a id="DLM26075"></a>
 
@@ -412,26 +433,24 @@ If the debtor is an organisation, 1 of the following:
 
 (1) A description of goods that are not serial-numbered goods must, if the description contains an identification number, contain additional data to adequately describe those goods.
 
-(2) For the purposes of subclause [(1)](#DLM26075), an identification number—
+(2) For the purposes of subclause (1), an identification number—
 
 - (a) is a number that is permanently marked on, or attached to, the collateral by the manufacturer; and
 - (b) includes only alphanumeric characters; but
 - (c) does not include—
-  - (i) any of the kinds of numbers or marks to which clause [9](#DLM26074) applies; or
+  - (i) any of the kinds of numbers or marks to which [clause 9](#DLM26074) applies; or
   - (ii) punctuation (for example, a hyphen) or other markings.
 
 <a id="DLM26076"></a>
 
 #### 11 Description of proceeds
 
-If collateral is proceeds to which section [46(a)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM46250) or section [47](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM46251) of the Act applies, and—
+If collateral is proceeds to which [section 46(a)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM46250) or [section 47](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM46251) of the Act applies, and—
 
-- (a) if the proceeds are inventory or collateral, other than serial-numbered goods, the collateral must be described in accordance with clause [8](#DLM26073), as long as the word “proceeds” appears as part of the description; or
-- (b) if the proceeds are serial-numbered goods that are consumer goods or equipment, the goods must be described in accordance with clause [9](#DLM26074).
+- (a) if the proceeds are inventory or collateral, other than serial-numbered goods, the collateral must be described in accordance with [clause 8](#DLM26073), as long as the word “proceeds” appears as part of the description; or
+- (b) if the proceeds are serial-numbered goods that are consumer goods or equipment, the goods must be described in accordance with [clause 9](#DLM26074).
 
-<a id="DLM26077"></a>
-
-###### Other data entry
+### Other data entry
 
 <a id="DLM26078"></a>
 
@@ -445,12 +464,12 @@ The term of registration if it is less than 5 years.
 
 For the registration of a prior security interest that is deemed to be perfected by registration under the Act, the following data:
 
-- (a) if section [195](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47658) of the Act applies,—
+- (a) if [section 195](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47658) of the Act applies,—
   - (i) the date of prior registration of the prior security interest; and
   - (ii) the relevant enactment under the prior registration law:
-- (b) if section [196](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47659) of the Act applies,—
+- (b) if [section 196](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47659) of the Act applies,—
   - (i) the date of creation of the prior security interest; and
-  - (ii) a statement that section [196](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47659) of the Act applies.
+  - (ii) a statement that [section 196](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47659) of the Act applies.
 
 <a id="DLM26080"></a>
 
@@ -460,7 +479,7 @@ The electronic mail address and the fax number of the secured party and register
 
 <a id="DLM26081"></a>
 
-### 2 Financing change statement: additional provisions
+## Part 2 Financing change statement: additional provisions
 
 <a id="DLM26082"></a>
 
@@ -495,11 +514,11 @@ If a financing statement is being renewed, the term of registration if it is les
 If a security interest is subordinated, the date that the effect of the subordination will cease if that date is before the expiry of the registration of either—
 
 - (a) the financing statement relating to the security interest that is subordinated; or
-- (b) the financing statement relating to the security interest to which the security interest referred to in paragraph [(a)](#DLM26086) is subordinated.
+- (b) the financing statement relating to the security interest to which the security interest referred to in paragraph (a) is subordinated.
 
 <a id="DLM26087"></a>
 
-### 3 Change demand: special provisions
+## Part 3 Change demand: special provisions
 
 <a id="DLM26088"></a>
 
@@ -517,13 +536,13 @@ The debtor PIN relating to the financing statement.
 
 #### 22 Grounds for demanding registration of change demand
 
-A statement of the grounds set out in section [162](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47190) of the Act on which the debtor or person with an interest in the collateral is relying.
+A statement of the grounds set out in [section 162](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47190) of the Act on which the debtor or person with an interest in the collateral is relying.
 
 <a id="DLM26091"></a>
 
 #### 23 Description of matter demanded
 
-A description of the matter demanded under section [163](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47191) of the Act.
+A description of the matter demanded under [section 163](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47191) of the Act.
 
 <a id="DLM26092"></a>
 
@@ -539,9 +558,9 @@ The name of the person entering the change demand.
 
 <a id="DLM26094"></a>
 
-#### 26 Details of demand under section [162](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47190) of Act
+#### 26 Details of demand under section 162 of Act
 
-The following data relating to the details of the demand under section [162](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47190) of the Act:
+The following data relating to the details of the demand under [section 162](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47190) of the Act:
 
 - (a) the date that the demand was given:
 - (b) the name of the person to whom the demand was given:
@@ -551,48 +570,64 @@ The following data relating to the details of the demand under section [162](../
 
 ## Schedule 2 Forms
 
-r [23](#DLM26060)
+[r 23](#DLM26060)
 
 <a id="DLM26096"></a>
 
-### 1 Notice of intention to sell collateral under section [114](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47109) of [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599)
+### 1 Notice of intention to sell collateral under section 114 of Personal Property Securities Act 1999
 
 **Take notice** that—
 
-- (1) \[*Name and address of secured party*\] (the **secured party**) with priority over all other secured parties has taken possession of \[*description of collateral*\] (the **collateral**), which is subject to the security interest that—
+- (1) \[*Name and address of secured party*\] (the **secured party**) has taken possession of \[*description of collateral*\] (the **collateral**), which is subject to the security interest that—
   - (a) was created or provided for in the security agreement (the **security agreement**) dated \[*date*\]; and
   - (b) if perfected, was perfected on \[*date and time*\].
 - (2) As at the date of this notice, the—
   - (\*(a) total amount of arrears due under the security agreement is \[*amount*\]:
-  - (\*(b) amount of the secured party's expenses of seizing the collateral is \[*amount*\]:
+  - (\*(b) amount of the secured party’s expenses of seizing the collateral is \[*amount*\]:
   - (\*(c) details of any other default under the security agreement are \[*details of default*\].
 
-  \*Delete if inapplicable
+  |  |
+  | --- |
+  | \*Delete if inapplicable |
 
 - (3) The secured party intends to sell the collateral on or after the expiration of 10 working days after the giving of this notice.
-- (4) After the sale of the collateral, the secured party intends to distribute, in accordance with section [117](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47112) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599), any surplus after payment of the amounts owing to the secured party, including the costs of, and incidental to, the sale.
+- (4) After the sale of the collateral, the secured party intends to distribute, in accordance with [section 117](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47112) of the Personal Property Securities Act 1999, any surplus after payment of the amounts owing to the secured party, including the costs of, and incidental to, the sale.
 
-**Important information for recipient of notice**
+###### Important information for recipient of notice
 
 - (1) You are strongly recommended to consult a solicitor about this notice without delay.
-- (2) If you are the debtor, you may, unless you have otherwise agreed,—
-  - (a) redeem the collateral in accordance with section [132](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47130) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599). Your right has priority over any other person's right to redeem the collateral, unless you have otherwise agreed; or
-  - (b) reinstate the security agreement under section [133](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47131) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599). Any right of reinstatement is subject, unless you have otherwise agreed, to section [134](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47133) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599).
-- (3) If you are not a debtor, you may, subject to the debtor's prior right to redeem the collateral, redeem the collateral in accordance with section [132](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47130) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599).
-- (4) If there is a question as to who is entitled to receive any surplus, the secured party may pay the surplus into court under section [118](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47113) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599).
+- (2) If you are the debtor, you may,—
+  - (a) unless you have otherwise agreed in writing after default, in accordance with [section 132(1)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47130) of the Personal Property Securities Act 1999, redeem the collateral in accordance with section 132 of the Personal Property Securities Act 1999. Your right has priority over any other person’s right to redeem the collateral; or
+  - (b) unless you have otherwise agreed, reinstate the security agreement under [section 133](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47131) of the Personal Property Securities Act 1999. Any right of reinstatement is subject, unless you have otherwise agreed, to [section 134](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47133) of the Personal Property Securities Act 1999.
+- (3) If you are not a debtor, you may, subject to the debtor’s prior right to redeem the collateral, redeem the collateral in accordance with [section 132](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47130) of the Personal Property Securities Act 1999.
+- (4) If there is a question as to who is entitled to receive any surplus, the secured party may pay the surplus into court under [section 118](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47113) of the Personal Property Securities Act 1999.
 
-Dated at \[*place*\] \[*date*\]
+Dated at \[*place*\] \[*date*\].
 
-|  |
-| --- |
-| \_\_\_\_ |
-| Secured party |
+\_\_\_\_ <br>Secured party
 
-***Note***: The parties to a security agreement may contract out of certain provisions of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599). If this has occurred, this notice needs to be altered accordingly.
+###### Notes
+
+These notes are not part of the form.
+
+- (1) The parties to a security agreement may contract out of certain provisions of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599). If this has occurred, this notice needs to be altered accordingly.
+- (2) If the security interest is created or provided for by a mortgage over goods, then under [section 114(4)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47109) of the Personal Property Securities Act 1999—
+  - (a) [sections 128 to 136](../../../act/public/2007/91-property-law-act-2007.md#DLM969299) of the Property Law Act 2007 apply; and
+  - (b) the notice of intention to sell collateral that is given under [section 114(1)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47109) of the Personal Property Securities Act 1999 must be—
+    - (i) in the form prescribed by regulations made under the [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961) (instead of being in this form); and
+    - (ii) given to the persons referred to in [sections 128](../../../act/public/2007/91-property-law-act-2007.md#DLM969299) and [130](../../../act/public/2007/91-property-law-act-2007.md#DLM969301) of the Property Law Act 2007 (instead of to the persons referred to in [section 114(1)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47109) of the Personal Property Securities Act 1999).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: amended, on 1 January 2008, by [regulation 5(1)](../2007/362-personal-property-securities-amendment-regulations-no-2-2007.md#DLM1061023) of the Personal Property Securities Amendment Regulations (No 2) 2007 (SR 2007/362).
+- Schedule 2 form 1: amended, on 1 January 2008, by [regulation 5(2)](../2007/362-personal-property-securities-amendment-regulations-no-2-2007.md#DLM1061023) of the Personal Property Securities Amendment Regulations (No 2) 2007 (SR 2007/362).
+- Schedule 2 form 1: amended, on 1 January 2008, by [regulation 5(3)](../2007/362-personal-property-securities-amendment-regulations-no-2-2007.md#DLM1061023) of the Personal Property Securities Amendment Regulations (No 2) 2007 (SR 2007/362).
+
+</details>
 
 <a id="DLM26097"></a>
 
-### 2 Notice of proposal to retain collateral under section [120](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47116) of [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599)
+### 2 Notice of proposal to retain collateral under section 120 of Personal Property Securities Act 1999
 
 **Take notice** that—
 
@@ -601,34 +636,43 @@ Dated at \[*place*\] \[*date*\]
   - (b) if perfected, was perfected on \[*date and time*\].
 - (2) As at the date of this notice, the—
   - (\*(a) total amount of arrears due under the security agreement is \[*amount*\]:
-  - (\*(b) amount of the secured party's expenses of seizing the collateral is \[*amount*\]:
+  - (\*(b) amount of the secured party’s expenses of seizing the collateral is \[*amount*\]:
   - (\*(c) details of any other default under the security agreement are \[*details of default*\].
 
-  \*Delete if inapplicable
+  |  |
+  | --- |
+  | \*Delete if inapplicable |
 
-- (3) The secured party proposes to take the collateral in satisfaction of the obligation secured by it under section [120](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47116) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599).
+- (3) The secured party proposes to take the collateral in satisfaction of the obligation secured by it under [section 120](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47116) of the Personal Property Securities Act 1999.
 
-**Important information for recipient of notice**
+###### Important information for recipient of notice
 
 - (1) You are strongly recommended to consult a solicitor about this notice without delay.
 - (2) If you are the debtor, you may, unless you have otherwise agreed,—
-  - (a) redeem the collateral in accordance with section [132](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47130) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599). Your right has priority over any other person's right to redeem the collateral, unless you have otherwise agreed; or
-  - (b) reinstate the security agreement under section [133](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47131) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599). Any right of reinstatement is subject, unless you have otherwise agreed, to section [134](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47133) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599).
-- (3) If you are not a debtor, you may, subject to the debtor's prior right to redeem the collateral, redeem the collateral in accordance with section [132](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47130) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599).
-- (4) You may object under section [121](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47117) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599) by giving the secured party a notice of objection within 10 working days after receiving this notice if you consider that you would be adversely affected by the secured party's proposal.
+  - (a) redeem the collateral in accordance with [section 132](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47130) of the Personal Property Securities Act 1999. Your right has priority over any other person’s right to redeem the collateral, unless you have otherwise agreed; or
+  - (b) reinstate the security agreement under [section 133](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47131) of the Personal Property Securities Act 1999. Any right of reinstatement is subject, unless you have otherwise agreed, to [section 134](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47133) of the Personal Property Securities Act 1999.
+- (3) If you are not a debtor, you may, subject to the debtor’s prior right to redeem the collateral, redeem the collateral in accordance with [section 132](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47130) of the Personal Property Securities Act 1999.
+- (4) You may object under [section 121](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47117) of the Personal Property Securities Act 1999 by giving the secured party a notice of objection within 10 working days after receiving this notice if you consider that you would be adversely affected by the secured party’s proposal.
 
-Dated at \[*place*\] \[*date*\]
+Dated at \[*place*\] \[*date*\].
 
-|  |
-| --- |
-| \_\_\_\_ |
-| Secured party |
+\_\_\_\_ <br>Secured party
 
-***Note***: The parties to a security agreement may contract out of certain provisions of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599). If this has occurred, this notice needs to be altered accordingly.
+###### Note
+
+This note is not part of the form.
+
+The parties to a security agreement may contract out of certain provisions of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599). If this has occurred, this notice needs to be altered accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2: amended, on 1 January 2008, by [regulation 6](../2007/362-personal-property-securities-amendment-regulations-no-2-2007.md#DLM1061025) of the Personal Property Securities Amendment Regulations (No 2) 2007 (SR 2007/362).
+
+</details>
 
 <a id="DLM26098"></a>
 
-### 3 Notice of intention to remove accession under section [129](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47126) of [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599)
+### 3 Notice of intention to remove accession under section 129 of Personal Property Securities Act 1999
 
 **Take notice** that—
 
@@ -637,53 +681,95 @@ Dated at \[*place*\] \[*date*\]
   - (b) if perfected, was perfected on \[*date and time*\].
 - (2) As at the date of this notice, the—
   - (\*(a) total amount of arrears due under the security agreement is \[*amount*\]:
-  - (\*(b) amount of the secured party's expenses of seizing the collateral is \[*amount*\]:
+  - (\*(b) amount of the secured party’s expenses of seizing the collateral is \[*amount*\]:
   - (\*(c) details of any other default under the security agreement are \[*details of default*\].
 
-  \*Delete if inapplicable
+  |  |
+  | --- |
+  | \*Delete if inapplicable |
 
 - (3) The secured party intends to remove \[*description of goods to be removed*\] from \[*description of other goods*\] after \[*date*\]† unless, on or before \[*date*\]†, the lesser of the following amounts is paid to the secured party:
   - (a) the amount secured \[*amount*\] as at the date of this notice:
   - (b) the value of the accession if the accession were removed from the other goods \[*value*\].
 
-  †Insert a date that is not less than 10 working days after the notice is given.
+  |  |
+  | --- |
+  | †Insert a date that is not less than 10 working days after the notice is given. |
 
-**Important information for recipient of notice**
+###### Important information for recipient of notice
 
 - (1) You are strongly recommended to consult a solicitor about this notice without delay.
-- (2) If you are the debtor, you may, unless you have otherwise agreed, reinstate the security agreement under section [133](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47131) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599). Any right of reinstatement is subject, unless you have otherwise agreed, to section [134](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47133) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599).
+- (2) If you are the debtor, you may, unless you have otherwise agreed, reinstate the security agreement under [section 133](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47131) of the Personal Property Securities Act 1999. Any right of reinstatement is subject, unless you have otherwise agreed, to [section 134](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47133) of the Personal Property Securities Act 1999.
 
 Dated at \[*place*\] \[*date*\].
 
-|  |
-| --- |
-| \_\_\_\_ |
-| Secured party |
+\_\_\_\_ <br>Secured party
 
-***Note***: The parties to a security agreement may contract out of certain provisions of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599). If this has occurred, this notice needs to be altered accordingly.
+###### Note
 
-Marie Shroff,
+This note is not part of the form.
 
-Clerk of the Executive Council.
+The parties to a security agreement may contract out of certain provisions of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599). If this has occurred, this notice needs to be altered accordingly.
 
-<a id="DLM26400"></a>
+<details><summary>Amendment history</summary>
 
-## Explanatory note
+- Schedule 2 form 3: amended, on 1 January 2008, by [regulation 6](../2007/362-personal-property-securities-amendment-regulations-no-2-2007.md#DLM1061025) of the Personal Property Securities Amendment Regulations (No 2) 2007 (SR 2007/362).
 
-*This note is not part of the regulations, but is intended to indicate their general effect.*
+</details>
 
-These regulations, which come into force on 1 May 2002,—
-
-- • supplement the matters contained in Part [10](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47134) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599) (which relates to the personal property securities register); and
-- • prescribe 3 notices (set out in Schedule [2](#DLM26095) of these regulations) relating to the enforcement of security interests under Part [9](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM46789) of the Act.
-
-In particular, these regulations set out the procedures and requirements relating to—
-
-- • the registration of financing statements, financing change statements, and change demands (which are a type of financing change statement). For example, in addition to the data requirements in the Act, Schedule [1](#DLM26061) also sets out data requirements for financing statements, financing change statements, and change demands; and
-- • searching the register.
-
-The regulations also prescribe certain fees and provide for arrangements for payment of those prescribed fees.
+Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 26 April 2001.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Personal Property Securities Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 January 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Personal Property Securities Amendment Regulations (No 2) 2007](../2007/362-personal-property-securities-amendment-regulations-no-2-2007.md#DLM1061013) (SR 2007/362)
+
+[Personal Property Securities Amendment Regulations 2007](../2007/136-personal-property-securities-amendment-regulations-2007.md#DLM437838) (SR 2007/136)
+
+[Personal Property Securities Amendment Regulations 2004](../2004/133-personal-property-securities-amendment-regulations-2004.md#DLM257855) (SR 2004/133)
