@@ -9,11 +9,23 @@ assent: "1908-08-04"
 
 # Distress and Replevin Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/47-distress-and-replevin-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/47-distress-and-replevin-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/47-distress-and-replevin-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/47/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/47-distress-and-replevin-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/47-distress-and-replevin-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/47-distress-and-replevin-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/47/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 4 August 1908
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
 This Act is administered in the Ministry of Justice
+
+<details><summary>Amendment history</summary>
+
+- Distress and Replevin Act 1908: repealed, on 1 January 2008, by [section 366(b)](../2007/91-property-law-act-2007.md#DLM969646) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 An Act to consolidate certain enactments of the General Assembly relating to distress and replevin
 
@@ -378,3 +390,78 @@ Section [15(2)](#DLM142182)
 - This Schedule was further amended, as from 1 April 1973, by section [18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) Judicature Amendment Act 1972 (1972 No 130) by substituting the words “by you” for the words “in your bailiwick”. *See* [Judicature Amendment Act Commencement Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/36-judicature-amendment-act-commencement-order-1973.md) (SR 1973/36).
 
 </details>
+
+**Property Law Act 2007**
+
+2007-10-04
+
+see section 2
+
+<a id="DLM968965"></a>
+
+#### 1 Title
+
+This Act is the Property Law Act 2007.
+
+<a id="DLM968966"></a>
+
+#### 2 Commencement
+
+This Act comes into force on 1 January 2008.
+
+## Part 7 Miscellaneous provisions
+
+### District Courts' jurisdiction, regulations, consequential amendments, repeals, etc, and savings and transitional provisions
+
+<a id="DLM969647"></a>
+
+#### 367 Existing matters, proceedings, and instruments
+
+(1) Matters or proceedings may be continued, completed, and enforced under a provision of this Act that, with or without modification, replaces, or corresponds to, an enactment referred to in section [365](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) or [366](../2007/91-property-law-act-2007.md#DLM969646), if those matters or proceedings were—
+
+- (a) commenced under the enactment referred to in section [365](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) or [366](../2007/91-property-law-act-2007.md#DLM969646); and
+- (b) pending or in progress immediately before 1 January 2008.
+
+(2) A period of time within which a thing must be done and that, immediately before 1 January 2008, was running for the purposes of an enactment referred to in section [365](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) or [366](../2007/91-property-law-act-2007.md#DLM969646) continues to run for the purposes of any corresponding or replacement provision of this Act as though that thing were required to be done under this Act, but not so as to extend or reduce a period of time that began to run before 1 January 2008.
+
+(3) No alteration in the law made by this Act affects—
+
+- (a) a right, interest, title, immunity, or duty, or a status or capacity, existing under the law so altered and immediately before 1 January 2008; or
+- (b) the validity, invalidity, effect, or consequences of—
+  - (i) an instrument of the kind to which this Act applies and that came into operation before 1 January 2008; or
+  - (ii) anything done or suffered before that date.
+
+(4) All instruments of the kind to which this Act applies and that came into operation before 1 January 2008 must, to give effect to subsection [(3)](#DLM969647), be read and construed as if the law existing immediately before 1 January 2008 continued to have effect, and must be given only the effect and consequences that they would have had under that law.
+
+(5) Covenants implied by the Property Law Act 1952, or by section 96 or 98 of the Land Transfer Act 1952, into instruments that came into operation before 1 January 2008 are not affected by sections [364](../2007/91-property-law-act-2007.md#DLM969644) and [366(c)](../2007/91-property-law-act-2007.md#DLM969646), and continue as if that Act, and those sections, had not been repealed.
+
+(6) Covenants, conditions, terms, or powers implied by sections 105 to 107 of the Property Law Act 1952 into leases that came into operation before 1 January 2008 are not affected by section [366(c)](../2007/91-property-law-act-2007.md#DLM969646), and continue as if that Act had not been repealed.
+
+(7) Subsections [(5)](#DLM969647) and [(6)](#DLM969647) do not limit subsections [(3)](#DLM969647) and [(4)](#DLM969647); but subsections [(1) to (6)](#DLM969647) are subject to express provision to the contrary in this Act or any other enactment.
+
+(8) Nothing in section [365](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) or this section limits or affects the application of the Interpretation Act 1999.
+
+1952 No 51 s 155(3)-(7)
+
+<a id="DLM969648"></a>
+
+#### 368 Distraint may be completed
+
+The levying of any distress for rent or other amounts payable under a lease of land or for a rentcharge that has lawfully been commenced, but not completed, before 1 January 2008 may be continued and completed in all respects on and after that date as if—
+
+- (a) [section 366(b)](../2007/91-property-law-act-2007.md#DLM969646) had not repealed the Distress and Replevin Act 1908; or
+- (b) this Act had not repealed any other enactment concerning the levying of the distress.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Distress and Replevin Act 1908. It incorporates all the amendments to the Distress and Replevin Act 1908 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 366(b)](../2007/91-property-law-act-2007.md#DLM969646)
