@@ -9,9 +9,9 @@ assent: "1988-03-12"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 12 March 1988
 
@@ -1068,8 +1068,8 @@ Except as provided in sections [54](#DLM127062) and [55](#DLM127063) of this Act
 
 - (a) Bring or continue any proceedings (not being proceedings under this Act or proceedings in the High Court) against the person in respect of whom the application is made; or
 - (b) Issue any execution, attach any debt, or otherwise enforce or seek to enforce any judgment or order (not being a judgment or order given under this Act) against the person in respect of whom the application is made; or
-- (c) Foreclose, enter into possession, sell, appoint a receiver, or take or continue any power or right under or in pursuance of any mortgage, charge, instrument, or other security over the property of the person in respect of whom the application is made; or
-- (d) Determine or forfeit any tenancy, distrain for rent, re-take or re-enter any premises, or take or continue any power or right under or in pursuance of any lease, tenancy, or agreement to let or lease against the property of the person in respect of whom the application is made.
+- (c) enter into possession, sell, appoint a receiver, or take or continue any power or right under or in pursuance of any mortgage, charge, instrument, or other security over the property of the person in respect of whom the application is made; or
+- (d) Determine or forfeit any tenancy, re-take or re-enter any premises, or take or continue any power or right under or in pursuance of any lease, tenancy, or agreement to let or lease against the property of the person in respect of whom the application is made.
 
 (2) This section shall also apply to a company and its property, and to any subsidiary of a company and the subsidiary's property, where the person in respect of whom the application is made is a member of the company and holds more than 50 percent of its equity share capital or issued shares, as the case may be.
 
@@ -1081,6 +1081,8 @@ Except as provided in sections [54](#DLM127062) and [55](#DLM127063) of this Act
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(a) was amended, as from 1 July 1994, by section 6 Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54) by inserting the words “or proceedings in the High Court”.
+- Section 57(1)(c): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 57(1)(d): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Subsection (2) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words “or issued shares, as the case may be”.
 - Subsection (3) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
@@ -2513,7 +2515,7 @@ Section [116](#DLM128107)
 
 ### 1 General
 
-This is an eprint of the Protection of Personal and Property Rights Act 1988. It incorporates all the amendments to the Protection of Personal and Property Rights Act 1988 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Protection of Personal and Property Rights Act 1988. It incorporates all the amendments to the Protection of Personal and Property Rights Act 1988 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -2521,8 +2523,10 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
+
 Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90): [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956)
 
-Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
-
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
