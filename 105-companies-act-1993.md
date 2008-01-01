@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 28 September 1993
 
@@ -700,7 +700,13 @@ in accordance with its terms.
 
 <a id="DLM320141"></a>
 
-## Part 6 Shares
+## Part 6 Shares and debentures
+
+<details><summary>Amendment history</summary>
+
+- Part 6 heading: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM320142"></a>
 
@@ -2015,6 +2021,84 @@ No notice of a trust, whether express, implied, or constructive, may be entered 
 
 - Subsection (2) was amended, as from 3 May 2001, by section [6](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90181) Companies Act 1993 Amendment Act 2001 (2001 No 18) by substituting the words “or subsection (5)” for the words “of this section”.
 - Subsection (6A) was inserted, as from 1 July 1994, by section 13 Companies Act 1993 Amendment Act 1994 (1994 No 6).
+
+</details>
+
+### Debentures
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
+
+<a id="DLM1122454"></a>
+
+#### 95A Perpetual debentures
+
+(1) A term that is expressed in a debenture or in a deed securing a debenture, issued or executed by a company, is not invalid by reason only that it provides that the debenture is—
+
+- (a) irredeemable; or
+- (b) redeemable only on the happening of a contingency, however remote, or on the expiration of a period, however long.
+
+(2) This section applies despite anything to the contrary in [section 97](../2007/91-property-law-act-2007.md#DLM969267) of the Property Law Act 2007 or in any rule of law or equity.
+
+1952 No 51 [s 151B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 95A: inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
+
+<a id="DLM1122458"></a>
+
+#### 95B Power to reissue redeemed debentures in certain cases
+
+(1) A company that has redeemed debentures previously issued by it may—
+
+- (a) reissue the debentures; or
+- (b) issue other debentures in their place.
+
+(2) Subsection (1) applies—
+
+- (a) whether the debentures were redeemed before, on, or after 1 January 2008:
+- (b) unless—
+  - (i) the company's constitution or a contract entered into by the company contains a provision (whether express or implied) to the contrary; or
+  - (ii) the company has, by passing a resolution or by some other act, indicated its intention that the debentures are cancelled.
+
+(3) On a reissue of redeemed debentures or of other debentures in their place, the debentures are to be treated as having, and as always having had, the same priority as the redeemed debentures.
+
+(4) Debentures of a company deposited to secure advances from time to time (whether on current account or otherwise) are not to be treated as redeemed because the company's account ceases to be in debit while the debentures are deposited.
+
+(5) Subsection (4) applies whether the debentures were deposited before, on, or after 1 January 2008.
+
+(6) The reissue of a debenture or the issue of another debenture in its place under this section (whether before, on, or after 1 January 2008)—
+
+- (a) is to be treated as the issue of a new debenture for the purposes of stamp duty payable (if any); but
+- (b) is not to be treated as the issue of a new debenture for the purposes of any provision limiting the amount or number of debentures to be issued.
+
+1952 No 51 [s 151C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 95B: inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
+
+<a id="DLM1122461"></a>
+
+#### 95C Specific performance of contracts to subscribe for debentures
+
+(1) A court may order the specific performance of a contract with a company to take up and pay for any debentures of the company.
+
+(2) The court must not refuse to order the specific performance of a contract of that kind on the ground that the contract is one to lend money.
+
+1952 No 51 [s 151D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 95C: inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -3629,7 +3713,13 @@ the Court may make an order requiring the company to supply the information.
 
 (2) An act of the attorney in accordance with the instrument binds the company.
 
-(3) The provisions of Part [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) apply, with the necessary modifications, in relation to a power of attorney executed by a company to the same extent as if the company was a natural person and as if the commencement of the liquidation or, if there is no liquidation, the removal from the register, of the company was the death of a person within the meaning of that Part.
+(3) [Sections 19 to 21](../2007/91-property-law-act-2007.md#DLM969126) of the Property Law Act 2007 apply, with all necessary modifications, in relation to a power of attorney executed by a company, to the same extent as if the company was a natural person and as if the commencement of the liquidation or, if there is no liquidation, the removal from the register kept for the purposes of this Act of the company was an event revoking the power of attorney within the meaning of those sections.
+
+<details><summary>Amendment history</summary>
+
+- Section 181(3): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 ### Pre-incorporation contracts
 
@@ -11190,7 +11280,7 @@ A failure by an overseas company to comply with section [333](#DLM322865) or sec
 
 #### 343 Attorneys of overseas companies
 
-(1) Part [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) applies, with the necessary modifications, in relation to a power of attorney executed by an overseas company registered under this Part of this Act to the same extent as if the company were a person and as if the commencement of the liquidation of the company was the death of a person within the meaning of Part [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of that Act.
+(1) [Sections 19 to 21](../2007/91-property-law-act-2007.md#DLM969126) of the Property Law Act 2007 apply, with all necessary modifications, in relation to a power of attorney executed by an overseas company registered under this Part of this Act, to the same extent as if the company was a natural person and as if the commencement of the liquidation of the company was an event revoking the power of attorney within the meaning of those sections.
 
 (2) A declaration endorsed on or annexed to an instrument appointing, or appearing to appoint, an attorney of an overseas company, made or appearing to be made by one of the directors before a person authorised by section [11](../1957/88-oaths-and-declarations-act-1957.md#DLM316109) of the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) to take a declaration for use in New Zealand, in the country concerned, to the effect that—
 
@@ -11199,6 +11289,12 @@ A failure by an overseas company to comply with section [333](#DLM322865) or sec
 - (c) The person making the declaration is a director of the company—
 
 is conclusive evidence of those facts.
+
+<details><summary>Amendment history</summary>
+
+- Section 343(1): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM322881"></a>
 
@@ -13189,7 +13285,7 @@ A liquidator of a company has power to—
 
 ## Schedule 7 Preferential claims
 
-s 312
+[s 312](#DLM322807)
 
 <details><summary>Amendment history</summary>
 
@@ -13291,7 +13387,13 @@ If a payment has been made to a person (**A**) on account of any preferential cl
 
 #### 5 Priority given to person who distrains on goods
 
-If a landlord or other person has distrained on goods or effects of the company during the 20 working days before the commencement of the liquidation, the preferential claims set out in this schedule are a first charge on the goods or effects so distrained, or the proceeds from their sale; but if any money is paid to a claimant under that charge, the landlord or other person has the same rights of priority as that claimant.
+If a person has distrained on goods or effects of the company during the 20 working days before the commencement of the liquidation, the preferential claims set out in this schedule are a first charge on the goods or effects so distrained, or the proceeds from their sale; but if any money is paid to a claimant under that charge, the person has the same rights of priority as that claimant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 5: amended, on 1 January 2008, by [section 370(2)](../2007/91-property-law-act-2007.md#DLM969650) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM323561"></a>
 
@@ -13456,13 +13558,15 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [sections 364(1)](../2007/91-property-law-act-2007.md#DLM969644), [370(2)](../2007/91-property-law-act-2007.md#DLM969650)
 
 [Companies Amendment Act 2007](../2007/48-companies-amendment-act-2007.md#DLM968140)(2007 No 48)
 
