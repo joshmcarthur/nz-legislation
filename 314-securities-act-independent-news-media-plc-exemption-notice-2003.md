@@ -10,9 +10,21 @@ gazetted: "2003-11-10"
 
 # Securities Act (Independent News & Media PLC) Exemption Notice 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/314-securities-act-independent-news-media-plc-exemption-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/314-securities-act-independent-news-media-plc-exemption-notice-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/314-securities-act-independent-news-media-plc-exemption-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/314/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/314-securities-act-independent-news-media-plc-exemption-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/314-securities-act-independent-news-media-plc-exemption-notice-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/314-securities-act-independent-news-media-plc-exemption-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/314/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered in the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Independent News & Media PLC) Exemption Notice 2003: expired, on 1 January 2008, by [clause 3](#DLM222759).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -126,7 +138,7 @@ INM, News & Media, and every person acting on behalf of either or both of them a
     - (A) the Companies Acts 1963 to 2005 of the Republic of Ireland; and
     - (B) International Financial Reporting Standards as required by article 4 of EU Regulation 1606; and
     - (C) any other enactment and rule of law to which INM is subject; and
-  - (ii) a statement containing a description of INM and all subsidiaries of INM at the date that is 9 months after the date of the statement of financial position referred to in paragraph [(a)](#DLM222788).
+  - (ii) a statement containing a description of INM and all subsidiaries of INM as at the date on which the interim consolidated statement of financial position referred to in subparagraph (i) is approved by INM's board of directors.
 
 (2) The financial statements referred to in subclause [(1)(b)(i)](#DLM222788) need not be audited.
 
@@ -136,6 +148,7 @@ INM, News & Media, and every person acting on behalf of either or both of them a
 
 - Subclause (1)(a)(i) and (ii) was substituted, as from 6 October 2006, by clause [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/310-securities-act-independent-news-media-plc-exemption-amendment-notice-2006.md) Securities Act (Independent News & Media PLC) Exemption Amendment Notice 2006 (SR 2006/310).
 - Subclause (1)(b)(i)(A) and (B) was substituted, as from 6 October 2006, by clause [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/310-securities-act-independent-news-media-plc-exemption-amendment-notice-2006.md) Securities Act (Independent News & Media PLC) Exemption Amendment Notice 2006 (SR 2006/310).
+- Clause 8(1)(b)(ii): substituted, on 5 October 2007, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/303-securities-act-independent-news-media-plc-exemption-amendment-notice-2007.md) of the Securities Act (Independent News & Media PLC) Exemption Amendment Notice 2007 (SR 2007/303).
 
 </details>
 
@@ -185,3 +198,17 @@ This notice, which comes into force on the day after the date of its notificatio
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 10 November 2003.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Independent News & Media PLC) Exemption Notice 2003. It incorporates all the amendments to the Securities Act (Independent News & Media PLC) Exemption Notice 2003 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Act (Independent News & Media PLC) Exemption Amendment Notice 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/303-securities-act-independent-news-media-plc-exemption-amendment-notice-2007.md) (SR 2007/303)
