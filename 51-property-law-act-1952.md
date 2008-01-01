@@ -9,9 +9,9 @@ assent: "1952-10-24"
 
 # Property Law Act 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/51-property-law-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/51-property-law-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/51/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/51-property-law-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/51-property-law-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/51/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 24 October 1952
 
@@ -20,6 +20,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
+
+<details><summary>Amendment history</summary>
+
+- Property Law Act 1952: repealed, on 1 January 2008, by [section 366(c)](../2007/91-property-law-act-2007.md#DLM969646) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 An Act to consolidate and amend certain enactments relating to property
 
@@ -4254,13 +4260,15 @@ The following rights of the occupiers of the land for the benefit of which, and 
 
 ### 1 General
 
-This is an eprint of the Property Law Act 1952. It incorporates all the amendments to the Property Law Act 1952 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Property Law Act 1952. It incorporates all the amendments to the Property Law Act 1952 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 366(c)](../2007/91-property-law-act-2007.md#DLM969646)
 
 Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
 
