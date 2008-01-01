@@ -9,19 +9,17 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 20 March 2006
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Ministry of Justice.
-
-The Parliament of New Zealand enacts as follows:
+The Lawyers and Conveyancers Act 2006 is administered by the Ministry of Justice.
 
 <a id="DLM364942"></a>
 
@@ -34,12 +32,6 @@ This Act is the Lawyers and Conveyancers Act 2006.
 #### 2 Commencement
 
 This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made appointing different dates for different provisions.
-
-OIC
-
-[Securities Act (Real Property Proportionate Ownership Schemes) Exemption Amendment Notice (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/337-securities-act-real-property-proportionate-ownership-schemes-exemption.md)
-
-Clause 4(2) of above Notice is brought into force upon the commencement of section 6 of this Act
 
 <a id="DLM364944"></a>
 
@@ -96,7 +88,7 @@ In this Act, unless the context otherwise requires,—
 
 **banker** means the manager or other person for the time being in charge of the office of a bank in which any account is kept
 
-**barrister** means a person enrolled as a barrister and solicitor of the High Court under or by virtue of this Act and practising as a barrister, whether or not he or she also practises as a solicitor; and, in relation to any country outside New Zealand, includes, for the purposes of sections [49(3)(a)](#DLM365768) and [53](#DLM365772), any person authorised to exercise in that country functions similar to those exercised by barristers in New Zealand
+**barrister** means a person enrolled as a barrister and solicitor of the High Court under or by virtue of this Act and practising as a barrister, whether or not he or she also practises as a solicitor; and, in relation to any country outside New Zealand, includes, for the purposes of [sections 49(3)(a)](#DLM365768) and [53](#DLM365772), any person authorised to exercise in that country functions similar to those exercised by barristers in New Zealand
 
 **chief executive**, in relation to a Crown organisation,—
 
@@ -108,17 +100,17 @@ In this Act, unless the context otherwise requires,—
   - (iv) in the case of the New Zealand Defence Force, the Chief of Defence Force; and
   - (v) in the case of an Office of Parliament, the head of the office concerned
 
-**community law centre** means a community law centre within the meaning of section [85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) that is providing community legal services under a contract entered into by the Legal Services Agency pursuant to section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of that Act
+**community law centre** means a community law centre within the meaning of [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 that is providing community legal services under a contract entered into by the Legal Services Agency pursuant to [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of that Act
 
 **company** means a company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
-**complaint** means a complaint under section [132](#DLM366170)
+**complaint** means a complaint under [section 132](#DLM366170)
 
-**complaints service** means a complaints service established under section [121](#DLM366157)
+**complaints service** means a complaints service established under [section 121](#DLM366157)
 
 **conveyancer** means a person, not being a lawyer or a person acting under the supervision of a lawyer, who provides conveyancing services
 
-**Conveyancers Society inspectorate** means the inspectorate established by the New Zealand Society of Conveyancers pursuant to regulations made under section [115](#DLM366145)
+**Conveyancers Society inspectorate** means the inspectorate established by the New Zealand Society of Conveyancers pursuant to regulations made under [section 115](#DLM366145)
 
 **conveyancing**—
 
@@ -136,13 +128,13 @@ In this Act, unless the context otherwise requires,—
 
 **conveyancing practitioner** means a person who holds a current practising certificate issued by the New Zealand Society of Conveyancers
 
-**Conveyancing Practitioners' Fidelity Fund** means the fund established, pursuant to section [310](#DLM367386), by practice rules made by the New Zealand Society of Conveyancers
+**Conveyancing Practitioners' Fidelity Fund** means the fund established, pursuant to [section 310](#DLM367386), by practice rules made by the New Zealand Society of Conveyancers
 
-**Conveyancing Practitioners Standards Committee** means a Conveyancing Practitioners Standards Committee established pursuant to section [127](#DLM366164)
+**Conveyancing Practitioners Standards Committee** means a Conveyancing Practitioners Standards Committee established pursuant to [section 127](#DLM366164)
 
 **conveyancing services** means services that a person provides by carrying out conveyancing for any other person
 
-**Council**, in Part [8](#DLM367334) and Schedule [5](#DLM368175), means the New Zealand Council of Legal Education
+**Council**, in [Part 8](#DLM367334) and [Schedule 5](#DLM368175), means the New Zealand Council of Legal Education
 
 **country** includes every territory for whose international relations the Government of that country is responsible
 
@@ -153,20 +145,20 @@ In this Act, unless the context otherwise requires,—
   - (ii) in relation to conveyancers, the course of study for any examination that is a qualification for registration as a conveyancer; and
 - (b) includes, in relation to any course of study to which paragraph (a)(i) or paragraph (a)(ii) applies, the structure of the course, the prescriptions for each subject, any prerequisites to the course or to any of the subjects of study in the course, and the examinations for the subjects
 
-**Crown entity** has the meaning given to it by section [7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)
+**Crown entity** has the meaning given to it by [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004
 
 **Crown organisation** means a Crown entity, department, or government-related organisation
 
-**department** has the meaning given to it by section [2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
+**department** has the meaning given to it by [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
-**director**, in relation to an incorporated firm, means a director as defined in section [126](../1993/105-companies-act-1993.md#DLM320630) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+**director**, in relation to an incorporated firm, means a director as defined in [section 126](../1993/105-companies-act-1993.md#DLM320630) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
 **direct supervision** has,—
 
 - (a) in relation to a lawyer who provides regulated services, the meaning given to it by the practice rules of the New Zealand Law Society; and
 - (b) in relation to a conveyancing practitioner who provides regulated services, the meaning given to it by the practice rules of the New Zealand Society of Conveyancers
 
-**Disciplinary Tribunal** means the New Zealand Lawyers and Conveyancers Disciplinary Tribunal established by section [226](#DLM366779)
+**Disciplinary Tribunal** means the New Zealand Lawyers and Conveyancers Disciplinary Tribunal established by [section 226](#DLM366779)
 
 **document**, in relation to a practitioner, includes—
 
@@ -185,14 +177,14 @@ In this Act, unless the context otherwise requires,—
 
 **fundamental obligations** means,—
 
-- (a) in relation to lawyers, the fundamental obligations set out in section [4](#DLM364946); and
-- (b) in relation to conveyancing practitioners, the fundamental obligations set out in section [5](#DLM364947)
+- (a) in relation to lawyers, the fundamental obligations set out in [section 4](#DLM364946); and
+- (b) in relation to conveyancing practitioners, the fundamental obligations set out in [section 5](#DLM364947)
 
-**government-related organisation** has the meaning given to it by section [4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449) of the [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440)
+**government-related organisation** has the meaning given to it by [section 4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449) of the Crown Organisations (Criminal Liability) Act 2002
 
 **High Court** means the High Court of New Zealand; and includes a Judge of that Court
 
-**incorporated conveyancing firm** means, subject to sections [15](#DLM365718) and [16](#DLM365719), a company that—
+**incorporated conveyancing firm** means, subject to [sections 15](#DLM365718) and [16](#DLM365719), a company that—
 
 - (a) provides to the public services that are, in relation to a conveyancing practitioner, regulated services; and
 - (b) has as its directors no persons other than conveyancing practitioners who are actively involved in the provision by the body corporate of regulated services; and
@@ -206,7 +198,7 @@ In this Act, unless the context otherwise requires,—
 
 **incorporated firm** means an incorporated conveyancing firm or an incorporated law firm
 
-**incorporated law firm** means, subject to sections [15](#DLM365718) and [16](#DLM365719), a company that—
+**incorporated law firm** means, subject to [sections 15](#DLM365718) and [16](#DLM365719), a company that—
 
 - (a) provides to the public services that are, in relation to a lawyer, regulated services; and
 - (b) has as its directors no persons other than lawyers who are actively involved in the provision by the body corporate of regulated services; and
@@ -215,24 +207,24 @@ In this Act, unless the context otherwise requires,—
   - (ii) persons who are administrators of the estates of persons who, at the time of their death, were lawyers of the kind described in paragraph (b); and
 - (d) has as its shareholders, in respect of shares that do not confer voting rights, no persons other than—
   - (i) lawyers of the kind described in paragraph (b); or
-  - (ii) persons who are relatives of lawyers of the kind described in paragraph (b); or
+  - (ii) persons who are relatives of lawyers of the kind described in paragraph (; or
   - (iii) persons who are administrators of the estates of persons who, at the time of their death, were shareholders of the kind described in subparagraph (i) or subparagraph (ii)
 
-**investigator** means an investigator appointed under section [144](#DLM366182)
+**investigator** means an investigator appointed under [section 144](#DLM366182)
 
-**Law Society inspectorate** means the inspectorate established by the New Zealand Law Society pursuant to regulations made under section [115](#DLM366145)
+**Law Society inspectorate** means the inspectorate established by the New Zealand Law Society pursuant to regulations made under [section 115](#DLM366145)
 
 **lawyer** means a person who holds a current practising certificate as a barrister or as a barrister and solicitor
 
-**Lawyers and Conveyancers Disciplinary Tribunal** means the New Zealand Lawyers and Conveyancers Disciplinary Tribunal established by section [226](#DLM366779)
+**Lawyers and Conveyancers Disciplinary Tribunal** means the New Zealand Lawyers and Conveyancers Disciplinary Tribunal established by [section 226](#DLM366779)
 
-**Lawyers' Fidelity Fund** means the fund established, pursuant to section [309](#DLM367385), by practice rules made by the New Zealand Law Society
+**Lawyers' Fidelity Fund** means the fund established, pursuant to [section 309](#DLM367385), by practice rules made by the New Zealand Law Society
 
-**Lawyers Standards Committee** means a Lawyers Standards Committee established pursuant to section [126](#DLM366163)
+**Lawyers Standards Committee** means a Lawyers Standards Committee established pursuant to [section 126](#DLM366163)
 
-**lay member**, in relation to the Disciplinary Tribunal, means a member of the Disciplinary Tribunal who holds office under section [228(c)](#DLM366781)
+**lay member**, in relation to the Disciplinary Tribunal, means a member of the Disciplinary Tribunal who holds office under [section 228(c)](#DLM366781)
 
-**Legal Complaints Review Officer** means the Legal Complaints Review Officer appointed under section [190](#DLM366737)
+**Legal Complaints Review Officer** means the Legal Complaints Review Officer appointed under [section 190](#DLM366737)
 
 **legal services** means services that a person provides by carrying out legal work for any other person
 
@@ -248,7 +240,7 @@ In this Act, unless the context otherwise requires,—
 - (d) mediation, conciliation, or arbitration services:
 - (e) any work that is incidental to any of the work described in paragraphs (a) to (d)
 
-**Management Committee** means the management committee established for the Special Fund by section [292(1)](#DLM367355)
+**Management Committee** means the management committee established for the Special Fund by [section 292(1)](#DLM367355)
 
 **mental or physical condition** means any mental or physical condition or impairment; and includes, without limitation, a condition or impairment caused by alcohol or drug abuse
 
@@ -256,13 +248,13 @@ In this Act, unless the context otherwise requires,—
 
 **misconduct** has,—
 
-- (a) in relation to a lawyer (whether in practice on his or her own account or not), the meaning given to it by section [7](#DLM365705); and
-- (b) in relation to an incorporated law firm, the meaning given to it by section [7](#DLM365705); and
-- (c) in relation to a conveyancing practitioner (whether in practice on his or her own account or not), the meaning given to it by section [8](#DLM365707); and
-- (d) in relation to an incorporated conveyancing firm, the meaning given to it by section [8](#DLM365707); and
-- (e) in relation to a lawyer who is an employee, not only the meaning given to it by section [7](#DLM365705), but also the meaning given to it by section [9(1)](#DLM365708); and
-- (f) in relation to a conveyancing practitioner who is an employee not only the meaning given to it by section [8](#DLM365707) but also the meaning given to it by section [9(2)](#DLM365708); and
-- (g) in relation to a person who is not a practitioner but who is an employee of a practitioner or an incorporated firm, the meaning given to it by section [11](#DLM365710)
+- (a) in relation to a lawyer (whether in practice on his or her own account or not), the meaning given to it by [section 7](#DLM365705); and
+- (b) in relation to an incorporated law firm, the meaning given to it by [section 7](#DLM365705); and
+- (c) in relation to a conveyancing practitioner (whether in practice on his or her own account or not), the meaning given to it by [section 8](#DLM365707); and
+- (d) in relation to an incorporated conveyancing firm, the meaning given to it by [section 8](#DLM365707); and
+- (e) in relation to a lawyer who is an employee, not only the meaning given to it by [section 7](#DLM365705), but also the meaning given to it by [section 9(1)](#DLM365708); and
+- (f) in relation to a conveyancing practitioner who is an employee not only the meaning given to it by [section 8](#DLM365707) but also the meaning given to it by [section 9(2)](#DLM365708); and
+- (g) in relation to a person who is not a practitioner but who is an employee of a practitioner or an incorporated firm, the meaning given to it by [section 11](#DLM365710)
 
 **money** includes—
 
@@ -272,24 +264,24 @@ In this Act, unless the context otherwise requires,—
 
 whether of New Zealand or any other country
 
-**New Zealand Law Society** means the society continued in existence by section [63](#DLM365784)
+**New Zealand Law Society** means the society continued in existence by [section 63](#DLM365784)
 
-**New Zealand Society of Conveyancers** means the society established by section [77](#DLM366101)
+**New Zealand Society of Conveyancers** means the society established by [section 77](#DLM366101)
 
-**nominated trust account** means a trust account nominated under section [299](#DLM367362)
+**nominated trust account** means a trust account nominated under [section 299](#DLM367362)
 
-**Office of Parliament** has the meaning given to it by section [2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
+**Office of Parliament** has the meaning given to it by [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
-**patent attorney** means a person registered as a patent attorney under section [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
+**patent attorney** means a person registered as a patent attorney under [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953
 
 **postal operator** means a person for the time being registered as a postal operator under the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257)
 
-**practice rules** means rules made under section [94](#DLM366122)
+**practice rules** means rules made under [section 94](#DLM366122)
 
 **practising certificate** means,—
 
-- (a) in relation to a lawyer, a practising certificate issued under section [39(1)](#DLM365751) by the New Zealand Law Society; and
-- (b) in relation to a conveyancing practitioner, a practising certificate issued under section [39(2)](#DLM365751) by the New Zealand Society of Conveyancers
+- (a) in relation to a lawyer, a practising certificate issued under [section 39(1)](#DLM365751) by the New Zealand Law Society; and
+- (b) in relation to a conveyancing practitioner, a practising certificate issued under [section 39(2)](#DLM365751) by the New Zealand Society of Conveyancers
 
 **practitioner** means a lawyer or a conveyancing practitioner, as the case may be
 
@@ -306,7 +298,7 @@ whether of New Zealand or any other country
 - (b) any apparatus or equipment in or on which information is recorded, stored, or embodied in any form so as to be capable of being retrieved, reproduced, or processed by any means; and
 - (c) any material by means of which information is supplied to, or derived from, any such apparatus or equipment
 
-**registered conveyancer** means a person who is registered as a conveyancer under rules made under section [81(2)(a)](#DLM366107)
+**registered conveyancer** means a person who is registered as a conveyancer under rules made under [section 81(2)(a)](#DLM366107)
 
 **Registrar** means a Registrar of the High Court; and includes a Deputy Registrar
 
@@ -361,15 +353,15 @@ whether of New Zealand or any other country
   - (ii) any proceedings before any New Zealand court or New Zealand tribunal to which the other person is a party or is likely to become a party; or
 - (b) in appearing as an advocate for any other person before any New Zealand court or New Zealand tribunal; or
 - (c) in representing any other person involved in any proceedings before any New Zealand court or New Zealand tribunal; or
-- (d) in giving legal advice or in carrying out any other action that, by section [21F](../1976/166-matrimonial-property-act-1976.md#DLM441396) of the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) or by any provision of any other enactment, is required to be carried out by a lawyer
+- (d) in giving legal advice or in carrying out any other action that, by [section 21F](../1976/166-matrimonial-property-act-1976.md#DLM441396) of the Property (Relationships) Act 1976 or by any provision of any other enactment, is required to be carried out by a lawyer
 
 **roll** means the roll of barristers and solicitors kept by any Registrar under this Act
 
-**shareholder**, in relation to an incorporated firm, means a shareholder as defined in section [96](../1993/105-companies-act-1993.md#DLM320461) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+**shareholder**, in relation to an incorporated firm, means a shareholder as defined in [section 96](../1993/105-companies-act-1993.md#DLM320461) of the Companies Act 1993
 
-**solicitor** means a person enrolled as a barrister and solicitor of the High Court under, or by virtue of, this Act and practising as a solicitor, whether or not he or she also practises as a barrister; and, in relation to any country outside New Zealand, includes, for the purposes of sections [49(3)(a)](#DLM365768) and [53](#DLM365772), any person authorised to exercise in that country functions similar to those exercised by solicitors in New Zealand
+**solicitor** means a person enrolled as a barrister and solicitor of the High Court under, or by virtue of, this Act and practising as a solicitor, whether or not he or she also practises as a barrister; and, in relation to any country outside New Zealand, includes, for the purposes of [sections 49(3)(a)](#DLM365768) and [53](#DLM365772), any person authorised to exercise in that country functions similar to those exercised by solicitors in New Zealand
 
-**Special Fund** means the fund continued in existence by section [289](#DLM367352) and now known as the Lawyers and Conveyancers Special Fund
+**Special Fund** means the fund continued in existence by [section 289](#DLM367352) and now known as the Lawyers and Conveyancers Special Fund
 
 **Standards Committee** means a Lawyers Standards Committee or a Conveyancers Standards Committee
 
@@ -395,13 +387,13 @@ whether of New Zealand or any other country
 
 **unsatisfactory conduct** has,—
 
-- (a) in relation to a lawyer (whether in practice on his or her own account or not), the meaning given to it by section [12](#DLM365712); and
-- (b) in relation to an incorporated law firm, the meaning given to it by section [12](#DLM365712); and
-- (c) in relation to a conveyancing practitioner (whether in practice on his or her own account or not), the meaning given to it by section [13](#DLM365714); and
-- (d) in relation to an incorporated conveyancing firm, the meaning given to it by section [13](#DLM365714); and
-- (e) in relation to a person who is not a practitioner but who is an employee of a practitioner or an incorporated firm, the meaning given to it by section [14](#DLM365716).
+- (a) in relation to a lawyer (whether in practice on his or her own account or not), the meaning given to it by [section 12](#DLM365712); and
+- (b) in relation to an incorporated law firm, the meaning given to it by [section 12](#DLM365712); and
+- (c) in relation to a conveyancing practitioner (whether in practice on his or her own account or not), the meaning given to it by [section 13](#DLM365714); and
+- (d) in relation to an incorporated conveyancing firm, the meaning given to it by [section 13](#DLM365714); and
+- (e) in relation to a person who is not a practitioner but who is an employee of a practitioner or an incorporated firm, the meaning given to it by [section 14](#DLM365716).
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) ss [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 <a id="DLM365705"></a>
 
@@ -5921,7 +5913,7 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 (1) Section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) is amended by repealing paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of subsection (2).
 
-OIC
+OIC 2008-08-01
 
 [Section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the Real Estate Agents Act 1976
 
@@ -5945,19 +5937,11 @@ OIC
 >   - (iv) as a person acting under the supervision of a conveyancing practitioner within the meaning of the Lawyer and Conveyancers Act 2006; and
 > - (d) is subject accordingly to the provisions of the Lawyers and Conveyancers Act 2006.
 
-OIC
-
-[Section 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the Real Estate Agents Act 1976 [Section 3(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the Real Estate Agents Act 1976
-
 <a id="DLM367835"></a>
 
 #### 341 Repeal
 
 The [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) is amended by repealing section [61](#DLM365781).
-
-OIC
-
-[Section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) of the Real Estate Agents Act 1976
 
 ### Amendments to Land Transfer Act 1952
 
@@ -5974,29 +5958,17 @@ Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public
 
 .
 
-OIC
-
-[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) **practitioner** of the Land Transfer Act 1952
-
 <a id="DLM367840"></a>
 
 #### 343 Correctness of instrument to be certified
 
 Section [164(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is amended by omitting “licensed landbroker or a solicitor of the High Court”, and substituting “practitioner”.
 
-OIC
-
-[Section 164(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
-
 <a id="DLM367841"></a>
 
 #### 344 Who may give certification
 
 Section [164B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is amended by omitting “conveyancer”, and substituting “practitioner”.
-
-OIC
-
-[Section 164B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
 
 <a id="DLM367842"></a>
 
@@ -6005,20 +5977,15 @@ OIC
 (1) Section [175](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is amended—
 
 - (a) by omitting from subsections [(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) “conveyancer” wherever it appears, and substituting in each case “practitioner” ; and
-
-  OIC
-
-  [Section 175(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 [Section 175(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
-
 - (b) by omitting from subsection [(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) “conveyancer's”, and substituting “practitioner's”.
 
-  OIC
+  OIC 2008-08-01
 
   [Section 175(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
 
 (2) The [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) is consequentially amended by repealing so much of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) as relates to section [175](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
-OIC
+OIC 2008-08-01
 
 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
@@ -6030,10 +5997,6 @@ OIC
 
 (1) Section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) is amended by repealing the definition of **conveyancer**.
 
-OIC
-
-[Section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) **conveyancer** of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
-
 (2) Section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) is amended by inserting, in its appropriate alphabetical order, the following definition:
 
 > **practitioner** means—
@@ -6043,33 +6006,16 @@ OIC
 
 .
 
-OIC
-
-[Section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) **practitioner** of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
-
 <a id="DLM367847"></a>
 
 #### 347 Power to make electronic lodgement compulsory
 
 (1) The heading to section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) is amended by omitting “**conveyancers**”, and substituting “**practitioners**”.
 
-OIC
-
-[Section 24 heading](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
-
 (2) Section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) is amended—
 
 - (a) by omitting from subsections [(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) “conveyancers” wherever it occurs, and substituting in each case “practitioners” ; and
-
-  OIC
-
-  [Section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 [Section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 [Section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
-
 - (b) by omitting from subsection [(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) “conveyancer”, and substituting “practitioner”.
-
-OIC
-
-[Section 24(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
 ### Amendments to other enactments
 
@@ -6079,9 +6025,9 @@ OIC
 
 The enactments specified in Schedule [6](#DLM368195) are amended in the manner indicated in that schedule.
 
-OIC
+OIC 2008-08-01
 
-[Section 8](../2004/90-care-of-children-act-2004.md#DLM317244) **lawyer** of the Care of Children Act 2004 [Section 393(4)](../1993/105-companies-act-1993.md#DLM323278) of the Companies Act 1993 [Section 393(6)](../1993/105-companies-act-1993.md#DLM323278) of the Companies Act 1993 [Section 50(1)](../1994/143-copyright-act-1994.md#DLM345976) **prescribed library** paragraph (c) of the Copyright Act 1994 [Section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) **legal adviser** paragraph (a) of the Corrections Act 2004 [Section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) **lawyer** of the Credit Contracts and Consumer Finance Act 2003 [Section 2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) **lawyer** of the Criminal Investigations (Bodily Samples) Act 1995 [Section 162(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 [Section 162(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) **lawyer** of the Domestic Violence Act 1995 [Section 35A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) **conveyancing practitioner** of the Financial Transactions Reporting Act 1996 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) **incorporated conveyancing firm** of the Financial Transactions Reporting Act 1996 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)**incorporated law firm** of the Financial Transactions Reporting Act 1996 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) **lawyer** of the Financial Transactions Reporting Act 1996 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) **real estate transaction** of the Financial Transactions Reporting Act 1996 [Section 3(1)(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 [Section 3(1)(la)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 [Section 222(2)](../2003/51-gambling-act-2003.md#DLM209713)of the Gambling Act 2003 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) **solicitor** of the Housing Corporation Act 1974 [Section 43A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 [Section 43A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 [Section NF 9(1)(e)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 [Section NF 9(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 [Section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587)**lawyer** of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 [Section 8(f)](../1981/23-juries-act-1981.md#DLM44673) of the Juries Act 1981 [Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) **lawyer**  of the Legal Services Act 2000 [Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) **Special Fund** of the Legal Services Act 2000 [Section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 [Schedule 3 clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Police Act 1958 [Section 74(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 [Section 74(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 [Section 2](../1976/166-matrimonial-property-act-1976.md#DLM441012) **lawyer** of the Property (Relationships) Act 1976 [Section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) **lawyer** of the Retirement Villages Act 2003 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) **authorised transaction** paragraph (b) of the Securities Transfer Act 1991 [Section 24(4)](../1990/51-serious-fraud-office-act-1990.md#DLM211455) of the Serious Fraud Office Act 1990 [Section 24(6)](../1990/51-serious-fraud-office-act-1990.md#DLM211455) of the Serious Fraud Office Act 1990 [Section 11(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 [Section 198A(1)](../1957/87-summary-proceedings-act-1957.md#DLM314014) of the Summary Proceedings Act 1957 [Section 20(2)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 20(3)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 20(7)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 45(2)](../2002/34-terrorism-suppression-act-2002.md#DLM152785) of the Terrorism Suppression Act 2002 [Section 45(3)](../2002/34-terrorism-suppression-act-2002.md#DLM152785) of the Terrorism Suppression Act 2002 [Section 2(1)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410798) **local registration authority** paragraph (b)(ii) of the Trans-Tasman Mutual Recognition Act 1997 [Section 5(1)(ha)](../1971/28-unclaimed-money-act-1971.md#DLM398449) of the Unclaimed Money Act 1971 [Section 4](../2002/39-victims-rights-act-2002.md#DLM157820) **lawyer** of the Victims' Rights Act 2002
+[Section 8](../2004/90-care-of-children-act-2004.md#DLM317244) **lawyer** of the Care of Children Act 2004 [Section 393(4)](../1993/105-companies-act-1993.md#DLM323278) of the Companies Act 1993 [Section 50(1)](../1994/143-copyright-act-1994.md#DLM345976) **prescribed library** paragraph (c) of the Copyright Act 1994 [Section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) **legal adviser** paragraph (a) of the Corrections Act 2004 [Section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) **lawyer** of the Credit Contracts and Consumer Finance Act 2003 [Section 2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) **lawyer** of the Criminal Investigations (Bodily Samples) Act 1995 [Section 162(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 [Section 162(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) **lawyer** of the Domestic Violence Act 1995 [Section 35A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 [Section 3(1)(la)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 [Section 222(2)](../2003/51-gambling-act-2003.md#DLM209713)of the Gambling Act 2003 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) **solicitor** of the Housing Corporation Act 1974 [Section 43A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 [Section 43A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 [Section NF 9(1)(e)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 [Section NF 9(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 [Section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587)**lawyer** of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 [Section 8(f)](../1981/23-juries-act-1981.md#DLM44673) of the Juries Act 1981 [Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) **lawyer**  of the Legal Services Act 2000 [Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) **Special Fund** of the Legal Services Act 2000 [Section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 [Schedule 3 clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Police Act 1958 [Section 74(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 [Section 74(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 [Section 2](../1976/166-matrimonial-property-act-1976.md#DLM441012) **lawyer** of the Property (Relationships) Act 1976 [Section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) **lawyer** of the Retirement Villages Act 2003 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) **authorised transaction** paragraph (b) of the Securities Transfer Act 1991 [Section 24(4)](../1990/51-serious-fraud-office-act-1990.md#DLM211455) of the Serious Fraud Office Act 1990 [Section 24(6)](../1990/51-serious-fraud-office-act-1990.md#DLM211455) of the Serious Fraud Office Act 1990 [Section 11(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 [Section 198A(1)](../1957/87-summary-proceedings-act-1957.md#DLM314014) of the Summary Proceedings Act 1957 [Section 20(2)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 20(3)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 20(7)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 45(2)](../2002/34-terrorism-suppression-act-2002.md#DLM152785) of the Terrorism Suppression Act 2002 [Section 45(3)](../2002/34-terrorism-suppression-act-2002.md#DLM152785) of the Terrorism Suppression Act 2002 [Section 2(1)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410798) **local registration authority** paragraph (b)(ii) of the Trans-Tasman Mutual Recognition Act 1997 [Section 5(1)(ha)](../1971/28-unclaimed-money-act-1971.md#DLM398449) of the Unclaimed Money Act 1971 [Section 4](../2002/39-victims-rights-act-2002.md#DLM157820) **lawyer** of the Victims' Rights Act 2002
 
 ### Repeals
 
@@ -6091,7 +6037,7 @@ OIC
 
 The enactments specified in Schedule [7](#DLM368266) are repealed.
 
-OIC
+OIC 2008-08-01
 
 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 [Section 5(7)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 [Schedule Part 1](../1999/64-estate-duty-repeal-act-1999.md#DLM30508) of the Estate Duty Repeal Act 1999 [Schedule 4](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391459) of the Institute of Chartered Accountants of New Zealand Act 1996 [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 [Section 14](../1938/2-new-zealand-council-of-law-reporting-act-1938.md#DLM224102) of the New Zealand Council of Law Reporting Act 1938 [Schedule](../1998/2-postal-services-act-1998.md#DLM423790) of the Postal Services Act 1998 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) of the Private Savings Banks (Transfer of Undertakings) Act 1992 [Schedule 2](../1992/142-public-finance-amendment-act-1992.md#DLM289859) of the Public Finance Amendment Act 1992 [Schedule 2](../2004/113-public-finance-amendment-act-2004.md#DLM328871) Part 1 of the Public Finance Amendment Act 2004 [Part 6](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411379) of the Trans-Tasman Mutual Recognition Act 1997
 
@@ -6358,6 +6304,10 @@ the New Zealand Law Society must so inform the Minister and submit to the Minist
 (1) Sections [363 to 369](#DLM367868) of this Act are repealed.
 
 (2) This section comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+2008-08-01
+
+[s 363 to 369](#DLM364938)
 
 ### Transitional provisions relating to barristers and solicitors
 
@@ -6878,11 +6828,18 @@ Nothing in this Act prevents—
 
 <a id="DLM368133"></a>
 
-#### 18 Property Law Act 1952 and Companies Act 1993 overridden
+#### 18 Property Law Act 2007 and Companies Act 1993 overridden
 
-Clauses [2 to 17](#DLM368117) apply despite anything to the contrary in the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or any rule of law.
+[Clauses 2 to 17](#DLM368117) apply despite anything to the contrary in the Property Law Act 2007 or the Companies Act 1993 or any rule of law.
 
-[1982 No 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) s [70(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 70(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18 heading: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Schedule 1 clause 18: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 <a id="DLM368134"></a>
 
@@ -8113,13 +8070,15 @@ Part [6](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411379).
 
 ### 1 General
 
-This is an eprint of the Lawyers and Conveyancers Act 2006. It incorporates all the amendments to the Lawyers and Conveyancers Act 2006 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Lawyers and Conveyancers Act 2006. It incorporates all the amendments to the Lawyers and Conveyancers Act 2006 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 [Lawyers and Conveyancers Amendment Act 2007](../2007/67-lawyers-and-conveyancers-amendment-act-2007.md#DLM968381) (2007 No 67)
 
