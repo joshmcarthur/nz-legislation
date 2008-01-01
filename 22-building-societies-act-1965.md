@@ -9,9 +9,9 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 January 2008
 
 **Assent:** 17 September 1965
 
@@ -70,13 +70,12 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 - (a) Any instrument (other than this Act) of any form or kind that creates, evidences, modifies, or extinguishes rights, interests, or liabilities or would do so if it or a copy thereof were lodged, filed, or registered under any enactment; and
 - (b) Any judgment, order, or process of a court:
 
-**Land** has the same meaning as in the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); and includes a licensee's interest under any licence to occupy within the meaning of Part [7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or under a deferred payment licence within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585)
+**land** includes—
 
-<details><summary>Amendment history</summary>
-
-- Land: this definition was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “Part 7A of the Land Transfer Act 1952” for the words “Part 1 of the Companies Amendment Act 1964”.
-
-</details>
+- (a) all estates or interests, whether freehold or chattel, in real property; and
+- (b) a licensee's interest under—
+  - (i) a licence to occupy (within the meaning of [section 121A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952); or
+  - (ii) a deferred payment licence (within the meaning of [section 2](../1948/64-land-act-1948.md#DLM250592) of the Land Act 1948)
 
 **Liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
@@ -141,7 +140,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 - Section 2(1) **appropriate District Registrar of Companies**: repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 - Bonus ballot and Bonus balloting shares: these definitions were inserted in the original section 2, as from 22 December 1980, by section [2](../1980/92-building-societies-amendment-act-1980.md#DLM39704) Building Societies Amendment Act 1980 (1980 No 92).
-- Land: this definition in the original section 2 was amended, as from 27 November 1970, by section [2(1)](../1970/117-building-societies-amendment-act-1970.md#DLM395775) Building Societies Amendment Act 1970 (1970 No 117) by adding the words “or under a deferred payment licence within the meaning of the Land Act 1948”.
+- Section 2(1) **land**: substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Local authority securities: this definition was inserted in the original section 2, as from 27 November 1970, by section [2(2)](../1970/117-building-societies-amendment-act-1970.md#DLM395775) Building Societies Amendment Act 1970 (1970 No 117).
 - New Zealand Government securities: this definition was inserted in the original section 2, as from 27 November 1970, by section [2(2)](../1970/117-building-societies-amendment-act-1970.md#DLM395775) Building Societies Amendment Act 1970 (1970 No 117), and repealed, as from 17 December 1982, by section 2(3) Building Societies Amendment Act 1982 (1982 No 169).
 - Public security: this definition was inserted in the original section 2, as from 17 December 1982, by section 2(1) Building Societies Amendment Act 1982 (1982 No 169).
@@ -1574,11 +1573,12 @@ A receipt or acknowledgment given to a society by a person under the age of 20 y
 
 #### 56G Memorandum of discharge of mortgage
 
-For the purposes of section [79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), a memorandum of discharge of a mortgage to a society shall be deemed to be duly executed if it is under the society's seal and countersigned by the manager or secretary of the society.
+For the purposes of [section 83](../2007/91-property-law-act-2007.md#DLM969243) of the Property Law Act 2007, and without affecting [section 9](../2007/91-property-law-act-2007.md#DLM969116) of that Act, a memorandum of discharge of a mortgage to a society shall be deemed to be duly executed if it is under the society's seal and countersigned by the manager or secretary of the society.
 
 <details><summary>Amendment history</summary>
 
 - Parts 3, 4, 5 and 6 (sections 35 to 71) were repealed, and Part 5A (sections 56A to 56G) inserted, as from 1 September 1987, by sections [12](../1987/175-building-societies-amendment-act-1987.md#DLM123676) and [13](../1987/175-building-societies-amendment-act-1987.md#DLM123677) Building Societies Amendment Act 1987 (1987 No 175). *See* section [39](../1987/175-building-societies-amendment-act-1987.md#DLM124103) [Building Societies Amendment Act 1987](../1987/175-building-societies-amendment-act-1987.md#DLM123660) (1987 No 175) for the transitional provisions.
+- Section 56G: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -3996,12 +3996,14 @@ All documents registered under the principal Act and sent to the appropriate Dis
 
 ### 1 General
 
-This is an eprint of the Building Societies Act 1965. It incorporates all the amendments to the Building Societies Act 1965 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Building Societies Act 1965. It incorporates all the amendments to the Building Societies Act 1965 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
 [Building Societies Amendment Act 2007](../2007/43-building-societies-amendment-act-2007.md#DLM968045) (2007 No 43)
