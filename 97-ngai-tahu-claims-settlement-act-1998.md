@@ -9,9 +9,15 @@ assent: "1998-10-01"
 
 # Ngai Tahu Claims Settlement Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2008
 
 **Assent:** 1 October 1998
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act—
 
@@ -5613,9 +5619,16 @@ Sections [17S to 17W](../1987/65-conservation-act-1987.md#DLM104644), [17Y(1)(a)
 
 <a id="DLM430553"></a>
 
-#### 411 Application of [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) to access granted by the Crown
+#### 411 Application of Property Law Act 2007 to access granted by the Crown
 
-Section [129B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) does not apply to the provision of any legal access by the Crown pursuant to clause 14.19.3 of the deed of settlement.
+[Subpart 3](../2007/91-property-law-act-2007.md#DLM969578) of Part 6 of the Property Law Act 2007 does not apply to the provision of any legal access by the Crown pursuant to clause 14.19.3 of the deed of settlement.
+
+<details><summary>Amendment history</summary>
+
+- Section 411 heading: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 411: amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+
+</details>
 
 ### Claim 56 (Maranuku)
 
@@ -6911,13 +6924,13 @@ Section [129](#DLM429880)
 | --- |
 | RESTRICTIONS, TERMS, AND CONDITIONS ON WHICH BANKS PENINSULA DISTRICT COUNCIL IS TO MANAGE AND CONTROL OKEINA (OKAINS BAY) |
 
-- • Banks Peninsula District Council may continue to delegate all powers and obligations of control and management to a committee of the Council.
-- • Te Runanga to be invited to appoint a member to that committee or any body substituted for that committee.
-- • Council to have power to erect new structures and improvements (also to be vested in the Council, to be held in trust for the benefit of the Okeina (Okains Bay) Community) and to move structures and improvements owned by the Council to a different location on the land, after consulting Te Runanga and having particular regard to its views.
-- • Council to have the sole right to charge for the use of facilities and to manage expenditure and revenue for the benefit of Okeina (Okains Bay) and the structures and improvements on the land.
-- • Council to exempt the land from rates for so long as it is controlled and managed as if it were a recreation reserve.
-- • Public access to and all activities on reserve to be regulated by the Council in accordance with the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
-- • Te Runanga is always to have free access to Tini Ara Pata (which the Council has agreed may be vested in Te Runanga).
+- Banks Peninsula District Council may continue to delegate all powers and obligations of control and management to a committee of the Council.
+- Te Runanga to be invited to appoint a member to that committee or any body substituted for that committee.
+- Council to have power to erect new structures and improvements (also to be vested in the Council, to be held in trust for the benefit of the Okeina (Okains Bay) Community) and to move structures and improvements owned by the Council to a different location on the land, after consulting Te Runanga and having particular regard to its views.
+- Council to have the sole right to charge for the use of facilities and to manage expenditure and revenue for the benefit of Okeina (Okains Bay) and the structures and improvements on the land.
+- Council to exempt the land from rates for so long as it is controlled and managed as if it were a recreation reserve.
+- Public access to and all activities on reserve to be regulated by the Council in accordance with the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
+- Te Runanga is always to have free access to Tini Ara Pata (which the Council has agreed may be vested in Te Runanga).
 
 <a id="DLM430824"></a>
 
@@ -12428,3 +12441,17 @@ Sections [446](#DLM430625), [447](#DLM430638), [450](#DLM430643), [453](#DLM4306
 | Toi Toi land | All that land situated in Southland Land District, Southland District, comprising 2994.6738 hectares, more or less, being parts Block IV, V, VI, VII and VIII, Lords River Survey District (*Gazette* Map 49A). Part *Gazette* 1908, page 1514. Subject to unregistered allocations of beneficial entitlements made by Judges Smith and Mackay (South Island Landless Natives Act 1906). Subject to survey as shown on Allocation Plan AS 225 (SO 12244). |  |
 | Whakapoai land | All that land situated in Nelson Land District, Buller District, comprising 647.4974 hectares, more or less, being Sections 1 to 7, 9 to 17, 19 to 28, and 31 to 33, Block I, and Sections 1 to 4, 8 and 10 to 13, Block V, Whakapoai Survey District (SO 6543). All *Gazette* 1974, page 610. As shown on Allocation Plan AS 214 (SO 15493). |  |
 | Whakapohai site | All that land situated in Westland Land District, Westland District, comprising 7200 square metres, approximately, being Part Rural Section 6161, adjoining Sections 1 and 2 SO 11845. Subject to survey, as shown on Allocation Plan AS 493 (SO 12502). |  |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Ngai Tahu Claims Settlement Act 1998. It incorporates all the amendments to the Ngai Tahu Claims Settlement Act 1998 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
