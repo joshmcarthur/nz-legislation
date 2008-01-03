@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2008-01-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 3 January 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -851,10 +851,9 @@ rr [3](#DLM280128), [4](#DLM280135)
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 4.4 | Responsibilities of inspectors and inspecting organisations | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
-| *Vehicle Exhaust Emissions 2006 (33001/1):* |  |  |  |  |  |
-| 5.1 | Responsibilities of repairers | 500 | 500 | 370 | 370 |
-| 5.2 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
-| 5.3 | Responsibilities of vehicle inspectors and inspecting organisations | 500 | 500 | 370 | 370 |
+| *Vehicle Exhaust Emissions 2007(33001/2):* |  |  |  |  |  |
+| 5.1 | Responsibilities of repairers and modifiers | 500 | 500 | 370 | 370 |
+| 5.2 | Responsibilities of vehicle inspectors and inspecting organisations | 500 | 500 | 370 | 370 |
 | *Vehicle Lighting 2004 (32005):* |  |  |  |  |  |
 | 13.1 | Responsibilities of operators | 500 | 500 | 150 | 150 |
 | 13.2 | Responsibilities of repairers | 500 | 500 | 370 | 370 |
@@ -897,6 +896,13 @@ rr [3](#DLM280128), [4](#DLM280135)
 | 8.1(2) | Failure to comply with existing exemptions from logbook use or driving hours | 2,000 | 10,000 | 400 | 2,000 |
 | \* Does not apply if breach in respect of section 2.6(8) of the rule, as this is a matter covered by section 5.1(1) of the Land Transport (Road User) Rule 2004 (61001). |  |  |  |  |  |
 | \*\*Does not apply if breach in respect of an overloading offence (see regulations [3(4)](#DLM280128) and [4(6)](#DLM280135)). |  |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Vehicle Exhaust Emissions 2006 (33001/1): revoked, on 3 January 2008, by [regulation 4](../2007/376-land-transport-offences-and-penalties-amendment-regulations-no-3-2007.md#DLM1061379) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2007 (SR 2007/376).
+- Schedule 1 Vehicle Exhaust Emissions 2007 (33001/2): inserted, on 3 January 2008, by [regulation 4](../2007/376-land-transport-offences-and-penalties-amendment-regulations-no-3-2007.md#DLM1061379) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2007 (SR 2007/376).
+
+</details>
 
 <a id="DLM280187"></a>
 
@@ -1435,12 +1441,14 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Offences and Penalties) Regulations 1999. It incorporates all the amendments to the Land Transport (Offences and Penalties) Regulations 1999 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport (Offences and Penalties) Regulations 1999. It incorporates all the amendments to the Land Transport (Offences and Penalties) Regulations 1999 as at 3 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2007](../2007/376-land-transport-offences-and-penalties-amendment-regulations-no-3-2007.md#DLM1061370) (SR 2007/376)
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972657) (SR 2007/265)
