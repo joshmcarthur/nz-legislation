@@ -2,6 +2,7 @@
 title: "Copyright (General Matters) Regulations 1995"
 work: "secondary-legislation/pco-drafted/1995/146"
 number: "SR 1995/146"
+made: "1995-07-10"
 gazetted: "1995-07-13"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1995-07-13"
 
 # Copyright (General Matters) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/146/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/146/en/2008-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 January 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Justice.
 
@@ -64,6 +71,7 @@ The following classes of library are prescribed classes of library for the purpo
 The following bodies are hereby declared to be prescribed bodies for the purposes of section [69](../../../act/public/1994/143-copyright-act-1994.md#DLM346211) of the Act:
 
 - (a) The Christian Ministries with Disabled Trust, a trust incorporated under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795):
+- (ab) the Correspondence School Te Kura a-Tuhi:
 - (b) New Zealand Radio for the Print Disabled Incorporated, a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
 - (c) the Royal New Zealand Foundation of the Blind constituted under the [Royal New Zealand Foundation of the Blind Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md):
 - (d) The University of Auckland constituted under the [University of Auckland Act 1961](../../../act/public/1961/50-university-of-auckland-act-1961.md#DLM334955):
@@ -71,6 +79,7 @@ The following bodies are hereby declared to be prescribed bodies for the purpose
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5(ab): inserted, on 17 January 2008, by [regulation 4](../2007/397-copyright-general-matters-amendment-regulations-2007.md#DLM1120009) of the Copyright (General Matters) Amendment Regulations 2007 (SR 2007/397).
 - Paragraphs (a) and (b) were substituted, as from 21 October 1996, by regulation 2 Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251).
 - Paragraph (c) was inserted, as from 21 October 1996, by regulation 2 Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251).
 - Paragraph (c) was substituted, as from 30 April 2003, by section [28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) Royal New Zealand Foundation of the Blind Act (2002 No 3(P)). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/56-royal-new-zealand-foundation-of-the-blind-act-commencement-order-2003.md) [Royal New Zealand Foundation of the Blind Act Commencement Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/56-royal-new-zealand-foundation-of-the-blind-act-commencement-order-2003.md) (SR 2003/56) for the commencement provisions.
@@ -140,3 +149,17 @@ These regulations come into force on 15 August 1995.
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 13 July 1995.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Copyright (General Matters) Regulations 1995. It incorporates all the amendments to the Copyright (General Matters) Regulations 1995 as at 17 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Copyright (General Matters) Amendment Regulations 2007](../2007/397-copyright-general-matters-amendment-regulations-2007.md#DLM1120000) (SR 2007/397)
