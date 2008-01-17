@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2008-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 17 January 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -82,6 +82,11 @@ In this rule, unless the context otherwise requires,—
 **ambulance service** means a service that complies with the requirements in NZS 8156:2002 Ambulance Sector Standard
 
 **approved**, in relation to an appliance, apparatus, device, system, component, equipment, or fitting, means approved by or under the Act or the [Traffic Regulations 1976](../1976/227-traffic-regulations-1976.md#DLM50037)
+
+**approved disabled person’s parking permit** means a disabled person’s parking permit or mobility parking permit—
+
+- (a) issued by CCS Disability Action Incorporated or Sommerville Centre for Special Needs Wanganui Incorporated; or
+- (b) approved by the territorial authority having control of the parking area
 
 **beacon** means a warning lamp comprising 1 or more light sources designed to emit a flashing light or a revolving beam of light
 
@@ -410,6 +415,8 @@ In this rule, unless the context otherwise requires,—
 
 **stop lamp** means a lamp that is designed to operate when the service brake is activated
 
+**territorial authority** has the same meaning as in [section 5](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
 **traction engine** means a vehicle that—
 
 - (a) is propelled by steam power; and
@@ -494,8 +501,10 @@ In this rule, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Clause 1.6 **approved disabled person’s parking permit**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
 - Clause 1.6 **service brake**: inserted, on 1 October 2007, by [clause 6(1)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 - Clause 1.6 **stop lamp**: substituted, on 1 October 2007, by [clause 6(2)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 1.6 **territorial authority**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
 
 </details>
 
@@ -590,7 +599,9 @@ In this rule, unless the context otherwise requires,—
   - (ii) the centre lane unless the driver is turning right into another roadway or a vehicle entrance or is passing another vehicle travelling in the same direction; or
 - (d) a lane to the driver's right of a no-passing line; or
 - (e) the area on the right side of a row of traffic cones or other delineators placed so that they separate traffic travelling in opposite directions; or
-- (f) a special vehicle lane reserved for a specific class or classes of vehicle (unless driving a vehicle of the class or one of the classes for which the lane is reserved).
+- (f) a special vehicle lane reserved for a specific class or classes of vehicle unless—
+  - (i) the vehicle is one of the class or classes of vehicle for which the lane is reserved; or
+  - (ii) the vehicle is an emergency vehicle being used in an emergency.
 
 (2) A driver, when driving on a road marked in lanes,—
 
@@ -612,6 +623,12 @@ In this rule, unless the context otherwise requires,—
 (5) A driver who is turning across a light rail vehicle lane or safety zone must not impede the progress of any light rail vehicle travelling along the same roadway in the same or opposite direction.
 
 [SR 1976/227](../1976/227-traffic-regulations-1976.md#DLM50037) rr [5](../1976/227-traffic-regulations-1976.md#DLM50832), [7(1A)](../1976/227-traffic-regulations-1976.md#DLM50837), [(1B)](../1976/227-traffic-regulations-1976.md#DLM50837)
+
+<details><summary>Amendment history</summary>
+
+- Clause 2.3(1)(f): substituted, on 17 January 2008, by [clause 7](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063614) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+
+</details>
 
 <a id="DLM303044"></a>
 
@@ -1252,6 +1269,11 @@ Unless a road controlling authority, by means of signs or markings, indicates ot
 
 (1) A driver or person in charge of a vehicle must not stop, stand, or park the vehicle on any part of a road contrary to the terms of any notice, traffic sign, or marking maintained on or adjacent to the road by a road controlling authority and indicating that the stopping, standing, or parking of vehicles is prohibited, limited, or restricted.
 
+(1A) Without limiting subclause (1), a driver or person in charge of a vehicle must not stop, stand, or park the vehicle in any parking area reserved for disabled persons unless—
+
+- (a) the driver or any passenger is disabled; and
+- (b) an approved disabled person’s parking permit is prominently displayed in the vehicle.
+
 (2) A sign that imposes a parking restriction and incorporates the letter “P” on the top of the sign, or relates to a loading zone, applies between the hours of 8 am and 6 pm on days other than public holidays, unless otherwise specified on the sign or on a supplementary sign. All other signs apply at all hours of the day and night, unless a time period is specified on the sign.
 
 (3) The words “other times”, or any words of similar effect, on a parking sign mean that any restriction on the sign applies while the sign applies under subclause (2), but does not apply during the times specified by an immediately adjacent sign that notifies a different restriction.
@@ -1259,6 +1281,12 @@ Unless a road controlling authority, by means of signs or markings, indicates ot
 (4) A driver or person in charge of a vehicle must not stop, stand, or park the vehicle on any part of a roadway where the road controlling authority has marked a broken yellow line parallel to, and at a distance of not more than 1 m from, the edge of the roadway.
 
 [SR 1976/227](../1976/227-traffic-regulations-1976.md#DLM50037) rr 35(2)(d), (e), 123(4), (5)
+
+<details><summary>Amendment history</summary>
+
+- Clause 6.4(1A): inserted, on 17 January 2008, by [clause 8](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063615) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+
+</details>
 
 <a id="DLM303601"></a>
 
@@ -1282,7 +1310,16 @@ Unless a road controlling authority, by means of signs or markings, indicates ot
 
 #### 6.6 Parking in special vehicle lane
 
-A driver or person in charge of a vehicle must not stop, stand, or park the vehicle in any special vehicle lane, unless the vehicle belongs to a class of vehicle for which use of the lane is reserved and the stopping or standing of the vehicle at that place is permitted by signs or markings.
+A driver or person in charge of a vehicle must not stop, stand, or park the vehicle in any special vehicle lane unless—
+
+- (a) the vehicle belongs to a class of vehicle for which use of the lane is reserved, and stopping, standing, or parking of the vehicle is permitted at that place by signs or markings; or
+- (b) the vehicle is an emergency vehicle that is being used in an emergency and is operating a red beacon or red and blue beacons.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6.6: substituted, on 17 January 2008, by [clause 9](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063616) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+
+</details>
 
 <a id="DLM303603"></a>
 
@@ -1755,6 +1792,8 @@ A driver or passenger of an all terrain vehicle, a motorcycle, or a moped on any
 
 (4) A driver must not, during the hours of darkness, tow a vehicle other than a trailer unless the towed vehicle is fitted with a lamp displaying a white light to the front sufficient to show the towing connection and with a rear position lamp complying with the provisions of any applicable enactment.
 
+(4A) A driver must not, during the hours of darkness, tow a trailer fitted with a position lamp or lamps unless the lamp or lamps are displayed.
+
 (5) A person may not operate a motor vehicle that is being used to tow a trailer unless the trailer is safely and securely attached by an adequate coupling to the rear of that motor vehicle.
 
 (6) A driver must not tow a motorcycle or an all terrain vehicle unless that motorcycle or all terrain vehicle is mechanically disabled.
@@ -1765,6 +1804,12 @@ A driver or passenger of an all terrain vehicle, a motorcycle, or a moped on any
 - (b) the equipment required to establish and maintain an adequate connection complies with any relevant equipment standards specified in any regulations or any other rules made under the Act.
 
 [SR 1976/227](../1976/227-traffic-regulations-1976.md#DLM50037) rr 19, 83
+
+<details><summary>Amendment history</summary>
+
+- Clause 7.18(4A): inserted, on 17 January 2008, by [clause 10](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063618) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+
+</details>
 
 <a id="DLM303640"></a>
 
@@ -2432,12 +2477,14 @@ Date of notification in *Gazette*: 16 December 2004.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Road User) Rule 2004. It incorporates all the amendments to the Land Transport (Road User) Rule 2004 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport (Road User) Rule 2004. It incorporates all the amendments to the Land Transport (Road User) Rule 2004 as at 17 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transport (Road User) Amendment Rule (No 2) 2007](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063600) (SR 2008/2)
 
 Land Transport (Road User) Amendment Rule 2007 (SR 2007/240)
