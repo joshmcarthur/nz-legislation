@@ -9,9 +9,15 @@ assent: "2001-09-19"
 
 # Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 January 2008
 
 **Assent:** 19 September 2001
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Labour.
 
@@ -11030,6 +11036,179 @@ Anthrax infection.
 
 Leptospirosis diagnosed as caused by working with animals or their carcasses.
 
+<a id="DLM1122101"></a>
+
+#### 18
+
+Brucellosis diagnosed as caused by working with animals or their carcasses.
+
+<a id="DLM1122102"></a>
+
+#### 19
+
+Orf diagnosed as caused by working with animals or their carcasses.
+
+<a id="DLM1122103"></a>
+
+#### 20
+
+Streptococcus suis diagnosed as caused by working with animals or their carcasses.
+
+<a id="DLM1122104"></a>
+
+#### 21
+
+Angiosarcoma of the liver diagnosed as caused by vinyl chloride monomer.
+
+<a id="DLM1122105"></a>
+
+#### 22
+
+Byssinosis diagnosed as caused by working with cotton, flax, hemp, or sisal dust.
+
+<a id="DLM1122106"></a>
+
+#### 23
+
+Pneumoconiosis diagnosed as caused by tin, iron oxide, barium, or cobalt.
+
+<a id="DLM1122107"></a>
+
+#### 24
+
+Diseases of a type generally accepted by the medical profession as caused by tungsten.
+
+<a id="DLM1122108"></a>
+
+#### 25
+
+Hand-arm vibration syndrome diagnosed as caused by hand and/or arm vibration.
+
+<a id="DLM1122109"></a>
+
+#### 26
+
+Sino-nasal carcinoma diagnosed as caused by working with wood dust.
+
+<a id="DLM1122110"></a>
+
+#### 27
+
+Diseases of a type generally accepted by the medical profession as caused by ethylene oxide.
+
+<a id="DLM1122111"></a>
+
+#### 28
+
+Extrinsic allergic alveolitis diagnosed as caused by work involving the inhalation of organic dusts.
+
+<a id="DLM1122112"></a>
+
+#### 29
+
+Naso-pharyngeal carcinoma diagnosed as caused by formaldehyde.
+
+<a id="DLM1122113"></a>
+
+#### 30
+
+Laryngeal carcinoma diagnosed as caused by sulphuric acid mists or organic solvents.
+
+<a id="DLM1122114"></a>
+
+#### 31
+
+Lung cancer diagnosed as caused by bis (chloromethyl) ether (and chloromethyl methyl ether), cadmium, coke oven emissions, nickel, radon, silica, or soot.
+
+<a id="DLM1122115"></a>
+
+#### 32
+
+Primary epitheliomatous cancer of the skin diagnosed as caused by shale oil.
+
+<a id="DLM1122116"></a>
+
+#### 33
+
+Bladder carcinoma diagnosed as caused by 2-naphthylamine, benzidine, 4-aminobiphenyl, N, N-Bis (2-chloroethyl)-2-naphthylamine, other aromatic amines, or poly-cyclic aromatic hydrocarbons.
+
+<a id="DLM1122117"></a>
+
+#### 34
+
+Hodgkin’s lymphoma diagnosed as caused by wood dust.
+
+<a id="DLM1122118"></a>
+
+#### 35
+
+Chronic solvent-induced encephalopathy diagnosed as caused by organic solvents, particularly styrene, toluene, xylene, trichloroethylene, methylene chloride, or white spirit.
+
+<a id="DLM1122119"></a>
+
+#### 36
+
+Peripheral neuropathy diagnosed as caused by organic solvents such as n-hexane, carbon disulphide, or trichloroethylene; pesticides such as organophosphates; acrylamide.
+
+<a id="DLM1122120"></a>
+
+#### 37
+
+Occupational asthma diagnosed as caused by recognised sensitising agents inherent in the work process such as, but not limited to, isocyanates, certain wood dusts, flour dusts, animal proteins, enzymes, and latex.
+
+<a id="DLM1122121"></a>
+
+#### 38
+
+Chronic obstructive pulmonary disease diagnosed as caused by coal, silica, cotton dust, or grain dust.
+
+<a id="DLM1122122"></a>
+
+#### 39
+
+Chronic renal failure diagnosed as caused by metals such as cadmium or copper, including via welding fumes.
+
+<a id="DLM1122123"></a>
+
+#### 40
+
+Occupational allergic contact dermatitis diagnosed as caused by recognised sensitising agents inherent in the work process such as, but not limited to, nickel and other metals, rubber additives, resins, petroleum distillates, solvents, soaps, detergents, and plant allergens.
+
+<a id="DLM1122124"></a>
+
+#### 41
+
+Vitiligo diagnosed as caused by para-tertiary-butylphenol, para-tertiary-butylcatechol, para-amylphenol, hydroquinone, or the monobenzyl or monobutyl ether of hydroquinone.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 18: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 19: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 20: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 21: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 22: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 23: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 24: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 25: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 26: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 27: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 28: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 29: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 30: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 31: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 32: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 33: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 34: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 35: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 36: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 37: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 38: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 39: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 40: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+- Schedule 2 item 41: added, on 17 January 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908) of the Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402).
+
+</details>
+
 <a id="DLM105476"></a>
 
 ## Schedule 3 Cover for mental injury caused by certain acts dealt with in [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
@@ -12402,18 +12581,16 @@ s [339](#DLM104119)
 
 ###### Accident Rehabilitation and Compensation Insurance (Experience Rating) Regulations 1993 (SR 1993/310)
 
-**Legislative history**
+**Notes**
 
-30 November 2000 Introduction (Bill 90-1)
+### 1 General
 
-13 December 2000 First reading and referral to the Transport and Industrial Relations Committee
+This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation Act 2001 as at 17 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-25 July 2001 Reported from Transport and Industrial Relations Committee (Bill 90-2)
+### 2 About this eprint
 
-5 September 2001 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-6 September 2001 Committee of the whole House (Bill 90-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-11 September 2001 Third reading
-
-19 September 2001 Royal assent
+Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402): [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908)
