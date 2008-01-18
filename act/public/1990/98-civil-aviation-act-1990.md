@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2007-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2008-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2007
+**Version as at:** 18 January 2008
 
 **Assent:** 8 August 1990
 
@@ -3307,18 +3307,29 @@ unless the lives of persons on board the aircraft or the safety of the aircraft 
 
 <a id="DLM216973"></a>
 
-#### 54 Security area offences
+#### 54 Security area and security enhanced area offences
 
-(1) Every person commits an offence who, on being found in a security area,—
+(1) Every person commits an offence who, on being found in a security area or security enhanced area,—
 
-- (a) Refuses to state his or her name, address, and authority to enter the security area after—
-  - (i) Having been informed that he or she is in a security area; and
+- (a) Refuses to state his or her name, address, and authority to enter the security area or security enhanced area after—
+  - (i) Having been informed that he or she is in a security area or security enhanced area; and
   - (ii) Having been requested by an aviation security officer to state those particulars; or
-- (b) Refuses forthwith to leave the security area after having been ordered by an aviation security officer to do so.
+- (b) Refuses forthwith to leave the security area or security enhanced area after having been ordered by an aviation security officer to do so.
 
-(2) Every person who commits an offence against subsection [(1)](#DLM216973) of this section is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
+(2) Every person who commits an offence under subsection (1) in relation to a—
+
+- (a) security area is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000:
+- (b) security enhanced area is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000.
 
 1964 No 68 s 21E(3), (6); 1976 No 153 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 54 heading: amended, on 18 January 2008, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 54(1): amended, on 18 January 2008, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 54(2): substituted, on 18 January 2008, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
 
 <a id="DLM216974"></a>
 
@@ -4635,25 +4646,42 @@ The Minister shall ensure that aviation security services are provided at all se
 
 <a id="DLM217480"></a>
 
-#### 77A Powers and duties of Minister to require screening
+#### 77A Powers and duties of Minister to require screening, searching, and seizing
 
-(1) The Minister may, if necessary to improve or enhance aviation security to enable New Zealand to be part of a concerted international response to a threat to aviation security, direct an aviation security provider, by notice in the *Gazette*,—
+(1) The Minister may, if the Minister considers it necessary to improve or enhance aviation security to enable New Zealand to be part of a concerted international response to a threat to aviation security, or if the Minister considers it is in the public interest or national interest to do so, direct an aviation security service provider, by notice in the *Gazette*,—
 
 - (a) to screen—
-  - (i) any person boarding an aircraft; or
-  - (ii) any thing to be carried by an aircraft; and
+  - (i) any person boarding an aircraft:
+  - (ii) any thing to be carried on an aircraft:
+  - (iii) any person, item, or substance—
+    - (A) before the person, item, or substance enters a sterile area:
+    - (B) present in a sterile area:
+  - (iv) any person, item, substance, or vehicle—
+    - (A) before the person, item, substance, or vehicle enters a security enhanced area:
+    - (B) present in a security enhanced area:
+  - (v) any unattended item, substance, or vehicle in a security enhanced area:
 - (b) if necessary, to undertake reasonable searches of—
-  - (i) any person boarding an aircraft; or
-  - (ii) any thing to be carried by an aircraft; or
+  - (i) any person boarding an aircraft:
+  - (ii) any thing to be carried on an aircraft:
   - (iii) any (as specified in the *Gazette* notice)—
-    - (A) aircraft or class of aircraft; or
-    - (B) aerodrome or class of aerodrome; or
-    - (C) navigation installation or class of navigation installation.
+    - (A) aircraft or class of aircraft:
+    - (B) aerodrome or class of aerodrome:
+    - (C) navigation installation or class of navigation installation:
+  - (iv) any person, item, substance, or vehicle—
+    - (A) before the person, item, substance, or vehicle enters a sterile area:
+    - (B) present in a sterile area:
+  - (v) any person, item, substance, or vehicle—
+    - (A) before the person, item, substance, or vehicle enters a security enhanced area:
+    - (B) present in a security enhanced area:
+  - (vi) any unattended item, substance, or vehicle in a security enhanced area:
+- (c) to seize any item or substance specified in the *Gazette* notice if the aviation security officer has reasonable grounds to believe that there is no lawful authority or reasonable excuse for the item or substance to be carried on an aircraft.
 
-(2) Before directing an aviation security provider under subsection [(1)](#DLM217480), the Minister must, to determine whether or not the direction is necessary to improve or enhance aviation security to enable New Zealand to be part of a concerted international response to a threat to aviation security, consult—
+(1A) An aviation security service provider directed under subsection (1) must screen and search for any item or substance specified in the *Gazette* notice.
+
+(2) Before directing an aviation security provider under subsection [(1)](#DLM217480), the Minister must consult—
 
 - (a) the Director; and
-- (b) as the Minister in each case considers appropriate, representative groups in the aviation industry, government departments, and Crown agencies.
+- (b) as the Minister in each case considers appropriate and practical, other ministers, representative groups in the aviation industry, government departments, and Crown agencies.
 
 (3) A direction made under subsection [(1)](#DLM217480) takes effect on the date specified in the notice, which may be a date before the notice is published in the *Gazette* if the Minister—
 
@@ -4679,28 +4707,50 @@ The Minister shall ensure that aviation security services are provided at all se
 <details><summary>Amendment history</summary>
 
 - Sections 77A to 77C were inserted, as from 1 June 2002, by section [18](../2002/15-civil-aviation-amendment-act-2002.md#DLM143165) Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 77A heading: amended, on 18 January 2008, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77A(1): substituted, on 18 January 2008, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77A(1A): inserted, on 18 January 2008, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77A(2): amended, on 18 January 2008, by [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77A(2)(b): amended, on 18 January 2008, by [section 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Subsection (5A) was inserted, as from 1 June 2004, by section [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) Civil Aviation Amendment Act 2004 (2004 No 8).
 
 </details>
 
 <a id="DLM217483"></a>
 
-#### 77B Powers and duties of Director to require screening
+#### 77B Powers and duties of Director to require screening, searching, and seizing
 
-(1) The Director may, if he or she believes on reasonable grounds that a security risk exists, direct an aviation security provider, by notice in the *Gazette*,—
+(1) The Director may, if he or she believes on reasonable grounds that a security risk exists, direct an aviation security service provider, by notice in the *Gazette*,—
 
 - (a) to screen—
-  - (i) any person boarding an aircraft; or
-  - (ii) any thing to be carried by an aircraft; and
+  - (i) any person boarding an aircraft:
+  - (ii) any thing to be carried on an aircraft:
+  - (iii) any person, item, or substance—
+    - (A) before the person, item, or substance enters a sterile area:
+    - (B) present in a sterile area:
+  - (iv) any person, item, substance, or vehicle—
+    - (A) before the person, item, substance, or vehicle enters a security enhanced area:
+    - (B) present in a security enhanced area:
+  - (v) any unattended item, substance or vehicle in a security enhanced area:
 - (b) if necessary, to undertake reasonable searches of—
-  - (i) any person boarding an aircraft; or
-  - (ii) any thing to be carried by an aircraft; or
+  - (i) any person boarding an aircraft:
+  - (ii) any thing to be carried on an aircraft:
   - (iii) any (as specified in the *Gazette* notice)—
-    - (A) aircraft or class of aircraft; or
-    - (B) aerodrome or class of aerodrome; or
-    - (C) navigation installation or class of navigation installation.
+    - (A) aircraft or class of aircraft:
+    - (B) aerodrome or class of aerodrome:
+    - (C) navigation installation or class of navigation installation:
+  - (iv) any person, item, substance, or vehicle—
+    - (A) before the person, item, substance, or vehicle enters a sterile area:
+    - (B) present in a sterile area:
+  - (v) any person, item, substance, or vehicle—
+    - (A) before the person, item, substance, or vehicle enters a security enhanced area:
+    - (B) present in a security enhanced area:
+  - (vi) any unattended item, substance, or vehicle in a security enhanced area:
+- (c) seize any item or substance specified in the *Gazette* notice if the aviation security officer has reasonable grounds to believe that there is no lawful authority or reasonable excuse for the item or substance to be carried on an aircraft.
 
-(2) Before directing an aviation security provider under subsection [(1)](#DLM217483), the Director must, to determine whether or not the direction is necessary to meet the security risk, consult, as the Director in each case considers appropriate, representative groups in the aviation industry, government departments, and Crown agencies.
+(1A) An aviation security service provider directed under subsection (1) must screen and search for any item or substance specified in the *Gazette* notice.
+
+(2) Before directing an aviation security provider under subsection [(1)](#DLM217483), the Director must, to determine whether or not the direction is necessary to meet the security risk, consult, as the Director in each case considers appropriate and practical, representative groups in the aviation industry, government departments, and Crown agencies.
 
 (3) A direction made under subsection [(1)](#DLM217483) takes effect on the date specified in the notice, which may be a date before the notice is published in the *Gazette*, if the Director—
 
@@ -4723,7 +4773,25 @@ The Minister shall ensure that aviation security services are provided at all se
 <details><summary>Amendment history</summary>
 
 - Sections 77B was inserted, as from 1 June 2002, by section [18](../2002/15-civil-aviation-amendment-act-2002.md#DLM143165) Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 77B heading: amended, on 18 January 2008, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77B(1): substituted, on 18 January 2008, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77B(1A): inserted, on 18 January 2008, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77B(2): amended, on 18 January 2008, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Subsection (5A) was inserted, as from 1 June 2004, by section [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) Civil Aviation Amendment Act 2004 (2004 No 8).
+
+</details>
+
+<a id="DLM1136011"></a>
+
+#### 77BA Certain *Gazette* notices may not include security sensitive information
+
+(1) A notice to be published in the *Gazette* under [section 77A(1)](#DLM217480) or [77B(1)](#DLM217483) in relation to security enhanced areas may not include security sensitive information.
+
+(2) For the purposes of this section, security sensitive information means information that would prejudice the national security interests of New Zealand if disclosed.
+
+<details><summary>Amendment history</summary>
+
+- Section 77BA: inserted, on 18 January 2008, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 
 </details>
 
@@ -5009,6 +5077,193 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 </details>
 
+<a id="DLM1136016"></a>
+
+#### 80C Powers and duties of aviation security officers relating to security enhanced areas
+
+(1) Without limiting [section 80](#DLM217494), an aviation security officer may, for the purpose of detecting any item or substance specified in [section 11(1)](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the Aviation Crimes Act 1972 or a direction given under [section 77A(1)](#DLM217480) or [77B(1)](#DLM217483), screen or search any person, item, substance, or vehicle—
+
+- (a) before the person, item, substance, or vehicle enters a security enhanced area:
+- (b) present in a security enhanced area.
+
+(2) A search undertaken under subsection (1) must be carried out in accordance with the requirements for searches specified in [section 12(2) to (8)](../1972/137-aviation-crimes-act-1972.md#DLM409204) of the Aviation Crimes Act 1972.
+
+(3) If an item or substance specified in [section 11(1)](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the Aviation Crimes Act 1972 or a direction under [section 77A(1)](#DLM217480) or [77B(1)](#DLM217483) is detected in a search undertaken under subsection (1) or [section 80](#DLM217494) of this Act or [section 12](../1972/137-aviation-crimes-act-1972.md#DLM409204) of the Aviation Crimes Act 1972, and the aviation security officer has reasonable grounds to believe that there is no lawful authority or reasonable excuse for the item or substance to be carried into or remain in the security enhanced area, the aviation security officer may seize and detain the item or substance for the purpose of determining whether there is lawful authority or reasonable excuse for the item or substance to be carried into or remain in the security enhanced area.
+
+(4) If the aviation security officer determines that there is no lawful authority or reasonable excuse for the item or substance to be carried into or remain in the security enhanced area, the aviation security officer—
+
+- (a) must—
+  - (i) detain the item or substance until it is delivered to a member of the police or, if the Director agrees, destroyed or otherwise disposed of; or
+  - (ii) deny entry into the security enhanced area to any person in possession of the item or substance; or
+  - (iii) direct the person in possession of the item to leave the security enhanced area, with or without—
+    - (A) the item or substance:
+    - (B) any vehicle used to transport the item or substance; and
+- (b) must make a record of the item or substance and the person from whom the item or substance was seized (if any).
+
+(5) If the aviation security officer determines that the item or substance may be lawfully carried into or remain in the security enhanced area, the aviation security officer must, if practicable, return the item or substance to the person from whom the item or substance was seized.
+
+(6) Despite anything in this section, if the aviation security officer has reasonable grounds to believe that the item or substance poses an imminent risk to safety, the aviation security officer may destroy or otherwise dispose of the item or substance.
+
+<details><summary>Amendment history</summary>
+
+- Section 80C: inserted, on 18 January 2008, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
+<a id="DLM1136017"></a>
+
+#### 80D Consent to be screened or searched
+
+(1) The powers specified in [section 80C(1)](#DLM1136016) may only be exercised with respect to—
+
+- (i) a person to be screened or searched with the consent of the person:
+- (ii) an item, substance, or vehicle to be screened or searched with the consent of the person in possession of the item, substance, or vehicle.
+
+(2) To avoid doubt, an item, substance, or vehicle may be screened or searched without consent if it is unattended.
+
+<details><summary>Amendment history</summary>
+
+- Section 80D: inserted, on 18 January 2008, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
+<a id="DLM1136018"></a>
+
+#### 80E Persons who refuse to consent to be screened or searched
+
+(1) If a person refuses to consent to the screening or searching under [section 80C(1)](#DLM1136016), an aviation security officer may—
+
+- (a) deny that person entry into the security enhanced area:
+- (b) require that person to—
+  - (i) leave the security enhanced area:
+  - (ii) remove any item, substance, or vehicle in that person's possession from the security enhanced area.
+
+(2) An aviation security officer may—
+
+- (a) prevent a person from entering a security enhanced area if the person is denied entry:
+- (b) remove a person from a security enhanced area if the person is required to leave.
+
+(3) An aviation security officer may detain a person who—
+
+- (a) refuses to leave when required to leave (or attempts to enter when denied entry) and persists in his or her refusal (or attempt) after being warned that he or she commits an offence by not complying:
+- (b) refuses to be screened or searched if the aviation security officer has reasonable grounds to suspect that—
+  - (i) an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be committed, whether by that person or by any other person; or
+  - (ii) a search of the person refusing to consent is likely to disclose evidence that an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be, committed, whether by that person or any other person.
+
+(4) A person detained under subsection (3) must be delivered to a member of the police as soon as practicable.
+
+(5) An aviation security officer, or any person assisting an aviation security officer, may use reasonable force, or any assistance that is reasonably necessary in the circumstances, to—
+
+- (a) prevent a person from entering a security enhanced area under subsection (2)(a):
+- (b) remove a person from a security enhanced area under subsection (2)(b):
+- (c) detain a person under subsection (3).
+
+2004 No 16 [s 54](../2004/16-maritime-security-act-2004.md#DLM241850)
+
+<details><summary>Amendment history</summary>
+
+- Section 80E: inserted, on 18 January 2008, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
+<a id="DLM1136019"></a>
+
+#### 80F Searches of persons refusing consent to be searched
+
+(1) If a person refuses to consent to the screening or searching under [section 80C(1)](#DLM1136016), a member of the police may, without a warrant, search the person and any item, substance, or vehicle in the person's possession, and may detain the person for the purposes of the search, and may take possession of any item or substance found in the course of the search that is specified in [section 11(1)](../1972/137-aviation-crimes-act-1972.md#DLM409201) of the Aviation Crimes Act 1972, if the member of the police has reasonable grounds to suspect that—
+
+- (a) an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be committed, whether by that person or by any other person; and
+- (b) a search of the person refusing to consent, or any item, substance, or vehicle in the person's possession, is likely to disclose evidence that an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be, committed, whether by that person or any other person.
+
+(2) The refusal of a person to consent to the searching of his or her person, or any item, substance, or vehicle in the person's possession, does not of itself constitute reasonable grounds for suspecting that an offence against the Aviation Crimes Act 1972 has been, is being, or is likely to be, committed.
+
+(3) A member of the police exercising the power of search under subsection (1) must, before the search is conducted, and on any subsequent request,—
+
+- (a) provide evidence of his or her identity to the person to be searched; and
+- (b) inform the person to be searched that the search is authorised under this section; and
+- (c) if not in uniform, provide evidence, if asked, that he or she is a member of the police to the person to be searched.
+
+(4) If a member of the police exercises the power of search under subsection (1), he or she must, within 3 days after the day on which he or she exercises the power, furnish to the Commissioner of Police a written report on the exercise of the power and the circumstances in which it came to be exercised.
+
+2004 No 16 [s 55](../2004/16-maritime-security-act-2004.md#DLM241851)
+
+<details><summary>Amendment history</summary>
+
+- Section 80F: inserted, on 18 January 2008, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
+<a id="DLM1136020"></a>
+
+#### 80G Searches of persons
+
+(1) With respect to a search made under [section 80C(1)](#DLM1136016),—
+
+- (a) a person must, if directed to do so by an aviation security officer,—
+  - (i) remove, raise, lower, or open any outer clothing, including (but not limited to) any coat, jacket, jumper, cardigan, or similar article that the person is wearing to enable the search to be carried out, except where the person has no other clothing, or only underclothing, under the outer clothing:
+  - (ii) remove any gloves, footwear (including socks or stockings), head coverings, belts, jewellery, or other accessories:
+  - (iii) allow an aviation security officer to carry out a pat down search:
+- (b) a female may only be searched by a female unless the search is made by means of a mechanical or electrical or electronic or other similar device.
+
+(2) For the purposes of this section, **pat down search**—
+
+- (a) means a search of a clothed person in which the person conducting the search may do all or any of the following:
+  - (i) run or pat his or her hand over the body of the person being searched, whether outside or inside the clothing (other than any underclothing) of that person:
+  - (ii) insert his or her hand inside any pocket or pouch in the clothing (other than any underclothing) of the person being searched:
+  - (iii) for the purpose of permitting a visual inspection, require the person being searched to do all or any of the following, namely:
+    - (A) open his or her mouth:
+    - (B) display the palms of his or her hands:
+    - (C) display the soles of his or her feet:
+    - (D) lift or rub his or her hair; and
+- (b) includes the authority to search—
+  - (i) any item or substance carried by, or in the possession of, the person; and
+  - (ii) any outer clothing removed, raised, lowered, or opened for the purposes of the search; and
+  - (iii) any head covering, gloves, or footwear (including socks or stockings) removed for the purposes of the search.
+
+<details><summary>Amendment history</summary>
+
+- Section 80G: inserted, on 18 January 2008, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
+<a id="DLM1136022"></a>
+
+#### 80H Power to require drivers to stop vehicles in security enhanced areas for screening or searching
+
+(1) An aviation security officer who is in uniform, or wearing a distinctive cap, hat, or helmet, with a badge of authority affixed to it, may signal or request the driver of a vehicle in a security enhanced area to stop the vehicle as soon as is practicable for the purpose of screening or searching the vehicle, and any item, substance, or person in the vehicle.
+
+(2) The driver of a vehicle that is stopped by an aviation security officer must remain stopped for as long as is reasonably necessary for the aviation security officer to screen or search the vehicle, and any item, substance, or person in the vehicle.
+
+(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000, who, without lawful authority or reasonable excuse, fails to—
+
+- (a) stop a vehicle in a security enhanced area as soon as is practicable when required to do so by an aviation security officer; or
+- (b) remain stopped for as long as is reasonably necessary for the aviation security officer to screen or search the vehicle, and any item, substance, or person in the vehicle.
+
+1998 No 110 [s 114](../1998/110-land-transport-act-1998.md#DLM435105)
+
+<details><summary>Amendment history</summary>
+
+- Section 80H: inserted, on 18 January 2008, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
+<a id="DLM1136023"></a>
+
+#### 80I Protection of aviation security officers
+
+Nothing done by an aviation security officer under [sections 80B(3) to (7)](#DLM1031190) and [80C(3) to (6)](#DLM1136016) may subject the aviation security officer to personal liability if done in—
+
+- (a) good faith; and
+- (b) the exercise of powers or the performance of duties under this Act.
+
+1949 No 19 [s 13](../1949/19-forests-act-1949.md#DLM256236)
+
+<details><summary>Amendment history</summary>
+
+- Section 80I: inserted, on 18 January 2008, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+
+</details>
+
 <a id="DLM217802"></a>
 
 #### 81 Functions and duties of other aviation security service providers
@@ -5043,26 +5298,42 @@ Without limiting the powers, functions, duties, or responsibilities of the Polic
 
 <a id="DLM217805"></a>
 
-#### 84 Security areas
+#### 84 Security areas and security enhanced areas
 
-(1) The Director may declare, by a sign or signs affixed at the perimeter thereof, that an area within any security designated aerodrome or security designated navigation installation is a security area.
+(1) The Director may declare, by a sign or signs affixed at the perimeter of the area, that an area within any security designated aerodrome or security designated navigation installation is a security area.
 
-(2) No person other than a member of the Police on official duties or an aviation security officer shall enter or remain in any security area unless authorised by the Director or the airport manager or other person having control thereof.
+(1A) The Director may declare, by appropriate notification, that an area within a security area is a security enhanced area.
 
-(3) Every person in a security area shall, on the request of an aviation security officer, state his or her name, address, the purpose of his or her presence in the security area, and his or her authority to enter it, and shall produce satisfactory evidence of the correctness of his or her stated name and address.
+(2) No person other than a member of the police on official duties or an aviation security officer on official duties may enter or remain in any security area or security enhanced area unless the person is—
 
-(4) Where a person who fails or refuses to provide an aviation security officer with satisfactory evidence of his or her name and address when requested by the aviation security officer, or where a person fails to satisfy the aviation security officer that he or she is authorised to be there, the aviation security officer may order that person to leave the aviation security area.
+- (a) wearing an airport identity card issued under the rules (or other identity document approved by the Director under the rules) and worn in accordance with the rules; and
+- (b) authorised by the Director or the airport manager or other person having control of the area.
 
-(5) An aviation security officer, and any person whom he or she calls to his or her assistance, may use such force as may be reasonably necessary to remove from any security area any person who fails or refuses forthwith to leave the security area after having been ordered by an aviation security officer to do so under subsection [(4)](#DLM217805) of this section.
+(3) Every person in a security area or security enhanced area shall, on the request of an aviation security officer, state his or her name, address, the purpose of his or her presence in the security area or security enhanced area, and his or her authority to enter it, and shall produce satisfactory evidence of the correctness of his or her stated name and address.
+
+(4) Where a person who fails or refuses to provide an aviation security officer with satisfactory evidence of his or her name and address when requested by the aviation security officer, or where a person fails to satisfy the aviation security officer that he or she is authorised to be there, the aviation security officer may order that person to leave the security area or security enhanced area.
+
+(5) An aviation security officer, and any person whom he or she calls to his or her assistance, may use such force as may be reasonably necessary to remove from any security area or security enhanced area any person who fails or refuses forthwith to leave the security area or security enhanced area after having been ordered by an aviation security officer to do so under subsection [(4)](#DLM217805) of this section.
 
 (6) Any person who refuses to comply with subsection [(3)](#DLM217805) or subsection [(4)](#DLM217805) of this section and, after having been warned that he or she commits an offence, persists in its commission, may be detained by an aviation security officer and in that case he or she shall as soon as may be practicable be delivered to a member of the Police.
 
-(7) A passenger embarking or disembarking directly through gateways or thoroughfares in an airport approved for that purpose by the licensee of the airport shall be deemed to be authorised by the Director to pass through any security area forming part of those gateways or thoroughfares.
+(7) Despite subsection (2), a passenger embarking or disembarking directly through a gateway or thoroughfare in an airport approved for that purpose by the airport manager may pass through a security area or security enhanced area fanning part of the gateway or thoroughfare without an airport identity card.
+
+(8) Despite subsection (2), a person allowed under the rules may pass through a security area or security enhanced area without an airport identity card.
 
 1964 No 68 s 21E; 1976 No 153 s 4
 
 <details><summary>Amendment history</summary>
 
+- Section 84 heading: amended, on 18 January 2008, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(1): amended, on 18 January 2008, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(1A): inserted, on 18 January 2008, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(2): substituted, on 18 January 2008, by [section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(3): amended, on 18 January 2008, by [section 15(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(4): amended, on 18 January 2008, by [section 15(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(5): amended, on 18 January 2008, by [section 15(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(7): substituted, on 18 January 2008, by [section 15(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 84(8): added, on 18 January 2008, by [section 15(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 84 was amended, as from 10 August 1992, by section [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) Civil Aviation Amendment Act 1992 (1992 No 75) by substituting “Director” for “Secretary” wherever it occurs.
 
 </details>
@@ -9584,7 +9855,7 @@ DONE at Montreal on the 28th day of May of the year one thousand nine hundred an
 
 ### 1 General
 
-This is an eprint of the Civil Aviation Act 1990. It incorporates all the amendments to the Civil Aviation Act 1990 as at 26 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Civil Aviation Act 1990. It incorporates all the amendments to the Civil Aviation Act 1990 as at 18 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
