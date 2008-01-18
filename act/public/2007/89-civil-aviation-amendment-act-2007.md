@@ -9,9 +9,15 @@ assent: "2007-09-25"
 
 # Civil Aviation Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/89/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/89-civil-aviation-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/89/en/2008-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 January 2008
 
 **Assent:** 25 September 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Transport.
 
@@ -39,9 +45,19 @@ OIC SR 2007/404 2008-01-18
 
 [Sections 7, 9 to 11, 14(2), 15, and 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
+OIC SR 2008/62 2008-04-11
+
+[ss 4(4), 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
 OIC
 
 [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 7, 9 to 11, 14(2), 15, and 19(3), and Part 2 of the Schedule brought into force, on 18 January 2008, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/404-civil-aviation-amendment-act-2007-commencement-order-2007.md) of the Civil Aviation Amendment Act 2007 Commencement Order 2007 (SR 2007404).
+
+</details>
 
 <a id="DLM968800"></a>
 
@@ -994,8 +1010,16 @@ Add:
 
 Appendix A.4(1): insert “(other than in-flight security officers authorised by the Commissioner of Police and foreign in-flight security officers authorised by the Director)” after “person”.
 
-**Legislative history**
+**Notes**
 
-11 September 2007 Divided from Aviation Security Legislation Bill (Bill 110-2) by committee of the whole House as Bill 110-3B
+### 1 General
 
-18 September 2007 Third reading
+This is an eprint of the Civil Aviation Amendment Act 2007. It incorporates all the amendments to the Civil Aviation Amendment Act 2007 as at 18 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Civil Aviation Amendment Act 2007 Commencement Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/404-civil-aviation-amendment-act-2007-commencement-order-2007.md) (SR 2007/404)
