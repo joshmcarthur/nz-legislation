@@ -2,6 +2,7 @@
 title: "Police Regulations 1992"
 work: "secondary-legislation/pco-drafted/1992/14"
 number: "SR 1992/14"
+made: "1992-02-10"
 gazetted: "1992-02-13"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1992-02-13"
 
 # Police Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/14-police-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/14-police-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/14-police-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/14/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/14-police-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/14-police-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/14-police-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/14/en/2008-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered by the Police.
 
@@ -27,25 +34,31 @@ PURSUANT to section [64](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 #### 2 Interpretation
 
-In these regulations, unless the context otherwise requires,—
+(1) In these regulations, unless the context otherwise requires,—
 
 **The Act** means the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
 
-**District Commander** and **Region Commander**, in Part [2](#DLM151164) of these regulations, include—
+**code of conduct** means the Code of Conduct for Members of the Police prescribed by the Commissioner under regulation 30(1)
 
-- (a) The Commandant of the Royal New Zealand Police College; and
-- (b) The Officer in Charge of Human Resources at Police National Headquarters:
+**disciplinary hearing**,—
+
+- (a) in relation to a sworn member, means an inquiry into misconduct alleged against the member undertaken by a person or persons appointed by the Commissioner for the purposes of [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Act; and
+- (b) in relation to a non-sworn member, means an inquiry into misconduct alleged against the member undertaken by a person or persons appointed by the Commissioner
 
 **District orders** means instructions and policies that are issued in writing by or under the authority of a District Commander, being instructions and policies that are required to be obeyed by all members of the Police stationed in the district for which they are issued
 
 **General instructions** means instructions issued under section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Act
 
-**Inquiry** means,—
-
-- (a) In Part [2](#DLM151164) of these regulations, an inquiry under section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Act:
-- (b) In Part [3](#DLM151190) of these regulations, an inquiry under section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Act:
-
 **Member of the Police** or **member** means any person appointed under the Act to be a member of the Police
+
+**misconduct** includes neglect of duty
+
+**outcome**, in relation to a member,—
+
+- (a) means a penalty, or steps to be taken to manage the member's performance; and
+- (b) includes a decision that there will be no penalty or steps to be taken to manage the member's performance
+
+**penalty**, in circumstances where removal from employment is possible, includes removal from employment
 
 **Region orders** means instructions and policies that are issued in writing by or under the authority of a Region Commander, being instructions and policies that are required to be obeyed by all members of the Police stationed in the region for which they are issued
 
@@ -60,7 +73,25 @@ In these regulations, unless the context otherwise requires,—
 - (c) In relation to any member attached to a particular station, any member in charge of that station:
 - (d) Any member holding or acting in a supervisory position in relation to any other member holding or acting in a position subordinate to that supervisory position:
 
-**Tribunal** means a person or persons appointed under section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Act to hold an inquiry into any misconduct or neglect of duty that has been alleged against a sworn member of the Police.
+(2) In the calculation of any period of days under these regulations, no account is to be taken of—
+
+- (a) any day that is Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, or Labour Day; or
+- (b) any day in the period commencing on Christmas Day in one year and ending at the close of the day after New Year's Day in the next year; or
+- (c) in the case of a notice by the Commissioner to a member, or by or on behalf of a member to the Commissioner, the day observed as Anniversary Day in the area in which the member is employed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(1) **code of conduct**: inserted, on 1 February 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+- Regulation 2(1) **disciplinary hearing**: inserted, on 1 February 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+- Regulation 2(1) **District Commander** and **Region Commander**: revoked, on 1 February 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+- Regulation 2(1) **inquiry**: revoked, on 1 February 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+- Regulation 2(1) **misconduct**: inserted, on 1 February 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+- Regulation 2(1) **outcome**: inserted, on 1 February 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+- Regulation 2(1) **penalty**: inserted, on 1 February 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+- Regulation 2(1) **Tribunal**: revoked, on 1 February 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+- Regulation 2(2): added, on 1 February 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
 
 <a id="DLM151157"></a>
 
@@ -137,283 +168,610 @@ In these regulations, unless the context otherwise requires,—
 - (c) The authority of the Commissioner; and
 - (d) The extent necessary to do his or her duty.
 
+<a id="DLM1135221"></a>
+
+## Part 1A Discipline generally
+
+<details><summary>Amendment history</summary>
+
+- Part 1A: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+### Initial actions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135223"></a>
+
+#### 7A Commissioner to decide how conduct to be dealt with
+
+(1) If satisfied by the results of an initial investigation into the conduct of a member that the conduct should be investigated, the Commissioner must decide whether it—
+
+- (a) should be dealt with as possible unsatisfactory performance; or
+- (b) should be the subject of a disciplinary hearing.
+
+(2) Promptly after deciding how the conduct should be dealt with, the Commissioner must give the member written notice of the decision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+### Unsatisfactory performance
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135225"></a>
+
+#### 7B Possible unsatisfactory performance
+
+The Commissioner must ensure that there are in place policies on unsatisfactory performance, and procedures for—
+
+- (a) determining whether conduct is unsatisfactory performance; and
+- (b) addressing unsatisfactory performance.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7B: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135226"></a>
+
+#### 7C Commissioner may review how conduct to be dealt with
+
+If it is determined in accordance with the policies and procedures put in place for the purposes of [regulation 7B](#DLM1135225) that a member's conduct is misconduct, the Commissioner may (unless it has already been the subject of a disciplinary hearing) decide that the member's conduct should be the subject of a disciplinary hearing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7C: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+### Disciplinary hearings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135228"></a>
+
+#### 7D Certain conduct to be inquired into
+
+(1) If the Commissioner decides that the conduct should be the subject of a disciplinary hearing, he or she must appoint one or more persons to undertake a disciplinary hearing into it, and report to the Commissioner on it.
+
+(2) If the Commissioner has appointed one or more persons to undertake a disciplinary hearing into the conduct of a member, the Commissioner may make a statement to the news media advising that it has been decided to undertake a disciplinary hearing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7D: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135229"></a>
+
+#### 7E Appointment of panel for disciplinary hearings
+
+(1) The Commissioner must appoint a panel from which to appoint persons to undertake disciplinary hearings.
+
+(2) Appointments must be made after consultation with the relevant unions or service organisations.
+
+(3) The tenure of each person on the panel must be for no more than 3 years, unless the Commissioner and the relevant unions or service organisations agree otherwise.
+
+(4) The Commissioner must provisionally appoint one or more members of the panel to undertake any particular hearing.
+
+(5) If the member whose conduct is to be the subject of the hearing, or a provisional appointee, thinks that the provisional appointee (or, if there is more than one provisional appointee, a provisional appointee) may have an actual or perceived conflict of interest in the hearing, he or she may advise the Commissioner of the matter within 7 days of the provisional appointment.
+
+(6) After taking into account any matter raised under subclause (5), the Commissioner must either—
+
+- (a) confirm the appointment of the provisional appointee or, if there is more than one provisional appointee, those provisional appointees; or
+- (b) provisionally appoint another person or persons on the panel to undertake the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7E: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135230"></a>
+
+#### 7F Fixing of date for hearing
+
+Within 28 days of the confirmation of the appointment of a person or persons to undertake a disciplinary hearing, the person or persons must fix a date for the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7F: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135231"></a>
+
+#### 7G Undertaking of disciplinary hearings
+
+(1) A person or persons undertake a disciplinary hearing for the purpose of—
+
+- (a) determining what conduct has in fact occurred, its seriousness, and the circumstances in which it occurred; and
+- (b) reporting his or her or their findings about the conduct to the Commissioner.
+
+(2) In undertaking the hearing, the person or persons must—
+
+- (a) comply with the principles of natural justice; and
+- (b) act in a manner that is reasonable having regard to his or her or their role under subclause (1) without undue regard to technicalities; and
+- (c) take into account the unique nature of the policing environment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7G: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135232"></a>
+
+#### 7H Member may admit facts
+
+If a member whose conduct is being or is to be considered in a disciplinary hearing formally admits the facts alleged, the person or persons undertaking the hearing may accept those facts, and proceed directly to determining the seriousness of the conduct admitted to and the circumstances in which it occurred.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7H: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135233"></a>
+
+#### 7I Findings to be reached on basis of evidence presented
+
+A person or persons undertaking a disciplinary hearing must reach his or her or their findings on the basis of the evidence (and any admissions) before him or her or them.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7I: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135234"></a>
+
+#### 7J Admission to disciplinary hearings
+
+A disciplinary hearing is private; and only those necessary to its undertaking and those approved by the person or persons undertaking the hearing or by the Commissioner may be present.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7J: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135235"></a>
+
+#### 7K Member to be notified
+
+The person or persons undertaking a disciplinary hearing must give the member concerned written notice of his or her or their findings no later than when he or she or they report them to the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7K: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135236"></a>
+
+#### 7L Findings not to be disclosed without Commissioner's consent
+
+(1) Except as provided in these regulations, neither the person or persons undertaking a disciplinary hearing nor any other person may disclose any part of the findings of the person or persons undertaking the hearing to any person without the Commissioner's consent.
+
+(2) Subclause (1)—
+
+- (a) does not prevent the member whose conduct is being investigated from disclosing any matter to his or her legal representative, a relevant union or service organisation, or a member of his or her immediate family; and
+- (b) does not prevent the disclosure of any matter by or on behalf of the member if it is necessary for the purpose of commencing legal proceedings by the member, or maintaining any legal proceedings commenced by the member.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7L: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135237"></a>
+
+#### 7M Outcomes if Commissioner satisfied that misconduct has occurred
+
+(1) If, in the light of the findings of the person or persons undertaking a disciplinary hearing, the Commissioner is satisfied that conduct is misconduct, the Commissioner—
+
+- (a) may institute the removal of the member concerned from his or her employment; or
+- (b) may impose on the member any or all of the penalties stated in [section 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Act; or
+- (c) may decide that no penalty should be imposed on the member, and that instead the misconduct should be dealt with under the policies put in place for the purposes of [regulation 7B](#DLM1135225).
+
+(2) Subclause (1)(a) is subject to [sections 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) and [5A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Act.
+
+(3) A penalty stated in [section 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Act has effect on a day stated by the Commissioner when imposing it.
+
+(4) If, in the light of the findings of the person or persons undertaking a disciplinary hearing, the Commissioner is not satisfied that conduct is misconduct, the Commissioner may nevertheless, if he or she considers it appropriate, direct that the conduct be treated as possible unsatisfactory performance; and in that case [regulations 7A(2)](#DLM1135223) and [7B](#DLM1135225) apply accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7M: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135238"></a>
+
+#### 7N Outcomes generally
+
+In acting under [regulation 7M](#DLM1135237), the Commissioner—
+
+- (a) must determine outcomes that are reasonable in all the circumstances; and
+- (b) must take into account—
+  - (i) all submissions made under these regulations; and
+  - (ii) the employment history of the member concerned.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7N: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135239"></a>
+
+#### 7O Notification of initial outcomes
+
+(1) Before finally determining under [regulation 7M](#DLM1135237) the outcomes for any misconduct, the Commissioner must give the member concerned written notice of the Commissioner's preliminary decision as to outcomes.
+
+(2) Within a reasonable period after receiving the notice (being a period specified in the notice by the Commissioner), the member and his or her representative may each make to the Commissioner written or oral submissions (or both) on the matter of outcomes.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7O: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135240"></a>
+
+#### 7P Removals from employment
+
+(1) Removal of a member from his or her employment is at first provisional only.
+
+(2) If within a reasonable period after being notified of his or her provisional removal (being a period specified by the Commissioner in the notice of provisional removal) a member applies to the Commissioner for the Commissioner to do so, the Commissioner—
+
+- (a) must consider whether alternative outcomes should be applied by agreement; and
+- (b) having done so, must either confirm the removal or substitute alternative outcomes.
+
+(3) If within the period allowed for making an application under subclause (2) the member does not apply to the Commissioner for the Commissioner to consider whether alternative outcomes should be applied by agreement, the removal is confirmed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7P: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+### General
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135242"></a>
+
+#### 7Q Notifications to complainants
+
+If a disciplinary matter arises out of a complaint, the Commissioner must keep the complainant informed of the progress being made in dealing with it; and must advise the complainant when an outcome has been reached.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7Q: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+<a id="DLM1135243"></a>
+
+#### 7R Recourse to employment institutions
+
+Nothing in these regulations prevents a member from having recourse to any employment institution provided for by the Employment Relations Act 2000
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7R: inserted, on 1 February 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
 <a id="DLM151164"></a>
 
 ## Part 2 Disciplinary provisions in respect of sworn members
+
+<details><summary>Amendment history</summary>
+
+- Part 2: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
 
 <a id="DLM151165"></a>
 
 #### 8 Suspended members not to wear uniform
 
-A sworn member of the Police under suspension shall not wear a Police uniform.
+<details><summary>Amendment history</summary>
+
+- Regulation 8: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 ### Offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
 
 <a id="DLM151167"></a>
 
 #### 9 Disciplinary offences by sworn members of Police
 
-The following shall be offences of misconduct or neglect of duty on the part of any sworn member for the purposes of the Act:
+<details><summary>Amendment history</summary>
 
-- (1) Disobedience of the lawful order of a supervisor:
-- (2) Behaving disrespectfully towards, or speaking or writing disrespectfully of or to, a supervisor:
-- (3) Insubordinate conduct by word or act:
-- (4) Oppressive conduct towards a subordinate:
-- (5) Treating any person or prisoner cruelly, harshly, or with unnecessary force or violence:
-- (6) Being absent from his or her sub-district when on duty, except in the course of duty or with permission:
-- (7) Consuming intoxicating liquor while on duty in uniform:
-- (8) Drunkenness or intoxication by alcohol, drugs, or any substance while on duty:
-- (9) Bringing into or keeping in offices any intoxicating liquor, except in the course of duty or with the permission of the Region Commander or District Commander:
-- (10) Using insulting or offensive language in any report or any other official document:
-- (11) Using indecent, insulting, abusive, or threatening language in or upon Police premises or while on duty:
-- (12) Being guilty of disgraceful conduct or conduct tending to bring discredit on the police:
-- (13) Refusing or failing without reasonable cause to pay any lawful debt or becoming a bankrupt:
-- (14) Soliciting a reward or gratuity, or retaining any reward or gratuity without the Commissioner's approval:
-- (15) Improperly using for private advantage his or her position as a member of the Police:
-- (16) Without reasonable excuse, sleeping or lying down on any beat or place when on duty:
-- (17) Without reasonable excuse, failing to work any beat or patrol in accordance with defined directions:
-- (18) Without reasonable excuse, leaving or being absent from any beat, post, or place of duty:
-- (19) Without reasonable excuse, being absent from or late for parade, Court, or other duty:
-- (20) Feigning or exaggerating any sickness or injury with a view to evading duty:
-- (21) Unduly holding over any complaint:
-- (22) Failing to take due and prompt measures for the investigation of any matter requiring to be investigated or for the arrest of any offender:
-- (23) Failing to report promptly accidents, offences, or unusual occurrences:
-- (24) Failing to report promptly anything which the member knows concerning an offence or offender, or to disclose any evidence which the member or any other person can give for or against any defendant:
-- (25) Directly or indirectly giving or causing notice to be given to any person, with a view to the evasion of a summons, warrant, or other process, or in any way conniving at, assisting, or encouraging any person to evade the same:
-- (26) Wilfully or negligently allowing any prisoner to escape:
-- (27) Without reasonable excuse, divulging any information which it is the member's duty not to divulge:
-- (28) Knowingly making any false return, report, or statement or signing any false certificate:
-- (29) Wilfully making any false entry in any official document, record, or information recorded or stored by means of any tape recorder, computer, or other device:
-- (30) Wilfully or negligently omitting to make an entry in any official book, document, record, or information recorded or stored by means of any tape recorder, computer, or other device as to any matter which ought to be entered:
-- (31) Without colour of right,—
-  - (a) Destroying, mutilating, or removing from the place where it is normally kept any official book or document, or any record or information recorded or stored by means of any tape recorder, computer, or other device; or
-  - (b) Altering or erasing any entry made in any such book, document, record, or information:
-- (32) Suppressing, destroying, or damaging any official correspondence, report, or other document, or unduly holding over or concealing the same:
-- (33) Failing to make a true, accurate, and prompt return of all money received for which account is required, or unduly holding over or improperly using any money or property belonging to any person or the Government:
-- (34) Wilfully or negligently losing or damaging in the course of duty any Government property, any property in that member's custody, or any property in the custody of any other member:
-- (35) Using a departmental motor vehicle without proper authority or outside the scope of the authority given:
-- (36) Prevarication before any Court or inquiry:
-- (37) While on duty, wearing any party emblem, taking part or marching in any party procession, or otherwise manifesting political or sectarian partisanship:
-- (38) While in uniform, wearing any medal or badge whatever without the authority of the Commissioner:
-- (39) Committing any act or misconduct which may be a summary offence under any Act, regulation, or bylaw, and which the Commissioner has directed be dealt with as a disciplinary offence:
-- (40) Negligence in the discharge of the member's duties:
-- (41) Wilfully violating any provision of these regulations, or of general instructions, or of any general order issued by the Commissioner, the member's Region Commander, the member's District Commander, or the Commandant of the Royal New Zealand Police College:
-- (42) Any act, conduct, disorder, or neglect to the prejudice of good order, morality, or discipline of the Police, though not specified in these regulations.
+- Regulation 9: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151168"></a>
 
 #### 10 Aiding and abetting offences
 
-Every sworn member is guilty of an offence who aids, assists, counsels, or procures the commission of any offence referred to in these regulations, and may be proceeded against either together with the principal offender or before or after that member is charged.
+<details><summary>Amendment history</summary>
+
+- Regulation 10: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151169"></a>
 
 #### 11 Intoxication
 
-A member is intoxicated if, owing to the influence of intoxicating liquor, any drug, or any substance, he or she is unfit to be sent on duty to exercise with due discretion the powers entrusted to him or her.
+<details><summary>Amendment history</summary>
+
+- Regulation 11: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 ### Procedure preliminary to inquiry
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
 
 <a id="DLM151171"></a>
 
 #### 12 Members to be informed of alleged offence
 
-(1) Where it is proposed, following an investigation, to report a sworn member to the Region Commander or District Commander for an alleged offence against any of the provisions of the Act or these regulations, the member shall be informed as soon as practicable of—
+<details><summary>Amendment history</summary>
 
-- (a) The proposal to report him or her; and
-- (b) The nature of the act or omission constituting the alleged offence.
+- Regulation 12: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
 
-(2) It shall not be necessary in the report to specify the provision of the regulations against which the offence is alleged to have been committed.
+</details>
 
-(3) The Tribunal hearing any charge may dismiss the charge where it appears that the member charged has been unfairly prejudiced through not being informed as soon as practicable following the investigation that the member was to be reported.
+*\[Revoked\]*
 
 <a id="DLM151172"></a>
 
 #### 13 Limitation period for offences
 
-A member shall not be charged with an offence after the expiration of 12 months from the date of the act or omission constituting the offence, unless it can be shown that the charge could not reasonably have been proceeded with sooner.
+<details><summary>Amendment history</summary>
+
+- Regulation 13: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151173"></a>
 
 #### 14 Particulars of charge
 
-(1) Every charge shall be in writing, and shall contain such particulars as will fairly inform the member charged of the substance of the offence.
+<details><summary>Amendment history</summary>
 
-(2) The Region Commander or District Commander, as the case may be, shall serve the member charged with a copy of—
+- Regulation 14: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
 
-- (a) The charge; and
-- (b) The summary of facts, which shall include any appropriate details recorded on the member's personal file in accordance with regulation [28(1)](#DLM151188) of these regulations.
+</details>
 
-(3) Within 7 days after receiving all of the information specified in subclause [(2)](#DLM151173) of this regulation, the member may request the Commissioner to give an indication as to penalty under subclause [(5)(a)](#DLM151173) of this regulation.
-
-(4) Where a member makes a request under subclause [(3)](#DLM151173) of this regulation, the file in respect of the charge shall be forwarded to the Commissioner without any recommendation.
-
-(5) The Commissioner shall, in the case of a request under subclause [(3)](#DLM151173) of this regulation, either—
-
-- (a) Indicate to the member that a penalty not greater than a fine will be imposed if the member admits the charge; or
-- (b) Decline to give such an indication.
-
-(6) The Commissioner shall, in each case, record in a memorandum his or her decision under subclause [(5)](#DLM151173) of this regulation, and a copy of that memorandum shall be served on the member.
-
-(7) An indication given under subclause [(5)(a)](#DLM151173) of this regulation shall be binding on the Commissioner if the member admits the charge.
-
-(8) Where the member does not admit the charge, no evidence of any request made by the member under subclause [(3)](#DLM151173) of this regulation shall be adduced before the Commissioner or the Tribunal hearing the charge.
+*\[Revoked\]*
 
 <a id="DLM151174"></a>
 
 #### 15 Member to plead to charge
 
-(1) Where a member does not make a request under regulation [14(3)](#DLM151173) of these regulations for an indication as to penalty, the member shall, within a reasonable time after being served with a copy of each of the documents specified in regulation [14(2)](#DLM151173) of these regulations and in any case not later than 7 days after being served with those copies, state whether he or she admits or denies the charge and sign his or her plea.
+<details><summary>Amendment history</summary>
 
-(2) Where a member makes a request under regulation [14(3)](#DLM151173) of these regulations for an indication as to penalty, the member shall, within a reasonable time after being served with a copy of the Commissioner's memorandum under regulation [14(6)](#DLM151173) of these regulations and in any case not later than 7 days after being served with that copy, state whether he or she admits or denies the charge and sign his or her plea.
+- Regulation 15: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
 
-(3) If the member does not sign the plea within that time, the member shall be deemed to have denied the charge.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151175"></a>
 
 #### 16 Member may elect to plead guilty and not appear before Tribunal
 
-Where a member pleads guilty to a charge and elects to have the charge dealt with without a Tribunal hearing, the charge shall be dealt with without a Tribunal hearing.
+<details><summary>Amendment history</summary>
+
+- Regulation 16: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151176"></a>
 
 #### 17 Hearing
 
-(1) Where a member does not elect to be dealt with under regulation [16](#DLM151175) of these regulations, and the Commissioner appoints a Tribunal, the Region Commander or District Commander shall arrange the date, time, and place of hearing.
+<details><summary>Amendment history</summary>
 
-(2) Due notice of the date, time, and place of hearing shall be given to the member being charged.
+- Regulation 17: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 ### Procedure at inquiry
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
 
 <a id="DLM151178"></a>
 
 #### 18 Charge to be read
 
-(1) At the commencement of the inquiry, the charge shall be read to the member charged.
+<details><summary>Amendment history</summary>
 
-(2) If the member appears in answer to the charge, it shall be presumed, in the absence of evidence to the contrary, that he or she is a sworn member of the Police.
+- Regulation 18: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151179"></a>
 
 #### 19 Tribunal may allow change of plea
 
-(1) At the inquiry, the member shall not be asked to plead again, but if the member wishes to change his or her plea he or she may apply for leave to do so.
+<details><summary>Amendment history</summary>
 
-(2) The Tribunal may allow a plea to be changed on such terms as the Tribunal sees fit.
+- Regulation 19: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151180"></a>
 
 #### 20 Procedure where charge not admitted
 
-(1) Where the member does not admit the charge, the Tribunal shall first hear the prosecutor and such evidence as the prosecutor may adduce, and shall then hear the member charged and such evidence as he or she may adduce. It shall then hear any evidence that the prosecutor may adduce in rebuttal.
+<details><summary>Amendment history</summary>
 
-(2) The parties may examine, cross-examine, and re-examine witnesses.
+- Regulation 20: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
 
-(3) The evidence shall be recorded.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151181"></a>
 
 #### 21 Procedure where charge admitted or established
 
-(1) If the member charged has admitted the charge and does not elect to be dealt with in accordance with regulation [16](#DLM151175) of these regulations, or the Tribunal has found that the charge is established, then—
+<details><summary>Amendment history</summary>
 
-- (a) The prosecutor may make such oral or written submissions as to penalty as the prosecutor thinks fit; and
-- (b) The member may make such oral or written submissions in mitigation of penalty as the member thinks fit.
+- Regulation 21: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
 
-(2) Oral submissions shall be recorded by the Tribunal.
+</details>
 
-(3) Notwithstanding anything in subclause [(1)](#DLM151181) of this regulation, the prosecutor and the member charged shall each be entitled to make written submissions as to penalty after the hearing, instead of making oral or written submissions as to penalty at the hearing, and, in that case, the following provisions shall apply:
-
-- (a) The party making the submissions shall inform the Tribunal in writing accordingly and deliver the submissions in writing to the Tribunal within 7 days after so informing the Tribunal, or within such further period as the Tribunal may allow, and shall, within the same period, deliver a copy of them to the other party:
-- (b) The other party may, within 7 days after receiving those submissions, or within such further period as the Tribunal may allow, send to the Tribunal a written reply to those submissions, and, in that case, he or she shall, within the same period, deliver a copy of that reply to the party who made those submissions.
+*\[Revoked\]*
 
 <a id="DLM151182"></a>
 
 #### 22 Admission of public to inquiry
 
-(1) Any person not officially concerned with the inquiry shall not be admitted without permission of the Tribunal.
+<details><summary>Amendment history</summary>
 
-(2) The press or public shall not, without the permission of the Tribunal, be admitted to any inquiry.
+- Regulation 22: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151183"></a>
 
 #### 23 Findings not to be disclosed
 
-Except as provided in regulation [26](#DLM151186) of these regulations, no member of the Tribunal shall disclose any part of the Tribunal's findings to any other person (except another member of the Tribunal) without the consent of the Commissioner.
+<details><summary>Amendment history</summary>
+
+- Regulation 23: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151184"></a>
 
 #### 24 Procedure of District Court to be followed
 
-Subject to these regulations, the procedure at the hearing shall conform as far as practicable and with any necessary modifications to that followed in District Courts in their summary criminal jurisdiction and, in particular, the provisions of section [43](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311647) of the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742) (relating to amendments) shall apply.
+<details><summary>Amendment history</summary>
+
+- Regulation 24: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151185"></a>
 
 #### 25 Taking evidence on commission
 
-(1) The Tribunal may, at any time, on application, authorise the taking before some other person of the evidence of any witness, if for any reason the Tribunal considers it desirable or expedient that the evidence of the witness should be so taken.
+<details><summary>Amendment history</summary>
 
-(2) Before authorising the taking of evidence under this regulation, the Tribunal may hear the applicant or any other person.
+- Regulation 25: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
 
-(3) Evidence under this regulation may be authorised to be taken before any District Court Judge or barrister or solicitor or commissioned officer of the Police.
+</details>
 
-(4) Subject to any directions of the Tribunal, the evidence shall be taken at such time and place as the person authorised to take the evidence directs, and notice of the time and place shall be given to the parties to any appeal or inquiry and to such other persons as the Tribunal may direct.
-
-(5) For the purposes of the taking of the evidence, summonses to witnesses may be issued by the person authorised to take the evidence and that person is authorised to administer an oath to any witness.
-
-(6) The provisions of the Act and these regulations shall apply to the taking of evidence pursuant to this regulation.
-
-(7) Evidence given in accordance with this regulation may be tendered at the hearing of the inquiry as if it were given in the course thereof, and judicial notice shall be taken of the signature on any deposition of the person authorised to take the evidence.
-
-(8) Where the Tribunal considers that an application for the taking of evidence under this regulation has been made for the purpose of delay or any other improper purpose, or that there is undue delay in taking the evidence, the inquiry may proceed without waiting for the evidence to be so taken.
-
-(9) Nothing in this regulation shall limit or affect the power of the Tribunal to compel the personal attendance of any witnesses at the hearing.
+*\[Revoked\]*
 
 <a id="DLM151186"></a>
 
 #### 26 Notification of findings
 
-(1) The Tribunal shall give the member charged notice in writing of its findings at the same time as it reports to the Commissioner, unless it has sooner notified the member of its findings.
+<details><summary>Amendment history</summary>
 
-(2) In reporting to the Commissioner, the Tribunal shall forward all submissions as to penalty and all replies to those submissions made by the prosecutor and the member respectively. In addition, the Tribunal may itself make any comment as to penalty based on any evidence, or arising from submissions or replies heard or received by it.
+- Regulation 26: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151187"></a>
 
 #### 27 Rehearing
 
-The Commissioner may, in his or her discretion, grant a rehearing of any charge if application for a rehearing is made within 7 days after the member is notified that the charge has been proved.
+<details><summary>Amendment history</summary>
+
+- Regulation 27: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM151188"></a>
 
 #### 28 Convictions and adverse reports
 
-(1) The following are to be recorded on the personal files held in respect of every member at National Headquarters, Region Headquarters, or District Headquarters:
-
-- (a) Any conviction by a Court, other than an offence specified in subclause [(2)](#DLM151188) of this regulation:
-- (b) Any offence which has been found to be proved in accordance with section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Act and this Part of these regulations:
-- (c) Any reprimand or warning administered by the Commissioner or the Deputy Commissioner or an Assistant Commissioner:
-- (d) If the Commissioner so directs, any adverse report showing misconduct or showing that a member has been inefficient in the discharge of his or her duty, including (but without limiting the generality of this paragraph) the duty to control and direct subordinates:
-- (e) Any formal counselling in accordance with general instructions.
-
-(2) No record shall be entered on a personal file of any conviction in respect of—
-
-- (a) Any offence for which proceedings were taken by way of a minor offence notice pursuant to section [20A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311328) of the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742); or
-- (b) Any infringement offence dealt with by way of an infringement notice under section [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or section [139](../../../act/public/1998/110-land-transport-act-1998.md#DLM435155) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); or
-- (c) Any other offence specified for the purposes of this subclause by the Commissioner in general instructions.
-
-(3) No details of any conviction shall be recorded under subclause [(1)](#DLM151188) of this regulation until the expiration of the time allowed for commencing an appeal, and, if the member appeals or obtains a rehearing, no record shall be entered unless the conviction is sustained as a result of the appeal or rehearing.
-
-(4) Every member shall be fully informed in writing of any entry made on his or her personal file under subclause [(1)](#DLM151188) of this regulation and is entitled to have recorded thereon his or her explanation or comments in respect of the matter.
-
-(5) If no such entry has been made during a period of 7 years recording particulars specified in paragraph [(a)](#DLM151188) or paragraph [(b)](#DLM151188) or paragraph [(c)](#DLM151188) of subclause (1) of this regulation, all entries of particulars specified in that paragraph that relate to any period before the commencement of that period of 7 years shall be deemed to be expunged.
-
-(6) If no such entry has been made during a period of 4 years recording particulars specified in paragraph [(d)](#DLM151188) or paragraph [(e)](#DLM151188) of subclause (1) of this regulation, all entries of particulars specified in that paragraph that relate to any period before the commencement of that period of 4 years shall be deemed to be expunged.
-
 <details><summary>Amendment history</summary>
 
-- Section 28(2)(b) was amended, as from 3 May 1999, by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/87-police-amendment-regulations-1999.md) Police Amendment Regulations 1999 (SR 1999/87) by inserting, after the expression “section [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)”, the expression “or section [139](../../../act/public/1998/110-land-transport-act-1998.md#DLM435155) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612)”.
+- Regulation 28: revoked, on 1 February 2008, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM151190"></a>
 
@@ -433,13 +791,27 @@ The Commissioner may, in his or her discretion, grant a rehearing of any charge 
 
 <a id="DLM151193"></a>
 
-## Part 4 Code of conduct for non-sworn members
+## Part 4 Code of conduct
+
+<details><summary>Amendment history</summary>
+
+- Part 4: substituted, on 1 February 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
 
 <a id="DLM151194"></a>
 
-#### 30 Code of conduct for non-sworn members
+#### 30 Code of conduct for members of Police
 
-Non-sworn members of the Police shall be guided by and obey the Code of Conduct for Non-sworn Members of the Police as prescribed by the Commissioner in general instructions.
+(1) The Commissioner must prescribe in general instructions a Code of Conduct for Members of the Police, stating the standards of behaviour expected from members of the Police.
+
+(2) It is the duty of every member to conduct himself or herself in accordance with the code of conduct.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30: substituted, on 1 February 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) of the Police Amendment Regulations 2007 (SR 2007/380).
+
+</details>
 
 <a id="DLM151195"></a>
 
@@ -518,3 +890,53 @@ The principal changes are as follows:
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 13 February 1992.
+
+**Police Amendment Regulations 2007**
+
+At Wellington this 10th day of December 2007
+
+Pursuant to [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Police Act 1958, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+#### 1 Title
+
+These regulations are the Police Amendment Regulations 2007.
+
+#### 2 Commencement
+
+These regulations come into force on 1 February 2008.
+
+#### 7 Transitional
+
+Conduct of a member occurring before the commencement of these regulations must be dealt with as if the amendments effected by [regulations 4 to 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md), and [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md), had not been effected, unless the member elects to be dealt with as if it had occurred after that commencement.
+
+#### 8 Continuing conduct
+
+(1) In the determination of how conduct of a member occurring after the commencement of these regulations is to be dealt with, regard may be had to similar conduct occurring before that commencement.
+
+(2) Subclause (1) overrides [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md).
+
+#### 9 Part 2 revoked
+
+(1) *Amendment incorporated in the principal Regulations*
+
+(2) [Regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) overrides subclause (1).
+
+Rebecca Kitteridge,
+
+for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 13 December 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Police Regulations 1992. It incorporates all the amendments to the Police Regulations 1992 as at 1 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Police Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) (SR 2007/380)
