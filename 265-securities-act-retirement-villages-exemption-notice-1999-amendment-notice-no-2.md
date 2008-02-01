@@ -2,6 +2,7 @@
 title: "Securities Act (Retirement Villages) Exemption Notice 1999 Amendment Notice (No 2) 1999"
 work: "secondary-legislation/pco-drafted/1999/265"
 number: "SR 1999/265"
+made: "1999-08-09"
 gazetted: "1999-08-12"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1999-08-12"
 
 # Securities Act (Retirement Villages) Exemption Notice 1999 Amendment Notice (No 2) 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/265-securities-act-retirement-villages-exemption-notice-1999-amendment-notice-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/265-securities-act-retirement-villages-exemption-notice-1999-amendment-notice-no-2.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/265-securities-act-retirement-villages-exemption-notice-1999-amendment-notice-no-2.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/265/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/265-securities-act-retirement-villages-exemption-notice-1999-amendment-notice-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/265-securities-act-retirement-villages-exemption-notice-1999-amendment-notice-no-2.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/265-securities-act-retirement-villages-exemption-notice-1999-amendment-notice-no-2.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/265/en/2008-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered in the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Retirement Villages) Exemption Notice 1999 Amendment Notice (No 2) 1999: expired, on 1 February 2008, pursuant to [clause 1(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/15-securities-act-retirement-villages-exemption-notice-1999.md) of the Securities Act (Retirement Villages) Exemption Notice 1999 (SR 1999/15).
+
+</details>
 
 PURSUANT to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -120,3 +133,15 @@ The new Part—
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 12 August 1999.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Retirement Villages) Exemption Notice 1999 Amendment Notice (No 2) 1999. It incorporates all the amendments to the Securities Act (Retirement Villages) Exemption Notice 1999 Amendment Notice (No 2) 1999 as at 1 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
