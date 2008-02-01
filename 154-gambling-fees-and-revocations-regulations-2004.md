@@ -2,6 +2,7 @@
 title: "Gambling (Fees and Revocations) Regulations 2004"
 work: "secondary-legislation/pco-drafted/2004/154"
 number: "SR 2004/154"
+made: "2004-05-31"
 gazetted: "2004-06-03"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2004-06-03"
 
 # Gambling (Fees and Revocations) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/154-gambling-fees-and-revocations-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/154-gambling-fees-and-revocations-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/154-gambling-fees-and-revocations-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/154/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/154-gambling-fees-and-revocations-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/154-gambling-fees-and-revocations-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/154-gambling-fees-and-revocations-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/154/en/2008-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Gambling (Fees and Revocations) Regulations 2004: revoked, on 1 February 2008, by [regulation 15(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/401-gambling-fees-regulations-2007.md) of the Gambling (Fees) Regulations 2007 (SR 2007/401).
+
+</details>
 
 Pursuant to section [370](../../../act/public/2003/51-gambling-act-2003.md#DLM210731) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the advice of the Minister of Internal Affairs after consultation with persons or organisations that appear to the Minister to be representative of the interests of persons likely to be substantially affected by these regulations, makes the following regulations.
 
@@ -305,3 +318,17 @@ The following regulations, which are no longer required under the [Gambling Act 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 3 June 2004.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Gambling (Fees and Revocations) Regulations 2004. It incorporates all the amendments to the Gambling (Fees and Revocations) Regulations 2004 as at 1 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Gambling (Fees) Regulations 2007 (SR 2007/401): [regulation 15(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/401-gambling-fees-regulations-2007.md)
