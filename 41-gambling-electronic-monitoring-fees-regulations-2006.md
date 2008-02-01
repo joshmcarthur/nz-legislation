@@ -2,6 +2,7 @@
 title: "Gambling (Electronic Monitoring Fees) Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/41"
 number: "SR 2006/41"
+made: "2006-03-06"
 gazetted: "2006-03-09"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2006-03-09"
 
 # Gambling (Electronic Monitoring Fees) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/41-gambling-electronic-monitoring-fees-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/41-gambling-electronic-monitoring-fees-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/41-gambling-electronic-monitoring-fees-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/41/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/41-gambling-electronic-monitoring-fees-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/41-gambling-electronic-monitoring-fees-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/41-gambling-electronic-monitoring-fees-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/41/en/2008-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Gambling (Electronic Monitoring Fees) Regulations 2006: revoked, on 1 February 2008, by [regulation 15(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/401-gambling-fees-regulations-2007.md) of the Gambling (Fees) Regulations 2007 (SR 2007/401).
+
+</details>
 
 <a id="DLM370008"></a>
 
@@ -155,3 +168,17 @@ There is a monitoring fee, which is payable for each gaming machine connected to
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 9 March 2006.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Gambling (Electronic Monitoring Fees) Regulations 2006. It incorporates all the amendments to the Gambling (Electronic Monitoring Fees) Regulations 2006 as at 1 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Gambling (Fees) Regulations 2007 (SR 2007/401): [regulation 15(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/401-gambling-fees-regulations-2007.md)
