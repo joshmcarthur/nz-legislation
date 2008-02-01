@@ -2,6 +2,7 @@
 title: "Crown Minerals (Minerals and Coal) Regulations 1999"
 work: "secondary-legislation/pco-drafted/1999/312"
 number: "SR 1999/312"
+made: "1999-09-20"
 gazetted: "1999-09-23"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1999-09-23"
 
 # Crown Minerals (Minerals and Coal) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/312/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/312/en/2008-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Commerce.
+
+<details><summary>Amendment history</summary>
+
+- Crown Minerals (Minerals and Coal) Regulations 1999: revoked, on 1 February 2008, by [regulation 53](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120122) of the Crown Minerals (Minerals and Coal) Regulations 2007 (SR 2007/399).
+
+</details>
 
 PURSUANT to section [105](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -889,3 +902,84 @@ These regulations, which come into force on the 28th day after the date of their
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 23 September 1999.
+
+**Crown Minerals (Minerals and Coal) Regulations 2007**
+
+At Wellington this 17th day of December 2007
+
+Pursuant to section 105(1) of the Crown Minerals Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+<a id="DLM1120018"></a>
+
+#### 1 Title
+
+These regulations are the Crown Minerals (Minerals and Coal) Regulations 2007.
+
+<a id="DLM1120019"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 February 2008.
+
+## Part 5 Miscellaneous
+
+### Transitional provisions
+
+<a id="DLM1120124"></a>
+
+#### 54 Permit applications received but not determined before regulations commence
+
+Despite regulation [53](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120122), the Crown Minerals (Minerals and Coal) Regulations 1999 continue to apply to the following matters as if these regulations had not been made:
+
+- (a) a permit application received by the Secretary but not determined before the commencement of these regulations:
+- (b) an application to change a permit (for example, an application to amend its conditions, or extend the land to which it relates) received by the Secretary but not determined before the commencement of these regulations.
+
+<a id="DLM1120125"></a>
+
+#### 55 Annual summary reports on prospecting and exploration
+
+(1) Despite [regulations 35](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120096) and [53](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120122),—
+
+- (a) [regulation 29](#DLM294550) of the Crown Minerals (Minerals and Coal) Regulations 1999 continues to apply for the purposes of completing the annual summary report on prospecting and exploration for the period ending 31 March 2008; and
+- (b) [regulation 35](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120096) of these regulations is satisfied, for the purposes of the first annual summary report under that regulation, by a permit holder supplying to the Secretary a report that covers the period from 1 April 2008 to the annual anniversary of the commencement of the permit concerned.
+
+(2) For the avoidance of doubt, [regulation 35](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120096) of these regulations applies, without modification, to any second and subsequent reports supplied by the permit holder.
+
+<a id="DLM1120126"></a>
+
+#### 56 Annual reports on expenditure on prospecting and exploration
+
+(1) Despite [regulations 37](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120098) and [53](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120122),—
+
+- (a) [regulation 28](#DLM294549) of the Crown Minerals (Minerals and Coal) Regulations 1999 continues to apply for the purposes of completing the annual summary report on prospecting and exploration for the period ending 31 March 2008; and
+- (b) [regulation 37](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120098) of these regulations is satisfied, for the purposes of the first annual report under that regulation, by a permit holder supplying to the Secretary a report that covers the period from 1 April 2008 to the annual anniversary of the commencement of the permit concerned.
+
+(2) For the avoidance of doubt, [regulation 37](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120098) of these regulations applies, without modification, to any second and subsequent reports supplied by the permit holder.
+
+<a id="DLM1120127"></a>
+
+#### 57 Permit holders electing to move to 2007 minerals programme
+
+(1) This regulation applies to a permit holder who, under [section 22(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246325) of the Act, desires that the 2007 minerals programme apply to the permit concerned instead of the relevant minerals programme.
+
+(2) For the purposes of calculating royalties in respect of the permit, the royalty regime in the 2007 minerals programme takes effect as from 1 January of the year following the permit holder's indication for the 2007 minerals programme to apply.
+
+Rebecca Kitteridge,
+
+for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 20 December 2007.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Crown Minerals (Minerals and Coal) Regulations 1999. It incorporates all the amendments to the Crown Minerals (Minerals and Coal) Regulations 1999 as at 1 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Crown Minerals (Minerals and Coal) Regulations 2007 (SR 2007/399): [regulation 53](../2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120122)
