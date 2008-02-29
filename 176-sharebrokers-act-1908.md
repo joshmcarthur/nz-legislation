@@ -9,9 +9,15 @@ assent: "1908-08-04"
 
 # Sharebrokers Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/176-sharebrokers-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/176-sharebrokers-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/176/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/176-sharebrokers-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/176-sharebrokers-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/176/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 February 2008
 
 **Assent:** 4 August 1908
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Justice
 
@@ -140,7 +146,7 @@ Provided that where one member of a firm of partners carrying on business as sha
 
 - (a) A sharebroker has been convicted of any crime involving dishonesty as defined in section [2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
 - (b) A sharebroker has, within the preceding 3 years, been guilty of misconduct or any improper practice; or
-- (c) A judgment has been obtained against a sharebroker in a proceeding under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Market Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) as an insider (within the meaning of that Part of that Act),—
+- (c) a sharebroker has been convicted of an offence against [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (dealing misconduct) of the Securities Markets Act 1988 or a pecuniary penalty order has been made against the person for a contravention of that Part,—
 
 a District Court Judge, exercising jurisdiction in the District Court in which the licence was granted, may suspend or cancel the sharebroker's licence.
 
@@ -153,6 +159,7 @@ a District Court Judge, exercising jurisdiction in the District Court in which t
 <details><summary>Amendment history</summary>
 
 - Section 6, as previously amended by section 2(2) Sharebrokers Amendment Act 1957, was substituted, as from 21 December 1988, by section 2(1) Sharebrokers Amendment Act 1988 (1988 No 235).
+- Section 6(1)(c): substituted, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsection (1)(c) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word “Markets” for the word “Amendment”.
 
 </details>
@@ -229,3 +236,17 @@ In all proceedings against a person for acting as a sharebroker without a licenc
 Section [1(2)](#DLM175012)
 
 - 1902, No 24—The Sharebrokers Act 1902.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Sharebrokers Act 1908. It incorporates all the amendments to the Sharebrokers Act 1908 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)
