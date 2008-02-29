@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 29 February 2008
 
 **Assent:** 4 August 1908
 
@@ -871,7 +871,7 @@ The Governor-General in Council may from time to time appoint special sittings o
 - (b) Applications to the Court under the Arbitration Act 1908:
 - (c) Appeals against determinations of the Commerce Commission:
 - (d) Proceedings under any of the provisions of sections [80](../1986/5-commerce-act-1986.md#DLM89442), [81](../1986/5-commerce-act-1986.md#DLM89466), [82](../1986/5-commerce-act-1986.md#DLM89467), and [89](../1986/5-commerce-act-1986.md#DLM89495) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622):
-- (e) Cases stated by the Securities Commission and civil proceedings under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
+- (e) Cases stated by the Securities Commission and civil proceedings under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the Securities Markets Act 1988:
 - (f) The following proceedings in relation to companies registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be:
   - (i) Applications for directions by liquidators and receivers:
   - (ii) Defended applications under section 209ZG of the Companies Act 1955 or section [174](../1993/105-companies-act-1993.md#DLM320835) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
@@ -894,6 +894,7 @@ The Governor-General in Council may from time to time appoint special sittings o
 <details><summary>Amendment history</summary>
 
 - Sections 24A to 24G were inserted, as from 6 November 1986, by section 4 Judicature Amendment Act 1986 (1986 No 93).
+- Section 24B(1)(e): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsection (1)(f) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Subsection (2) was substituted, as from 10 July 1987, by section 2 Judicature Amendment Act (No 2) 1987 (1987 No 147).
 
@@ -3409,7 +3410,7 @@ Provided that nothing in this subsection shall
 
 (2) In any proceedings in the High Court, the Court of Appeal, or the Supreme Court for the recovery of any debt upon which interest is payable as of right, and in respect of which the rate of interest is not agreed upon, prescribed, or ascertained under any agreement, enactment, or rule of law or otherwise, there shall be included in the sum for which judgment is given interest at such rate, not exceeding the prescribed rate, as the Court thinks fit for the period between the date as from which the interest became payable and the date of the judgment.
 
-(3) In this section the term **the prescribed rate** means the rate of 7 percent per annum, or such other rate as may from time to time be prescribed for the purposes of this section by the Governor-General by Order in Council.
+(3) In this section the term **the prescribed rate** means the rate of 7.5% per annum, or such other rate as may from time to time be prescribed for the purposes of this section by the Governor-General by Order in Council.
 
 Law Reform (Miscellaneous Provisions) Act 1934 s 3 (UK)
 
@@ -30478,7 +30479,7 @@ Date of notification in *Gazette*: 18 October 2007.
 
 ### 1 General
 
-This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Judicature Act 1908 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Judicature Act 1908 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -30495,3 +30496,5 @@ This eprint has not been officialised. For more information about officialisatio
 [High Court Amendment (Wills Act 2007) Rules 2007](../../../secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974058) (SR 2007/313)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)
