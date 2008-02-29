@@ -9,9 +9,15 @@ assent: "2006-11-21"
 
 # Companies Amendment Act (No 2) 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/62-companies-amendment-act-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/62-companies-amendment-act-no-2-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/62-companies-amendment-act-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/62/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/62-companies-amendment-act-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/62-companies-amendment-act-no-2-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/62-companies-amendment-act-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/62/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 February 2008
 
 **Assent:** 21 November 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Economic Development.
 
@@ -30,6 +36,14 @@ This Act is the Companies Amendment Act (No 2) 2006.
 (1) Sections [4(3)](#DLM392151), [5 to 13](#DLM392158), [16](#DLM392176), and [17](#DLM392177), and the [Schedule](#DLM392178) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): section 16(3) brought into force, on 29 February 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2007/370-companies-amendment-act-no-2-2006-commencement-order-no-2-2007.md#DLM1061150) of the Companies Amendment Act (No 2) 2006 Commencement Order (No 2) 2007 (SR 2007/370).
+- Section 2(1): sections 11 and 12brought into force, on 1 September 2007, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) of the Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 2(1): sections 4(3), 5 to 10, 13, 16(1) and (2) and 17 and the Schedule brought into force, on 18 June 2007, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) of the Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+
+</details>
 
 <a id="DLM392150"></a>
 
@@ -270,13 +284,7 @@ Section [383(1)](../1993/105-companies-act-1993.md#DLM323252) is amended by inse
 
 (1) This section amends the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md).
 
-(2) Section [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (that is in force on the day on which this Act receives the Royal assent) is amended by repealing subsection (1) and substituting the following subsection:
-
-> (1) Every public issuer that is a company (but not an overseas company) must send a note stating the following matters to each shareholder with the annual report or notice sent under section 209 of the Companies Act 1993:
->
-> - (a) the names of all persons who, according to the file kept under section 25 of this Act, are substantial security holders in the public issuer, as at a date not earlier than 3 months before the annual report or notice is sent under section 209 of the Companies Act 1993; and
-> - (b) the number of voting securities of the public issuer in which, according to the file, each substantial security holder has a relevant interest as at that date; and
-> - (c) the total number of issued voting securities of the public issuer as at that date.
+(2) *\[Repealed\]*
 
 (3) Section [35F(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (as substituted by the [Securities Markets Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)) is amended by repealing subparagraph (ii) and substituting the following subparagraph:
 
@@ -293,6 +301,12 @@ Section [35F(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 SR 2007/370 2008-02-29
 
 [Section 16(2)](#DLM392176) of the Companies Amendment Act (No 2) 2006
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): repealed, on 29 February 2008, by [section 16(4)](#DLM392176).
+
+</details>
 
 <a id="DLM392177"></a>
 
@@ -333,8 +347,16 @@ Section [71(5)](../1989/11-corporations-investigation-and-management-act-1989.md
 
 Section [153(4)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201545): omit “210” and substitute “209B”.
 
-**Legislative history**
+**Notes**
 
-14 November 2006 Divided from Business Law Reform Bill (Bill 64-2) as Bill 64-3A
+### 1 General
 
-15 November 2006 Third reading
+This is an eprint of the Companies Amendment Act (No 2) 2006. It incorporates all the amendments to the Companies Amendment Act (No 2) 2006 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Companies Amendment Act (No 2) 2006 Commencement Order (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/370-companies-amendment-act-no-2-2006-commencement-order-no-2-2007.md#DLM1061143) (SR 2007/370)
