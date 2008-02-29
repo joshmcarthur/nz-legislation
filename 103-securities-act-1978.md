@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 29 February 2008
 
 **Assent:** 20 October 1978
 
@@ -1009,7 +1009,7 @@ shall not constitute an offer of securities to the public.
 - (b) the receiving of investment money:
 - (c) the receiving of investment property
 
-**investment advice** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/104-investment-advisers-disclosure-act-1996.md) of the [Investment Advisers (Disclosure) Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/104-investment-advisers-disclosure-act-1996.md)
+**investment advice** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
 
 **investment money** means any money received from, or on account of, a member of the public in relation to buying or selling securities
 
@@ -1085,6 +1085,7 @@ and may in like manner vary or revoke any such exemption. Every such exemption s
 - A new subsection (2C) was inserted, as from 1 July 1996, by section [181(8)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202430) Reserve Bank of New Zealand Amendment Act 1989 (1989 No 157) (as substituted by section 11 Reserve Bank of New Zealand Amendment Act 1995). *See* clause [3](../../../secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md#DLM207315) [Reserve Bank of New Zealand Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md#DLM207309) (SR 1995/249).
 - Subsection (2C) was substituted, as from 1 October 1997, by section [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 - Subsections (2CA) to (2CG) were inserted, as from 15 April 2004, by section [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
+- Section 5(2CF) **investment advice**: amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsections (2D) to (2F) were inserted, as from 1 October 1997, by section [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 - Subsections (2E) and (2F) were repealed, as from 15 April 2004, by section [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
 - Subsection (3) was amended, as from 1 September 1983, by section 5(4) Securities Amendment Act 1982 (1982 No 147) by substituting the expression “sections 33(2), 33(3), 34 to 37, 37A, 39 to 44, 44B to 54, and 57A to 69” for the expression “sections 33 to 35 and 37 to 69”.
@@ -1826,7 +1827,7 @@ the remaining 2 members of the Commission constitute a quorum for the purposes o
 (1) The Commission may not delegate the powers in—
 
 - (a) sections [5(5)](#DLM27289), [38B](#DLM28802), [38F](#DLM28815), [44](#DLM28844), [44B(2)](#DLM28863), [67](#DLM29720), [69](#DLM29762), and [69N](#DLM30106):
-- (b) *\[Not-in-force\]*
+- (b) [sections 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [36ZO](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [48C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), and [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of Part 5, of the Securities Markets Act 1988.
 
 (2) In other respects, section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies.
 
@@ -1839,6 +1840,7 @@ the remaining 2 members of the Commission constitute a quorum for the purposes o
 - Subsection (6) was amended, as from 3 May 2001, pursuant to section [5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) Securities Amendment Act 2001 (2001 No 25), by inserting after the word “his” the words “or her”.
 - Section 27 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 - Subsection (1) was substituted, as from 25 October 2006, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46). *See* section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of that Act as to the transitional validation for small employer superannuation schemes. *See* section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of that Act as to the transitional provision for existing offences and contraventions. *See* section [2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of that Act as to the new section 27(1)(b) of this Act coming into force on a date to be appointed by Order in Council.
+- Section 27(1)(b): added, on 29 February 2008, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
 
@@ -5295,8 +5297,8 @@ The Commission must not provide any information, evidence, or documents obtained
 - (d) at a meeting for the purposes of section [44B(2)(b)](#DLM28863) or [(c)](#DLM28863), the contributory mortgage broker concerned:
 - (e) at a meeting for the purposes of section [44B(2)(d)](#DLM28863), the contributory mortgage broker concerned and any director or secretary of the nominee company of that contributory mortgage broker:
 - (f) at a meeting for the purposes of section [69](#DLM29762), the person whose appeal is being considered:
-- (g) at a meeting for the purposes of section [19ZC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the person to whom the order is directed:
-- (h) at a meeting for the purposes of section [36ZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the person to whom the order is directed:
+- (g) at a meeting for the purposes of [section 42F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, the persons to whom notice of the order must be given under that section:
+- (h) *\[Repealed\]*
 - (i) at a meeting for the purposes of section [36ZT](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), the registered exchange and public issuer or issuers concerned:
 - (j) at a meeting for the purposes of any of those sections, a person who, in the Commission's opinion, ought to be heard or whose appearance or representation will assist the Commission in its consideration of the matter before it.
 
@@ -5307,6 +5309,8 @@ The Commission must not provide any information, evidence, or documents obtained
 <details><summary>Amendment history</summary>
 
 - Sections 69B to 69V were inserted, as from 1 December 2002, by section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) Securities Amendment Act 2002 (2002 No 43).
+- Section 69L(1)(g): substituted, on 29 February 2008, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 69L(1)(h): repealed, on 29 February 2008, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
 
@@ -6134,8 +6138,8 @@ Section [67](#DLM29720)
 - The [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731).
 - The [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md).
 - The [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405).
-- The [Investment Advisers (Disclosure) Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/104-investment-advisers-disclosure-act-1996.md).
 - The [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
+- Securities Markets Act 1988 [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md).
 - The [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179).
 - The [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md).
 
@@ -6143,10 +6147,12 @@ Section [67](#DLM29720)
 
 - Friendly Societies and Credit Unions Act 1982: this item was substituted for the repealed Friendly Societies Act 1909.
 - Financial Reporting Act 1993: this item was inserted, as from 1 July 1994, by section [47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) Financial Reporting Act 1993 (1993 No 106).
+- Schedule 1 Investment Advisers (Disclosure) Act 1996: repealed, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Investment Advisers (Disclosure) Act 1996: this item was inserted, as from 1 October 1997, by section [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 - Local Government Act 1974: this item was inserted, as from 1 July 1998, by section [13(2)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394147) Local Government Amendment Act (No 3) 1996 (1996 No 83).
 - Local Government Act 1974: this item was repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Local Government Act 2002: this item was inserted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Schedule 1 Securities Markets Act 1988: inserted, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
 
@@ -6309,11 +6315,56 @@ Registration as a patent attorney under the [Patents Act 1953](https://github.co
 
 </details>
 
+**Securities Amendment Act 2006**
+
+24 October 2006
+
+see section 2
+
+#### 1 Title
+
+This Act is the Securities Amendment Act 2006.
+
+#### 2 Commencement
+
+(1) This Act comes into force on the day after the date on which it receives the Royal assent.
+
+(2) However, the following provisions only come into force on a date to be appointed by the Governor-General by Order in Council:
+
+- (a) new [section 27(1)(b)](#DLM28118) of the Securities Act 1978 as substituted by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md):
+- (b) [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md):
+- (c) in the Schedule, the repeal of sections [382(1)(c)](../1993/105-companies-act-1993.md#DLM323249) and [383(1)(d)](../1993/105-companies-act-1993.md#DLM323252) of the Companies Act 1993.
+
+(3) For the purposes of subsection (2), 1 or more orders may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2)(a): section 27(1)(b) of the Securities Act 1978 as substituted by section 5 brought into force, on 29 February 2008, by [clause 2(a)](../../../secondary-legislation/pco-drafted/2007/369-securities-amendment-act-2006-commencement-order-2007.md#DLM1061139) of the Securities Amendment Act 2006 Commencement Order 2007 (SR 2007/369).
+- Section 2(2)(b): section 19 brought into force, on 29 February 2008, by [clause 2(b)](../../../secondary-legislation/pco-drafted/2007/369-securities-amendment-act-2006-commencement-order-2007.md#DLM1061139) of the Securities Amendment Act 2006 Commencement Order 2007 (SR 2007/369).
+- Section 2(2)(c): in the Schedule, the repeal of sections 382(1)(c) and 383(1)(d) of the Companies Act 1993 brought into force, on 29 February 2008, by [clause 2(c)](../../../secondary-legislation/pco-drafted/2007/369-securities-amendment-act-2006-commencement-order-2007.md#DLM1061139) of the Securities Amendment Act 2006 Commencement Order 2007 (SR 2007/369).
+
+</details>
+
+## Part Transitional provisions
+
+#### 24 Transitional provision for existing offences and contraventions
+
+(1) The principal Act continues to have effect as if it were not amended by this subpart for the purpose of—
+
+- (a) investigating an existing offence or contravention:
+- (b) commencing or completing proceedings for an existing offence or contravention:
+- (c) imposing a penalty or other remedy, or making an order, in relation to an existing offence or contravention.
+
+(2) In this section, **existing offence or contravention** means—
+
+- (a) an offence under, or contravention of, the principal Act that was committed or done in respect of a prospectus that was registered, or an advertisement that was distributed, before the commencement of this subpart; and
+- (b) in any other case, an offence under, or contravention of, the principal Act that was committed or done before the commencement of this subpart.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Securities Act 1978 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Securities Act 1978 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -6321,6 +6372,10 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+[Securities Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) (2007 No 79)
+
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684), [233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689)
 
-[Securities Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) (2007 No 79)
+Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)
+
+[Securities Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) (2006 No 46)
