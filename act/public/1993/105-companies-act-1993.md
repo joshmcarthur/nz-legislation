@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 29 February 2008
 
 **Assent:** 28 September 1993
 
@@ -12181,7 +12181,7 @@ Any person who, not being incorporated with limited liability, whether alone or 
 
 - (a) A person has been convicted on indictment of any offence in connection with the promotion, formation, or management of a company; or
 - (b) A person has been convicted of an offence under any of sections [377 to 380](#DLM323244) of this Act or of any crime involving dishonesty as defined in section [2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
-- (c) A judgment has been obtained in an action under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) against a person as an insider (within the meaning of that Part of that Act),—
+- (c) *\[Repealed\]*
 
 that person shall not, during the period of 5 years after the conviction or the judgment, be a director or promoter of, or in any way, whether directly or indirectly, be concerned or take part in the management of, a company, unless that person first obtains the leave of the Court which may be given on such terms and conditions as the Court thinks fit.
 
@@ -12195,6 +12195,7 @@ that person shall not, during the period of 5 years after the conviction or the 
 
 <details><summary>Amendment history</summary>
 
+- Section 382(1)(c): repealed, on 29 February 2008 by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Subsection (1)(c) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word “Markets” for the word “Amendment”.
 
 </details>
@@ -12212,7 +12213,7 @@ that person shall not, during the period of 5 years after the conviction or the 
   - (ii) Been guilty of fraud in relation to the company or of a breach of duty to the company or a shareholder; or
   - (iii) Acted in a reckless or incompetent manner in the performance of his or her duties as director; or
 - (ca) a person has been prohibited in a country, State, or territory outside New Zealand from carrying on activities that the Court is satisfied are substantially similar to being a director or promoter of or being concerned or taking part in the management of a body corporate; or
-- (d) A judgment has been obtained in an action under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Amendment Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) against a person as an insider (within the meaning of that Part of that Act); or
+- (d) *\[Repealed\]*
 - (e) A person has become of unsound mind,—
 
 the Court may make an order that the person must not, without the leave of the Court, be a director or promoter of, or in any way, whether directly or indirectly, be concerned or take part in the management of, a company for such period not exceeding 10 years as may be specified in the order.
@@ -12242,6 +12243,7 @@ the Registrar, Official Assignee, or liquidator must appear and call the attenti
 
 - Subsection (1)(c)(i) was substituted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
 - Subsection (1)(ca) was inserted, as from 22 November 2006, by section [14](../2006/62-companies-amendment-act-no-2-2006.md#DLM392174) Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 383(1)(d): repealed, on 29 February 2008 by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Subsection (1)(d) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word “Markets” for the word “Amendment”.
 - Subsection (4A) was inserted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
 
@@ -13558,7 +13560,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -13577,3 +13579,5 @@ Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81)
 [Companies Amendment Act 2006](../2006/56-companies-amendment-act-2006.md#DLM387946) (2006 No 56)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
