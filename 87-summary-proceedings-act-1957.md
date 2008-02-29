@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2007-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2007
+**Version as at:** 29 February 2008
 
 **Assent:** 24 October 1957
 
@@ -7553,6 +7553,15 @@ Section [6](#DLM311147)
 | [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) | 60C | offence of contravening management banning order |
 |  | 60E | persons automatically banned from management |
 |  | 60K | offence of contravening order to preserve assets |
+| Securities Markets Act 1988 | [8F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) | criminal liability for insider conduct |
+|  | [11A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) | criminal liability for false or misleading statement or information |
+|  | [11D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) | criminal liability for false or misleading appearance of trading, etc |
+|  | [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) | dealers in futures contracts must be authorised |
+|  | [43H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) | offence of contravening management banning order |
+|  | [43I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) | persons automatically banned from management |
+|  | [43M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) | offence of contravening investment adviser or broker banning order |
+|  | [43N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) | persons automatically banned from investment adviser or broker activities |
+|  | [43T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) | offence of contravening order to preserve assets |
 | The [Serious Fraud Office Act 1990](../1990/51-serious-fraud-office-act-1990.md#DLM210989) | 45 | Offences as to obstructing investigation, etc |
 |  | 46 | Offence to destroy, alter, or conceal records, etc |
 | The Shipping and Seamen Act 1952 |  |  |
@@ -7683,6 +7692,7 @@ Section [6](#DLM311147)
 - The reference to the Residential Tenancies Act 1986 (1986 No 120 was inserted by section [144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427) of that Act.
 - The reference to section 68 of the Sales Tax Act 1974 has been substituted for section 46 of the Sales Tax Act 1932-33.
 - The reference to the Securities Act 1978 was substituted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+- Schedule 1 Part 2 **Securities Markets Act 1988**: inserted, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - The reference to the Serious Fraud Office Act 1990 (1990 No 51) was inserted by section [54](../1990/51-serious-fraud-office-act-1990.md#DLM211498) of that Act.
 - The reference to section 195 Shipping and Seamen Act 1952 (1952 No 49), was inserted by section 4(4) Shipping and Seamen Amendment Act 1965, substituted by section 29(2) Shipping and Seamen Amendment Act 1987 (1987 No 184), and parts omitted by (as from 29 October 1992) section [88(3)](../1992/89-ship-registration-act-1992.md#DLM276674) Ship Registration Act 1992 (1992 No 89).
 - The reference to the Stock Act 1908 was inserted by section 4(2) Stock Amendment Act 1959. The reference to the 1908 Act and a reference to the Stock Amendment Act 1956 were omitted by section 108(2)(a) Animals Act 1967 (1967 No 50).
@@ -8088,7 +8098,7 @@ Section [214(1)](#DLM314306)
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 20 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -8101,3 +8111,5 @@ Electoral Finance Act 2007 (2007 No 111): [section 150](https://github.com/joshm
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)
