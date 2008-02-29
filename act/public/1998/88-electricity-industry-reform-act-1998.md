@@ -9,9 +9,15 @@ assent: "1998-07-08"
 
 # Electricity Industry Reform Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/88-electricity-industry-reform-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/88-electricity-industry-reform-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/88/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/88-electricity-industry-reform-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/88-electricity-industry-reform-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/88/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 February 2008
 
 **Assent:** 8 July 1998
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -398,14 +404,16 @@ A person exceeds the 10% threshold in respect of an electricity business if the 
 
 (1) For the purposes of this Act, a **control right** means a voting right attaching to a voting security.
 
-(2) A person has a control right under this Act if the person would have a relevant interest, under section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), in the voting securities that confer that right,—
+(2) A person has a control right under this Act if the person would have a relevant interest, under [sections 5 to 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), in the voting securities that confer that right,—
 
 - (a) If **voting security**, in relation to a body, meant a security of the body which confers a right to vote at meetings of members (whether or not there is any restriction or limitation on the number of votes that may be cast by or on behalf of the holder of the security); and includes a security which, in accordance with the terms of the security, is convertible into a security of that kind; and
-- (b) If references in that section to a number or percentage of voting securities were a reference to the number or percentage of the votes conferred by those securities.
+- (b) If references in those sections to a number or percentage of voting securities were a reference to the number or percentage of the votes conferred by those securities.
 
 <details><summary>Amendment history</summary>
 
+- Section 9(2): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsection (2) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word “Markets” for the word “Amendment”.
+- Section 9(2)(b): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
 
@@ -474,7 +482,7 @@ where—
 
 - (a) Person A is a body corporate, and person B is—
   - (i) A director of that body corporate; or
-  - (ii) A related body corporate of that body corporate (within the meaning of section [5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)); or
+  - (ii) A related body corporate of that body corporate (within the meaning of [section 5B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)); or
   - (iii) A director of a related body corporate of that body corporate (within that same meaning); or
 - (b) Person A is a spouse, civil union partner, de facto partner, child, or parent of person B; or
 - (c) *\[Repealed\]*
@@ -490,6 +498,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1)(a)(ii): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsection (1)(a)(ii) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word “Markets” for the word “Amendment”.
 - Subsection (1)(b) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “civil union partner, de facto partner,” after the word “spouse,”.
 - Subsection (1)(c) was repealed, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -1547,12 +1556,13 @@ No person may at any time do anything to defeat the purposes of Parts [1 to 5](#
 - (e) The maintenance of files of notices or registers of involvements or interests and access to those files or registers and limitations on access to those files or registers:
 - (f) Exemptions from the requirements of the regulations:
 - (g) A method of ascertaining percentages for the purpose of the 10% and 20% thresholds:
-- (h) The consequences of any failure to make disclosure in accordance with the regulations, including providing for any matter currently referred to in sections [30 to 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md).
+- (h) The consequences of any failure to make disclosure in accordance with the regulations, including providing for the Court to make orders directing disclosure, compensatory orders, or other orders described in [section 42ZF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, who may apply for the orders, and related matters.
 
 (3) Subsection [(2)](#DLM428609) does not limit the generality of section [87(2)(f)](#DLM428635).
 
 <details><summary>Amendment history</summary>
 
+- Section 70(2)(h): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsection (2)(h) was amended, as from 1 December 2002, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word “Markets” for the word “Amendment”.
 
 </details>
@@ -2210,3 +2220,17 @@ Section [100](#DLM428672)
 - An item relating to the Employment Contracts Act 1991 was repealed, as from 2 October 2000, by section [241](../2000/24-employment-relations-act-2000.md#DLM61488) Employment Relations Act 2000 (2000 No 24).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Electricity Industry Reform Act 1998. It incorporates all the amendments to the Electricity Industry Reform Act 1998 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)
