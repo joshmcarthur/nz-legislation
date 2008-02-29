@@ -9,9 +9,15 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 February 2008
 
 **Assent:** 28 September 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -2211,49 +2217,62 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 #### 44B False or misleading statement or information
 
+(1) A person must not make a statement or disseminate information, in relation to any transaction or event regulated by the takeovers code or incidental or preliminary to a transaction or event that is or is likely to be regulated by the takeovers code, if—
+
+- (a) a material aspect of the statement or information is false or the statement or information is materially misleading; and
+- (b) the statement or information is likely to—
+  - (i) induce a person to trade, or hold, the securities of a specified company; or
+  - (ii) have the effect of increasing, reducing, maintaining, or stabilising the price for trading in those securities; or
+  - (iii) induce a person to vote for, or to vote against, a transaction that is or is likely to be regulated by the takeovers code, or to abstain from voting in respect of that transaction.
+
+(2) In this section, **trade** means to acquire or dispose of securities.
+
 <details><summary>Amendment history</summary>
 
-- Subpart 3 (comprising sections 44-44E) was inserted by section [24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44B: inserted, on 29 February 2008, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
-
-*\[Not-in-force\]*
 
 <a id="DLM326392"></a>
 
 #### 44C Criminal liability for false or misleading statement or information
 
+(1) A person who contravenes [section 44B](#DLM326390) commits an offence if the person has actual knowledge that the statement or information is false in a material aspect or is materially misleading.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction on indictment to,—
+
+- (a) in the case of an individual, imprisonment for a term not exceeding 5 years or a fine not exceeding $300,000, or to both:
+- (b) in the case of a body corporate, a fine not exceeding $1,000,000.
+
 <details><summary>Amendment history</summary>
 
-- Subpart 3 (comprising sections 44-44E) was inserted by section [24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44C: inserted, on 29 February 2008, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
-
-*\[Not-in-force\]*
 
 <a id="DLM326394"></a>
 
 #### 44D Exception for disclosure by investment advisers or brokers
 
+[Section 44B](#DLM326390) does not apply to conduct in relation to a disclosure under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 or to conduct in relation to an advice advertisement, a broker advertisement, or a product advertisement to the extent that that conduct is regulated by Part 4 of that Act.
+
 <details><summary>Amendment history</summary>
 
-- Subpart 3 (comprising sections 44-44E) was inserted by section [24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44D: inserted, on 29 February 2008, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
-
-*\[Not-in-force\]*
 
 <a id="DLM326396"></a>
 
-#### 44E [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) excluded
+#### 44E Fair Trading Act 1986 excluded
+
+The Fair Trading Act 1986 does not apply to conduct in relation to any transaction or event regulated by the takeovers code or incidental or preliminary to a transaction or event that is or is likely to be regulated by the takeovers code.
 
 <details><summary>Amendment history</summary>
 
-- Subpart 3 (comprising sections 44-44E) was inserted by section [24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44E: inserted, on 29 February 2008, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
 
 </details>
-
-*\[Not-in-force\]*
 
 <a id="DLM326398"></a>
 
@@ -2877,3 +2896,64 @@ Section [18](#DLM325850)
 </details>
 
 *\[Repealed\]*
+
+**Takeovers Amendment Act 2006**
+
+24 October 2006
+
+see section 2
+
+#### 1 Title
+
+This Act is the Takeovers Amendment Act 2006.
+
+#### 2 Commencement
+
+(1) This Act comes into force on the day after the date on which it receives the Royal assent.
+
+(2) However, the following provisions only come into force on a date to be appointed by the Governor-General by Order in Council:
+
+- (a) new [sections 44B](#DLM326390), [44C](#DLM326392), [44D](#DLM326394), and [44E](#DLM326396) of the Takeovers Act 1993 as inserted by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586):
+- (b) [section 29](../2006/48-takeovers-amendment-act-2006.md#DLM384838).
+
+(3) For the purposes of subsection (2), 1 or more orders may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2)(a): sections 44B to 44E of the Takeovers Act 1993 as inserted by section 24 brought into force, on 29 February 2008, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/368-takeovers-amendment-act-2006-commencement-order-2007.md#DLM1061129) of the Takeovers Amendment Act 2006 Commencement Order 2007 (SR 2007/368).
+- Section 2(2)(b): section 29 brought into force, on 29 February 2008, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2007/368-takeovers-amendment-act-2006-commencement-order-2007.md#DLM1061129) of the Takeovers Amendment Act 2006 Commencement Order 2007 (SR 2007/368).
+
+</details>
+
+### Transitional provisions
+
+#### 31 Transitional provision for acquisitions made or committed to before commencement of this section
+
+No amendment made by this Act requires a person to comply with the principal Act or the code—
+
+- (a) by reason only of the fact that, on the commencement of this section, a particular proportion of securities have been acquired in a specified company, whether by that person or any other person before the commencement of this section; or
+- (b) by reason of the acquisition of securities in a specified company, whether by that person or any other person, on or after the commencement of this section, if the acquisition arises from the performance of a contractual obligation incurred, or the exercise of a right acquired, before the commencement of this section.
+
+#### 32 Transitional provision for existing offences and contraventions
+
+(1) The principal Act and the code continue to have effect as if they were not amended by this Act for the purpose of—
+
+- (a) investigating an existing offence or contravention:
+- (b) commencing or completing proceedings for an existing offence or contravention:
+- (c) imposing a penalty or other remedy, or making an order, in relation to an existing offence or contravention.
+
+(2) In this section, **existing offence or contravention** means an offence under, or contravention of, the principal Act or the code that was committed or done before the commencement of this Act.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Takeovers Act 1993. It incorporates all the amendments to the Takeovers Act 1993 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Takeovers Amendment Act 2006](../2006/48-takeovers-amendment-act-2006.md#DLM384516) (2006 No 48)
