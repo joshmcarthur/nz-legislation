@@ -2,6 +2,7 @@
 title: "Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Regulations 2003"
 work: "secondary-legislation/pco-drafted/2003/382"
 number: "SR 2003/382"
+made: "2003-12-15"
 gazetted: "2003-12-18"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2003-12-18"
 
 # Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/382/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/382/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 February 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Economic Development.
 
@@ -311,23 +318,13 @@ A disclosure notice displayed on the Internet by a public issuer or a registered
 
 #### 19 Exemption for relevant interests that are merely technical interests
 
-(1) A director or officer who has, or who acquires or disposes of, a relevant interest in a security does not have to disclose that fact under section [19T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act if that interest is a technical interest.
-
-(2) For the purposes of subclause [(1)](#DLM235719), **technical interest** means a relevant interest in a security that arises—
-
-- (a) because the ordinary business of the director or officer who has the relevant interest consists of, or includes, the lending of money or the provision of financial services, or both, and that director or officer has the relevant interest only as a security given for the purposes of a transaction entered into in the ordinary course of the business of that director or officer; or
-- (b) only by reason of the director or officer acting for another person to acquire or dispose of the security to which the relevant interest relates or related on behalf of that person in the ordinary course of business of a sharebroker, and that director or officer is authorised to undertake trading activities on a registered exchange's market; or
-- (ba) only by reason of the director or officer being authorised by resolution of the directors or other governing body of a body corporate to act as its representative at a particular meeting of members, or class of members, of a public issuer, and a copy of the resolution is deposited with the public issuer not less than 48 hours before the meeting; or
-- (c) solely by reason of the director or officer being appointed as a proxy to vote at a particular meeting of members, or of a class of members, of a public issuer and the instrument of that director's or officer's appointment is deposited with the public issuer not less than 48 hours before the meeting; or
-- (d) only because the director or officer is a bare trustee of a trust to which the security to which the relevant interest relates or related is subject.
-
-(3) For the purposes of subclause [(2)(d)](#DLM235719), a trustee may be a bare trustee despite the fact that he or she is entitled as a trustee to be remunerated out of the income or property of the trust.
-
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(ba) was inserted, as from 3 May 2004, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/90-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Amendment Regulations (No 2) 2004 (SR 2004/90).
+- Regulation 19: revoked, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM235722"></a>
 
@@ -350,13 +347,20 @@ A disclosure notice displayed on the Internet by a public issuer or a registered
 
 <a id="DLM235724"></a>
 
-#### 21 Exemption for directors or officers who file substantial security holder notice
+#### 21 Exemption for directors or officers who disclose substantial holdings
 
-A director or officer who has, or who acquires or disposes of, a relevant interest in a security does not have to disclose that fact under section [19T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act if, in relation to that relevant interest,—
+A director or officer who has, or who acquires or disposes of, a relevant interest in a security does not have to disclose that fact under [section 19T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act if—
 
-- (a) the director or officer must give notice in accordance with section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act that he or she is a substantial security holder in the public issuer of the security to which the relevant interest relates or related; and
-- (b) the director or officer gives notice in accordance with section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act that he or she is a substantial security holder in the public issuer; and
-- (c) it is stated upon the notice given in accordance with section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act that the director or officer is a director or officer of the public issuer.
+- (a) the director or officer must make a disclosure under [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act in relation to a substantial holding in the public issuer of the security to which the relevant interest relates or related; and
+- (b) the disclosure under that section concerns the same relevant interest; and
+- (c) the director or officer discloses in accordance with that section; and
+- (d) it is stated in the disclosure made in accordance with that section that the director or officer is a director or officer of the public issuer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21: substituted, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
+
+</details>
 
 <a id="DLM235725"></a>
 
@@ -452,3 +456,17 @@ Finally, 4 exemptions to the directors' and officers' disclosure regime in the A
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 December 2003.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Regulations 2003. It incorporates all the amendments to the Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Regulations 2003 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)
