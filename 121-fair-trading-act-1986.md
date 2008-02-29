@@ -9,9 +9,15 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 February 2008
 
 **Assent:** 17 December 1986
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -192,15 +198,30 @@ This Act extends to the engaging in conduct outside New Zealand by any person re
 
 <a id="DLM96494"></a>
 
-#### 5A No liability under Act if not liable under [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+#### 5A No liability under Act if not liable under Securities Act 1978 or Securities Markets Act 1988
 
-*\[Not-in-force\]*
+A court hearing a proceeding brought against a person under this Act must not find that person liable for conduct—
+
+- (a) that is regulated by the Securities Act 1978 if that person would not be liable for that conduct under that Act:
+- (b) that is regulated by the Securities Markets Act 1988 if that person would not be liable for that conduct under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 29 February 2008, by [section 4](../2006/49-fair-trading-amendment-act-2006.md#DLM384857) of the Fair Trading Amendment Act 2006 (2006 No 49).
+
+</details>
 
 <a id="DLM96495"></a>
 
 #### 5B Act does not apply to certain conduct regulated by takeovers code
 
-*\[Not-in-force\]*
+Nothing in this Act applies to conduct in relation to any transaction or event regulated by the takeovers code that is in force under the Takeovers Act 1993 or incidental or preliminary to a transaction or event that is or is likely to be regulated by that code.
+
+<details><summary>Amendment history</summary>
+
+- Section 5B: inserted, on 29 February 2008, by [section 4](../2006/49-fair-trading-amendment-act-2006.md#DLM384857) of the Fair Trading Amendment Act 2006 (2006 No 49).
+
+</details>
 
 <a id="DLM96496"></a>
 
@@ -1492,3 +1513,17 @@ Section [49(4)](#DLM97350)
 | The Dry Cell Batteries Marking Order (No 2) 1957 | 1957/205 |
 | The Consumer Information (Quantity) Notice 1971 | 1971/150 |
 | The Consumer Information (Quantity) Notice 1973 | 1973/139 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fair Trading Act 1986. It incorporates all the amendments to the Fair Trading Act 1986 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fair Trading Amendment Act 2006](../2006/49-fair-trading-amendment-act-2006.md#DLM384850) (2006 No 49)
