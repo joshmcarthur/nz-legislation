@@ -9,9 +9,15 @@ assent: "2006-10-24"
 
 # Takeovers Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/48-takeovers-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/48-takeovers-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/48-takeovers-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/48/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/48-takeovers-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/48-takeovers-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/48-takeovers-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/48/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 February 2008
 
 **Assent:** 24 October 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Economic Development.
 
@@ -39,6 +45,13 @@ SR 2007/368 2008-02-29
 [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508) [Takeovers Code Approval Order 2000](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10100)
 
 (3) For the purposes of subsection [(2)](#DLM384521), 1 or more orders may be made bringing different provisions into force on different dates.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2)(a): sections 44B to 44E of the Takeovers Act 1993 as inserted by section 24 brought into force, on 29 February 2008, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/368-takeovers-amendment-act-2006-commencement-order-2007.md#DLM1061129) of the Takeovers Amendment Act 2006 Commencement Order 2007 (SR 2007/368).
+- Section 2(2)(b): section 29 brought into force, on 29 February 2008, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2007/368-takeovers-amendment-act-2006-commencement-order-2007.md#DLM1061129) of the Takeovers Amendment Act 2006 Commencement Order 2007 (SR 2007/368).
+
+</details>
 
 <a id="DLM384522"></a>
 
@@ -877,8 +890,16 @@ No amendment made by this Act requires a person to comply with the principal Act
 
 (2) In this section, **existing offence or contravention** means an offence under, or contravention of, the principal Act or the code that was committed or done before the commencement of this Act.
 
-**Legislative history**
+**Notes**
 
-10 October 2006 Divided from Securities Legislation Bill (Bill 234-2) as Bill 234-3C
+### 1 General
 
-12 October 2006 Third reading
+This is an eprint of the Takeovers Amendment Act 2006. It incorporates all the amendments to the Takeovers Amendment Act 2006 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Takeovers Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/368-takeovers-amendment-act-2006-commencement-order-2007.md#DLM1061122) (SR 2007/368)
