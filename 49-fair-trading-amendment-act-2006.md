@@ -9,9 +9,15 @@ assent: "2006-10-24"
 
 # Fair Trading Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/49-fair-trading-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/49-fair-trading-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/49-fair-trading-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/49/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/49-fair-trading-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/49-fair-trading-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/49-fair-trading-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/49/en/2008-02-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 February 2008
 
 **Assent:** 24 October 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Consumer Affairs.
 
@@ -36,6 +42,12 @@ SR 2007/371 2008-02-29
 [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)
 
 Commencement of section 4
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): section 4 brought into force, on 29 February 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2007/371-fair-trading-amendment-act-2006-commencement-order-2007.md#DLM1061160) of the Fair Trading Amendment Act 2006 Commencement Order 2007 (SR 2007/371).
+
+</details>
 
 <a id="DLM384856"></a>
 
@@ -77,16 +89,16 @@ The following section is inserted after section [48](../1986/121-fair-trading-ac
 >
 > (3) This section applies despite anything to the contrary in any enactment, contract, deed, or document.
 
-**Legislative history**
+**Notes**
 
-30 November 2004 Introduction (Bill 234-1)
+### 1 General
 
-14 December 2004 First reading and referral to Commerce Committee
+This is an eprint of the Fair Trading Amendment Act 2006. It incorporates all the amendments to the Fair Trading Amendment Act 2006 as at 29 February 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-15 June 2005 Reported from Commerce Committee (Bill 234-2)
+### 2 About this eprint
 
-21 February 2006 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-10 October 2006 Divided from Securities Legislation Bill (Bill 234-2) as Bill 234-3D
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-12 October 2006 Third reading
+[Fair Trading Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/371-fair-trading-amendment-act-2006-commencement-order-2007.md#DLM1061153) (SR 2007/371).
