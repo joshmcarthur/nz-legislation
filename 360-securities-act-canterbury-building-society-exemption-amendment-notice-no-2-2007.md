@@ -10,7 +10,21 @@ gazetted: "2007-11-29"
 
 # Securities Act (Canterbury Building Society) Exemption Amendment Notice (No 2) 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/360-securities-act-canterbury-building-society-exemption-amendment-notice-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/360-securities-act-canterbury-building-society-exemption-amendment-notice-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/360-securities-act-canterbury-building-society-exemption-amendment-notice-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/360/en/2007-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/360-securities-act-canterbury-building-society-exemption-amendment-notice-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/360-securities-act-canterbury-building-society-exemption-amendment-notice-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/360-securities-act-canterbury-building-society-exemption-amendment-notice-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/360/en/2008-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+The Securities Act (Canterbury Building Society) Exemption Amendment Notice (No 2) 2007 is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Canterbury Building Society) Exemption Amendment Notice (No 2) 2007: expired, on 1 March 2008, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/350-securities-act-canterbury-building-society-exemption-notice-2007.md) of the Securities Act (Canterbury Building Society) Exemption Notice 2007 (SR 2007/350).
+
+</details>
 
 Pursuant to the Securities Act 1978, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -48,9 +62,9 @@ Dated at Wellington this 27th day of November 2007.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
-<br>\[Seal\]
+\[Seal\]
 
-<br>N O Todd,<br>Member.
+N O Todd,<br>Member.
 
 <a id="DLM994509"></a>
 
@@ -67,4 +81,14 @@ Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 29 November 2007.
 
-This notice is administered by the Securities Commission.
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Canterbury Building Society) Exemption Amendment Notice (No 2) 2007. It incorporates all the amendments to the Securities Act (Canterbury Building Society) Exemption Amendment Notice (No 2) 2007 as at 1 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 March 2008. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
