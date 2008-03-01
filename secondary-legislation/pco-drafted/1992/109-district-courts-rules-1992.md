@@ -10,9 +10,9 @@ gazetted: "1992-05-27"
 
 # District Courts Rules 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/109/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/109/en/2008-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 1 March 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -219,9 +219,15 @@ SR 1948/197 r 147; [High Court Rules](https://github.com/joshmcarthur/nz-legisla
 
 #### 7 Forms
 
-Where, by these rules, any form is directed or authorised to be used, such variations may be made therein as the circumstances of any particular case may require.
+Where, by these rules, any form is directed or authorised to be used, such variations may be made therein as the circumstances of any particular case may require, and such information may be added as is required for identification or other official purposes.
 
 SR 1948/197 r 9(1); [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), r [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7: amended, on 1 March 2008, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) of the  District Courts Amendment Rules (No 2) 2007 (SR 2007/383).
+
+</details>
 
 <a id="DLM155441"></a>
 
@@ -10449,11 +10455,20 @@ SR 1948/197 r 242; SR 1965/210 r 2(1)
 
 #### 574 Bailiff to execute warrants, etc
 
-(1) The bailiff shall, upon receipt of any warrant, writ, or other process, affix his or her initials and the date in the appropriate column of the proper book as evidence of such receipt. The bailiff shall keep a record of all processes received by him or her for execution or for service.
+(1) The bailiff must—
+
+- (a) keep and maintain, in an appropriate form, a record of all warrants, writs, and other processes that the bailiff has received for execution or service; and
+- (b) include in the record the date that each process was received.
 
 (2) The bailiff shall execute or serve all processes promptly and shall make periodic reports, as required by the Registrar, with respect to each warrant or writ issued to that bailiff, either from his or her own or from any other Court.
 
 SR 1948/197 r 243
+
+<details><summary>Amendment history</summary>
+
+- Rule 574(1): substituted, on 1 March 2008, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) of the  District Courts Amendment Rules (No 2) 2007 (SR 2007/383).
+
+</details>
 
 <a id="DLM160575"></a>
 
@@ -13123,19 +13138,20 @@ Rule [584(7)](#DLM160586)
 
 ### 60 Order for community work
 
-Rule [584(8)](#DLM160586)
+[r 584(8)](#DLM160586)
 
-|  |
-| --- |
-| (Heading—As in form [51](#DLM161954)) |
+![Form 60 Order for community work p1](109-district-courts-rules-1992/districtsch1form60g1.jpg) No: In the District Court at \[place\] Between \[name of judgment creditor\] of \[address\] and \[name of judgment debtor\] of \[address\] You, \[judgment debtor’s full name\], \[judgment debtor’s current occupation\] owe a judgment debt of $\[total amount covered by this order\] to the judgment creditor, \[full name of judgment creditor\]. You have not paid this amount. The Court is satisfied that— (a) you are able to pay the judgment debt but refuse to do so; and (b) all other methods of enforcing the judgment have been considered or tried and are inappropriate or unsuccessful. Because of this, on \[date of order\], a District Court Judge ordered you to do \[hours of community work\] hours of community work for contempt of court. \*You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 72 hours, after \[date of order\]. \*The start of your sentence is deferred until \[sentence start date\]. You must report to a probation officer in the probation area in which you reside on that date. \*Delete whichever is inapplicable. \*The probation officer may allow you to complete up to 20% of your sentence as training in basic work and living skills. \*Delete if inapplicable. If you pay $\[total amount owing\] to the judgment creditor or the Court before or during your community work sentence, you are no longer required to report for community work. (If you pay the judgment creditor, you must notify the Court.) Date: District Court Judge/Registrar Order served on judgment debtor at \[time\] am/pm\* on \[date\]. \*Delete whichever is inapplicable. Bailiff/Registrar/Court Officer I, the judgment debtor, have received a copy of this order. Date: Judgment debtor Department of Corrections advised of order on \[date\]. Important information Community work conditions 1 You must comply with the following community work conditions: (a) you must report to a probation officer whenever you are directed to do so during your sentence: (b) you must work as directed by a probation officer until you have completed your sentence: (c) if you move to a new residential address, you must advise a probation officer within 72 hours: (d) if the probation officer is not satisfied with the quality of your work, he or she can refuse to count these hours towards your sentence. This means that you could be required to complete further hours of up to 10% of your total sentence: (e) a probation officer may remit up to 10% of your sentence if he or she is satisfied with your compliance with your sentence. Your sentence 2 The following conditions apply to your sentence: (a) you may have to work a maximum of 10 hours in 1 day and a maximum of 40 hours in 1 week: (b) if you are sentenced to 100 hours or less of community work, you must serve your sentence within 6 months of its start date: (c) if you are sentenced to more than 100 hours of community work, you must serve at least 100 hours in every 6-month period from your sentence’s start date until all the hours in it are served: \*(d) if you fail, without reasonable excuse, to complete training in basic work and living skills, the hours that you spent undertaking that training will not be counted towards your sentence. \*Delete if inapplicable. Warning: If you do not comply with these conditions without reasonable excuse, you could be arrested and prosecuted. You could be liable to imprisonment for a term not exceeding 3 months or be liable to a fine not exceeding $1,000. Variation or cancellation of sentence 3 Your sentence can be varied or cancelled by the Court following an application from you or a probation officer under section 68 of the Sentencing Act 2002.
 
-![Image](109-district-courts-rules-1992/reg_nzl_pub.1992_109_end_sch.first_frm.60_gph.479_v3.jpg)
+![Form 60 Order for community work p2](109-district-courts-rules-1992/districtsch1form60g2.jpg)
+
+![Form 60 Order for community work p3](109-district-courts-rules-1992/districtsch1form60g3.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 60: substituted, on 1 March 2008, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) of the  District Courts Amendment Rules (No 2) 2007 (SR 2007/383).
+- Form 60 was substituted, as from 30 June 2002, by rule [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/184-district-courts-amendment-rules-no-2-2002.md) District Courts Amendment Rules (No 2) 2002 (SR 2002/184).
 - Form 60, paragraph 3 was substituted, as from 1 August 1995, by rule 16 District Courts Rules 1992, Amendment No 2 (SR 1995/130).
 - Form 60 paragraph 3 was amended, as from 1 March 2001, by rule [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/282-district-courts-amendment-rules-no-2-2000.md) District Courts Amendment Rules (No 2) 2000 (SR 2000/282) by substituting the expression “8.30 am to 5 pm” for the expression “9.30 am to 4 pm”.
-- Form 60 was substituted, as from 30 June 2002, by rule [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/184-district-courts-amendment-rules-no-2-2002.md) District Courts Amendment Rules (No 2) 2002 (SR 2002/184).
 
 </details>
 
@@ -13316,16 +13332,17 @@ Rule [619(3)](#DLM161030)
 
 Rule [621](#DLM161033)
 
-|  |
-| --- |
-| (Heading—As in form [69](#DLM162208)) |
+![Form 75 Attachment order p1](109-district-courts-rules-1992/districtsch1form75g1.jpg) No: In the District Court at \[place\] Between \[name of judgment creditor\] and \[name of judgment debtor\] To \[full name of employer\] \[full address of employer\] The Court is satisfied that you are the employer of the judgment debtor, \[full name\] of \[address\]. The judgment debtor owes $\[total amount covered by the attachment order\] to the judgment creditor, \[full name of judgment creditor\]. The judgment debtor has not paid this amount. After examining the judgment debtor’s means, the Court has imposed this attachment order on the debtor’s salary or wages. This means that, as the employer, you must make the following deductions from the judgment debtor’s salary or wages to recover the amount owed to the judgment creditor: Weekly amount \[specify\] Number of weeks \[specify\] Plus final weekly amount \[specify\] Total \[specify\] 1 The specified weekly amount becomes due on each \[specify day of the week\]. You must deduct all specified weekly amounts that have become due since the date of the last deduction from each amount of salary or wages that becomes payable to the judgment debtor. 2 You must make the first deduction from the next amount of salary or wages. 3 You must continue to make deductions until \[date\],\* or until the $\[total amount covered by the attachment order\] is paid in full,\* or until you are advised by the District Court that this attachment order has been varied, suspended, or cancelled.\* \*Delete whichever is inapplicable. 4 All deductions must be paid by the 20th day of the following month to the judgment creditor by payment to the following bank account: \[name and branch of bank to which judgment creditor wishes payments to be made, plus bank account name and number\]. 5 However, if the deduction of the specified weekly amount and any deductions of a kind described in paragraph 6 have the combined effect of reducing the judgment debtor’s net earnings below the protected earnings rate of $\[specify protected earnings rate\] per week, you must reduce the amount of the deduction under this order to leave the debtor with the protected earnings rate or, if necessary, cancel the deduction. 6 The deductions referred to in paragraph 5 are deductions made— (a) under an attachment order under another Act: (b) under a deduction notice under the Family Proceedings Act 1980: (c) from a benefit under section 86 of the Social Security Act 1964. Please note that if you have to reduce or cancel the amount of any weekly deductions— you may need to make more weekly deductions than the number stated above and the amount of the final weekly deduction may be different from the amount stated above. Date: District Court Judge/Registrar Notes to employers 1 In this attachment order— (a) the term salary or wages includes— (i) a retiring allowance, pension, or other payment of a similar nature: (ii) a bonus or incentive payment: (iii) a payment of commission: (iv) a payment in consideration of work performed under a contract for services: (v) all payments of weekly compensation made under the Injury Prevention, Rehabilitation, and Compensation Act 2001 by the Accident Compensation Corporation: (vi) a benefit within the meaning of the Social Security Act 1964; and (b) the term employer includes a person or organisation making the payments referred to above. 2 While this order is in force, you must make deductions from all salary or wages due to the judgment debtor, whether or not they are due under an employment contract entered into before or after this order was made. 3 This attachment order has priority over any deduction created by the judgment debtor whether before or after the date of this order. For example, deductions under this order from the judgment debtor’s salary or wages must be made before or instead of deductions for insurance premiums or loan repayments. 4 Only the following have priority over this attachment order: (a) attachment orders and deduction notices under the Family Proceedings Act 1980: (b) attachment orders under the Summary Proceedings Act 1957: (c) deduction notices under the Child Support Act 1991: (d) deduction notices under section 157 of the Tax Administration Act 1994 that relate to student loan debts: (e) in the case of an attachment order against a benefit, any adjustment or deduction to that benefit under section 86 of the Social Security Act 1964. Please notify the Court immediately if— you have to reduce or cancel a deduction or the judgment debtor leaves or is dismissed from your employment (notification is required within 7 days). 5 You cannot charge a fee for administering this order. 6 If you do not make the required deductions and pay them to the judgment creditor, these amounts become a debt due by you to the judgment creditor. The judgment creditor could take court action against you to recover this debt. 7 It is an offence under sections 84J and 84K of the District Courts Act 1947 to— (a) fail to comply with this order without reasonable excuse: (b) dismiss the judgment debtor or alter the judgment debtor’s position in your business or undertaking to the judgment debtor’s prejudice by reason of your receiving this order. 8 If you do not understand your obligations under this order, you should consult a lawyer or the Registrar of the Court immediately.
 
-![Image](109-district-courts-rules-1992/reg_nzl_pub.1992_109_end_sch.first_frm.75_gph.496_v2.jpg)
+![Form 75 Attachment order p2](109-district-courts-rules-1992/districtsch1form75g2.jpg)
 
-![Image](109-district-courts-rules-1992/reg_nzl_pub.1992_109_end_sch.first_frm.75_gph.679_v2.jpg) To: \[Full Name of Employer\] of \[Address\] The Court is satisfied that you are the employer of \[Full name of judgment debtor\] of \[Address\] (referred to as the debtor). On the ........ day of ............. 19..... in the District Court at ............, judgment was given against the debtor for $.......... (including costs). The debtor has not paid the judgment debt and, after an examination as to the debtor's means, the Court has made this attachment order. The Court orders that while this order remains in force, you are required whenever any salary or wages becomes payable to the debtor, to deduct from it the sum of $.......... for each week. BUT, IF, IN ANY WEEK, THE DEDUCTION WOULD REDUCE THE NET EARNINGS PAID TO THE DEBTOR BELOW THE PROTECTED EARNINGS RATE OF .......... PER WEEK, YOU MUST ADJUST THE AMOUNT OF THE DEDUCTION SO THAT THE DEBTOR RECEIVES THE PROTECTED EARNINGS RATE. The first deduction is to be made on the pay day following the date on which you receive this order. A deduction is to be made on every subsequent pay day until .......... \[Specify date\] or until the judgment debt has been paid in full. The money deducted is to be paid to ............ at ...................... \[Address\] by the 20th day of the month next after the month in which the deduction was made. You are not required to make deductions for more than the total amount payable shown below: Judgment Debt $ Subsequent Court fees and solicitor's costs $ Fees and costs on application for this order $ Total amount payable $ Date: ....................................... District Court Judge/(Deputy) Registrar NOTES— 1. Section 84F of the District Courts Act 1947 defines the term salary or wages to include— (a) A retiring allowance or pension or other payment of a similar nature: \[(b) all payments of weekly compensation made under the Injury Prevention, Rehabilitation, and Compensation Act 2001 by the Accident Compensation Corporation:\] (c) A benefit within the meaning of Part I of the Social Security Act 1964. That section defines the term employer to include a person or body making payments of a kind referred to in paragraphs (a) to (c) above. 2. This attachment order— (a) Applies whether or not the contract of employment in respect of which the salary or wages are due existed at the date of the order: (b) Is subject to certain attachment orders and deduction notices made under the Family Proceedings Act 1980, the Summary Proceedings Act 1957, and the Social Security Act 1964: (c) Prevails over and has priority to any assignment or charge created by the debtor whether before or after the making of the order. 3. It is an offence to fail without reasonable excuse to comply with this order. 4. If you do not make payments as required, you could be sued for the amount owing. 5. You must notify the Registrar of the District Court within 7 days if the debtor leaves or is dismissed from your employment. 6. It is an offence to dismiss or alter the debtor's position in your business or undertaking to the debtor's prejudice because of this order. 7. If you are forced to reduce the amount of any deduction from the debtor's salary or wages so as to leave the debtor with the protected earnings rate specified overleaf, you should notify the Registrar of the District Court immediately. 8. If in doubt as to your obligations under this order, you should consult a solicitor or the Registrar at the District Court immediately. 9. The office hours of the Court are from \[8.30 am to 5 pm\] Monday to Friday inclusive.
+![Form 75 Attachment order p3](109-district-courts-rules-1992/districtsch1form75g3.jpg)
+
+![Form 75 Attachment order p4](109-district-courts-rules-1992/districtsch1form75g4.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 75: substituted, on 1 March 2008, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) of the  District Courts Amendment Rules (No 2) 2007 (SR 2007/383).
 - Form 75, salary and wages ; paragraph (b) was substituted, as from 1 July 1999, by section 415(2) Accident Insurance Act 1998 (1998 No 114).
 - Form 75 was amended, as from 1 March 2001, by rule [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/282-district-courts-amendment-rules-no-2-2000.md) District Courts Amendment Rules (No 2) 2000 (SR 2000/282) by substituting in paragraph 9 of the notes the expression “8.30 am to 5 pm” for the expression “9.30 am to 4 pm”.
 - Form 75, salary and wages ; paragraph (b) was substituted, as from 1 April 2002, by section [337(2)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
@@ -13909,7 +13926,7 @@ r [47B](#DLM155730)
 | 10 | Execution of judgment or order: |  |  |  |
 | 10.1 | Application for charging order | 0.4 | 0.4 | 0.4 |
 | 10.2 | Application for order for examination | 0.2 | 0.2 | 0.2 |
-| 10.3 | Each attendance at examination hearing | 0.1 | 0.1 | 0.1 |
+| 10.3 | Each attendance at examination hearing (with or without judgment debtor present) | 0.1 | 0.1 | 0.1 |
 | 10.4 | Application for arrest warrant if debtor fails to appear at examination or community work order hearing | 0.1 | 0.1 | 0.1 |
 | 10.5 | Application for community work order | 0.2 | 0.2 | 0.2 |
 | 10.6 | Each attendance at community work order hearing | 0.1 | 0.1 | 0.1 |
@@ -13929,6 +13946,12 @@ r [47B](#DLM155730)
 | 14 | Appearance at judicial conference | 0.1 | 0.2 | 0.4 |
 | 15 | Preparation for appeal | The time occupied by the hearing measured in quarter days |  |  |
 | 16 | Appearance at hearing | Appearance in Court measured in quarter days |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A item 10.3: amended, on 1 March 2008, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) of the  District Courts Amendment Rules (No 2) 2007 (SR 2007/383).
+
+</details>
 
 <a id="DLM162536"></a>
 
@@ -13977,7 +14000,7 @@ Date of notification in *Gazette*: 27 May 1992.
 
 ### 1 General
 
-This is an eprint of the District Courts Rules 1992. It incorporates all the amendments to the District Courts Rules 1992 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the District Courts Rules 1992. It incorporates all the amendments to the District Courts Rules 1992 as at 1 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -13986,3 +14009,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 District Courts (Property Law Act 2007) Amendment Rules 2007 (SR 2007/387)
+
+[District Courts Amendment Rules (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) (SR 2007/383)
