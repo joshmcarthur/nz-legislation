@@ -10,9 +10,9 @@ gazetted: "1958-03-20"
 
 # Summary Proceedings Regulations 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2008-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 March 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -417,13 +417,14 @@ Every application by a defendant under section [78B](../../../act/public/1957/87
 
 #### 15F Registrar or bailiff may require defendant to supply statement of means
 
-A Registrar or bailiff may, before entering into an arrangement with a defendant under section [86](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312217) or section [86A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312222) of the Act, require the defendant to complete and supply to the Registrar or bailiff a statement of means in a form approved for the purpose by the chief executive of the Department for Courts.
+A Registrar or bailiff may, before entering into an arrangement with a defendant under section [86](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312217) or section [86A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312222) of the Act, require the defendant to complete and supply to the Registrar or bailiff a statement of means.
 
 <details><summary>Amendment history</summary>
 
 - Regulations 15B to 15H were inserted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
 - Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 - Regulation 15F was substituted, as from 1 November 1998, by regulation [6](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261538) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+- Regulation 15F: amended, on 1 March 2008, by [regulation 4](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061609) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
 
 </details>
 
@@ -471,25 +472,22 @@ A Registrar or bailiff may, before entering into an arrangement with a defendant
 
 <a id="DLM11496"></a>
 
-#### 15I Criteria for determining whether to enter arrangement for extension of time
+#### 15I Criteria for determining whether to enter arrangement extending time to pay or for payment by instalments
 
-(1) A Registrar or bailiff must not enter into an arrangement under section [86](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312217) or section [86A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312222) of the Act, and a Registrar must, under section [86A(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312222) of the Act, cancel an arrangement entered into by a bailiff, unless satisfied that it is reasonable for the arrangement to be entered into, having regard to—
+A Registrar or bailiff, when deciding whether to enter into an arrangement under [section 86](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312217) or [86A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312222) of the Act, and a Registrar when deciding whether to cancel an arrangement made under section 86A(1) of the Act, may have regard to—
 
-- (a) The salary or wages that the defendant is likely to receive:
-- (b) Any other money available to the defendant:
-- (c) The defendant's assets and liabilities:
-- (d) The manner in which the defendant's liabilities have arisen:
-- (e) Any recent disposition of property by the defendant:
-- (f) The money reasonably required to maintain the defendant and any dependents of the defendant:
-- (g) Any provision reasonably required for contingencies:
-- (h) Any other circumstances that the Registrar or bailiff considers relevant.
-
-(2) In fixing any greater time for payment, or the amounts of any instalments, the Registrar or bailiff must have regard to the matters specified in subclause [(1)](#DLM11496), and to the need to secure payment within a reasonable time without inflicting unnecessary hardship on the defendant or any dependents of the defendant.
+- (a) the salary or wages that the defendant is likely to receive:
+- (b) any other money available to the defendant:
+- (c) the defendant's assets and liabilities:
+- (d) the money reasonably required to maintain the defendant and any dependants of the defendant:
+- (e) any provision reasonably required for contingencies:
+- (f) any other circumstances relating the defendant's financial position that the Registrar or bailiff considers relevant.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15I: substituted, on 1 March 2008, by [regulation 5](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061610) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
 - Regulation 15I was substituted, as from 1 November 1998, by regulation [9](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261543) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 
 </details>
 
@@ -606,13 +604,14 @@ If a defendant is, for default in the payment of a fine, imprisoned, or subject 
 
 (2) A Registrar with whom an application is lodged as provided by subclause [(1)](#DLM11626) of this regulation shall, unless the order or other action sought by the applicant is made or taken without a hearing, appoint a time and place for the hearing of the application and shall give to the applicant and to any other person who the Registrar considers should be notified, or who a District Court Judge or Community Magistrate directs be notified, notice in form 62 in Schedule [1](#DLM12126) hereto of the receipt of the application and of the time and place appointed for the hearing.
 
-(3) Where a claim under section [96](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312551) of the Act in respect of property seized under a warrant to seize property is made by lodging an application as provided by subclause [(1)](#DLM11626) of this regulation and a summons is issued in respect of the claim in form 32A in Schedule [1](#DLM11904) hereto, no notice is required to be given under subclause [(2)](#DLM11626) of this regulation in relation to the claim.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 - Subclause (1) was amended, as from 1 November 1998, by regulation [12(1)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261547) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “District Court Judge,”, the words “Community Magistrate,”.
 - Subclause (2) was amended, as from 1 November 1998, by regulation [12(2)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261547) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “District Court Judge,”, the words “or Community Magistrate”.
+- Regulation 15P(3): revoked, on 1 March 2008, by [regulation 6](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061612) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
 
 </details>
 
@@ -1156,12 +1155,13 @@ Reg [3](#DLM11437)
 
 <a id="DLM11761"></a>
 
-### 24
+### 24 Warrant of commitment where order for immediate payment of fine not complied with
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.24_gph.130_v2.jpg) CR No Warrant of commitment where order for immediate payment of fine not complied with Section 83(2)(b), Summary Proceedings Act 1957 TO: Every Bailiff or Constable: AND TO: The Superintendent of the Prison at Full Name: Address and Occupation: (hereinafter called the Defendant) was today convicted of by the District Court at and was ordered to pay: Fine \\$ Court costs \\$ Other costs \\$ The Court ordered the Defendant to pay the fine immediately and directed that in default of payment a warrant of commitment be issued for the imprisonment of the Defendant for a period of . The Defendant has failed to comply with the order of the Court. Because of this failure you, the Bailiff or Constable, are directed, unless the total amount stated below is sooner paid, to arrest the Defendant and deliver the Defendant to the Prison at , and you, the said Superintendent, are to receive the Defendant and imprison the Defendant for a period of , or until notified by a Registrar that the total amount stated below has been paid. Amount unpaid\\$ Enforcement fee\\$ Total\\$ Dated at this day of 19. District Court Judge.
+![Warrant of commitment where order for immediate payment of fine not complied with](38-summary-proceedings-regulations-1958/summarysch1form24.jpg) Section 83(2)(b), Summary Proceedings Act 1957 Warrant Number: PPN: To every bailiff or constable And to the manager of \[specify prison\] The defendant, \[defendant’s full name\] of \[address\], \[occupation\], was convicted of \[specify\] by the \[place\] District Court on \[date\] and was ordered to pay the following amounts: Reparation: $ Fine: $ Court costs: $ Other costs: $ On \[date\] the Court ordered the defendant to pay these amounts immediately. Because the defendant has failed to comply with that order, the Court has directed that a warrant of commitment be issued for the imprisonment of the defendant for a period of \[specify\]. You, the bailiff or constable, are directed to arrest the defendant and deliver the defendant to the manager of \[specify prison\] unless the total amount stated below is paid before this warrant is executed. And you, the manager, are directed to receive the defendant and imprison the defendant for a period of \[specify\] or until notified by a Registrar that the total amount stated below has been paid. Amount unpaid: $ Enforcement fee: $ Total: $ Date:District Court Judge
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 24: substituted, on 1 March 2008, by [regulation 7(1)](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061613) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
 - Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 - Form 24 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
@@ -1182,18 +1182,19 @@ Reg [3](#DLM11437)
 
 <a id="DLM11769"></a>
 
-### 26 Attachment order where fine remains unpaid
+### 26 Attachment order for unpaid fines
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.26_gph.7_v1.jpg)
+![Attachment order for unpaid fines p1](38-summary-proceedings-regulations-1958/summarysch1form26g1.jpg) Sections 87(1)(b), 88(3)(a), and 103, Summary Proceedings Act 1957 PPN: To \[Full name of employer\] \[Full address of employer\] The Court is satisfied that you are the employer of the defendant, \[defendant’s full name\] of \[defendant’s current address\]. The defendant has an unpaid fine (or unpaid fines). Because of this, the Court has imposed this attachment order on the defendant’s salary or wages. This means that, as their employer, you must make the following deductions from the defendant’s salary or wages to recover the outstanding fine(s): Weekly amount \[specify\] Number of weeks \[specify\] Plus final weekly amount \[specify\] Total \[specify\] 1 The specified weekly amount becomes due on each \[specify day of the week\]. You must deduct all specified weekly amounts that have become due since the date of the last deduction from each amount of salary or wages that becomes payable to the defendant. 2 You must make the first deduction from the next amount of salary or wages. 3 You must continue to make deductions until \[specify the date the order expires\] or until you are advised by the District Court that this attachment order has been varied, suspended, or cancelled. 4 This order replaces any existing attachment order for unpaid fines owed by the defendant. 5 All deductions must be paid by the 20th day of the following month to— • the Registrar of the Court; or • the Ministry of Justice trust account, \[specify details\]. 6 However, if the deduction of the specified weekly amount and any deductions of a kind described in note 4 below have the combined effect of reducing the defendant's net earnings below the protected earnings rate of $ \[specify protected earnings rate\] per week, you must reduce the amount of the deduction under this order to leave the defendant with the protected earnings rate or, if necessary, cancel the deduction. 7 You must notify this Court within 7 days if the defendant leaves or is dismissed from your employment. 8 Please notify the Court immediately if you have to reduce or cancel a deduction. Date: Registrar Notes to employers 1 In this attachment order— (a) the term salary or wages includes— (i) a retiring allowance, pension, or other payment of a similar nature: (ii) all payments of weekly compensation made by the Accident Compensation Corporation under the Injury Prevention, Rehabilitation, and Compensation Act 2001: (iii) a bonus or incentive payment: (iv) a payment of commission: (v) a payment in consideration of work performed under a contract for services: (vi) a benefit; and (b) the term employer includes, in relation to the payments of the kind referred to above, the person or body making the payments. 2 While this order is in force, you must make deductions from all salary or wages due to the defendant, whether or not they are due under an employment contract entered into before or after this order was made. 3 This attachment order has priority over any deduction created by the defendant whether before or after the date of this order. For example, deductions under this order from the defendant’s salary or wages must be made before or instead of deductions for insurance premiums or loan repayments. 4 Only the following have priority over this attachment order: (a) attachment orders and deduction notices under the— (i) Security Act 1964: (ii) Family Proceedings Act 1980: (iii) Child Support Act 1991: (iv) Tax Administration Act 1994: (b) any recovery of payments under section 86 of the Social Security Act 1964. 5 You cannot charge a fee for administering this order. 6 If you do not make the required deductions and pay them to the Court or the Ministry of Justice trust account— (a) these amounts become a debt due by you to the Crown; and (b) the Crown could take court action against you to recover this debt. 7 It is an offence under sections 106 and 106A of the Summary Proceedings Act 1957 to— (a) fail to comply with this order without reasonable excuse: (b) dismiss the defendant or alter the defendant’s position in your business or undertaking to the defendant’s prejudice by reason of— (i) the defendant having been ordered to pay 1 or more fines: (ii) your receiving this attachment order: (iii) becoming aware that an attachment order is being made or has been made in respect of the defendant. However, this does not affect your right to take disciplinary action against the defendant for breaching a condition of the defendant’s employment that relates to— (a) the commission of an offence; or (b) the failure to pay any fine in full before enforcement action is due. 8 If you do not understand your obligations under this order, you should consult a lawyer or the Registrar of the Court immediately.
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.26_gph.8_v1.jpg)
+![Attachment order for unpaid fines p2](38-summary-proceedings-regulations-1958/summarysch1form26g2.jpg)
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.26_gph.9_v1.jpg)
+![Attachment order for unpaid fines p3](38-summary-proceedings-regulations-1958/summarysch1form26g3.jpg)
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.26_gph.10_v1.jpg)
+![Attachment order for unpaid fines p4](38-summary-proceedings-regulations-1958/summarysch1form26g4.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 26: substituted, on 1 March 2008, by [regulation 7(1)](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061613) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
 - Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 - Form 26 was substituted, as from 1 November 1998, by regulation [14(1)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261549) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
 - Form 26 was substituted, as from 10 October 2006, by regulation [9](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407111) Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
@@ -1216,44 +1217,13 @@ Reg [3](#DLM11437)
 
 <a id="DLM11782"></a>
 
-### 28
+### 28 Warrant of commitment for unpaid fine
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.28_gph.147_v1.jpg) CR No Warrant of commitment where default in payment of fine Section 88(3)(b), Summary Proceedings Act 1957
-
-TO: Every Bailiff or Constable
-
-AND TO: The Manager of the Prison at  \_\_\_\_
-
-|  |  |
-| --- | --- |
-| Full Name: | \_\_\_\_ |
-| Address and |  |
-| Occupation: | \_\_\_\_ |
-|  | \_\_\_\_ |
-
-(hereinafter called the Defendant) was on the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_  convicted of  \_\_\_\_  by the District Court at  \_\_\_\_  and was ordered to pay: Fine $ \_\_\_\_  Court costs $ \_\_\_\_  Other costs $ \_\_\_\_
-
-The Defendant has made default in the payment of the said sums.
-
-Because of this default a District Court Judge has directed that a warrant of commitment be issued for the imprisonment of the Defendant for a period of  \_\_\_\_ .
-
-Accordingly, you, the Bailiff or Constable, are directed, unless the total amount stated below is sooner paid, to arrest the Defendant and deliver the Defendant to the Prison at  \_\_\_\_ , and you, the said Manager, are to receive the Defendant and imprison the Defendant for a period of  \_\_\_\_ , or until notified by a Registrar that the total amount stated below has been paid.
-
-|  |  |
-| --- | --- |
-| Amount unpaid | $ \_\_\_\_ |
-| Enforcement fee | $ \_\_\_\_ |
-| Total | $ \_\_\_\_ |
-
-Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
-
-|  |
-| --- |
-| \_\_\_\_ |
-| District Court Judge. |
+![Warrant of commitment for unpaid fine](38-summary-proceedings-regulations-1958/summarysch1form28.jpg) Section 88(3)(b), Summary Proceedings Act 1957 Warrant Number: PPN: To every bailiff or constable And to the manager of \[specify prison\] The defendant, \[defendant’s full name\] of \[address\], \[occupation\], was ordered to pay the fine(s) specified in the Schedule of this warrant. \*The amount remains unpaid. \*The amounts remain unpaid. \*Delete whichever is inapplicable. Because of this, I have directed that a warrant of commitment be issued for the imprisonment of the defendant for a term of \[specify\]. \*This sentence is to be served at the same time as (that is, concurrently with) the sentence of imprisonment imposed on the defendant at \[place\] District Court, on \[date\], CRN \[specify\]. \*This sentence is to be served after (that is, cumulatively with) the sentence of imprisonment imposed on the defendant at \[place\] District Court, on \[date\], CRN \[specify\]. \*Delete if inapplicable. You, the bailiff or constable, are directed to arrest the defendant and to deliver the defendant to the manager of \[specify prison\] unless the total amount stated below is paid before this warrant is executed. You, the prison manager, are directed to receive the defendant and imprison the defendant for a term of \[specify\] or until notified by a Registrar that the total amount stated below has been paid. Amount unpaid: $ Enforcement fee(s): $ Total: $ Date: District Court Judge Schedule of unpaid fines CRN \[specify\] Offence date \[specify\] Offence details \[specify\] Fine imposed \[specify\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 28: substituted, on 1 March 2008, by [regulation 7(1)](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061613) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
 - Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 - Form 28 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 
@@ -1349,12 +1319,13 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 <a id="DLM11796"></a>
 
-### 31A
+### 31A Order for return of defendant if conditions of section 88(3) order not complied with
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.31a_gph.162_v1.jpg) CR No Order for return where conditions of section 88(3) order not complied with Section 88(9), Summary Proceedings Act 1957 TO: Every Bailiff or Constable Full Name: Address and Occupation: (hereinafter called the Defendant) was on the day of 19 ordered to with the following conditions Should the defendant not comply with those conditions he/she may be arrested and brought before a District Court Judge for the purpose of determining what further action should be taken in respect of the enforcement of the fine. Dated at this day of 19. District Court Judge This order may not be executed by a Constable or Bailiff until such time as the defendant ceases to comply with any of the conditions of the order.
+![Order for return of defendant if conditions of section 88(3) order not complied with](38-summary-proceedings-regulations-1958/summarysch1form31a.jpg) Section 88(9), Summary Proceedings Act 1957 District Court: PPN: To every bailiff or constable The defendant, \[defendant’s full name\] of \[address\], \[occupation\], was as a result of failing to pay his or her fine(s), ordered on \[date\] to comply with the following conditions: \[specify conditions\] If the defendant does not comply with 1 or more of these conditions, you are directed to arrest the defendant and bring the defendant before a District Court Judge or Community Magistrate to determine what further action should be taken to enforce the payment of the fine(s). Date: District Court Judge or Community Magistrate Note This order may not be executed until the defendant ceases to comply with any of the conditions of the order.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 31A: substituted, on 1 March 2008, by [regulation 7(1)](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061613) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
 - Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 - Form 31A was inserted by regulation 2(2) Summary Proceedings Regulations 1958, Amendment No 23 (SR 1993/252).
 - Form 31A was amended, as from 1 April 1996, by regulation 3(8) Summary Proceedings Regulations 1958, Amendment No 25 (SR 1996/26) by substituting the words “by a Constable or Bailiff until such time as the defendant ceases to comply with the conditions of the order” for the words “until such time as the Registrar advises the Constable or Bailiff that the Defendant has not complied with the conditions imposed at the time of the order”.
@@ -1365,87 +1336,53 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 ### 32 Notice of property seized under warrant
 
-###### Section [94(4)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+![Notice of property seized under warrant p1](38-summary-proceedings-regulations-1958/summarysch1form32g1.jpg) Section 94(4), Summary Proceedings Act 1957 District Court: PPN: To \[Defendant’s full name\] \[Defendant’s address\] You have not paid the fine(s) listed in the attached Schedule. Because of this, a warrant to seize property has been executed against your property. The seized property is listed below and/or in the attachment. You must, within 7 days after the date on this notice,— •notify the Registrar as to whether the seized property is yours; and •supply the name and address of any other person who has an interest in any of the property (as owner or otherwise). The seized property will be returned if, within 7 days after the date on this notice, you pay the total amount stated below and the costs of removing and storing the property. Payment must be made to this District Court. The seized property may be sold without further notice if, after 7 days from the date of this notice,— •the fine remains unpaid; and •no claim in respect of the property has been made by a person other than yourself. The money received from the sale of the property will be used to pay your fine(s) and the costs of seizing, storing, and selling the property.\* Any remaining money will be paid to you unless a court orders otherwise. If you do not understand this notice, you should consult a lawyer or a Registrar at the Court immediately. Amount unpaid: $ Enforcement fee(s): $ Total (excluding expenses\*): $ \*The Court will tell you these costs. List of property seized \[Describe each item seized, giving an identification number if possible.\] Date: ...................................................... Bailiff, \[place\] District Court or Constable, \[location\] Warning If you interfere with, rescue, or attempt to rescue seized property, you could be arrested and prosecuted. You could be imprisoned for up to 3 months or fined up to $2,000. Schedule of unpaid fines CRN \[specify\] Offence date \[specify\] Offence details \[specify\] Fine imposed \[specify\]
 
-To: \[*Full name*\]
-
-of \[*Address*\]
-
-You were on the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_  convicted of  \_\_\_\_  by the District Court at  \_\_\_\_  and were ordered to pay: Fine $ \_\_\_\_  Court costs $ \_\_\_\_  Other costs $ \_\_\_\_ .
-
-You made default in the payment of the said sums and as a result a warrant to seize property was on the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_  issued against you.
-
-TAKE NOTICE that the property listed below has been seized pursuant to that warrant.
-
-UNLESS the total amount stated below together with any expenses payable in respect of the removal, storage, or auctioning of the property (footnote: You should consult the Registrar to determine the amount of any expenses payable in respect of the removal, storage, or auctioning of the property.) is paid to the Registrar of this Court within seven (7) days after the date of this notice, the property listed may be SOLD AT PUBLIC AUCTION without further notice to you.
-
-YOU ARE DIRECTED to notify the Registrar of this Court within, seven (7) days after the date of this notice, whether the property listed is yours AND to supply the name and address of any other person who has an interest in any of the property.
-
-Any other person having a claim to any of the property seized must make the claim to the Registrar of this Court within seven (7) days after the date of this notice. And such person should, if in doubt, consult a solicitor or the Registrar immediately.
-
-|  |  |
-| --- | --- |
-| Amount unpaid | $ \_\_\_\_ |
-| Enforcement fee | $ \_\_\_\_ |
-| Total (excluding expenses) | $ \_\_\_\_ |
-
-|  |
-| --- |
-| LIST OF PROPERTY SEIZED |
-
-\[*Here describe each item seized, giving identification number if possible*\].
-
-Dated this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_ .
-
-|  |
-| --- |
-| \_\_\_\_ |
-| Bailiff, District Court |
-| at  \_\_\_\_ |
-| Constable at |
-| \_\_\_\_ |
+![Notice of property seized under warrant p2](38-summary-proceedings-regulations-1958/summarysch1form32g2.jpg)
 
 <details><summary>Amendment history</summary>
 
-- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
-
-</details>
-
-<a id="DLM11904"></a>
-
-### 32A
-
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.32a_gph.169_v1.jpg) CR No Summons in respect of claim to property seized Section 96(3), Summary Proceedings Act 1957
-
-To: \[*Full name*\]
-
-of \[*Address*\]
-
-You are summoned to appear before a District Court Judge at the District Court at  \_\_\_\_  on the  \_\_\_\_  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_ , at  \_\_\_\_  am (pm), for the hearing of a (*or* your) claim in respect of property seized from you (*or* from  \_\_\_\_  of  \_\_\_\_ ) pursuant to a warrant to seize property issued from this Court.
-
-Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
-
-|  |
-| --- |
-| \_\_\_\_ |
-| Registrar |
-
-<details><summary>Amendment history</summary>
-
+- Schedule 1 form 32: substituted, on 1 March 2008, by [regulation 7(1)](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061613) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
 - Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 
 </details>
 
 <a id="DLM11907"></a>
 
-### 32AA
+### 32AA Warrant to arrest defendant to determine defendant's financial circumstances
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.32aa_gph.172_v1.jpg) CR No Warrant to arrest defendant to determine defendant's financial ability to pay fine Section 106E(3), Summary Proceedings Act 1957 TO: Every Constable Full Name: Address and Occupation: (hereinafter called the Defendant) was on the day of 19 convicted of by the District Court at and was ordered to pay: Fine \\$ Court costs \\$ Other costs \\$ The Defendant has made default in the payment of the said sums. Because of this default a Judge has directed that the Defendant be brought before a District Court Judge for the purpose of determining the Defendant's financial ability to pay the said sums and whether it is appropriate that a warrant of commitment be issued in respect of the Defendant for non-payment of the fine. Accordingly, you are directed, unless the total amount stated below is sooner paid, to arrest the Defendant and bring the Defendant before a District Court Judge as soon as possible to enable such determination to be made. Amount unpaid\\$ Enforcement fee\\$ Total\\$ Dated at this day of 19. District Court Judge/(Registrar)
+![Warrant to arrest defendant to determine defendant's financial circumstances](38-summary-proceedings-regulations-1958/summarysch1form32aa.jpg) Section 106E(3), Summary Proceedings Act 1957 Warrant Number: District Court: PPN: To every bailiff or constable The defendant, \[defendant’s full name\], of \[address\], \[occupation\], was ordered to pay the fine(s) specified in the Schedule of this warrant. \*The amount remains unpaid. \*These amounts remain unpaid. \*Delete whichever is inapplicable. Because of this, a District Court Judge has, for the purpose of determining whether to impose a sentence of home detention or issue a warrant of commitment for the non-payment of the fine(s), directed that the defendant be brought before a District Court Judge in order to assess the defendant’s financial ability to pay the total amount stated below. Unless the total amount stated below is paid before this warrant is executed, you must arrest the defendant and bring the defendant before a District Court Judge as soon as possible. Amount unpaid: $ Enforcement fee(s): $ Total: $ Date: District Court Judge/Registrar Schedule of unpaid fines CRN \[specify\] Offence date \[specify\] Offence details \[specify\] Fine imposed \[specify\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 32AA: substituted, on 1 March 2008, by [regulation 7(1)](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061613) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
 - Forms 23 to 32A were substituted by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 - Form 32AA was inserted by regulation 2(3) Summary Proceedings Regulations 1958, Amendment No 23 (SR 1993/252).
+
+</details>
+
+<a id="DLM11904"></a>
+
+### 32A Summons to hearing of claim for seized property
+
+![Summons to hearing of claim for seized property](38-summary-proceedings-regulations-1958/summarysch1form32a.jpg) Section 96(3), Summary Proceedings Act 1957 PPN: To \[Full name of claimant or defendant\] of \[address\]. This summons relates to property seized from you or from \[defendant’s full name\] of \[defendant’s address\] under a warrant to seize property executed on \[date\]. You are summoned to appear before a District Court Judge at the \[place\] District Court on \[date\] at \[time\] am/pm for the hearing of a claim\*/your claim\* in respect of— \*• the seized property (see list of property claimed below): \*• the value of the seized property: \*• the proceeds from the sale of the seized property.\* \*Delete if inapplicable. Property claimed: \[list below and/or in attached Schedule, including vehicle type and registration number where relevant\]. Date: Registrar Note The purpose of this hearing is to enable a District Court Judge to determine matters arising from the claim to the seized property, for example,— • the ownership of the seized property: • whether the seized property should be sold (if not already sold): • liability for towing and storage costs incurred: • the distribution of proceeds from the sale of the seized property.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 32A: substituted, on 1 March 2008, by [regulation 7(1)](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061613) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+<a id="DLM1170121"></a>
+
+### 32B Claim to seized property by person other than defendant
+
+![Claim to seized property by person other than defendant](38-summary-proceedings-regulations-1958/summarysch1form32b.jpg) Sections 96 and 97, Summary Proceedings Act 1957 PPN: To the Registrar District Court \[specify\] This claim relates to property seized under a warrant to seize property executed against \[defendant’s full name\] of \[defendant’s address\] on \[date of seizure\]. I, \[name of claimant\] of \[address, occupation\], claim the following interest in respect of— \*• the seized property: \*• the value of the seized property: \*• the proceeds of the sale of the seized property. \*Delete if inapplicable. \[Describe property including nature (and, if relevant, amount) of interest claimed.\] The grounds of my claim are: \[state grounds here and continue on a separate page if necessary\]. Date: . Claimant Warning To prevent the sale of the seized property, the claimant must deposit with the Court the amount specified by a Registrar as the estimated value of that property, or provide other satisfactory security. If not, the seized property may be sold as if no claim had been made. However, the money from the sale will be held until a District Court Judge has considered all claims to the seized property and has decided how the money is to be distributed. If the claim is for an interest in the property as an owner under a hire purchase agreement or under a bill of sale or otherwise as security for a debt, a District Court Judge may in any case order the sale of the property, and may direct that the proceeds be applied as the Judge sees fit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 first form 32B: inserted, on 1 March 2008, by [regulation 7(2)](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061613) of the Summary Proceedings Amendment Regulations (No 2) 2007 (SR 2007/385).
 
 </details>
 
@@ -1455,7 +1392,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
-- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Schedule 1 second form 32B: revoked, on 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 
 </details>
 
@@ -1467,7 +1404,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
-- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Schedule 1 form 32C: revoked, on 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 
 </details>
 
@@ -1479,7 +1416,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
-- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Schedule 1 form 32D: revoked, on 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 
 </details>
 
@@ -1491,7 +1428,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
-- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Schedule 1 form 32E: revoked, on 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 
 </details>
 
@@ -1503,7 +1440,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
-- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Schedule 1 form 32F: revoked, on 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 
 </details>
 
@@ -1515,7 +1452,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
-- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Schedule 1 form 32G: revoked, on 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 
 </details>
 
@@ -1527,7 +1464,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
-- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Schedule 1 form 32H: revoked, on 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 
 </details>
 
@@ -1539,7 +1476,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
-- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Schedule 1 form 32I: revoked, on 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 
 </details>
 
@@ -1551,7 +1488,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
-- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Schedule 1 form 32J: revoked, on 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 
 </details>
 
@@ -1563,7 +1500,7 @@ Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
-- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Schedule 1 form 33: revoked, on 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
 
 </details>
 
@@ -2165,12 +2102,14 @@ Date of notification of principal regulations in *Gazette*: 20 March 1958.
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Regulations 1958. It incorporates all the amendments to the Summary Proceedings Regulations 1958 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Regulations 1958. It incorporates all the amendments to the Summary Proceedings Regulations 1958 as at 1 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Summary Proceedings Amendment Regulations (No 2) 2007](../2007/385-summary-proceedings-amendment-regulations-no-2-2007.md#DLM1061600) (SR 2007/385)
 
 Summary Proceedings Amendment Regulations 2007 (SR 2007/294)
