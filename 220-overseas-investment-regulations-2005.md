@@ -2,6 +2,7 @@
 title: "Overseas Investment Regulations 2005"
 work: "secondary-legislation/pco-drafted/2005/220"
 number: "SR 2005/220"
+made: "2005-08-01"
 gazetted: "2005-08-04"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2008-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 March 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Treasury.
 
@@ -440,6 +447,13 @@ The other factors that are referred to in section [17(2)(g)](../../../act/public
 - (e) whether the relevant overseas person has previously undertaken investments that have been, or are, of benefit to New Zealand:
 - (f) whether the overseas investment will, or is likely to, give effect to or advance a significant Government policy or strategy:
 - (g) whether the overseas investment will, or is likely to, enhance the ongoing viability of other overseas investments undertaken by the relevant overseas person.
+- (h) whether the overseas investment will, or is likely to, assist New Zealand to maintain New Zealand control of strategically important infrastructure on sensitive land.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(h): added, on 4 March 2008, by [regulation 5](../2008/48-overseas-investment-amendment-regulations-2008.md#DLM1181208) of the Overseas Investment Amendment Regulations 2008 (SR 2008/48).
+
+</details>
 
 ### Fees and charges
 
@@ -868,3 +882,45 @@ Regulations [39](#DLM341955) and [40](#DLM341957) deal with miscellaneous matter
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 August 2005.
+
+**Overseas Investment Amendment Regulations 2008**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 3rd day of March 2008
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 61(1)(d)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358084) of the Overseas Investment Act 2005, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Finance, makes the following regulations.
+
+#### 1 Title
+
+These regulations are the Overseas Investment Amendment Regulations 2008.
+
+#### 2 Commencement
+
+These regulations come into force on 4 March 2008.
+
+#### 4 Application
+
+These regulations apply to all applications under the Overseas Investment Act 2005 that have not been decided as at the date on which these regulations come into force, irrespective of whether the application was made before, or is made after, that date.
+
+Rebecca Kitteridge,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 4 March 2008.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Overseas Investment Regulations 2005. It incorporates all the amendments to the Overseas Investment Regulations 2005 as at 4 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Overseas Investment Amendment Regulations 2008](../2008/48-overseas-investment-amendment-regulations-2008.md#DLM1181200) (SR 2008/48)
