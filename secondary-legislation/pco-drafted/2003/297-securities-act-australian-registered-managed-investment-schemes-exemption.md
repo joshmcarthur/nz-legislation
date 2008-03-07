@@ -10,7 +10,13 @@ gazetted: "2003-10-23"
 
 # Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/297-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/297-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/297-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/297/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/297-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/297-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/297-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/297/en/2008-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 March 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered in the Securities Commission.
 
@@ -268,6 +274,12 @@ Clause 1(3) of the Securities Act (Australian Registered Managed Investment Sche
 
 cl [7(1)(b)](#DLM221529)
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 7 March 2008, by [clause 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/60-securities-act-amendments-to-exemption-notices-affecting-investment-adviser.md) of the Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008 (SR 2008/60).
+
+</details>
+
 **Important Information for New Zealand Investors**
 
 (The information in this section is required under the Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2003.)
@@ -294,24 +306,28 @@ When deciding whether to invest, consider carefully the answers to the following
 - Is there anyone to whom I can complain if I have problems with the investment?
 - What other information can I obtain about this investment?
 
-<a id="DLM221539"></a>
+<a id="DLM1201505"></a>
 
-###### Choosing an investment adviser
+###### Engaging an investment adviser
 
-You have the right to request from any investment adviser a written disclosure statement stating his or her experience and qualifications to give advice. That document will tell you—
+An investment adviser must give you a written statement that contains information about the adviser and his or her ability to give advice. You are strongly encouraged to read that document and consider the information in it when deciding whether or not to engage an adviser.
 
-- whether the adviser gives advice only about particular types of investments; and
-- whether the advice is limited to the investments offered by 1 or more particular financial organisations; and
-- whether the adviser will receive a commission or other benefit from advising you.
+Tell the adviser what the purpose of your investment is. This is important because different investments are suitable for different purposes, and carry different levels of risk.
 
-You are strongly encouraged to request that statement. An investment adviser commits an offence if he or she does not provide you with a written disclosure statement within 5 working days of your request. You must make the request at the time the advice is given or within 1 month of receiving the advice.
+The written statement should contain important information about the adviser, including—
 
-In addition—
+- relevant experience and qualifications, and whether dispute resolution facilities are available to you; and
+- what types of investments the adviser gives advice about; and
+- whether the advice is limited to investments offered by 1 or more particular financial institutions; and
+- information that may be relevant to the adviser's character, including certain criminal convictions, bankruptcy, any adverse findings by a court against the adviser in a professional capacity, and whether the adviser has been expelled from, or prohibited from joining, a professional body; and
+- any relationships likely to give rise to a conflict of interest.
 
-- • if an investment adviser has any conviction for dishonesty or has been adjudged bankrupt, he or she must tell you this in writing; and
-- • if an investment adviser receives any money or assets on your behalf, he or she must tell you in writing the methods employed for this purpose.
+The adviser must also tell you about fees and remuneration before giving you advice about an investment. The information about fees and remuneration must include—
 
-Tell the adviser what the purpose of your investment is. This is important because different investments are suitable for different purposes.
+- the nature and level of the fees you will be charged for receiving the advice; and
+- whether the adviser will or may receive a commission or other benefit from advising you.
+
+An investment adviser commits an offence if he or she does not provide you with the information required.
 
 Dated at Wellington this 20th day of October 2003.
 
@@ -363,3 +379,43 @@ This notice provides for a transitional regime for securities offered after this
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 23 October 2003.
+
+**Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008**
+
+**Notice**
+
+#### 1 Title
+
+This notice is the Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008.
+
+#### 2 Commencement
+
+This notice comes into force on the day after the date of its notification in the *Gazette*.
+
+#### 4 Transitional provision
+
+The amendments made by this notice only apply to documents that are distributed on or after 30 April 2008.
+
+Dated at Wellington this 28th day of February 2008.
+
+The Common Seal of the Securities Commission was affixed in the presence of:
+
+<br>\[Seal\]
+
+<br>J Diplock,<br>Chairperson.
+
+Date of notification in *Gazette*: 6 March 2008.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2003. It incorporates all the amendments to the Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2003 as at 7 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008 (SR 2008/60): [clause 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/60-securities-act-amendments-to-exemption-notices-affecting-investment-adviser.md)
