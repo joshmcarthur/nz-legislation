@@ -2,6 +2,7 @@
 title: "New Zealand General Service Medal (Vietnam) Regulations 2002"
 work: "secondary-legislation/pco-drafted/2002/230"
 number: "SR 2002/230"
+made: "2002-07-23"
 gazetted: "2002-08-01"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2002-08-01"
 
 # New Zealand General Service Medal (Vietnam) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/230-new-zealand-general-service-medal-vietnam-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/230-new-zealand-general-service-medal-vietnam-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/230-new-zealand-general-service-medal-vietnam-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/230/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/230-new-zealand-general-service-medal-vietnam-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/230-new-zealand-general-service-medal-vietnam-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/230-new-zealand-general-service-medal-vietnam-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/230/en/2008-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 March 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the New Zealand Defence
+
+<details><summary>Amendment history</summary>
+
+- New Zealand General Service Medal (Vietnam) Regulations 2002: revoked, on 7 March 2008, by [regulation 8](../2008/59-new-zealand-general-service-medal-vietnam-regulations-2008.md#DLM1059212) of the New Zealand General Service Medal (Vietnam) Regulations 2008 (SR 2008/59).
+
+</details>
 
 Pursuant to the Royal Warrant ([SR 1992/101](../1992/101-the-new-zealand-general-service-medal-1992.md#DLM154624)) dated 7 May 1992 (as altered by the Royal Warrant ([SR 1997/153](../1997/153-new-zealand-general-service-medal-1997.md#DLM238027)) dated 4 August 1997) instituting and creating the New Zealand General Service Medal, Her Majesty the Queen has been pleased to make the following regulations.
 
@@ -82,3 +95,17 @@ Minister of Defence.
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 August 2002.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the New Zealand General Service Medal (Vietnam) Regulations 2002. It incorporates all the amendments to the New Zealand General Service Medal (Vietnam) Regulations 2002 as at 7 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+New Zealand General Service Medal (Vietnam) Regulations 2008 (SR 2008/59): [regulation 8](../2008/59-new-zealand-general-service-medal-vietnam-regulations-2008.md#DLM1059212)
