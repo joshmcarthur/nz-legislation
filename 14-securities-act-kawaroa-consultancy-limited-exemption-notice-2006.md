@@ -10,17 +10,19 @@ gazetted: "2006-02-09"
 
 # Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/14-securities-act-kawaroa-consultancy-limited-exemption-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/14-securities-act-kawaroa-consultancy-limited-exemption-notice-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/14-securities-act-kawaroa-consultancy-limited-exemption-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/14/en/2008-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/14-securities-act-kawaroa-consultancy-limited-exemption-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/14-securities-act-kawaroa-consultancy-limited-exemption-notice-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/14-securities-act-kawaroa-consultancy-limited-exemption-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/14/en/2008-03-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 7 March 2008
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered by the Securities Commission.
+The Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006 is administered by the Securities Commission.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
+
+**Notice**
 
 <a id="DLM367088"></a>
 
@@ -52,11 +54,11 @@ This notice expires on the close of 9 February 2010.
 
 **Act** means the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-**certificate of title** means a certificate of title issued under the Land Title Act 1994 (Q1d) in respect of the real property
+**certificate of title** means a certificate of title issued under the Land Title Act 1994 (Qld) in respect of the real property
 
 **general partner** means the general partner of the partnership
 
-**generally accepted accounting practice** has the meaning given to that term by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+**generally accepted accounting practice** has the meaning given to that term by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
 **key event** means the settlement of the acquisition of the real property in a manner that will result in registrable title to the real property being obtained by the specified nominee for the purposes of the scheme
 
@@ -98,68 +100,66 @@ This notice expires on the close of 9 February 2010.
 
 #### 5 Exemptions
 
-The offeror and every person acting on its behalf are exempted from sections [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of specified participatory securities.
+The offeror and every person acting on its behalf are exempted from [sections 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of specified participatory securities.
 
 <a id="DLM367527"></a>
 
 #### 6 Conditions
 
-The exemptions in clause [5](#DLM367526) are subject to the following conditions:
+The exemptions in [clause 5](#DLM367526) are subject to the following conditions:
 
 - (a) that it is a term of the contract entered into between the subscriber for the specified participatory securities and the offeror for the subscription and allotment of the specified participatory securities that, on the acquisition of the real property in accordance with the scheme, the specified nominee will be issued with a certificate of title:
-- (b) that no subscriptions for the specified participatory securities will be received by, or on behalf of, the offeror unless the contract referred to in paragraph [(a)](#DLM367527) has been entered into:
+- (b) that no subscriptions for the specified participatory securities will be received by, or on behalf of, the offeror unless the contract referred to in paragraph (a) has been entered into:
 - (c) that all subscriptions for the specified participatory securities and any interest on those subscriptions are held in trust and must, immediately after each of them is received, be paid into a trust account (the **trust account**):
 - (d) that no subscription is paid out of the trust account unless it is paid—
-  - (i) to a solicitor on trust for subscribers or, subject to section [36A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act, to, or for the account of, the trust, the partnership, or both—
+  - (i) to a solicitor on trust for subscribers or, subject to [section 36A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act, to, or for the account of, the trust, the partnership, or both—
     - (A) for the purposes of the key event; and
-    - (B) after all conditions relating to the receipt of the subscriptions by, or on behalf of, the offeror in the contract referred to in paragraph [(a)](#DLM367527) have been satisfied; and
+    - (B) after all conditions relating to the receipt of the subscriptions by, or on behalf of, the offeror in the contract referred to in paragraph (a) have been satisfied; and
     - (C) after all the specified participatory securities offered in accordance with the scheme are subscribed for in full; or
-  - (ii) to the relevant subscriber in accordance with paragraph [(e)](#DLM367527); or
-  - (iii) to the relevant subscriber in accordance with paragraph [(f)](#DLM367527); or
+  - (ii) to the relevant subscriber in accordance with paragraph (e); or
+  - (iii) to the relevant subscriber in accordance with paragraph (f); or
   - (iv) to the relevant subscriber in accordance with any other right to have the relevant subscription repaid:
-- (e) that, if the key event has not occurred within 36 months of a subscription being received by, or on behalf of, the offeror (the settlement period), no specified participatory securities may be allotted to the relevant subscriber in relation to that subscription and that subscription must promptly be returned to the relevant subscriber, unless, before the end of the settlement period,—
+- (e) that, if the key event has not occurred within 36 months of a subscription being received by, or on behalf of, the offeror (the **settlement period**), no specified participatory securities may be allotted to the relevant subscriber in relation to that subscription and that subscription must promptly be returned to the relevant subscriber, unless, before the end of the settlement period,—
   - (i) the offeror has given the relevant subscriber written notice that the key event will not occur before the end of the settlement period and that the subscriber is entitled to have that subscription returned at the end of the settlement period; and
   - (ii) the subscriber and the offeror have both signed a written agreement that clearly states that the settlement period is to be extended and specifies the period of time by which the settlement period is to be extended:
-- (f) that, if a subscriber signs a written agreement in accordance with paragraph [(e)(ii)](#DLM367527) and the key event has not occurred within the extended period of time specified in that agreement, no specified participatory securities may be allotted to that subscriber in relation to his or her or its subscription and that subscription must promptly be returned to that subscriber:
-- (g) that the trust account is maintained by a solicitor of the High Court of New Zealand and is subject to the [Solicitors' Trust Account Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) and the money held in the trust account is money to which section [169A(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) applies:
-- (h) that every subscriber for specified participatory securities has, before entering into the contract referred to in paragraph [(a)](#DLM367527), been provided with an offeror's written statement that sets out the matters referred to in Schedule [1](#DLM367529) and that is signed by the directors of the offeror and dated not more than 2 months before the subscriber's receipt of the written statement:
-- (i) that the offeror's written statement contains or has attached a copy of a report by an independent registered valuer that sets out the matters referred to in Schedule [2](#DLM367572) and that is signed by the registered valuer and dated not more than 4 months before the date of the offeror's written statement:
+- (f) that, if a subscriber signs a written agreement in accordance with paragraph (e)(ii) and the key event has not occurred within the extended period of time specified in that agreement, no specified participatory securities may be allotted to that subscriber in relation to his or her or its subscription and that subscription must promptly be returned to that subscriber:
+- (g) that the trust account is maintained by a solicitor of the High Court of New Zealand and is subject to the [Solicitors' Trust Account Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) and the money held in the trust account is money to which [section 169A(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 applies:
+- (h) that every subscriber for specified participatory securities has, before entering into the contract referred to in paragraph (a), been provided with an offeror's written statement that sets out the matters referred to in [Schedule 1](#DLM367529) and that is signed by the directors of the offeror and dated not more than 2 months before the subscriber's receipt of the written statement:
+- (i) that the offeror's written statement contains or has attached a copy of a report by an independent registered valuer that sets out the matters referred to in [Schedule 2](#DLM367572) and that is signed by the registered valuer and dated not more than 4 months before the date of the offeror's written statement:
 - (j) that every subscriber for specified participatory securities is provided with audited annual financial statements in respect of the performance, financial position, and cash flows of the scheme no later than 3 months after each balance date of the scheme:
 - (k) that it is a term of the trust deed for the trust that the number of units in the trust is limited to 39:
 - (l) that it is a term of the trust deed for the trust that the trust's authorised investments are limited to the real property and investments associated with the real property:
 - (m) that it is a term of the offer of the specified participatory securities that the trust deed for the trust provides that a subscriber for specified participatory securities may, at any time by notice in writing to the trustee, and subject to the payment of any reasonable costs incurred in connection with the issue of title, require the issue of a certificate of title recording the subscriber's proportionate interest in the real property in the name of the subscriber or the subscriber's nominee.
 
-<a id="DLM367529"></a>
+<a id="DLM1388327"></a>
 
 ## Schedule 1 Matters to be specified or contained in offeror's statement
 
-cl [6(h)](#DLM367527)
+[cl 6(h)](#DLM367527)
 
-<a id="DLM367530"></a>
+<a id="DLM1388328"></a>
 
 #### 1 Date of offeror's statement
 
 In a prominent place, the date as at which the offeror's statement is prepared.
 
-<a id="DLM367531"></a>
+### *Important information for investors*
 
-###### Important information for investors
-
-<a id="DLM367532"></a>
+<a id="DLM1388330"></a>
 
 #### 2 Information at front of offeror's statement
 
 A statement in the following form (to be set out at the front of the offeror's statement):
 
-IMPORTANT INFORMATION
+“**IMPORTANT INFORMATION**
 
-(The information in this section is required under the Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006 (being a notice given under the Securities Act 1978).)
+(The information in this section is required under the Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006 (being a notice given under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)).)
 
 Investment decisions are very important. They often have long-term consequences. Read all documents carefully. Ask questions. Seek advice before committing yourself.
 
 **Warning**
 
-This offer is exempt under the Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006 from the legal. requirement to register a prospectus for this scheme and from certain other requirements of the Securities Act 1978. Your attention is drawn to the absence of these statutory protections.
+This offer is exempt under the Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006 from the legal requirement to register a prospectus for this scheme and from certain other requirements of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md). Your attention is drawn to the absence of these statutory protections.
 
 **Choosing an investment**
 
@@ -210,7 +210,7 @@ The adviser must also tell you about fees and remuneration before giving you adv
 - the nature and level of the fees you will be charged for receiving the advice; and
 - whether the adviser will or may receive a commission or other benefit from advising you.
 
-An investment adviser commits an offence if he or she does not provide you with the information required.
+An investment adviser commits an offence if he or she does not provide you with the information required.”
 
 <details><summary>Amendment history</summary>
 
@@ -218,23 +218,21 @@ An investment adviser commits an offence if he or she does not provide you with 
 
 </details>
 
-<a id="DLM367533"></a>
+### *What sort of investment is this?*
 
-###### What sort of investment is this?
-
-<a id="DLM367534"></a>
+<a id="DLM1388332"></a>
 
 #### 3 Description of scheme
 
 A description of the scheme, the interests in the scheme being offered, and how long the scheme has been in operation.
 
-<a id="DLM367535"></a>
+<a id="DLM1388333"></a>
 
 #### 4 Description of real property
 
 A description of the real property.
 
-<a id="DLM367536"></a>
+<a id="DLM1388334"></a>
 
 #### 5 Material contracts relating to improvements to real property
 
@@ -244,13 +242,13 @@ Material details of the contracts relating to the building or improvements if—
 - (b) at the date of the offeror's statement, a building is in the course of construction on the real property; or
 - (c) it is proposed to make other improvements to the real property.
 
-<a id="DLM367537"></a>
+<a id="DLM1388335"></a>
 
 #### 6 Covenants, etc, in respect of real property
 
 A description of any covenants, conditions, restrictions, and easements in respect of the real property, whether or not registered on the certificate of title in respect of the real property.
 
-<a id="DLM367538"></a>
+<a id="DLM1388336"></a>
 
 #### 7 Material matters relating to real property
 
@@ -264,13 +262,13 @@ A description of the following matters if those matters have been disclosed by a
 - (f) information in relation to the real property that, in terms of any Act, has been notified to the authority by any statutory organisation having the power to classify land or buildings for any purpose; and
 - (g) any other information concerning the real property that the authority considers to be relevant.
 
-<a id="DLM367539"></a>
+<a id="DLM1388337"></a>
 
 #### 8 Options, etc, in respect of real property
 
 A description of any option, buyback, or similar arrangement, and any rental guarantees in relation to the real property.
 
-<a id="DLM367540"></a>
+<a id="DLM1388338"></a>
 
 #### 9 Material details concerning rights of occupation of real property
 
@@ -287,11 +285,9 @@ A description of any option, buyback, or similar arrangement, and any rental gua
 - (a) of the place where copies of any agreement relating to those rights of occupation may be inspected free of charge; and
 - (b) whether any existing occupant of the real property has failed to meet any material obligations under the terms of any agreement that confers a right of occupation.
 
-<a id="DLM367541"></a>
+### *Who is involved in providing it for me?*
 
-###### Who is involved in providing it for me?
-
-<a id="DLM367542"></a>
+<a id="DLM1388340"></a>
 
 #### 10 Information about persons associated with scheme
 
@@ -299,17 +295,17 @@ The names and addresses of the following persons associated with the scheme and 
 
 - (a) the offeror and the directors of the offeror; and
 - (b) the property manager and the directors of the property manager; and
-- (c) the solicitor referred to in clause [6(g)](#DLM367527) of this notice; and
+- (c) the solicitor referred to in [clause 6(g)](#DLM367527) of this notice; and
 - (d) the name and address of the supervisor; and
 - (e) the names and addresses of any promoters.
 
-<a id="DLM367543"></a>
+<a id="DLM1388341"></a>
 
 #### 11 Qualifications and experience of property manager
 
 The qualifications and experience of the property manager.
 
-<a id="DLM367544"></a>
+<a id="DLM1388342"></a>
 
 #### 12 Management agreements relating to real property
 
@@ -321,11 +317,11 @@ The qualifications and experience of the property manager.
 
 (2) A statement of the place where copies of the management agreement may be inspected free of charge.
 
-<a id="DLM367545"></a>
+<a id="DLM1388343"></a>
 
 #### 13 Interests of offeror, property manager, promoter, and others
 
-(1) The following information if any of the circumstances in subclause [(2)](#DLM367545) exist:
+(1) The following information if any of the circumstances in subclause (2) exist:
 
 - (a) the names of the parties to the transaction and the date of the transaction; and
 - (b) a brief description of the material terms of the transaction; and
@@ -339,21 +335,17 @@ The qualifications and experience of the property manager.
 - (d) is the parent, child, spouse, civil union partner, or de facto partner of another party to, or a person who will or may derive a material financial benefit from, any transaction relating to the scheme or the real property; or
 - (e) is otherwise directly or indirectly materially interested in any transaction relating to the scheme or the real property.
 
-<a id="DLM367546"></a>
+### *How much do I pay?*
 
-###### How much do I pay?
-
-<a id="DLM367547"></a>
+<a id="DLM1388345"></a>
 
 #### 14 Purchase price
 
 The purchase price to be paid by subscribers for an interest in the scheme.
 
-<a id="DLM367548"></a>
+### *What are the charges?*
 
-###### What are the charges?
-
-<a id="DLM367549"></a>
+<a id="DLM1388347"></a>
 
 #### 15 Types of charges
 
@@ -368,37 +360,35 @@ The purchase price to be paid by subscribers for an interest in the scheme.
 - (g) alteration charges:
 - (h) other charges.
 
-(2) A statement as to which of the types of charges specified in subclause [(1)](#DLM367549) are or may be payable by the offeror or from the scheme to a promoter or administration manager or investment manager or an associated person of the offeror or the promoter or the administration manager or the investment manager, being charges that will or may affect the amount of the returns to subscribers.
+(2) A statement as to which of the types of charges specified in subclause (1) are or may be payable by the offeror or from the scheme to a promoter or administration manager or investment manager or an associated person of the offeror or the promoter or the administration manager or the investment manager, being charges that will or may affect the amount of the returns to subscribers.
 
 (3) A brief description of any practices of the offeror or any associated person in relation to charges that will or may affect the amount of the returns to subscribers.
 
 (4) A brief description of the rights of the offeror or any other person to alter any of the charges applicable to the specified participatory securities.
 
-<a id="DLM367550"></a>
+<a id="DLM1388348"></a>
 
 #### 16 Amount of charges
 
-(1) If a charge, or the minimum or maximum amount of a charge, referred to in clause [15(1)](#DLM367549) can, at the date of the offeror's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement of the dollar amount (or of the percentage and a description of the other dollar amount).
+(1) If a charge, or the minimum or maximum amount of a charge, referred to in [clause 15(1)](#DLM367549) can, at the date of the offeror's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement of the dollar amount (or of the percentage and a description of the other dollar amount).
 
-(2) If a charge, or the minimum or maximum amount of a charge, referred to in clause [15(1)](#DLM367549) cannot, at the date of the offeror's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement describing how the charge will be calculated and what procedure is available to the subscriber to ascertain the amount at the time of, and following, the subscription.
+(2) If a charge, or the minimum or maximum amount of a charge, referred to in [clause 15(1)](#DLM367549) cannot, at the date of the offeror's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement describing how the charge will be calculated and what procedure is available to the subscriber to ascertain the amount at the time of, and following, the subscription.
 
-<a id="DLM367551"></a>
+<a id="DLM1388349"></a>
 
 #### 17 Remuneration of offeror relating to scheme
 
 The remuneration and other benefits the offeror will receive for establishing and promoting the scheme and the manner in which this remuneration and other benefits are to be paid or provided.
 
-<a id="DLM367552"></a>
+### *What returns will I get?*
 
-###### What returns will I get?
-
-<a id="DLM367553"></a>
+<a id="DLM1388351"></a>
 
 #### 18 Income and expenses relating to scheme
 
 Material details concerning the manner in which all income and expenses relating to the scheme are to be accounted for and the basis upon which profits are to be distributed.
 
-<a id="DLM367554"></a>
+<a id="DLM1388352"></a>
 
 #### 19 Financial information in respect of real property
 
@@ -407,7 +397,7 @@ To the extent that it is in the possession or control of the offeror or can reas
 - (a) a statement of income and expenditure for a financial year ending not more than 5 months before the date of the offeror's statement that accords with generally accepted accounting practice and that has been reviewed by a member of the Institute of Chartered Accountants of New Zealand; and
 - (b) a statement of cash flows for a financial year ending not more than 5 months before the date of the offeror's statement that accords with generally accepted accounting practice and that has been reviewed by a member of the Institute of Chartered Accountants of New Zealand.
 
-<a id="DLM367555"></a>
+<a id="DLM1388353"></a>
 
 #### 20 Prospective financial statements
 
@@ -417,21 +407,17 @@ If the offeror's statement contains prospective financial information in respect
 - (b) accord with generally accepted accounting practice; and
 - (c) have been reviewed by a member of the Institute of Chartered Accountants of New Zealand.
 
-<a id="DLM367556"></a>
+### *What are my risks?*
 
-###### What are my risks?
-
-<a id="DLM367557"></a>
+<a id="DLM1388355"></a>
 
 #### 21 Liabilities relating to scheme
 
 A description and, where practicable, quantification of all liabilities (including contingent liabilities) that a subscriber for specified participatory securities will or may incur as a holder of the specified participatory securities.
 
-<a id="DLM367558"></a>
+### *Can the investment be altered?*
 
-###### Can the investment be altered?
-
-<a id="DLM367559"></a>
+<a id="DLM1388357"></a>
 
 #### 22 Alteration of securities
 
@@ -439,19 +425,17 @@ A description and, where practicable, quantification of all liabilities (includi
 
 (2) A brief description of the right of a subscriber to require the issue of a certificate of title recording the subscriber's proportionate interest in the real property in the name of the subscriber or the subscriber's nominee (including the costs that may be payable in connection with that issue).
 
-(3) A brief description of the consequences of a subscriber requiring the issue of a certificate of title as described in subclause [(2)](#DLM367559).
+(3) A brief description of the consequences of a subscriber requiring the issue of a certificate of title as described in subclause (2).
 
-<a id="DLM367560"></a>
+### *How do I cash in my investment?*
 
-###### How do I cash in my investment?
-
-<a id="DLM367561"></a>
+<a id="DLM1388359"></a>
 
 #### 23 Early termination
 
 A brief description of any right of the offeror, a subscriber, or any other person to terminate a subscriber's interest in the scheme.
 
-<a id="DLM367562"></a>
+<a id="DLM1388360"></a>
 
 #### 24 A right to sell security
 
@@ -459,21 +443,17 @@ A brief description of any right of the offeror, a subscriber, or any other pers
 
 (2) If any charges are payable by a subscriber on a sale, a brief description of those charges.
 
-<a id="DLM367563"></a>
+### *Who do I contact with enquiries about my investment?*
 
-###### Who do I contact with enquiries about my investment?
-
-<a id="DLM367564"></a>
+<a id="DLM1388362"></a>
 
 #### 25 Enquiries about scheme
 
 The names or descriptions of officers, employees, or agents of the offeror to whom enquiries about the scheme can be made, and the addresses and business telephone numbers of those people.
 
-<a id="DLM367565"></a>
+### *Is there anyone to whom I can complain if I have problems with the investment?*
 
-###### Is there anyone to whom I can complain if I have problems with the investment?
-
-<a id="DLM367566"></a>
+<a id="DLM1388364"></a>
 
 #### 26 Complaints about scheme
 
@@ -483,17 +463,15 @@ The names or descriptions of officers, employees, or agents of the offeror to wh
 
 (3) A statement as to whether complaints about the scheme can be made to an ombudsman and, if so, the address and business telephone number of the ombudsman.
 
-<a id="DLM367567"></a>
+### *What other information can I obtain about this investment?*
 
-###### What other information can I obtain about this investment?
-
-<a id="DLM367568"></a>
+<a id="DLM1388366"></a>
 
 #### 27 Annual information
 
 A statement of the type of information (if any) that is required to be, or otherwise will be, given annually to subscribers by the offeror.
 
-<a id="DLM367569"></a>
+<a id="DLM1388367"></a>
 
 #### 28 On request information
 
@@ -503,73 +481,71 @@ A statement—
 - (b) explaining how the request should be made; and
 - (c) of whether any charge may be made for that information and the amount of the charge.
 
-<a id="DLM367570"></a>
+### *Other information*
 
-###### Other information
-
-<a id="DLM367571"></a>
+<a id="DLM1388369"></a>
 
 #### 29 Other material information
 
 Any other information that would be material to a prospective subscriber's decision to invest in the scheme.
 
-<a id="DLM367572"></a>
+<a id="DLM1388370"></a>
 
 ## Schedule 2 Matters to be specified in independent registered valuer's report
 
-cl [6(i)](#DLM367527)
+[cl 6(i)](#DLM367527)
 
-<a id="DLM367573"></a>
+<a id="DLM1388371"></a>
 
 #### 1 Name and address of valuer
 
 The name and address of the registered valuer and a brief description of that registered valuer's qualifications.
 
-<a id="DLM367574"></a>
+<a id="DLM1388372"></a>
 
 #### 2 Statement by registered valuer
 
 A statement that the valuation report is made by the registered valuer as an independent registered valuer.
 
-<a id="DLM367575"></a>
+<a id="DLM1388373"></a>
 
 #### 3 Purpose of report
 
 A statement that the registered valuer is making the valuation report for the purposes of the scheme and for use by prospective subscribers for specified participatory securities.
 
-<a id="DLM367576"></a>
+<a id="DLM1388374"></a>
 
 #### 4 Description of real property
 
 A description of the real property and, if new buildings and improvements are proposed in respect of the real property, confirmation that the plans and specifications have been inspected by the registered valuer.
 
-<a id="DLM367577"></a>
+<a id="DLM1388375"></a>
 
 #### 5 Covenants, etc, in respect of real property
 
 A list of any covenants, conditions, restrictions, easements, and any other estates or interests that appear on the certificate of title in respect of the real property as at the date of the independent registered valuer's report.
 
-<a id="DLM367578"></a>
+<a id="DLM1388376"></a>
 
-#### 6 Present use of real property
+#### 6 Present use of the real property
 
 The present use of the real property.
 
-<a id="DLM367579"></a>
+<a id="DLM1388377"></a>
 
 #### 7 Compliance with town planning requirements
 
 (1) The nature of any regional or district plan rules, town planning requirements, or other statutory requirements relating to the real property.
 
-(2) Whether the intended use of the real property for the purposes of the scheme complies with the rules or requirements referred to in subclause [(1)](#DLM367579).
+(2) Whether the intended use of the real property for the purposes of the scheme complies with the rules or requirements referred to in subclause (1).
 
-<a id="DLM367580"></a>
+<a id="DLM1388378"></a>
 
 #### 8 Statutory valuation of real property
 
 The value of the real property as determined by the Valuer General (being part of a Department of the Queensland Government).
 
-<a id="DLM367581"></a>
+<a id="DLM1388379"></a>
 
 #### 9 Leasehold interests or tenancy arrangements in respect of real property
 
@@ -577,31 +553,31 @@ The value of the real property as determined by the Valuer General (being part o
 
 (2) Other material matters concerning any leasehold interests or tenancy arrangements.
 
-<a id="DLM367582"></a>
+<a id="DLM1388380"></a>
 
 #### 10 Registered valuer's opinion as to capital value of real property
 
 The opinion of the registered valuer as to the capital value of the real property and the date of, and basis for, that capital value free of charges.
 
-<a id="DLM367583"></a>
+<a id="DLM1388381"></a>
 
 #### 11 Basis of valuation
 
-The basis upon which the registered valuer's valuation of the real property is made and any assumptions used in making the valuation, including any matters referred to the valuer as stated in clause [7](#DLM367538) of Schedule 1.
+The basis upon which the registered valuer's valuation of the real property is made and any assumptions used in making the valuation, including any matters referred to the valuer as stated in [clause 7](#DLM1388336) of Schedule 1.
 
-<a id="DLM367584"></a>
+<a id="DLM1388382"></a>
 
 #### 12 Income from real property
 
 The amount of income that the real property can reasonably be expected to produce on an annual basis under the conditions prevailing at the date of the registered valuer's report.
 
-<a id="DLM367585"></a>
+<a id="DLM1388383"></a>
 
 #### 13 Other material matters relating to real property
 
 Any other matters concerning the real property that the registered valuer considers to be material according to the standards usually applied by registered valuers in conducting valuations of real property.
 
-<a id="DLM367586"></a>
+<a id="DLM1388384"></a>
 
 #### 14 Consent to distribution of report
 
@@ -611,29 +587,27 @@ Dated at Wellington this 7th day of February 2006.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
-NO Todd,
+<br>\[Seal\]
 
-Member.
-
-\[LS\]
+<br>N O Todd,<br>Member.
 
 <a id="DLM367588"></a>
 
 ## Statement of reasons
 
-This notice comes into force on the day after the date of its notification in the *Gazette* and expires on 9 February 2010:
+This notice comes into force on the day after the date of its notification in the *Gazette* and expires on 9 February 2010.
 
 This notice applies to offers by Kawaroa Consultancy Limited of participatory securities in a scheme for ownership interests in real property in Goodna, South Brisbane.
 
-The notice exempts those offers, subject to conditions, from the prospectus and investment statement requirements and various other requirements of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md). These conditions include a requirement for investors to be supplied with a written statement containing the information specified in Schedule [1](#DLM367529) and with a report by a registered valuer that contains the information specified in Schedule [2](#DLM367572).
+The notice exempts those offers, subject to conditions, from the prospectus and investment statement requirements and various other requirements of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md). These conditions include a requirement for investors to be supplied with a written statement containing the information specified in [Schedule 1](#DLM367529) and with a report by a registered valuer that contains the information specified in [Schedule 2](#DLM367572).
 
-The Securities Commission considers that it is appropriate to. grant the exemptions because—
+The Securities Commission considers that it is appropriate to grant the exemptions because—
 
-- • the detailed provisions of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) and the disclosure required by them are not ideally suited to offers of real property or of interests in real property; and
-- • in relation to proportionate property ownership schemes for real estate in New Zealand, the Commission has granted a class notice, the [Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md); and
-- • these exemptions differ from the class notice in that the property will not be offered to the investors through a licensed real estate agent or a trustee company, and a separate certificate of title will only be issued to investors on request. The Commission considers that the appointment of a statutory supervisor for the scheme adds protection for investors to compensate for these differences; and
-- • the conditions of these exemptions require disclosure to be made to investors in the form of a modified investment statement and a valuer's report. This disclosure provides key information to potential investors including financial information about the scheme (if applicable), prospective financial information for the scheme, and the financial risks of entering into such a scheme. These exemptions allow tailored disclosure that provides better information for investors in a real estate scheme than is provided by the provisions of the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md); and
-- • these exemptions are consistent with the policy of the Commission in relation to proportionate property ownership schemes.
+- the detailed provisions of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) and the disclosure required by them are not ideally suited to offers of real property or of interests in real property; and
+- in relation to proportionate property ownership schemes for real estate in New Zealand, the Commission has granted a class notice, the [Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/315-securities-act-real-property-proportionate-ownership-schemes-exemption-notice.md); and
+- these exemptions differ from the class notice in that the property will not be offered to the investors through a licensed real estate agent or a trustee company, and a separate certificate of title will only be issued to investors on request. The Commission considers that the appointment of a statutory supervisor for the scheme adds protection for investors to compensate for these differences; and
+- the conditions of these exemptions require disclosure to be made to investors in the form of a modified investment statement and a valuer's report. This disclosure provides key information to potential investors including financial information about the scheme (if applicable), prospective financial information for the scheme, and the financial risks of entering into such a scheme. These exemptions allow tailored disclosure that provides better information for investors in a real estate scheme than is provided by the provisions of the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md); and
+- these exemptions are consistent with the policy of the Commission in relation to proportionate property ownership schemes.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -641,11 +615,13 @@ Date of notification in *Gazette*: 9 February 2006.
 
 **Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008**
 
+Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
+
 **Notice**
 
 #### 1 Title
 
-This notice is the [Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/60-securities-act-amendments-to-exemption-notices-affecting-investment-adviser.md).
+This notice is the Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008.
 
 #### 2 Commencement
 
@@ -669,12 +645,45 @@ Date of notification in *Gazette*: 6 March 2008.
 
 ### 1 General
 
-This is an eprint of the Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006. It incorporates all the amendments to the Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006 as at 7 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006. The reprint incorporates all the amendments to the Securities Act (Kawaroa Consultancy Limited) Exemption Notice 2006 as at 7 March 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008 (SR 2008/60): [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/60-securities-act-amendments-to-exemption-notices-affecting-investment-adviser.md)
