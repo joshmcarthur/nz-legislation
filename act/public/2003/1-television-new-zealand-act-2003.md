@@ -9,9 +9,15 @@ assent: "2003-02-27"
 
 # Television New Zealand Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/1-television-new-zealand-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/1-television-new-zealand-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/1-television-new-zealand-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/1-television-new-zealand-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/1-television-new-zealand-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/1-television-new-zealand-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/1/en/2008-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 March 2008
 
 **Assent:** 27 February 2003
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -563,19 +569,13 @@ s [30](#DLM184021)
 
 ###### [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) (1989 No 25)
 
-Repeal paragraph (e) of the Preamble.
+Repeal paragraph (e) of the Long Title.
 
 <a id="DLM184033"></a>
 
 ###### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
 
 *\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- The item relating to the Public Finance Act 1989 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
 
 <a id="DLM184035"></a>
 
@@ -584,6 +584,13 @@ Repeal paragraph (e) of the Preamble.
 Omit from the [First](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) Schedule the words “Television New Zealand Limited”.
 
 Omit from the [Second](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) Schedule the words “Television New Zealand Limited”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 **Broadcasting Act 1989**: amended, on 14 March 2008, by [section 16(2)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123230) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- The item relating to the Public Finance Act 1989 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM184036"></a>
 
@@ -623,16 +630,16 @@ s [34(1)](#DLM184027), [(3)(a)](#DLM183343) and [(b)](#DLM183343)
 | Southland Land District |  |  |
 | Lot 2, Deposited Plan 8310, being Part Section 65 Block VI Waimumu Hundred | 13.0840 hectares | Certificate of Title 5A/398 |
 
-**Legislative history**
+**Notes**
 
-11 December 2001 Introduction (Bill 185-1)
+### 1 General
 
-18 December 2001 First reading and referral to Commerce Committee
+This is an eprint of the Television New Zealand Act 2003. It incorporates all the amendments to the Television New Zealand Act 2003 as at 14 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-23 April 2002 Reported from Commerce Committee (Bill 185-2)
+### 2 About this eprint
 
-16 October 2002 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-25, 26 February 2003 Committee of the whole House (Bill 185–3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-27 February 2003 Third reading and Assent
+Broadcasting Amendment Act 2008 (2008 No 3): [section 16(2)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123230)
