@@ -9,35 +9,35 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2007-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2008-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2007
+**Version as at:** 14 March 2008
 
 **Assent:** 27 May 1989
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2), (3)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Commerce
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry for Culture and Heritage.
 
 An Act—
 
-- (a) To provide for the maintenance of programme standards in broadcasting in New Zealand; and
-- (b) To establish the Broadcasting Standards Authority and to define its functions and powers; and
-- (c) To establish the Broadcasting Commission and to define its functions and powers; and
-- (d) To enable political parties to broadcast election programmes for Parliamentary elections free of charge; and
+- (a) to provide for the maintenance of programme standards in broadcasting in New Zealand; and
+- (b) to establish the Broadcasting Standards Authority and to define its functions and powers; and
+- (c) to establish the Broadcasting Commission and to define its functions and powers; and
+- (d) to enable political parties to broadcast election programmes for Parliamentary elections free of charge; and
 - (e) *\[Repealed\]*
-- (f) To repeal the Broadcasting Act 1976; and
-- (g) To provide for matters incidental thereto
+- (f) to repeal the Broadcasting Act 1976; and
+- (g) to provide for matters incidental thereto
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (e) was repealed, as from 28 February 2003, by section [30](../2003/1-television-new-zealand-act-2003.md#DLM184021) Television New Zealand Act 2003 (2003 No 1).
+- Title paragraph (e): repealed, on 28 February 2003, by [section 30](../2003/1-television-new-zealand-act-2003.md#DLM184021) of the Television New Zealand Act 2003 (2003 No 1).
 
 </details>
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM155370"></a>
 
@@ -45,9 +45,9 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Broadcasting Act 1989.
 
-(2) Except as provided in subsection [(3)](#DLM155370) of this section and in section [84(3)](#DLM158923) of this Act, this Act shall come into force on the 1st day of July 1989.
+(2) Except as provided in subsection (3) and in [section 84(3)](#DLM158923), this Act shall come into force on 1 July 1989.
 
-(3) Parts [3](#DLM157454) and [4](#DLM158010) of this Act, sections [82](#DLM158918) and [87](#DLM158928) of this Act, and Schedule [1](#DLM158948) to this Act shall come into force on the day on which this Act receives the Royal assent.
+(3) [Parts 3](#DLM157454) and [4](#DLM158010), [sections 82](#DLM158918) and [87](#DLM158928), and [Schedule 1](#DLM158948) shall come into force on the day on which this Act receives the Royal assent.
 
 <a id="DLM155371"></a>
 
@@ -55,125 +55,107 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Advertising programme**—
+**advertising programme**—
 
-- (a) Means a programme or part of a programme that—
-  - (i) Is primarily intended to promote—
-    - (A) The interest of any person; or
-    - (B) Any product or service for the commercial advantage of any person; and
-  - (ii) Is a programme or a part of a programme for which payment is made, whether in money or otherwise; and
-- (b) Includes a credit in respect of a sponsorship or underwriting arrangement, being a credit that—
-  - (i) Is intended to promote any of the matters specified in paragraph (a)(i) of this definition; and
-  - (ii) Is a credit for which payment is made, whether in money or otherwise; but
-- (c) Does not include programme material that is the subject of a credit to which paragraph (b) of this definition applies; and
-- (d) Does not include any programme or credit of the kind described in paragraph (a) or paragraph (b) of this definition—
-  - (i) That promotes a scheduled programme on behalf of a broadcaster; or
-  - (ii) That promotes only a station identity on behalf of a broadcaster; or
-  - (iii) That constitutes an election programme:
+- (a) means a programme or part of a programme that—
+  - (i) is primarily intended to promote—
+    - (A) the interest of any person; or
+    - (B) any product or service for the commercial advantage of any person; and
+  - (ii) is a programme or a part of a programme for which payment is made, whether in money or otherwise; and
+- (b) includes a credit in respect of a sponsorship or underwriting arrangement, being a credit that—
+  - (i) is intended to promote any of the matters specified in paragraph (a)(i); and
+  - (ii) is a credit for which payment is made, whether in money or otherwise; but
+- (c) does not include programme material that is the subject of a credit to which paragraph (b) applies; and
+- (d) does not include any programme or credit of the kind described in paragraph (a) or paragraph (b)—
+  - (i) that promotes a scheduled programme on behalf of a broadcaster; or
+  - (ii) that promotes only a station identity on behalf of a broadcaster; or
+  - (iii) that constitutes an election programme
 
-<details><summary>Amendment history</summary>
+**approved code of broadcasting practice** means a code of broadcasting practice—
 
-- Advertising programme: this definition was substituted, as from 8 July 1993, by section [2](../1993/69-broadcasting-amendment-act-1993.md#DLM303777) of Broadcasting Amendment Act 1993 (1993 No 69).
+- (a) developed and issued under [section 21(1)(f)](#DLM157457); or
+- (b) approved for the purposes of this Act under [section 21(1)(g)](#DLM157457)
 
-</details>
+**approved financial reporting standard** has the meaning given to that term by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
-**Approved code of broadcasting practice** means a code of broadcasting practice—
+**Authority** means the Broadcasting Standards Authority established by [section 20](#DLM157455)
 
-- (a) Developed and issued under section [21(1)(f)](#DLM157457) of this Act; or
-- (b) Approved for the purposes of this Act under section [21(1)(g)](#DLM157457) of this Act:
+**broadcaster** means, subject to subsection (2), a person who broadcasts programmes
 
-**Approved financial reporting standard** has the meaning given to that term by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+**broadcasting** means any transmission of programmes, whether or not encrypted, by radio waves or other means of telecommunication for reception by the public by means of broadcasting receiving apparatus but does not include any such transmission of programmes—
 
-<details><summary>Amendment history</summary>
+- (a) made on the demand of a particular person for reception only by that person; or
+- (b) made solely for performance or display in a public place
 
-- Approved financial reporting standard: this definition was inserted, as from 1 July 1996, by section [2](../1996/53-broadcasting-amendment-act-1996.md#DLM392909) Broadcasting Amendment Act 1996 (1996 No 53).
+**Commission** means the Broadcasting Commission established by [section 35](#DLM158011)
 
-</details>
+**content**, in relation to transmitting on demand, means—
 
-**Authority** means the Broadcasting Standards Authority established by section [20](#DLM157455) of this Act
-
-**Broadcaster** means, subject to subsection [(2)](#DLM155371) of this section, a person who broadcasts programmes
-
-<details><summary>Amendment history</summary>
-
-- Broadcaster: this definition was substituted, as from 28 August 1990, by section [3(1)](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222618) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-
-</details>
-
-**Broadcasting** means any transmission of programmes, whether or not encrypted, by radio waves or other means of telecommunication for reception by the public by means of broadcasting receiving apparatus but does not include any such transmission of programmes—
-
-- (a) Made on the demand of a particular person for reception only by that person; or
-- (b) Made solely for performance or display in a public place:
-
-**Commission** means the Broadcasting Commission established by section [35](#DLM158011) of this Act
+- (a) programmes:
+- (b) visual images that consist predominantly of alphanumeric text and software intended to—
+  - (i) inform, enlighten, or entertain; or
+  - (ii) promote the interests of any person; or
+  - (iii) promote any product or service
 
 **election programme**,—
 
-- (a) in the definition of **advertising programme** and in [sections 8](#DLM157421) and [21](#DLM157457), means a programme broadcast under [Part 6](#DLM158148); and
+- (a) in the definition of advertising programme and in [sections 8](#DLM157421) and [21](#DLM157457), means a programme broadcast under [Part 6](#DLM158148); and
 - (b) in [Part 6](#DLM158148), has the meaning given to it by [section 69](#DLM158150)
 
-**Individual** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+**individual** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
 
-<details><summary>Amendment history</summary>
-
-- Individual: this definition was inserted, as from 1 July 2000, by section [3(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53452) Broadcasting Amendment Act 2000 (2000 No 3).
-
-</details>
-
-**Liquor** has the meaning given to that term by section 2 of the Sale of Liquor Act 1962
+**liquor** has the meaning given to that term by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989
 
 **Minister** means, in relation to a Part of this Act, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Part
 
-<details><summary>Amendment history</summary>
+**programme**—
 
-- Minister: this definition was substituted, as from 28 August 1990, by section [3(2)](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222618) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Minister: this definition was substituted, as from 1 July 2000, by section [3(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53452) Broadcasting Amendment Act 2000 (2000 No 3).
+- (a) means sounds or visual images, or a combination of sounds and visual images, intended—
+  - (i) to inform, enlighten, or entertain; or
+  - (ii) to promote the interests of any person; or
+  - (iii) to promote any product or service; but
+- (b) does not include visual images, whether or not combined with sounds, that consist predominantly of alphanumeric text
 
-</details>
+**publish** includes broadcast
 
-**Programme**—
+**series**—
 
-- (a) Means sounds or visual images, or a combination of sounds and visual images, intended—
-  - (i) To inform, enlighten, or entertain; or
-  - (ii) To promote the interests of any person; or
-  - (iii) To promote any product or service; but
-- (b) Does not include visual images, whether or not combined with sounds, that consist predominantly of alphanumeric text:
+- (a) means 2 or more related sequential programmes; but
+- (b) does not include any news or current affairs programme
 
-**Publish** includes broadcast
+**total revenue** means all income classified as revenue by the applicable financial reporting standard approved under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
-**Series**—
+**transmit on demand** means the transmission of content, by any means, made on the demand of a particular person for reception by that person
 
-- (a) Means two or more related sequential programmes; but
-- (b) Does not include any news or current affairs programme:
-
-<details><summary>Amendment history</summary>
-
-- Series: this definition was inserted, as from 1 July 1996, by section [2](../1996/53-broadcasting-amendment-act-1996.md#DLM392909) Broadcasting Amendment Act 1996 (1996 No 53).
-
-</details>
-
-**total revenue** means all income classified as revenue by the applicable financial reporting standard approved under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
-
-**Working day** means any day of the week other than—
+**working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
-- (b) A day in the period commencing with the 25th day of December in any year and ending with the 15th day of January in the following year.
+- (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 (2) For the purposes of this Act, a person who supplies transmission services to a person who broadcasts programmes is not, by reason only of the provision of those services, a broadcaster within the meaning of this Act unless the person who provides the transmission services is, where the person who broadcasts programmes is a company, in a position to exercise control, either alone or in association with any other person, of—
 
-- (a) The operations of that company; or
-- (b) The management of any broadcasting station operated by that company; or
-- (c) The management of programmes broadcast by that company; or
-- (d) The selection or provision of programmes to be broadcast by that company.
+- (a) the operations of that company; or
+- (b) the management of any broadcasting station operated by that company; or
+- (c) the management of programmes broadcast by that company; or
+- (d) the selection or provision of programmes to be broadcast by that company.
 
 1976 No 132 s 2(1); 1982 No 178 s 2(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **advertising programme**: substituted, on 8 July 1993, by [section 2](../1993/69-broadcasting-amendment-act-1993.md#DLM303777) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 2(1) **approved financial reporting standard**: inserted, on 1 July 1996, by [section 2](../1996/53-broadcasting-amendment-act-1996.md#DLM392909) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 2(1) **broadcaster**: substituted, on 28 August 1990, by [section 3(1)](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222618) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
+- Section 2(1) **content**: inserted, on 14 March 2008, by [section 4](../2008/3-broadcasting-amendment-act-2008.md#DLM1123212) of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 2(1) **election programme**: inserted, on 20 December 2007, by [section 4](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093328) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 2(1) **individual**: inserted, on 1 July 2000, by [section 3(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53452) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 2 **liquor**: amended, on 1 April 1990, pursuant to [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
+- Section 2(1) **Minister**: substituted, on 1 July 2000, by [section 3(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53452) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 2(1) **series**: inserted, on 1 July 1996, by [section 2](../1996/53-broadcasting-amendment-act-1996.md#DLM392909) of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 2(1) **total operating revenue**: repealed, on 20 September 2007, by [section 4(1)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037)of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Section 2(1) **total revenue**: inserted, on 20 September 2007, by [section 4(2)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037)of the Broadcasting Amendment Act 2007 (2007 No 42).
-- Subsection (2) was inserted, as from 28 August 1990, by section [3(3)](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222618) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
+- Section 2(1) **transmit on demand**: inserted, on 14 March 2008, by [section 4](../2008/3-broadcasting-amendment-act-2008.md#DLM1123212) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 2(2): added, on 28 August 1990, by [section 3(3)](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222618) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 
 </details>
 
@@ -191,23 +173,23 @@ This Act shall bind the Crown.
 
 #### 4 Responsibility of broadcasters for programme standards
 
-(1) Every broadcaster is responsible for maintaining in its programmes and their presentation, standards which are consistent with—
+(1) Every broadcaster is responsible for maintaining in its programmes and their presentation, standards that are consistent with—
 
-- (a) The observance of good taste and decency; and
-- (b) The maintenance of law and order; and
-- (c) The privacy of the individual; and
-- (d) The principle that when controversial issues of public importance are discussed, reasonable efforts are made, or reasonable opportunities are given, to present significant points of view either in the same programme or in other programmes within the period of current interest; and
-- (e) Any approved code of broadcasting practice applying to the programmes.
+- (a) the observance of good taste and decency; and
+- (b) the maintenance of law and order; and
+- (c) the privacy of the individual; and
+- (d) the principle that when controversial issues of public importance are discussed, reasonable efforts are made, or reasonable opportunities are given, to present significant points of view either in the same programme or in other programmes within the period of current interest; and
+- (e) any approved code of broadcasting practice applying to the programmes.
 
 (2) Where, in respect of any film within the meaning of the [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894),—
 
-- (a) There is in force under that Act a decision classifying that film as objectionable; or
-- (b) There is in force under that Act a decision classifying that film as if certain excisions had been made,—
+- (a) there is in force under that Act a decision classifying that film as objectionable; or
+- (b) there is in force under that Act a decision classifying that film as if certain excisions had been made,—
 
 no broadcaster,—
 
-- (c) In the case of a film to which paragraph [(a)](#DLM157413) of this subsection applies, shall broadcast that film or any part of that film; or
-- (d) In the case of a film to which paragraph [(b)](#DLM157413) of this subsection applies, shall broadcast the film, or any part of the film, if the film or, as the case may be, that part includes any part of the film required to be excised,—
+- (c) in the case of a film to which paragraph (a) applies, shall broadcast that film or any part of that film; or
+- (d) in the case of a film to which paragraph (b) applies, shall broadcast the film, or any part of the film, if the film or, as the case may be, that part includes any part of the film required to be excised,—
 
 except with the consent of the Chief Censor of Film and Literature and subject to any conditions subject to which the Chief Censor has given the consent.
 
@@ -217,7 +199,8 @@ except with the consent of the Chief Censor of Film and Literature and subject t
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 October 1994, by section [150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) Films, Videos, and Publications Classification Act 1993 (1993 No 94).
+- Section 4(1): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 4(2): substituted, on 1 October 1994, by [section 150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425) of the Films, Videos, and Publications Classification Act 1993 (1993 No 94).
 
 </details>
 
@@ -229,46 +212,47 @@ except with the consent of the Chief Censor of Film and Literature and subject t
 
 #### 5 Principles
 
-This Part of this Act is based on the following principles:
+This Part is based on the following principles:
 
-- (a) Broadcasters have a responsibility to deal with complaints relating to broadcasts and must establish a proper procedure to deal with them:
-- (b) A body other than the broadcaster must be available to complainants to ensure that broadcasters discharge their responsibilities in relation to programme standards:
-- (c) Complaints based merely on a complainant's preferences are not, in general, capable of being resolved by a complaints procedure:
-- (d) An independent complaints procedure is not a substitute for proper consideration of complaints by the broadcaster:
-- (e) Complaints should be made promptly to the broadcaster:
-- (f) Formal complaints must be made in writing:
-- (g) Most complaints that are capable of being resolved by an independent complaints procedure should not be required to be resolved by that procedure but should be capable of being resolved by proper consideration and proper response on the part of the broadcaster:
-- (h) The first consideration of a complaint should be prompt and without undue formality:
-- (i) Further consideration of a complaint calls for greater formality.
+- (a) broadcasters have a responsibility to deal with complaints relating to broadcasts and must establish a proper procedure to deal with them:
+- (b) a body other than the broadcaster must be available to complainants to ensure that broadcasters discharge their responsibilities in relation to programme standards:
+- (c) complaints based merely on a complainant's preferences are not, in general, capable of being resolved by a complaints procedure:
+- (d) an independent complaints procedure is not a substitute for proper consideration of complaints by the broadcaster:
+- (e) complaints should be made promptly to the broadcaster:
+- (f) formal complaints must be made in writing:
+- (g) most complaints that are capable of being resolved by an independent complaints procedure should not be required to be resolved by that procedure but should be capable of being resolved by proper consideration and proper response on the part of the broadcaster:
+- (h) the first consideration of a complaint should be prompt and without undue formality:
+- (i) further consideration of a complaint calls for greater formality.
 
-1976 No 132 s 95A(b)-(j); 1982 No 6 s 11
+1976 No 132 s 95A(b)–(j); 1982 No 6 s 11
 
 <a id="DLM157417"></a>
 
 #### 6 Formal complaints about programmes
 
-(1) Subject to subsection [(2)](#DLM157417) of this section, it is the duty of every broadcaster—
+(1) Subject to subsection (2), it is the duty of every broadcaster—
 
-- (a) To receive and consider formal complaints about any programme broadcast by it where the complaint constitutes, in respect of that programme, an allegation that the broadcaster has failed to comply with section [4](#DLM157413) of this Act; and
-- (b) To publicise the procedures for making such complaints; and
-- (ba) To broadcast on each channel or broadcasting station operated by the broadcaster notices (each of which shall be of at least 15 seconds duration) publicising the procedure for making such complaints,—
-  - (i) With the equivalent in each year of one notice per day for each day of broadcasting on the channel or broadcasting station; and
-  - (ii) With the notices being broadcast at different programming times but in such a manner that the notices are broadcast in the course of a year at all programming times, including prime time and children's programming times; and
-- (c) To establish procedures for investigating such complaints.
+- (a) to receive and consider formal complaints about any programme broadcast by it where the complaint constitutes, in respect of that programme, an allegation that the broadcaster has failed to comply with [section 4](#DLM157413); and
+- (b) to publicise the procedures for making such complaints; and
+- (ba) to broadcast on each channel or broadcasting station operated by the broadcaster notices (each of which shall be of at least 15 seconds' duration) publicising the procedure for making such complaints,—
+  - (i) with the equivalent in each year of 1 notice per day for each day of broadcasting on the channel or broadcasting station; and
+  - (ii) with the notices being broadcast at different programming times but in such a manner that the notices are broadcast in the course of a year at all programming times, including prime time and children's programming times; and
+- (c) to establish procedures for investigating such complaints.
 
 (2) Nothing in this section requires a broadcaster to receive and consider any complaint that is not lodged in writing with the broadcaster within 20 working days after the date on which the programme to which the complaint relates was broadcast by the broadcaster.
 
-(3) Notwithstanding subsection [(2)](#DLM157417) of this section, a broadcaster must consider a complaint if—
+(3) Notwithstanding subsection (2), a broadcaster must consider a complaint if—
 
-- (a) The complainant has resubmitted the complaint in writing within 30 working days after the date on which the programme to which the complaint relates was broadcast by the broadcaster; and
-- (b) The complainant offers reasonable proof that the original complaint was lodged in accordance with subsection [(2)](#DLM157417) of this section.
+- (a) the complainant has resubmitted the complaint in writing within 30 working days after the date on which the programme to which the complaint relates was broadcast by the broadcaster; and
+- (b) the complainant offers reasonable proof that the original complaint was lodged in accordance with subsection (2).
 
-1976 No 132 ss 95B(1)(a)(ii), (iv)-(vii), (b), 95C(1)(a)(ii), (iv)-(vii), (b); 1982 No 6 s 11; 1982 No 178 s 20
+1976 No 132 ss 95B(1)(a)(ii), (iv)–(vii), (b), 95C(1)(a)(ii), (iv)–(vii), (b); 1982 No 6 s 11; 1982 No 178 s 20
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(ba) was inserted, as from 1 July 1996, by section [3](../1996/53-broadcasting-amendment-act-1996.md#DLM392910) Broadcasting Amendment Act 1996 (1996 No 53).
-- Subsection (3) was inserted, as from 1 July 1993, by section [3](../1993/69-broadcasting-amendment-act-1993.md#DLM303778) Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 6(1)(ba): inserted, on 1 July 1996, by [section 3](../1996/53-broadcasting-amendment-act-1996.md#DLM392910) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 6(1)(ba): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 6(3): added, on 1 July 1993, by [section 3](../1993/69-broadcasting-amendment-act-1993.md#DLM303778) of the Broadcasting Amendment Act 1993 (1993 No 69).
 
 </details>
 
@@ -276,11 +260,11 @@ This Part of this Act is based on the following principles:
 
 #### 7 Decisions in respect of formal complaints
 
-(1) If a complaint under section [6(1)(a)](#DLM157417) of this Act is found to be justified, in whole or in part, the broadcaster shall take appropriate action and shall notify the complainant in writing of the action taken.
+(1) If a complaint under [section 6(1)(a)](#DLM157417) is found to be justified, in whole or in part, the broadcaster shall take appropriate action and shall notify the complainant in writing of the action taken.
 
-(2) If a complaint under section [6(1)(a)](#DLM157417) of this Act is found not to be justified, in whole or in part, the broadcaster shall notify the complainant in writing of the decision.
+(2) If a complaint under [section 6(1)(a)](#DLM157417) is found not to be justified, in whole or in part, the broadcaster shall notify the complainant in writing of the decision.
 
-(3) The broadcaster shall, in notifying a complainant pursuant to subsection [(1)](#DLM157420) or subsection [(2)](#DLM157420) of this section, give to the complainant information concerning the complainant's right, by way of referral to the Authority under section [8](#DLM157421) of this Act, to seek an investigation and review of the broadcaster's action or decision, as the case may be.
+(3) The broadcaster shall, in notifying a complainant pursuant to subsection (1) or subsection (2), give to the complainant information concerning the complainant's right, by way of referral to the Authority under [section 8](#DLM157421), to seek an investigation and review of the broadcaster's action or decision, as the case may be.
 
 1976 No 132 s 95D; 1982 No 6 s 11; 1982 No 178 s 22
 
@@ -321,11 +305,11 @@ This Part of this Act is based on the following principles:
 
 (2) Subsections (1) to (1D) shall apply in respect of a complaint about an advertising programme only where neither the broadcaster nor the advertiser recognise, in relation to that complaint, the jurisdiction of the Advertising Standards Complaints Board (a board appointed by the Advertising Standards Authority Incorporated).
 
-(3) Except as provided in subsection [(2)](#DLM157421) of this section, nothing in this section entitles a complainant to refer a complaint about an advertising programme to the Authority.
+(3) Except as provided in subsection (2), nothing in this section entitles a complainant to refer a complaint about an advertising programme to the Authority.
 
 <details><summary>Amendment history</summary>
 
-- Section 8 was substituted, as from 1 July 1993, by section [4(1)](../1993/69-broadcasting-amendment-act-1993.md#DLM303779) Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 8: substituted, on 1 July 1993, by [section 4(1)](../1993/69-broadcasting-amendment-act-1993.md#DLM303779) of the Broadcasting Amendment Act 1993 (1993 No 69).
 - Section 8(1): substituted, on 20 December 2007, by [section 5(1)](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093331) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 8(1A): substituted, on 20 December 2007, by [section 5(1)](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093331) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 8(1B): inserted, on 20 December 2007, by [section 5(1)](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093331) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
@@ -371,16 +355,16 @@ This Part of this Act is based on the following principles:
 
 #### 10 Consideration and determination of complaints by Authority
 
-(1) The Authority may, if it thinks fit, consider and determine any complaint referred to it under section [8](#DLM157421) of this Act without a formal hearing, but, in that case,—
+(1) The Authority may, if it thinks fit, consider and determine any complaint referred to it under [section 8](#DLM157421) without a formal hearing, but, in that case,—
 
-- (a) Shall give the complainant and the broadcaster a reasonable opportunity to make submissions to it in writing in relation to the complaint; and
-- (b) Shall have regard to all relevant submissions made to it in writing in relation to the complaint.
+- (a) shall give the complainant and the broadcaster a reasonable opportunity to make submissions to it in writing in relation to the complaint; and
+- (b) shall have regard to all relevant submissions made to it in writing in relation to the complaint.
 
-(2) In considering every complaint referred to it under section [8](#DLM157421) of this Act, the Authority shall provide for as little formality and technicality as is permitted by—
+(2) In considering every complaint referred to it under [section 8](#DLM157421), the Authority shall provide for as little formality and technicality as is permitted by—
 
-- (a) The requirements of this Act; and
-- (b) A proper consideration of the complaint; and
-- (c) The principles of natural justice.
+- (a) the requirements of this Act; and
+- (b) a proper consideration of the complaint; and
+- (c) the principles of natural justice.
 
 1976 No 132 s 95V(1); 1982 No 6 s 11; 1982 No 178 s 22
 
@@ -388,53 +372,54 @@ This Part of this Act is based on the following principles:
 
 #### 11 Power of Authority to decline to determine complaint
 
-The Authority may decline to determine a complaint referred to it under section [8](#DLM157421) of this Act if it considers—
+The Authority may decline to determine a complaint referred to it under [section 8](#DLM157421) if it considers—
 
-- (a) That the complaint is frivolous, vexatious, or trivial; or
-- (b) That, in all the circumstances of the complaint, it should not be determined by the Authority.
+- (a) that the complaint is frivolous, vexatious, or trivial; or
+- (b) that, in all the circumstances of the complaint, it should not be determined by the Authority.
 
 <a id="DLM157430"></a>
 
-#### 12 Application of [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130)
+#### 12 Application of Commissions of Inquiry Act 1908
 
-Sections [4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153), [4C](../1908/25-commissions-of-inquiry-act-1908.md#DLM139155), [4D](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157), [5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159), [6](../1908/25-commissions-of-inquiry-act-1908.md#DLM139161), [7](../1908/25-commissions-of-inquiry-act-1908.md#DLM139163), [8](../1908/25-commissions-of-inquiry-act-1908.md#DLM139165), and [9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139167) of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) shall, for the purposes of the Authority's consideration of any complaint referred to it under section [8](#DLM157421) of this Act, apply to the Authority—
+[Sections 4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153), [4C](../1908/25-commissions-of-inquiry-act-1908.md#DLM139155), [4D](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157), [5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159), [6](../1908/25-commissions-of-inquiry-act-1908.md#DLM139161), [7](../1908/25-commissions-of-inquiry-act-1908.md#DLM139163), [8](../1908/25-commissions-of-inquiry-act-1908.md#DLM139165), and [9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139167) of the Commissions of Inquiry Act 1908 shall, for the purposes of the Authority's consideration of any complaint referred to it under [section 8](#DLM157421), apply to the Authority—
 
-- (a) As if the Authority were a Commission of Inquiry established under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); and
-- (b) As if the Authority's consideration of the complaint were an inquiry for the purposes of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
+- (a) as if the Authority were a Commission of Inquiry established under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); and
+- (b) as if the Authority's consideration of the complaint were an inquiry for the purposes of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
 
 <a id="DLM157431"></a>
 
 #### 13 Decisions on complaints
 
-(1) If, in the case of a complaint referred to the Authority under section [8](#DLM157421) of this Act, the Authority decides that the complaint is justified, in whole or in part, the Authority may make any one or more of the following orders:
+(1) If, in the case of a complaint referred to the Authority under [section 8](#DLM157421), the Authority decides that the complaint is justified, in whole or in part, the Authority may make any 1 or more of the following orders:
 
-- (a) An order directing the broadcaster to publish, in such manner as shall be specified in the order, and within such period as shall be so specified, a statement which relates to the complaint and which is approved by the Authority for the purpose:
-- (b) An order to direct the broadcaster to refrain—
-  - (i) From broadcasting; or
-  - (ii) From broadcasting advertising programmes (including any credit in respect of a sponsorship or underwriting arrangement entered into in relation to a programme),—
+- (a) an order directing the broadcaster to publish, in such manner as shall be specified in the order, and within such period as shall be so specified, a statement that relates to the complaint and that is approved by the Authority for the purpose:
+- (b) an order to direct the broadcaster to refrain—
+  - (i) from broadcasting; or
+  - (ii) from broadcasting advertising programmes (including any credit in respect of a sponsorship or underwriting arrangement entered into in relation to a programme),—
 
   for such period, not exceeding 24 hours, in respect of each programme in respect of which the Authority has decided the complaint is justified, and at such time as shall be specified in the order:
 
-- (c) An order referring the complaint back to the broadcaster for consideration and determination by the broadcaster in accordance with such directions or guidelines as the Authority thinks fit:
-- (d) If the Authority finds that the broadcaster has failed to maintain, in relation to any individual, standards that are consistent with the privacy of that individual, an order directing the broadcaster to pay to that individual, as compensation, a sum not exceeding $5,000.
+- (c) an order referring the complaint back to the broadcaster for consideration and determination by the broadcaster in accordance with such directions or guidelines as the Authority thinks fit:
+- (d) if the Authority finds that the broadcaster has failed to maintain, in relation to any individual, standards that are consistent with the privacy of that individual, an order directing the broadcaster to pay to that individual, as compensation, a sum not exceeding $5,000.
 
-(2) If, in the case of a complaint referred to the Authority under section [8](#DLM157421) of this Act, the Authority decides that the complaint is justified, in whole or in part, or is not justified, in whole or in part, the Authority shall give notice in writing of the decision—
+(2) If, in the case of a complaint referred to the Authority under [section 8](#DLM157421), the Authority decides that the complaint is justified, in whole or in part, or is not justified, in whole or in part, the Authority shall give notice in writing of the decision—
 
-- (a) To the broadcaster by which the programme was broadcast; and
-- (b) To the complainant.
+- (a) to the broadcaster by which the programme was broadcast; and
+- (b) to the complainant.
 
 (3) If a complaint is found to be justified, in whole or in part, the broadcaster by which the programme was broadcast shall—
 
-- (a) Comply with any order made under subsection [(1)](#DLM157431) of this section; and
-- (b) Give notice in writing to the Authority and the complainant of the manner in which the order has been complied with.
+- (a) comply with any order made under subsection (1); and
+- (b) give notice in writing to the Authority and the complainant of the manner in which the order has been complied with.
 
-(4) Every statement published pursuant to an order made under subsection [(1)](#DLM157431) of this section shall be deemed for the purposes of clause 13 of Part 2 of Schedule 1 to the [Defamation Act 1992](../1992/105-defamation-act-1992.md#DLM280686) to be a notice published on the authority of a Court.
+(4) Every statement published pursuant to an order made under subsection (1) shall be deemed for the purposes of [clause 13](../1992/105-defamation-act-1992.md#DLM281400) of Part 2 of Schedule 1 of the Defamation Act 1992 to be a notice published on the authority of a court.
 
 1976 No 132 s 95X; 1982 No 6 s 11
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was substituted, as from 1 February 1993, by section [56(1)](../1992/105-defamation-act-1992.md#DLM281277) Defamation Act 1992 (1992 No 105).
+- Section 13(1)(a): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 13(4): substituted, on 1 February 1993, by [section 56(1)](../1992/105-defamation-act-1992.md#DLM281277) of the Defamation Act 1992 (1992 No 105).
 
 </details>
 
@@ -442,54 +427,54 @@ Sections [4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153), [4C](../
 
 #### 13A Additional powers to make orders in respect of series
 
-(1) Notwithstanding section [13](#DLM157431) of this Act, if, in the case of a complaint referred to the Authority under section [8](#DLM157421) of this Act, the Authority considers that, in relation to a particular programme within a series, a broadcaster has failed to comply with section [4](#DLM157413) of this Act because that programme contains material that—
+(1) Notwithstanding [section 13](#DLM157431), if, in the case of a complaint referred to the Authority under [section 8](#DLM157421), the Authority considers that, in relation to a particular programme within a series, a broadcaster has failed to comply with [section 4](#DLM157413) because that programme contains material that—
 
-- (a) Describes, depicts, or otherwise deals with—
-  - (i) Acts of torture, the infliction of serious physical harm, or acts of significant cruelty; or
-  - (ii) Sexual violence or sexual coercion or violence or coercion in association with sexual conduct; or
-  - (iii) Other sexual or physical contact of a degrading, dehumanising, or demeaning nature; or
-  - (iv) Sexual conduct with or by children or both; or
-  - (v) Physical conduct in which sexual satisfaction is derived from inflicting or suffering cruelty or pain; or
-- (b) Exploits the nudity of young children; or
-- (c) Promotes or encourages criminal acts or acts of terrorism,—
+- (a) describes, depicts, or otherwise deals with—
+  - (i) acts of torture, the infliction of serious physical harm, or acts of significant cruelty; or
+  - (ii) sexual violence or sexual coercion or violence or coercion in association with sexual conduct; or
+  - (iii) other sexual or physical contact of a degrading, dehumanising, or demeaning nature; or
+  - (iv) sexual conduct with or by children or both; or
+  - (v) physical conduct in which sexual satisfaction is derived from inflicting or suffering cruelty or pain; or
+- (b) exploits the nudity of young children; or
+- (c) promotes or encourages criminal acts or acts of terrorism,—
 
 in a manner that is likely to be injurious to the public good, the Authority may make an order directing the broadcaster to make available to the Authority—
 
-- (d) A copy of any visual recordings; or
-- (e) A copy of any transcript; or
-- (f) Any other material,—
+- (d) a copy of any visual recordings; or
+- (e) a copy of any transcript; or
+- (f) any other material,—
 
 related to further programmes within the series.
 
-(2) In determining whether or not the broadcasting of any programme within a series is likely to be injurious to the public good, the Authority shall, in addition to the matters specified in subsection [(1)](#DLM157433) of this section, have regard to—
+(2) In determining whether or not the broadcasting of any programme within a series is likely to be injurious to the public good, the Authority shall, in addition to the matters specified in subsection (1), have regard to—
 
-- (a) The dominant effect of the programme as a whole; and
-- (b) The impact of the programme given the medium in which the programme is presented; and
-- (c) The character of the programme, including any merit, value, or importance the programme has in relation to artistic, social, cultural, educational, scientific, or other matters; and
-- (d) The persons, class of persons, or age of persons by whom the programme was intended, or is likely, to be viewed; and
-- (e) The purpose of the programme; and
-- (f) Any other relevant matter relating to the broadcasting of the programme.
+- (a) the dominant effect of the programme as a whole; and
+- (b) the impact of the programme given the medium in which the programme is presented; and
+- (c) the character of the programme, including any merit, value, or importance the programme has in relation to artistic, social, cultural, educational, scientific, or other matters; and
+- (d) the persons, class of persons, or age of persons by whom the programme was intended, or is likely, to be viewed; and
+- (e) the purpose of the programme; and
+- (f) any other relevant matter relating to the broadcasting of the programme.
 
-(3) If, after viewing the material referred to in paragraphs [(d) to (f)](#DLM157433) of subsection (1) of this section, the Authority is satisfied that the broadcasting of any programme within the series is likely to be injurious to the public good, the Authority may make one or both of the following orders:
+(3) If, after viewing the material referred to in paragraphs (d) to (f) of subsection (1), the Authority is satisfied that the broadcasting of any programme within the series is likely to be injurious to the public good, the Authority may make 1 or both of the following orders:
 
-- (a) An order directing that the broadcaster withdraw that programme:
-- (b) An order specifying the conditions that must be complied with by any broadcaster who broadcasts the series that is the subject of the complaint or any programme in that series.
+- (a) an order directing that the broadcaster withdraw that programme:
+- (b) an order specifying the conditions that must be complied with by any broadcaster who broadcasts the series that is the subject of the complaint or any programme in that series.
 
-(4) If, after viewing the material referred to in paragraphs [(d) to (f)](#DLM157433) of subsection (1) of this section, the Authority is satisfied that the broadcasting of each and every further programme within the series is likely to be injurious to the public good, the Authority may make—
+(4) If, after viewing the material referred to in paragraphs (d) to (f) of subsection (1), the Authority is satisfied that the broadcasting of each and every further programme within the series is likely to be injurious to the public good, the Authority may make—
 
-- (a) An order directing that the broadcaster withdraw the series that is the subject of the complaint; or
-- (b) An order directing that the broadcaster withdraw one or more specified programmes; or
-- (c) An order (which may be made in conjunction with an order made under paragraph [(b)](#DLM157433) of this subsection) specifying the conditions that must be complied with by any broadcaster who broadcasts the series that is the subject of the complaint or any programme in that series.
+- (a) an order directing that the broadcaster withdraw the series that is the subject of the complaint; or
+- (b) an order directing that the broadcaster withdraw 1 or more specified programmes; or
+- (c) an order (which may be made in conjunction with an order made under paragraph (b)) specifying the conditions that must be complied with by any broadcaster who broadcasts the series that is the subject of the complaint or any programme in that series.
 
-(5) Where the Authority makes, under subsection [(3)(a)](#DLM157433) or subsection [(4)(b)](#DLM157433) of this section, an order in relation to any programme, no broadcaster shall broadcast that programme.
+(5) Where the Authority makes, under subsection (3)(a) or subsection (4)(b), an order in relation to any programme, no broadcaster shall broadcast that programme.
 
-(6) Where the Authority makes, under subsection [(3)(b)](#DLM157433) or subsection [(4)(c)](#DLM157433) of this section, an order in relation to any series or programmes in a series, no broadcaster shall broadcast, otherwise than in accordance with the conditions specified in the order, that series or any programme in that series.
+(6) Where the Authority makes, under subsection (3)(b) or subsection (4)(c), an order in relation to any series or programmes in a series, no broadcaster shall broadcast, otherwise than in accordance with the conditions specified in the order, that series or any programme in that series.
 
-(7) Where the Authority makes, under subsection [(4)(a)](#DLM157433) of this section, an order in relation to any series, no broadcaster shall broadcast that series or any programme in that series.
+(7) Where the Authority makes, under subsection (4)(a), an order in relation to any series, no broadcaster shall broadcast that series or any programme in that series.
 
 <details><summary>Amendment history</summary>
 
-- Section 13A was inserted, as from 1 July 1996, by section [6](../1996/53-broadcasting-amendment-act-1996.md#DLM392913) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 13A: inserted, on 1 July 1996, by [section 6](../1996/53-broadcasting-amendment-act-1996.md#DLM392913) of the Broadcasting Amendment Act 1996 (1996 No 53).
 
 </details>
 
@@ -499,13 +484,13 @@ related to further programmes within the series.
 
 Every broadcaster commits an offence and is liable on summary conviction to a fine not exceeding $100,000—
 
-- (a) Who fails to comply with an order made in respect of that broadcaster under section [13(1)](#DLM157431) of this Act; or
-- (b) Who contravenes an order made under section [13A](#DLM157433) of this Act.
+- (a) who fails to comply with an order made in respect of that broadcaster under [section 13(1)](#DLM157431); or
+- (b) who contravenes an order made under [section 13A](#DLM157433).
 
 <details><summary>Amendment history</summary>
 
-- Section 14 was substituted, as from 1 July 1996, by section [7](../1996/53-broadcasting-amendment-act-1996.md#DLM392914) Broadcasting Amendment Act 1996 (1996 No 53).
-- Paragraph (b) was amended, as from 3 June 1998, by section [3](../1998/28-broadcasting-amendment-act-1998.md#DLM426245) Broadcasting Amendment Act 1998 (1998 No 28) by omitting the expression “(2)”.
+- Section 14: substituted, on 1 July 1996, by [section 7](../1996/53-broadcasting-amendment-act-1996.md#DLM392914) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 14(b): amended, on 3 June 1998, by [section 2](../1998/28-broadcasting-amendment-act-1998.md#DLM426244) of the Broadcasting Amendment Act 1998 (1998 No 28).
 
 </details>
 
@@ -513,17 +498,17 @@ Every broadcaster commits an offence and is liable on summary conviction to a fi
 
 #### 15 Notice of decisions
 
-(1) The Authority shall give public notice of the decision of the Authority on each complaint referred to it under section [8](#DLM157421) of this Act.
+(1) The Authority shall give public notice of the decision of the Authority on each complaint referred to it under [section 8](#DLM157421).
 
-(2) Copies of the decision of the Authority on each complaint referred to it under section [8](#DLM157421) of this Act, which copies shall include in each case the Authority's reasons for its decision, shall be procurable by purchase from the Authority at a reasonable price.
+(2) Copies of the decision of the Authority on each complaint referred to it under [section 8](#DLM157421), which copies shall include in each case the Authority's reasons for its decision, shall be procurable by purchase from the Authority at a reasonable price.
 
-(3) Every notice published under subsection [(1)](#DLM157438) of this section shall be deemed for the purposes of clause 6 of Part I of Schedule [1](../1992/105-defamation-act-1992.md#DLM281278) to the [Defamation Act 1992](../1992/105-defamation-act-1992.md#DLM280686) to be a fair and accurate report of the proceedings of a Court in New Zealand.
+(3) Every notice published under subsection (1) shall be deemed for the purposes of [clause 6](../1992/105-defamation-act-1992.md#DLM281285) of Part 1 of Schedule 1 of the Defamation Act 1992 to be a fair and accurate report of the proceedings of a court in New Zealand.
 
 1976 No 132 s 67B; 1982 No 6 s 9
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was substituted, as from 1 February 1993, by section [56(1)](../1992/105-defamation-act-1992.md#DLM281277) Defamation Act 1992 (1992 No 105).
+- Section 15(3): substituted, on 1 February 1993, by [section 56(1)](../1992/105-defamation-act-1992.md#DLM281277) of the Defamation Act 1992 (1992 No 105).
 
 </details>
 
@@ -531,22 +516,23 @@ Every broadcaster commits an offence and is liable on summary conviction to a fi
 
 #### 16 Power to award costs
 
-(1) Subject to subsection [(2)](#DLM157440) of this section, the Authority may, in any proceedings, order any party to pay to any other party such costs and expenses (including expenses of witnesses) as are reasonable, and may apportion any such costs between the parties in such manner as it thinks fit.
+(1) Subject to subsection (2), the Authority may, in any proceedings, order any party to pay to any other party such costs and expenses (including expenses of witnesses) as are reasonable, and may apportion any such costs between the parties in such manner as it thinks fit.
 
-(2) No award of costs shall be made under subsection [(1)](#DLM157440) of this section against the complainant unless—
+(2) No award of costs shall be made under subsection (1) against the complainant unless,—
 
-- (a) In the opinion of the Authority, the complaint is frivolous or vexatious or one that ought not to have been made; or
-- (b) The Authority considers it proper to do so by reason of the failure of the complainant to prosecute any proceedings related to the complaint at the time fixed for its hearing or to give adequate notice of the abandonment of any proceeding related to the complaint.
+- (a) in the opinion of the Authority, the complaint is frivolous or vexatious or one that ought not to have been made; or
+- (b) the Authority considers it proper to do so by reason of the failure of the complainant to prosecute any proceedings related to the complaint at the time fixed for its hearing or to give adequate notice of the abandonment of any proceeding related to the complaint.
 
 (3) Where, through failure to prosecute any proceeding at the time fixed for its hearing or to give adequate notice of the abandonment of any proceeding, the Authority considers it proper to do so, the Authority may order the party in default to pay to the Crown such sums for costs as it considers reasonable.
 
-(4) Without limiting subsections [(1) to (3)](#DLM157440) of this section, where the Authority finds a complaint against a broadcaster to be justified, in whole or in part, the Authority may order the broadcaster to pay to the Crown by way of costs, within one month after the date on which notice in writing of the decision is given to the broadcaster under section [13(2)](#DLM157431) of this Act, such sum not exceeding $5,000, as the Authority thinks fit.
+(4) Without limiting subsections (1) to (3), where the Authority finds a complaint against a broadcaster to be justified, in whole or in part, the Authority may order the broadcaster to pay to the Crown by way of costs, within 1 month after the date on which notice in writing of the decision is given to the broadcaster under [section 13(2)](#DLM157431), such sum not exceeding $5,000, as the Authority thinks fit.
 
 1976 No 132 s 67C; 1982 No 6 s 9
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was inserted, as from 1 July 1996, by section [18](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 16(2): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 16(4): added, on 1 July 1996, by [section 8](../1996/53-broadcasting-amendment-act-1996.md#DLM392915) of the Broadcasting Amendment Act 1996 (1996 No 53).
 
 </details>
 
@@ -554,14 +540,14 @@ Every broadcaster commits an offence and is liable on summary conviction to a fi
 
 #### 17 Enforcement of orders for costs
 
-(1) For the purpose of enforcing any order of the Authority for the payment of costs, a duplicate of such order may be filed by the person to whom the costs are payable in the office of the Court named in the order and shall thereupon be enforceable in all respects as a final judgment of that Court in its civil jurisdiction.
+(1) For the purpose of enforcing any order of the Authority for the payment of costs, a duplicate of such order may be filed by the person to whom the costs are payable in the office of the court named in the order and shall thereupon be enforceable in all respects as a final judgment of that court in its civil jurisdiction.
 
-(2) In every case where an order for costs is made, the order shall name the Court in which the order may, if necessary, be enforced.
+(2) In every case where an order for costs is made, the order shall name the court in which the order may, if necessary, be enforced.
 
-(3) The Court so named shall, where the amount recoverable under the order—
+(3) The court so named shall, where the amount recoverable under the order—
 
-- (a) Exceeds $12,000, be the High Court; and
-- (b) Does not exceed $12,000, be the District Court.
+- (a) exceeds $12,000, be the High Court; and
+- (b) does not exceed $12,000, be the District Court.
 
 1976 No 132 s 67D; 1982 No 6 s 9
 
@@ -573,32 +559,32 @@ Every broadcaster commits an offence and is liable on summary conviction to a fi
 
 (1) Where the Authority makes—
 
-- (a) A decision under section [11](#DLM157429) of this Act; or
-- (b) A decision or order under section [13](#DLM157431) or section [13A](#DLM157433) of this Act,—
+- (a) a decision under [section 11](#DLM157429); or
+- (b) a decision or order under [section 13](#DLM157431) or [section 13A](#DLM157433),—
 
 the broadcaster or the complainant may appeal to the High Court against the whole or any part of the decision or order.
 
 (2) *\[Repealed\]*
 
-(3) Every appeal under this section shall be made by giving notice of appeal within one month after the date on which the appellant was notified of the decision or order appealed against or within such further time as the High Court may allow.
+(3) Every appeal under this section shall be made by giving notice of appeal within 1 month after the date on which the appellant was notified of the decision or order appealed against or within such further time as the High Court may allow.
 
-(4) The Court shall hear and determine the appeal as if the decision or order appealed against had been made in the exercise of a discretion.
+(4) The court shall hear and determine the appeal as if the decision or order appealed against had been made in the exercise of a discretion.
 
-(5) In its determination of any appeal, the Court may—
+(5) In its determination of any appeal, the court may—
 
-- (a) Confirm, modify, or reverse the decision or order appealed against, or any part of that decision or order:
-- (b) Exercise any of the powers that could have been exercised by the Authority in the proceedings to which the appeal relates.
+- (a) confirm, modify, or reverse the decision or order appealed against, or any part of that decision or order:
+- (b) exercise any of the powers that could have been exercised by the Authority in the proceedings to which the appeal relates.
 
 (6) *\[Repealed\]*
 
-(7) Subject to the provisions of this section, the procedure in respect of any appeal under this section shall be in accordance with rules of Court.
+(7) Subject to the provisions of this section, the procedure in respect of any appeal under this section shall be in accordance with rules of court.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 1 July 1996, by section [9](../1996/53-broadcasting-amendment-act-1996.md#DLM392916) Broadcasting Amendment Act 1996 (1996 No 53) by inserting the words “or section 13A”.
-- Subsection (2) was repealed, as from 15 August 1991, by section [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60).
-- Subsection (3) was amended, as from 15 August 1991, by section [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60) by omitting the words “the Administrative Division of”.
-- Subsection (6) was repealed, as from 27 September 2001, by section [3](../2001/57-broadcasting-amendment-act-2001.md#DLM110976) Broadcasting Amendment Act 2001 (2001 No 57).
+- Section 18(1)(b): amended, on 1 July 1996, by [section 9](../1996/53-broadcasting-amendment-act-1996.md#DLM392916) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 18(2): repealed, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 18(3): amended, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 18(6): repealed, on 27 September 2001, by [section 3](../2001/57-broadcasting-amendment-act-2001.md#DLM110976) of the Broadcasting Amendment Act 2001 (2001 No 57).
 
 </details>
 
@@ -606,13 +592,13 @@ the broadcaster or the complainant may appeal to the High Court against the whol
 
 #### 19 Decision of High Court to be final
 
-The determination of the High Court on any appeal under section [18](#DLM157444) of this Act shall be final.
+The determination of the High Court on any appeal under [section 18](#DLM157444) shall be final.
 
 ### Evidence
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 28 August 1990, by section [4](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222619) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
+- Heading: inserted, on 28 August 1990, by [section 4](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222619) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 
 </details>
 
@@ -620,20 +606,20 @@ The determination of the High Court on any appeal under section [18](#DLM157444)
 
 #### 19A Admissibility of evidence
 
-Except in any proceedings for perjury within the meaning of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) in respect of sworn testimony given before the Authority or in any proceedings for the enforcement of an order made under this Part of this Act,—
+Except in any proceedings for perjury within the meaning of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) in respect of sworn testimony given before the Authority or in any proceedings for the enforcement of an order made under this Part,—
 
-- (a) No response made by a broadcaster to any complaint made under this Part of this Act; and
-- (b) No statement made or answer given by any person—
-  - (i) In the course of the consideration of any complaint made under this Part of this Act; or
-  - (ii) In the course of any proceedings before the Authority in relation to any complaint made under this Part of this Act; and
-- (c) No decision of the Authority on any complaint made under this Part of this Act; and
-- (d) No determination of the High Court on any appeal made under section [18](#DLM157444) of this Act,—
+- (a) no response made by a broadcaster to any complaint made under this Part; and
+- (b) no statement made or answer given by any person—
+  - (i) in the course of the consideration of any complaint made under this Part; or
+  - (ii) in the course of any proceedings before the Authority in relation to any complaint made under this Part; and
+- (c) no decision of the Authority on any complaint made under this Part; and
+- (d) no determination of the High Court on any appeal made under [section 18](#DLM157444),—
 
-shall be admissible in evidence against any person in any Court or in any inquiry or other proceedings.
+shall be admissible in evidence against any person in any court or in any inquiry or other proceedings.
 
 <details><summary>Amendment history</summary>
 
-- Section 19A was inserted, as from 28 August 1990, by section [4](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222619) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
+- Section 19A: inserted, on 28 August 1990, by [section 4](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222619) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 
 </details>
 
@@ -647,13 +633,14 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 (1) There is hereby established an Authority to be called the Broadcasting Standards Authority.
 
-(2) The Authority is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) The Authority is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 (3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Authority except to the extent that this Act expressly provides otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 20(2): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 20(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -663,30 +650,30 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 (1) The functions of the Authority shall be—
 
-- (a) To receive and determine complaints from persons who are dissatisfied with the outcome of complaints made to broadcasters under section [6(1)(a)](#DLM157417) of this Act; and
-- (b) to receive and determine complaints that election programmes did not meet 1 or more of the standards in [section 4(1)(a)](#DLM157413) to (c) and (e); and
+- (a) to receive and determine complaints from persons who are dissatisfied with the outcome of complaints made to broadcasters under [section 6(1)(a)](#DLM157417); and
+- (b) to receive and determine complaints that election programmes did not meet 1 or more of the standards in [section 4(1)(a) to (c) and (e)](#DLM157413); and
 - (ba) to receive and determine complaints when—
   - (i) the complaint is that a broadcaster failed to comply with [section 4(1)(c)](#DLM157413); and
   - (ii) the complainant has chosen to refer the complaint directly to the Authority; and
-- (c) To publicise its procedures in relation to complaints; and
-- (d) To issue to any or all broadcasters, advisory opinions relating to broadcasting standards and ethical conduct in broadcasting; and
-- (e) To encourage the development and observance by broadcasters of codes of broadcasting practice appropriate to the type of broadcasting undertaken by such broadcasters, in relation to—
-  - (i) The protection of children:
-  - (ii) The portrayal of violence:
-  - (iii) Fair and accurate programmes and procedures for correcting factual errors and redressing unfairness:
-  - (iv) Safeguards against the portrayal of persons in programmes in a manner that encourages denigration of, or discrimination against, sections of the community on account of sex, race, age, disability, or occupational status or as a consequence of legitimate expression of religious, cultural, or political beliefs:
-  - (v) Restrictions on the promotion of liquor:
-  - (vi) Presentation of appropriate warnings in respect of programmes, including programmes that have been classified as suitable only for particular audiences:
-  - (vii) The privacy of the individual:
-- (f) To develop and issue codes of broadcasting practice of the kinds described in paragraph [(e)](#DLM157457) of this subsection in any case where the Authority considers it appropriate:
-- (g) To approve, for the purposes of this Act, codes of practice of the kinds described in paragraph [(e)](#DLM157457) of this subsection:
-- (h) To conduct research and publish findings on matters relating to standards in broadcasting.
+- (c) to publicise its procedures in relation to complaints; and
+- (d) to issue to any or all broadcasters, advisory opinions relating to broadcasting standards and ethical conduct in broadcasting; and
+- (e) to encourage the development and observance by broadcasters of codes of broadcasting practice appropriate to the type of broadcasting undertaken by such broadcasters, in relation to—
+  - (i) the protection of children:
+  - (ii) the portrayal of violence:
+  - (iii) fair and accurate programmes and procedures for correcting factual errors and redressing unfairness:
+  - (iv) safeguards against the portrayal of persons in programmes in a manner that encourages denigration of, or discrimination against, sections of the community on account of sex, race, age, disability, or occupational status or as a consequence of legitimate expression of religious, cultural, or political beliefs:
+  - (v) restrictions on the promotion of liquor:
+  - (vi) presentation of appropriate warnings in respect of programmes, including programmes that have been classified as suitable only for particular audiences:
+  - (vii) the privacy of the individual:
+- (f) to develop and issue codes of broadcasting practice of the kinds described in paragraph (e) in any case where the Authority considers it appropriate:
+- (g) to approve, for the purposes of this Act, codes of practice of the kinds described in paragraph (e):
+- (h) to conduct research and publish findings on matters relating to standards in broadcasting.
 
-(2) The Authority shall, in encouraging, under subsection [(1)(e)](#DLM157457) of this section, the development by broadcasters of codes of broadcasting practice, encourage broadcasters to consult with persons having an interest in the subject-matter of those codes.
+(2) The Authority shall, in encouraging, under subsection (1)(e), the development by broadcasters of codes of broadcasting practice, encourage broadcasters to consult with persons having an interest in the subject matter of those codes.
 
-(3) Nothing in subsection [(1)](#DLM157457) of this section shall relate to advertising programmes or any credit in respect of a sponsorship or underwriting arrangement entered into in relation to a programme except where neither the broadcaster nor the advertiser recognise, in relation to a specific complaint, the jurisdiction of the Advertising Standards Complaints Board (a board appointed by the Advertising Standards Authority Incorporated).
+(3) Nothing in subsection (1) shall relate to advertising programmes or any credit in respect of a sponsorship or underwriting arrangement entered into in relation to a programme except where neither the broadcaster nor the advertiser recognise, in relation to a specific complaint, the jurisdiction of the Advertising Standards Complaints Board (a board appointed by the Advertising Standards Authority Incorporated).
 
-(4) When performing its functions under subsection [(1)(e)](#DLM157457), [(f)](#DLM157457), or [(g)](#DLM157457) in relation to a code of practice of the kind described in subsection [(1)(e)(vii)](#DLM157457), the Authority must consult with the Privacy Commissioner appointed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) When performing its functions under subsection (1)(e), (f), or (g) in relation to a code of practice of the kind described in subsection (1)(e)(vii), the Authority must consult with the Privacy Commissioner appointed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
 (5) Except as expressly provided otherwise in this or any other Act, the Authority must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
 
@@ -697,10 +684,11 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 - Section 21(1)(b): substituted, on 20 December 2007, by [section 7](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093334) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 21(1)(ba): inserted, on 20 December 2007, by [section 7](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093334) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
-- Subsection (1)(e)(vii) was inserted, as from 1 July 2000, by section [4(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53457) Broadcasting Amendment Act 2000 (2000 No 3).
-- Subsection (3) was inserted, as from 1 July 1993, by section [5](../1993/69-broadcasting-amendment-act-1993.md#DLM303780) Broadcasting Amendment Act 1993 (1993 No 69).
-- Subsection (4) was inserted, as from 1 July 2000, by section [4(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53457) Broadcasting Amendment Act 2000 (2000 No 3).
-- Subsection (5) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 21(1)(e)(vii): added, on 1 July 2000, by [section 4(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53457) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 21(2): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 21(3): added, on 1 July 1993, by [section 5](../1993/69-broadcasting-amendment-act-1993.md#DLM303780) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 21(4): added, on 1 July 2000, by [section 4(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53457) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 21(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -708,10 +696,10 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 #### 22 Notification and publication of approved codes of broadcasting practice
 
-(1) Where a code of broadcasting practice is issued under section [21(1)(f)](#DLM157457) of this Act or approved under section [21(1)(g)](#DLM157457) of this Act, the Authority shall publish in the *Gazette* as soon as practicable a notice—
+(1) Where a code of broadcasting practice is issued under [section 21(1)(f)](#DLM157457) or approved under [section 21(1)(g)](#DLM157457), the Authority shall publish in the *Gazette* as soon as practicable a notice—
 
-- (a) Stating that the code of broadcasting practice has been so issued or approved; and
-- (b) Indicating where copies of the approved code of broadcasting practice can be purchased.
+- (a) stating that the code of broadcasting practice has been so issued or approved; and
+- (b) indicating where copies of the approved code of broadcasting practice can be purchased.
 
 (2) The Authority shall publish each approved code of broadcasting practice.
 
@@ -721,9 +709,9 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 #### 23 Power of Minister to request Authority to consider matter involving broadcasting standards
 
-(1) Where the Minister considers it is desirable in the public interest to do so, the Minister may refer any matter relating to broadcasting standards to the Authority and require the Authority to consider whether or not it is appropriate to issue an advisory opinion on the matter under section [21(1)(d)](#DLM157457) of this Act.
+(1) Where the Minister considers it is desirable in the public interest to do so, the Minister may refer any matter relating to broadcasting standards to the Authority and require the Authority to consider whether or not it is appropriate to issue an advisory opinion on the matter under [section 21(1)(d)](#DLM157457).
 
-(2) As soon as practicable after referring any matter to the Authority under subsection [(1)](#DLM157463) of this section, the Minister shall publish in the *Gazette* and lay before the House of Representatives a copy of the reference.
+(2) As soon as practicable after referring any matter to the Authority under subsection (1), the Minister shall publish in the *Gazette* and lay before the House of Representatives a copy of the reference.
 
 <a id="DLM157464"></a>
 
@@ -731,7 +719,7 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 <details><summary>Amendment history</summary>
 
-- Sections 24 and 25 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 24: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -743,7 +731,7 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 <details><summary>Amendment history</summary>
 
-- Sections 24 and 25 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 25: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -755,19 +743,19 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 (1) The board of the Authority consists of 4 members, 1 of whom must be appointed as Chairperson.
 
-(1A) One of the members appointed under subsection [(1)](#DLM157468) of this section shall be appointed after consultation by the Minister with such representatives of the broadcasting industry as the Minister thinks fit.
+(1A) One of the members appointed under subsection (1) shall be appointed after consultation by the Minister with such representatives of the broadcasting industry as the Minister thinks fit.
 
-(1B) One of the members appointed under subsection [(1)](#DLM157468) of this section shall be appointed after consultation by the Minister with such representatives of public interest groups in relation to broadcasting as the Minister thinks fit.
+(1B) One of the members appointed under subsection (1) shall be appointed after consultation by the Minister with such representatives of public interest groups in relation to broadcasting as the Minister thinks fit.
 
 (2) The person appointed to be Chairperson of the Authority shall be a barrister or solicitor of not less than 7 years' practice of the High Court, whether or not the person holds or has held judicial office.
 
-(3) Despite clause [9](../2004/115-crown-entities-act-2004.md#DLM331142) of Schedule 5 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), a quorum for a meeting of the board of the Authority is 3 members.
+(3) Despite [clause 9](../2004/115-crown-entities-act-2004.md#DLM331142) of Schedule 5 of the Crown Entities Act 2004, a quorum for a meeting of the board of the Authority is 3 members.
 
-(4) For the purposes of any matter before the Authority, the Authority may co-opt any one or more persons whose qualifications or experience are likely, in the opinion of the Authority, to be of assistance to the Authority in dealing with that matter.
+(4) For the purposes of any matter before the Authority, the Authority may co-opt any 1 or more persons whose qualifications or experience are likely, in the opinion of the Authority, to be of assistance to the Authority in dealing with that matter.
 
 (5) Every person co-opted under this section for the purposes of any matter shall be entitled to take part in the Authority's proceedings in relation to that matter, but shall not be entitled to vote thereon.
 
-(6) Where any person co-opted under this section fails to exercise, in relation to any matter, any right conferred on that person by subsection [(5)](#DLM157468) of this section, that failure shall not affect the validity of any meeting, hearing, or other proceeding of the Authority in respect of that matter.
+(6) Where any person co-opted under this section fails to exercise, in relation to any matter, any right conferred on that person by subsection (5), that failure shall not affect the validity of any meeting, hearing, or other proceeding of the Authority in respect of that matter.
 
 (7) *\[Repealed\]*
 
@@ -775,14 +763,11 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 1 July 1996, by section [10(1)](../1996/53-broadcasting-amendment-act-1996.md#DLM392917) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [10(4)](../1996/53-broadcasting-amendment-act-1996.md#DLM392917) and [(5)](../1996/53-broadcasting-amendment-act-1996.md#DLM392917) of that Act as to the transitional provisions and as to vacancies occurring in the membership of the Authority.
-- Subsection (1) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsections (1A) and (1B) were inserted, as from 1 July 1996, by section [10(1)](../1996/53-broadcasting-amendment-act-1996.md#DLM392917) Broadcasting Amendment Act 1996 (1996 No 53).
-- Subsection (3)(b) was substituted, as from 8 July 1993, by section [6](../1993/69-broadcasting-amendment-act-1993.md#DLM303781) Broadcasting Amendment Act 1993 (1993 No 69).
-- Subsection 3(c) was repealed, as from 8 July 1993, by section [6](../1993/69-broadcasting-amendment-act-1993.md#DLM303781) Broadcasting Amendment Act 1993 (1993 No 69).
-- Subsection (3) was repealed, as from 1 July 1996, by section [10(2)](../1996/53-broadcasting-amendment-act-1996.md#DLM392917) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [10(4)](../1996/53-broadcasting-amendment-act-1996.md#DLM392917) and [(5)](../1996/53-broadcasting-amendment-act-1996.md#DLM392917) of that Act as to the transitional provisions and as to vacancies occurring in the membership of the Authority.
-- Subsection (3) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (7) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 26(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 26(1A): inserted, on 1 July 1996, by [section 10(1)](../1996/53-broadcasting-amendment-act-1996.md#DLM392917) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 26(1B): inserted, on 1 July 1996, by [section 10(1)](../1996/53-broadcasting-amendment-act-1996.md#DLM392917) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 26(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 26(7): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -792,8 +777,7 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 <details><summary>Amendment history</summary>
 
-- Section 27 was substituted, as from 1 July 1996, by section [11](../1996/53-broadcasting-amendment-act-1996.md#DLM392918) Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 27 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 27: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -803,15 +787,16 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 #### 28 Continuation of membership
 
-(1) Where the term of office of a person who is a member of the Authority expires or where a person who is a member of the Authority resigns his or her office, the Minister may request any such person to continue to act as if he or she were a member of the Authority for the purpose of any proceeding in which that person took part and which was commenced before the expiration of his or her term of office or before his or her resignation took effect, as the case may be, and, if any such person agrees to any such request and so acts, he or she shall be deemed, for that purpose and for such period as the Minister determines from time to time, to continue to be a member of the Authority.
+(1) Where the term of office of a person who is a member of the Authority expires or where a person who is a member of the Authority resigns his or her office, the Minister may request any such person to continue to act as if he or she were a member of the Authority for the purpose of any proceeding in which that person took part and that was commenced before the expiration of his or her term of office or before his or her resignation took effect, as the case may be, and, if any such person agrees to any such request and so acts, he or she shall be deemed, for that purpose and for such period as the Minister determines from time to time, to continue to be a member of the Authority.
 
-(2) This section applies despite section [45](../2004/115-crown-entities-act-2004.md#DLM329972) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) This section applies despite [section 45](../2004/115-crown-entities-act-2004.md#DLM329972) of the Crown Entities Act 2004.
 
 1976 No 132 s 63(6); 1982 No 6 s 8(1)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 28(1): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 28(2): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -821,8 +806,7 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 July 1996, by section [10](../1996/53-broadcasting-amendment-act-1996.md#DLM392917) Broadcasting Amendment Act 1996 (1996 No 53) by omitting the words “(other than its functions and powers under Part 6 of this Act)”.
-- Section 29 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 29: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -840,12 +824,13 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 (4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who fails to comply with any rules made under this section.
 
-(5) Rules made under this section shall be deemed to be regulations for the purposes of the Regulations Act 1936.
+(5) Rules made under this section shall be deemed to be regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 1 July 2000, by section [5(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53458) Broadcasting Amendment Act 2000 (2000 No 3).
-- Subsection (3) was substituted, as from 1 July 2000, by section [5(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53458) Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 30(1): substituted, on 1 July 2000, by [section 5(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53458) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 30(3): substituted, on 1 July 2000, by [section 5(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53458) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 30(5): amended, on 19 December 1989, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
 
@@ -853,20 +838,20 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 #### 30A Return on total revenue
 
-(1) Every broadcaster shall, not later than the 31st day of July in each year, give to the Authority a return, for the broadcaster's immediately preceding financial year, of the total revenue derived by that broadcaster in that financial year from broadcasting within New Zealand.
+(1) Every broadcaster shall, not later than 31 July in each year, give to the Authority a return, for the broadcaster's immediately preceding financial year, of the total revenue derived by that broadcaster in that financial year from broadcasting within New Zealand.
 
 (2) The return—
 
-- (a) Shall be in such form and contain such particulars as the Authority may require; and
-- (b) Shall be accompanied by a certificate signed by an auditor and stating whether or not, in that auditor's opinion, the return represents a true and fair statement of the total revenue derived by the broadcaster in the financial year of the broadcaster to which the return relates from broadcasting within New Zealand.
+- (a) shall be in such form and contain such particulars as the Authority may require; and
+- (b) shall be accompanied by a certificate signed by an auditor and stating whether or not, in that auditor's opinion, the return represents a true and fair statement of the total revenue derived by the broadcaster in the financial year of the broadcaster to which the return relates from broadcasting within New Zealand.
 
-(3) Notwithstanding subsection [(2)](#DLM157488) of this section, a broadcaster may in any year satisfy the requirements of subsection [(1)](#DLM157488) of this section by giving to the Authority, not later than the 31st day of July in that year, a copy of the broadcaster's financial statement for the financial year of the broadcaster to which the return relates, being a financial statement that contains a statement of the broadcaster's total revenue for that financial year.
+(3) Notwithstanding subsection (2), a broadcaster may in any year satisfy the requirements of subsection (1) by giving to the Authority, not later than 31 July in that year, a copy of the broadcaster's financial statement for the financial year of the broadcaster to which the return relates, being a financial statement that contains a statement of the broadcaster's total revenue for that financial year.
 
-(4) Where a broadcaster gives to the Authority in accordance with subsection [(3)](#DLM157488) of this section the broadcaster's financial statement for any financial year, the broadcaster's total revenue for that financial year, as stated in that financial statement, will, for the purposes of subsection [(1)](#DLM157488) of this section, be deemed to be the total revenue derived by that broadcaster in that financial year from broadcasting within New Zealand.
+(4) Where a broadcaster gives to the Authority in accordance with subsection (3) the broadcaster's financial statement for any financial year, the broadcaster's total revenue for that financial year, as stated in that financial statement, will, for the purposes of subsection (1), be deemed to be the total revenue derived by that broadcaster in that financial year from broadcasting within New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Sections 30A to 30G were inserted, as from 1 July 1996, by section [13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30A: inserted, on 1 July 1996, by [section 13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 30A heading: amended, on 20 September 2007, by [section 5(1)](../2007/42-broadcasting-amendment-act-2007.md#DLM968040) of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Section 30A(1): amended, on 20 September 2007, by [section 5(2)](../2007/42-broadcasting-amendment-act-2007.md#DLM968040) of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Section 30A(2)(b): amended, on 20 September 2007, by [section 5(3)](../2007/42-broadcasting-amendment-act-2007.md#DLM968040) of the Broadcasting Amendment Act 2007 (2007 No 42).
@@ -879,17 +864,17 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 #### 30B Payment of annual levy
 
-(1) Where a return given to the Authority under section [30A](#DLM157488) of this Act by a broadcaster shows that, in the financial year of the broadcaster to which the return relates, the broadcaster had a total revenue of more than $500,000, that return shall be accompanied by an annual levy calculated in accordance with section [30C](#DLM157492) of this Act.
+(1) Where a return given to the Authority under [section 30A](#DLM157488) by a broadcaster shows that, in the financial year of the broadcaster to which the return relates, the broadcaster had a total revenue of more than $500,000, that return shall be accompanied by an annual levy calculated in accordance with [section 30C](#DLM157492).
 
 (2) The annual levy shall be payable in respect of each financial year of the broadcaster during which programmes are broadcast within New Zealand by the broadcaster.
 
-(3) Where a broadcaster commences broadcasting within New Zealand during the financial year of the broadcaster to which the return under section [30A](#DLM157488) of this Act relates, no annual levy shall be payable by the broadcaster in respect of that financial year.
+(3) Where a broadcaster commences broadcasting within New Zealand during the financial year of the broadcaster to which the return under [section 30A](#DLM157488) relates, no annual levy shall be payable by the broadcaster in respect of that financial year.
 
-(4) The annual levy payable under subsection [(1)](#DLM157490) of this section shall be payable by the broadcaster not later than the 31st day of July of the year in which the return is required to be given to the Authority.
+(4) The annual levy payable under subsection (1) shall be payable by the broadcaster not later than 31 July of the year in which the return is required to be given to the Authority.
 
 <details><summary>Amendment history</summary>
 
-- Sections 30A to 30G were inserted, as from 1 July 1996, by section [13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30B: inserted, on 1 July 1996, by [section 13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 30B(1): amended, on 20 September 2007, by [section 6](../2007/42-broadcasting-amendment-act-2007.md#DLM968041) of the Broadcasting Amendment Act 2007 (2007 No 42).
 
 </details>
@@ -898,19 +883,19 @@ shall be admissible in evidence against any person in any Court or in any inquir
 
 #### 30C Annual levy
 
-The amount of the annual levy payable under section [30B](#DLM157490) of this Act by a broadcaster shall be an amount ascertained in accordance with the following formula:
+The amount of the annual levy payable under [section 30B](#DLM157490) by a broadcaster shall be an amount ascertained in accordance with the following formula:
 
 a × b
 
 where—
 
-- (a) is the broadcaster's total revenue for the financial year of the broadcaster to which the return under section [30A](#DLM157488) of this Act relates; and
+- (a) is the broadcaster's total revenue for the financial year of the broadcaster to which the return under [section 30A](#DLM157488)  relates; and
 - (b) is .00051.
 
 <details><summary>Amendment history</summary>
 
-- Sections 30A to 30G were inserted, as from 1 July 1996, by section [13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 30C: amended, on 20 September 2007, by [section 7](../2007/42-broadcasting-amendment-act-2007.md#DLM968042) of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 30C: inserted, on 1 July 1996, by [section 13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30C formula item a: amended, on 20 September 2007, by [section 7](../2007/42-broadcasting-amendment-act-2007.md#DLM968042) of the Broadcasting Amendment Act 2007 (2007 No 42).
 
 </details>
 
@@ -918,16 +903,16 @@ where—
 
 #### 30D Rebates
 
-(1) The Authority may grant to a broadcaster a rebate in respect of the whole or any part of the annual levy paid by that broadcaster under section [30B](#DLM157490) of this Act.
+(1) The Authority may grant to a broadcaster a rebate in respect of the whole or any part of the annual levy paid by that broadcaster under [section 30B](#DLM157490).
 
 (2) In deciding whether or not to grant a rebate, the Authority shall have regard to—
 
-- (a) Whether or not the broadcaster ceased broadcasting during the financial year of the broadcaster in respect of which the levy was paid; and
-- (b) The levy paid by the broadcaster.
+- (a) whether or not the broadcaster ceased broadcasting during the financial year of the broadcaster in respect of which the levy was paid; and
+- (b) the levy paid by the broadcaster.
 
 <details><summary>Amendment history</summary>
 
-- Sections 30A to 30G were inserted, as from 1 July 1996, by section [13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30D: inserted, on 1 July 1996, by [section 13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) of the Broadcasting Amendment Act 1996 (1996 No 53).
 
 </details>
 
@@ -935,11 +920,11 @@ where—
 
 #### 30E Recovery of levies
 
-Any annual levy that is not paid in accordance with this Act may be recovered from the broadcaster liable at the suit, and in the name, of the Authority in any Court of competent jurisdiction.
+Any annual levy that is not paid in accordance with this Act may be recovered from the broadcaster liable at the suit, and in the name, of the Authority in any court of competent jurisdiction.
 
 <details><summary>Amendment history</summary>
 
-- Sections 30A to 30G were inserted, as from 1 July 1996, by section [13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30E: inserted, on 1 July 1996, by [section 13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) of the Broadcasting Amendment Act 1996 (1996 No 53).
 
 </details>
 
@@ -947,11 +932,11 @@ Any annual levy that is not paid in accordance with this Act may be recovered fr
 
 #### 30F Goods and services tax
 
-The amount of the levy calculated under section [30B](#DLM157490) of this Act is exclusive of any goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+The amount of the levy calculated under [section 30B](#DLM157490) is exclusive of any goods and services tax payable under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
 <details><summary>Amendment history</summary>
 
-- Sections 30A to 30G were inserted, as from 1 July 1996, by section [13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30F: inserted, on 1 July 1996, by [section 13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) of the Broadcasting Amendment Act 1996 (1996 No 53).
 
 </details>
 
@@ -959,11 +944,11 @@ The amount of the levy calculated under section [30B](#DLM157490) of this Act is
 
 #### 30G Offence
 
-Every broadcaster commits an offence and is liable on summary conviction to a fine not exceeding $100,000 who contravenes section [30A](#DLM157488) of this Act.
+Every broadcaster commits an offence and is liable on summary conviction to a fine not exceeding $100,000 who contravenes [section 30A](#DLM157488).
 
 <details><summary>Amendment history</summary>
 
-- Sections 30A to 30G were inserted, as from 1 July 1996, by section [13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 30G: inserted, on 1 July 1996, by [section 13](../1996/53-broadcasting-amendment-act-1996.md#DLM392920) of the Broadcasting Amendment Act 1996 (1996 No 53).
 
 </details>
 
@@ -971,12 +956,11 @@ Every broadcaster commits an offence and is liable on summary conviction to a fi
 
 #### 31 Funds of Authority
 
-The funds of the Authority include all annual levies paid by broadcasters under section [30B](#DLM157490).
+The funds of the Authority include all annual levies paid by broadcasters under [section 30B](#DLM157490).
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (aa) was inserted, as from 1 July 1996, by section [14](../1996/53-broadcasting-amendment-act-1996.md#DLM392921) Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 31 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 31: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -986,7 +970,7 @@ The funds of the Authority include all annual levies paid by broadcasters under 
 
 <details><summary>Amendment history</summary>
 
-- Section 32 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 32: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1002,7 +986,7 @@ The income of the Authority shall be exempt from income tax.
 
 #### 34 Further provisions applying in respect of Authority
 
-The provisions set out in Schedule [1](#DLM158948) to this Act shall apply in respect of the Authority.
+The provisions set out in [Schedule 1](#DLM158948) shall apply in respect of the Authority.
 
 <a id="DLM158010"></a>
 
@@ -1014,14 +998,14 @@ The provisions set out in Schedule [1](#DLM158948) to this Act shall apply in re
 
 (1) There is hereby established a Commission to be called the Broadcasting Commission.
 
-(2) The Commission is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) The Commission is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 (3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Commission except to the extent that this Act expressly provides otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 35(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 35(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1029,30 +1013,39 @@ The provisions set out in Schedule [1](#DLM158948) to this Act shall apply in re
 
 #### 36 Functions of Commission
 
-The functions of the Commission are—
+(1) The primary functions of the Commission are—
 
-- (a) To reflect and develop New Zealand identity and culture by—
-  - (i) Promoting programmes about New Zealand and New Zealand interests; and
-  - (ii) Promoting Maori language and Maori culture; and
-- (b) To maintain and, where the Commission considers that it is appropriate, extend the coverage of television and sound radio broadcasting to New Zealand communities that would otherwise not receive a commercially viable signal; and
-- (c) To ensure that a range of broadcasts is available to provide for the interests of—
-  - (i) Women; and
-  - (ii) Youth; and
-  - (iii) Children; and
-  - (iv) Persons with disabilities; and
-  - (v) Minorities in the community including ethnic minorities; and
-- (ca) To encourage a range of broadcasts that reflects the diverse religious and ethical beliefs of New Zealanders; and
-- (d) To encourage the establishment and operation of archives of programmes that are likely to be of historical interest in New Zealand—
+- (a) to reflect and develop New Zealand identity and culture by—
+  - (i) promoting programmes about New Zealand and New Zealand interests; and
+  - (ii) promoting Maori language and Maori culture; and
+- (b) to maintain and, where the Commission considers that it is appropriate, extend the coverage of television and sound radio broadcasting to New Zealand communities that would otherwise not receive a commercially viable signal; and
+- (c) to ensure that a range of broadcasts is available to provide for the interests of—
+  - (i) women; and
+  - (ii) youth; and
+  - (iii) children; and
+  - (iv) persons with disabilities; and
+  - (v) minorities in the community including ethnic minorities; and
+- (ca) to encourage a range of broadcasts that reflects the diverse religious and ethical beliefs of New Zealanders; and
+- (d) to encourage the establishment and operation of archives of programmes that are likely to be of historical interest in New Zealand—
 
 by making funds available, on such terms and conditions as the Commission thinks fit, for—
 
-- (e) Broadcasting; and
-- (f) The production of programmes to be broadcast; and
-- (g) The archiving of programmes.
+- (e) broadcasting; and
+- (f) the production of programmes to be broadcast; and
+- (g) the archiving of programmes.
+
+(2) The Commission may also make funds available (on the terms and conditions that it thinks fit and, as far as practicable, in a manner consistent with its primary functions) for—
+
+- (a) transmitting on demand; and
+- (b) producing content for transmitting on demand; and
+- (c) archiving content.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was substituted, and paragraph (ca) was inserted, as from 1 July 2000, by section [6](../2000/3-broadcasting-amendment-act-2000.md#DLM53459) Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 36(1): amended, on 14 March 2008, by [section 5(1)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123217) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 36(1)(c): substituted, on 1 July 2000, by [section 6(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53459) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 36(1)(ca): inserted, on 1 July 2000, by [section 6(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53459) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 36(2): added, on 14 March 2008, by [section 5(2)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123217) of the Broadcasting Amendment Act 2008 (2008 No 3).
 
 </details>
 
@@ -1060,18 +1053,30 @@ by making funds available, on such terms and conditions as the Commission thinks
 
 #### 37 Promotion of New Zealand content in programming
 
-The Commission shall, in the exercise of its functions under section [36(a)](#DLM158014) of this Act,—
+The Commission shall, in the exercise of its functions under [sections 36(1)(a)](#DLM158014) and 36(2)(a) and (b),—
 
-- (a) Consult from time to time with—
-  - (i) Persons who have an interest in New Zealand broadcasting and the production of programmes in New Zealand; and
-  - (ii) Representatives of consumer interests in relation to broadcasting; and
-  - (iii) Representatives of Maori interests,—
+- (a) consult from time to time with—
+  - (i) persons who have an interest in New Zealand broadcasting and the production of programmes in New Zealand; and
+  - (ia) persons who have an interest in transmitting on demand in New Zealand and the production of content in New Zealand; and
+  - (ii) representatives of consumer interests in relation to broadcasting and transmitting on demand; and
+  - (iii) representatives of Maori interests,—
 
   being in each case persons or representatives who can, in the opinion of the Commission, assist in the development of the Commission's funding policies; and
 
-- (b) Promote, in its funding of the production of programmes, a sustained commitment by television and radio broadcasters to programming reflecting New Zealand identity and culture; and
-- (c) Ensure that, in its funding of the production of television programmes, reasonable provision is made to assist in the production of drama and documentary programmes; and
-- (d) Ensure that, in its funding of sound radio broadcasting, reasonable provision is made to assist in the production and broadcasting of drama programmes and in the broadcasting of New Zealand music.
+- (b) promote, in its funding of the production of programmes and content, a sustained commitment by—
+  - (i) television and radio broadcasters to programming reflecting New Zealand identity and culture; and
+  - (ii) persons who transmit on demand to content reflecting New Zealand identity and culture; and
+- (c) ensure that, in its funding of the production of television programmes, reasonable provision is made to assist in the production of drama and documentary programmes; and
+- (d) ensure that, in its funding of sound radio broadcasting, reasonable provision is made to assist in the production and broadcasting of drama programmes and in the broadcasting of New Zealand music.
+
+<details><summary>Amendment history</summary>
+
+- Section 37: amended, on 14 March 2008, by [section 6(1)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123218) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 37(a)(ia): inserted, on 14 March 2008, by [section 6(2)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123218) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 37(a)(ii): amended, on 14 March 2008, by [section 6(3)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123218) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 37(b): substituted, on 14 March 2008, by [section 6(4)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123218) of the Broadcasting Amendment Act 2008 (2008 No 3).
+
+</details>
 
 <a id="DLM158017"></a>
 
@@ -1079,7 +1084,7 @@ The Commission shall, in the exercise of its functions under section [36(a)](#DL
 
 <details><summary>Amendment history</summary>
 
-- Section 38 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 38: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1089,15 +1094,26 @@ The Commission shall, in the exercise of its functions under section [36(a)](#DL
 
 #### 39 Matters to be taken into account in relation to funding proposals
 
-The Commission, in assessing any proposal for the Commission to make funds available for broadcasting or for the production of a programme or programmes to be broadcast, shall have regard to—
+The Commission, in assessing any proposal for the Commission to make funds available for broadcasting or transmitting on demand, or for the production of any programme to be broadcast or content to be transmitted on demand, must have regard to—
 
-- (a) The extent to which the persons seeking the funding for the project to which the proposal relates have sought and secured funding or other resources for the project from sources other than the Commission; and
-- (b) The potential size of the audience likely to benefit from the project to which the proposal relates; and
-- (c) In the case of a project to maintain or extend the coverage of television broadcasting or sound radio broadcasting, the extent of the likely benefit to the consumers of broadcasting services affected by the project in relation to the cost of the project; and
-- (d) In the case of a proposal for the production of a programme or programmes, the extent to which the proposed programme or programmes would contribute to—
-  - (i) The Commission meeting its objectives under more than one of the categories specified in paragraphs [(a)](#DLM158014) and [(c)](#DLM158014) of section 36 of this Act; and
-  - (ii) The availability of a balanced range of programmes providing for varied interests in the community; and
-- (e) In the case of a proposal for the production of a programme or programmes, the likelihood that the proposed programme or programmes, if produced, would be broadcast.
+- (a) the extent to which the persons seeking the funding for the project to which the proposal relates have sought and secured funding or other resources for the project from sources other than the Commission; and
+- (b) the potential size of the audience likely to benefit from the project to which the proposal relates; and
+- (c) in the case of a project to maintain or extend the coverage of television broadcasting or sound radio broadcasting, the extent of the likely benefit to the consumers of broadcasting services affected by the project in relation to the cost of the project; and
+- (d) in the case of a proposal for the production of any programme or content, the extent to which the proposed programme or content would contribute to—
+  - (i) the Commission meeting its objectives under more than 1 of the categories specified in [section 36(1)(a) and (c) and (2)(b)](#DLM158014); and
+  - (ii) the availability of a balanced range of programmes and content providing for varied interests in the community; and
+- (e) in the case of a proposal for the production of any programme or content, the likelihood that the proposed programme or content, if produced, would be broadcast or transmitted on demand.
+
+<details><summary>Amendment history</summary>
+
+- Section 39: amended, on 14 March 2008, by [section 7(1)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123219) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 39(d): amended, on 14 March 2008, by [section 7(2)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123219) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 39(d): amended, on 14 March 2008, by [section 7(3)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123219) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 39(d)(i): amended, on 14 March 2008, by [section 7(4)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123219) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 39(d)(ii): amended, on 14 March 2008, by [section 7(5)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123219) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 39(e): substituted, on 14 March 2008, by [section 7(6)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123219) of the Broadcasting Amendment Act 2008 (2008 No 3).
+
+</details>
 
 <a id="DLM158020"></a>
 
@@ -1107,7 +1123,7 @@ The Commission and Te Reo Whakapuaki Irirangi shall, in carrying out their respe
 
 <details><summary>Amendment history</summary>
 
-- Section 39A was inserted, as from 1 July 1993, by section [7](../1993/69-broadcasting-amendment-act-1993.md#DLM303782) Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 39A: inserted, on 1 July 1993, by [section 7](../1993/69-broadcasting-amendment-act-1993.md#DLM303782) of the Broadcasting Amendment Act 1993 (1993 No 69).
 
 </details>
 
@@ -1115,23 +1131,30 @@ The Commission and Te Reo Whakapuaki Irirangi shall, in carrying out their respe
 
 #### 40 Requirements in relation to standards
 
-The Commission shall require from recipients of funding from the Commission in relation to the production of a programme or programmes, in such form as the Commission shall determine, undertakings that the programme or programmes, will be consistent with the standards specified in section [4(1)](#DLM157413) of this Act.
+The Commission shall require from recipients of funding from the Commission in relation to the production of any programme or content for broadcast, in such form as the Commission shall determine, undertakings that the programme or content will be consistent with the standards specified in [section 4(1)](#DLM157413).
+
+<details><summary>Amendment history</summary>
+
+- Section 40: amended, on 14 March 2008, by [section 8(1)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123220) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 40: amended, on 14 March 2008, by [section 8(2)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123220) of the Broadcasting Amendment Act 2008 (2008 No 3).
+
+</details>
 
 <a id="DLM158023"></a>
 
 #### 41 Requirements in relation to equal employment opportunities
 
-The Commission may decline to make funds available under section [36](#DLM158014) of this Act, where it considers that the prospective recipient is not operating an appropriate equal employment opportunities plan in circumstances where it would be practicable for the prospective recipient to do so.
+The Commission may decline to make funds available under [section 36](#DLM158014), where it considers that the prospective recipient is not operating an appropriate equal employment opportunities plan in circumstances where it would be practicable for the prospective recipient to do so.
 
 <a id="DLM158024"></a>
 
 #### 42 Prohibition in relation to certain directions
 
-Nothing in this Act or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) authorises the Commission to give a direction to any person to whom the Commission has made funds available under section [36](#DLM158014) of this Act, in respect of the editorial content of a particular programme.
+Nothing in this Act or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) authorises the Commission to give a direction to any person to whom the Commission has made funds available under [section 36](#DLM158014), in respect of the editorial content of a particular programme.
 
 <details><summary>Amendment history</summary>
 
-- Section 42 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “or the Crown Entities Act 2004” after the words “Nothing in this Act”.
+- Section 42: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1139,11 +1162,11 @@ Nothing in this Act or the [Crown Entities Act 2004](../2004/115-crown-entities-
 
 #### 43 Contracts in relation to use of funds
 
-In making funds available under section [36](#DLM158014) of this Act, the Commission shall, to the extent that, in the opinion of the Commission, it is practicable to do so,—
+In making funds available under [section 36](#DLM158014), the Commission shall, to the extent that, in the opinion of the Commission, it is practicable to do so,—
 
-- (a) Invite competitive proposals for the use of funds made available by the Commission; and
-- (b) Ensure by the terms of contracts that the recipients of the funds are obliged both to attain specified standards of performance and to account for the use of the funds; and
-- (c) Adopt measures to ensure that recipients of funds comply with the terms referred to in paragraph [(b)](#DLM158026) of this section.
+- (a) invite competitive proposals for the use of funds made available by the Commission; and
+- (b) ensure by the terms of contracts that the recipients of the funds are obliged both to attain specified standards of performance and to account for the use of the funds; and
+- (c) adopt measures to ensure that recipients of funds comply with the terms referred to in paragraph (b).
 
 <a id="DLM158027"></a>
 
@@ -1155,8 +1178,8 @@ In making funds available under section [36](#DLM158014) of this Act, the Commis
 
 (2) No responsible Minister or any other Minister, and no person acting by or on behalf of or at the direction of a responsible Minister or any other Minister, may give a direction in respect of—
 
-- (a) A particular programme; or
-- (b) The gathering or presentation of news or the preparation or presentation of current affairs programmes.
+- (a) any programme or content; or
+- (b) the gathering or presentation of news or the preparation or presentation of any current affairs programme or content.
 
 (3) *\[Repealed\]*
 
@@ -1164,13 +1187,13 @@ In making funds available under section [36](#DLM158014) of this Act, the Commis
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (1A) was inserted, as from 1 December 1995, by section [20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) Radio New Zealand Act 1995 (1995 No 52). See regulation 2 Radio New Zealand Act Commencement Order 1995 (SR 1995/226).
-- Subsection (1A) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “, pursuant to subsection (1) of this section,”.
-- Subsection (2) was amended, as from 1 December 1995, by section [20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) Radio New Zealand Act 1995 (1995 No 52) by omitting the words “subsection (1) of”. See regulation 2 Radio New Zealand Act Commencement Order 1995 (SR 1995/226).
-- Subsection (2) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “No responsible Minister or any other Minister, and no person acting by or on behalf of or at the direction of a responsible Minister or any other Minister, may give a direction” for the words “Nothing in this section authorises the Minister to give a direction under that subsection”.
-- Subsection (3) was amended, as from 1 December 1995, by section [20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) Radio New Zealand Act 1995 (1995 No 52) by omitting the words “subsection (1) of”. See regulation 2 Radio New Zealand Act Commencement Order 1995 (SR 1995/226).
-- Subsection (3) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 44(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 44(1A): inserted, on 1 December 1995, by [section 20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) of the Radio New Zealand Act 1995 (1995 No 52).
+- Section 44(1A): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 44(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 44(2)(a): substituted, on 14 March 2008, by [section 9(1)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123221) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 44(2)(b): amended, on 14 March 2008, by [section 9(2)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123221) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 44(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1182,7 +1205,7 @@ The board of the Commission consists of not less than 3, and not more than 6, me
 
 <details><summary>Amendment history</summary>
 
-- Section 45 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 45: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1192,7 +1215,7 @@ The board of the Commission consists of not less than 3, and not more than 6, me
 
 <details><summary>Amendment history</summary>
 
-- Section 46 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 46: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1202,14 +1225,13 @@ The board of the Commission consists of not less than 3, and not more than 6, me
 
 #### 47 Public broadcasting fees
 
-1976 No 132 s 51A; [1986 No 124](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) s [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437)
-
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 24 May 1999, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/63-student-loan-scheme-amendment-act-1996.md) Broadcasting Amendment Act 1999 (1999 No 63) by inserting the words “, until 30 June 2000,”.
-- Section 47 was repealed, as from 1 July 2000, by section [11(a)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) Broadcasting Amendment Act 1999 (1999 No 63). *See* section [8](../1999/63-broadcasting-amendment-act-1999.md#DLM30065) of that Act as to the recovery of money, and section [9](../1999/63-broadcasting-amendment-act-1999.md#DLM30066) of that Act as to the refund of money paid in excess or error.
+- Section 47: repealed, on 1 July 2000, by [section 11(a)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) of the Broadcasting Amendment Act 1999 (1999 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158042"></a>
 
@@ -1217,8 +1239,7 @@ The board of the Commission consists of not less than 3, and not more than 6, me
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was repealed, as from 1 July 2000, by section [11(b)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) Broadcasting Amendment Act 1999 (1999 No 63). *See* section [10](../1999/63-broadcasting-amendment-act-1999.md#DLM30067) of that Act as to the funds of the Commission.
-- Section 48 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 48: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1230,8 +1251,7 @@ The board of the Commission consists of not less than 3, and not more than 6, me
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) was inserted, as from 1 July 1996, by section [15](../1996/53-broadcasting-amendment-act-1996.md#DLM392922) Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 49 was repealed, as from 1 July 2000, by section [11(c)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) Broadcasting Amendment Act 1999 (1999 No 63)
+- Section 49: repealed, on 1 July 2000, by [section 11(c)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) of the Broadcasting Amendment Act 1999 (1999 No 63).
 
 </details>
 
@@ -1243,7 +1263,7 @@ The board of the Commission consists of not less than 3, and not more than 6, me
 
 <details><summary>Amendment history</summary>
 
-- Section 50 was repealed, as from 1 July 2000, by section [11(d)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) Broadcasting Amendment Act 1999 (1999 No 63).
+- Section 50: repealed, on 1 July 2000, by [section 11(d)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) of the Broadcasting Amendment Act 1999 (1999 No 63).
 
 </details>
 
@@ -1261,7 +1281,7 @@ The income of the Commission shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Section 52 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 52: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1271,7 +1291,7 @@ The income of the Commission shall be exempt from income tax.
 
 #### 53 Further provisions applying in respect of Commission
 
-The provisions set out in Schedule [1](#DLM158948) to this Act shall apply in respect of the Commission.
+The provisions set out in [Schedule 1](#DLM158948) shall apply in respect of the Commission.
 
 <a id="DLM158054"></a>
 
@@ -1279,7 +1299,7 @@ The provisions set out in Schedule [1](#DLM158948) to this Act shall apply in re
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
+- Part 4A: inserted, on 1 July 1993, by [section 8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) of the Broadcasting Amendment Act 1993 (1993 No 69).
 
 </details>
 
@@ -1289,27 +1309,37 @@ The provisions set out in Schedule [1](#DLM158948) to this Act shall apply in re
 
 (1) There is hereby established an agency to be called Te Reo Whakapuaki Irirangi.
 
-(2) The Agency is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) The Agency is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 (3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Agency except to the extent that this Act expressly provides otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
-- Subsection (2) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 53A: inserted, on 1 July 1993, by [section 8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53A(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 53A(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 <a id="DLM158060"></a>
 
-#### 53B Function of Te Reo Whakapuaki Irirangi
+#### 53B Functions of Te Reo Whakapuaki Irirangi
 
-The function of Te Reo Whakapuaki Irirangi is to promote Maori language and Maori culture by making funds available, on such terms and conditions as Te Reo Whakapuaki Irirangi thinks fit, for broadcasting and the production of programmes to be broadcast.
+(1) The primary function of Te Reo Whakapuaki Irirangi is to promote Māori language and Māori culture by making funds available, on the terms and conditions that it thinks fit, for—
+
+- (a) broadcasting; and
+- (b) producing programmes for broadcasting; and
+- (c) archiving programmes.
+
+(2) Te Reo Whakapuaki Irirangi may also make funds available (on the terms and conditions that it thinks fit and, as far as practicable, in a manner consistent with its primary function) for—
+
+- (a) transmitting on demand; and
+- (b) producing content for transmitting on demand; and
+- (c) archiving content.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53B: substituted, on 14 March 2008, by [section 10](../2008/3-broadcasting-amendment-act-2008.md#DLM1123222) of the Broadcasting Amendment Act 2008 (2008 No 3).
 
 </details>
 
@@ -1317,11 +1347,13 @@ The function of Te Reo Whakapuaki Irirangi is to promote Maori language and Maor
 
 #### 53C Consultation
 
-Te Reo Whakapuaki Irirangi shall, in the exercise of its function under section [53B](#DLM158060) of this Act, consult from time to time with representatives of Maori interests, broadcasters, and others, being in each case persons or representatives who can, in the opinion of Te Reo Whakapuaki Irirangi, assist in the development of Te Reo Whakapuaki Irirangi's funding policies.
+Te Reo Whakapuaki Irirangi shall, in the exercise of its functions under [section 53B](#DLM158060), consult from time to time with representatives of Maori interests, broadcasters, persons who transmit on demand, and others, being in each case persons or representatives who can, in the opinion of Te Reo Whakapuaki Irirangi, assist in the development of Te Reo Whakapuaki Irirangi's funding policies.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53C: inserted, on 1 July 1993, by [section 8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53C: amended, on 14 March 2008, by [section 11(1)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123224) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 53C: amended, on 14 March 2008, by [section 11(2)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123224) of the Broadcasting Amendment Act 2008 (2008 No 3).
 
 </details>
 
@@ -1331,8 +1363,7 @@ Te Reo Whakapuaki Irirangi shall, in the exercise of its function under section 
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 53D was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 53D: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1342,22 +1373,24 @@ Te Reo Whakapuaki Irirangi shall, in the exercise of its function under section 
 
 #### 53E Matters to be taken into account in relation to funding proposals
 
-Te Reo Whakapuaki Irirangi, in assessing any proposal for Te Reo Whakapuaki Irirangi to make funds available for broadcasting or for the production of a programme or programmes to be broadcast, shall have regard to—
+Te Reo Whakapuaki Irirangi, in assessing any proposal for Te Reo Whakapuaki Irirangi to make funds available for broadcasting or transmitting on demand, or the production of any programme to be broadcast or content to be transmitted on demand, must have regard to—
 
-- (a) The extent to which the persons seeking the funding for the project to which the proposal relates have sought and secured funding or other resources for the project from sources other than Te Reo Whakapuaki Irirangi; and
-- (b) The potential size of the audience likely to benefit from the project to which the proposal relates; and
-- (c) The extent to which the intended audience involved has access to services that have as their primary aim the promotion of Maori language and Maori culture; and
-- (d) In the case of a proposal for the production of a programme or programmes, the extent to which the proposed programme or programmes would contribute to Te Reo Whakapuaki Irirangi meeting its objective under section [53B](#DLM158060) of this Act; and
-- (e) In the case of a proposal for the production of a programme or programmes, the likelihood that the proposed programme or programmes, if produced, would be broadcast; and
+- (a) the extent to which the persons seeking the funding for the project to which the proposal relates have sought and secured funding or other resources for the project from sources other than Te Reo Whakapuaki Irirangi; and
+- (b) the potential size of the audience likely to benefit from the project to which the proposal relates; and
+- (c) the extent to which the intended audience involved has access to services that have as their primary aim the promotion of Maori language and Maori culture; and
+- (d) in the case of a proposal for the production of any programme or content, the extent to which the proposed programme or content would contribute to Te Reo Whakapuaki Irirangi fulfilling its functions under [section 53B](#DLM158060); and
+- (e) in the case of a proposal for the production of any programme or content, the likelihood that the proposed programme or content, if produced, would be broadcast or transmitted on demand; and
 - (f) the needs and preferences of—
-  - (i) children participating in te reo Maori immersion education; and
-  - (ii) all persons learning te reo Maori.
+  - (i) children participating in te reo Māori immersion education; and
+  - (ii) all persons learning te reo Māori.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
-- Paragraph (e) was amended, as from 8 May 2003, by section 59 Maori Television Service (Te Aratuku Whakaata Irirangi Maori) Act 2003 (2003 No 21) by inserting the expression “; and”.
-- Paragraph (f) was inserted, as from 8 May 2003, by section 59 Maori Television Service (Te Aratuku Whakaata Irirangi Maori) Act 2003 (2003 No 21).
+- Section 53E: inserted, on 1 July 1993, by [section 8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53E: amended, on 14 March 2008, by [section 12(1)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123225) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 53E(d): substituted, on 14 March 2008, by [section 12(2)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123225) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 53E(e): substituted, on 14 March 2008, by [section 12(3)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123225) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 53E(f): added, on 8 May 2003, by [section 59](../2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md#DLM194563) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21).
 
 </details>
 
@@ -1365,11 +1398,11 @@ Te Reo Whakapuaki Irirangi, in assessing any proposal for Te Reo Whakapuaki Irir
 
 #### 53F Requirements in relation to standards
 
-Te Reo Whakapuaki Irirangi shall require from recipients of funding from Te Reo Whakapuaki Irirangi in relation to the production of a programme or programmes, in such form as Te Reo Whakapuaki Irirangi shall determine, undertakings that the programme or programmes will be consistent with the standards specified in section [4(1)](#DLM157413) of this Act.
+Te Reo Whakapuaki Irirangi shall require from recipients of funding from Te Reo Whakapuaki Irirangi in relation to the production of a programme or programmes, in such form as Te Reo Whakapuaki Irirangi shall determine, undertakings that the programme or programmes will be consistent with the standards specified in [section 4(1)](#DLM157413).
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53F: inserted, on 1 July 1993, by [section 8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) of the Broadcasting Amendment Act 1993 (1993 No 69).
 
 </details>
 
@@ -1377,11 +1410,11 @@ Te Reo Whakapuaki Irirangi shall require from recipients of funding from Te Reo 
 
 #### 53G Requirements in relation to equal employment opportunities
 
-Te Reo Whakapuaki Irirangi may decline to make funds available under section [53B](#DLM158060) of this Act, where it considers that the prospective recipient is not operating an appropriate equal employment opportunities plan in circumstances where it would be practicable for the prospective recipient to do so.
+Te Reo Whakapuaki Irirangi may decline to make funds available under [section 53B](#DLM158060), where it considers that the prospective recipient is not operating an appropriate equal employment opportunities plan in circumstances where it would be practicable for the prospective recipient to do so.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53G: inserted, on 1 July 1993, by [section 8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) of the Broadcasting Amendment Act 1993 (1993 No 69).
 
 </details>
 
@@ -1389,15 +1422,15 @@ Te Reo Whakapuaki Irirangi may decline to make funds available under section [53
 
 #### 53H Contracts in relation to use of funds
 
-In making funds available under section [53B](#DLM158060) of this Act, Te Reo Whakapuaki Irirangi shall, to the extent that, in the opinion of Te Reo Whakapuaki Irirangi, it is practicable to do so,—
+In making funds available under [section 53B](#DLM158060), Te Reo Whakapuaki Irirangi shall, to the extent that, in the opinion of Te Reo Whakapuaki Irirangi, it is practicable to do so,—
 
-- (a) Invite competitive proposals for the use of funds made available by Te Reo Whakapuaki Irirangi; and
-- (b) Ensure by the terms of contracts that the recipients of the funds are obliged both to attain specified standards of performance and to account for the use of the funds; and
-- (c) Adopt measures to ensure that recipients of funds comply with the terms referred to in paragraph [(b)](#DLM158075) of this section.
+- (a) invite competitive proposals for the use of funds made available by Te Reo Whakapuaki Irirangi; and
+- (b) ensure by the terms of contracts that the recipients of the funds are obliged both to attain specified standards of performance and to account for the use of the funds; and
+- (c) adopt measures to ensure that recipients of funds comply with the terms referred to in paragraph (b).
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53H: inserted, on 1 July 1993, by [section 8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) of the Broadcasting Amendment Act 1993 (1993 No 69).
 
 </details>
 
@@ -1409,9 +1442,7 @@ The board of Te Reo Whakapuaki Irirangi consists of not more than 7 members.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 53I was amended, as from 10 April 2003, by section [3](../2003/14-broadcasting-amendment-act-2003.md#DLM189251) Broadcasting Amendment Act 2003 (2003 No 14) by omitting the words “, after consultation with the Minister of Maori Affairs,”.
-- Section 53I was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 53I: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1421,8 +1452,7 @@ The board of Te Reo Whakapuaki Irirangi consists of not more than 7 members.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
-- Sections 53J and 53K were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 53J: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1434,9 +1464,7 @@ The board of Te Reo Whakapuaki Irirangi consists of not more than 7 members.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
-- Paragraph (b) was repealed, as from 1 July 2000, by section [11(e)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) Broadcasting Amendment Act 1999 (1999 No 63).
-- Sections 53J and 53K were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 53K: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1448,8 +1476,7 @@ The board of Te Reo Whakapuaki Irirangi consists of not more than 7 members.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 53L was repealed, as from 1 July 2000, by section [11(f)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) Broadcasting Amendment Act 1999 (1999 No 63).
+- Section 53L: repealed, on 1 July 2000, by [section 11(f)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) of the Broadcasting Amendment Act 1999 (1999 No 63).
 
 </details>
 
@@ -1461,9 +1488,7 @@ The board of Te Reo Whakapuaki Irirangi consists of not more than 7 members.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
-- Subsection (4) was inserted, as from 1 July 1996, by section [16](../1996/53-broadcasting-amendment-act-1996.md#DLM392923) Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 53M was repealed, as from 1 July 2000, by section [11(g)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) Broadcasting Amendment Act 1999 (1999 No 63).
+- Section 53M: repealed, on 1 July 2000, by [section 11(g)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) of the Broadcasting Amendment Act 1999 (1999 No 63).
 
 </details>
 
@@ -1475,8 +1500,7 @@ The board of Te Reo Whakapuaki Irirangi consists of not more than 7 members.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 53N was repealed, as from 1 July 2000, by section [11(h)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) Broadcasting Amendment Act 1999 (1999 No 63).
+- Section 53N: repealed, on 1 July 2000, by [section 11(h)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) of the Broadcasting Amendment Act 1999 (1999 No 63).
 
 </details>
 
@@ -1490,7 +1514,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53O: inserted, on 1 July 1993, by [section 8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) of the Broadcasting Amendment Act 1993 (1993 No 69).
 
 </details>
 
@@ -1500,8 +1524,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
-- Sections 53P and 53Q were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 53P: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1513,9 +1536,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
-- Subsection (2) was amended, as from 1 July 2000, by section [7](../2000/3-broadcasting-amendment-act-2000.md#DLM53460) Broadcasting Amendment Act 2000 (2000 No 3) by omitting the words “of Communications”.
-- Sections 53P and 53Q were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 53Q: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1525,14 +1546,14 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 #### 53R Further provisions applying in respect of Te Reo Whakapuaki Irirangi
 
-(1) The provisions set out in Schedule [1](#DLM158948) to this Act shall apply in respect of Te Reo Whakapuaki Irirangi as if every reference to the Commission were a reference to Te Reo Whakapuaki Irirangi.
+(1) The provisions set out in [Schedule 1](#DLM158948) shall apply in respect of Te Reo Whakapuaki Irirangi as if every reference to the Commission were a reference to Te Reo Whakapuaki Irirangi.
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section [8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) Broadcasting Amendment Act 1993 (1993 No 69).
-- Subsection (2) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 53R: inserted, on 1 July 1993, by [section 8](../1993/69-broadcasting-amendment-act-1993.md#DLM303783) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 53R(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1544,19 +1565,19 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 (2) The Minister may not give a direction in respect of—
 
-- (a) A specific programme; or
-- (b) The gathering or presentation of news or the preparation or presentation of current affairs programmes.
+- (a) any programme or content; or
+- (b) the gathering or presentation of news or the preparation or presentation of any current affairs programme or content.
 
-(3) Subsection [(2)](#DLM158110) applies despite subpart [1](../2004/115-crown-entities-act-2004.md#DLM330349) of Part 3 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(3) Subsection (2) applies despite [subpart 1](../2004/115-crown-entities-act-2004.md#DLM330349) of Part 3 of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Section 53S was inserted, as from 1 July 2000, by section [8](../2000/3-broadcasting-amendment-act-2000.md#DLM53461) Broadcasting Amendment Act 2000 (2000 No 3).
-- Section 53S was amended, as from 10 April 2003, by section [4(1)](../2003/14-broadcasting-amendment-act-2003.md#DLM189252) Broadcasting Amendment Act 2003 (2003 No 14) by substituting the words “by the Minister” for the words “jointly by the Minister and the Minister of Maori Affairs”.
-- Section 53S was amended, as from 10 April 2003, by section [4(2)](../2003/14-broadcasting-amendment-act-2003.md#DLM189252) Broadcasting Amendment Act 2003 (2003 No 14) by omitting the words “and the Minister of Maori Affairs”.
-- Section 53S was amended, as from 10 April 2003, by section [4(3)](../2003/14-broadcasting-amendment-act-2003.md#DLM189252) Broadcasting Amendment Act 2003 (2003 No 14) by omitting the words “and the Minister of Maori Affairs, acting jointly,”.
-- Subsection (1) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 53S: inserted, on 1 July 2000, by [section 8](../2000/3-broadcasting-amendment-act-2000.md#DLM53461) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 53S(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 53S(2): amended, on 10 April 2003, by [section 4(2)](../2003/14-broadcasting-amendment-act-2003.md#DLM189252) of the Broadcasting Amendment Act 2003 (2003 No 14).
+- Section 53S(2)(a): substituted, on 14 March 2008, by [section 13(1)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123226) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 53S(2)(b): amended, on 14 March 2008, by [section 13(2)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123226) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 53S(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1564,13 +1585,19 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 ## Part 5 Restrictions on broadcasting by overseas persons
 
+<details><summary>Amendment history</summary>
+
+- Part 5: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
+
+</details>
+
 <a id="DLM158118"></a>
 
 #### 54 Interpretation
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 54: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1582,7 +1609,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 55: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1594,7 +1621,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 56: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1606,7 +1633,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 57: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1618,7 +1645,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 58: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1630,7 +1657,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 59: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1642,7 +1669,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 60: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1654,7 +1681,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 61: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1666,7 +1693,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 62: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1678,7 +1705,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 63: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1690,7 +1717,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 64: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1702,7 +1729,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 65: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1714,7 +1741,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 66: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1726,7 +1753,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 67: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1738,7 +1765,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).
+- Section 68: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
 
 </details>
 
@@ -1750,7 +1777,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103). Note: there is no section 78 in the new provisions.
+- Part 6: substituted, on 28 August 1990, by [section 8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 
 </details>
 
@@ -1758,76 +1785,55 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 #### 69 Interpretation
 
-(1) In this Part of this Act, unless the context otherwise requires,—
+(1) In this Part, unless the context otherwise requires,—
 
-**by-election** means a by-election within the meaning of section [3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
+**by-election** means a by-election within the meaning of [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
 
-<details><summary>Amendment history</summary>
+**candidate** has the meaning given to that term by [section 3](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
 
-- by-election: this definition was inserted, as from 7 December 2004, by section [4(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) Broadcasting Amendment Act 2004 (2004 No 100).
-
-</details>
-
-**Candidate** has the meaning given to that term by section [3](../1993/87-electoral-act-1993.md#DLM307525) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
-
-**Constituency candidate** has the meaning given to that term by section [3](../1993/87-electoral-act-1993.md#DLM307525) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
+**constituency candidate** has the meaning given to that term by [section 3](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
 
 **election**—
 
 - (a) means a general election; and
-- (b) includes, in sections [70](#DLM158186), [79](#DLM158492), [79A](#DLM158495), [79C](#DLM158902), and [80](#DLM158909), a by-election
+- (b) includes, in [sections 70](#DLM158186), [79](#DLM158492), [79A](#DLM158495), [79C](#DLM158902), and [80](#DLM158909), a by-election
 
-<details><summary>Amendment history</summary>
+**election period**, in relation to an election, means the period—
 
-- Election: this definition was substituted, as from 7 December 2004, by section [4(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) Broadcasting Amendment Act 2004 (2004 No 100).
+- (a) beginning with writ day; and
+- (b) ending with the close of the day preceding polling day
 
-</details>
+**election programme** means, subject to subsection (2), a programme that—
 
-**Election period**, in relation to an election, means the period—
+- (a) encourages or persuades or appears to encourage or persuade voters to vote for a political party or the election of any person at an election; or
+- (b) encourages or persuades or appears to encourage or persuade voters not to vote for a political party or the election of any person at an election; or
+- (c) advocates support for a candidate or for a political party; or
+- (d) opposes a candidate or a political party; or
+- (e) notifies meetings held or to be held in connection with an election
 
-- (a) Beginning with writ day; and
-- (b) Ending with the close of the day preceding polling day:
+**Electoral Commission** means the Electoral Commission established under [section 4](../1993/87-electoral-act-1993.md#DLM308102) of the Electoral Act 1993
 
-**Election programme** means, subject to subsection [(2)](#DLM158150) of this section, a programme that—
+**free-to-air television broadcasting** means broadcasting of television programmes by means of radio waves propagated in space without artificial guide, where persons wishing to view programmes are not required to pay to do so
 
-- (a) Encourages or persuades or appears to encourage or persuade voters to vote for a political party or the election of any person at an election; or
-- (b) Encourages or persuades or appears to encourage or persuade voters not to vote for a political party or the election of any person at an election; or
-- (c) Advocates support for a candidate or for a political party; or
-- (d) Opposes a candidate or a political party; or
-- (e) Notifies meetings held or to be held in connection with an election:
+**general election** means a general election within the meaning of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
 
-**Electoral Commission** means the Electoral Commission established under section [4](../1993/87-electoral-act-1993.md#DLM308102) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
+**production costs**, in relation to an opening address or a closing address, includes the costs of linking between venues and broadcasting studios
 
-**Free-to-air television broadcasting** means broadcasting of television programmes by means of radio waves propagated in space without artificial guide, where persons wishing to view programmes are not required to pay to do so
-
-**General election** means a general election within the meaning of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
-
-**Production costs**, in relation to an opening address or a closing address, includes the costs of linking between venues and broadcasting studios
-
-**Register** and **Register of Political Parties** means the Register of Political Parties established under section [62(2)](../1993/87-electoral-act-1993.md#DLM308571) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
+**Register** and **Register of Political Parties** means the Register of Political Parties established under [section 62(2)](../1993/87-electoral-act-1993.md#DLM308571) of the Electoral Act 1993
 
 **RNZ** means Radio New Zealand Limited
 
-<details><summary>Amendment history</summary>
-
-- RNZ: this definition was inserted, as from 7 December 2004, by section [4(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) Broadcasting Amendment Act 2004 (2004 No 100).
-
-</details>
-
 **TVNZ** means Television New Zealand Limited.
 
-<details><summary>Amendment history</summary>
-
-- TVNZ: this definition was inserted, as from 7 December 2004, by section [4(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) Broadcasting Amendment Act 2004 (2004 No 100).
-
-</details>
-
-(2) Notwithstanding section [2](#DLM155371) of this Act, for the purposes of the definition of the term **election programme**, the term **programme** includes visual images, whether or not combined with sounds, that consist predominantly of alphanumeric text.
+(2) Notwithstanding [section 2](#DLM155371), for the purposes of the definition of the term election programme, the term **programme** includes visual images, whether or not combined with sounds, that consist predominantly of alphanumeric text.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Section 69 was substituted, as from 1 July 1996, by section [17](../1996/53-broadcasting-amendment-act-1996.md#DLM392924) Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 69: substituted, on 1 July 1996, by [section 17](../1996/53-broadcasting-amendment-act-1996.md#DLM392924) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 69(1) **by-election**: inserted, on 7 December 2004, by [section 4(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 69(1) **election**: substituted, on 7 December 2004, by [section 4(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 69(1) **RNZ**: added, on 7 December 2004, by [section 4(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 69(1) **TVNZ**: added, on 7 December 2004, by [section 4(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -1835,13 +1841,13 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 #### 69A Limited application of this Part to by-elections
 
-(1) Sections [70A to 77A](#DLM158196) do not apply in respect of by-elections.
+(1) [Sections 70A to 77A](#DLM158196) do not apply in respect of by-elections.
 
-(2) If there is any inconsistency between subsection [(1)](#DLM158184) and any other provision in this Part, subsection [(1)](#DLM158184) prevails.
+(2) If there is any inconsistency between subsection (1) and any other provision in this Part, subsection (1) prevails.
 
 <details><summary>Amendment history</summary>
 
-- Section 69A was inserted, as from 7 December 2004, by section [5](../2004/100-broadcasting-amendment-act-2004.md#DLM322697) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 69A: inserted, on 7 December 2004, by [section 5](../2004/100-broadcasting-amendment-act-2004.md#DLM322697) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -1849,41 +1855,41 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 #### 70 Prohibition on paid election programmes
 
-(1) Except as provided in subsections [(2)](#DLM158186) and [(2A)](#DLM158186) of this section, no broadcaster shall permit the broadcasting, within or outside an election period, of an election programme.
+(1) Except as provided in subsections (2) and (2A), no broadcaster shall permit the broadcasting, within or outside an election period, of an election programme.
 
-(2) Nothing in subsection [(1)](#DLM158186) of this section applies in respect of—
+(2) Nothing in subsection (1) applies in respect of—
 
 - (a) an opening address or closing address that is broadcast—
   - (i) for a political party or group of related political parties; and
-  - (ii) by TVNZ or RNZ during time allocated to that political party or group of related political parties under section [73(1)](#DLM158428); or
-- (b) An election programme broadcast for a political party or group of related political parties and paid for with money allocated to that political party or group of related political parties under section [74A](#DLM158437) of this Act; or
-- (c) An election programme—
-  - (i) Broadcast for a fee or other consideration; and
+  - (ii) by TVNZ or RNZ during time allocated to that political party or group of related political parties under [section 73(1)](#DLM158428); or
+- (b) an election programme broadcast for a political party or group of related political parties and paid for with money allocated to that political party or group of related political parties under [section 74A](#DLM158437); or
+- (c) an election programme—
+  - (i) broadcast for a fee or other consideration; and
   - (ii) relating solely to 1 named constituency candidate at an election; and
-  - (iii) Used or appearing to be used to promote or procure the election of the candidate; and
-  - (iv) Broadcast by the candidate or with the candidate's authority within the election period; or
-- (d) Any advertisement placed by the Electoral Commission or by the Chief Registrar of Electors, the Chief Electoral Officer, a Registrar of Electors, a Returning Officer, or other official for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
-- (e) Any non-partisan advertisement broadcast, as a community service, by the broadcaster.
+  - (iii) used or appearing to be used to promote or procure the election of the candidate; and
+  - (iv) broadcast by the candidate or with the candidate's authority within the election period; or
+- (d) any advertisement placed by the Electoral Commission or by the Chief Registrar of Electors, the Chief Electoral Officer, a Registrar of Electors, a Returning Officer, or other official for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
+- (e) any non-partisan advertisement broadcast, as a community service, by the broadcaster.
 
-(2A) Nothing in subsection [(1)](#DLM158186) of this section restricts the amount of money that a political party or group of related political parties may spend on the production costs of an election programme.
+(2A) Nothing in subsection (1) restricts the amount of money that a political party or group of related political parties may spend on the production costs of an election programme.
 
-(2B) Nothing in this Act derogates from section [214B](../1993/87-electoral-act-1993.md#DLM310339) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
+(2B) Nothing in this Act derogates from [section 214B](../1993/87-electoral-act-1993.md#DLM310339) of the Electoral Act 1993.
 
-(3) Nothing in subsection [(1)](#DLM158186) of this section restricts the broadcasting, in relation to an election, of news or of comments or of current affairs programmes.
+(3) Nothing in subsection (1) restricts the broadcasting, in relation to an election, of news or of comments or of current affairs programmes.
 
-(4) For the purposes of subsection [(2)(c)(ii)](#DLM158186), the term **constituency candidate** includes a person who has declared his or her intention of becoming a constituency candidate.
+(4) For the purposes of subsection (2)(c)(ii), the term **constituency candidate** includes a person who has declared his or her intention of becoming a constituency candidate.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Section 70 was substituted, as from 7 July 1993, by section [9](../1993/69-broadcasting-amendment-act-1993.md#DLM303784) Broadcasting Amendment Act 1993 (1993 No 69).
-- Subsection (1) was amended, as from 1 July 1996, by section [18(1)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) Broadcasting Amendment Act 1996 (1996 No 53) by substituting the expression “subsections (2) and (2A)” for the expression “subsection (2)”.
-- Subsection (2)(a) was substituted, as from 7 December 2004, by section [6(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) Broadcasting Amendment Act 2004 (2004 No 100).
-- Subsection (2)(c)(ii) was substituted, as from 7 December 2004, by section [6(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70: substituted, on 8 July 1993, by [section 9](../1993/69-broadcasting-amendment-act-1993.md#DLM303784) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 70(1): amended, on 1 July 1996, by [section 18(1)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70(2)(a): substituted, on 7 December 2004, by [section 6(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70(2)(c)(ii): substituted, on 7 December 2004, by [section 6(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) of the Broadcasting Amendment Act 2004 (2004 No 100).
 - Section 70(2)(c)(iv): amended, on 20 December 2007, by [section 8](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093335) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
-- Subsection (2)(d) was substituted, as from 1 July 1996, by section [18(2)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) Broadcasting Amendment Act 1996 (1996 No 53).
-- Subsections (2A) and (2B) were inserted, as from 1 July 1996, by section [18(3)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) Broadcasting Amendment Act 1996 (1996 No 53).
-- Subsection (4) was inserted, as from 7 December 2004, by section [6(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70(2)(d): substituted, on 1 July 1996, by [section 18(2)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70(2A): inserted, on 1 July 1996, by [section 18(3)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70(2B): inserted, on 1 July 1996, by [section 18(3)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70(4): added, on 7 December 2004, by [section 6(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -1891,16 +1897,15 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 #### 70A Obligation of political parties to give notice to Electoral Commission
 
-(1) In every year in which a Parliament is due to expire, the Electoral Commission shall specify, by notice in the *Gazette*, a date by which any political party that considers that it will qualify for an allocation of time under section [73](#DLM158428) of this Act or of money under section [74A](#DLM158437) of this Act, in respect of the election period that will apply in relation to the general election to be held in that year, must notify the Electoral Commission in writing that it considers itself to be so qualified.
+(1) In every year in which a Parliament is due to expire, the Electoral Commission shall specify, by notice in the *Gazette*, a date by which any political party that considers that it will qualify for an allocation of time under [section 73](#DLM158428) or of money under [section 74A](#DLM158437), in respect of the election period that will apply in relation to the general election to be held in that year, must notify the Electoral Commission in writing that it considers itself to be so qualified.
 
-(2) The date specified under subsection [(1)](#DLM158196) of this section may be a date before the beginning of the election period.
+(2) The date specified under subsection (1) may be a date before the beginning of the election period.
 
-(3) Each political party that considers that it will qualify for an allocation of time under section [73](#DLM158428) of this Act or of money under section [74A](#DLM158437) of this Act in respect of an election period shall notify the Electoral Commission in writing that it considers itself to be so qualified.
+(3) Each political party that considers that it will qualify for an allocation of time under [section 73](#DLM158428) or of money under [section 74A](#DLM158437) in respect of an election period shall notify the Electoral Commission in writing that it considers itself to be so qualified.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
+- Section 70A: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
 
 </details>
 
@@ -1908,40 +1913,38 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 #### 70B Time by which notice must be given
 
-Every notice given under section [70A(3)](#DLM158196) must be given not later than the date specified under section [70A(1)](#DLM158196).
+Every notice given under [section 70A(3)](#DLM158196) must be given not later than the date specified under [section 70A(1)](#DLM158196).
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Section 70B was substituted, as from 7 December 2004, by section [7](../2004/100-broadcasting-amendment-act-2004.md#DLM322901) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70B: substituted, on 7 December 2004, by [section 7](../2004/100-broadcasting-amendment-act-2004.md#DLM322901) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
 <a id="DLM158403"></a>
 
-#### 70C Contents of notice
+#### 70C Particulars of notice
 
-Every notice given under section [70A(3)](#DLM158196) of this Act shall state, among other things,—
+Every notice given under [section 70A(3)](#DLM158196) shall state, among other things,—
 
-- (a) The full name of the political party; and
-- (b) The name and address of the person providing the notice and the capacity in which he or she provides the notice; and
-- (c) Where the person providing the notice is not the Secretary of the political party, the name and address of the Secretary of the political party; and
+- (a) the full name of the political party; and
+- (b) the name and address of the person providing the notice and the capacity in which he or she provides the notice; and
+- (c) where the person providing the notice is not the Secretary of the political party, the name and address of the Secretary of the political party; and
 - (d) *\[Repealed\]*
-- (e) Details of any relationships that may exist between that political party and any other political parties in New Zealand which the Electoral Commission may need to take into account in allocating time or money to political parties; and
-- (f) Either—
-  - (i) That the party is registered on the Register of Political Parties; or
+- (e) details of any relationships that may exist between that political party and any other political parties in New Zealand that the Electoral Commission may need to take into account in allocating time or money to political parties; and
+- (f) either—
+  - (i) that the party is registered on the Register of Political Parties; or
   - (ii) that the party is intending to apply for registration on the Register of Political Parties in order to be registered at the date of dissolution or expiry of Parliament; and
-- (g) whether or not the political party intends to submit a list under section [127](../1993/87-electoral-act-1993.md#DLM309429) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) for the general election to be held in that year.
+- (g) whether or not the political party intends to submit a list under [section 127](../1993/87-electoral-act-1993.md#DLM309429) of the Electoral Act 1993 for the general election to be held in that year.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Paragraph (aa) was inserted, as from 8 July 1993, by section [10](../1993/69-broadcasting-amendment-act-1993.md#DLM303785) Broadcasting Amendment Act 1993 (1993 No 69)
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Paragraph (d) was repealed, as from 7 December 2004, by section [8(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322903) Broadcasting Amendment Act 2004 (2004 No 100).
-- Paragraph (f)(ii) was substituted, as from 7 December 2004, by section [8(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322903) Broadcasting Amendment Act 2004 (2004 No 100).
-- Paragraph (g) was substituted, as from 7 December 2004, by section [8(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322903) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70C: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70C heading: amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 70C(d): repealed, on 7 December 2004, by [section 8(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322903) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70C(e): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 70C(f)(ii): substituted, on 7 December 2004, by [section 8(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322903) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70C(g): substituted, on 7 December 2004, by [section 8(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322903) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -1951,9 +1954,7 @@ Every notice given under section [70A(3)](#DLM158196) of this Act shall state, a
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Section 70D was repealed, as from 7 December 2004, by section [9](../2004/100-broadcasting-amendment-act-2004.md#DLM322904) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70D: repealed, on 7 December 2004, by [section 9](../2004/100-broadcasting-amendment-act-2004.md#DLM322904) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -1969,14 +1970,12 @@ Every notice given under section [70A(3)](#DLM158196) of this Act shall state, a
 
 (3) RNZ must broadcast opening addresses and closing addresses on the service known as National Radio.
 
-(4) Opening addresses and closing addresses must be broadcast in accordance with section [77A](#DLM158485), (which sets out when, and at what time, opening addresses and closing addresses are to be broadcast, and certain other provisions relating to the broad-casting of opening addresses and closing addresses).
+(4) Opening addresses and closing addresses must be broadcast in accordance with [section 77A](#DLM158485) (which sets out when, and at what time, opening addresses and closing addresses are to be broadcast, and certain other provisions relating to the broadcasting of opening addresses and closing addresses).
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Subsection (1A) was inserted, as from 8 July 1993, by section [11](../1993/69-broadcasting-amendment-act-1993.md#DLM303787) Broadcasting Amendment Act 1993 (1993 No 69).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Sections 71 to 73 were substituted, as from 7 December 2004, by section [10](../2004/100-broadcasting-amendment-act-2004.md#DLM322905) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 71: substituted, on 7 December 2004, by [section 10](../2004/100-broadcasting-amendment-act-2004.md#DLM322905) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 71(4): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
 
 </details>
 
@@ -1990,17 +1989,14 @@ Every notice given under section [70A(3)](#DLM158196) of this Act shall state, a
 
 (3) A statement provided in accordance with this section—
 
-- (a) may include proposals for the allocation, to political parties, of the time that will be provided for the broad-casting of opening addresses and closing addresses; and
+- (a) may include proposals for the allocation, to political parties, of the time that will be provided for the broadcasting of opening addresses and closing addresses; and
 - (b) must state any conditions proposed in relation to the scheduling and duration of opening addresses and closing addresses within the time that the broadcaster will provide.
 
-(4) In making proposals under subsection [(3)(a)](#DLM158419), TVNZ or RNZ, as the case requires, must have regard to the provisions of section [75](#DLM158447).
+(4) In making proposals under subsection (3)(a), TVNZ or RNZ, as the case requires, must have regard to the provisions of [section 75](#DLM158447).
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Subsection (2)(ca) was inserted, as from 8 July 1993, by section [12](../1991/69-resource-management-act-1991.md#DLM231949) Broadcasting Amendment Act 1993 (1993 No 69).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Sections 71 to 73 were substituted, as from 7 December 2004, by section [10](../2004/100-broadcasting-amendment-act-2004.md#DLM322905) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 71A: substituted, on 7 December 2004, by [section 10](../2004/100-broadcasting-amendment-act-2004.md#DLM322905) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2008,44 +2004,75 @@ Every notice given under section [70A(3)](#DLM158196) of this Act shall state, a
 
 #### 72 Electoral Commission to refer statements to political parties
 
-(1) As soon as practicable after receiving statements from TVNZ and RNZ in accordance with section [71A](#DLM158419), the Electoral Commission must give a copy of those statements to—
+(1) As soon as practicable after receiving statements from TVNZ and RNZ in accordance with [section 71A](#DLM158419), the Electoral Commission must give a copy of those statements to—
 
-- (a) each political party that has given a notice to the Electoral Commission under section [70A(3)](#DLM158196); and
+- (a) each political party that has given a notice to the Electoral Commission under [section 70A(3)](#DLM158196); and
 - (b) the Minister of Justice.
 
 (2) The Electoral Commission must ensure, as far as practicable, that each of the intended recipients receives copies of the statements on the same day.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Sections 71 to 73 were substituted, as from 7 December 2004, by section [10](../2004/100-broadcasting-amendment-act-2004.md#DLM322905) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 72: substituted, on 7 December 2004, by [section 10](../2004/100-broadcasting-amendment-act-2004.md#DLM322905) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
+
+<a id="DLM1853664"></a>
+
+#### 72A Limits on amount of time
+
+<details><summary>Amendment history</summary>
+
+- Section 72A: repealed, on 28 August 1990, by [section 8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM1853666"></a>
+
+#### 72B Radio election programmes confined to broadcasting stations that broadcast advertising programmes
+
+<details><summary>Amendment history</summary>
+
+- Section 72B: repealed, on 28 August 1990, by [section 8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM158428"></a>
 
 #### 73 Allocation of time to political parties
 
-(1) In respect of each election period, the Electoral Commission must allocate to political parties, in such proportions as the Electoral Commission considers appropriate, the time that TVNZ and RNZ have made available for opening addresses and closing addresses in accordance with section [71A](#DLM158419).
+(1) In respect of each election period, the Electoral Commission must allocate to political parties, in such proportions as the Electoral Commission considers appropriate, the time that TVNZ and RNZ have made available for opening addresses and closing addresses in accordance with [section 71A](#DLM158419).
 
-(2) In allocating time to political parties under subsection [(1)](#DLM158428), the Electoral Commission—
+(2) In allocating time to political parties under subsection (1), the Electoral Commission—
 
-- (a) must consider whether any proposals made under section [71A(3)(a)](#DLM158419) for the allocation of broadcasting time can be adopted either in full or with modifications specified by the Electoral Commission; and
-- (b) must modify proposals made under section [71A(3)(a)](#DLM158419) if, in the opinion of the Electoral Commission, the proposals are not consistent with the provisions of section [75](#DLM158447).
+- (a) must consider whether any proposals made under [section 71A(3)(a)](#DLM158419) for the allocation of broadcasting time can be adopted either in full or with modifications specified by the Electoral Commission; and
+- (b) must modify proposals made under [section 71A(3)(a)](#DLM158419) if, in the opinion of the Electoral Commission, the proposals are not consistent with the provisions of [section 75](#DLM158447).
 
 (3) The Electoral Commission must not allocate any time to an individual political party under this section if that political party has received an allocation of time under this section as part of a group of related political parties.
 
-(4) This section is subject to sections [75](#DLM158447), [75A](#DLM158456), and [76](#DLM158460).
+(4) This section is subject to [sections 75](#DLM158447), [75A](#DLM158456), and [76](#DLM158460).
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Section 73 was substituted, as from 8 July 1993, by section [13](../1993/69-broadcasting-amendment-act-1993.md#DLM303791) Broadcasting Amendment Act 1993 (1993 No 69).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Sections 71 to 73 were substituted, as from 7 December 2004, by section [10](../2004/100-broadcasting-amendment-act-2004.md#DLM322905) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 73: substituted, on 7 December 2004, by [section 10](../2004/100-broadcasting-amendment-act-2004.md#DLM322905) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
+
+<a id="DLM1853669"></a>
+
+#### 73A Obligation of political parties to give notice to Authority
+
+<details><summary>Amendment history</summary>
+
+- Section 73A: repealed, on 28 August 1990, by [section 8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM158433"></a>
 
@@ -2053,15 +2080,13 @@ Every notice given under section [70A(3)](#DLM158196) of this Act shall state, a
 
 (1) The Minister of Justice shall notify the Electoral Commission, in respect of each election period, of the amount of money appropriated by Parliament for the purpose of enabling political parties to meet all or part of the costs of broadcasting election programmes.
 
-(2) Where a general election takes place after the year 1990, an amount of money equal to the amount of public money allocated under section [74A](#DLM158437) or section [77A](#DLM158485) of this Act in respect of the broadcasting of election programmes at the immediately preceding general election shall, unless an Act of Parliament expressly provides otherwise, be deemed to have been appropriated by Parliament for the purpose of enabling political parties to meet all or part of the costs of broadcasting election programmes at the first-mentioned general election.
+(2) Where a general election takes place after the year 1990, an amount of money equal to the amount of public money allocated under [section 74A](#DLM158437) or [section 77A](#DLM158485) in respect of the broadcasting of election programmes at the immediately preceding general election shall, unless an Act of Parliament expressly provides otherwise, be deemed to have been appropriated by Parliament for the purpose of enabling political parties to meet all or part of the costs of broadcasting election programmes at the first-mentioned general election.
 
-(3) Where an amount of money is deemed by subsection [(2)](#DLM158433) of this section to have been appropriated by Parliament for the purpose specified in that subsection, that amount shall be payable out of public money for that purpose without further appropriation than this subsection.
+(3) Where an amount of money is deemed by subsection (2) to have been appropriated by Parliament for the purpose specified in that subsection, that amount shall be payable out of public money for that purpose without further appropriation than this subsection.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Subsection (2) was amended, as from 8 July 1993, by section [14](../1993/69-broadcasting-amendment-act-1993.md#DLM303793) Broadcasting Amendment Act 1993 (1993 No 69) by inserting the words “or section 77A”.
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
+- Section 74: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
 
 </details>
 
@@ -2071,25 +2096,23 @@ Every notice given under section [70A(3)](#DLM158196) of this Act shall state, a
 
 (1) The Electoral Commission shall, in respect of each election period, decide the allocation to political parties of the amount of any money appropriated by Parliament, or deemed to have been appropriated by Parliament, for the purpose of enabling political parties to meet all or part of the costs of broadcasting election programmes during that election period.
 
-(2) The decision made under subsection [(1)](#DLM158437) of this section—
+(2) The decision made under subsection (1)—
 
-- (a) Shall set out the allocations (which shall be in such proportions as the Electoral Commission thinks fit); and
-- (b) May include conditions concerning the manner in which any political party is to expend its allocation.
+- (a) shall set out the allocations (which shall be in such proportions as the Electoral Commission thinks fit); and
+- (b) may include conditions concerning the manner in which any political party is to expend its allocation.
 
-(3) Conditions included in a decision pursuant to subsection [(2)(b)](#DLM158437) of this section may include conditions requiring the political party or group of related political parties to advise the Electoral Commission of the value of election programme bookings made by the political party or group of related political parties.
+(3) Conditions included in a decision pursuant to subsection (2)(b) may include conditions requiring the political party or group of related political parties to advise the Electoral Commission of the value of election programme bookings made by the political party or group of related political parties.
 
-(4) Where the Electoral Commission decides under subsection [(1)](#DLM158437) of this section to allocate a sum of money to a political party, the Electoral Commission shall supply a copy of its decision to—
+(4) Where the Electoral Commission decides under subsection (1) to allocate a sum of money to a political party, the Electoral Commission shall supply a copy of its decision to—
 
-- (a) That political party; and
-- (b) The Secretary for Justice.
+- (a) that political party; and
+- (b) the Secretary for Justice.
 
 (5) The Electoral Commission shall not under this section allocate any money to an individual political party if that political party has received an allocation of money under this section as part of a group of related political parties.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Subsections (1A) and (4) were inserted, as from 8 July 1993, by section [15](../1993/15-child-support-amendment-act-1993.md#DLM293093) Broadcasting Amendment Act 1993 (1993 No 15).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
+- Section 74A: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
 
 </details>
 
@@ -2097,37 +2120,36 @@ Every notice given under section [70A(3)](#DLM158196) of this Act shall state, a
 
 #### 74B Application and payment of allocation
 
-(1) Every political party to which an amount of money is allocated under section [74A](#DLM158437) of this Act—
+(1) Every political party to which an amount of money is allocated under [section 74A](#DLM158437)—
 
-- (a) Shall expend that money only for the purpose of meeting—
-  - (i) The production costs of any election programme broadcast by the political party during the election period; or
-  - (ii) The cost of the broadcasting time of any election programme broadcast by the political party during the election period; and
-- (b) Shall, in expending that money for the purpose specified in paragraph [(a)](#DLM158441) of this subsection, observe any conditions imposed by the Electoral Commission under section [74A](#DLM158437) of this Act.
+- (a) shall expend that money only for the purpose of meeting—
+  - (i) the production costs of any election programme broadcast by the political party during the election period; or
+  - (ii) the cost of the broadcasting time of any election programme broadcast by the political party during the election period; and
+- (b) shall, in expending that money for the purpose specified in paragraph (a), observe any conditions imposed by the Electoral Commission under [section 74A](#DLM158437).
 
-(2) Every political party to which an amount of money is allocated under section [74A](#DLM158437) must ensure that the Electoral Commission receives, no later than 50 working days after the end of the month in which the election was held,—
+(2) Every political party to which an amount of money is allocated under [section 74A](#DLM158437) must ensure that the Electoral Commission receives, no later than 50 working days after the end of the month in which the election was held,—
 
 - (a) all accounts issued to the political party in respect of the expenditure by that political party of its allocation; and
 - (b) any information in relation to those accounts that the Electoral Commission requires.
 
-(2A) No account that is received by the Electoral Commission from a political party after the end of the period specified in subsection [(2)](#DLM158441) may be paid by the Electoral Commission, either in part or in full, from the amount of money allocated to that party under section [74A](#DLM158437).
+(2A) No account that is received by the Electoral Commission from a political party after the end of the period specified in subsection (2) may be paid by the Electoral Commission, either in part or in full, from the amount of money allocated to that party under [section 74A](#DLM158437).
 
-(3) Any account submitted to the Electoral Commission under subsection (2) of this section may be in respect of—
+(3) Any account submitted to the Electoral Commission under subsection (2) may be in respect of—
 
-- (a) The production costs of any election programme broadcast by the political party during the election period; or
-- (b) The cost of the broadcasting time of any election programme broadcast by the political party during the election period; or
-- (c) Both.
+- (a) the production costs of any election programme broadcast by the political party during the election period; or
+- (b) the cost of the broadcasting time of any election programme broadcast by the political party during the election period; or
+- (c) both.
 
 (4) When the Electoral Commission is satisfied in relation to any account that the account or any part of the account should be paid, the Electoral Commission shall, out of money appropriated by Parliament, or deemed to have been appropriated by Parliament, for the purpose of enabling political parties to meet all or part of the costs of broadcasting election programmes during the election period, pay to the person who issued the account the amount approved by the Electoral Commission for payment.
 
-(5) An amount of money that has been allocated to a political party under section [74A](#DLM158437) on or after the commencement of the [Broadcasting Amendment Act 2004](../2004/100-broadcasting-amendment-act-2004.md#DLM322681) and that is not paid out under subsection [(4)](#DLM158441) must be repaid by the Electoral Commission to the Crown.
+(5) An amount of money that has been allocated to a political party under [section 74A](#DLM158437) on or after the commencement of the [Broadcasting Amendment Act 2004](../2004/100-broadcasting-amendment-act-2004.md#DLM322681) and that is not paid out under subsection (4) must be repaid by the Electoral Commission to the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Subsection (2) was substituted, as from 7 December 2004, by section [11(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322910) Broadcasting Amendment Act 2004 (2004 No 100).
-- Subsection (2A) was inserted, as from 7 December 2004, by section [11(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322910) Broadcasting Amendment Act 2004 (2004 No 100).
-- Subsection (5) was inserted, as from 7 December 2004, by section [11(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322910) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 74B: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 74B(2): substituted, on 7 December 2004, by [section 11(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322910) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 74B(2A): inserted, on 7 December 2004, by [section 11(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322910) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 74B(5): added, on 7 December 2004, by [section 11(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322910) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2135,32 +2157,29 @@ Every notice given under section [70A(3)](#DLM158196) of this Act shall state, a
 
 #### 75 Criteria in relation to allocation of time and money to political parties
 
-(1) The Electoral Commission must not allocate any time to a political party under section [73](#DLM158428), or make an allocation of money to a political party under section [74A](#DLM158437), in respect of an election unless—
+(1) The Electoral Commission must not allocate any time to a political party under [section 73](#DLM158428), or make an allocation of money to a political party under [section 74A](#DLM158437), in respect of an election unless—
 
 - (a) that party was registered on the Register of Political Parties at the time of the dissolution of Parliament for the election or, as the case requires, at the time that Parliament expired; and
-- (b) that party has given to the Electoral Commission, in relation to that election, a notice that complies with the requirements of sections [70A(3)](#DLM158196), [70B](#DLM158199), and [70C](#DLM158403).
+- (b) that party has given to the Electoral Commission, in relation to that election, a notice that complies with the requirements of [sections 70A(3)](#DLM158196), [70B](#DLM158199), and [70C](#DLM158403).
 
-(2) The Electoral Commission shall, in allocating time to a political party under section [73](#DLM158428) of this Act or in making under section [74A](#DLM158437) of this Act an allocation of money to a political party, have regard to—
+(2) The Electoral Commission shall, in allocating time to a political party under [section 73](#DLM158428) or in making under [section 74A](#DLM158437) an allocation of money to a political party, have regard to—
 
-- (a) The number of persons who voted at the immediately preceding general election for that party and for candidates belonging to that political party; and
-- (b) The number of persons who voted at any by-election held since the immediately preceding general election for any candidate belonging to that political party; and
+- (a) the number of persons who voted at the immediately preceding general election for that party and for candidates belonging to that political party; and
+- (b) the number of persons who voted at any by-election held since the immediately preceding general election for any candidate belonging to that political party; and
 - (c) the number of members of Parliament who were members of that political party immediately before the dissolution or expiration of Parliament; and
-- (d) Any relationships that exist between a political party and any other political party; and
-- (e) Any other indications of public support for that political party such as the results of public opinion polls and the number of persons who are members of that political party; and
-- (f) The need to provide a fair opportunity for each political party to which subsection [(1)](#DLM158447) of this section applies to convey its policies to the public by the broadcasting of election programmes on television.
+- (d) any relationships that exist between a political party and any other political party; and
+- (e) any other indications of public support for that political party such as the results of public opinion polls and the number of persons who are members of that political party; and
+- (f) the need to provide a fair opportunity for each political party to which subsection (1) applies to convey its policies to the public by the broadcasting of election programmes on television.
 
-(3) Despite anything in subsection [(1)](#DLM158447) or subsection [(2)](#DLM158447), an allocation of time to a political party made under section [73](#DLM158428) in respect of an election period, or a decision made under section [74A](#DLM158437) in respect of an election period, may be made before the beginning of the election period.
+(3) Despite anything in subsection (1) or subsection (2), an allocation of time to a political party made under [section 73](#DLM158428) in respect of an election period, or a decision made under [section 74A](#DLM158437) in respect of an election period, may be made before the beginning of the election period.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Subsection (1)(c) and (1)(d)(ii) was amended, as from 8 July 1993, by section [16](../1993/69-broadcasting-amendment-act-1993.md#DLM303797) Broadcasting Amendment Act 1993 (1993 No 69) by inserting in both paragraphs the words “or group of related political parties”.
-- Subsection (2)(ca) was inserted, as from 8 July 1993, by section [16](../1993/69-broadcasting-amendment-act-1993.md#DLM303797) Broadcasting Amendment Act 1993 (1993 No 69).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Subsection (1) was substituted, as from 7 December 2004, by section [12(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322911) Broadcasting Amendment Act 2004 (2004 No 100).
-- Subsection (2)(c) was substituted, as from 7 December 2004, by section [12(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322911) Broadcasting Amendment Act 2004 (2004 No 100).
-- Subsection (2)(f) was amended, as from 7 December 2004, by section [12(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322911) Broadcasting Amendment Act 2004 (2004 No 100) by substituting the expression “subsection (1)” for the expression “subsection (1)(a)(i)”.
-- Subsection (3) was substituted, as from 7 December 2004, by section [12(4)](../2004/100-broadcasting-amendment-act-2004.md#DLM322911) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 75: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 75(1): substituted, on 7 December 2004, by [section 12(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322911) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 75(2)(c): substituted, on 7 December 2004, by [section 12(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322911) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 75(2)(f): amended, on 7 December 2004, by [section 12(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322911) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 75(3): substituted, on 7 December 2004, by [section 12(4)](../2004/100-broadcasting-amendment-act-2004.md#DLM322911) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2168,30 +2187,28 @@ Every notice given under section [70A(3)](#DLM158196) of this Act shall state, a
 
 #### 75A Consultation with broadcasters
 
-(1) The Electoral Commission must not allocate time under section [73](#DLM158428) or make an allocation of money under section [74A](#DLM158437), or make a determination under section [77A(5)(a)](#DLM158485), unless—
+(1) The Electoral Commission must not allocate time under [section 73](#DLM158428) or make an allocation of money under [section 74A](#DLM158437), or make a determination under [section 77A(5)(a)](#DLM158485), unless—
 
 - (a) the Electoral Commission has—
   - (i) consulted with those broadcasters that are likely to be affected by the allocation or determination; and
   - (ii) provided those broadcasters with the opportunity to give the Electoral Commission their comments on the proposed allocation or determination; and
 - (b) the Electoral Commission has considered those comments (if any).
 
-(2) If the Electoral Commission adopts in full, under section [73](#DLM158428), a proposal made by TVNZ or RNZ under section [71A(3)(a)](#DLM158419), the Electoral Commission is not required by subsection [(1)](#DLM158456) to consult with that broadcaster.
+(2) If the Electoral Commission adopts in full, under [section 73](#DLM158428), a proposal made by TVNZ or RNZ under [section 71A(3)(a)](#DLM158419), the Electoral Commission is not required by subsection (1) to consult with that broadcaster.
 
-(3) If, after complying with subsection [(1)](#DLM158456), the Electoral Commission later modifies an allocation or a determination, the Electoral Commission does not have to provide any broadcaster with a further opportunity to comment on the modified allocation or determination.
+(3) If, after complying with subsection (1), the Electoral Commission later modifies an allocation or a determination, the Electoral Commission does not have to provide any broadcaster with a further opportunity to comment on the modified allocation or determination.
 
-(4) The failure of any broadcaster to make use of the opportunity to consult with, or to give comments to, the Electoral Commission under subsection [(1)](#DLM158456), or to comply with any other request of the Electoral Commission,—
+(4) The failure of any broadcaster to make use of the opportunity to consult with, or to give comments to, the Electoral Commission under subsection (1), or to comply with any other request of the Electoral Commission,—
 
 - (a) does not prevent the Commission making—
-  - (i) an allocation of time under section [73](#DLM158428); or
-  - (ii) an allocation of money under section [74A](#DLM158437); or
-  - (iii) a determination under section [77A(5)(a)](#DLM158485); and
+  - (i) an allocation of time under [section 73](#DLM158428); or
+  - (ii) an allocation of money under [section 74A](#DLM158437); or
+  - (iii) a determination under [section 77A(5)(a)](#DLM158485); and
 - (b) does not affect the validity of any allocation or determination made under any of those sections.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Sections 75A and 76 were substituted, as from 7 December 2004, by section [13](../2004/100-broadcasting-amendment-act-2004.md#DLM322912) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 75A: substituted, on 7 December 2004, by [section 13](../2004/100-broadcasting-amendment-act-2004.md#DLM322912) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2199,29 +2216,27 @@ Every notice given under section [70A(3)](#DLM158196) of this Act shall state, a
 
 #### 76 Consultation with political parties
 
-(1) The Electoral Commission must comply with subsection [(2)](#DLM158460)—
+(1) The Electoral Commission must comply with subsection (2)—
 
-- (a) before allocating time to a political party under section [73](#DLM158428); and
-- (b) before allocating any money under section [74A](#DLM158437); and
-- (c) before making any determination under section [77A(5)(a)](#DLM158485).
+- (a) before allocating time to a political party under [section 73](#DLM158428); and
+- (b) before allocating any money under [section 74A](#DLM158437); and
+- (c) before making any determination under [section 77A(5)(a)](#DLM158485).
 
-(2) Before doing any of the things referred to in subsection [(1)](#DLM158460), the Electoral Commission must grant to every political party that has given a notice to the Electoral Commission under section [70A(3)](#DLM158196) the opportunity to meet with and be heard by the Electoral Commission.
+(2) Before doing any of the things referred to in subsection (1), the Electoral Commission must grant to every political party that has given a notice to the Electoral Commission under [section 70A(3)](#DLM158196) the opportunity to meet with and be heard by the Electoral Commission.
 
-(3) If, after complying with subsection [(2)](#DLM158460), the Electoral Commission later modifies an allocation or a determination, the Electoral Commission does not have to provide any political party with any further opportunity to meet with and be heard by the Electoral Commission.
+(3) If, after complying with subsection (2), the Electoral Commission later modifies an allocation or a determination, the Electoral Commission does not have to provide any political party with any further opportunity to meet with and be heard by the Electoral Commission.
 
-(4) The failure of any political party to make use of the opportunity to meet with and be heard by the Electoral Commission under subsection [(2)](#DLM158460), or to comply with any other request of the Electoral Commission,—
+(4) The failure of any political party to make use of the opportunity to meet with and be heard by the Electoral Commission under subsection (2), or to comply with any other request of the Electoral Commission,—
 
 - (a) does not prevent the Commission making—
-  - (i) an allocation of time under section [73](#DLM158428); or
-  - (ii) an allocation of money under section [74A](#DLM158437); or
-  - (iii) a determination under section [77A(5)(a)](#DLM158485); and
+  - (i) an allocation of time under [section 73](#DLM158428); or
+  - (ii) an allocation of money under [section 74A](#DLM158437); or
+  - (iii) a determination under [section 77A(5)(a)](#DLM158485); and
 - (b) does not affect the validity of any allocation or determination made under any of those sections.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Sections 75A and 76 were substituted, as from 7 December 2004, by section [13](../2004/100-broadcasting-amendment-act-2004.md#DLM322912) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76: substituted, on 7 December 2004, by [section 13](../2004/100-broadcasting-amendment-act-2004.md#DLM322912) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2229,41 +2244,38 @@ Every notice given under section [70A(3)](#DLM158196) of this Act shall state, a
 
 #### 76A Power of Electoral Commission to vary allocations
 
-(1) If, after any allocation is made under section [73](#DLM158428) or section [74A](#DLM158437) of this Act,—
+(1) If, after any allocation is made under [section 73](#DLM158428) or [section 74A](#DLM158437),—
 
-- (a) A broadcaster in respect of which an allocation of time has been made ceases to be a broadcaster; or
-- (b) A political party does not accept any allocation of time under section [73](#DLM158428) of this Act or any allocation of money under section [74A](#DLM158437) of this Act; or
-- (c) The party ceases to be registered; or
-- (d) The party fails to submit a list of candidates for election to the seats reserved for those members of Parliament elected from lists pursuant to section [127](../1993/87-electoral-act-1993.md#DLM309429) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
-- (da) the party fails to comply with any conditions imposed by the Electoral Commission under section [74A(2)(b)](#DLM158437) requiring the political party or group of related political parties to advise the Electoral Commission of the value of election programme bookings made by the political party or group of related parties; or.
-- (e) The relationship of the party with any other political party has changed to a significant extent; or
+- (a) a broadcaster in respect of which an allocation of time has been made ceases to be a broadcaster; or
+- (b) a political party does not accept any allocation of time under [section 73](#DLM158428) or any allocation of money under [section 74A](#DLM158437); or
+- (c) the party ceases to be registered; or
+- (d) the party fails to submit a list of candidates for election to the seats reserved for those members of Parliament elected from lists pursuant to [section 127](../1993/87-electoral-act-1993.md#DLM309429) of the Electoral Act 1993; or
+- (da) the party fails to comply with any conditions imposed by the Electoral Commission under [section 74A(2)(b)](#DLM158437) requiring the political party or group of related political parties to advise the Electoral Commission of the value of election programme bookings made by the political party or group of related parties; or
+- (e) the relationship of the party with any other political party has changed to a significant extent; or
 - (f) *\[Repealed\]*
 
-the Electoral Commission may, subject to subsection [(4)](#DLM158464) of this section, vary the allocation under section [73](#DLM158428) or section [74A](#DLM158437) of this Act, as the case may require.
+the Electoral Commission may, subject to subsection (4), vary the allocation under [section 73](#DLM158428) or [section 74A](#DLM158437), as the case may require.
 
 (2) The varying of any allocation pursuant to this section shall not require the Electoral Commission to grant to any political party the opportunity to meet with and be heard by the Electoral Commission.
 
 (3) The Electoral Commission shall, in varying any allocation pursuant to this section, have regard to—
 
-- (a) The views of political parties received by the Electoral Commission in the course of consultations undertaken in accordance with section [76](#DLM158460) of this Act; and
-- (b) Such of the matters referred to in sections [73](#DLM158428), [74A](#DLM158437), and [75](#DLM158447) of this Act, as the case may require.
+- (a) the views of political parties received by the Electoral Commission in the course of consultations undertaken in accordance with [section 76](#DLM158460); and
+- (b) such of the matters referred to in [sections 73](#DLM158428), [74A](#DLM158437), and [75](#DLM158447), as the case may require.
 
-(4) Where effect has been given in whole or in part to an allocation made under section [73](#DLM158428) or section [74A](#DLM158437) of this Act to a political party, the Electoral Commission shall not vary the allocation pursuant to this section unless—
+(4) Where effect has been given in whole or in part to an allocation made under [section 73](#DLM158428) or [section 74A](#DLM158437) to a political party, the Electoral Commission shall not vary the allocation pursuant to this section unless—
 
-- (a) The registration of that political party is cancelled under section [70](../1993/87-electoral-act-1993.md#DLM308804) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
-- (b) the secretary of a political party has failed to submit a list of candidates for election under section [127](../1993/87-electoral-act-1993.md#DLM309429) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
+- (a) the registration of that political party is cancelled under [section 70](../1993/87-electoral-act-1993.md#DLM308804) of the Electoral Act 1993; or
+- (b) the secretary of a political party has failed to submit a list of candidates for election under [section 127](../1993/87-electoral-act-1993.md#DLM309429) of the Electoral Act 1993.
 - (c) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Subsection (1)(aa) of the previous section 76A was inserted, as from 8 July 1993, by section [17(1)](../1993/69-broadcasting-amendment-act-1993.md#DLM303799) Broadcasting Amendment Act 1993 (1993 No 69).
-- Subsections (1)(b) and (4)(b) were amended, as from 8 July 1993, by section [17(2)](../1993/69-broadcasting-amendment-act-1993.md#DLM303799) Broadcasting Amendment Act 1993 (1993 No 69) by inserting the words “or group of related political parties” in both places where they occur.
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Subsection (1)(da) was inserted, as from 7 December 2004, by section [14(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322915) Broadcasting Amendment Act 2004 (2004 No 100).
-- Subsection (1)(f) was repealed, as from 7 December 2004, by section [14(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322915) Broadcasting Amendment Act 2004 (2004 No 100).
-- Subsection (4)(b) was substituted, as from 7 December 2004, by section [14(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322915) Broadcasting Amendment Act 2004 (2004 No 100).
-- Subsection (4)(c) was repealed, as from 7 December 2004, by section [14(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322915) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 76A(1)(da): inserted, on 7 December 2004, by [section 14(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322915) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A(1)(f): repealed, on 7 December 2004, by [section 14(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322915) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A(4)(b): substituted, on 7 December 2004, by [section 14(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322915) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A(4)(c): repealed, on 7 December 2004, by [section 14(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322915) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2271,17 +2283,17 @@ the Electoral Commission may, subject to subsection [(4)](#DLM158464) of this se
 
 #### 76B Recovery of money from political party
 
-(1) Where effect has been given in whole or in part to an allocation made under section [74A](#DLM158437) of this Act and the Electoral Commission, acting under section [76A](#DLM158464) of this Act varies that allocation, the Electoral Commission may determine that the whole or part of the money paid by or on behalf of the political party or to the political party as a result of that allocation be repaid to the Crown by the political party.
+(1) Where effect has been given in whole or in part to an allocation made under [section 74A](#DLM158437) and the Electoral Commission, acting under [section 76A](#DLM158464), varies that allocation, the Electoral Commission may determine that the whole or part of the money paid by or on behalf of the political party or to the political party as a result of that allocation be repaid to the Crown by the political party.
 
-(2) Where the Electoral Commission makes a determination under subsection [(1)](#DLM158473) of this section,—
+(2) Where the Electoral Commission makes a determination under subsection (1),—
 
-- (a) The Electoral Commission shall give a copy of that determination to both the political party and the Secretary for Justice; and
-- (b) The Secretary for Justice may recover from the political party as a debt due to the Crown the amount specified in the determination as being repayable to the Crown by the political party.
+- (a) the Electoral Commission shall give a copy of that determination to both the political party and the Secretary for Justice; and
+- (b) the Secretary for Justice may recover from the political party as a debt due to the Crown the amount specified in the determination as being repayable to the Crown by the political party.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 70A to 76B were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
+- Section 76B: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 76B(1): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
 
 </details>
 
@@ -2291,46 +2303,45 @@ the Electoral Commission may, subject to subsection [(4)](#DLM158464) of this se
 
 (1) This section applies if, at the time Parliament is dissolved or expires, either—
 
-- (a) the Electoral Commission has not specified a date under section [70A(1)](#DLM158196) in respect of the election period that will apply in relation to the next general election; or
+- (a) the Electoral Commission has not specified a date under [section 70A(1)](#DLM158196) in respect of the election period that will apply in relation to the next general election; or
 - (b) the Electoral Commission has specified such a date, but that date has not yet passed.
 
 (2) If this section applies,—
 
-- (a) this Part applies subject to the modifications specified in section [76D](#DLM158479); and
-- (b) any notice given by the Electoral Commission under section [70A(1)](#DLM158196) must be disregarded.
+- (a) this Part applies subject to the modifications specified in [section 76D](#DLM158479); and
+- (b) any notice given by the Electoral Commission under [section 70A(1)](#DLM158196) must be disregarded.
 
 <details><summary>Amendment history</summary>
 
-- Section 76C was inserted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Section 76C was substituted, as from 7 December 2004, by section [15](../2004/100-broadcasting-amendment-act-2004.md#DLM322916) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76C: substituted, on 7 December 2004, by [section 15](../2004/100-broadcasting-amendment-act-2004.md#DLM322916) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
 <a id="DLM158479"></a>
 
-#### 76D Modifications to application of this Part if section [76C](#DLM158476) applies
+#### 76D Modifications to application of this Part if section 76C applies
 
-(1) At the earliest available opportunity, the Electoral Commission must specify, by notice in the *Gazette*, a date by which any political party that considers it will qualify for an allocation of time under section [73](#DLM158428) or of money under section [74A](#DLM158437), in respect of the election period that will apply in relation to the general election, must notify the Electoral Commission that it considers itself to be so qualified.
+(1) At the earliest available opportunity, the Electoral Commission must specify, by notice in the *Gazette*, a date by which any political party that considers it will qualify for an allocation of time under [section 73](#DLM158428) or of money under [section 74A](#DLM158437), in respect of the election period that will apply in relation to the general election, must notify the Electoral Commission that it considers itself to be so qualified.
 
-(2) Each political party that considers it will qualify for an allocation of time under section [73](#DLM158428) or of money under section [74A](#DLM158437) must notify the Electoral Commission, by any means that the party considers appropriate, that it considers itself to be so qualified.
+(2) Each political party that considers it will qualify for an allocation of time under [section 73](#DLM158428) or of money under [section 74A](#DLM158437) must notify the Electoral Commission, by any means that the party considers appropriate, that it considers itself to be so qualified.
 
-(3) For the purposes of subsection [(2)](#DLM158479) and despite section [75(1)](#DLM158447), a party is eligible for an allocation of time under section [73](#DLM158428) or of money under section [74A](#DLM158437) if—
+(3) For the purposes of subsection (2) and despite [section 75(1)](#DLM158447), a party is eligible for an allocation of time under [section 73](#DLM158428) or of money under [section 74A](#DLM158437) if—
 
 - (a) that party was registered on the Register of Political Parties at the time of the dissolution of Parliament for the election or, as the case requires, at the time that Parliament expired; and
-- (b) no later than the date specified under subsection [(1)](#DLM158479), that party gives to the Electoral Commission, in relation to the election, a notice that complies with the requirements of subsection [(4)](#DLM158479).
+- (b) no later than the date specified under subsection (1), that party gives to the Electoral Commission, in relation to the election, a notice that complies with the requirements of subsection (4).
 
-(4) The requirements referred to in subsection [(3)(b)](#DLM158479) are—
+(4) The requirements referred to in subsection (3)(b) are—
 
-- (a) the notice must comply with the requirements of subsection [(2)](#DLM158479):
-- (b) the notice must comply with the requirements of paragraphs [(a)](#DLM158403), [(b)](#DLM158403), [(c)](#DLM158403), [(e)](#DLM158403), and [(g)](#DLM158403) of section 70C.
+- (a) the notice must comply with the requirements of subsection (2):
+- (b) the notice must comply with the requirements of paragraphs (a), (b), (c), (e), and (g) of [section 70C](#DLM158403).
 
-(5) The Electoral Commission may set, for the consultation required under section [75A(1)(a)](#DLM158456), any time period that is reasonable in the circumstances.
+(5) The Electoral Commission may set, for the consultation required under [section 75A(1)(a)](#DLM158456), any time period that is reasonable in the circumstances.
 
-(6) The Electoral Commission may require any political party that wishes to make use of the opportunity to meet with and be heard by the Electoral Commission under section [76(2)](#DLM158460) to make use of that opportunity within any reasonable period of time that the Electoral Commission specifies.
+(6) The Electoral Commission may require any political party that wishes to make use of the opportunity to meet with and be heard by the Electoral Commission under [section 76(2)](#DLM158460) to make use of that opportunity within any reasonable period of time that the Electoral Commission specifies.
 
 <details><summary>Amendment history</summary>
 
-- Section 76D was inserted, as from 7 December 2004, by section [15](../2004/100-broadcasting-amendment-act-2004.md#DLM322916) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76D: inserted, on 7 December 2004, by [section 15](../2004/100-broadcasting-amendment-act-2004.md#DLM322916) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2338,9 +2349,9 @@ the Electoral Commission may, subject to subsection [(4)](#DLM158464) of this se
 
 #### 77 Broadcasting of opening addresses and closing addresses
 
-(1) TVNZ and RNZ must act in accordance with the allocations of time under section [73](#DLM158428) applying to them.
+(1) TVNZ and RNZ must act in accordance with the allocations of time under [section 73](#DLM158428) applying to them.
 
-(2) Subsection [(3)](#DLM158481) applies if there is a dispute between any of the following concerning the time at which any election programme is to be broadcast free of charge:
+(2) Subsection (3) applies if there is a dispute between any of the following concerning the time at which any election programme is to be broadcast free of charge:
 
 - (a) any broadcaster and any political party; or
 - (b) any broadcaster and any other broadcaster; or
@@ -2353,9 +2364,7 @@ the Electoral Commission may, subject to subsection [(4)](#DLM158464) of this se
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 77 to 80 were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Sections 77 and 77A were substituted, as from 7 December 2004, by section [15](../2004/100-broadcasting-amendment-act-2004.md#DLM322916) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 77: substituted, on 7 December 2004, by [section 15](../2004/100-broadcasting-amendment-act-2004.md#DLM322916) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2363,7 +2372,7 @@ the Electoral Commission may, subject to subsection [(4)](#DLM158464) of this se
 
 #### 77A Opening addresses and closing addresses
 
-(1) Opening addresses and closing addresses for which time has been allocated to political parties under section [73](#DLM158428) must be broadcast between 7 pm and 9 pm.
+(1) Opening addresses and closing addresses for which time has been allocated to political parties under [section 73](#DLM158428) must be broadcast between 7 pm and 9 pm.
 
 (2) All closing addresses must be broadcast on the same night in the last week of the election period.
 
@@ -2382,19 +2391,28 @@ the Electoral Commission may, subject to subsection [(4)](#DLM158464) of this se
 
 (5) The Electoral Commission must—
 
-- (a) determine each amount to be paid to TVNZ or RNZ on account of the production costs of every opening address and every closing address broadcast under section [71](#DLM158414); and
+- (a) determine each amount to be paid to TVNZ or RNZ on account of the production costs of every opening address and every closing address broadcast under [section 71](#DLM158414); and
 - (b) pay that amount to the person who issued the account for the production costs of the opening address or closing address.
 
-(6) Each amount paid under subsection [(5)(b)](#DLM158485) must be paid out of public money appropriated by Parliament (or deemed by section [74(2)](#DLM158433) to have been appropriated by Parliament) for the purpose specified in section [74(1)](#DLM158433).
+(6) Each amount paid under subsection (5)(b) must be paid out of public money appropriated by Parliament (or deemed by [section 74(2)](#DLM158433) to have been appropriated by Parliament) for the purpose specified in section 74(1).
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103). The amending authority did not insert a new section 78.
-- Section 77A was substituted, as from 8 July 1993, by section [18](../1993/69-broadcasting-amendment-act-1993.md#DLM304201) Broadcasting Amendment Act 1993 (1993 No 69).
-- Sections 77 to 80 were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Sections 77 and 77A were substituted, as from 7 December 2004, by section [15](../2004/100-broadcasting-amendment-act-2004.md#DLM322916) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 77A: substituted, on 7 December 2004, by [section 15](../2004/100-broadcasting-amendment-act-2004.md#DLM322916) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
+
+<a id="DLM1861913"></a>
+
+#### 77B Duration of television programmes
+
+<details><summary>Amendment history</summary>
+
+- Section 77B: repealed, on 28 August 1990, by [section 8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM158490"></a>
 
@@ -2402,7 +2420,7 @@ the Electoral Commission may, subject to subsection [(4)](#DLM158464) of this se
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103). The amending authority did not insert a new section 78.
+- Section 78: repealed, on 10 March 1990, by section 13 of the Broadcasting Amendment Act 1990 (1990 No 2).
 
 </details>
 
@@ -2412,12 +2430,11 @@ the Electoral Commission may, subject to subsection [(4)](#DLM158464) of this se
 
 #### 79 Programme standards in relation to election programmes
 
-Nothing in section [4(1)(d)](#DLM157413) of this Act applies in relation to an election programme broadcast pursuant to this Part of this Act.
+Nothing in [section 4(1)(d)](#DLM157413) applies in relation to an election programme broadcast pursuant to this Part.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 77 to 80 were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
+- Section 79: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
 
 </details>
 
@@ -2427,10 +2444,10 @@ Nothing in section [4(1)(d)](#DLM157413) of this Act applies in relation to an e
 
 (1) No broadcaster shall broadcast election programmes on television—
 
-- (a) During the hours between 6 am and noon on—
+- (a) during the hours between 6 am and noon on—
   - (i) Sunday; or
   - (ii) Anzac Day; or
-- (b) On—
+- (b) on—
   - (i) Christmas Day; or
   - (ii) Good Friday; or
   - (iii) Easter Sunday.
@@ -2443,8 +2460,7 @@ Nothing in section [4(1)(d)](#DLM157413) of this Act applies in relation to an e
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 77 to 80 were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
+- Section 79A: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
 
 </details>
 
@@ -2458,9 +2474,8 @@ Nothing in section [4(1)(d)](#DLM157413) of this Act applies in relation to an e
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 77 to 80 were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Subsection (1) was amended, as from 7 December 2004, by section [16](../2004/100-broadcasting-amendment-act-2004.md#DLM322921) Broadcasting Amendment Act 2004 (2004 No 100) by omitting the words “, whether by way of a reply under section 71A of this Act or otherwise,”.
+- Section 79B: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 79B(1): amended, on 7 December 2004, by [section 16](../2004/100-broadcasting-amendment-act-2004.md#DLM322921) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2483,10 +2498,7 @@ Nothing in section [4(1)(d)](#DLM157413) of this Act applies in relation to an e
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Section 79C was amended, as from 8 July 1993, by section [19](../1993/69-broadcasting-amendment-act-1993.md#DLM304203) Broadcasting Amendment Act 1993 (1993 No 69) by substituting the expression “10” for the expression “5”.
-- Sections 77 to 80 were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Section 79C was substituted, as from 7 December 2004, by section [17](../2004/100-broadcasting-amendment-act-2004.md#DLM322922) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 79C: substituted, on 7 December 2004, by [section 17](../2004/100-broadcasting-amendment-act-2004.md#DLM322922) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2494,11 +2506,11 @@ Nothing in section [4(1)(d)](#DLM157413) of this Act applies in relation to an e
 
 #### 79D Returns to be available for public inspection
 
-The Electoral Commission must, not later than 3 working days after it receives a statement under section [79C](#DLM158902), make the statement available for public inspection, without payment, at any time between 9 am and 4 pm, on any day on which the office of the Electoral Commission is open.
+The Electoral Commission must, not later than 3 working days after it receives a statement under [section 79C](#DLM158902), make the statement available for public inspection, without payment, at any time between 9 am and 4 pm, on any day on which the office of the Electoral Commission is open.
 
 <details><summary>Amendment history</summary>
 
-- Section 79D was inserted, as from 7 December 2004, by section [17](../2004/100-broadcasting-amendment-act-2004.md#DLM322922) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 79D: inserted, on 7 December 2004, by [section 17](../2004/100-broadcasting-amendment-act-2004.md#DLM322922) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2508,18 +2520,17 @@ The Electoral Commission must, not later than 3 working days after it receives a
 
 Every person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 who—
 
-- (a) Fails to comply with section [70](#DLM158186) or section [77(1)](#DLM158481) or section [79A](#DLM158495) or section [79B](#DLM158498) or section [79C](#DLM158902) of this Act; or
-- (b) In an election period,—
-  - (i) Broadcasts an election programme for or on behalf of a political party; or
-  - (ii) Arranges for the broadcasting of an election programme for or on behalf of a political party—
+- (a) fails to comply with [section 70](#DLM158186) or [section 77(1)](#DLM158481) or [section 79A](#DLM158495) or [section 79B](#DLM158498) or [section 79C](#DLM158902); or
+- (b) in an election period,—
+  - (i) broadcasts an election programme for or on behalf of a political party; or
+  - (ii) arranges for the broadcasting of an election programme for or on behalf of a political party—
 
-  other than pursuant to, and in conformity with, this Part of this Act.
+other than pursuant to, and in conformity with, this Part.
 
 <details><summary>Amendment history</summary>
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section [8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 77 to 80 were substituted, as from 1 July 1996, by section [19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) Broadcasting Amendment Act 1996 (1996 No 53). *See* section [24](../1996/53-broadcasting-amendment-act-1996.md#DLM392932) of that Act as to the transitional provisions.
-- Paragraph (a) was amended, as from 7 December 2004, by section [18](../2004/100-broadcasting-amendment-act-2004.md#DLM322925) Broadcasting Amendment Act 2004 (2004 No 100) by omitting the words “or section 77(2)”.
+- Section 80: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 80(a): amended, on 7 December 2004, by [section 18](../2004/100-broadcasting-amendment-act-2004.md#DLM322925) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2527,11 +2538,11 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 80A Duty to report suspected offences
 
-Where the Electoral Commission believes that any person has committed an offence against section [80](#DLM158909), the Electoral Commission must report to the police the facts upon which that belief is based.
+Where the Electoral Commission believes that any person has committed an offence against [section 80](#DLM158909), the Electoral Commission must report to the Police the facts upon which that belief is based.
 
 <details><summary>Amendment history</summary>
 
-- Section 80A was inserted, as from 7 December 2004, by section [19](../2004/100-broadcasting-amendment-act-2004.md#DLM322926) Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 80A: inserted, on 7 December 2004, by [section 19](../2004/100-broadcasting-amendment-act-2004.md#DLM322926) of the Broadcasting Amendment Act 2004 (2004 No 100).
 
 </details>
 
@@ -2543,31 +2554,31 @@ Where the Electoral Commission believes that any person has committed an offence
 
 #### 81 Advertising hours
 
-(1) Subject to subsection [(4)](#DLM158916) of this section, no broadcaster shall broadcast advertising programmes on television—
+(1) Subject to subsection (4), no broadcaster shall broadcast advertising programmes on television—
 
-- (a) During the hours between 6am and noon on—
+- (a) during the hours between 6 am and noon on—
   - (i) Sunday; or
   - (ii) Anzac Day; or
-- (b) On—
+- (b) on—
   - (i) Christmas Day; or
   - (ii) Good Friday; or
   - (iii) Easter Sunday.
 
-(2) Subject to subsection [(4)](#DLM158916) of this section, no broadcaster shall broadcast advertising programmes on sound radio on—
+(2) Subject to subsection (4), no broadcaster shall broadcast advertising programmes on sound radio on—
 
 - (a) Christmas Day; or
 - (b) Good Friday; or
 - (c) Easter Sunday.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 who contravenes subsection [(1)](#DLM158916) or subsection [(2)](#DLM158916) of this section.
+(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 who contravenes subsection (1) or subsection (2).
 
 (4) Nothing in this section prevents the inclusion in any programme broadcast on television or sound radio of a credit in respect of a sponsorship or underwriting arrangement entered into in relation to that programme.
 
 (5) Nothing in this section applies to any programme broadcast on television, where the signal for that programme—
 
-- (a) Originates outside New Zealand; and
-- (b) Is produced and transmitted simultaneously to both New Zealand audiences and audiences outside New Zealand; and
-- (c) Is targeted primarily at audiences outside New Zealand.
+- (a) originates outside New Zealand; and
+- (b) is produced and transmitted simultaneously to both New Zealand audiences and audiences outside New Zealand; and
+- (c) is targeted primarily at audiences outside New Zealand.
 
 (6) Nothing in this section prevents the broadcasting of advertising programmes on any broadcasting service that is primarily directed at persons temporarily resident in holiday accommodation.
 
@@ -2575,7 +2586,8 @@ Where the Electoral Commission believes that any person has committed an offence
 
 <details><summary>Amendment history</summary>
 
-- Subsections (5) and (6) were inserted, as from 8 July 1993, by section [20](../1993/69-broadcasting-amendment-act-1993.md#DLM304205) Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 81(5): added, on 8 July 1993, by [section 20](../1993/69-broadcasting-amendment-act-1993.md#DLM304205) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 81(6): added, on 8 July 1993, by [section 20](../1993/69-broadcasting-amendment-act-1993.md#DLM304205) of the Broadcasting Amendment Act 1993 (1993 No 69).
 
 </details>
 
@@ -2583,22 +2595,21 @@ Where the Electoral Commission believes that any person has committed an offence
 
 #### 82 Regulations
 
-1976 No 132 s 98(ja), (jb), (k); [1986 No 124](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) s [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437)
-
 <details><summary>Amendment history</summary>
 
-- Paragraph (aa) was inserted, as from 1 July 1996, by section [20](../1996/53-broadcasting-amendment-act-1996.md#DLM392927) Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 82 was repealed, as from 1 July 2000, by section [11(i)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) Broadcasting Amendment Act 1999 (1999 No 63).
+- Section 82: repealed, on 1 July 2000, by [section 11(i)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) of the Broadcasting Amendment Act 1999 (1999 No 63).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM158921"></a>
 
-#### 83 Amendment to [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)
+#### 83 Amendment to Commerce Act 1986
 
 <details><summary>Amendment history</summary>
 
-- Section 83 was repealed, as from 1 January 1991, by section [46](../1990/41-commerce-amendment-act-1990.md#DLM210900) Commerce Amendment Act 1990 (1990 No 41).
+- Section 83: repealed, on 1 January 1991, by [section 46](../1986/5-commerce-act-1986.md#DLM88416) of the Commerce Amendment Act 1990 (1990 No 41).
 
 </details>
 
@@ -2608,26 +2619,17 @@ Where the Electoral Commission believes that any person has committed an offence
 
 #### 84 Amendment to State-Owned Enterprises Amendment Act 1987
 
-(1) The State-Owned Enterprises Amendment Act 1987 is hereby amended by repealing so much of Part [C](#DLM158948) of Schedule 1 as relates to—
+(1)–(2) *Amendment(s) incorporated in the Act(s).*
 
-- (a) The amendment to section 76(3) of the Broadcasting Act 1976 that occurs first in that Part:
-- (b) Section 76A(2) of the Broadcasting Act 1976:
-- (c) The amendment to section 76A(5) of the Broadcasting Act 1976 that was made in that Part in association with the amendment to section 76A(2) of that Act:
-- (d) The amendment to section 77(2) of the Broadcasting Act 1976 that occurs second in that Part:
-- (e) Section 78(1) of the Broadcasting Act 1976:
-- (f) The amendment to section 81(4) of the Broadcasting Act 1976 that occurs first in that Part.
-
-(2) The [Trade and Industry Act Repeal Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) is hereby amended, as from its commencement, by omitting from Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) the item relating to the State-Owned Enterprises Amendment Act 1987.
-
-(3) This section shall be deemed to have come into force on the 1st day of December 1988.
+(3) This section shall be deemed to have come into force on 1 December 1988.
 
 <a id="DLM158924"></a>
 
-#### 85 Amendment to [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)
+#### 85 Amendment to State-Owned Enterprises Act 1986
 
 <details><summary>Amendment history</summary>
 
-- Section 85 was repealed, as from 21 December 1992, by section [42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) Public Finance Amendment Act (1992 No 142).
+- Section 85: repealed, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
 
 </details>
 
@@ -2637,62 +2639,38 @@ Where the Electoral Commission believes that any person has committed an offence
 
 #### 86 Amendment to Telecommunications Act 1987
 
-(1) Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of the [Telecommunications Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) is hereby amended by inserting, before the definition of the term **corporation**, the following definition:
-
-> **Broadcasting** has the meaning given to that term by section 2 of the Broadcasting Act 1989:.
-
-(2) Section [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of the [Telecommunications Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) (as inserted by section 4 of the Telecommunications Amendment Act 1988) is hereby amended by repealing subsection (2), and substituting the following subsection:
-
-> (2) Where the Minister is satisfied that a declaration is necessary to enable a person to commence or carry on a business of providing—
->
-> - (a) Facilities for telecommunication between 10 or more other persons, being facilities enabling at least 10 of those persons to communicate with each other; or
-> - (b) Facilities for broadcasting to 500 or more other persons, being facilities that enable programmes to be transmitted along a line or lines to each of those persons,—
->
-> the Minister shall make a recommendation under subsection (3) of this section.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md).*
 
 <a id="DLM158928"></a>
 
 #### 87 Amendment to State-Owned Enterprises Amendment Act (No 4) 1988
 
-The State-Owned Enterprises Amendment Act (No 4) 1988 is hereby amended by repealing section 7, and substituting the following section:
-
-> #### 7 Ministers of the Crown not to give certain directions
->
-> (1) Nothing in this Act or the principal Act authorises any Minister of the Crown to give a direction to Radio New Zealand Limited, or Television New Zealand Limited, or any subsidiary of Radio New Zealand Limited or Television New Zealand Limited, or any director or officer or employee of Radio New Zealand Limited or Television New Zealand Limited or any such subsidiary, in respect of—
->
-> - (a) A particular programme or a particular allegation or a particular complaint; or
-> - (b) The gathering or presentation of news or the preparation or presentation of current affairs programmes; or
-> - (c) The responsibility of Radio New Zealand Limited or Television New Zealand Limited for programme standards.
->
-> (2) No director of Radio New Zealand Limited or Television New Zealand Limited or of any subsidiary of Radio New Zealand Limited or Television New Zealand Limited, may be removed for any reason relating to—
->
-> - (a) A particular programme or a particular allegation or a particular complaint; or
-> - (b) The gathering or presentation of news or the preparation or presentation of current affairs programmes; or
-> - (c) The responsibility of Radio New Zealand Limited or Television New Zealand Limited for programme standards.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM158930"></a>
 
 #### 88 Consequential amendments
 
-The enactments specified in Schedule [2](#DLM158994) to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments specified in [Schedule 2](#DLM158994) are hereby amended in the manner indicated in that schedule.
 
 <a id="DLM158931"></a>
 
 #### 89 Repeals and savings
 
-(1) The enactments specified in Schedule [3](#DLM158999) to this Act are hereby repealed.
+(1) The enactments specified in [Schedule 3](#DLM158999) are hereby repealed.
 
-(2) Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal of the Broadcasting Amendment Act (No 2) 1988 does not affect the amendments made by section 15 of that Act to—
+(2) Without limiting the provisions of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), it is hereby declared that the repeal of the Broadcasting Amendment Act (No 2) 1988 does not affect the amendments made by section 15 of that Act to—
 
 - (a) *\[Repealed\]*
-- (b) The [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002); and
-- (c) The Queen Elizabeth the Second Arts Council of New Zealand Act 1974; and
-- (d) The [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
-- (e) The Civil Defence Act 1983.
+- (b) the [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002); and
+- (c) the Queen Elizabeth the Second Arts Council of New Zealand Act 1974; and
+- (d) the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
+- (e) the Civil Defence Act 1983.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a) was repealed, as from 1 January 1995, by section [236(2)](../1994/143-copyright-act-1994.md#DLM347117) Copyright Act 1994 (1994 No 143).
+- Section 89(2): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
+- Section 89(2)(a): repealed, on 1 January 1995, by [section 236(2)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
 
 </details>
 
@@ -2700,7 +2678,7 @@ The enactments specified in Schedule [2](#DLM158994) to this Act are hereby amen
 
 #### 90 Revocations
 
-The regulations and order specified in Schedule [4](#DLM159200) to this Act are hereby revoked.
+The regulations and order specified in [Schedule 4](#DLM159200) are hereby revoked.
 
 <a id="DLM158934"></a>
 
@@ -2708,7 +2686,7 @@ The regulations and order specified in Schedule [4](#DLM159200) to this Act are 
 
 <details><summary>Amendment history</summary>
 
-- Section 91 was repealed, as from 1 July 2000, by section [11(j)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) Broadcasting Amendment Act 1999 (1999 No 63).
+- Section 91: repealed, on 1 July 2000, by [section 11(j)](../1999/63-broadcasting-amendment-act-1999.md#DLM30068) of the Broadcasting Amendment Act 1999 (1999 No 63).
 
 </details>
 
@@ -2718,91 +2696,61 @@ The regulations and order specified in Schedule [4](#DLM159200) to this Act are 
 
 #### 92 Transitional provision in relation to broadcasting station levies
 
-(1) Within 2 months after the expiration of the quarter ending on the 30th day of June 1989, every person who was at any time in that quarter the holder of a warrant for a private broadcasting station to which regulation 10(2)(a) or regulation 10(2)(c) of the Broadcasting Regulations 1977 applied shall send to the Broadcasting Tribunal a return of the gross income of that station for that quarter.
+<details><summary>Amendment history</summary>
 
-(2) The return shall be in such form and contain such particulars as were, on the 30th day of June 1989, specified in the rules of the Broadcasting Tribunal under regulation 7 of the Broadcasting Regulations 1977, and shall be audited in accordance with those rules.
+- Section 92: repealed, on 14 March 2008, by [section 15(a)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123229) of the Broadcasting Amendment Act 2008 (2008 No 3).
 
-(3) On receipt of the return, the Broadcasting Tribunal shall assess the levy payable under those regulations by the maker of the return in respect of the quarter to which the return relates. The Broadcasting Tribunal shall credit to the maker of the return the total of the amounts paid by it in respect of that quarter in accordance with regulation 11 of the Broadcasting Regulations 1977 and any amount of levy overpaid by it shall forthwith be refunded to it by the Broadcasting Tribunal, and any amount of levy remaining payable by it to the Broadcasting Tribunal shall forthwith be paid by it to the Broadcasting Tribunal.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM158937"></a>
 
 #### 93 Transitional provisions in relation to Broadcasting Tribunal
 
-(1) Notwithstanding the repeals and revocations effected by this Act, the Broadcasting Tribunal shall remain in office until the close of the 31st day of December 1989 for the purpose of—
-
-- (a) Exercising its functions in relation to broadcasting station levies that became payable before the 1st day of July 1989 or are payable under section [92](#DLM158936) of this Act:
-- (b) Hearing and determining any application for—
-  - (i) A warrant under the Broadcasting Act 1976; or
-  - (ii) An amendment to a warrant under the Broadcasting Act 1976,—
-
-  being an application in relation to which the Broadcasting Tribunal has, before the 1st day of July 1989, commenced receiving evidence:
-
-- (c) Completing or perfecting any matter arising from an appeal or from an application for judicial review.
-
-(2) Notwithstanding the repeals and revocations effected by this Act, the Broadcasting Tribunal shall remain in office until the close of the 31st day of January 1990 for the purpose of exercising its functions in relation to any complaints arising from a programme broadcast on or before the 30th day of June 1989.
-
-(3) Nothing in this section limits the provisions of the Acts Interpretation Act 1924.
-
 <details><summary>Amendment history</summary>
 
-- Section 93 was substituted, as from 19 December 1989, by section [139(3)](148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148).
+- Section 93: repealed, on 14 March 2008, by [section 15(b)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123229) of the Broadcasting Amendment Act 2008 (2008 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158939"></a>
 
 #### 94 Transitional provisions in relation to appeals under Broadcasting Act 1976
 
-(1) Notwithstanding the repeals and revocations effected by this Act, all appeals which, before the 1st day of July 1989, have been made under section 84 of the Broadcasting Act 1976 and which have not been completed or determined before that date shall be completed or determined as if this Act had not been passed.
+<details><summary>Amendment history</summary>
 
-(2) Notwithstanding the repeals and revocations effected by this Act, the members of the Broadcasting Tribunal who were in office immediately before the commencement of this Act shall continue in office until the close of the 31st day of December 1989 for the purpose of any appeal to which subsection [(1)](#DLM158939) of this section applies, and, for that purpose, the Broadcasting Tribunal, as so continued, may exercise, as if the Broadcasting Act 1976 and the regulations revoked by this Act were still in force, such of its powers and functions, including the power to issue warrants under section 71 of the Broadcasting Act 1976, as are necessary.
+- Section 94: repealed, on 14 March 2008, by [section 15(c)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123229) of the Broadcasting Amendment Act 2008 (2008 No 3).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM158940"></a>
 
 #### 95 Transitional provision in relation to radio apparatus licences
 
-(1) Where any person is, at the close of the 30th day of June 1989, the holder of a warrant in force under the Broadcasting Act 1976, that person shall, on the expiration of the radio apparatus licence issued under the [Telecommunications Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) under which the person exercised the person's rights under the warrant, have the right, upon payment of the fee prescribed by regulations made under the [Telecommunications Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) for the purpose, to have that licence revalidated for the period of 1 year beginning with the expiration of that licence.
-
-(2) Where the Broadcasting Tribunal decides on or after the 1st day of July 1989 that any application for a warrant under the Broadcasting Act 1976 should be granted, the person to whom the warrant would have been issued but for the repeal of that Act shall, upon payment of the fee prescribed by regulations made under the [Telecommunications Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) for the purpose, have the right to be granted under that Act the radio apparatus licence that would have been issued to that person to enable that person to exercise the rights that that person would have had under the warrant (which licence shall expire at the end of the period of 1 year beginning with the date on which the fee is paid).
-
-(3) Nothing in this section limits the power of the chief executive of the Ministry of Economic Development,—
-
-- (a) Under section [23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of the [Telecommunications Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md), to include in any licence to which subsection [(1)](#DLM158940) or subsection [(2)](#DLM158940) of this section applies, such terms, conditions, and restrictions as the chief executive of the Ministry of Economic Development thinks fit; or
-- (b) Under regulation 15 of the Radio Regulations 1987, to revoke any licence to which subsection [(1)](#DLM158940) or subsection [(2)](#DLM158940) of this section applies or to modify the terms, conditions, or restrictions which apply to that licence.
-
-(4) Where—
-
-- (a) The Broadcasting Tribunal decided, before the close of the 30th day of June 1989, that any application for a warrant under the Broadcasting Act 1976 should be granted; but
-- (b) The warrant was not issued to any person before the close of that day,—
-
-subsection [(2)](#DLM158940) of this section shall apply in relation to the person to whom the warrant would have been issued but for the repeal of that Act as if the decision of the Tribunal had been made on or after the 1st day of July 1989.
-
-(5) Where any decision made by the Broadcasting Tribunal (whether made on, before, or after the 1st day of July 1989) is to the effect that any application by any person for a warrant under the Broadcasting Act 1976 should be granted, and that the warrant should be issued to that person in substitution for a warrant already held by that person (in this subsection referred to as the substituted warrant), nothing in subsection [(1)](#DLM158940) or subsection [(2)](#DLM158940) of this section shall entitle that person to be granted a radio apparatus licence under the [Radiocommunications Act 1989](148-radiocommunications-act-1989.md#DLM195575) in respect of the substituted warrant after the substituted warrant has ceased to be in force.
-
-(6) Where, in respect of any radio apparatus licence—
-
-- (a) That is revalidated pursuant to subsection [(1)](#DLM158940) of this section, or that any person is entitled to have revalidated pursuant to that subsection; or
-- (b) That is granted to any person pursuant to subsection [(2)](#DLM158940) of this section, or that any person is entitled to have granted to them pursuant to that subsection,—
-
-any person becomes entitled, pursuant to any provision of Part [16](148-radiocommunications-act-1989.md#DLM197931) of the [Radiocommunications Act 1989](148-radiocommunications-act-1989.md#DLM195575), to be granted a licence under section [48(b)](148-radiocommunications-act-1989.md#DLM196937) of that Act, subsections [(1)](#DLM158940) and [(2)](#DLM158940) of this section shall cease to apply in respect of that radio apparatus licence.
-
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended, as from 7 September 2000, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words “chief executive of the Ministry of Economic Development” for the words “Secretary of Commerce”.
-- Subsection (4) was substituted, as from 19 December 1989, by section [139(3)](148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148).
-- Subsections (5) and (6) were inserted, as from 19 December 1989, by section [139(3)](148-radiocommunications-act-1989.md#DLM197930) Radiocommunications Act 1989 (1989 No 148).
+- Section 95: repealed, on 14 March 2008, by [section 15(d)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123229) of the Broadcasting Amendment Act 2008 (2008 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158944"></a>
 
 #### 96 Final Report of Broadcasting Tribunal
 
-(1) As soon as practicable after the 31st day of December 1989, the persons who were the members of the Broadcasting Tribunal immediately before the close of that day shall send to the Minister a report of its operations for the period beginning with the 1st day of April 1989 and ending with the close of the 31st day of December 1989.
+<details><summary>Amendment history</summary>
 
-(2) The report shall be called the Final Report of the Broadcasting Tribunal.
+- Section 96: repealed, on 14 March 2008, by [section 15(e)](../2008/3-broadcasting-amendment-act-2008.md#DLM1123229) of the Broadcasting Amendment Act 2008 (2008 No 3).
 
-(3) A copy of the Final Report of the Broadcasting Tribunal shall be laid before the House of Representatives by the Minister as soon as practicable after its receipt by the Minister.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM158945"></a>
 
@@ -2810,7 +2758,7 @@ any person becomes entitled, pursuant to any provision of Part [16](148-radiocom
 
 <details><summary>Amendment history</summary>
 
-- Section 97 was repealed, as from 6 April 2004, by section [36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) New Zealand Symphony Orchestra Act 2004 (2004 No 20).
+- Section 97: repealed, on 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
 
 </details>
 
@@ -2820,15 +2768,15 @@ any person becomes entitled, pursuant to any provision of Part [16](148-radiocom
 
 #### 98 Transitional provision in relation to restrictions on broadcasting by overseas persons
 
-(1) Subject to subsection [(2)](#DLM158947) of this section, any approval given by the Broadcasting Tribunal before the 1st day of July 1989 under any provision of Part 5 of the Broadcasting Regulations 1977 so far as it is subsisting or in force at the time of the revocation of those regulations and could have been given by the Minister under Part [5](#DLM158117) of this Act shall continue to have effect as if it had been given by the Minister under the corresponding provision of Part [5](#DLM158117) of this Act, and as if that provision had been in force when the approval was given.
+(1) Subject to subsection (2), any approval given by the Broadcasting Tribunal before 1 July 1989 under any provision of Part 5 of the Broadcasting Regulations 1977 so far as it is subsisting or in force at the time of the revocation of those regulations and could have been given by the Minister under [Part 5](#DLM158117) shall continue to have effect as if it had been given by the Minister under the corresponding provision of Part 5, and as if that provision had been in force when the approval was given.
 
-(2) Any approval that has effect by virtue of subsection [(1)](#DLM158947) of this section may at any time be withdrawn by the Minister; and any condition subject to which any such approval was given may from time to time be revoked, varied, or added to by the Minister.
+(2) Any approval that has effect by virtue of subsection (1) may at any time be withdrawn by the Minister; and any condition subject to which any such approval was given may from time to time be revoked, varied, or added to by the Minister.
 
 <a id="DLM158948"></a>
 
 ## Schedule 1 Provisions applying in respect of Broadcasting Standards Authority and Broadcasting Commission
 
-Sections [34](#DLM158009), [53](#DLM158053)
+[ss 34](#DLM158009), [53](#DLM158053)
 
 <a id="DLM158949"></a>
 
@@ -2836,8 +2784,7 @@ Sections [34](#DLM158009), [53](#DLM158053)
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 January 2002, by section [70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “inability to perform the functions of the office” for the word “disability”.
-- Clauses 1 to 7 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2849,7 +2796,7 @@ Sections [34](#DLM158009), [53](#DLM158053)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 7 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2861,7 +2808,7 @@ Sections [34](#DLM158009), [53](#DLM158053)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 7 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2873,7 +2820,7 @@ Sections [34](#DLM158009), [53](#DLM158053)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 7 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 4: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2885,7 +2832,7 @@ Sections [34](#DLM158009), [53](#DLM158053)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 7 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2897,7 +2844,7 @@ Sections [34](#DLM158009), [53](#DLM158053)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 1 to 7 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2909,9 +2856,7 @@ Sections [34](#DLM158009), [53](#DLM158053)
 
 <details><summary>Amendment history</summary>
 
-- Clause 7 was substituted, as from 1 February 1994, by section [145](../1993/82-human-rights-act-1993.md#DLM305710) Human Rights Act 1993 (1993 No 82).
-- Subclause (2) was inserted, as from 1 January 2002, by section [71](../2001/96-human-rights-amendment-act-2001.md#DLM122581) Human Rights Amendment Act 2001 (2001 No 96).
-- Clauses 1 to 7 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 7: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2925,8 +2870,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clause 8 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “for any of the officers or employees of the Authority or the Commission or”.
-- Clause 8 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “approved by the Minister of Finance for the purposes of this clause”.
+- Schedule 1 clause 8: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2936,7 +2880,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clauses 9 to 14 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2948,7 +2892,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clauses 9 to 14 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2960,7 +2904,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clauses 9 to 14 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 11: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2968,12 +2912,11 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <a id="DLM158975"></a>
 
-#### 11A Crown Entity
+#### 11A Crown entity
 
 <details><summary>Amendment history</summary>
 
-- Clause 11A was inserted, as from 21 December 1992, by section [42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) Public Finance Amendment Act 1992 (1992 No 142).
-- Clauses 9 to 14 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 11A: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2985,8 +2928,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clause 12(1) was amended, as from 8 July 1993, by section [21(a)](../1993/69-broadcasting-amendment-act-1993.md#DLM304206) Broadcasting Amendment Act 1993 (1993 No 69) by substituting the word “shall” for the words “and the Commission shall each”.
-- Clauses 9 to 14 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2998,9 +2940,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “Companies Act 1993” for the words “Companies Act 1955”.
-- Clause 13 was substituted, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
-- Clauses 9 to 14 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 13: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3012,9 +2952,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clause 14 was substituted, as from 21 December 1992, by section [42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) Public Finance Amendment Act 1992 (1992 No 142).
-- Clause 14 was amended, as from 8 July 1993, pursuant to section [21(b)](../1993/69-broadcasting-amendment-act-1993.md#DLM304206) Broadcasting Amendment Act 1993 (1993 No 69) by substituting the word “shall” for the words “and the Commission shall”, and by omitting the word “each”.
-- Clauses 9 to 14 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 14: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3026,7 +2964,7 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 <details><summary>Amendment history</summary>
 
-- Clause 15 was repealed, as from 8 July 1993, by section [21(c)](../1993/69-broadcasting-amendment-act-1993.md#DLM304206) Broadcasting Amendment Act 1993 (1993 No 69).
+- Schedule 1 clause 15: repealed, on 8 July 1993, by [section 21(c)](../1993/69-broadcasting-amendment-act-1993.md#DLM304206) of the Broadcasting Amendment Act 1993 (1993 No 69).
 
 </details>
 
@@ -3036,27 +2974,23 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 #### 16 Members not personally liable
 
-1976 No 132 s 64
-
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was amended, as from 3 June 1998, by section [3](../1998/28-broadcasting-amendment-act-1998.md#DLM426245) Broadcasting Amendment Act 1998 (1998 No 28) by substituting the word “or” for the word “of” in the second place where it occurs.
-- Clause 16 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 16: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158994"></a>
 
 ## Schedule 2 Enactments amended
 
-Section [88](#DLM158930)
+[s 88](#DLM158930)
 
 <details><summary>Amendment history</summary>
 
-- Copyright Act 1962 (1962 No 33): omitted, as from 1 January 1995, by section [236(2)](../1994/143-copyright-act-1994.md#DLM347117) Copyright Act 1994 (1994 No 143).
-- Defamation Act 1954 (1954 No 46): omitted, as from 1 February 1993, by section [56(1)](../1992/105-defamation-act-1992.md#DLM281277) Defamation Act 1992 (1992 No 105).
-- Electoral Act 1956 (1956 No 107): omitted, as from 10 March 1990, by section 65(2)(b) Electoral Amendment Act 1990 (1990 No 1).
-- Schedule 2 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3064,53 +2998,207 @@ Section [88](#DLM158930)
 
 ## Schedule 3 Repeals
 
-Section [89(1)](#DLM158931)
+[s 89(1)](#DLM158931)
 
-- 1976, No 132—The Broadcasting Act 1976. (RS Vol 13, p 1)
-- 1977, No 45—The Broadcasting Amendment Act 1977. (RS Vol 13, p 87)
-- 1977, No 184—The Broadcasting Amendment Act (No 2) 1977. (RS Vol 13, p 87)
-- 1979, No 49—The Broadcasting Amendment Act 1979. (RS Vol 13, p 88)
-- 1981, No 109—The Broadcasting Amendment Act 1981. (RS Vol 13, p 89)
-- 1982, No 6—The Broadcasting Amendment Act 1982. (RS Vol 13, p 89)
-- 1982, No 178—The Broadcasting Amendment Act (No 2) 1982. (RS Vol 13, p 92)
-- 1985, No 61—The Broadcasting Amendment Act 1985.
-- 1985, No 167—The Broadcasting Amendment Act (No 2) 1985.
-- 1986, No 124—The [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376): So much of Schedule [3](../1986/124-state-owned-enterprises-act-1986.md#DLM98662) as relates to the Broadcasting Act 1976.
-- 1987, No 117—The State-Owned Enterprises Amendment Act 1987: So much of Part C of Schedule 1 as relates to the Broadcasting Act 1976.
-- 1988, No 161—The Broadcasting Amendment Act (No 2) 1988.
+<a id="DLM1861951"></a>
+
+#### Broadcasting Act 1976 (1976 No 132) (RS Vol 13, p 1)
+
+<a id="DLM1861952"></a>
+
+#### Broadcasting Amendment Act 1977 (1977 No 45) (RS Vol 13, p 87)
+
+<a id="DLM1861953"></a>
+
+#### Broadcasting Amendment Act (No 2) 1977 (1977 No 184) (RS Vol 13, p 87)
+
+<a id="DLM1861954"></a>
+
+#### Broadcasting Amendment Act 1979 (1979 No 49) (RS Vol 13, p 88)
+
+<a id="DLM1861955"></a>
+
+#### Broadcasting Amendment Act 1981 (1981 No 109) (RS Vol 13, p 89)
+
+<a id="DLM1861956"></a>
+
+#### Broadcasting Amendment Act 1982 (1982 No 6) (RS Vol 13, p 89)
+
+<a id="DLM1861957"></a>
+
+#### Broadcasting Amendment Act (No 2) 1982 (1982 No 178) (RS Vol 13, p 92)
+
+<a id="DLM1861958"></a>
+
+#### Broadcasting Amendment Act 1985 (1985 No 61)
+
+<a id="DLM1861959"></a>
+
+#### Broadcasting Amendment Act (No 2) 1985 (1985 No 167)
+
+<a id="DLM1861960"></a>
+
+#### Broadcasting Amendment Act (No 2) 1988 (1988 No 161)
+
+<a id="DLM1861961"></a>
+
+#### State-Owned Enterprises Act 1986 (1986 No 124)
+
+*Amendment(s) incorporated in the [Act(s)](../1986/124-state-owned-enterprises-act-1986.md#DLM98662).*
+
+<a id="DLM1861962"></a>
+
+#### State-Owned Enterprises Amendment Act 1987 (1987 No 117)
+
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM159200"></a>
 
 ## Schedule 4 Regulations and orders revoked
 
-Section [90](#DLM158933)
+[s 90](#DLM158933)
 
-| Title | Statutory Regulations Serial Number |
-| --- | --- |
-| The Broadcasting Regulations 1977 | 1977/11 |
-| The Broadcasting Regulations 1977, Amendment No 1 | 1977/236 |
-| The Broadcasting Regulations 1977, Amendment No 2 | 1977/287 |
-| Revocation of Broadcasting Amendment Regulations 1980 | 1980/120 |
-| The Broadcasting Regulations 1977, Amendment No 5 | 1981/295 |
-| The Broadcasting Regulations 1977, Amendment No 6 | 1983/36 |
-| The Broadcasting Regulations 1977, Amendment No 7 | 1985/197 |
-| The Broadcasting Regulations 1977, Amendment No 8 | 1986/204 |
-| The Broadcasting Regulations 1977, Amendment No 9 | 1987/76 |
-| The Broadcasting Regulations 1977, Amendment No 10 | 1987/312 |
-| The Broadcasting Regulations 1977, Amendment No 11 | 1989/36 |
+<a id="DLM1861963"></a>
+
+#### Broadcasting Regulations 1977 (SR 1977/11)
+
+<a id="DLM1861964"></a>
+
+#### Broadcasting Regulations 1977, Amendment No 1 (SR 1977/236)
+
+<a id="DLM1861965"></a>
+
+#### Broadcasting Regulations 1977, Amendment No 2 (SR 1977/287)
+
+<a id="DLM1861966"></a>
+
+#### Broadcasting Regulations 1977, Amendment No 5 (SR 1981/295)
+
+<a id="DLM1861967"></a>
+
+#### Broadcasting Regulations 1977, Amendment No 6 (SR 1983/36)
+
+<a id="DLM1861968"></a>
+
+#### Broadcasting Regulations 1977, Amendment No 7 (SR 1985/197)
+
+<a id="DLM1861969"></a>
+
+#### Broadcasting Regulations 1977, Amendment No 8 (SR 1986/204)
+
+<a id="DLM1861970"></a>
+
+#### Broadcasting Regulations 1977, Amendment No 9 (SR 1987/76)
+
+<a id="DLM1861971"></a>
+
+#### Broadcasting Regulations 1977, Amendment No 10 (SR 1987/312)
+
+<a id="DLM1861972"></a>
+
+#### Broadcasting Regulations 1977, Amendment No 11 (SR 1989/36)
+
+<a id="DLM1861973"></a>
+
+#### Revocation of Broadcasting Amendment Regulations (SR 1980/120)
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Broadcasting Act 1989. It incorporates all the amendments to the Broadcasting Act 1989 as at 20 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Broadcasting Act 1989. The reprint incorporates all the amendments to the Act as at 14 March 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Broadcasting Amendment Act 2008](../2008/3-broadcasting-amendment-act-2008.md#DLM1123200) (2008 No 3)
 
 [Broadcasting Amendment Act (No 2) 2007](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093321) (2007 No 112)
 
 [Broadcasting Amendment Act 2007](../2007/42-broadcasting-amendment-act-2007.md#DLM968030) (2007 No 42)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+[Broadcasting Amendment Act 2004](../2004/100-broadcasting-amendment-act-2004.md#DLM322681) (2004 No 100)
+
+New Zealand Symphony Orchestra Act 2004 (2004 No 20): [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147)
+
+Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21): [section 59](../2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md#DLM194563)
+
+[Broadcasting Amendment Act 2003](../2003/14-broadcasting-amendment-act-2003.md#DLM189245) (2003 No 14)
+
+Television New Zealand Act 2003 (2003 No 1): [section 30](../2003/1-television-new-zealand-act-2003.md#DLM184021)
+
+[Broadcasting Amendment Act 2001](../2001/57-broadcasting-amendment-act-2001.md#DLM110970) (2001 No 57)
+
+[Broadcasting Amendment Act 2000](../2000/3-broadcasting-amendment-act-2000.md#DLM53446) (2000 No 3)
+
+Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
+
+[Broadcasting Amendment Act 1999](../1999/63-broadcasting-amendment-act-1999.md#DLM30034) (1999 No 63)
+
+[Broadcasting Amendment Act 1998](../1998/28-broadcasting-amendment-act-1998.md#DLM426238) (1998 No 28)
+
+[Broadcasting Amendment Act 1996](../1996/53-broadcasting-amendment-act-1996.md#DLM392903) (1996 No 53)
+
+Radio New Zealand Act 1995 (1995 No 52): [section 20](../1995/52-radio-new-zealand-act-1995.md#DLM368655)
+
+Copyright Act 1994 (1994 No 143):[section 236(2)](../1994/143-copyright-act-1994.md#DLM347117)
+
+Films, Videos, and Publications Classification Act 1993 (1993 No 94): [section 150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425)
+
+[Broadcasting Amendment Act 1993](../1993/69-broadcasting-amendment-act-1993.md#DLM303771) (1993 No 69)
+
+Public Finance Amendment Act 1992 (1992 No 142): [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849)
+
+Defamation Act 1992 (1992 No 105): [section 56(1)](../1992/105-defamation-act-1992.md#DLM281277)
+
+Judicature Amendment Act 1991 (1991 No 60): [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md)
+
+Broadcasting Amendment Act 1991 (1991 No 21)
+
+[Broadcasting Amendment Act (No 2) 1990](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222611) (1990 No 103)
+
+Commerce Amendment Act 1990 (1990 No 41): [section 46](../1990/41-commerce-amendment-act-1990.md#DLM210900)
+
+Broadcasting Amendment Act 1990 (1990 No 2)
+
+Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
+
+Sale of Liquor Act 1989 (1989 No 63): [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
