@@ -2,6 +2,7 @@
 title: "Electricity Governance Regulations 2003"
 work: "secondary-legislation/pco-drafted/2003/374"
 number: "SR 2003/374"
+made: "2003-12-15"
 gazetted: "2003-12-18"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "2003-12-18"
 
 # Electricity Governance Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/374/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/374/en/2008-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 March 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Economic Development.
 
@@ -54,19 +61,19 @@ These regulations come into force on the 28th day after the date of their notifi
 
 **Act** means the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857)
 
-**Board** means the Electricity Governance Board established under subpart [1](../../../act/public/1992/122-electricity-act-1992.md#DLM284002) of Part 15 of the Act
+**Commission** means the Electricity Commission continued under [subpart 1](../../../act/public/1992/122-electricity-act-1992.md#DLM284002) of Part 15 of the Electricity Act 1992
 
 **excluded rulebook information** means information—
 
 - (a) that relates to bids and offers, or to any asset capability statement; or
-- (b) that is provided to the Board, any investigator, or the Rulings Panel and that is required to be kept confidential under these regulations or the rules; or
+- (b) that is provided to the Commission, any investigator, or the Rulings Panel and that is required to be kept confidential under these regulations or the rules; or
 - (c) in relation to which the Rulings Panel has prohibited publication or communication
 
 **exempt participant** means a participant that carries out no activities referred to in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) or section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) of the [Electricity Industry Reform Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) other than activities listed in section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) or [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) of that Act
 
 **MARIA** means the metering and reconciliation arrangements created and governed by the terms and conditions of the multilateral contract known as the Metering and Reconciliation Information Agreement
 
-**notifying participant** means a participant that notifies the Board of an alleged breach of the rules under regulation [62](#DLM231467) or regulation [63(2)](#DLM231468)
+**notifying participant** means a participant that notifies the Commission of an alleged breach of the rules under regulation [62](#DLM231467) or regulation [63(2)](#DLM231468)
 
 **NZEM** means the electricity trading arrangements created and governed by the terms and conditions of the multilateral contract known as the New Zealand Electricity Market
 
@@ -84,15 +91,15 @@ These regulations come into force on the 28th day after the date of their notifi
 - (f) includes an ancillary service agent:
 - (g) includes a data administrator:
 - (h) includes an approved test house:
-- (i) does not include the Board (even to the extent that the Board is acting as a service provider after an appointment under regulation [35](#DLM231418)):
+- (i) does not include the Commission (even to the extent that the Commission is acting as a service provider after an appointment under regulation [35](#DLM231418)):
 - (j) does not include the Rulings Panel
 
 **publicise** means to make available to the public, at no cost to the public,—
 
-- (a) on the Board's website at all reasonable times; and
-- (b) in any other manner that the Board may decide
+- (a) on the Commission's website at all reasonable times; and
+- (b) in any other manner that the Commission may decide
 
-**register** means the register of participants kept by the Board under regulation [9](#DLM230586)
+**register** means the register of participants kept by the Commission under regulation [9](#DLM230586)
 
 **registered**, in relation to a participant, means that details of the participant are kept in the register
 
@@ -109,6 +116,18 @@ These regulations come into force on the 28th day after the date of their notifi
 (2) Any term that is defined in the rules and used, but not defined, in these regulations has the same meaning as in the rules.
 
 (3) Any term that is defined in the Act and used in these regulations, but not defined in these regulations or the rules, has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **Board**: revoked, on 20 March 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 4(1) **Commission**: inserted, on 20 March 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 4(1) **excluded rulebook information**: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 4(1) **notifying participant**: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 4(1) **participant** paragraph (i): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 4(1) **publicise** paragraph (b): amended, on 20 March 2008, pursuant to [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 4(1) **register**: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM230577"></a>
 
@@ -154,7 +173,7 @@ These regulations come into force on the 28th day after the date of their notifi
 
 #### 7 Obligation to supply registration information
 
-(1) All participants, other than exempt participants, must supply registration information to the Board.
+(1) All participants, other than exempt participants, must supply registration information to the Commission.
 
 (2) An exempt participant may supply registration information.
 
@@ -163,6 +182,12 @@ These regulations come into force on the 28th day after the date of their notifi
 - (a) the name of the participant:
 - (b) the participant's telephone number, physical address, facsimile number, email address, and postal address:
 - (c) the nature of the participant's business.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM230585"></a>
 
@@ -174,9 +199,9 @@ These regulations come into force on the 28th day after the date of their notifi
 
 <a id="DLM230586"></a>
 
-#### 9 Board must keep register of participants
+#### 9 Commission must keep register of participants
 
-(1) The Board must keep a register of participants that are not exempt participants.
+(1) The Commission must keep a register of participants that are not exempt participants.
 
 (2) The register must contain—
 
@@ -184,32 +209,61 @@ These regulations come into force on the 28th day after the date of their notifi
 - (b) the date on which the participant was registered:
 - (c) the date on which the person ceases to be a participant.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 9 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 9(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM230587"></a>
 
-#### 10 Board must publicise information about new participants
+#### 10 Commission must publicise information about new participants
 
-The Board must publicise the name, telephone number, physical address, facsimile number, email address, and postal address of each participant that the Board registers, as soon as practicable after registering the participant.
+The Commission must publicise the name, telephone number, physical address, facsimile number, email address, and postal address of each participant that the Commission registers, as soon as practicable after registering the participant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 10: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM230588"></a>
 
 #### 11 Changes to particulars
 
-(1) Every registered participant must notify the Board as soon as practicable—
+(1) Every registered participant must notify the Commission as soon as practicable—
 
 - (a) of any change in the participant's registration information; and
 - (b) if the person ceases to be a participant or wishes to cease to be a registered participant.
 
-(2) The Board must record the change, and the date of change, in the register on receipt of the notice.
+(2) The Commission must record the change, and the date of change, in the register on receipt of the notice.
 
-(3) The Board must publicise the change.
+(3) The Commission must publicise the change.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 11(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 11(3): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM230589"></a>
 
 #### 12 Publication of register
 
-(1) The Board must maintain an up-to-date copy of the register and publicise it.
+(1) The Commission must maintain an up-to-date copy of the register and publicise it.
 
-(2) Any member of the public is entitled to a copy of the register on paying a reasonable fee to the Board.
+(2) Any member of the public is entitled to a copy of the register on paying a reasonable fee to the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 12(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM230590"></a>
 
@@ -223,11 +277,18 @@ The Board must publicise the name, telephone number, physical address, facsimile
 
 #### 14 Effect of ceasing to be participant
 
-A person continues to be subject to the jurisdiction of the Rulings Panel and the Board, after ceasing to be a participant, in relation to—
+A person continues to be subject to the jurisdiction of the Rulings Panel and the Commission, after ceasing to be a participant, in relation to—
 
 - (a) all acts and omissions under these regulations or the rules; and
 - (b) any proceedings commenced under these regulations or the rules involving the participant; and
-- (c) any order relating to the participant, including any directions or arrangements that may be made for the purpose of giving effect to any order made by the Rulings Panel or the Board, under these regulations or the rules.
+- (c) any order relating to the participant, including any directions or arrangements that may be made for the purpose of giving effect to any order made by the Rulings Panel or the Commission, under these regulations or the rules.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 14(c): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM230592"></a>
 
@@ -239,39 +300,73 @@ A person continues to be subject to the jurisdiction of the Rulings Panel and th
 
 #### 15 Requests for rulebook information
 
-(1) Any participant may request the Board to make available to the participant (the **requesting participant**) any rulebook information held by the Board or by any other participant.
+(1) Any participant may request the Commission to make available to the participant (the **requesting participant**) any rulebook information held by the Commission or by any other participant.
 
 (2) The request must specify, with as much particularity as possible, the nature of the information sought and the name of the participant who is believed to hold the information.
 
-### Information held by Board
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Information held by Commission
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM230597"></a>
 
-#### 16 Information held by Board
+#### 16 Information held by Commission
 
-If the Board receives a request for the supply of rulebook information that the Board holds, the Board must—
+If the Commission receives a request for the supply of rulebook information that the Commission holds, the Commission must—
 
 - (a) consider and process the request in accordance with the [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784); and
 - (b) notify the participant with which the information originated of the request for the supply of that information, before supplying it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 16: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Information held by other participants
 
 <a id="DLM230599"></a>
 
-#### 17 Information not held by Board
+#### 17 Information not held by Commission
 
-The rest of this subpart applies if the Board receives a request for the supply of rulebook information that the Board does not hold.
+The rest of this subpart applies if the Commission receives a request for the supply of rulebook information that the Commission does not hold.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 17: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231400"></a>
 
-#### 18 Board must contact participant believed to hold requested information
+#### 18 Commission must contact participant believed to hold requested information
 
-The Board must, as soon as practicable after receiving a request for the supply of rulebook information that it does not hold, send a written notice to the participant who the Board believes holds the relevant rulebook information—
+The Commission must, as soon as practicable after receiving a request for the supply of rulebook information that it does not hold, send a written notice to the participant who the Commission believes holds the relevant rulebook information—
 
-- (a) notifying the participant of the request made to the Board, and the name and address of the requesting participant; and
+- (a) notifying the participant of the request made to the Commission, and the name and address of the requesting participant; and
 - (b) requesting the participant to either—
   - (i) supply the information, together with a note of the participant's charges (if any) in relation to the supply of information; or
   - (ii) supply reasons for refusing to supply the information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 18: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 18(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231401"></a>
 
@@ -303,8 +398,14 @@ Any participant may also refuse to supply rulebook information if—
 
 - (a) the information requested is, or will soon be, publicly available; or
 - (b) the information requested does not exist or cannot be found; or
-- (c) the information requested cannot be made available without substantial collation or research and the Board agrees that it is unreasonable to undertake the collation or research; or
+- (c) the information requested cannot be made available without substantial collation or research and the Commission agrees that it is unreasonable to undertake the collation or research; or
 - (d) the request is frivolous or vexatious or the information requested is trivial.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(c): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231404"></a>
 
@@ -317,7 +418,13 @@ Any participant may also refuse to supply rulebook information if—
   - (i) is not held by the participant but is believed by the person dealing with the notice to be held by another participant; or
   - (ii) is believed by the person dealing with the notice to be more closely connected with the activities of another participant.
 
-(2) The participant to which the notice was sent must promptly, and in any case not later than 10 working days after the day on which the notice is received, transfer the notice to the other participant, and inform the Board accordingly.
+(2) The participant to which the notice was sent must promptly, and in any case not later than 10 working days after the day on which the notice is received, transfer the notice to the other participant, and inform the Commission accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231405"></a>
 
@@ -329,7 +436,13 @@ A participant must, so far as is reasonably practicable without materially affec
 
 #### 24 Decision about supplying information
 
-A participant must, as soon as practicable after considering a request, inform the Board and the requesting participant of whether it agrees or refuses to supply all or part of the rulebook information requested.
+A participant must, as soon as practicable after considering a request, inform the Commission and the requesting participant of whether it agrees or refuses to supply all or part of the rulebook information requested.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231407"></a>
 
@@ -337,10 +450,18 @@ A participant must, as soon as practicable after considering a request, inform t
 
 (1) If a participant agrees to supply all or part of the rulebook information requested, the participant must, as soon as practicable,—
 
-- (a) inform the Board and the requesting participant of the information that will be supplied, and the amount of any charges to be paid for the supply of that information under regulation [26](#DLM231408); and
-- (b) supply that information, with any deletions authorised by regulation [27](#DLM231409), to the Board.
+- (a) inform the Commission and the requesting participant of the information that will be supplied, and the amount of any charges to be paid for the supply of that information under regulation [26](#DLM231408); and
+- (b) supply that information, with any deletions authorised by regulation [27](#DLM231409), to the Commission.
 
-(2) The Board must, as soon as practicable after receiving the information, and any charges required to be paid in respect of it by the requesting participant, send the information to the requesting participant.
+(2) The Commission must, as soon as practicable after receiving the information, and any charges required to be paid in respect of it by the requesting participant, send the information to the requesting participant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 25(1)(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 25(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231408"></a>
 
@@ -351,7 +472,13 @@ A participant must, as soon as practicable after considering a request, inform t
 - (a) the reasonable cost of labour and materials involved in supplying the information to a requesting participant; and
 - (b) any additional costs incurred as a result of a request for urgent availability.
 
-(2) The participant that supplies the rulebook information, or the Board, may require the whole or any part of the charge to be paid in advance by the requesting participant.
+(2) The participant that supplies the rulebook information, or the Commission, may require the whole or any part of the charge to be paid in advance by the requesting participant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231409"></a>
 
@@ -363,9 +490,16 @@ If the rulebook information requested is contained in a document, and there are 
 
 #### 28 Process if participant refuses to supply information
 
-(1) If the participant refuses to supply all or any of the rulebook information requested, the participant must, as soon as practicable, notify the Board and the requesting participant of both the refusal and of the reasons for the refusal.
+(1) If the participant refuses to supply all or any of the rulebook information requested, the participant must, as soon as practicable, notify the Commission and the requesting participant of both the refusal and of the reasons for the refusal.
 
-(2) The Board must, as soon as practicable after receiving that notification, advise the requesting participant of its rights to appeal under regulation [29](#DLM231411).
+(2) The Commission must, as soon as practicable after receiving that notification, advise the requesting participant of its rights to appeal under regulation [29](#DLM231411).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 28(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231411"></a>
 
@@ -381,7 +515,7 @@ A requesting participant who is notified under regulation [28](#DLM231410) that 
 
 #### 30 Appointment of service providers
 
-(1) The Board must appoint a person or persons to act as the following service providers:
+(1) The Commission must appoint a person or persons to act as the following service providers:
 
 - (a) a system operator:
 - (b) a registry:
@@ -390,9 +524,17 @@ A requesting participant who is notified under regulation [28](#DLM231410) that 
 - (e) a clearing manager:
 - (f) a market administrator.
 
-(2) The Board must appoint Transpower as the system operator.
+(2) The Commission must appoint Transpower as the system operator.
 
-(3) The Board may also appoint a person or persons to act as any other type of service provider.
+(3) The Commission may also appoint a person or persons to act as any other type of service provider.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 30(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 30(3): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231414"></a>
 
@@ -404,37 +546,70 @@ A service provider has the functions, rights, powers, and obligations set out in
 
 #### 32 Term of appointment of service provider
 
-(1) A service provider's term of appointment, and the date on which the term begins, is as agreed between the Board and the service provider.
+(1) A service provider's term of appointment, and the date on which the term begins, is as agreed between the Commission and the service provider.
 
-(2) The Board may at any time terminate, re-appoint, or change the appointment of any person as a service provider, subject to the terms of any agreement between that service provider and the Board.
+(2) The Commission may at any time terminate, re-appoint, or change the appointment of any person as a service provider, subject to the terms of any agreement between that service provider and the Commission.
 
 (3) Subclause [(2)](#DLM231415) does not apply to the appointment of Transpower as the system operator.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 32(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231416"></a>
 
 #### 33 Terms of service provider agreements
 
-(1) The remuneration of a service provider is as agreed between the Board and the service provider.
+(1) The remuneration of a service provider is as agreed between the Commission and the service provider.
 
-(2) The Board and the service provider may agree on any other terms and conditions, not inconsistent with the functions, rights, powers, and obligations of that service provider under these regulations and the rules.
+(2) The Commission and the service provider may agree on any other terms and conditions, not inconsistent with the functions, rights, powers, and obligations of that service provider under these regulations and the rules.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 33(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231417"></a>
 
 #### 34 Publication of service provider agreements
 
-The Board must publicise every service provider agreement.
+The Commission must publicise every service provider agreement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231418"></a>
 
-#### 35 Board may be service provider
+#### 35 Commission may be service provider
 
-The Board may appoint itself to carry out the role, or any part of the role, of any service provider.
+The Commission may appoint itself to carry out the role, or any part of the role, of any service provider.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 35: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231419"></a>
 
 #### 36 Insurance cover
 
-Each service provider must at all times maintain any insurance cover that is required by the Board, on terms and in respect of risks approved by the Board, with an insurer approved by the Board.
+Each service provider must at all times maintain any insurance cover that is required by the Commission, on terms and in respect of risks approved by the Commission, with an insurer approved by the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Force majeure provisions relating to service providers
 
@@ -449,9 +624,9 @@ In regulations [38 to 41](#DLM231423), **force majeure event**—
   - (i) fire, flood, storm, earthquake, landslide, volcanic eruption, or other act of God:
   - (ii) explosion or nuclear, biological, or chemical contamination:
   - (iii) sabotage, terrorism, or act of war (whether declared or not); and
-- (c) includes an act or omission by a party under an agreement with a service provider (not being the Board) only if—
+- (c) includes an act or omission by a party under an agreement with a service provider (not being the Commission) only if—
   - (i) that act or omission is a breach of an obligation under that agreement; and
-  - (ii) that obligation is in all material respects the same as an obligation in the service provider's agreement with the Board; and
+  - (ii) that obligation is in all material respects the same as an obligation in the service provider's agreement with the Commission; and
   - (iii) that act or omission would have been a force majeure event if it had been done by the service provider and not by the third party; and
 - (d) does not include the fact that a service provider or any other person—
   - (i) is unable or unwilling to pay any amount necessary to meet the obligations under these regulations or the rules; or
@@ -462,6 +637,13 @@ In regulations [38 to 41](#DLM231423), **force majeure event**—
   - (vi) is put into liquidation; and
 - (e) does not include any event that could have been prevented by the service provider by the exercise of a reasonable standard of care.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 37(c): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 37(c)(ii): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM231423"></a>
 
 #### 38 Relief of obligation because of force majeure
@@ -470,11 +652,17 @@ In regulations [38 to 41](#DLM231423), **force majeure event**—
 
 (2) However, subclause [(1)](#DLM231423) applies only if, and for so long as, the service provider—
 
-- (a) promptly notifies the Board in writing of—
+- (a) promptly notifies the Commission in writing of—
   - (i) the full details of the force majeure event; and
   - (ii) the obligation that cannot be performed; and
   - (iii) the likely duration of the inability to perform the obligation; and
 - (b) uses its reasonable endeavours to overcome the inability to perform the obligation and to remove or mitigate the effect of the force majeure event.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(2)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231424"></a>
 
@@ -483,29 +671,62 @@ In regulations [38 to 41](#DLM231423), **force majeure event**—
 If a service provider is relieved of an obligation under regulation [38](#DLM231423),—
 
 - (a) the service provider is not liable for breach of these regulations or the rules in respect of that obligation during the period for which the relief applies under that regulation; and
-- (b) any costs arising from the relief from the obligation lie where they fall, except that the Board and the service provider may agree to adjust the remuneration of the service provider.
+- (b) any costs arising from the relief from the obligation lie where they fall, except that the Commission and the service provider may agree to adjust the remuneration of the service provider.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231425"></a>
 
-#### 40 Board may contract elsewhere during force majeure event
+#### 40 Commission may contract elsewhere during force majeure event
 
-For the duration of a force majeure event, the Board may contract with others for the performance of any obligation that the service provider fails to perform in accordance with these regulations, the rules, or the relevant service provider agreement.
+For the duration of a force majeure event, the Commission may contract with others for the performance of any obligation that the service provider fails to perform in accordance with these regulations, the rules, or the relevant service provider agreement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 40: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231426"></a>
 
-#### 41 Board may terminate service provider agreements
+#### 41 Commission may terminate service provider agreements
 
-(1) If the force majeure event results in a service provider being relieved of a material obligation for more than 30 continuous days, the Board may terminate the relevant service provider agreement by written notice with immediate effect.
+(1) If the force majeure event results in a service provider being relieved of a material obligation for more than 30 continuous days, the Commission may terminate the relevant service provider agreement by written notice with immediate effect.
 
 (2) Subclause [(1)](#DLM231426) does not apply to the appointment of Transpower as system operator.
 
-### Disclosure to Board
+<details><summary>Amendment history</summary>
+
+- Regulation 41 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 41(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Commission
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231428"></a>
 
-#### 42 Disclosure to Board
+#### 42 Disclosure to Commission
 
-Each service provider is entitled to disclose to the Board all information received by it from any person as part of its provision of services under these regulations and the rules.
+Each service provider is entitled to disclose to the Commission all information received by it from any person as part of its provision of services under these regulations and the rules.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 42: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Performance standards
 
@@ -513,7 +734,13 @@ Each service provider is entitled to disclose to the Board all information recei
 
 #### 43 Performance standards to be agreed
 
-The Board and the relevant service provider (other than the system operator) must, at the beginning of each financial year, seek to agree on a set of performance standards against which the service provider's actual performance must be reported and measured at the end of the financial year.
+The Commission and the relevant service provider (other than the system operator) must, at the beginning of each financial year, seek to agree on a set of performance standards against which the service provider's actual performance must be reported and measured at the end of the financial year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Accountability of service providers via self-review
 
@@ -527,71 +754,122 @@ The Board and the relevant service provider (other than the system operator) mus
 
 - (a) its obligations under these regulations and the rules; and
 - (b) the operation of these regulations and the rules; and
-- (c) any performance standards agreed between the service provider and the Board; and
+- (c) any performance standards agreed between the service provider and the Commission; and
 - (d) the provisions of the service provider's agreement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44(c): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231433"></a>
 
-#### 45 Service providers must report to Board
+#### 45 Service providers must report to Commission
 
-(1) Each service provider must, within 10 working days of the end of each calendar month, provide a written report to the Board on the results of the review carried out under regulation [44](#DLM231432).
+(1) Each service provider must, within 10 working days of the end of each calendar month, provide a written report to the Commission on the results of the review carried out under regulation [44](#DLM231432).
 
 (2) The report must contain details of—
 
 - (a) any circumstances identified by the service provider where it has failed, or may have failed, to comply with its obligations under these regulations and the rules; and
 - (b) any event or series of events that, in the service provider's view, highlight any area where a change to a regulation or a rule may need to be considered; and
-- (c) any other matters that the Board, in its reasonable discretion, considers appropriate and asks the service provider, in writing within a reasonable time before the report is provided, to report on.
+- (c) any other matters that the Commission, in its reasonable discretion, considers appropriate and asks the service provider, in writing within a reasonable time before the report is provided, to report on.
 
-### Review of service providers by Board
+<details><summary>Amendment history</summary>
+
+- Regulation 45 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 45(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 45(2)(c): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Review of service providers by Commission
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231435"></a>
 
 #### 46 Review of service providers other than system operator
 
-(1) At the end of each financial year, the Board may review the manner in which each service provider (other than the system operator) has performed its duties and obligations under these regulations and the rules.
+(1) At the end of each financial year, the Commission may review the manner in which each service provider (other than the system operator) has performed its duties and obligations under these regulations and the rules.
 
 (2) The review must concentrate on the service provider's compliance with—
 
 - (a) its obligations under these regulations and the rules; and
 - (b) the operation of these regulations and the rules; and
-- (c) any performance standards agreed between the service provider and the Board; and
+- (c) any performance standards agreed between the service provider and the Commission; and
 - (d) the provisions of the service provider's agreement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 46(2)(c): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231436"></a>
 
 #### 47 Review of system operator
 
-(1) The Board must review the performance of the system operator at least once in each financial year.
+(1) The Commission must review the performance of the system operator at least once in each financial year.
 
 (2) The review must concentrate on the system operator's compliance with—
 
 - (a) its obligations under these regulations and the rules; and
 - (b) the operation of these regulations and the rules; and
-- (c) any performance standards agreed between the system operator and the Board; and
+- (c) any performance standards agreed between the system operator and the Commission; and
 - (d) the provisions of the system operator's agreement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 46(2)(c): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231437"></a>
 
 #### 48 Additional matters to be taken into account in system operator review
 
-The Board must take into account the following matters when conducting the review under regulation [47](#DLM231436):
+The Commission must take into account the following matters when conducting the review under regulation [47](#DLM231436):
 
 - (a) the terms of the system operator agreement; and
-- (b) the reports from the system operator to the Board; and
+- (b) the reports from the system operator to the Commission; and
 - (c) the performance of the system operator over time in relation to Part C of the rules; and
 - (d) the extent to which the acts or omissions of other persons have impacted on the performance of the system operator and the nature of the task being monitored; and
 - (e) reports or complaints from any person; and
 - (f) the fact that the real time co-ordination of the power system involves a number of complex judgments and inter-related incidents; and
-- (g) any disparity of information between the Board and the system operator; and
-- (h) any other matter the Board considers relevant to assess the system operator's performance.
+- (g) any disparity of information between the Commission and the system operator; and
+- (h) any other matter the Commission considers relevant to assess the system operator's performance.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 48(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 48(g): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 48(h): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231438"></a>
 
-#### 49 Board must publicise system operator reports
+#### 49 Commission must publicise system operator reports
 
-(1) The Board must publicise all self-review reports that are received from the system operator and that are required to be provided by the system operator to the Board under regulation [45](#DLM231433) or the rules.
+(1) The Commission must publicise all self-review reports that are received from the system operator and that are required to be provided by the system operator to the Commission under regulation [45](#DLM231433) or the rules.
 
-(2) The Board must publicise each report within 5 working days of receiving the report.
+(2) The Commission must publicise each report within 5 working days of receiving the report.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 49(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 49(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231439"></a>
 
@@ -599,7 +877,7 @@ The Board must take into account the following matters when conducting the revie
 
 (1) Transpower's role as system operator under these regulations and the rules is distinct and separate from any other role or capacity that Transpower may have under these regulations and the rules, including as a grid owner or transmission provider.
 
-(2) For this propose, when assessing any aspect of the performance, or non-performance, of the system operator,—
+(2) For this purpose, when assessing any aspect of the performance, or non-performance, of the system operator,—
 
 - (a) the assessment must be made on the basis that the system operator had no other role or capacity; and
 - (b) the system operator must be treated as if it did not have any knowledge or information that may be received or held by Transpower unless Transpower receives or holds that information or knowledge in its capacity as system operator.
@@ -617,26 +895,43 @@ The Board must take into account the following matters when conducting the revie
 
 #### 51 Software specifications for service providers
 
-(1) Unless otherwise agreed by the Board in writing, the software specification for all software to be used by a service provider must be set out or described in the service provider agreement for that service provider.
+(1AA) This regulation, and [regulations 52](#DLM231443) and [53](#DLM231444), apply only to software that the service provider agreement requires the service provider to use under the agreement.
+
+(1) Unless otherwise agreed by the Commission in writing, the software specification for all software to be used by a service provider must be set out or described in the service provider agreement for that service provider.
 
 (2) Each service provider must ensure that its software performs in accordance with the relevant software specification and the rules.
 
 (3) **Software specification** means the user requirements and other information describing the software in respect of that service provider.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 51(1AA): inserted, on 20 March 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 51(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM231443"></a>
 
 #### 52 Service provider must arrange audit of software
 
-(1) Unless otherwise agreed by the Board in writing, each service provider must arrange and pay for a suitably qualified independent person approved by the Board to carry out—
+(1) Unless otherwise agreed by the Commission in writing, each service provider must arrange and pay for a suitably qualified independent person approved by the Commission to carry out—
 
 - (a) before any software is first used by the service provider in connection with these regulations or the rules, an audit of all software and software specifications to be used by the service provider; and
 - (b) an annual audit of all software used by the service provider, within 1 month of each anniversary of the date of commencement of the rules; and
 - (c) an audit of any changes to the software or the software specification, before it is used by the service provider.
 
-(2) The auditor must report to the Board as to—
+(2) The auditor must report to the Commission as to—
 
 - (a) the performance (including likely future performance) of all of the software in accordance with the relevant software specification; and
-- (b) any other matters that the Board requires.
+- (b) any other matters that the Commission requires.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 52(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 52(2)(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231444"></a>
 
@@ -644,8 +939,15 @@ The Board must take into account the following matters when conducting the revie
 
 No service provider may use any software unless—
 
-- (a) the service provider has provided to the Board, in respect of that software, an auditor's report issued in accordance with regulation [52(2)](#DLM231443); or
-- (b) the Board has agreed that no audit is required under regulation [52(1)](#DLM231443).
+- (a) the service provider has provided to the Commission, in respect of that software, an auditor's report issued in accordance with regulation [52(2)](#DLM231443); or
+- (b) the Commission has agreed that no audit is required under regulation [52(1)](#DLM231443).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 53(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231445"></a>
 
@@ -699,13 +1001,14 @@ In regulations [53A to 53C](#DLM231447), **force majeure event** —
   - (i) that the obligation cannot be performed; and
   - (ii) of the likely duration of the inability to perform the obligation; and
 - (b) if, and for so long as, the ancillary service agent uses its reasonable endeavours to overcome the inability to perform the obligation and to remove or mitigate the effect of the force majeure event; and
-- (c) if the ancillary service agent, as soon as practicable, notifies the system operator and the Board in writing of the full details of the force majeure event.
+- (c) if the ancillary service agent, as soon as practicable, notifies the system operator and the Commission in writing of the full details of the force majeure event.
 
 (3) To avoid doubt, the relief in subclause [(1)](#DLM231450) applies only if an ancillary service agent is acting in its capacity as an ancillary service agent under an ancillary service arrangement.
 
 <details><summary>Amendment history</summary>
 
 - Part 2A (comprising regulations 53A to 53C) was inserted, as from 12 January 2006, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/337-electricity-governance-amendment-regulations-2005.md) Electricity Governance Amendment Regulations 2005 (SR 2005/337).
+- Regulation 53B(2)(c): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
 
 </details>
 
@@ -732,7 +1035,13 @@ If an ancillary service agent is relieved of an obligation under regulation [53B
 
 #### 54 Occurrence of undesirable trading situation
 
-If the Board suspects or anticipates the development, or possible development, of an undesirable trading situation, the Board may investigate the matter.
+If the Commission suspects or anticipates the development, or possible development, of an undesirable trading situation, the Commission may investigate the matter.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231456"></a>
 
@@ -741,7 +1050,7 @@ If the Board suspects or anticipates the development, or possible development, o
 (1) An undesirable trading situation means any contingency or event—
 
 - (a) that threatens, or may threaten, trading on the wholesale market for electricity and that would, or would be likely to, preclude the maintenance of orderly trading or proper settlement of trades; and
-- (b) that, in the reasonable opinion of the Board, cannot satisfactorily be resolved by any other mechanism available under the rules.
+- (b) that, in the reasonable opinion of the Commission, cannot satisfactorily be resolved by any other mechanism available under the rules.
 
 (2) Without limiting subclause [(1)](#DLM231456), an **undesirable trading situation** includes—
 
@@ -751,51 +1060,99 @@ If the Board suspects or anticipates the development, or possible development, o
 - (d) material breach of any law:
 - (e) any exceptional or unforeseen circumstance that is at variance with, or that threatens or may threaten, generally accepted principles of trading or the public interest.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 55(1)(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM231458"></a>
 
-#### 56 Actions Board may take to correct undesirable trading situation
+#### 56 Actions Commission may take to correct undesirable trading situation
 
-(1) If the Board finds that an undesirable trading situation is developing or has developed, it may take any of the steps listed in subclause [(2)](#DLM231458) in relation to the wholesale market for electricity that the Board considers are necessary to correct the undesirable trading situation.
+(1) If the Commission finds that an undesirable trading situation is developing or has developed, it may take any of the steps listed in subclause [(2)](#DLM231458) in relation to the wholesale market for electricity that the Commission considers are necessary to correct the undesirable trading situation.
 
-(2) The steps that the Board may take include any 1 or more of the following:
+(2) The steps that the Commission may take include any 1 or more of the following:
 
 - (a) suspending, or limiting or curtailing, an activity on the wholesale market for electricity, either generally or for a specified period:
 - (b) deferring completion of trades for a specified period:
 - (c) directing that any trades be closed out or settled at a specified price:
-- (d) giving directions to any participant to act in a manner (not inconsistent with these regulations, the rules, or any other law) that will, in the Board's opinion, correct or assist in overcoming the undesirable trading situation.
+- (d) giving directions to any participant to act in a manner (not inconsistent with these regulations, the rules, or any other law) that will, in the Commission's opinion, correct or assist in overcoming the undesirable trading situation.
 
 (3) The participant must comply promptly with any direction given to it in writing.
 
-(4) Neither a participant nor the Board is liable to any other participant in relation to the taking of any action, or any omission. that is reasonably necessary for compliance with a Board direction under this regulation.
+(4) Neither a participant nor the Commission is liable to any other participant in relation to the taking of any action, or any omission. that is reasonably necessary for compliance with a Commission direction under this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 56(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 56(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 56(2)(d): amended, on 20 March 2008, pursuant to [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 56(4): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231459"></a>
 
-#### 57 Offence not to comply with Board direction under regulation [56(2)](#DLM231458)
+#### 57 Offence not to comply with Commission direction under regulation [56(2)](#DLM231458)
 
-Every participant commits an offence who fails to comply with a direction given by the Board under regulation [56(2)](#DLM231458), and is liable on summary conviction to a fine not exceeding $20,000.
+Every participant commits an offence who fails to comply with a direction given by the Commission under regulation [56(2)](#DLM231458), and is liable on summary conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 57: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231460"></a>
 
-#### 58 Board must consult with system operator .
+#### 58 Commission must consult with system operator .
 
-(1) The Board must consult with the system operator if the Board is considering taking any action under regulation [56](#DLM231458) to correct an undesirable trading situation and if it is possible that the action may have an effect on system security.
+(1) The Commission must consult with the system operator if the Commission is considering taking any action under regulation [56](#DLM231458) to correct an undesirable trading situation and if it is possible that the action may have an effect on system security.
 
-(2) The system operator must maintain procedures that are necessary to enable it to respond immediately to the Board, and provide information as soon as reasonably practicable, if the Board consults it under this regulation.
+(2) The system operator must maintain procedures that are necessary to enable it to respond immediately to the Commission, and provide information as soon as reasonably practicable, if the Commission consults it under this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 58(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 58(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231461"></a>
 
-#### 59 Board must consult with participants
+#### 59 Commission must consult with participants
 
-If the Board finds that an undesirable trading situation is developing or has developed, the Board must—
+If the Commission finds that an undesirable trading situation is developing or has developed, the Commission must—
 
-- (a) immediately notify all registered participants of its findings and of any actions that the Board intends to take, or has taken, to correct the undesirable trading situation; and
-- (b) must, unless the Board considers that it is impractical to do so, consult with affected participants before taking the action.
+- (a) immediately notify all registered participants of its findings and of any actions that the Commission intends to take, or has taken, to correct the undesirable trading situation; and
+- (b) unless the Commission considers that it is impractical to do so, consult with affected participants before taking the action.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 59: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 59(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 59(b): amended, on 20 March 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 59(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231462"></a>
 
-#### 60 Board must attempt to correct and restore normal operation as soon as possible
+#### 60 Commission must attempt to correct and restore normal operation as soon as possible
 
-The Board must attempt to correct every undesirable trading situation and, consistently with section [172N](../../../act/public/1992/122-electricity-act-1992.md#DLM284009) of the Act, restore the normal operation of the wholesale market for electricity as soon as possible.
+The Commission must attempt to correct every undesirable trading situation and, consistently with section [172N](../../../act/public/1992/122-electricity-act-1992.md#DLM284009) of the Act, restore the normal operation of the wholesale market for electricity as soon as possible.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 60: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231463"></a>
 
@@ -813,15 +1170,27 @@ The Board must attempt to correct every undesirable trading situation and, consi
 
 (3) The participant must promptly notify the person who made the complaint in writing of the result of the investigation and the action (if any) taken by the participant.
 
-(4) The participant must also send a copy of the notification to the Board.
+(4) The participant must also send a copy of the notification to the Commission.
 
-### Mandatory reporting to Board of breaches of regulations and rules
+<details><summary>Amendment history</summary>
+
+- Regulation 61(4): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Mandatory reporting to Commission of breaches of regulations and rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231467"></a>
 
 #### 62 Participant must notify breach of regulations and rules by other participants
 
-(1) If any participant believes, on reasonable grounds, that another participant has breached these regulations or the rules, that participant must notify the Board as soon as possible.
+(1) If any participant believes, on reasonable grounds, that another participant has breached these regulations or the rules, that participant must notify the Commission as soon as possible.
 
 (2) The notice must be in writing and must specify—
 
@@ -832,13 +1201,19 @@ The Board must attempt to correct every undesirable trading situation and, consi
 
 (3) This regulation does not limit any specific obligation to report a breach that is imposed on a participant elsewhere in these regulations or the rules.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 62(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM231468"></a>
 
 #### 63 Participants must report quality and security breaches
 
-(1) This regulation applies if a participant believes, on reasonable grounds, that it or another participant has breached any rule relating to quality and security in Part C or Part G of the rules.
+(1) This regulation applies if a participant believes, on reasonable grounds, that it or another participant has breached any rule relating to quality and security in Part C, F, or G of the rules.
 
-(2) The participant must notify the Board as soon as practicable after the date that it became aware of the alleged breach.
+(2) The participant must notify the Commission as soon as practicable after the date that it became aware of the alleged breach.
 
 (3) The notice must be in writing and must specify—
 
@@ -849,42 +1224,79 @@ The Board must attempt to correct every undesirable trading situation and, consi
 
 (4) This regulation does not limit any specific obligation to report a breach that is imposed on a participant elsewhere in these regulations or the rules.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 63(1): amended, on 20 March 2008, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 63(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM231469"></a>
 
 #### 64 Offence not to notify quality and security breach
 
 Every person commits an offence who fails to comply with regulation [63(2)](#DLM231468), and is liable on summary conviction to a fine not exceeding $20,000.
 
-### Voluntary reporting to Board of breaches of regulations or rules
+### Voluntary reporting to Commission of breaches of regulations or rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231471"></a>
 
 #### 65 Voluntary reporting of breaches of rules or regulations
 
-Any person other than a participant may notify the Board if the person believes, on reasonable grounds, that a participant has breached these regulations or the rules.
+Any person other than a participant may notify the Commission if the person believes, on reasonable grounds, that a participant has breached these regulations or the rules.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Preliminary provisions applying when breach is reported
 
 <a id="DLM231473"></a>
 
-#### 66 Board must keep information confidential
+#### 66 Commission must keep information confidential
 
-The Board must keep confidential all information provided or disclosed to the Board under this Part except to the extent that disclosure is required to enable the Board to carry out its obligations and duties under the regulations or the rules or is otherwise compelled by law.
+The Commission must keep confidential all information provided or disclosed to the Commission under this Part except to the extent that disclosure is required to enable the Commission to carry out its obligations and duties under the regulations or the rules or is otherwise compelled by law.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 66: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231474"></a>
 
 #### 67 Power to dismiss notification of alleged breach
 
-(1) The Board may decline to pursue a notification of an alleged breach—
+(1) The Commission may decline to pursue a notification of an alleged breach—
 
-- (a) that relates to a matter that has been, or that the Board considers is more properly, dealt with by any other person; or
-- (b) if the Board considers that the notifying participant has failed to establish a prima facie case for the alleged breach; or
-- (c) that the Board decides does not otherwise warrant any further action being taken.
+- (a) that relates to a matter that has been, or that the Commission considers is more properly, dealt with by any other person; or
+- (b) if the Commission considers that the notifying participant has failed to establish a prima facie case for the alleged breach; or
+- (c) that the Commission decides does not otherwise warrant any further action being taken.
 
-(2) The Board must then inform the notifying participant, or the person that notified the Board under regulation [65](#DLM231471), as the case may be.—
+(2) The Commission must then inform the notifying participant, or the person that notified the Commission under regulation [65](#DLM231471), as the case may be.—
 
-- (a) that that the Board intends to do no more in relation to the matter; and
+- (a) that the Commission intends to do no more in relation to the matter; and
 - (b) of the reasons for that intention.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 67(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 67(1)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 67(1)(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 67(1)(c): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 67(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 67(2)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Interim injunctions
 
@@ -892,7 +1304,7 @@ The Board must keep confidential all information provided or disclosed to the Bo
 
 #### 68 Interim injunctions
 
-(1) The Board may apply to the High Court for the grant of an interim injunction—
+(1) The Commission may apply to the High Court for the grant of an interim injunction—
 
 - (a) restraining a participant from doing, or omitting to do, anything that is in breach of these regulations or the rules; or
 - (b) requiring a participant to do, or omit to do, something in accordance with these regulations or the rules.
@@ -904,27 +1316,49 @@ The Board must keep confidential all information provided or disclosed to the Bo
 - (a) whether or not the participant has done, or omitted to do, that thin; and
 - (b) whether or not there is an imminent danger of substantial damage to any person if the participant does, or omits to do, that thing.
 
-(4) The Court may rescind or vary the injunction on application by the Board or any participant affected by the injunction.
+(4) The Court may rescind or vary the injunction on application by the Commission or any participant affected by the injunction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 67(4): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Provisions relating to appointment, etc, of investigator to investigate notification of alleged breach
 
 <a id="DLM231478"></a>
 
-#### 69 Board must appoint investigator
+#### 69 Commission must appoint investigator
 
-(1) If the Board receives notice under regulation [62](#DLM231467) or regulation [63](#DLM231468) of any alleged breach, it must appoint a person (the **investigator**) to investigate the alleged breach.
+(1) If the Commission receives notice under regulation [62](#DLM231467) or regulation [63](#DLM231468) of any alleged breach, it must appoint a person (the **investigator**) to investigate the alleged breach.
 
-(2) The Board may appoint a person (also the **investigator**) to investigate any other alleged breach of which the Board becomes aware by any other means.
+(2) The Commission may appoint a person (also the **investigator**) to investigate any other alleged breach of which the Commission becomes aware by any other means.
 
 (3) Subclause [(1)](#DLM231478) is subject to regulation [67](#DLM231474).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 69 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 69(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 69(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM231481"></a>
 
-#### 70 Board's power to appoint investigator
+#### 70 Commission's power to appoint investigator
 
-(1) The Board may appoint any person who it thinks has the requisite skills and experience to carry out an investigation.
+(1) The Commission may appoint any person who it thinks has the requisite skills and experience to carry out an investigation.
 
 (2) The appointment must be made in writing and may be on a permanent or temporary basis.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70 heading: amended, on 20 March 2008, pursuant to [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 70(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231482"></a>
 
@@ -934,9 +1368,15 @@ In carrying out an investigation, the investigator may appoint any external audi
 
 <a id="DLM231483"></a>
 
-#### 72 Board must avoid conflicts
+#### 72 Commission must avoid conflicts
 
-In appointing an investigator or other person under regulations [69 to 71](#DLM231478), the Board and the investigator must take reasonable steps to ensure that the appointed person is free of conflicts of interest in carrying out the investigation.
+In appointing an investigator or other person under regulations [69 to 71](#DLM231478), the Commission and the investigator must take reasonable steps to ensure that the appointed person is free of conflicts of interest in carrying out the investigation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72 headng: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231484"></a>
 
@@ -944,13 +1384,19 @@ In appointing an investigator or other person under regulations [69 to 71](#DLM2
 
 (1) The investigator must keep, and must ensure that every person appointed by an investigator under regulation [71](#DLM231482) keeps, confidential all information provided or disclosed to them, except to the extent that disclosure—
 
-- (a) is required to enable the Board or investigator or other person to carry out its obligations and duties under the regulations or the rules; or
+- (a) is required to enable the Commission or investigator or other person to carry out its obligations and duties under the regulations or the rules; or
 - (b) is otherwise compelled by law.
 
 (2) The investigator must require participants that provide or disclose information to the investigator to identify any information that the participant—
 
 - (a) considers to be confidential; and
 - (b) considers should not be included in the investigator's report under regulation [88](#DLM232207).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73(1)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Notification that allegations are being investigated
 
@@ -962,12 +1408,18 @@ In appointing an investigator or other person under regulations [69 to 71](#DLM2
 
 (2) The notice must be in writing and must specify—
 
-- (a) either the name of the notifying participant or, if the alleged breach is one of which the Board became aware by any other means, that fact; and
+- (a) either the name of the notifying participant or, if the alleged breach is one of which the Commission became aware by any other means, that fact; and
 - (b) the regulation or rule allegedly breached; and
 - (c) the circumstances relating to the alleged breach; and
 - (d) the date and time the alleged breach occurred.
 
 (3) The investigator must use reasonable endeavours to give the notice within 5 working days of being appointed in relation to the breach.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74(2)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM231487"></a>
 
@@ -992,7 +1444,13 @@ Within 10 working days of receiving a notice given under regulation [74](#DLM231
 The investigator must, if the participant does not comply with regulation [76](#DLM231488), proceed to—
 
 - (a) conduct an investigation of the facts surrounding the notified alleged breach in accordance with regulation [78](#DLM231491); and
-- (b) provide to the Board a report and recommendation sufficient to enable the Board to decide whether a formal complaint should be laid under regulation [90](#DLM232209).
+- (b) provide to the Commission a report and recommendation sufficient to enable the Commission to decide whether a formal complaint should be laid under regulation [90](#DLM232209).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Investigation of alleged breaches
 
@@ -1047,11 +1505,17 @@ The investigator must conduct an investigation of the facts surrounding the noti
 (1) The investigator must endeavour to effect an informal resolution (a **settlement**) of every matter under investigation by agreement between—
 
 - (a) the notifying participant: and
-- (b) the Board (if the Board was notified of the alleged breach by a person other than a participant under regulation [65](#DLM231471)); and
+- (b) the Commission (if the Commission was notified of the alleged breach by a person other than a participant under regulation [65](#DLM231471)); and
 - (c) the participant allegedly in breach; and
 - (d) any other participants that have joined as parties under regulation [75](#DLM231487).
 
 (2) In effecting a settlement, the investigator may use any process that the investigator thinks fit, after consultation with the persons referred to in subclause [(1)](#DLM231499).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82(1)(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232201"></a>
 
@@ -1067,59 +1531,91 @@ The investigator must conduct an investigation of the facts surrounding the noti
 
 <a id="DLM232202"></a>
 
-#### 84 Board decides whether to approve settlements
+#### 84 Commission decides whether to approve settlements
 
-(1) The investigator must provide to the Board—
+(1) The investigator must provide to the Commission—
 
 - (a) a copy of the settlement; and
 - (b) a report containing as much of the information specified in regulation [88](#DLM232207) as the investigator reasonably considers relevant in the circumstances of the matter; and
-- (c) a recommendation as to whether the Board should approve the settlement.
+- (c) a recommendation as to whether the Commission should approve the settlement.
 
-(2) The Board must either—
+(2) The Commission must either—
 
-- (a) approve the settlement, in which case, subject to regulation [87](#DLM232205), the settlement is final and binding on all participants and the Board; or
+- (a) approve the settlement, in which case, subject to regulation [87](#DLM232205), the settlement is final and binding on all participants and the Commission; or
 - (b) reject the settlement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 84 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 84(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 84(1)(c): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 84(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 84(2)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232203"></a>
 
 #### 85 Settlements must be publicised
 
-(1) The Board mist publicise the terms of every settlement approved under regulation [84(2)(a)](#DLM232202).
+(1) The Commission must publicise the terms of every settlement approved under regulation [84(2)(a)](#DLM232202).
 
-(2) However, the Board may decide not to publicise any part, or all, of any particular settlement if the Board considers that there are special circumstances that justify the non-publication.
+(2) However, the Commission may decide not to publicise any part, or all, of any particular settlement if the Commission considers that there are special circumstances that justify the non-publication.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 85(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 85(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232204"></a>
 
-#### 86 Board decides whether complaint is laid
+#### 86 Commission decides whether complaint is laid
 
-(1) If the Board rejects a settlement under regulation [84(2)(b)](#DLM232202), it must decide whether a formal complaint should be laid.
+(1) If the Commission rejects a settlement under regulation [84(2)(b)](#DLM232202), it must decide whether a formal complaint should be laid.
 
-(2) If the Board decides that—
+(2) If the Commission decides that—
 
 - (a) no complaint should be laid, it must either direct the investigator to further endeavour to effect a settlement under regulation [82](#DLM231499) or to abandon the investigation; or
 - (b) a complaint should be laid, it must direct the investigator to report to the Rulings Panel under regulation [93](#DLM232213).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 86 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 86(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 86(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232205"></a>
 
 #### 87 Further complaints about same matter
 
-Any participant that was not a party to a settlement may make a further notification to the Board under regulation [62](#DLM231467) or regulation [63](#DLM231468) in relation to the same matter only if it can demonstrate to the Board's satisfaction—
+Any participant that was not a party to a settlement may make a further notification to the Commission under regulation [62](#DLM231467) or regulation [63](#DLM231468) in relation to the same matter only if it can demonstrate to the Commission's satisfaction—
 
 - (a) that it was materially adversely affected by the events or consequences of the events that gave rise to the matter that was settled; and
 - (b) that it could not reasonably have been expected to be aware of being affected at the time that the investigator publicised the matter under investigation under regulation [75](#DLM231487).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 87: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 87: amended, on 20 March 2008, pursuant to [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Procedures if alleged breach not resolved by settlement
 
 <a id="DLM232207"></a>
 
-#### 88 Investigator's report to Board
+#### 88 Investigator's report to Commission
 
-(1) The investigator must provide to the Board a report and recommendation sufficient to enable the Board to decide whether a formal complaint should be laid under regulation [90](#DLM232209) if the persons referred to in regulation [82(1)](#DLM231499) do not enter into a settlement—
+(1) The investigator must provide to the Commission a report and recommendation sufficient to enable the Commission to decide whether a formal complaint should be laid under regulation [90](#DLM232209) if the persons referred to in regulation [82(1)](#DLM231499) do not enter into a settlement—
 
 - (a) within 30 working days (or any longer period that the investigator agrees in writing) of the investigator giving notice under regulation [74](#DLM231486); or
 - (b) if relevant, within 10 working days of the investigator further endeavouring to effect a settlement under a direction given under regulation [86(2)(a)](#DLM232204).
 
-(2) That report must. to the extent reasonably practicable, specify or contain the following:
+(2) That report must, to the extent reasonably practicable, specify or contain the following:
 
 - (a) the rule or regulation allegedly breached; and
 - (b) the participant against whom the formal complaint is laid; and
@@ -1129,35 +1625,68 @@ Any participant that was not a party to a settlement may make a further notifica
 - (f) any additional information that the investigator considers relevant to the decision of the Rulings Panel as to how the matter may be dealt with by the Rulings Panel; and
 - (g) the investigator's assessment of the impact of the conduct alleged to constitute the breach on the other participants; and
 - (h) the investigator's assessment of the likelihood of the alleged breach recurring; and
-- (i) details of any similar situations previously dealt with by the Board or the Rulings Panel, including any settlement approved by the Board under regulation [84](#DLM232202) in response to those situations (if known by the investigator); and
-- (j) a copy of all correspondence with the investigator or Board relating to the alleged breach.
+- (i) details of any similar situations previously dealt with by the Commission or the Rulings Panel, including any settlement approved by the Commission under regulation [84](#DLM232202) in response to those situations (if known by the investigator); and
+- (j) a copy of all correspondence with the investigator or Commission relating to the alleged breach.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 88(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 88(2)(i): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 88(2)(j): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232208"></a>
 
 #### 89 Right to copy of investigation material
 
-The investigator must ensure that the notifying participant, the Board, the participant allegedly in breach, and all participants that are a party to the investigation are given a copy of the investigator's report under regulation [88](#DLM232207).
+The investigator must ensure that the notifying participant, the Commission, the participant allegedly in breach, and all participants that are a party to the investigation are given a copy of the investigator's report under regulation [88](#DLM232207).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 89: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232209"></a>
 
-#### 90 Board must decide whether formal complaint to be laid
+#### 90 Commission must decide whether formal complaint to be laid
 
-(1) As soon as practicable after receiving a report under regulation [77](#DLM231489) or regulation [88](#DLM232207), the Board must decide whether or not a formal complaint should be laid against the participant allegedly in breach.
+(1) As soon as practicable after receiving a report under regulation [77](#DLM231489) or regulation [88](#DLM232207), the Commission must decide whether or not a formal complaint should be laid against the participant allegedly in breach.
 
-(2) If the Board decides that no formal complaint should be laid, the Board must inform the notifying participant, any person that notified the alleged breach under regulation [65](#DLM231471), the participant allegedly in breach, and any other participant that has joined as a party under regulation [75](#DLM231487)—
+(2) If the Commission decides that no formal complaint should be laid, the Commission must inform the notifying participant, any person that notified the alleged breach under regulation [65](#DLM231471), the participant allegedly in breach, and any other participant that has joined as a party under regulation [75](#DLM231487)—
 
 - (a) of the decision; and
 - (b) of the effect of regulation [92](#DLM232211).
 
-(3) If the Board decides that a formal complaint should be laid, the Board must direct the investigator to report to the Rulings Panel under regulation [93](#DLM232213).
+(3) If the Commission decides that a formal complaint should be laid, the Commission must direct the investigator to report to the Rulings Panel under regulation [93](#DLM232213).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 90 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 90(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 90(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 90(3): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232210"></a>
 
-#### 91 Board must publicise decisions
+#### 91 Commission must publicise decisions
 
-(1) The Board must publicise every decision made under regulation [86(2)](#DLM232204) or regulation [90(2)](#DLM232209) or regulation [90(3)](#DLM232209), together with the reasons for the Board's decision.
+(1) The Commission must publicise every decision made under regulation [86(2)](#DLM232204) or regulation [90(2)](#DLM232209) or regulation [90(3)](#DLM232209), together with the reasons for the Commission's decision.
 
-(2) However, the Board may decide not to publicise any part, or all, of a particular decision if the Board considers that there are special circumstances that justify the non-publication.
+(2) However, the Commission may decide not to publicise any part, or all, of a particular decision if the Commission considers that there are special circumstances that justify the non-publication.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 91 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 91(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 91(1): amended, on 20 March 2008, pursuant to [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 91(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232211"></a>
 
@@ -1165,28 +1694,43 @@ The investigator must ensure that the notifying participant, the Board, the part
 
 (1) A notifying participant, or any participant that has joined as a party under regulation [75](#DLM231487), may lay a formal complaint against the participant allegedly in breach if—
 
-- (a) the Board informs that participant that the Board does not intend to lay a formal complaint; and
+- (a) the Commission informs that participant that the Commission does not intend to lay a formal complaint; and
 - (b) the participant proposing to lay the formal complaint has suffered loss as a result of the alleged breach.
 
 (2) Subclause [(1)](#DLM232211) does not apply to a person other than a participant who notified the alleged breach under regulation [65](#DLM231471).
 
 (3) The participant that proposes to lay a formal complaint under subclause [(1)](#DLM232211) (now called the **complainant**) must lay the formal complaint in writing with the Rulings Panel—
 
-- (a) within 10 working days after receiving the notice from the Board under regulation [90](#DLM232209); and
+- (a) within 10 working days after receiving the notice from the Commission under regulation [90](#DLM232209); and
 - (b) in accordance with regulation [94](#DLM232214).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 92(1)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 92(3)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232213"></a>
 
-#### 93 Process if Board decides that formal complaint should be laid
+#### 93 Process if Commission decides that formal complaint should be laid
 
-(1) This regulation applies if the Board decides under regulation [86(2)(b)](#DLM232204) or regulation [90(3)](#DLM232209) that a formal complaint should be laid.
+(1) This regulation applies if the Commission decides under regulation [86(2)(b)](#DLM232204) or regulation [90(3)](#DLM232209) that a formal complaint should be laid.
 
 (2) The investigator must formulate a formal complaint and report it to the Rulings Panel in accordance with the following process:
 
 - (a) the investigator must formulate a formal complaint, to which is attached the report given under regulation [88](#DLM232207); and
-- (b) the investigator must forward a copy of the formal complaint to each of the Rulings Panel, the notifying participant, the Board, the participant alleged to be in breach, and any other participant that has joined as a party under regulation [75](#DLM231487).
+- (b) the investigator must forward a copy of the formal complaint to each of the Rulings Panel, the notifying participant, the Commission, the participant alleged to be in breach, and any other participant that has joined as a party under regulation [75](#DLM231487).
 
 (3) The investigator must use reasonable endeavours to forward the report referred to in subclause [(2)(b)](#DLM232213) within 5 working days of a decision that a formal complaint should be referred to the Rulings Panel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 93 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 93(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 93(2)(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232214"></a>
 
@@ -1202,14 +1746,25 @@ The investigator must ensure that the notifying participant, the Board, the part
 
 #### 95 Process for Rulings Panel to deal with complaint
 
-(1) On receiving a complaint under regulation [93(2)](#DLM232213) or regulation [94(2)](#DLM232214), the Rulings Panel must set a date for considering the formal complaint, and must give to the notifying participant, the complainant, the Board, and the participant allegedly in breach at least 20 working days written notice of the place, date, and time at which the Rulings Panel will consider the formal complaint.
+(1) On receiving a complaint under [regulation 93(2)](#DLM232213) or [94(2)](#DLM232214), the Rulings Panel must—
+
+- (a) set a date for considering the formal complaint; and
+- (b) give to the persons referred to in subclause (2) at least 20 working days written notice of the place, date, and time at which the Rulings Panel will consider the formal complaint.
 
 (2) The following persons are entitled to be heard at the hearing or to provide written submissions and evidence if the matter is not set down for a hearing:
 
-- (a) the Board (whether or not it has laid the complaint):
+- (a) the Commission (whether or not it has laid the complaint):
 - (b) the notifying participant and the complainant:
 - (c) the participant allegedly in breach:
 - (d) any participant that has joined as a party under regulation [75](#DLM231487).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 95(1): substituted, on 20 March 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 95(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 95(2)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232216"></a>
 
@@ -1229,18 +1784,28 @@ The investigator must ensure that the notifying participant, the Board, the part
 
 (1) The Rulings Panel must set a matter that is being considered by the Rulings Panel down for a hearing—
 
-- (a) if the Rulings Panel considers that it is appropriate for the Board or any participant to be given an opportunity to be heard; or
-- (b) if any participant or the Board requests a hearing in respect of the matter.
+- (a) if the Rulings Panel considers that it is appropriate for the Commission or any participant to be given an opportunity to be heard; or
+- (b) if any participant or the Commission requests a hearing in respect of the matter.
 
 (2) Hearings must be in public, unless the Rulings Panel directs otherwise.
 
+(2A) Hearings must be held as soon as practicable.
+
 (3) If a matter is not set down for a hearing, the Rulings Panel must consider and decide the matter on the basis of the written submissions and evidence that it has received.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 97(1)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 97(1)(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 97(2A): inserted, on 20 March 2008, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232219"></a>
 
 #### 98 Pre-hearing statements and materials
 
-(1) If a matter is set down for a hearing, the Rulings Panel must ensure that the notifying participant, the complainant, the Board, and the participant alleged to be in breach have been provided with—
+(1) If a matter is set down for a hearing, the Rulings Panel must ensure that the notifying participant, the complainant, the Commission, and the participant alleged to be in breach have been provided with—
 
 - (a) a statement of the matter under consideration; and
 - (b) a copy of all relevant material collected or prepared during the course of the investigation of the matter up to the time the statement is provided.
@@ -1250,15 +1815,29 @@ The investigator must ensure that the notifying participant, the Board, the part
 - (a) not less than 10 working days before the hearing; or
 - (b) if the Rulings Panel, in its discretion, decides that an urgent hearing is desirable, as soon as practicable.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 98(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM232220"></a>
 
 #### 99 Private hearings may be opposed
 
-(1) If the Rulings Panel considers that a hearing should be private, it must notify all registered participants and the Board of its decision and the grounds for that decision.
+(1) If the Rulings Panel considers that a hearing should be private, it must notify all registered participants and the Commission of its decision and the grounds for that decision.
 
-(2) If a participant or the Board disagrees with this decision, it may make a written submission to the Rulings Panel setting out the reasons for its disagreement, within 5 working days of receiving the notification referred to in this regulation.
+(2) If a participant or the Commission disagrees with this decision, it may make a written submission to the Rulings Panel setting out the reasons for its disagreement, within 5 working days of receiving the notification referred to in this regulation.
 
-(3) The Rulings Panel must consider the submission and then notify all registered participants and the Board of its decision and the Grounds for that decision.
+(3) The Rulings Panel must consider the submission and then notify all registered participants and the Commission of its decision and the Grounds for that decision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 99(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 99(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 99(3): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -1266,7 +1845,13 @@ The investigator must ensure that the notifying participant, the Board, the part
 
 #### 100 Urgent hearings
 
-If the Rulings Panel considers that the subject matter of a hearing involves a significant area of dispute, or a matter of urgency, it must arrange for the hearing to take place as soon as practicable after the request for the hearing is made.
+<details><summary>Amendment history</summary>
+
+- Regulation 100: revoked, on 20 March 2008, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM232223"></a>
 
@@ -1274,7 +1859,13 @@ If the Rulings Panel considers that the subject matter of a hearing involves a s
 
 (1) The Rulings Panel, in carrying out any hearing, may receive in evidence any statement, document, or information that would not be otherwise admissible as evidence that may in its opinion assist it to deal effectively with the matter.
 
-(2) This regulation is subject to regulation [80](#DLM231494).
+(2) This regulation is subject to [section 172KC](../../../act/public/1992/122-electricity-act-1992.md#DLM283763) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 101(2): amended, on 20 March 2008, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232224"></a>
 
@@ -1292,13 +1883,20 @@ Subject to regulations [97 to 99](#DLM232218), any person that is entitled to be
 
 #### 103 Rulings Panel may request further information
 
-(1) The Rulings Panel may request the investigator to obtain any further information that the Rulings Panel requests if the Rulings Panel considers that, in relation to any matter before it, the Rulings Panel does not have sufficient information for it to determine what action to take under regulation [107](#DLM232232).
+(1) The Rulings Panel may request the investigator to obtain any further information that the Rulings Panel requests if the Rulings Panel considers that, in relation to any matter before it, the Rulings Panel does not have sufficient information for it to determine what action to take under [section 172KE](../../../act/public/1992/122-electricity-act-1992.md#DLM283767) of the Act.
 
 (2) The Rulings Panel may make the request of its own initiative or following an application by any person referred to in regulation [95(2)](#DLM232215).
 
 (3) Participants must provide any information reasonably requested by the Rulings Panel or the investigator under this regulation.
 
-(4) Subclause [(3)](#DLM232225) is subject to regulation [80](#DLM231494).
+(4) Subclause [(3)](#DLM232225) is subject to [section 172KC](../../../act/public/1992/122-electricity-act-1992.md#DLM283763) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 103(1): amended, on 20 March 2008, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 103(4): amended, on 20 March 2008, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232226"></a>
 
@@ -1344,33 +1942,43 @@ This Part applies to any complaint or matter referred to the Rulings Panel in re
 
 #### 108 Offence to breach compliance orders
 
-Every participant commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, who breaches an order made under regulation [107(1)(h)](#DLM232232).
+Every participant commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, who breaches an order made under [section 172KE(1)(g)](../../../act/public/1992/122-electricity-act-1992.md#DLM283767) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 108: amended, on 20 March 2008, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232235"></a>
 
-#### 109 Rulings Panel may order payment of civil pecuniary penalty up to $20,000
+#### 109 Civil pecuniary penalties
 
-(1) The Rulings Panel may require a participant to pay to the Crown a civil pecuniary penalty of an amount not exceeding $20,000 in any case where that participant has breached any provision of these regulations or the rules.
+(1) This regulation applies if the Rulings Panel is considering requiring a participant to pay a civil pecuniary penalty under [section 172KE(1)(e)](../../../act/public/1992/122-electricity-act-1992.md#DLM283767) of the Act.
 
-(2) When ordering payment of a civil pecuniary penalty, the Rulings Panel must—
+(2) The Rulings Panel must seek to order payment of a civil pecuniary penalty that is commensurate with the seriousness of the breach.
 
-- (a) take account of the level of civil pecuniary penalties it has ordered in any similar situations; and
-- (b) seek to order payment of a civil pecuniary penalty that is commensurate with the seriousness of the case.
-
-(3) In making that assessment, the Rulings Panel must have regard to the following matters:
+(3) The Rulings Panel must have regard to the following matters:
 
 - (a) the severity of the breach:
 - (b) the impact of the breach on other participants:
 - (c) the extent to which the breach was inadvertent, negligent, deliberate, or otherwise:
 - (d) the circumstances in which the breach occurred:
 - (e) any previous breach of these regulations or the rules by the participant:
-- (f) whether the participant disclosed the matter to the Board:
+- (f) whether the participant disclosed the matter to the Commission:
 - (g) the length of time the breach remained unresolved:
-- (h) the participant's actions on learning of the breach:
+- (h) the participant’s actions on learning of the breach:
 - (i) any benefit that the participant obtained, or expected to obtain, as a result of the breach:
 - (j) any other matters that the Rulings Panel thinks fit.
 
-(4) This regulation is subject to regulations [110 to 133](#DLM232236) and the other provisions of this Part.
+(4) This regulation is subject to [section 172KE(2)](../../../act/public/1992/122-electricity-act-1992.md#DLM283767) of the Act and to [regulations 110 to 132](#DLM232236) and the other provisions of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 109: substituted, on 20 March 2008, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 109(3)(f): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232236"></a>
 
@@ -1388,9 +1996,15 @@ The Rulings Panel may not require a grid owner to pay a civil pecuniary penalty 
 
 (2) The Rulings Panel must take into account—
 
-- (a) any arrangements the Board has made with the system operator, including the policy statement and the procurement plan: and
+- (a) any arrangements the Commission has made with the system operator, including the policy statement and the procurement plan: and
 - (b) the extent to which the acts or omissions of other persons have impacted on the system operator's ability to comply with these regulations or the rules; and
 - (c) the fact that the real time operation of the power system may involve a number of complex judgments and interrelated incidents.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 111(2)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232239"></a>
 
@@ -1542,13 +2156,19 @@ The clearing manager is not liable under this Part, except regulation [124](#DLM
 
 #### 124 Clearing manager must maintain fidelity insurance
 
-(1) The clearing manager must, at all times, maintain any fidelity insurance cover that is required by the Board, on terms and in respect of risks approved by the Board, with an insurer approved by the Board, in relation to any direct financial loss the clearing manager may sustain from any acts of fraud or dishonesty committed by it in its capacity as clearing manager or by any of its employees, contractors, or agents.
+(1) The clearing manager must, at all times, maintain any fidelity insurance cover that is required by the Commission, on terms and in respect of risks approved by the Commission, with an insurer approved by the Commission, in relation to any direct financial loss the clearing manager may sustain from any acts of fraud or dishonesty committed by it in its capacity as clearing manager or by any of its employees, contractors, or agents.
 
 (2) The clearing manager is liable, in respect of any financial loss that is so insured, only for the amount insured under the policy.
 
 (3) Despite subclause [(2)](#DLM232260), if the clearing manager does not receive from the insurer the full amount insured solely as a result of the insurer's insolvency, the clearing manager's liability under this regulation is limited to the amount actually recovered from the insurer by the clearing manager.
 
 (4) The clearing manager must take all practicable steps to recover the full amount insured.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 124(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Liability of registry
 
@@ -1614,7 +2234,13 @@ A participant must make any payments to another participant that the Rulings Pan
 
 #### 131 Obligation to maintain professional indemnity insurance
 
-The reconciliation manager, the clearing manager, the registry. the market administrator, and the pricing manager must at all times maintain any professional indemnity insurance cover that is required by the Board, on terms and in respect of risks approved by the Board, with an insurer approved by the Board.
+The reconciliation manager, the clearing manager, the registry. the market administrator, and the pricing manager must at all times maintain any professional indemnity insurance cover that is required by the Commission, on terms and in respect of risks approved by the Commission, with an insurer approved by the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 131: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232272"></a>
 
@@ -1628,12 +2254,13 @@ Any civil pecuniary penalty under this Part is included in the calculation of an
 
 #### 133 Grace period
 
-(1) The Rulings Panel has, for the 3 months following the date of commencement of these regulations, a discretion, when considering what civil pecuniary penalty, if any, is to be set in relation to any breach of the rules or these regulations, to waive or lessen that penalty if—
+<details><summary>Amendment history</summary>
 
-- (a) the rule or regulation breached differs to the MARIA or NZEM rules, or to common quality obligations or practices that operated before the date of commencement of these regulations; and
-- (b) the breach was inadvertent because of that difference.
+- Regulation 133: revoked, on 20 March 2008, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
 
-(2) This regulation does not limit the Rulings Panel's discretion at other times.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM232275"></a>
 
@@ -1643,15 +2270,28 @@ Any civil pecuniary penalty under this Part is included in the calculation of an
 
 (2) The Rulings Panel must give the decision, in writing and together with the reasons for the decision, to the participants that were entitled to be heard under regulation [95(2)](#DLM232215).
 
-(3) The Rulings Panel must notify the decision to the Board as soon as practicable after it has made a final decision.
+(3) The Rulings Panel must notify the decision to the Commission as soon as practicable after it has made a final decision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 134(3): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232276"></a>
 
 #### 135 Decisions must be publicised
 
-(1) The Board must publicise the terms of every decision made by the Rulings Panel under this Part, together with the reasons for the Panel's decision, within 10 working days of receiving the decision from the Rulings Panel.
+(1) The Commission must publicise the terms of every decision made by the Rulings Panel under this Part, together with the reasons for the Panel's decision, within 10 working days of receiving the decision from the Rulings Panel.
 
-(2) However, the Board must not publicise any part, or all, of any particular decision if the Rulings Panel advises the Board that there are special circumstances that justify the non-publication.
+(2) However, the Commission must not publicise any part, or all, of any particular decision if the Rulings Panel advises the Commission that there are special circumstances that justify the non-publication.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 135(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 135(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232277"></a>
 
@@ -1679,13 +2319,19 @@ Any civil pecuniary penalty under this Part is included in the calculation of an
 
 (1) The Rulings Panel may, at any time, terminate or suspend all or any of a participant's rights under the rules by making a termination order or a suspension order in any case where, in the opinion of the Rulings Panel, that participant—
 
-- (a) has failed to comply with any order of the Board or Rulings Panel; and
+- (a) has failed to comply with any order of the Commission or Rulings Panel; and
 - (b) the failure has seriously prejudiced the operational or financial security of the wholesale market or transmission system for electricity.
 
 (2) The Rulings Panel may, at any time,—
 
 - (a) extend, suspend, or modify any conditions of any suspension order made by the Rulings Panel:
 - (b) revoke any termination order or suspension order.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 138(1)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232281"></a>
 
@@ -1758,7 +2404,13 @@ Every participant commits an offence who fails to comply with a direction or arr
 - (a) in the case of a partnership, all of the partners are adjudicated bankrupt; or
 - (b) in the case of an individual, that individual is adjudicated bankrupt.
 
-(3) The Board may, subject to regulation [144](#DLM232287), suspend all rights to make bids or offers under the rules, with effect from a time to be determined by the Board, which must be a time later than the relevant event under subclause [(1)](#DLM232286).
+(3) The Commission may, subject to regulation [144](#DLM232287), suspend all rights to make bids or offers under the rules, with effect from a time to be determined by the Commission, which must be a time later than the relevant event under subclause [(1)](#DLM232286).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 143(3): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232287"></a>
 
@@ -1770,10 +2422,16 @@ Every generator and purchaser must continue to meet its obligations under Part C
 
 #### 145 Termination order may follow suspension
 
-After a suspension in respect of a generator or purchaser takes effect under regulation [138](#DLM232280) or regulation [143](#DLM232286), the Board may—
+After a suspension in respect of a generator or purchaser takes effect under regulation [138](#DLM232280) or regulation [143](#DLM232286), the Commission may—
 
 - (a) order that any rights that were suspended under that regulation be reinstated in respect of the generator or purchaser; or
 - (b) make a termination order.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 145: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232289"></a>
 
@@ -1837,9 +2495,15 @@ The Rulings Panel may regulate its own procedures in relation to the resolution 
 
 (1) The Rulings Panel, in carrying out a resolution of a dispute, may receive in evidence any statement, document, or information that would not be otherwise admissible as evidence that may, in its opinion, assist it to deal effectively with the matter.
 
-(2) Subclause [(1)](#DLM232296) is subject to regulation [80](#DLM231494).
+(2) Subclause [(1)](#DLM232296) is subject to [section 172KC](../../../act/public/1992/122-electricity-act-1992.md#DLM283763) of the Act.
 
 (3) The Rulings Panel may do whatever is reasonably necessary and permitted by law to enable the fair, effective, and expeditious resolution of any matter before it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 152(2): amended, on 20 March 2008, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM232297"></a>
 
@@ -1873,9 +2537,16 @@ The Rulings Panel may make any determination or award in respect of a dispute th
 
 <a id="DLM233101"></a>
 
-#### 157 Breaches referred to Board
+#### 157 Breaches referred to Commission
 
-The Rulings Panel must report to the Board if the Rulings Panel finds, during the course of any dispute resolution process, that there has been a breach of these regulations or the rules.
+The Rulings Panel must report to the Commission if the Rulings Panel finds, during the course of any dispute resolution process, that there has been a breach of these regulations or the rules.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 157 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 157: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233102"></a>
 
@@ -1922,7 +2593,7 @@ The Rulings Panel must report to the Board if the Rulings Panel finds, during th
 The functions of the Rulings Panel are to—
 
 - (a) decide complaints referred to it under these regulations that a participant has committed a breach of these regulations or any other regulations made under section [172D](../../../act/public/1992/122-electricity-act-1992.md#DLM283728) of the Act or the rules:
-- (b) propose to the Board that it recommend to the Minister that a change should be made to any regulation or rule that the Rulings Panel considers, in the course of conducting any hearing of a matter, to be necessary or desirable:
+- (b) propose to the Commission that it recommend to the Minister that a change should be made to any regulation or rule that the Rulings Panel considers, in the course of conducting any hearing of a matter, to be necessary or desirable:
 - (c) determine disputes under Part [7](#DLM232290):
 - (d) hear any appeals under Part C of the rules:
 - (e) exercise any other functions or powers conferred on the Rulings Panel by these regulations or any other regulations made under section [172D](../../../act/public/1992/122-electricity-act-1992.md#DLM283728) of the Act or the rules.
@@ -1930,26 +2601,89 @@ The functions of the Rulings Panel are to—
 <details><summary>Amendment history</summary>
 
 - Paragraph (a) was amended, as from 30 August 2007, by regulation [16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/219-electricity-governance-connection-of-distributed-generation-regulations-2007.md) Electricity Governance (Connection of Distributed Generation) Regulations 2007 (SR 2007/219) by inserting “or any other regulations made under section 172D of the Act” after “of these regulations”. *See* regulation [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/219-electricity-governance-connection-of-distributed-generation-regulations-2007.md) of those Regulations as to the transitional provisions.
+- Regulation 161(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
 - Paragraph (e) was amended, as from 30 August 2007, by regulation [16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/219-electricity-governance-connection-of-distributed-generation-regulations-2007.md) Electricity Governance (Connection of Distributed Generation) Regulations 2007 (SR 2007/219) by inserting “or any other regulations made under section 172D of the Act” after “these regulations”. *See* regulation [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/219-electricity-governance-connection-of-distributed-generation-regulations-2007.md) of those Regulations as to the transitional provisions.
 
 </details>
 
-### Membership of Rulings Panel
+### Appointment of members of Rulings Panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233112"></a>
 
 #### 162 Membership of Rulings Panel
 
-(1) The Board must, by written notice, appoint no fewer than 5, and no more than 7, persons with the characteristics described in regulations [166](#DLM233116) and [167](#DLM233117) to be members of the Rulings Panel.
+The Commission must, by written notice, appoint no fewer than 5, and no more than 7, persons to be members of the Rulings Panel.
 
-(2) A member of the Board may not be a member of the Rulings Panel.
+<details><summary>Amendment history</summary>
 
-(3) The appointments are effective from the latest of—
+- Regulation 162: substituted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
 
-- (a) the date specified in the notice of appointment; or
-- (b) the day that the appointee provides the Board with written consent to the appointment and a written undertaking to be bound by these regulations and the rules.
+</details>
 
-(4) Clauses [1(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM284178), [1(2)](../../../act/public/1992/122-electricity-act-1992.md#DLM284178), [1(3)(b)](../../../act/public/1992/122-electricity-act-1992.md#DLM284178), and [2](../../../act/public/1992/122-electricity-act-1992.md#DLM284178) of Schedule 2A of the Act apply, as if references to the Minister were references to the Board and with other necessary modifications.
+<a id="DLM1216392"></a>
+
+#### 162A How members are appointed
+
+(1) The Commission may appoint a member by sending written notice to the member (with a copy to the Rulings Panel).
+
+(2) The notice of appointment must be given only after the person to be appointed has—
+
+- (a) consented in writing to being a member; and
+- (b) certified in writing that he or she is not disqualified from being a member under [regulation 162C](#DLM1216394); and
+- (c) disclosed to the Commission all interests that the person would, if he or she were a member, have to disclose at that time under [regulations 170 to 170B](#DLM233120).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 162A: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216393"></a>
+
+#### 162B Characteristics of Rulings Panel
+
+(1) The Rulings Panel—
+
+- (a) must be multi-disciplinary; and
+- (b) must have the requisite knowledge, skills, and experience to carry out the functions to be performed by the Rulings Panel; and
+- (c) must act impartially in carrying out those functions.
+
+(2) In making appointments, the Commission may only appoint a person who, in the Commission’s opinion, has appropriate skills and experience to assist the Rulings Panel to perform its functions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 162B: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216394"></a>
+
+#### 162C Restrictions on persons who may be members
+
+No person may be appointed as a member of the Rulings Panel if that person—
+
+- (a) has a material financial interest in a participant; or
+- (b) is a director, officer, member, employee, or trustee of a participant; or
+- (c) is otherwise directly or indirectly materially interested in a participant; or
+- (d) is a member of the Commission; or
+- (e) is an undischarged bankrupt; or
+- (f) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under [section 382](../../../act/public/1993/105-companies-act-1993.md#DLM323249), [383](../../../act/public/1993/105-companies-act-1993.md#DLM323252), or [385](../../../act/public/1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993; or
+- (g) is subject to a property order made under [section 10](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), [11](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585),[12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [30](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009), or [31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988, or whose property is managed by a trustee corporation under [section 32](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) of that Act; or
+- (h) has been convicted of an offence punishable by imprisonment for a term of 2 years or more or who has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon or served the sentence or otherwise suffered the penalty imposed on the person; or
+- (i) has failed to disclose all interests under [regulation 162A(2)(c)](#DLM1216392); or
+- (j) is not a natural person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 162C: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233113"></a>
 
@@ -1957,7 +2691,26 @@ The functions of the Rulings Panel are to—
 
 (1) A member of the Rulings Panel holds office for the term specified in his or her notice of appointment, which may be up to 5 years.
 
-(2) Clause [3](../../../act/public/1992/122-electricity-act-1992.md#DLM284178) of Schedule 2A of the Act applies, with necessary modifications.
+(2) A member—
+
+- (a) may be reappointed; and
+- (b) continues in office despite the expiry of his or her term of office until—
+  - (i) the member is reappointed; or
+  - (ii) the member’s successor is appointed; or
+  - (iii) the Commission informs the member by written notice (with a copy to the Rulings Panel) that the member is not to be reappointed and no successor is to be appointed.
+
+(3) The appointments are effective from the latest of—
+
+- (a) the date specified in the notice of appointment; or
+- (b) the day that the appointee provides the Commission with written consent to the appointment and a written undertaking to be bound by these regulations and the rules.
+
+(4) This regulation is subject to [regulation 164A](#DLM1216411).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 163: substituted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233114"></a>
 
@@ -1965,76 +2718,302 @@ The functions of the Rulings Panel are to—
 
 (1) No vacancy in, or failure to appoint a member of, the Rulings Panel affects the ability of the Rulings Panel to act.
 
-(2) Clause [4](../../../act/public/1992/122-electricity-act-1992.md#DLM284178) of Schedule 2A of the Act applies.
+(2) The acts of a person as a member are valid even if—
+
+- (a) the person’s appointment was defective; or
+- (b) the person is not qualified for appointment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 164: substituted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Resignation and removal of members
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216411"></a>
+
+#### 164A Members ceasing to hold office
+
+A member ceases to hold office if he or she—
+
+- (a) resigns in accordance with [regulation 164B](#DLM1216412); or
+- (b) is removed from office in accordance with [regulation 164C](#DLM1216413) or any other enactment; or
+- (c) becomes disqualified from being a member under [regulation 162C](#DLM1216394); or
+- (d) otherwise ceases to hold office in accordance with any enactment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 164A: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216412"></a>
+
+#### 164B Resignation
+
+(1) A member may resign from office by written notice to the Commission (with a copy to the Rulings Panel) signed by the member.
+
+(2) The resignation is effective on receipt by the Commission of the notice, or at any later time specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 164B: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216413"></a>
+
+#### 164C Removal of members
+
+(1) The Commission must remove a member of the Rulings Panel in the event of that member’s serious misconduct, inability to perform the functions of the office, bankruptcy, or if the member becomes a person to whom [regulation 162C](#DLM1216394) applies.
+
+(2) The Commission must state its reasons in any notice of removal.
+
+(3) The Commission must fill the vacancy created by a removal as soon as possible.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 164C: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216414"></a>
+
+#### 164D No compensation
+
+A member of the Rulings Panel is not entitled to any compensation or other payment or benefit relating to his or her removal from office.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 164D: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Chairperson and Deputy Chairperson of Rulings Panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233115"></a>
 
 #### 165 Chairperson of Rulings Panel
 
-(1) The Board must appoint 1 member of the Rulings Panel to be the chairperson.
+(1) The Commission must appoint 1 member of the Rulings Panel to be the chairperson.
 
-(2) That member holds office as chairperson for the term appointed by the Board, which may be up to 5 years.
+(2) That member holds office as chairperson for the term appointed by the Commission, which may be up to 5 years.
 
-(3) Clauses [17(2)](../../../act/public/1992/122-electricity-act-1992.md#DLM284178) and [(3)](../../../act/public/1992/122-electricity-act-1992.md#DLM284178) and [18 to 21](../../../act/public/1992/122-electricity-act-1992.md#DLM284178) of Schedule 2A of the Act apply, as if references to the Minister were references to the Board and with other necessary modifications.
+<details><summary>Amendment history</summary>
+
+- Regulation 165: substituted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216430"></a>
+
+#### 165A Appointment of deputy chairperson
+
+(1) The Commission may appoint another member as deputy chairperson of the Rulings Panel by written notice to the member (with a copy to the Rulings Panel).
+
+(2) The notice of appointment must state the date on which the appointment takes effect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 165A: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216431"></a>
+
+#### 165B Term of appointment
+
+The chairperson and the deputy chairperson each holds that office from the date stated in the notice of appointment until he or she—
+
+- (a) resigns from that office; or
+- (b) is removed from it by the Commission; or
+- (c) ceases to hold office as a member.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 165B: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216432"></a>
+
+#### 165C Resignation
+
+(1) A chairperson or deputy chairperson may, without resigning as a member, resign from that office by written notice to the Commission (with a copy to the Rulings Panel).
+
+(2) The notice of resignation must state the date on which the resignation takes effect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 165C: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216433"></a>
+
+#### 165D Removal
+
+(1) The Commission may remove a chairperson or deputy chairperson from that office by written notice to the person (with a copy to the Rulings Panel).
+
+(2) The notice of removal must state the date on which the removal takes effect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 165D: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216434"></a>
+
+#### 165E Exercise of chairperson’s functions, duties, and powers during vacancy
+
+If there is no chairperson or, for any reason, the chairperson is unable to perform his or her functions, duties, and powers as chairperson, the deputy chairperson has all the functions, duties, and powers of the chairperson.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 165E: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233116"></a>
 
 #### 166 Characteristics of Rulings Panel
 
-The Rulings Panel—
+<details><summary>Amendment history</summary>
 
-- (a) must be mufti-disciplinary; and
-- (b) must have the requisite knowledge, skills, and experience to carry out the functions to be performed by the Rulings Panel: and
-- (c) must act impartially in carrying out those functions.
+- Regulation 166: revoked, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM233117"></a>
 
 #### 167 Members of Rulings Panel must not be interested
 
-(1) No person may be appointed as a member of the Rulings Panel if that person—
+<details><summary>Amendment history</summary>
 
-- (a) has a material financial interest in a participant; or
-- (b) is a director, officer, member, employee, or trustee of a participant; or
-- (c) is otherwise directly or indirectly materially interested in a participant.
+- Regulation 167: revoked, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
 
-(2) Clauses [9 to 12](../../../act/public/1992/122-electricity-act-1992.md#DLM284178) of Schedule 2A of the Act apply to members of the Rulings Panel—
+</details>
 
-- (a) as if references to interests in a transaction of, or other matter relating to, EGB were references both—
-  - (i) to interests in a matter relating to the Rulings Panel; and
-  - (ii) to interests in a participant; and
-- (b) as if other references to EGB were references to the Rulings Panel; and
-- (c) as if references to the Minister were references to the chairperson of the Board; and
-- (d) with all other necessary modifications.
+*\[Revoked\]*
+
+### Remuneration and expenses of Rulings Panel members
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233118"></a>
 
 #### 168 Remuneration and expenses of Rulings Panel members
 
-(1) A member of the Rulings Panel is entitled to receive, from the funds of the Rulings Panel, remuneration and other benefits for services as a member at a rate and of a kind determined by the Board.
+(1) A member of the Rulings Panel is entitled to receive, from the funds of the Rulings Panel, remuneration and other benefits for services as a member at a rate and of a kind determined by the Commission.
 
 (2) A member is entitled to receive, from the funds of the Rulings Panel, reasonable and actual travelling and other expenses relating to the performance of his or her duties and responsibilities as a member.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 168: substituted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Disclosure of interests of members in matters of Rulings Panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM233119"></a>
 
-#### 169 Removal and resignation of members
+#### 169 Meaning of interested
 
-(1) The Board must remove a member of the Rulings Panel in the event of that member's serious misconduct, inability to perform the functions of the office, bankruptcy, or if the member becomes a person to whom any of paragraphs [(a) to (c)](#DLM233117) of regulation 167(1) applies.
+A member is interested in a transaction of, or other matter relating to, the Rulings Panel or any participant if, and only if, the member—
 
-(2) The Board must state its reasons in any notice of removal.
+- (a) is a party to, or will or may derive a material financial benefit from, the transaction or matter; or
+- (b) has a material financial interest in another party to the transaction or in a person to whom the matter relates; or
+- (c) is a director, officer, member, or trustee of another party to, or a person who will or may derive a material financial benefit from, the transaction or matter; or
+- (d) is the parent, child, spouse, civil union partner, or de facto partner of another party to, or a person who will or may derive a material financial benefit from, the transaction or matter; or
+- (e) is otherwise directly or indirectly materially interested in the transaction or matter.
 
-(3) The Board must fill the vacancy created by a removal as soon as possible.
+<details><summary>Amendment history</summary>
 
-(4) Clauses [5](../../../act/public/1992/122-electricity-act-1992.md#DLM284178), [6(2)](../../../act/public/1992/122-electricity-act-1992.md#DLM284178), and [7](../../../act/public/1992/122-electricity-act-1992.md#DLM284178) of Schedule 2A of the Act apply, as if references to the Minister were references to the Board and with other necessary modifications.
+- Regulation 169: substituted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
 
-(5) Clause [6(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM284178) of Schedule 2A of the Act does not apply.
+</details>
 
 <a id="DLM233120"></a>
 
-#### 170 No compensation
+#### 170 Obligation to disclose interest
 
-A member of the Rulings Panel is not entitled to any compensation or other payment or benefit relating to his or her removal from office.
+A member who is interested in a transaction or proposed transaction of, or other matter relating to, the Rulings Panel or any participant must disclose the nature of the interest in accordance with [regulation 170A](#DLM1216449) as soon as practicable after the member becomes aware that he or she is interested.
 
-### Other matters relating to Rulings Panel
+<details><summary>Amendment history</summary>
+
+- Regulation 170: substituted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216449"></a>
+
+#### 170A Method of disclosure of interest
+
+(1) If [regulation 170](#DLM233120) applies, the member must disclose the details listed in subclause (2) in an interests register and to—
+
+- (a) the chairperson or, if there is no chairperson, the deputy chairperson; or
+- (b) if the member concerned is the chairperson, or the positions of the chairperson and deputy chairperson are vacant, the Commission.
+
+(2) The details are—
+
+- (a) the nature of the interest and the monetary value of the interest (if the monetary value can be quantified); or
+- (b) the nature and extent of the interest (if the monetary value cannot be quantified).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 170A: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216450"></a>
+
+#### 170B Consequences of interest
+
+A member who is interested in a transaction or proposed transaction of, or other matter relating to, the Rulings Panel or any participant—
+
+- (a) must not vote or take part in any deliberation or decision of the Rulings Panel or any division of the Rulings Panel relating to the matter; and
+- (b) is to be disregarded for the purpose of forming a quorum for that part of a meeting of the Rulings Panel or division of the Rulings Panel during which a deliberation or decision relating to the matter occurs or is made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 170B: inserted, on 20 March 2008, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Proceedings of Rulings Panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233122"></a>
 
@@ -2046,15 +3025,146 @@ A member of the Rulings Panel is not entitled to any compensation or other payme
 
 (3) The proceedings of the Rulings Panel must be in accordance with the principles of natural justice.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 171: substituted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216702"></a>
+
+#### 171A Procedure generally
+
+Except as otherwise provided in these regulations, the members may regulate their own procedure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 171A: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216703"></a>
+
+#### 171B Dates, times, and places of meetings
+
+(1) The Rulings Panel must appoint the dates, times, and places of ordinary meetings of the Rulings Panel, and give notice of those meetings to each member not present when the appointment is made.
+
+(2) The chairperson or any 2 members may call a special meeting of the Rulings Panel by giving at least 2 days’ notice of the special meeting, and of the business to be transacted at the meeting, to each member for the time being in New Zealand.
+
+(3) No business other than that specified in a notice of special meeting may be transacted at a special meeting.
+
+(4) Any irregularity regarding the notice of meeting, including the period for calling a meeting, is waived if all members attend the meeting without protest as to the irregularity or if all members agree to the waiver.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 171B: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216704"></a>
+
+#### 171C Requirements as to notice of meetings
+
+Notice of a meeting—
+
+- (a) must be written, and must state the date, time, and place of the meeting; and
+- (b) may be given by post, delivery, or electronic transmission; and
+- (c) must be sent to the member’s last known address in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 171C: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216705"></a>
+
+#### 171D Methods of holding meetings
+
+A meeting of the Rulings Panel may be held—
+
+- (a) by a number of the members who constitute a quorum, being assembled together at the date, time, and place appointed for the meeting; or
+- (b) by means of audio, audio and visual, or electronic communication by which all members participating and constituting a quorum can simultaneously communicate with each other throughout the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 171D: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216706"></a>
+
+#### 171E Presiding at meetings
+
+(1) At a meeting of the Rulings Panel, the following person presides:
+
+- (a) if there is a chairperson and he or she is present, the chairperson; or
+- (b) if there is no chairperson or he or she is not present, the deputy chairperson; or
+- (c) in any other case, a member chosen by the members present to be the chairperson of the meeting.
+
+(2) The person who presides under subclause (1) may exercise all the powers, duties, and functions of the chairperson for the purposes of the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 171E: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216707"></a>
+
+#### 171F Voting at meetings
+
+(1) Each member has 1 vote.
+
+(2) In addition to his or her general vote, the chairperson at a meeting has a casting vote.
+
+(3) A resolution of the Rulings Panel is passed if it is agreed to by all members present without dissent or if a majority of the votes cast on it are in favour of it.
+
+(4) A member present at a meeting of the Rulings Panel is presumed to have agreed to, and to have voted in favour of, a resolution of the Rulings Panel unless he or she expressly dissents from or votes against the resolution at the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 171F: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216708"></a>
+
+#### 171G Unanimous written resolutions
+
+(1) A resolution signed or assented to in writing (whether sent by post, delivery, or electronic transmission) by all members is as valid and effectual as if it had been passed at a meeting of the Rulings Panel duly called and constituted.
+
+(2) The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 171G: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Divisions of Rulings Panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM233123"></a>
 
 #### 172 Rulings Panel may act by divisions
 
 (1) The Rulings Panel or its chairperson may determine that the powers of the Rulings Panel in relation to any matter or class of matters may be exercised by separate divisions of the Rulings Panel.
 
-(2) The Rulings Panel or its chairperson may revoke or amend a determination made under subclause [(1)](#DLM233123).
+(2) The Rulings Panel or its chairperson may revoke or amend a determination made under subclause (1).
 
 (3) Every determination (or revocation or amendment of a determination) must be recorded in writing and signed by 3 members of the Rulings Panel or its chairperson.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 172: substituted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233124"></a>
 
@@ -2066,34 +3176,239 @@ A member of the Rulings Panel is not entitled to any compensation or other payme
 
 (3) If the members assigned to a division do not include the chairperson of the Rulings Panel, the Rulings Panel or its chairperson must nominate 1 of those members as chairperson of the division.
 
-(4) These regulations and Schedule [2A](../../../act/public/1992/122-electricity-act-1992.md#DLM284178) of the Act apply to a meeting of the division as if it were a meeting of the entire Rulings Panel, except that the quorum for division meetings is 3 members of the division.
+(4) [Regulations 169 to 170B](#DLM233119) and [171 to 171G](#DLM233122) apply to a meeting of the division as if it were a meeting of the entire Rulings Panel, except that the quorum for division meetings is 3 members of the division.
 
-(5) A resolution in writing signed or assented to by letter, facsimile, electronic mail, or other similar means of communication by all members of the division is as effective as if it had been passed at a meeting of the division duly called and constituted.
+<details><summary>Amendment history</summary>
+
+- Regulation 173: substituted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233125"></a>
 
 #### 174 Powers of division
 
-(1) For the purposes of determining any matter or class of matters specified in a determination under regulation [172](#DLM233123),—
+(1) For the purposes of determining any matter or class of matters specified in a determination under [regulation 172](#DLM233123),—
 
 - (a) the Rulings Panel consists of the division of the Rulings Panel specified in the determination; and
 - (b) the powers of that division are not affected by any changes in its membership.
 
 (2) A division of the Rulings Panel may exercise powers of the Rulings Panel even though another division of the Rulings Panel is exercising powers of the Rulings Panel at the same time on a different matter.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 174: substituted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Delegation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM233126"></a>
 
-#### 175 Rulings Panel may delegate to subcommittees
+#### 175 Ability to delegate
 
-The Rulings Panel may delegate the exercise of any of its powers (other than those related to the functions referred to in regulation [161(a) to (d)](#DLM233108)) to a subcommittee consisting of any member or members of the Rulings Panel as the Rulings Panel thinks fit, and may revoke any delegation.
+The Rulings Panel may delegate any of the functions and powers of the Rulings Panel (other than those related to the functions referred to in [regulation 161(a) to (d)](#DLM233108)), either generally or specifically, to any of the following persons by resolution and written notice to the person or persons:
+
+- (a) a member of the Rulings Panel or of the Commission:
+- (b) an employee of the Rulings Panel or of the Commission:
+- (c) any other person or persons approved by the Rulings Panel:
+- (d) a subcommittee consisting of any member or members of the Rulings Panel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 175: substituted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216728"></a>
+
+#### 175A Effect of delegation
+
+(1) If any functions or powers are delegated under [regulation 175](#DLM233126), the delegate—
+
+- (a) may, unless the delegation provides otherwise, perform the function or exercise the power in the same manner, subject to the same restrictions, and with the same effect as if the delegate were the Rulings Panel; and
+- (b) may delegate the function or power only if approved by the Commission.
+
+(2) A delegate who purports to perform a function or exercise a power under a delegation is, in the absence of proof to the contrary, presumed to do so in accordance with the terms of that delegation.
+
+(3) A delegation under [regulation 175](#DLM233126)—
+
+- (a) may be revoked at will by resolution of the Rulings Panel and written notice to the delegate; but
+- (b) does not prevent the Rulings Panel from performing the function or exercising the power.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 175A: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Method of contracting
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216730"></a>
+
+#### 175B Method of contracting
+
+(1) A contract or other enforceable obligation may be entered into by the Rulings Panel as provided in subclauses (2) to (4).
+
+(2) An obligation that, if entered into by an individual, is required to be by deed, may be entered into on behalf of the Rulings Panel in writing, signed under the name of the Rulings Panel by—
+
+- (a) 2 or more of its members; or
+- (b) 1 or more attorneys appointed by the Rulings Panel in accordance with regulation 175C.
+
+(3) An obligation that, if entered into by an individual, is required to be in writing, may be entered into on behalf of the Rulings Panel in writing by a person acting under the Rulings Panel’s express or implied authority.
+
+(4) An obligation that, if entered into by an individual, is not required to be in writing, may be entered into on behalf of the Rulings Panel in writing or orally by a person acting under the Rulings Panel’s express or implied authority.
+
+(5) This regulation applies to a contract or other obligation—
+
+- (a) whether or not that obligation was entered into in New Zealand; and
+- (b) whether or not the law governing that obligation is the law of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 175B: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216731"></a>
+
+#### 175C Attorneys
+
+(1) The Rulings Panel may, by an instrument in writing executed in accordance with [regulation 175B(2)](#DLM1216730), appoint a person as its attorney either generally or in relation to a specified matter.
+
+(2) An act of the attorney in accordance with the instrument binds the Rulings Panel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 175C: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216732"></a>
+
+#### 175D Presumptions and saving of certain transactions
+
+(1) The validity or enforceability of any deed, agreement, right, or obligation entered into, or incurred by, the Rulings Panel is not affected by a failure of the Rulings Panel to comply with any provision of these regulations.
+
+(2) A person purporting to execute any documentation on behalf of the Rulings Panel under any authority is, in the absence of proof to the contrary, presumed to be acting in accordance with that authority.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 175D: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Employees
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216734"></a>
+
+#### 175E Rulings Panel to be good employer
+
+(1) The Rulings Panel must, if it employs employees,—
+
+- (a) operate a personnel policy that complies with the principle of being a good employer; and
+- (b) report on its compliance with that policy (including its equal employment opportunities programme) in its annual report.
+
+(2) For the purposes of this regulation, a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+
+- (a) good and safe working conditions; and
+- (b) an equal employment opportunities programme; and
+- (c) the impartial selection of suitably qualified persons for appointment; and
+- (d) recognition of—
+  - (i) the aims and aspirations of Māori; and
+  - (ii) the employment requirements of Māori; and
+  - (iii) the need for involvement of Māori as employees of the Rulings Panel; and
+- (e) opportunities for the enhancement of the abilities of individual employees; and
+- (f) recognition of the aims and aspirations, and the cultural differences, of ethnic or minority groups; and
+- (g) recognition of the employment requirements of women; and
+- (h) recognition of the employment requirements of persons with disabilities.
+
+(3) For the purposes of this section, an **equal employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 175E: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216737"></a>
+
+#### 175F Employment of employees
+
+(1) If the Governor-General, by Order in Council, requires it, the Rulings Panel must not agree to the terms and conditions of employment, or an amendment to those terms and conditions, for an employee without—
+
+- (a) consulting the State Services Commissioner; and
+- (b) having regard to the recommendations that the Commissioner makes to the Rulings Panel within a reasonable time of being consulted.
+
+(2) The Order in Council may relate to all employees or classes of employees.
+
+(3) A failure to comply with this regulation does not invalidate the acts of an employee of the Rulings Panel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 175F: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+<a id="DLM1216738"></a>
+
+#### 175G Application of Acts to members and employees
+
+No person is, by reason only of that person’s appointment as a member of, or employment by, the Rulings Panel, deemed to be employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md#DLM446000).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 175G: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Funding
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233127"></a>
 
 #### 176 Funding of Rulings Panel
 
-(1) The Board must fund the Rulings Panel.
+(1) The Commission must fund the Rulings Panel.
 
-(2) The Board may recover the costs of that funding from industry participants via levy regulations made under the Act.
+(2) The Commission may recover the costs of that funding from industry participants via levy regulations made under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 176: substituted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
+### Powers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233128"></a>
 
@@ -2101,7 +3416,19 @@ The Rulings Panel may delegate the exercise of any of its powers (other than tho
 
 The Rulings Panel has all the powers necessary to enable it to perform its functions.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 177: substituted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 ### Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233130"></a>
 
@@ -2112,7 +3439,17 @@ The Rulings Panel has all the powers necessary to enable it to perform its funct
 - (a) is required to enable the Rulings Panel to carry out its obligations and duties under these regulations or the rules; or
 - (b) is otherwise compelled by a law other than these regulations or the rules.
 
-(2) Clause [13(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM284178) of Schedule 2A of the Act applies, with necessary modifications.
+(2) A member who has information in his or her capacity as a member that would not otherwise be available to him or her must not disclose that information to any person, or make use of or act on that information, except—
+
+- (a) for the purposes of the Rulings Panel; or
+- (b) as required or permitted by law; or
+- (c) in complying with [regulations 170](#DLM233120) and [170A](#DLM1216449).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 178: substituted, on 20 March 2008, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233131"></a>
 
@@ -2132,9 +3469,15 @@ The Rulings Panel has all the powers necessary to enable it to perform its funct
 
 (3) The Rulings Panel may make the prohibition—
 
-- (a) on the application of any participant or the Board or on its own application; but
+- (a) on the application of any participant or the Commission or on its own application; but
 - (b) only after notifying each participant that the Rulings Panel considers would be affected by the publication, communication, or prohibition; and
 - (c) only after having regard to any views that the participant may make known to the Rulings Panel within the time specified by the Panel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 179(3)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233132"></a>
 
@@ -2145,37 +3488,75 @@ No member or employee of the Rulings Panel is personally liable for—
 - (a) any liability of the Rulings Panel; or
 - (b) any act done or omitted to be done by the Rulings Panel, any member, or any employee of the Rulings Panel, in good faith in pursuance or intended pursuance of the functions, duties, or powers of the Rulings Panel.
 
+<a id="DLM1216761"></a>
+
+#### 180A Insurance
+
+The Rulings Panel may effect insurance cover for the Rulings Panel, and for a member and office holder of the Rulings Panel, in relation to the acts or omissions of the Rulings Panel, member, or office holder, except an act or omission that is—
+
+- (a) in bad faith:
+- (b) not in the performance or intended performance of the Rulings Panel’s functions, duties, or powers.
+
+2004 No 115 [s 123](../../../act/public/2004/115-crown-entities-act-2004.md#DLM330375)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 180A: inserted, on 20 March 2008, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM233133"></a>
 
 #### 181 Rulings Panel costs and performance objectives
 
-(1) As early as practicable before the beginning of each financial year, the chairperson of the Board and the chairperson of the Rulings Panel must agree on a budget for the expenses anticipated by the Rulings Panel, and on any performance objectives for the next 12 months.
+(1) As early as practicable before the beginning of each financial year, the chairperson of the Commission and the chairperson of the Rulings Panel must agree on a budget for the expenses anticipated by the Rulings Panel, and on any performance objectives for the next 12 months.
 
-(2) Each month, the Rulings Panel must provide the Board with a written report on actual costs incurred during the month compared with budgeted costs.
+(2) Each month, the Rulings Panel must provide the Commission with a written report on actual costs incurred during the month compared with budgeted costs.
 
-(3) If the Rulings Panel anticipates incurring expenditure in excess of any budgeted amount, it must notify the Board and apply for a variation to the agreed budget.
+(3) If the Rulings Panel anticipates incurring expenditure in excess of any budgeted amount, it must notify the Commission and apply for a variation to the agreed budget.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 181(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 181(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 181(3): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233134"></a>
 
 #### 182 Rulings Panel reports quarterly on other matters
 
-At the end of each quarter of the financial year, the Rulings Panel must provide the Board with—
+At the end of each quarter of the financial year, the Rulings Panel must provide the Commission with—
 
 - (a) a summary of the decisions made by the Rulings Panel during that quarter, including details of all awards of costs and compensation; and
 - (b) a summary of the current workload of the Rulings Panel, ability to meet performance objectives, and resources; and
-- (c) information about breaches, and alleged breaches, of the rules in Part C or Part G during that quarter that may affect common quality and grid security; and
+- (c) information about breaches, and alleged breaches, of the rules in Part C, F, or G during that quarter that may affect common quality and grid security; and
 - (d) any other matters of concern.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 182: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 182(c): amended, on 20 March 2008, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233135"></a>
 
 #### 183 Rulings Panel reports annually
 
-At the end of each financial year, the Rulings Panel must provide the Board with an annual report—
+At the end of each financial year, the Rulings Panel must provide the Commission with an annual report—
 
 - (a) summarising the performance of the Rulings Panel against budget for the financial year; and
 - (b) summarising the decisions of the Rulings Panel during the financial year; and
 - (c) summarising the performance of the Rulings Panel during the financial year against agreed performance objectives; and
 - (d) commenting on any area of these regulations or the rules where the Rulings Panel considers that a change is required.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 183: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233136"></a>
 
@@ -2319,26 +3700,41 @@ At the end of each financial year, the Rulings Panel must provide the Board with
 
 <a id="DLM233161"></a>
 
-#### 194 Board may exempt participant from application of rules generally
+#### 194 Commission may exempt participant from application of rules generally
 
-(1) The Board may, in its discretion and upon the terms and conditions (if any) that it thinks fit, exempt any participant, or class of participants, from compliance with all or any of the rules.
+(1) The Commission may, in its discretion and upon the terms and conditions (if any) that it thinks fit, exempt any participant, or class of participants, from compliance with all or any of the rules.
 
-(2) An exemption, and the Board's reasons for granting it, must be notified in the *Gazette* as soon as practicable after being granted.
+(2) An exemption, and the Commission's reasons for granting it, must be notified in the *Gazette* as soon as practicable after being granted.
 
-(3) The Board must, before granting an exemption,—
+(3) The Commission must, before granting an exemption,—
 
 - (a) have regard to section [172N](../../../act/public/1992/122-electricity-act-1992.md#DLM284009) of the Act; and
 - (b) publicise its intention to grant the exemption; and
-- (c) have regard to any views that may be made known to the Board within the time specified by the Board.
+- (c) have regard to any views that may be made known to the Commission within the time specified by the Commission.
 
-(4) Subclause [(3)(b)](#DLM233161) does not apply if the Board considers that it is necessary or desirable that the proposed exemption be made urgently.
+(4) Subclause [(3)(b)](#DLM233161) does not apply if the Commission considers that it is necessary or desirable that the proposed exemption be made urgently.
 
 (5) In this case,—
 
 - (a) the exemption must state that it is made in reliance on subclause [(4)](#DLM233161); and
-- (b) the exemption must state an expiry date, which must be the earliest date that, in the opinion of the Board, enables the Board to have regard to the views of participants about the exemption; and
-- (c) the Board must publicise the exemption and have regard to any views that participants may make known to the Board within the time specified by the Board; and
-- (d) after a reasonable time has expired, the Board must publish a notice in the *Gazette* stating whether or not the Board decides to revoke, replace, or amend the exemption and explaining the reasons for that decision, or stating where copies of that explanation may be obtained.
+- (b) the exemption must state an expiry date, which must be the earliest date that, in the opinion of the Commission, enables the Commission to have regard to the views of participants about the exemption; and
+- (c) the Commission must publicise the exemption and have regard to any views that participants may make known to the Commission within the time specified by the Commission; and
+- (d) after a reasonable time has expired, the Commission must publish a notice in the *Gazette* stating whether or not the Commission decides to confirm, revoke, replace, or amend the exemption and explaining the reasons for that decision, or stating where copies of that explanation may be obtained.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 194 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 194(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 194(2): amended, on 20 March 2008, pursuant to [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 194(3): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 194(3)(c): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 194(4): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 194(5)(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 194(5)(c): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 194(5)(d): amended, on 20 March 2008, by [regulation 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 194(5)(d): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Miscellaneous provisions about exemptions
 
@@ -2352,18 +3748,33 @@ An exemption takes effect from the date specified in the exemption (which may no
 
 #### 196 Variation or revocation of exemptions
 
-(1) An exemption may be varied or revoked, either on application by a participant or on the initiative of the Board.
+(1) An exemption may be varied or revoked, either on application by a participant or on the initiative of the Commission.
 
-(2) Regulation [194](#DLM233161) applies as if the variation or modification were the granting of an exemption and with all other necessary modifications.
+(2) Regulation [194](#DLM233161) applies as if the variation or revocation were the granting of an exemption and with all other necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 196(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 196(2): amended, on 20 March 2008, by [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233165"></a>
 
 #### 197 List of exemptions
 
-The Board must keep all current exemptions made under these regulations available for public inspection free of charge—
+The Commission must keep all current exemptions made under these regulations available for public inspection free of charge—
 
-- (a) during normal office hours at the offices of the Board; and
-- (b) on the Board's website at all reasonable times.
+- (a) during normal office hours at the offices of the Commission; and
+- (b) on the Commission's website at all reasonable times.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 197: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 197(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 197(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233166"></a>
 
@@ -2386,7 +3797,13 @@ In this subpart, unless the context otherwise requires,—
 
 **complete**, in respect of a copy of a document, means a copy of the full document, except that the copy may omit actual prices expressed in monetary amounts, or the monetary amount component of any formulae for calculating prices (but not the other components of those formulae), that are payable for electricity or other services under the document
 
-**disclosed**, in relation to a provision of an agreement, means supplied to the Board under this subpart.
+**disclosed**, in relation to a provision of an agreement, means supplied to the Commission under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 198 **disclosed**: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Compliance with rides
 
@@ -2394,9 +3811,11 @@ In this subpart, unless the context otherwise requires,—
 
 #### 199 Extent of Comalco parties' obligations to comply with rules
 
-(1) Each Comalco party that is a participant must comply with the rules, except that Part C and Part G of the rules do not apply to an act or omission of a Comalco party to the extent that the act or omission is necessary to perform an obligation, or to exercise a right or power, under a disclosed provision of a Comalco agreement that is in force at the time of that act or omission.
+(1) Each Comalco party that is a participant must comply with the rules, except that Parts C, F, and G of the rules do not apply to an act or omission of a Comalco party to the extent that the act or omission is necessary to perform an obligation, or to exercise a right or power, under a disclosed provision of a Comalco agreement that is in force at the time of that act or omission.
 
-(2) However, that exception from Part C and Part G of the rules does not apply to an obligation, or a right or a power, that arises because of a variation of a Comalco agreement that is made after 20 May 2003 and that—
+(1A) The Commission must publish, within 6 months after this subclause comes into force, a summary of the cumulative effect of the Comalco agreements that, in the Commission’s opinion, sufficiently describes how those agreements may affect each Comalco party’s ability to comply with Part F of the rules in certain circumstances, but for this subpart.
+
+(2) However, that exception from Parts C, F, and G of the rules does not apply to an obligation, or a right or a power, that arises because of a variation of a Comalco agreement that is made after 20 May 2003 and that—
 
 - (a) extends the term of that agreement beyond 31 December 2022; or
 - (b) provides for the performance of an obligation, or the exercise of a right or a power, that would be a breach of these regulations or the rules; or
@@ -2407,39 +3826,66 @@ In this subpart, unless the context otherwise requires,—
 - (a) the Comalco party reasonably believes, at the time of the act or omission, that the act or omission was necessary for that purpose; or
 - (b) the act or omission was, in fact, necessary for that purpose.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 199(1): amended, on 20 March 2008, by [regulation 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 199(1A): inserted, on 20 March 2008, by [regulation 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 199(2): amended, on 20 March 2008, by [regulation 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 ### Supply of Comalco agreements and publication of summaries
 
 <a id="DLM233180"></a>
 
-#### 200 Parties must supply Comalco agreements to Board
+#### 200 Parties must supply Comalco agreements to Commission
 
-(1) Each Comalco party must, within 5 working days of the date on which these regulations come into force, supply to the Board, or ensure that the Board is supplied with, a copy of each Comalco agreement to which it is a party.
+(1) Each Comalco party must, within 5 working days of the date on which these regulations come into force, supply to the Commission, or ensure that the Commission is supplied with, a copy of each Comalco agreement to which it is a party.
 
 (2) The copy that is supplied must be—
 
 - (a) a copy of the complete agreement; and
 - (b) certified by 1 director of the Comalco party to be, to the best of the director's knowledge and belief, after due enquiry by that director of the board and management of the Comalco party, a true and complete copy of the agreement.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 200 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 200(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM233181"></a>
 
-#### 201 Board must publish summary of Comalco agreements
+#### 201 Commission must publish summary of Comalco agreements
 
-(1) The Board must publish, by 1 June 2004, a summary of the cumulative effect of the Comalco agreements that in the Board's opinion, sufficiently describes how those agreements may affect each Comalco party's ability to comply with Part C or Part G of the rules in certain circumstances, but for this subpart.
+(1) The Commission must publish, by 1 June 2004, a summary of the cumulative effect of the Comalco agreements that in the Commission's opinion, sufficiently describes how those agreements may affect each Comalco party's ability to comply with Part C or Part G of the rules in certain circumstances, but for this subpart.
 
-(2) If a Comalco party supplies the Board with a summary of the effect of those agreements that, in the opinion of the Board, meets that requirement, the Board must publish that summary.
+(2) If a Comalco party supplies the Commission with a summary of the effect of those agreements that, in the opinion of the Commission, meets that requirement, the Commission must publish that summary.
 
-(3) Otherwise, the Board must publish a summary that has been prepared by the Board after—
+(3) Otherwise, the Commission must publish a summary that has been prepared by the Commission after—
 
-- (a) the Board has consulted, to the extent reasonably practicable, with the parties to the Comalco agreements; and
-- (b) the Board has supplied a copy of the summary to those parties no less than 10 working days before publishing the summary.
+- (a) the Commission has consulted, to the extent reasonably practicable, with the parties to the Comalco agreements; and
+- (b) the Commission has supplied a copy of the summary to those parties no less than 10 working days before publishing the summary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 201 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 201(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 201(1): amended, on 20 March 2008, pursuant to [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 201(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 201(3): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 201(3)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 201(3)(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233182"></a>
 
-#### 202 Parties must supply copy of variation of Comalco agreement to Board
+#### 202 Parties must supply copy of variation of Comalco agreement to Commission
 
 (1) This regulation applies if a Comalco agreement is varied after 20 May 2003.
 
-(2) Each party to that Comalco agreement must, no later than 5 working days after the date on which the variation is made (or 5 working days of the date on which these regulations come into force, if that is later), supply to the Board, or ensure that the Board is supplied with, a copy of the variation.
+(2) Each party to that Comalco agreement must, no later than 5 working days after the date on which the variation is made (or 5 working days of the date on which these regulations come into force, if that is later), supply to the Commission, or ensure that the Commission is supplied with, a copy of the variation.
 
 (3) The copy of a variation that is supplied under subclause [(2)](#DLM233182) must be—
 
@@ -2448,87 +3894,155 @@ In this subpart, unless the context otherwise requires,—
   - (i) a true and complete copy of the variation; and
   - (ii) a variation to which regulation [199(2)](#DLM233178) either does or does not apply, as the case may be.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 202 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 202(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
+
 <a id="DLM233183"></a>
 
-#### 203 Board must publish summary of certain variations of Comalco agreements
+#### 203 Commission must publish summary of certain variations of Comalco agreements
 
-(1) This regulation applies if the Board is supplied with a copy of a variation under regulation [202](#DLM233182) that the Board considers may affect a Comalco party's ability to comply with Part C or Part G of the rules in certain circumstances, but for this subpart.
+(1) This regulation applies if the Commission is supplied with a copy of a variation under regulation [202](#DLM233182) that the Commission considers may affect a Comalco party's ability to comply with Parts C, F, or G of the rules in certain circumstances, but for this subpart.
 
-(2) The Board must publish, within 20 working days of receiving the copy, a summary of the effect of the variation that, in the Board's opinion, sufficiently describes how the variation may affect each Comalco party's ability to comply with Part C or Part G of the rules in certain circumstances, but for this subpart.
+(2) The Commission must publish, within 20 working days of receiving the copy, a summary of the effect of the variation that, in the Commission's opinion, sufficiently describes how the variation may affect each Comalco party's ability to comply with Parts C, F, or G of the rules in certain circumstances, but for this subpart.
 
 (3) The summary must be a restatement of the summary that was published under regulation [201](#DLM233181) but updated to take account of the variation.
 
-(4) If a Comalco party supplies the Board with a summary of the effect of the variation that, in the opinion of the Board, meets those requirements, the Board must publish that summary.
+(4) If a Comalco party supplies the Commission with a summary of the effect of the variation that, in the opinion of the Commission, meets those requirements, the Commission must publish that summary.
 
-(5) Otherwise, the Board must publish a summary that has been prepared by the Board after—
+(5) Otherwise, the Commission must publish a summary that has been prepared by the Commission after—
 
-- (a) the Board has consulted, to the extent reasonably practicable, with the parties to the Comalco agreement that is varied; and
-- (b) the Board has supplied a copy of the summary to those parties no less than 10 working days before publishing the summary.
+- (a) the Commission has consulted, to the extent reasonably practicable, with the parties to the Comalco agreement that is varied; and
+- (b) the Commission has supplied a copy of the summary to those parties no less than 10 working days before publishing the summary.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 203 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 203(1): amended, on 20 March 2008, by [regulation 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 203(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 203(2): amended, on 20 March 2008, by [regulation 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 203(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 203(2): amended, on 20 March 2008, pursuant to [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 203(4): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 203(5): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 203(5)(a): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 203(5)(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233184"></a>
 
 #### 204 Summaries not to include certain commercially confidential matters
 
-The Board must not include in a summary that it publishes under this subpart any information that, in its opinion, is commercially confidential unless, in the circumstances of the particular case, the Board considers that the withholding of that information is outweighed by the public interest of enabling the public to understand how the Comalco agreements or variations may affect each Comalco party's ability to comply with Part C or Part G of the rules in certain circumstances, but for this subpart.
+The Commission must not include in a summary that it publishes under this subpart any information that, in its opinion, is commercially confidential unless, in the circumstances of the particular case, the Commission considers that the withholding of that information is outweighed by the public interest of enabling the public to understand how the Comalco agreements or variations may affect each Comalco party's ability to comply with Parts C, F, or G of the rules in certain circumstances, but for this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 204: amended, on 20 March 2008, by [regulation 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 204: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Obligation to notify acts or omissions
 
 <a id="DLM233186"></a>
 
-#### 205 Notifications of acts and omissions to Board
+#### 205 Notifications of acts and omissions to Commission
 
-(1) Each Comalco party must notify the Board of an act or omission that may be, or have been, a breach of Part C or Part G of the rules, but for this subpart.
+(1) Each Comalco party must notify the Commission of an act or omission that may be, or have been, a breach of Parts C, F, or G of the rules, but for this subpart.
 
 (2) The Comalco party must give that notice either—
 
 - (a) as soon as practicable after the party became aware, or should reasonably have become aware, that an act or omission may be, or have been, such a breach; or
-- (b) if the Board so consents in a situation where the breach is likely to occur frequently, in advance of the breach occurring and in accordance with the terms of that consent.
+- (b) if the Commission so consents in a situation where the breach is likely to occur frequently, in advance of the breach occurring and in accordance with the terms of that consent.
 
 (3) The notification must state—
 
 - (a) the details of the act or omission; and
-- (b) the relevant rule of Part C or Part G of the rules involved; and
+- (b) the relevant rule of Parts C, F, or G of the rules involved; and
 - (c) the reasons why the Comalco party believes that regulation [199](#DLM233178) applies or does not apply (as the case may be).
 
-(4) The Board may request in writing, and the Comalco party must supply in writing, any further information about the act or omission that the Board reasonably requests.
+(4) The Commission may request in writing, and the Comalco party must supply in writing, any further information about the act or omission that the Commission reasonably requests.
 
-(5) The Board must publish the fact that it has received the notification, as soon as practicable after receiving it.
+(5) The Commission must publish the fact that it has received the notification, as soon as practicable after receiving it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 205 heading: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 205(1): amended, on 20 March 2008, by [regulation 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 205(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 205(2)(b): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 205(3)(b): amended, on 20 March 2008, by [regulation 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 205(4): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 205(5): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233187"></a>
 
 #### 206 Annual wash-up notification
 
-Each Comalco party must, within 90 days of the end of each financial year, notify the Board,—
+Each Comalco party must, within 90 days of the end of each financial year, notify the Commission,—
 
-- (a) whether any acts or omissions have occurred in the financial year that may have been a breach of Part C or Part G of the rules but for this subpart in addition to the ones notified under regulation [205](#DLM233186); and
+- (a) whether any acts or omissions have occurred in the financial year that may have been a breach of Parts C, F, or G of the rules but for this subpart in addition to the ones notified under regulation [205](#DLM233186); and
 - (b) whether any anticipated frequent breaches notified under regulation [205(2)(b)](#DLM233186) are still occurring.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 206: amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 206(a): amended, on 20 March 2008, by [regulation 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 <a id="DLM233188"></a>
 
 #### 207 Assessment and publication of notification
 
-(1) If the Board considers that an act or omission may have been a breach of Part C or Part G of the rules (for example, because regulation [199](#DLM233178) was thought to apply but does not),—
+(1) If the Commission considers that an act or omission may have been a breach of Parts C, F, or G of the rules (for example, because regulation [199](#DLM233178) was thought to apply but does not),—
 
 - (a) the notification under regulation [205](#DLM233186) must be treated as a notification under regulation [63](#DLM231468); and
-- (b) the act or omission must be dealt with under Part [4](#DLM231463) in the same way as an alleged breach of Part C or Part G of the rules, except that—
-  - (i) the investigator then must consider both whether the act or omission is a breach of Part C or Part G of the rules and whether regulation [199](#DLM233178) applies; and
+- (b) the act or omission must be dealt with under Part [4](#DLM231463) in the same way as an alleged breach of Parts C, F, or G of the rules, except that—
+  - (i) the investigator then must consider both whether the act or omission is a breach of Parts C, F, or G of the rules and whether regulation [199](#DLM233178) applies; and
   - (ii) any Comalco party may notify the investigator that it considers it is affected by the matter being investigated and wishes to become a party to the investigation, in which case, it is then joined as a party to the investigation as if it were a participant.
 
-(2) The Board may request in writing, and the Comalco party must supply in writing, any further information that is reasonably necessary to enable the Board to consider the matter under subclause [(1)](#DLM233188).
+(2) The Commission may request in writing, and the Comalco party must supply in writing, any further information that is reasonably necessary to enable the Commission to consider the matter under subclause [(1)](#DLM233188).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 207(1): amended, on 20 March 2008, by [regulation 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 207(1): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 207(1)(b): amended, on 20 March 2008, by [regulation 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 207(1)(b)(i): amended, on 20 March 2008, by [regulation 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 207(2): amended, on 20 March 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Appeals in respect of Comalco agreements
 
 <a id="DLM233190"></a>
 
-#### 208 Full right of appeal against Board's or Ruling Panel's decisions
+#### 208 Full right of appeal against Commission's or Rulings Panel's decisions
 
-(1) Any Comalco party may appeal to the High Court against a decision of the Rulings Panel in respect of regulation [199](#DLM233178).
+(1) Any Comalco party may appeal to the High Court against a decision of the Commission or the Rulings Panel in respect of regulation [199](#DLM233178).
 
 (2) The appeal must be made by giving notice of appeal within 20 working days after the date of the decision appealed against or within any further time that the Court allows.
 
-(3) The right of appeal in this regulation does not limit the rights of appeal in Part [9](#DLM233136).
+(3) The right of appeal in this regulation does not limit the rights of appeal in [sections 172KH to 172KQ](../../../act/public/1992/122-electricity-act-1992.md#DLM283776) of the Act.
 
-(4) Regulations [189 to 193](#DLM233148) apply to an appeal under this regulation with necessary modifications.
+(4) [Sections 172KM to 172KQ](../../../act/public/1992/122-electricity-act-1992.md#DLM283786) of the Act apply to an appeal under this regulation with necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 208 heading: amended, on 20 March 2008, by [regulation 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 208 heading: amended, on 20 March 2008, pursuant to [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 208(1): amended, on 20 March 2008, by [regulation 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 208(3): amended, on 20 March 2008, by [regulation 27(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+- Regulation 208(4): amended, on 20 March 2008, by [regulation 27(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) of the Electricity Governance Amendment Regulations 2008 (SR 2008/14).
+
+</details>
 
 ### Relief from costs and charges
 
@@ -2644,3 +4158,17 @@ Section [172I(4)](../../../act/public/1992/122-electricity-act-1992.md#DLM283746
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 December 2003.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Electricity Governance Regulations 2003. It incorporates all the amendments to the Electricity Governance Regulations 2003 as at 20 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Electricity Governance Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/14-electricity-governance-amendment-regulations-2008.md) (SR 2008/14)
