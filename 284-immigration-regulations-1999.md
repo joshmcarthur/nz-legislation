@@ -10,9 +10,9 @@ gazetted: "1999-08-26"
 
 # Immigration Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2007-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/284/en/2008-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2007
+**Version as at:** 20 March 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -1387,7 +1387,7 @@ rr [42](#DLM292440), [44](#DLM292456)
 
 <a id="DLM292754"></a>
 
-### 1 Fees
+### Part 1 Fees
 
 rr [42](#DLM292440), [43A](#DLM292450)
 
@@ -1512,13 +1512,15 @@ rr [42](#DLM292440), [43A](#DLM292450)
 
 <a id="DLM292782"></a>
 
-### 2 Migrant levy
+### Part 2 Migrant levy
 
 r [45](#DLM292461)
 
 | **Category within Government residence policy or other policy under which visa or permit issued or granted** | **Migrant levy per person ($)** | **Maximum total levy for persons in single or associated applications ($)** |
 | --- | --- | --- |
-| Business investor policy | 300 | 1,200 |
+| General (active) investor category | 300 | 1,200 |
+| Professional investor category | 300 | 1,200 |
+| Global investor category | 300 | 1,200 |
 | Entrepreneur category | 300 | 1,200 |
 | Employees of relocating business category | 300 | 1,200 |
 | Skilled migrant category or general skills category | 300 | 1,200 |
@@ -1534,6 +1536,10 @@ r [45](#DLM292461)
 - Part 2 heading to the third column was amended, as from 8 December 2003, by regulation [7(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348) by inserting the words “or associated” after the word “single”.
 - Part 2 first column was amended, as from 8 December 2003, by regulation [7(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) Immigration Amendment Regulations (No 4) 2003 (SR 2003/348) by substituting the words “General skills category or skilled migrant category” for the words “General skills category”.
 - Part 2 was substituted, as from 1 July 2004, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) Immigration Amendment Regulations 2004 (SR 2004/156).
+- Schedule 3 part 2 Business investor policy: revoked, on 20 March 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/16-immigration-amendment-regulations-2008.md) of the Immigration Amendment Regulations 2008 (SR 2008/16).
+- Schedule 3 part 2 General (active) investor category: inserted, on 20 March 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/16-immigration-amendment-regulations-2008.md) of the Immigration Amendment Regulations 2008 (SR 2008/16).
+- Schedule 3 part 2 Professional investor category: inserted, on 20 March 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/16-immigration-amendment-regulations-2008.md) of the Immigration Amendment Regulations 2008 (SR 2008/16).
+- Schedule 3 part 2 Global investor category: inserted, on 20 March 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/16-immigration-amendment-regulations-2008.md) of the Immigration Amendment Regulations 2008 (SR 2008/16).
 - Part 2 was amended, as from 4 July 2005, by regulation [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/135-immigration-amendment-regulations-no-2-2005.md) Immigration Amendment Regulations (No 2) 2005 (SR 2005/135) by inserting the item “Special residence policy for Zimbabwean citizens ... ... ... 300 ... ... ... 300”.
 
 </details>
@@ -1606,12 +1612,14 @@ Date of notification in the *Gazette*: 26 August 1999.
 
 ### 1 General
 
-This is an eprint of the Immigration Regulations 1999. It incorporates all the amendments to the Immigration Regulations 1999 as at 26 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Immigration Regulations 1999. It incorporates all the amendments to the Immigration Regulations 1999 as at 20 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Immigration Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/16-immigration-amendment-regulations-2008.md) (SR 2008/16)
 
 [Immigration Amendment Regulations (No 4) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) (SR 2007/316)
