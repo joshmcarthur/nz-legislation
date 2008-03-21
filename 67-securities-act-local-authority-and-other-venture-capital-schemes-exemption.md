@@ -10,7 +10,13 @@ gazetted: "2003-03-27"
 
 # Securities Act (Local Authority and Other Venture Capital Schemes) Exemption Notice 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/67-securities-act-local-authority-and-other-venture-capital-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/67-securities-act-local-authority-and-other-venture-capital-schemes-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/67-securities-act-local-authority-and-other-venture-capital-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/67/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/67-securities-act-local-authority-and-other-venture-capital-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/67-securities-act-local-authority-and-other-venture-capital-schemes-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/67-securities-act-local-authority-and-other-venture-capital-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/67/en/2008-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 March 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered in the Securities Commission.
 
@@ -32,11 +38,17 @@ This notice comes into force on the day after the date of its notification in th
 
 #### 3 Expiry
 
-This notice expires on the close of 31 March 2008.
+This notice expires on the close of 31 May 2008.
 
-2008-04-01
+2008-06-01
 
 [Securities Act (Local Authority and Other Venture Capital Schemes) Exemption Notice 2003](#DLM187756)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 21 March 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/74-securities-act-local-authority-and-other-venture-capital-schemes-exemption.md) of the Securities Act (Local Authority and Other Venture Capital Schemes) Exemption Amendment Notice 2008 (SR 2008/74).
+
+</details>
 
 <a id="DLM187763"></a>
 
@@ -251,3 +263,17 @@ This notice is substantially similar to the Securities Act (Local Authority and 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 27 March 2003.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Local Authority and Other Venture Capital Schemes) Exemption Notice 2003. It incorporates all the amendments to the Securities Act (Local Authority and Other Venture Capital Schemes) Exemption Notice 2003 as at 21 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Act (Local Authority and Other Venture Capital Schemes) Exemption Amendment Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/74-securities-act-local-authority-and-other-venture-capital-schemes-exemption.md) (SR 2008/74)
