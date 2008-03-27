@@ -9,9 +9,15 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 March 2008
 
 **Assent:** 17 December 1980
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Conservation
 
@@ -1266,7 +1272,7 @@ administer and manage all national parks in such a manner as to secure to the pu
 
 #### 48 Approval of management plans
 
-(1) The Authority shall consider the plan and the matters referred to it under section [47(4)](#DLM38206) of this Act and, after modifying the plan in such manner as it thinks fit, shall refer the plan to the Minister.
+(1) The Authority shall consider the plan and the matters referred to it under [section 47(6)](#DLM38206) of this Act and, after modifying the plan in such manner as it thinks fit, shall refer the plan to the Minister.
 
 (2) Before approving any management plan, the Authority shall, without limiting section [19](#DLM37936) of this Act, have regard to the views of the Minister.
 
@@ -1276,6 +1282,7 @@ administer and manage all national parks in such a manner as to secure to the pu
 
 <details><summary>Amendment history</summary>
 
+- Section 48(1): amended, on 27 March 2008, by [section 4](../2008/14-national-parks-amendment-act-2008.md#DLM1209607) of the National Parks Amendment Act 2008 (2008 No 14).
 - Subsection (4) was amended, as from 1 April 1987, by section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65) by substituting the words “at places decided by the Board, and” for the words “at the office of the Commissioner and”.
 
 </details>
@@ -2303,3 +2310,17 @@ Section [80(3)](#DLM38526)
 | Urewera National Park: Operation of Generators | 1978, p 3139 |
 | Abel Tasman National Park: General bylaws | 1979, p 1904 |
 | Tongariro National Park: Car Park bylaws | 1980, p 1877 |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the National Parks Act 1980. It incorporates all the amendments to the National Parks Act 1980 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[National Parks Amendment Act 2008](../2008/14-national-parks-amendment-act-2008.md#DLM1209600) (2008 No 14)
