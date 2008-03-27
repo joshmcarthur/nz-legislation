@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 27 March 2008
 
 **Assent:** 24 October 1947
 
@@ -3980,8 +3980,6 @@ Section [28A](#DLM243274)
 |  |  |
 |  |  |
 | [132(1)](../1961/43-crimes-act-1961.md#DLM329203) \_\_\_\_ | Sexual connection with child under 12 |
-| [132(2)](../1961/43-crimes-act-1961.md#DLM329203) | Attempted sexual connection with child under 12 |
-| [132(3)](../1961/43-crimes-act-1961.md#DLM329203) | Indecent act on child under 12 |
 | [144A](../1961/43-crimes-act-1961.md#DLM329264) \_\_\_\_ | Sexual conduct with children outside New Zealand |
 | [144C](../1961/43-crimes-act-1961.md#DLM329270) \_\_\_\_ | Organising or promoting child sex tours |
 |  | *Part [8](../1961/43-crimes-act-1961.md#DLM329288)—Crimes Against the Person* |
@@ -4001,10 +3999,12 @@ Section [28A](#DLM243274)
 
 <details><summary>Amendment history</summary>
 
-- Part 2 was amended, as from 1 September 1995, by section 9 Crimes Amendment Act 1995 (1995 No 49) by inserting the items relating to ss 144A and 144C of the Crimes Act 1961.
-- Part 2 was amended, as from 1 October 2003, by section [34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39) by substituting the heading and all the items under the heading relating to Part 10 of the Crimes Act 1961.
 - Part 2 was amended, as from 20 May 2005, by section [10](../2005/41-crimes-amendment-act-2005.md#DLM346419) Crimes Amendment Act 2005 (2005 No 41) by substituting the items relating to ss 128 to 132(1) of the Crimes Act 1961.
+- Schedule 1A Part 2 Part A section 132(2): item revoked, on 27 March 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/10-district-courts-amendment-act-2008.md) of the District Courts Amendment Act 2008 (2008 No 10).
+- Schedule 1A Part 2 Part A section 132(3): item revoked, on 27 March 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/10-district-courts-amendment-act-2008.md) of the District Courts Amendment Act 2008 (2008 No 10).
+- Part 2 was amended, as from 1 September 1995, by section 9 Crimes Amendment Act 1995 (1995 No 49) by inserting the items relating to ss 144A and 144C of the Crimes Act 1961.
 - Part 2 was amended, as from 20 May 2005, by section [10](../2005/41-crimes-amendment-act-2005.md#DLM346419) Crimes Amendment Act 2005 (2005 No 41) by substituting the items relating to s 208 of the Crimes Act 1961.
+- Part 2 was amended, as from 1 October 2003, by section [34](../2003/39-crimes-amendment-act-2003.md#DLM200436) Crimes Amendment Act 2003 (2003 No 39) by substituting the heading and all the items under the heading relating to Part 10 of the Crimes Act 1961.
 
 </details>
 
@@ -4078,13 +4078,15 @@ Section [125](#DLM244486)
 
 ### 1 General
 
-This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the District Courts Act 1947 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the District Courts Act 1947 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[District Courts Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/10-district-courts-amendment-act-2008.md) (2008 No 10)
 
 Crimes (Repeal of Seditious Offences) Amendment Act 2007 (2007 No 96): [section 6(2)](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981011)
 
