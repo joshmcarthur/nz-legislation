@@ -9,9 +9,15 @@ assent: "2005-12-21"
 
 # Veterinarians Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 March 2008
 
 **Assent:** 21 December 2005
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -147,7 +153,7 @@ This Act binds the Crown.
 
 #### 6 Entitlement to registration
 
-(1) A person, on payment of the prescribed fee, is entitled to be registered if the person satisfies the Council that he or she has—
+(1) A person, on payment of the prescribed fee, is entitled to be registered if the person satisfies the Council that he or she is a fit and proper person to be registered and has, or is eligible to have,—
 
 - (a) a recognised veterinary science degree or diploma from a recognised institution; or
 - (b) a veterinary science degree or diploma of not less than 4 years of study and 1 or more of the following:
@@ -159,14 +165,20 @@ This Act binds the Crown.
 
 1994 No 107 ss 9, 11(2)
 
+<details><summary>Amendment history</summary>
+
+- Section 6(1): amended, on 27 March 2008, by [section 4](../2008/19-veterinarians-amendment-act-2008.md#DLM1209207) of the Veterinarians Amendment Act 2008 (2008 No 19).
+
+</details>
+
 <a id="DLM364234"></a>
 
 #### 7 Entitlement to registration as specialist
 
-(1) The Council may, by notice in the *Gazette*,—
+(1) The Council may—
 
 - (a) designate any branch of veterinary science as a branch in respect of which a veterinarian may practise as a specialist:
-- (b) amend or revoke any notice under paragraph [(a)](#DLM364234).
+- (b) amend or revoke any designation under paragraph [(a)](#DLM364234).
 
 (2) A veterinarian, on payment of the prescribed fee, is entitled to be registered as a specialist if the veterinarian satisfies the Council that, in relation to the branch of veterinary science in respect of which he or she seeks to be registered as a specialist, he or she—
 
@@ -174,6 +186,13 @@ This Act binds the Crown.
 - (b) has had sufficient training and experience to justify practising as a specialist in that branch of veterinary science.
 
 1994 No 107 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 27 March 2008, by [section 5(1)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209208) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 7(1)(b): amended, on 27 March 2008, by [section 5(2)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209208) of the Veterinarians Amendment Act 2008 (2008 No 19).
+
+</details>
 
 <a id="DLM364235"></a>
 
@@ -205,14 +224,21 @@ This Act binds the Crown.
 A person is not entitled to be registered—
 
 - (a) if he or she—
-  - (i) has been convicted by any court in New Zealand or elsewhere, within the last 7 years, of any offence punishable by imprisonment for a term of 3 months or longer; and
+  - (i) has been convicted by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 3 months or longer; and
   - (ii) does not satisfy the Council that, having regard to all the circumstances, including the time that has elapsed since the conviction, the offence does not reflect adversely on his or her fitness to practise as a veterinarian; or
-- (b) if the Council is satisfied that registration of the person would be inappropriate because, in another country, he or she—
+- (b) if the Council is satisfied that registration of the person would be inappropriate because, in New Zealand or elsewhere, he or she—
   - (i) is the subject of professional disciplinary proceedings; or
   - (ii) is under investigation, or has been struck off the relevant register of veterinarians, or has been otherwise disciplined by a veterinary professional organisation; or
 - (c) if the Council is satisfied that the person cannot practise satisfactorily as a veterinarian because of a mental or physical condition.
 
 1994 No 107 s 11(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(a)(i): amended, on 27 March 2008, by [section 6(1)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209209) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 9(b): amended, on 27 March 2008, by [section 6(2)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209209) of the Veterinarians Amendment Act 2008 (2008 No 19).
+
+</details>
 
 ### Procedure for registration
 
@@ -220,12 +246,17 @@ A person is not entitled to be registered—
 
 #### 10 Application for registration
 
-An application for registration must be made to the Council and must be—
+An application for registration must be made to the Council and must—
 
-- (a) in the prescribed form; and
-- (b) accompanied by the prescribed fee.
+- (a) be made in a form determined by the Council; and
+- (b) contain the information determined by the Council; and
+- (c) be accompanied by the prescribed fee.
 
-1994 No 107 s 13
+<details><summary>Amendment history</summary>
+
+- Section 10: substituted, on 27 March 2008, by [section 7](../2008/19-veterinarians-amendment-act-2008.md#DLM1209210) of the Veterinarians Amendment Act 2008 (2008 No 19).
+
+</details>
 
 <a id="DLM364240"></a>
 
@@ -305,6 +336,7 @@ When considering an application for registration, the Council may, in relation t
 (2) Subsection [(3)](#DLM364245) applies if the Council is satisfied that the applicant—
 
 - (a) is appropriately qualified to practise within the scope or scopes of practice in the notice; and
+- (ab) is a fit and proper person to be registered; and
 - (b) can communicate in and understand English to an appropriate standard for practising as a veterinarian in New Zealand; and
 - (c) has paid the prescribed application fee.
 
@@ -324,6 +356,12 @@ When considering an application for registration, the Council may, in relation t
   - (ii) his or her right of appeal against the decision.
 
 1994 No 107 s 23
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2)(ab): inserted, on 27 March 2008, by [section 8](../2008/19-veterinarians-amendment-act-2008.md#DLM1209212) of the Veterinarians Amendment Act 2008 (2008 No 19).
+
+</details>
 
 ### Provisional registration
 
@@ -516,12 +554,19 @@ A person whose registration is cancelled or suspended must deliver his or her ce
 - (a) a registered person who wishes to practise as a veterinarian:
 - (b) a veterinarian or a specialist who wishes to renew his or her practising certificate.
 
-(2) An application under subsection [(1)](#DLM364260) must be—
+(2) An application under subsection (1) must—
 
-- (a) in the prescribed form; and
-- (b) accompanied by the prescribed fee.
+- (a) be made in a form determined by the Council; and
+- (b) contain the information determined by the Council; and
+- (c) be accompanied by the prescribed fee.
 
 1994 No 107 s 7(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): substituted, on 27 March 2008, by [section 9](../2008/19-veterinarians-amendment-act-2008.md#DLM1209213) of the Veterinarians Amendment Act 2008 (2008 No 19).
+
+</details>
 
 <a id="DLM364261"></a>
 
@@ -804,12 +849,24 @@ In the performance and exercise of its decision-making functions and powers unde
   - (ii) conciliation occurred between the parties, and the result of the conciliation; and
 - (b) recommending what, if any, further action the Council should take under this Part in relation to the specified person who was the subject of the complaint.
 
+(2A) Despite subsections (1) and (2), the complaints assessment committee may make a recommendation to the Council without investigating, or fully investigating, a complaint or referral if the committee considers that the complaint or referral—
+
+- (a) relates to the competence of the specified person; or
+- (b) relates to a medical issue; or
+- (c) requires urgent action by the Council.
+
 (3) The Council may determine a matter referred to it under this section—
 
 - (a) in accordance with the committee's statement; or
 - (b) if it thinks fit, in any other way using its powers under this Part.
 
 1994 No 107 ss 26(5), (6), 27(3), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section 43(2A): inserted, on 27 March 2008, by [section 10](../2008/19-veterinarians-amendment-act-2008.md#DLM1209214) of the Veterinarians Amendment Act 2008 (2008 No 19).
+
+</details>
 
 ### Interim suspension
 
@@ -1142,9 +1199,15 @@ If money payable by a specified person under section [51(1)(i)](#DLM364600), [(1
 
 #### 58 Competence assessments
 
-(1) The Council may by notice, on the recommendation of a complaints assessment committee, require a specified person to undergo an assessment of the specified person's competence at the Council's expense.
+(1) The Council may by notice, on the recommendation of a complaints assessment committee or of its own motion, require a specified person to undergo an assessment of the specified person's competence at the Council's expense.
 
 (2) An assessment must follow the procedure set out in section [55(2) to (5)](#DLM364607), and those provisions apply with all necessary modifications, as if the medical examination were an examination by a person qualified to assess the specified person's competence.
+
+<details><summary>Amendment history</summary>
+
+- Section 58(1): amended, on 27 March 2008, by [section 11](../2008/19-veterinarians-amendment-act-2008.md#DLM1209215) of the Veterinarians Amendment Act 2008 (2008 No 19).
+
+</details>
 
 <a id="DLM364612"></a>
 
@@ -1401,7 +1464,9 @@ The Council's functions are—
 - (d) to consider reciprocal arrangements with registration bodies in other countries:
 - (e) to register persons, issue practising certificates, assess whether persons meet the requirements for continued registration or eligibility for a practising certificate, and perform the other functions relating to registration and practising requirements in accordance with Part [2](#DLM364231), including—
   - (i) to determine the institutions and the degrees and diplomas offered by those institutions that are recognised for the purposes of section [6(1)(a)](#DLM364233); and
-  - (ii) to approve assessment programmes, post-graduate study, and post-graduate training for the purposes of section [6(1)(b)(ii)](#DLM364233) and [(iii)](#DLM364233):
+  - (ii) to approve assessment programmes, post-graduate study, and post-graduate training for the purposes of section [6(1)(b)(ii)](#DLM364233) and [(iii)](#DLM364233); and
+  - (iii) to designate branches of veterinary science as branches in which veterinarians may practise as specialists for the purposes of [section 7(1)](#DLM364234); and
+  - (iv) to determine the form and content of applications for the purposes of [sections 10(a)](#DLM364239) and (b) and [24(2)(a)](#DLM364260) and (b):
 - (f) to keep and maintain the register and carry out the other functions relating to the register in accordance with Part [2](#DLM364231):
 - (g) to receive, investigate, and hear complaints about, inquire into the conduct of, make assessments of, and discipline specified persons under Part [3](#DLM364273):
 - (h) to investigate offences and bring prosecutions under the Act:
@@ -1410,12 +1475,22 @@ The Council's functions are—
   - (ii) the maintenance, examination, or improvement of the overall competence of a veterinarian to practise:
 - (j) to prescribe—
   - (i) examinations for the purposes of section [6(1)(b)(i)](#DLM364233):
-  - (ii) the form of application for registration under section [10(a)](#DLM364239):
+  - (ii) *\[Repealed\]*
   - (iii) the form of the register and the information to be contained in the register under section [22](#DLM364257):
-  - (iv) the form of application for a practising certificate under section [24(2)(a)](#DLM364260):
+  - (iv) *\[Repealed\]*
 - (k) to prescribe fees payable for the matters referred to in section [97](#DLM364663) in accordance with sections [98 to 100](#DLM364664).
 
 1994 No 107 s 44
+
+<details><summary>Amendment history</summary>
+
+- Section 75(e)(ii): amended, on 27 March 2008, by [section 12(1)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(e)(iii): inserted, on 27 March 2008, by [section 12(2)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(e)(iv): inserted, on 27 March 2008, by [section 12(2)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(j)(ii): repealed, on 27 March 2008, by [section 12(3)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(j)(iv): repealed, on 27 March 2008, by [section 12(4)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
+
+</details>
 
 <a id="DLM364634"></a>
 
@@ -2052,7 +2127,13 @@ Except as otherwise provided in this Act, the Council may regulate its own proce
 
 (1) The Council may delegate (either generally or specifically) any of the functions, duties, and powers of the Council to a committee or the Registrar.
 
-(2) However, the Council may delegate its powers under Part [3](#DLM364273) only to a judicial committee.
+(2) However, the Council may delegate its powers to hold a hearing, suspend or revoke a practising certificate or registration, or impose penalties or conditions under Part [3](#DLM364273) only to a judicial committee.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17(2): amended, on 27 March 2008, by [section 13](../2008/19-veterinarians-amendment-act-2008.md#DLM1209217) of the Veterinarians Amendment Act 2008 (2008 No 19).
+
+</details>
 
 <a id="DLM364905"></a>
 
@@ -2252,12 +2333,16 @@ Omit from the definition of **veterinary surgeon** in regulation 2(1) the words 
 
 Omit from the definition of **veterinarian** in regulation [2](../../../secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md#DLM258076) the words “under the Veterinarians Act 1994” and substitute the words “or a specialist under the Veterinarians Act 2005”.
 
-**Legislative history**
+**Notes**
 
-25 January 2005 Introduction (Bill 246-1)
+### 1 General
 
-17 February 2005 First reading and referral to Primary Production Committee
+This is an eprint of the Veterinarians Act 2005. It incorporates all the amendments to the Veterinarians Act 2005 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-14 June 2005 Reported from Primary Production Committee (Bill 246-2)
+### 2 About this eprint
 
-13 December 2005 Second reading, committee of the whole House, third reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Veterinarians Amendment Act 2008](../2008/19-veterinarians-amendment-act-2008.md#DLM1209200) (2008 No 19)
