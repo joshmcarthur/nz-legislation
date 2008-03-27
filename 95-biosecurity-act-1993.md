@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 27 March 2008
 
 **Assent:** 26 August 1993
 
@@ -3402,7 +3402,7 @@ a regional council may, by giving such public notice as the regional council thi
 
 (lA) A person appointed as a deputy chief technical officer must be employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
-(2) Subject to the direction of the chief technical officer concerned, a deputy chief technical officer shall have and may exercise all of the powers, duties, and functions of a chief technical officer under this Act.
+(2) Subject to the direction of the chief technical officer concerned, a deputy chief technical officer shall have and may exercise all of the powers, duties, and functions of a chief technical officer under this Act , including the power to appoint inspectors, authorised persons, and accredited persons.
 
 (3) The chief executive (including the Director-General) may not delegate to any person the power to appoint deputy chief technical officers.
 
@@ -3410,6 +3410,7 @@ a regional council may, by giving such public notice as the regional council thi
 
 - Subsection (1) was substituted, as from 26 November 1997, by section [67](../1997/89-biosecurity-amendment-act-1997.md#DLM416549) Biosecurity Amendment Act 1997 (1997 No 89).
 - Subsection (1A) was inserted, as from 8 July 2003, by section [12](../2003/38-biosecurity-amendment-act-2003.md#DLM199744) Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 102(2): amended, on 27 March 2008, by [section 4](../2008/6-biosecurity-amendment-act-2008.md#DLM1207823) of the Biosecurity Amendment Act 2008 (2008 No 6).
 - Subsection (3) was inserted, as from 15 December 2005, by section [4](../2005/91-biosecurity-amendment-act-2005.md#DLM361114) Biosecurity Amendment Act 2005 (2005 No 91).
 
 </details>
@@ -6012,12 +6013,14 @@ Tauranga
 
 ### 1 General
 
-This is an eprint of the Biosecurity Act 1993. It incorporates all the amendments to the Biosecurity Act 1993 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Biosecurity Act 1993. It incorporates all the amendments to the Biosecurity Act 1993 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Biosecurity Amendment Act 2008](../2008/6-biosecurity-amendment-act-2008.md#DLM1207800) (2008 No 6)
 
 [Biosecurity Amendment Act 2007](../2007/41-biosecurity-amendment-act-2007.md#DLM968019) (2007 No 41)
