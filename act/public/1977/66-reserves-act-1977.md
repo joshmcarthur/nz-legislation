@@ -9,11 +9,17 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 March 2008
 
 **Assent:** 23 December 1977
 
-This Act was originally administered in the Department of Lands and Survey and is now administered in the Department of Conservation.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act was originally administered by the Department of Lands and Survey and is now administered by the Department of Conservation.
 
 An Act to consolidate and amend certain enactments of the General Assembly relating to public reserves, to make further provision for their acquisition, control, management, maintenance, preservation (including the protection of the natural environment), development, and use, and to make provision for public access to the coastline and the countryside
 
@@ -1067,49 +1073,51 @@ Provided that nothing in paragraph [(c)](#DLM444607) of this subsection shall au
 
 #### 24 Change of classification or purpose or revocation of reserves
 
-(1) Subject to section [13(2)](#DLM444479) of this Act, where—
+(1) Subject to [section 13(2)](#DLM444479), where—
 
-- (a) The Minister considers for any reason that a change of classification or purpose of the whole or part of any reserve is advisable or that the reservation of any land as a reserve should be revoked; or
-- (b) The local authority within whose district a reserve is situated or the administering body of any reserve notifies the Commissioner in writing that, pursuant to a resolution of the local authority or of the administering body, as the case may be, it considers for any reason, to be stated in the resolution, that the classification or purpose of the whole or part of the reserve should be changed to another classification or purpose, or that the reservation of the whole or part of the land as a reserve should be revoked,—
+- (a) the Minister considers for any reason that a change of classification or purpose of the whole or part of any reserve is advisable or that the reservation of any land as a reserve should be revoked; or
+- (b) the local authority within whose district a reserve is situated or the administering body of any reserve notifies the Commissioner in writing that, pursuant to a resolution of the local authority or of the administering body, as the case may be, it considers for any reason, to be stated in the resolution, that the classification or purpose of the whole or part of the reserve should be changed to another classification or purpose, or that the reservation of the whole or part of the land as a reserve should be revoked,—
 
 then, subject to the succeeding provisions of this section, the Minister may, in his discretion, by notice in the *Gazette*, change the classification or purpose of the whole or part of the reserve, which thereafter shall be held and administered for that changed classification or purpose, or revoke the reservation of the whole or part of the land as a reserve:
 
-Provided that the classification of any Government purpose reserve for railway purposes shall not be changed and the reservation of the land or any part thereof as such a reserve shall not be revoked except with the consent of the Minister of Railways.
+provided that the classification of any Government purpose reserve for railway purposes shall not be changed and the reservation of the land or any part thereof as such a reserve shall not be revoked except with the consent of the Minister of Railways.
 
-(2) Before any classification or purpose is changed or any reservation is revoked pursuant to subsection [(1)](#DLM444632) of this section,—
+(2) Before any classification or purpose is changed or any reservation is revoked pursuant to subsection (1),—
 
-- (a) Where subsection [(1)(a)](#DLM444632) of this section applies and there is an administering body of the reserve, the Commissioner shall notify the administering body in writing as to the Minister's reasons for considering that a change of classification or purpose is advisable or, as the case may be, that the reservation should be revoked, and shall invite the administering body to comment thereon in writing to the Commissioner:
-- (b) The administering body of the reserve after consulting the Commissioner, or the Commissioner if there is no administering body, shall publicly notify the proposed change of classification or purpose or proposed revocation of reservation, as the case may be, specifying the reason or reasons for the proposal:
-- (c) Every person claiming to be affected by the proposed change of classification or purpose or revocation shall have a right of objection to the change or revocation, and may, at any time within 1 month after the date of the first publication of the notice of the proposal, give notice in writing of his objections to the proposed change or revocation and of the grounds thereof to the Commissioner if there is no administering body, and to the principal administrative officer or chief executive of the administering body in any other case, who shall forward all such objections to the Commissioner with a copy of the resolution of the administering body in relation to those objections, after the administering body has considered those objections:
+- (a) where subsection (1)(a) applies and there is an administering body of the reserve, the Commissioner shall notify the administering body in writing as to the Minister's reasons for considering that a change of classification or purpose is advisable or, as the case may be, that the reservation should be revoked, and shall invite the administering body to comment thereon in writing to the Commissioner:
+- (b) the administering body of the reserve after consulting the Commissioner, or the Commissioner if there is no administering body, shall publicly notify the proposed change of classification or purpose or proposed revocation of reservation, as the case may be, specifying the reason or reasons for the proposal:
+- (c) every person claiming to be affected by the proposed change of classification or purpose or revocation shall have a right of objection to the change or revocation, and may, at any time within 1 month after the date of the first publication of the notice of the proposal, give notice in writing of his objections to the proposed change or revocation and of the grounds thereof to the Commissioner if there is no administering body, and to the principal administrative officer or chief executive of the administering body in any other case, who shall forward all such objections to the Commissioner with a copy of the resolution of the administering body in relation to those objections, after the administering body has considered those objections:
 
-  Provided that, where the date of the first publication of the notice of the proposal falls between the period commencing with the 10th day of December in any year and ending with the 10th day of January in the next succeeding year, notice of objection to the proposed change or revocation may be given at any time before the 10th day of February next following that period:
+  provided that, where the date of the first publication of the notice of the proposal falls between the period commencing with 10 December in any year and ending with 10 January in the next succeeding year, notice of objection to the proposed change or revocation may be given at any time before 10 February next following that period:
 
-- (d) Where a local authority which is not the administering body initiates action under subsection [(1)(b)](#DLM444632) of this section to change the classification or purpose of or to revoke the reservation of the whole or part of the land as a reserve, the local authority shall notify the administering body in writing of the resolution of the local authority, and the reasons for it, and the administering body shall notify the Commissioner in writing of the attitude of the administering body to the proposed change of classification or purpose or to the proposed revocation:
-- (e) The Minister shall as soon as practicable consider the proposed change of classification or purpose or revocation and all objections received thereto and, in the case of objections made to an administering body, the resolution of the administering body thereon, and, in any case where paragraph [(d)](#DLM444632) of this subsection applies, the attitude of the administering body to the proposal:
-- (f) The Minister shall have power to receive such submissions and make such inquiries as he thinks fit on the proposal:
-- (g) The procedure to be followed by the Minister in any matter arising under this section shall be as prescribed in regulations made under this Act or, where there are no such regulations or so far as the regulations do not extend, as the Minister determines:
-- (h) Any person who does not lodge an objection in accordance with this subsection shall be deemed to have assented to the change of classification or purpose or the revocation of reservation set forth in the public notification.
+- (d) where a local authority which is not the administering body initiates action under subsection (1)(b) to change the classification or purpose of or to revoke the reservation of the whole or part of the land as a reserve, the local authority shall notify the administering body in writing of the resolution of the local authority, and the reasons for it, and the administering body shall notify the Commissioner in writing of the attitude of the administering body to the proposed change of classification or purpose or to the proposed revocation:
+- (e) the Minister shall as soon as practicable consider the proposed change of classification or purpose or revocation and all objections received thereto and, in the case of objections made to an administering body, the resolution of the administering body thereon, and, in any case where paragraph (d) applies, the attitude of the administering body to the proposal:
+- (f) the Minister shall have power to receive such submissions and make such inquiries as he thinks fit on the proposal:
+- (g) the procedure to be followed by the Minister in any matter arising under this section shall be as prescribed in regulations made under this Act or, where there are no such regulations or so far as the regulations do not extend, as the Minister determines:
+- (h) any person who does not lodge an objection in accordance with this subsection shall be deemed to have assented to the change of classification or purpose or the revocation of reservation set forth in the public notification.
 
-(3) No change of classification or purpose of a scenic, nature, or scientific reserve, or any part thereof, to a recreation, historic, Government purpose, or local purpose reserve shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the forest, bush, or other vegetation, or of the fauna or scientific or natural features thereon, or for any other like cause, no longer suitable for the purposes of its classification.
+(3) No change of classification or purpose of a scenic, nature, or scientific reserve, or any part thereof, to a recreation, historic, government purpose, or local purpose reserve shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the forest, bush, or other vegetation, or of the fauna or scientific or natural features thereon, or for any other like cause, no longer suitable for the purposes of its classification.
 
 (4) No revocation of the reservation of any land as a nature or scientific reserve, or any part thereof, shall be made except where in the opinion of the Minister the reserve or the part thereof is, by reason of the destruction of the forest, bush, or other vegetation, or of the fauna or scientific or natural features thereon, or for any other like cause, no longer suitable for the purposes of its classification.
 
 (5) No change of classification or purpose nor any revocation of reservation of an historic reserve or any part thereof shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the historic features or for any other cause no longer suitable for the purpose of its classification, or where, in the opinion of the Minister, the change of classification or purpose or the revocation is required in the public interest. The Minister shall obtain a report from the New Zealand Historic Places Trust before making his decision.
 
-(6) Subsection [(2)](#DLM444632) of this section shall not apply to any Government purpose reserve, but no change of classification or purpose or revocation of the reservation of such a reserve or any part of such a reserve shall be made without the prior approval of the Minister appointed under section [22](#DLM444621) or section [36](#DLM444664) of this Act to control and manage that reserve.
+(6) Subsection (2) shall not apply to any government purpose reserve, but no change of classification or purpose or revocation of the reservation of such a reserve or any part of such a reserve shall be made without the prior approval of the Minister appointed under [section 22](#DLM444621) or [section 36](#DLM444664) to control and manage that reserve.
 
-(7) Subsection [(2)](#DLM444632) of this section shall not apply to any local purpose reserve, other than a reserve made on a subdivision of land under section 13 of the Land Subdivision in Counties Act 1946 or a reserve vested in the Corporation of a borough pursuant to the Municipal Corporations Act 1954 or the Corporation of a county pursuant to Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the [Counties Amendment Act 1961](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or Part [20](../1974/66-local-government-act-1974.md#DLM419973) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (as enacted by section [2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the [Local Government Amendment Act 1978](../1978/43-local-government-amendment-act-1978.md#DLM21245))or as a condition of any resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or section [220(1)(b)](../1991/69-resource-management-act-1991.md#DLM237201) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+(7) Subsection (2) shall not apply to any local purpose reserve, other than a reserve made on a subdivision of land under section 13 of the Land Subdivision in Counties Act 1946 or a reserve vested in the Corporation of a borough pursuant to the Municipal Corporations Act 1954 or the Corporation of a county pursuant to [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or [Part 20](../1974/66-local-government-act-1974.md#DLM419973) of the Local Government Act 1974 (as enacted by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978) or as a condition of any resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 
-Provided that the Minister may, after considering such evidence as may be submitted to him, direct that the proposals be publicly notified, and in that case subsection [(2)](#DLM444632) of this section shall apply.
+provided that the Minister may, after considering such evidence as may be submitted to him, direct that the proposals be publicly notified, and in that case subsection (2) shall apply.
+
+1953 No 69 s 18(1)–(5); 1965 No 108 s 2(1)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 January 1980, by section 3(2) Reserves Amendment Act 1979 (1979 No 63) by substituting the expression “section 13(2)” for the expression “section 13(4)”.
-- Subsection (2)(b) was amended, as from 1 January 1980, by section 8 Reserves Amendment Act 1979 (1979 No 63) by inserting the words “after consulting the Commissioner”.
-- Subsection (2)(c) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by inserting the words “or chief executive” after the words “principal administrative officer”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-- The proviso to subsection (2)(c) was inserted, as from 1 January 1980, by section 9 Reserves Amendment Act 1979 (1979 No 63).
-- Subsection (7) was amended, as from 1 April 1979, by section [3(5)](../1978/43-local-government-amendment-act-1978.md#DLM21254) Local Government Amendment Act 1978 (1978 No 43) by inserting the words “or Part 20 of the Local Government Act 1974 (as enacted by section 2 of the Local Government Amendment Act 1978)”. It was further amended, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 by inserting the words “or section 220(1)(b) of the Resource Management Act 1991”.
-- Subsection (7) was amended, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69) by inserting the words “or as a condition of any resource consent under the Resource Management Act 1991”.
+- Section 24(1): amended, on 1 January 1980, by section 3(2) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 24(2)(b): amended, on 1 January 1980, by section 8 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 24(2)(c): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 24(2)(c) proviso: added, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 24(7): amended, on 1 April 1979, by [section 3(5)](../1978/43-local-government-amendment-act-1978.md#DLM21254) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 24(7): amended, on 17 December 1997, by [section 76(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421791) of the Resource Management Amendment Act 1997 (1997 No 104).
 
 </details>
 
@@ -2228,7 +2236,7 @@ Nothing in this Act shall prevent any airport authority (as defined in the [Airp
 
 <a id="DLM444771"></a>
 
-#### 62 Powers of Commissioner of Crown Lands
+#### 62 Powers of Commissioner
 
 (1) The powers, functions, and duties conferred and imposed on an administering body by this Act shall, with respect to any reserve which is not under the control and management of an administering body, be exercised and performed by the Commissioner, who shall have and may exercise over the reserve all the powers of an administering body.
 
@@ -2244,6 +2252,7 @@ Nothing in this Act shall prevent any airport authority (as defined in the [Airp
 
 <details><summary>Amendment history</summary>
 
+- Section 62 heading: amended, on 27 March 2008, by [section 4](../2008/17-reserves-amendment-act-2008.md#DLM1209237) of the Reserves Amendment Act 2008 (2008 No 17).
 - Subsections (3) and (4) were amended, as from 1 April 1987, by section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65) by substituting the word “Conservation” for the word “Lands”..
 
 </details>
@@ -3905,3 +3914,17 @@ Section [125(1)](#DLM445092)
 | Lookout Hill Wildlife Management Reserve | Category B |  |
 | Rotokino Wildlife Management Reserve | Category A |  |
 | Paynes Gully Wildlife Extension Reserve | Category B |  |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Reserves Act 1977. It incorporates all the amendments to the Reserves Act 1977 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Reserves Amendment Act 2008](../2008/17-reserves-amendment-act-2008.md#DLM1209230) (2008 No 17)
