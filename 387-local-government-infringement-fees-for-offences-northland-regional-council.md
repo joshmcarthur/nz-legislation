@@ -2,6 +2,7 @@
 title: "Local Government (Infringement Fees for Offences: Northland Regional Council Navigation Safety Bylaw) Regulations 2002"
 work: "secondary-legislation/pco-drafted/2002/387"
 number: "SR 2002/387"
+made: "2002-12-02"
 gazetted: "2002-12-05"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2002-12-05"
 
 # Local Government (Infringement Fees for Offences: Northland Regional Council Navigation Safety Bylaw) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/387-local-government-infringement-fees-for-offences-northland-regional-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/387-local-government-infringement-fees-for-offences-northland-regional-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/387-local-government-infringement-fees-for-offences-northland-regional-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/387/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/387-local-government-infringement-fees-for-offences-northland-regional-council.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/387-local-government-infringement-fees-for-offences-northland-regional-council.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/387-local-government-infringement-fees-for-offences-northland-regional-council.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/387/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 March 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Local Government (Infringement Fees for Offences: Northland Regional Council Navigation Safety Bylaw) Regulations 2002: revoked, on 27 March 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/37-local-government-infringement-fees-for-offences-northland-regional-council.md) of the Local Government (Infringement Fees for Offences: Northland Regional Council Navigation Safety Bylaw) Regulations 2008 (SR 2008/37).
+
+</details>
 
 Pursuant to section [699A](../../../act/public/1974/66-local-government-act-1974.md#DLM424275) of the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -268,3 +281,17 @@ These regulations, which come into force on 6 January 2003, specify which breach
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 5 December 2002.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Local Government (Infringement Fees for Offences: Northland Regional Council Navigation Safety Bylaw) Regulations 2002. It incorporates all the amendments to the Local Government (Infringement Fees for Offences: Northland Regional Council Navigation Safety Bylaw) Regulations 2002 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Infringement Fees for Offences: Northland Regional Council Navigation Safety Bylaw) Regulations 2008 (SR 2008/37): [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/37-local-government-infringement-fees-for-offences-northland-regional-council.md)
