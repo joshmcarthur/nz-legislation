@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 27 March 2008
 
 **Assent:** 24 October 1995
 
@@ -330,6 +330,8 @@ whichever is the later
 
 **Venous sample** means a sample of venous blood taken in accordance with normal medical procedures.
 
+**video record** has the same meaning as in [section 4](../2006/69-evidence-act-2006.md#DLM393471) of the Evidence Act 2006
+
 (2) For the purposes of this Act, 2 offences are related to one another if the elements of the 2 offences comprise substantially the same act or omission.
 
 (3) *\[Not-in-force\]*
@@ -338,6 +340,7 @@ whichever is the later
 
 - Section 2(1) **home detention**: repealed, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - home detention: this definition was inserted, as from 15 April 2004, by section [5(6)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
+- Section 2(1) **video record**: inserted, on 27 March 2008, by [section 4](../2008/9-criminal-investigations-bodily-samples-amendment-act-2008.md#DLM1209407) of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
 
 </details>
 
@@ -578,11 +581,11 @@ Subject to section [8](#DLM369050) of this Act, every notice given pursuant to s
 (1) No consent to the taking of a bodily sample in response to a suspect request shall be valid unless—
 
 - (a) It is in writing and signed by the person giving the consent; or
-- (b) It is given orally and recorded on a videotape.
+- (b) It is given orally and recorded on a video record.
 
 (2) Where any such consent is in writing, the consent shall be signified on the notice required by section [6(2)(a)](#DLM369042) of this Act to be handed to the suspect at the time of the making of the suspect request, or on a copy of that notice.
 
-(3) Where any such consent is recorded on a videotape, the videotape must clearly show,—
+(3) Where any such consent is recorded on a video record, the video record must clearly show,—
 
 - (a) In the case of a consent given by a suspect,—
   - (i) The making of the suspect request to the suspect; and
@@ -596,6 +599,8 @@ Subject to section [8](#DLM369050) of this Act, every notice given pursuant to s
 
 - The heading to section 9 was amended, as from 15 April 2004, by section [6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word “bodily” for the word “blood”. *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
 - Subsection (1) was amended, as from 15 April 2004, by section [6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word “bodily” for the word “blood”. *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
+- Section 9(1)(b): amended, on 27 March 2008, by [section 5(1)](../2008/9-criminal-investigations-bodily-samples-amendment-act-2008.md#DLM1209410) of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
+- Section 9(3): amended, on 27 March 2008, by [section 5(2)](../2008/9-criminal-investigations-bodily-samples-amendment-act-2008.md#DLM1209410) of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
 - Subsection (3)(b)(i) was amended, as from 15 April 2004, by section [12](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221489) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word “giving” for the word “handing”. *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
 
 </details>
@@ -1174,11 +1179,11 @@ A notice given under section [24E(a)](#DLM369233) must—
 (1) A consent to the taking of a buccal sample as a result of a Part [2A](#DLM369225) request is valid if the consent—
 
 - (a) is in writing and signed by the person giving the consent; or
-- (b) is given orally and recorded on a videotape.
+- (b) is given orally and recorded on a video record.
 
 (2) If consent is given in writing, the consent must be signified on the notice required by section [24E(a)](#DLM369233) to be handed to the suspect at the time of the making of the request, or on a copy of that notice.
 
-(3) If consent is recorded on a videotape, the videotape must clearly show,—
+(3) If consent is recorded on a video record, the video record must clearly show,—
 
 - (a) in the case of a consent given by a suspect,—
   - (i) the making of the request to the suspect; and
@@ -1191,6 +1196,8 @@ A notice given under section [24E(a)](#DLM369233) must—
 <details><summary>Amendment history</summary>
 
 - Part 2A (comprising sections 24C to 24I) was inserted, as from 15 April 2004, by section [19](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221499) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
+- Section 24G(1)(b): amended, on 27 March 2008, by [section 6(1)](../2008/9-criminal-investigations-bodily-samples-amendment-act-2008.md#DLM1209411) of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
+- Section 24G(3): amended, on 27 March 2008, by [section 6(2)](../2008/9-criminal-investigations-bodily-samples-amendment-act-2008.md#DLM1209411) of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
 
 </details>
 
@@ -1429,11 +1436,11 @@ A databank request made to any person may be made in conjunction with a suspect 
 (1) No consent to the taking of a bodily sample in response to a databank request shall be valid unless—
 
 - (a) It is in writing and signed by the person giving the consent; or
-- (b) It is given orally and recorded on a videotape.
+- (b) It is given orally and recorded on a video record.
 
 (2) Where any such consent is in writing, the consent shall be signified on the notice required by section [30(2)(a)](#DLM369262) of this Act to be handed to the person at the time of the making of the databank request, or on a copy of that notice.
 
-(3) Where any such consent is recorded on a videotape, the videotape must clearly show—
+(3) Where any such consent is recorded on a video record, the video record must clearly show—
 
 - (a) The making of the databank request to the person concerned; and
 - (b) The handing to that person of the notice required by section [30(2)(a)](#DLM369262) of this Act; and
@@ -1447,6 +1454,8 @@ A databank request made to any person may be made in conjunction with a suspect 
 
 - The heading to section 34 was amended, as from 15 April 2004, by section [6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word “bodily” for the word “blood”. *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
 - Subsection (1) was amended, as from 15 April 2004, by section [6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word “bodily” for the word “blood”. *See* sections [83](#DLM369873) and [84](#DLM369875) of this Act as to the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248654) [Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/54-criminal-investigations-bodily-samples-amendment-act-2003-commencement-order.md#DLM248649) (SR 2004/54).
+- Section 34(1)(b): amended, on 27 March 2008, by [section 7(1)](../2008/9-criminal-investigations-bodily-samples-amendment-act-2008.md#DLM1209412) of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
+- Section 34(3): amended, on 27 March 2008, by [section 7(2)](../2008/9-criminal-investigations-bodily-samples-amendment-act-2008.md#DLM1209412) of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
 
 </details>
 
@@ -3300,12 +3309,14 @@ s [2](#DLM368913)
 
 ### 1 General
 
-This is an eprint of the Criminal Investigations (Bodily Samples) Act 1995. It incorporates all the amendments to the Criminal Investigations (Bodily Samples) Act 1995 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Criminal Investigations (Bodily Samples) Act 1995. It incorporates all the amendments to the Criminal Investigations (Bodily Samples) Act 1995 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Criminal Investigations (Bodily Samples) Amendment Act 2008](../2008/9-criminal-investigations-bodily-samples-amendment-act-2008.md#DLM1209400) (2008 No 9)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
