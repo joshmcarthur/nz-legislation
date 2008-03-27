@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 27 March 2008
 
 **Assent:** 13 August 1996
 
@@ -1581,8 +1581,8 @@ the Minister may, by notice in the *Gazette*, impose such emergency measures in 
 - (a) the Minister may make a determination under subsection [(2)](#DLM395536), regardless of whether or not the Minister is satisfied of the matters specified in subsection [(1)](#DLM395536); and
 - (b) if the Minister determines not to make the stock or species concerned subject to the quota management system,—
   - (i) the Minister must notify that fact in the *Gazette* ; and
-  - (ii) from the date of that notification, the moratorium on the issue of fishing permits for that stock or species under section [93](#DLM396933) ceases to apply; and
-  - (iii) the stock or species concerned must be removed from Schedule [4C](#DLM401704) from the date of that notification, and the notice must amend Schedule [4C](#DLM401704) (including any appropriate consequential amendments) accordingly.
+  - (ii) the moratorium on the issue of fishing permits for that stock or species under [section 93](#DLM396933) ceases to apply with effect on and from the first day of the fishing year for that stock or species that follows the date of that notification; and
+  - (iii) the stock or species concerned must be removed from [Schedule 4C](#DLM401704) from the first day of that fishing year following the date of the notification, and the notice must amend Schedule 4C (including any appropriate consequential amendments) accordingly.
 
 (6) Despite subsection [(2)](#DLM395536), the Minister may not determine under that subsection to make subject to the quota management system any stock of highly migratory species outside New Zealand fisheries waters except to give effect to—
 
@@ -1597,6 +1597,8 @@ the Minister may, by notice in the *Gazette*, impose such emergency measures in 
 <details><summary>Amendment history</summary>
 
 - Section 17B was inserted, as from 1 October 2004, by section [5](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310567) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section [67](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310952) of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 17B(5)(b)(ii): substituted, on 27 March 2008, by [section 4](../2008/11-fisheries-amendment-act-2008.md#DLM1209432) of the Fisheries Amendment Act 2008 (2008 No 11).
+- Section 17B(5)(b)(iii): substituted, on 27 March 2008, by [section 4](../2008/11-fisheries-amendment-act-2008.md#DLM1209432) of the Fisheries Amendment Act 2008 (2008 No 11).
 
 </details>
 
@@ -1643,7 +1645,7 @@ except by Act of Parliament.
 - (b) Any alteration under section [25](#DLM395567) of this Act; or
 - (c) Any amendment to a notice under section [18](#DLM395538) of this Act that involves a minor or technical correction only.
 
-(5A) Without limiting subsection [(5)(c)](#DLM395540), the Minister may amend a declaration under section [18](#DLM395538) at any time before the allocation of provisional catch history under section [36](#DLM395945) or section [41](#DLM395964), if the declaration was made on the basis of incorrect or misleading information, or as a result of a mistake.
+(5A) Without limiting subsection [(5)(c)](#DLM395540), the Minister may amend a declaration under section [18](#DLM395538) at any time before the allocation of provisional catch history under section [36](#DLM395945), if the declaration was made on the basis of incorrect or misleading information, or as a result of a mistake.
 
 (6) A provision in a regulation made under this Act, or in a notice given under section [15](#DLM395524) or section [16](#DLM395525) or a regulation made under section [186(2)(b)](#DLM397972) of this Act, shall not be construed as altering a quota management area merely because it prohibits, limits, or restricts fishing in the quota management area.
 
@@ -1660,6 +1662,7 @@ except by Act of Parliament.
 - Subsection (4) was amended, as from 1 May 2001, by section [9(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39901) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words “subsections (5), (5A), and (6)” for the words “subsections (5) and (6) of this section”. *See* clause [3(1)(a)](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23112) [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
 - Subsection (5)(b) was amended, as from 1 May 2001, by section [9(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39901) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by omitting the words “of a quota management area”. *See* clause [3(1)(a)](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23112) [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
 - Subsection (5A) was inserted, as from 1 May 2001, by section [9(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39901) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause [3(1)(a)](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23112) [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
+- Section 19(5A): amended, on 27 March 2008, by [section 5](../2008/11-fisheries-amendment-act-2008.md#DLM1209433) of the Fisheries Amendment Act 2008 (2008 No 11).
 - Subsection (7) was substituted, as from 1 May 2001, by section [9(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39901) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause [3(1)(a)](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23112) [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
 - Subsection (8) was inserted, as from 1 May 2001, by section [9(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39901) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause [3(1)(a)](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23112) [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
 - Subsection (8) was repealed, as from 1 October 2004, by section [6(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310575) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section [67](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310952) of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
@@ -2251,7 +2254,7 @@ For the purposes of this Part of this Act, the qualifying year or qualifying yea
 
 (3) Within 10 working days after the date specified in subsection [(2)(e)](#DLM395930), the chief executive must publicly notify—
 
-- (a) that provisional catch history has been allocated for the stock; and
+- (a) that eligibility for provisional catch history for the stock has been determined and notified under subsection (2); and
 - (b) the location where information on the criteria of eligibility for an allocation of provisional catch history and quota can be found; and
 - (c) the location where information on the process for notifying the chief executive of an objection to the non-allocation of provisional catch history can be found; and
 - (d) the date by which a person to whom subsection [(5)](#DLM395930) applies must lodge their notification under that subsection with the chief executive.
@@ -2286,6 +2289,7 @@ under this Act, may, on or before the date specified in the public notification 
 - Subsection (3) was amended, as from 23 June 1998, by section [10(2)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427243) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by substituting the words “and the notice under this subsection must be published a second time at least 10 working days but not more than 20 working days after the date of its first public notification.” for the words “within 10 working days after the date specified in the notice under subsection (2)(e) of this section, and the notice under this section shall be published a second time not less than 10 working days but not more than 20 working days after the date of that first public notification.”
 - Subsection (3)(c) was amended, as from 1 October 2001, by section [5](../2001/65-fisheries-amendment-act-2001.md#DLM112180) Fisheries Amendment Act 2001 (2001 No 65) by substituting the expression “subsection (2)(ea)” for the expression “subsection (2)(e)”.
 - Subsection (3) was substituted, as from 1 October 2004, by section [14(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310588) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section [67](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310952) of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 35(3)(a): substituted, on 27 March 2008, by [section 6](../2008/11-fisheries-amendment-act-2008.md#DLM1209434) of the Fisheries Amendment Act 2008 (2008 No 11).
 - Subsection (4)(b) was amended, as from 1 October 2004, by section [14(3)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310588) Fisheries Amendment Act (No 3) 2004 (2004 No 76) by omitting the words “If paragraph (b) or paragraph (c) of section 33 of this Act applies,”. *See* section [67](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310952) of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
 - Subsection (6) was amended, as from 23 June 1998, by section [10(3)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427243) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by inserting the words “(excluding provisional catch history held or likely to be held by the Crown)”.
 - Subsection (6) was substituted, as from 1 July 2000, by section [6](../2000/20-fisheries-amendment-act-2000.md#DLM56904) Fisheries Amendment Act 2000 (2000 No 20).
@@ -3287,8 +3291,8 @@ An interest in fishing quota that is forfeited under section [58](#DLM396325) or
 
 - (a) any person who is in partnership with the person:
 - (b) any person who is a director or employee of any company of which the person is a director or employee:
-- (c) any person who is a relative of the person as defined in paragraphs (c) and (d) of the definition of that term in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md):
-- (d) any person who would be an associated person under the test provided in section [OD 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), except that paragraph (e) of the definition of **market value circumstance** in section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act does not apply:
+- (c) any person who is a relative of the person as defined in paragraphs (c) and (d) of the definition of that term in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004:
+- (d) any person who would be an associated person under the test provided in [section OD 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004, except that paragraph (e) of the definition of “market value circumstance” in [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of that Act does not apply:
 - (e) any beneficiary or trustee of any trust of which the person is a trustee or beneficiary.
 
 (10A) For the purposes of subsection [(10)(b)](#DLM396334) and [(e)](#DLM396334), a person is not a person referred to in that subsection solely because the person is—
@@ -12209,7 +12213,7 @@ Without limiting the generality of section [297](#DLM399599) of this Act, the Go
 
 (1) Subject to subsection [(2)](#DLM399927) of this section, every notice given under this Act and required to be published in the *Gazette* is hereby deemed for the purposes of the Acts Interpretation Act 1924 and the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) to be a regulation.
 
-(2) Subsection [(1)](#DLM399927) does not apply to any notice given under any of sections [11](#DLM395397), [13](#DLM395507), [14](#DLM395514), [16](#DLM395525), [20](#DLM395549), [60](#DLM396347), [175](#DLM397959), [186K](#DLM398308), [186Q](#DLM398320), [188](#DLM398372), [283](#DLM399380), [295](#DLM399399), [296P](#DLM399546), [307](#DLM399953), [341](#DLM400434), [350](#DLM400478), [368](#DLM400739), and [369](#DLM400746).
+(2) Subsection [(1)](#DLM399927) does not apply to any notice given under any of sections [11](#DLM395397), [13](#DLM395507), [14](#DLM395514), [16](#DLM395525), [20](#DLM395549), [60](#DLM396347), [175](#DLM397959), [186K](#DLM398308), [186Q](#DLM398320), [186ZE](#DLM398353), [188](#DLM398372), [265A](#DLM399341), [283](#DLM399380), [295](#DLM399399), [296P](#DLM399546), [307](#DLM399953), [341](#DLM400434), [350](#DLM400478), [368](#DLM400739), and [369](#DLM400746).
 
 (3) Any notice given under section [11(4)(b)(i)](#DLM395397) is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
@@ -12221,6 +12225,8 @@ Without limiting the generality of section [297](#DLM399599) of this Act, the Go
 - Subsection (2) was amended, as from 1 August 2001, by section [28(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39940) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by omitting the expression “77,”. *See* also clause [3(1)](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60519) [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
 - Subsection (2) was amended, as from 19 March 2004, by section [11](../2004/6-fisheries-amendment-act-2004.md#DLM238680) Fisheries Amendment Act 2004 (2004 No 6) by inserting the expression “265A(5)” after the expression “188,”.
 - Subsection (2) was substituted, as from 1 October 2004, by section [56](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310935) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section [67](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310952) of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 303(2): amended, on 27 March 2008, by [section 7(a)](../2008/11-fisheries-amendment-act-2008.md#DLM1209435) of the Fisheries Amendment Act 2008 (2008 No 11).
+- Section 303(2): amended, on 27 March 2008, by [section 7(b)](../2008/11-fisheries-amendment-act-2008.md#DLM1209435) of the Fisheries Amendment Act 2008 (2008 No 11).
 - Subsection (2) was amended, as from 1 January 2005, by section [18](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324318) Fisheries Amendment Act (No 3) 2004 (2004 No 104) by inserting the expression “186K, 186Q,” after the expression “175,”.
 - Subsection (2) was amended, as from 25 August 2005, by section [75](../2005/82-overseas-investment-act-2005.md#DLM358540) Overseas Investment Act 2005 (2005 No 82) by omitting the expression “56,”. *See* sections [76 to 79](../2005/82-overseas-investment-act-2005.md#DLM358542) of that Act as to the transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2005/219-overseas-investment-act-commencement-order-2005.md#DLM341362) [Overseas Investment Act Commencement Order](../../../secondary-legislation/pco-drafted/2005/219-overseas-investment-act-commencement-order-2005.md#DLM341357) 2005 (SR 2005/219).
 - Subsection (3) was inserted, as from 9 September 1999, by section [67(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40367) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -18184,13 +18190,15 @@ s [369T(2)](#DLM400798)
 
 ### 1 General
 
-This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Fisheries Act 1996 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries Act 1996. It incorporates all the amendments to the Fisheries Act 1996 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries Amendment Act 2008](../2008/11-fisheries-amendment-act-2008.md#DLM1209425) (2008 No 11)
 
 [Fisheries (Amalgamation of Quota Management Areas) Order 2007](../../../secondary-legislation/pco-drafted/2007/175-fisheries-amalgamation-of-quota-management-areas-order-2007.md#DLM441519) (SR 2007/175)
 
