@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Radiocommunications Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 27 March 2008
 
 **Assent:** 19 December 1989
 
@@ -1126,7 +1126,7 @@ the Registrar shall record on the records of management rights to which the requ
   - (i) the same power floors; and
   - (ii) the same protection limits; and
   - (iii) the same adjacent frequencies emission limits; and
-  - (iv) spectrum licences relating to the same range of frequencies, with the same conditions applying to those spectrum licences; and
+  - (iv) the same conditions applying to spectrum licences created in relation to those records; and
 - (d) the commencement date of the record of management rights relating to the successive management rights is no more than 1 day after the expiry date applying to the record of management rights relating to the current management rights.
 
 (2) A manager to whom this section applies may request that the Registrar cancel the records of management rights of both the current management rights and the successive management rights, and create 1 record of management rights relating to the range of frequencies concerned.
@@ -1136,6 +1136,7 @@ the Registrar shall record on the records of management rights to which the requ
 <details><summary>Amendment history</summary>
 
 - Sections 47A and 47B were inserted, as from 31 October 2006, by section [21](../2006/54-radiocommunications-amendment-act-2006.md#DLM385276) Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 47A(1)(c)(iv): substituted, on 27 March 2008, by [section 4](../2008/16-radiocommunications-amendment-act-2008.md#DLM1209227) of the Radiocommunications Amendment Act 2008 (2008 No 16).
 
 </details>
 
@@ -4219,13 +4220,15 @@ Section [170](#DLM198217)
 
 ### 1 General
 
-This is an eprint of the Radiocommunications Act 1989. It incorporates all the amendments to the Radiocommunications Act 1989 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Radiocommunications Act 1989. It incorporates all the amendments to the Radiocommunications Act 1989 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Radiocommunications Amendment Act 2008](../2008/16-radiocommunications-amendment-act-2008.md#DLM1209220) (2008 No 16)
 
 [Radiocommunications Amendment Act 2007](../2007/75-radiocommunications-amendment-act-2007.md#DLM968482) (2007 No 75)
 
