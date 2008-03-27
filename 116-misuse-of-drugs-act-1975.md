@@ -9,9 +9,15 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 March 2008
 
 **Assent:** 10 October 1975
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Health
 
@@ -1530,14 +1536,8 @@ Without prejudice to subsection [(8)](../1957/87-summary-proceedings-act-1957.md
 
 - (a) a member of the Royal New Zealand Naval Police:
 - (b) a member of the New Zealand Army Military Police:
-- (c) a member of the Air Security Branch of the Royal New Zealand Air Force:
-- (d) an officer of the Air Security specialisation of the Administrative Branch of the Royal New Zealand Air Force.
-
-<details><summary>Amendment history</summary>
-
-- Subsection (5) member of the police: this definition was substituted, as from 22 October 2003, by section [5](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218103) Misuse of Drugs Amendment Act 2003 (2003 No 86).
-
-</details>
+- (c) a member of the Senior Air Security Specialist trade, or of the Air Security Specialist trade, of the Royal New Zealand Air Force:
+- (d) an officer of the Air Security specialisation of the Operational Support Branch of the Royal New Zealand Air Force
 
 **Served** means served in accordance with sections [24 to 29](../1957/87-summary-proceedings-act-1957.md#DLM311378) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
@@ -1550,6 +1550,9 @@ Without prejudice to subsection [(8)](../1957/87-summary-proceedings-act-1957.md
 - Subsection (2) was amended, as from 12 May 1998, by section [8](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425324) Misuse of Drugs Amendment Act 1998 (1998 No 14) by inserting the words “or precursor substance”.
 - Subsection (2A) was inserted, as from 13 January 1988, by section 6(1) Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193) and substituted, as from 1 July 1992, by section [5(3)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) Misuse of Drugs Amendment Act 1992 (1992 No 49).
 - Subsection (5) was inserted, as from 7 January 1981, by section 3(2) Misuse of Drugs Amendment Act 1980 (1980 No 64).
+- Subsection (5) member of the police: this definition was substituted, as from 22 October 2003, by section [5](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218103) Misuse of Drugs Amendment Act 2003 (2003 No 86).
+- Section 31(5) **member of the police** paragraph (c): substituted, on 27 March 2008, by [section 4](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209307) of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
+- Section 31(5) **member of the police** paragraph (d): substituted, on 27 March 2008, by [section 4](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209307) of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
 - Subsection (6) was inserted, as from 1 July 1992, by section [5(4)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) Misuse of Drugs Amendment Act 1992 (1992 No 49).
 
 </details>
@@ -2736,3 +2739,17 @@ ss [2(1A)](#DLM436106), [6(1)(f)](#DLM436222)
 ![Image](116-misuse-of-drugs-act-1975/act_nzl_pub.1975_116_end_sch.5_gph.216_v2.jpg)
 
 ![Image](116-misuse-of-drugs-act-1975/act_nzl_pub.1975_116_end_sch.5_gph.217_v1.jpg)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Misuse of Drugs Act 1975. It incorporates all the amendments to the Misuse of Drugs Act 1975 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Misuse of Drugs Amendment Act 2008](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209300) (2008 No 13)
