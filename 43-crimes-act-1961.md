@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 27 March 2008
 
 **Assent:** 1 November 1961
 
@@ -1180,10 +1180,16 @@ Every officer or other person, not being a constable, who is authorised by any e
 
 Every one is justified in arresting without warrant—
 
-- (a) Any person whom he finds committing any offence against this Act that is punishable by death or for which the maximum punishment is not less than 3 years' imprisonment:
+- (a) Any person whom he finds committing any offence against this Act for which the maximum punishment is not less than 3 years' imprisonment:
 - (b) Any person whom he finds by night committing any offence against this Act.
 
 1908 No 32 ss 53, 57(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(a): amended, on 27 March 2008, by [section 4](../2008/8-crimes-amendment-act-2008.md#DLM1209107) of the Crimes Amendment Act 2008 (2008 No 8).
+
+</details>
 
 <a id="DLM328251"></a>
 
@@ -11344,7 +11350,7 @@ s [312D(1)](#DLM330958)
 
 ### 1 General
 
-This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Crimes Act 1961 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Crimes Act 1961 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -11352,8 +11358,10 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+[Crimes Amendment Act 2008](../2008/8-crimes-amendment-act-2008.md#DLM1209100) (2008 No 8)
+
 Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 47](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034486)
 
-Crimes (Repeal of Seditious Offences) Amendment Act 2007 (2007 No 96): [sections 4](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981008) and [5](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981009)
+[Crimes (Repeal of Seditious Offences) Amendment Act 2007](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981000) (2007 No 96)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
