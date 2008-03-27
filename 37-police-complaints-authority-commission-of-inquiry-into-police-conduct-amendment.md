@@ -9,15 +9,21 @@ assent: "2004-05-19"
 
 # Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/37/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/37/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2007
+**Version as at:** 27 March 2008
 
 **Assent:** 19 May 2004
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004: expired, on 27 March 2008, by [section 5](#DLM293545).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -154,7 +160,7 @@ Nothing in this Act affects—
 
 ### 1 General
 
-This is an eprint of the Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004. It incorporates all the amendments to the Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004. It incorporates all the amendments to the Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
